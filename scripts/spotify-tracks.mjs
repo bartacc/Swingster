@@ -1,0 +1,144 @@
+// Catalog helper for Swingster. Uses the Client Credentials flow (needs SPOTIFY_CLIENT_ID and
+// SPOTIFY_CLIENT_SECRET in .env); the secret never leaves this script.
+//
+//   npm run tracks:find   [-- <recordingId substring>]  search Spotify for recordings without a spotifyId
+//   npm run tracks:verify                               check every spotifyId against the catalog
+//
+// Spotify's release_date is the date of the (re)issue on Spotify, not the recording date, so it's only
+// used as a sanity check: a track can't have been released before it was recorded.
+
+import { writeFile } from 'node:fs/promises';
+import { songs } from '../src/data/songs.ts';
+
+const { SPOTIFY_CLIENT_ID: id, SPOTIFY_CLIENT_SECRET: secret } = process.env;
+const market = process.env.SPOTIFY_MARKET || 'PL';
+if (!id || !secret) {
+  console.error('Set SPOTIFY_CLIENT_ID and SPOTIFY_CLIENT_SECRET in .env first.');
+  process.exit(1);
+}
+
+async function token() {
+  const res = await fetch('https://accounts.spotify.com/api/token', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/x-www-form-urlencoded',
+      Authorization: 'Basic ' + Buffer.from(`${id}:${secret}`).toString('base64'),
+    },
+    body: 'grant_type=client_credentials',
+  });
+  if (!res.ok) throw new Error(`token: ${res.status} ${await res.text()}`);
+  return (await res.json()).access_token;
+}
+
+const access = await token();
+
+async function api(path) {
+  for (;;) {
+    const res = await fetch(`https://api.spotify.com/v1${path}`, { headers: { Authorization: `Bearer ${access}` } });
+    if (res.status === 429) {
+      const wait = Number(res.headers.get('retry-after') ?? 2);
+      await new Promise((r) => setTimeout(r, wait * 1000));
+      continue;
+    }
+    if (!res.ok) throw new Error(`${path}: ${res.status} ${await res.text()}`);
+    return res.json();
+  }
+}
+
+const norm = (s) =>
+  s
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9 ]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+function describe(t) {
+  return {
+    id: t.id,
+    name: t.name,
+    artists: t.artists.map((a) => a.name).join(', '),
+    album: t.album.name,
+    albumType: t.album.album_type,
+    released: t.album.release_date,
+    duration: `${Math.floor(t.duration_ms / 60000)}:${String(Math.floor((t.duration_ms % 60000) / 1000)).padStart(2, '0')}`,
+    isrc: t.external_ids?.isrc,
+    playable: t.is_playable,
+    markets: t.available_markets?.length,
+  };
+}
+
+const catalog = { songs };
+
+// Mismatches that were checked by hand and are correct.
+const KNOWN_OK = {
+  'at-massey-1953': 'Spotify credits the five musicians individually instead of "The Quintet".',
+  'wn-crosby-1938': 'The first recording was issued under the tune\'s original title, "I\'m Free".',
+};
+const mode = process.argv[2];
+const filter = process.argv[3];
+const marketQ = market ? `&market=${market}` : '';
+
+if (mode === 'find') {
+  const out = {};
+  for (const song of catalog.songs) {
+    for (const r of song.recordings) {
+      if (filter ? !r.id.includes(filter) : r.spotifyId) continue;
+      const title = song.title.replace(/\(.*\)/, '').replace(/[?!'"’]/g, '').trim();
+      const artist = r.performer.split(/ (?:and|&|with) /)[0];
+      const queries = [`track:${title} artist:${artist}`, `${title} ${artist}`];
+      const seen = new Map();
+      for (const q of queries) {
+        const res = await api(`/search?type=track&limit=10&q=${encodeURIComponent(q)}${marketQ}`);
+        for (const t of res.tracks.items) seen.set(t.id, describe(t));
+      }
+      out[r.id] = { want: `${song.title} — ${r.performer} (${r.recorded}) ${r.originalRelease ?? ''}`, candidates: [...seen.values()] };
+      console.log(`\n### ${out[r.id].want}`);
+      for (const c of out[r.id].candidates) console.log(`  ${c.id}  ${c.name} | ${c.artists} | ${c.album} (${c.released}, ${c.albumType}) ${c.duration}`);
+    }
+  }
+  await writeFile(new URL('./candidates.json', import.meta.url), JSON.stringify(out, null, 2));
+} else if (mode === 'verify') {
+  let problems = 0;
+  const seen = new Map();
+  const issues0 = [];
+  const ids = new Set();
+  for (const song of catalog.songs) {
+    // Words of the title (or of the alternate title in parentheses) that must appear in the track name.
+    const titleWords = norm(song.title.replace(/\(.*\)/, '')).split(' ').filter((w) => w.length > 2 && w !== 'the');
+    const altWords = norm((song.title.match(/\((.*)\)/) ?? ['', ''])[1]).split(' ').filter((w) => w.length > 2);
+    for (const r of song.recordings) {
+      if (ids.has(r.id)) issues0.push(`duplicate recording id ${r.id}`);
+      ids.add(r.id);
+      if (!r.spotifyId) {
+        console.log(`MISSING  ${r.id}`);
+        problems++;
+        continue;
+      }
+      const t = await api(`/tracks/${r.spotifyId}?${marketQ.slice(1)}`);
+      if (seen.has(r.spotifyId)) issues0.push(`duplicate of ${seen.get(r.spotifyId)}`);
+      seen.set(r.spotifyId, r.id);
+      const d = describe(t);
+      const issues = issues0.splice(0);
+      const name = norm(t.name);
+      const titleOk = [titleWords, altWords].some((ws) => ws.length && ws.every((w) => name.includes(w)));
+      if (!titleOk && !(r.originalRelease ?? '').includes(t.name)) issues.push(`title "${t.name}"`);
+      const performerWords = norm(r.performer).split(' ').filter((w) => w.length > 3 && !['orchestra', 'quartet', 'quintet', 'trio', 'sextet', 'with', 'and', 'his', 'band'].includes(w));
+      const artistText = norm(d.artists + ' ' + d.album);
+      if (!performerWords.some((w) => artistText.includes(w))) issues.push(`artist "${d.artists}"`);
+      const relYear = Number(d.released.slice(0, 4));
+      const recYear = Number(r.recorded.slice(0, 4));
+      if (relYear < recYear) issues.push(`released ${d.released} before recorded ${r.recorded}`);
+      if (d.playable === false) issues.push('not playable in market');
+      if (issues.length && KNOWN_OK[r.id]) issues.splice(0, issues.length);
+      const flag = issues.length ? 'CHECK' : 'ok   ';
+      if (issues.length) problems++;
+      console.log(`${flag}  ${r.id.padEnd(42)} ${d.name} | ${d.artists} | ${d.album} (${d.released})${issues.length ? '  <-- ' + issues.join('; ') : ''}`);
+    }
+  }
+  console.log(`\n${problems} recording(s) need attention.`);
+} else {
+  console.error('Usage: spotify-tracks.mjs find [filter] | verify');
+  process.exit(1);
+}
