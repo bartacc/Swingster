@@ -9,6 +9,8 @@
 // - Each spotifyId was found via the Spotify Web API and matched to the session by album, credited artists
 //   and track length (scripts/spotify-tracks.mjs re-checks them). Spotify's own release dates are reissue
 //   dates and are never used as recording dates.
+// - research/first-recordings.md records the evidence and conflicts behind every firstRecording
+//   and date decision below.
 
 import type { Song } from '../catalog.ts';
 

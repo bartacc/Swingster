@@ -86,6 +86,11 @@ Latin, and contemporary jazz.
 Every recording has `sources: string[]`, and every song has `sources: {label, url}[]`. Both are
 shown on the reveal card.
 
+The research behind each tune's first recording is in
+[`research/first-recordings.md`](research/first-recordings.md): what each source says, where
+sources disagree, why each pick is labelled "documented" or "earliest known", which date
+conflicts were settled and how, and which candidate versions were left out.
+
 ### Re-checking the Spotify IDs
 
 ```bash
