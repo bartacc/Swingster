@@ -2,7 +2,7 @@
 // SPOTIFY_CLIENT_SECRET in .env); the secret never leaves this script.
 //
 //   npm run tracks:find   [-- <recordingId substring>]  search Spotify for recordings without a spotifyId
-//   npm run tracks:verify                               check every spotifyId against the catalog
+//   npm run tracks:verify [-- 21-30]                    check every spotifyId (optionally only ranks 21-30)
 //
 // Spotify's release_date is the date of the (re)issue on Spotify, not the recording date, so it's only
 // used as a sanity check: a track can't have been released before it was recorded.
@@ -32,12 +32,21 @@ async function token() {
 
 const access = await token();
 
+let lastCall = 0;
 async function api(path) {
   for (;;) {
+    const gap = lastCall + 400 - Date.now();
+    if (gap > 0) await new Promise((r) => setTimeout(r, gap));
+    lastCall = Date.now();
     const res = await fetch(`https://api.spotify.com/v1${path}`, { headers: { Authorization: `Bearer ${access}` } });
     if (res.status === 429) {
       const wait = Number(res.headers.get('retry-after') ?? 2);
-      await new Promise((r) => setTimeout(r, wait * 1000));
+      // Spotify can ban an account for ~a day; retrying only makes it worse, so stop.
+      if (wait > 120) {
+        console.error(`RATE LIMITED: Spotify asked to wait ${wait}s (~${Math.round(wait / 3600)}h). Stopping.`);
+        process.exit(2);
+      }
+      await new Promise((r) => setTimeout(r, (wait + 1) * 1000));
       continue;
     }
     if (!res.ok) throw new Error(`${path}: ${res.status} ${await res.text()}`);
@@ -75,6 +84,8 @@ const catalog = { songs };
 const KNOWN_OK = {
   'at-massey-1953': 'Spotify credits the five musicians individually instead of "The Quintet".',
   'wn-crosby-1938': 'The first recording was issued under the tune\'s original title, "I\'m Free".',
+  'pennies-from-heaven--jj-johnson-1955':
+    'Spotify dates the album to the 1954 10-inch LP; this 1955 track was added on the 12-inch edition.',
 };
 const mode = process.argv[2];
 const filter = process.argv[3];
@@ -104,7 +115,8 @@ if (mode === 'find') {
   const seen = new Map();
   const issues0 = [];
   const ids = new Set();
-  for (const song of catalog.songs) {
+  const [lo, hi] = (filter ?? '1-1000').split('-').map(Number);
+  for (const song of catalog.songs.filter((x) => x.rank >= lo && x.rank <= hi)) {
     // Words of the title (or of the alternate title in parentheses) that must appear in the track name.
     const titleWords = norm(song.title.replace(/\(.*\)/, '')).split(' ').filter((w) => w.length > 2 && w !== 'the');
     const altWords = norm((song.title.match(/\((.*)\)/) ?? ['', ''])[1]).split(' ').filter((w) => w.length > 2);
