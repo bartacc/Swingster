@@ -54,6 +54,7 @@ a { color: var(--accent); }
 .disc-icon { width: 22px; height: 22px; border-radius: 50%; background: radial-gradient(circle, var(--gold) 0 30%, var(--vinyl) 31%); display: inline-block; }
 .top-right { display: flex; align-items: center; gap: 14px; font-size: 14px; color: var(--muted); }
 .link-btn { background: none; border: 0; color: var(--muted); font: inherit; cursor: pointer; text-decoration: underline; padding: 0; }
+.link-btn:disabled { cursor: default; opacity: 0.45; text-decoration: none; }
 
 .stage { flex: 1; display: flex; flex-direction: column; gap: 24px; padding-bottom: 32px; }
 .foot { color: var(--muted); font-size: 13px; padding: 20px 0 28px; border-top: 1px solid var(--line); }
