@@ -125,7 +125,10 @@ function renderTopRight(): void {
   const el = document.querySelector('#top-right');
   if (!el) return;
   el.innerHTML = `<span class="counter">${session.playedCount} / ${session.totalCount} heard</span>
+    <button class="link-btn" id="reset-session" ${session.playedCount === 0 ? 'disabled' : ''}
+      title="Forget which recordings you've heard and start a fresh session">Reset session</button>
     <button class="link-btn" id="logout">Log out</button>`;
+  el.querySelector('#reset-session')!.addEventListener('click', resetSession);
   el.querySelector('#logout')!.addEventListener('click', async () => {
     await player.pause().catch(() => {});
     logout();
@@ -237,6 +240,17 @@ function updateTransport(info: PlaybackInfo): void {
 }
 
 // ---------- actions ----------
+
+async function resetSession(): Promise<void> {
+  if (busy || session.playedCount === 0) return;
+  if (!confirm(`Reset this session? The ${session.playedCount} recordings you've heard can come up again.`)) return;
+  await player.pause().catch(() => {});
+  session.reset();
+  current = null;
+  revealed = false;
+  coverUrl = null;
+  startScreen();
+}
 
 function reveal(): void {
   if (!current || revealed) return;
