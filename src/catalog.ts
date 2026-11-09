@@ -86,6 +86,39 @@ export function isPlayable(r: Recording): boolean {
   return Boolean(r.spotifyId);
 }
 
+/** Year a recording was made, from its `recorded` date ("YYYY…"). */
+export function recordingYear(r: Recording): number {
+  return Number(r.recorded.slice(0, 4));
+}
+
+export interface YearBounds {
+  min: number;
+  max: number;
+}
+
+let bounds: YearBounds | null | undefined;
+
+/**
+ * Earliest and latest recording year among playable recordings, derived from the catalog so the year
+ * filter's limits follow whatever songs are added. null when nothing is playable.
+ */
+export function yearBounds(): YearBounds | null {
+  if (bounds !== undefined) return bounds;
+  let min = Infinity;
+  let max = -Infinity;
+  for (const song of songs) {
+    for (const r of song.recordings) {
+      if (!isPlayable(r)) continue;
+      const y = recordingYear(r);
+      if (!Number.isFinite(y)) continue;
+      min = Math.min(min, y);
+      max = Math.max(max, y);
+    }
+  }
+  bounds = Number.isFinite(min) ? { min, max } : null;
+  return bounds;
+}
+
 export interface GenreStat {
   genre: string;
   /** Tunes with at least one playable recording in this genre (a tune can count in several genres). */
@@ -94,15 +127,15 @@ export interface GenreStat {
 }
 
 /**
- * Every genre that has at least one playable recording, in GENRES order. Derived from the catalog, so new
+ * Every genre that has at least one playable recording (and passes `include`, if given), in GENRES order. Derived from the catalog, so new
  * songs and genres show up without changes here. A genre missing from GENRES (only possible if the type
  * check is bypassed) is listed last rather than dropped.
  */
-export function genreStats(): GenreStat[] {
+export function genreStats(include: (r: Recording) => boolean = () => true): GenreStat[] {
   const stats = new Map<string, { songs: Set<string>; recordings: number }>();
   for (const song of songs) {
     for (const r of song.recordings) {
-      if (!isPlayable(r)) continue;
+      if (!isPlayable(r) || !include(r)) continue;
       const s = stats.get(r.genre) ?? { songs: new Set(), recordings: 0 };
       s.songs.add(song.id);
       s.recordings++;
@@ -121,28 +154,82 @@ export function genreStats(): GenreStat[] {
 const PLAYED_KEY = 'swingster.played';
 /** Genres the player switched off. Stored as exclusions so genres added later are on by default. */
 const EXCLUDED_GENRES_KEY = 'swingster.excludedGenres';
+/**
+ * Year range as {from, to}; either end is null when it's at the catalog's limit, so a range left open
+ * at an end keeps covering recordings added later outside the current bounds.
+ */
+const YEAR_RANGE_KEY = 'swingster.yearRange';
+
+interface StoredYearRange {
+  from: number | null;
+  to: number | null;
+}
 
 /**
  * Recordings already played in this browser session (survives reloads, not new tabs),
- * plus the genre filter (remembered across sessions).
+ * plus the genre and year filters (remembered across sessions).
  */
 export class Session {
   private played: Set<string>;
   private excluded: Set<string>;
+  private yearRange: StoredYearRange;
   private lastSongId: string | null = null;
 
   constructor() {
     this.played = new Set(readJson(() => sessionStorage, PLAYED_KEY));
     this.excluded = new Set(readJson(() => localStorage, EXCLUDED_GENRES_KEY));
+    this.yearRange = readYearRange();
   }
 
   private persist(): void {
     writeJson(() => sessionStorage, PLAYED_KEY, [...this.played]);
   }
 
-  /** Whether a recording passes the current filter (playable and in a selected genre). */
+  /** Whether a recording passes the current filters (playable, in a selected genre and in the year range). */
   matches(r: Recording): boolean {
-    return isPlayable(r) && !this.excluded.has(r.genre);
+    return isPlayable(r) && !this.excluded.has(r.genre) && this.inYearRange(r);
+  }
+
+  /** Whether a recording was made within the selected years (ignores the genre filter). */
+  inYearRange(r: Recording): boolean {
+    const y = recordingYear(r);
+    const { from, to } = this.yearRange;
+    return (from === null || y >= from) && (to === null || y <= to);
+  }
+
+  /** First year of the selected range, clamped to the catalog's bounds. */
+  get yearFrom(): number {
+    const b = yearBounds();
+    if (!b) return NaN;
+    return clamp(this.yearRange.from ?? b.min, b.min, b.max);
+  }
+
+  /** Last year of the selected range, clamped to the catalog's bounds. */
+  get yearTo(): number {
+    const b = yearBounds();
+    if (!b) return NaN;
+    return clamp(this.yearRange.to ?? b.max, b.min, b.max);
+  }
+
+  /** Whether the year range excludes any year of the catalog. */
+  get isYearFiltered(): boolean {
+    const b = yearBounds();
+    return b !== null && (this.yearFrom > b.min || this.yearTo < b.max);
+  }
+
+  /** Sets the year range (inclusive). An end at the catalog's limit is stored as open. */
+  setYearRange(from: number, to: number): void {
+    const b = yearBounds();
+    if (!b) return;
+    if (from > to) [from, to] = [to, from];
+    from = clamp(Math.round(from), b.min, b.max);
+    to = clamp(Math.round(to), b.min, b.max);
+    this.yearRange = { from: from <= b.min ? null : from, to: to >= b.max ? null : to };
+    try {
+      localStorage.setItem(YEAR_RANGE_KEY, JSON.stringify(this.yearRange));
+    } catch {
+      /* ignore */
+    }
   }
 
   isGenreSelected(genre: string): boolean {
@@ -169,17 +256,17 @@ export class Session {
     return this.played.size;
   }
 
-  /** Recordings in the selected genres. */
+  /** Recordings matching the filters. */
   get totalCount(): number {
     return this.selected().length;
   }
 
-  /** Recordings in the selected genres that have been heard this session. */
+  /** Recordings matching the filters that have been heard this session. */
   get playedSelectedCount(): number {
     return this.selected().filter((r) => this.played.has(r.id)).length;
   }
 
-  /** Tunes with at least one recording in the selected genres. */
+  /** Tunes with at least one recording matching the filters. */
   get selectedSongCount(): number {
     return songs.filter((s) => s.recordings.some((r) => this.matches(r))).length;
   }
@@ -191,7 +278,7 @@ export class Session {
 
   /**
    * Picks a song uniformly at random (so tunes with many versions don't dominate),
-   * then one of its unplayed recordings in the selected genres. Avoids the same song twice in a row when possible.
+   * then one of its unplayed recordings matching the filters. Avoids the same song twice in a row when possible.
    */
   next(): Pick | null {
     const candidates = songs
@@ -213,6 +300,24 @@ function readJson(storage: () => Storage, key: string): string[] {
   } catch {
     return [];
   }
+}
+
+function clamp(n: number, min: number, max: number): number {
+  return Math.min(max, Math.max(min, n));
+}
+
+function readYearRange(): StoredYearRange {
+  const end = (v: unknown) => (typeof v === 'number' && Number.isFinite(v) ? v : null);
+  try {
+    const v: unknown = JSON.parse(localStorage.getItem(YEAR_RANGE_KEY) ?? 'null');
+    if (v && typeof v === 'object') {
+      const { from, to } = v as Record<string, unknown>;
+      return { from: end(from), to: end(to) };
+    }
+  } catch {
+    /* ignore */
+  }
+  return { from: null, to: null };
 }
 
 function writeJson(storage: () => Storage, key: string, value: string[]): void {

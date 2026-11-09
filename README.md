@@ -37,7 +37,7 @@ Open <http://127.0.0.1:5173>, click **Connect Spotify**, then **Drop the needle*
 Keyboard: `Space` play/pause · `R` reveal · `N` next tune (after reveal).
 
 Dev-only layout preview without Spotify: `http://127.0.0.1:5173/?preview&song=caravan&rec=0&reveal`,
-or `http://127.0.0.1:5173/?preview=start` for the start screen with the genre picker.
+or `http://127.0.0.1:5173/?preview=start` for the start screen with the genre and year pickers.
 
 ### Troubleshooting
 
@@ -108,6 +108,15 @@ Before starting, players choose which genres to play; the picker shows how many 
 The picker is built from the catalog, so a new genre needs only an entry in `GENRES` (its position
 sets where it appears). The app stores the genres a player turned *off*, so newly added genres start
 switched on.
+
+### Years
+
+Players can also limit the game to recordings made in a range of years (by the recording's
+`recorded` date, not the year the tune was written). The slider's limits are the earliest and latest
+recording years among playable recordings, computed from the catalog, so they move as songs are added.
+An end of the range left at its limit is stored as open, so recordings added later outside the current
+limits are still included; a range the player narrowed is clamped to the catalog's limits when they change.
+The genre counts on the start screen follow the selected years.
 
 The research behind each tune's first recording is in [`research/`](research/), one file per batch
 (for example [`research/first-recordings-001-020.md`](research/first-recordings-001-020.md)): what each
