@@ -178,11 +178,13 @@ function playingScreen(): void {
 
 function revealCard({ song, recording: r }: Pick): string {
   const fr = song.firstRecording;
-  const firstLine = r.isFirstRecording
-    ? fr.certainty === 'documented'
-      ? `<span class="badge yes">Yes, this is the first recording</span>`
-      : `<span class="badge yes">Yes, the earliest known recording</span>`
-    : `<span class="badge no">No</span> The ${fr.certainty === 'documented' ? 'first' : 'earliest known'} recording was by <b>${esc(fr.performer)}</b> (${esc(formatDate(fr.recorded))}).`;
+  const firstLine = !fr
+    ? `<span class="badge no">Unknown</span> No source we checked dates the tune's first recording.`
+    : r.isFirstRecording
+      ? fr.certainty === 'documented'
+        ? `<span class="badge yes">Yes, this is the first recording</span>`
+        : `<span class="badge yes">Yes, the earliest known recording</span>`
+      : `<span class="badge no">No</span> The ${fr.certainty === 'documented' ? 'first' : 'earliest known'} recording was by <b>${esc(fr.performer)}</b> (${esc(formatDate(fr.recorded))}).`;
   const recSources = r.sources.map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(hostLabel(u))}</a>`).join(', ');
   const songSources = song.sources
     .map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a></li>`)
@@ -193,7 +195,7 @@ function revealCard({ song, recording: r }: Pick): string {
       : `Written by <b>${esc(list(song.music))}</b>`;
   return `
     <article class="card reveal">
-      <p class="kicker">#${song.rank} on JazzStandards.com · ${song.year}</p>
+      <p class="kicker">#${song.rank} on JazzStandards.com · ${song.year ?? 'Traditional'}</p>
       <h2 class="display title">${esc(song.title)}</h2>
       <dl class="facts-grid">
         <dt>Performed by</dt>
@@ -204,13 +206,13 @@ function revealCard({ song, recording: r }: Pick): string {
         <dt>Style</dt>
         <dd><span class="tag">${esc(r.style)}</span></dd>
         <dt>First version?</dt>
-        <dd>${firstLine}${song.firstRecording.note ? `<div class="muted small">${esc(song.firstRecording.note)}</div>` : ''}</dd>
+        <dd>${firstLine}${fr?.note ? `<div class="muted small">${esc(fr.note)}</div>` : ''}</dd>
         <dt>Written by</dt>
         <dd>${writers}${song.origin ? `<div class="muted small">${esc(song.origin)}</div>` : ''}</dd>
       </dl>
       ${r.note ? `<p class="rec-note">${esc(r.note)}</p>` : ''}
-      <h3 class="sub">About the tune</h3>
-      <ul class="trivia">${song.facts.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>
+      ${song.facts.length ? `<h3 class="sub">About the tune</h3>
+      <ul class="trivia">${song.facts.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
       <h3 class="sub">Sources</h3>
       <p class="sources small">Recording details: ${recSources}</p>
       <p class="sources small">Song history &amp; first recording:</p>

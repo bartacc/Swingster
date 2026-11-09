@@ -8,13 +8,11 @@
 // Lines starting with # are ignored. Availability is checked for SPOTIFY_MARKET (default PL).
 
 import { readFileSync } from 'node:fs';
+import { spotifyGet } from './spotify-throttle.mjs';
 
 // A separate app can be used for searching, so a search rate-limit ban doesn't affect playback or verification.
 const id = process.env.SPOTIFY_SEARCH_CLIENT_ID || process.env.SPOTIFY_CLIENT_ID;
 const secret = process.env.SPOTIFY_SEARCH_CLIENT_SECRET || process.env.SPOTIFY_CLIENT_SECRET;
-// Minimum gap between API requests. Only ONE search process should run at a time.
-const GAP_MS = Number(process.env.SPOTIFY_SEARCH_GAP_MS || 1200);
-let last = 0;
 const market = process.env.SPOTIFY_MARKET || 'PL';
 if (!id || !secret) {
   console.error('Set SPOTIFY_CLIENT_ID and SPOTIFY_CLIENT_SECRET in .env first.');
@@ -31,27 +29,8 @@ const tokenRes = await fetch('https://accounts.spotify.com/api/token', {
 });
 const token = (await tokenRes.json()).access_token;
 
-// Several researchers may share this app's rate limit, so back off politely and give up on long bans.
-async function api(path) {
-  for (let attempt = 0; attempt < 6; attempt++) {
-    const wait0 = last + GAP_MS - Date.now();
-    if (wait0 > 0) await new Promise((s) => setTimeout(s, wait0));
-    last = Date.now();
-    const r = await fetch('https://api.spotify.com/v1' + path, { headers: { Authorization: 'Bearer ' + token } });
-    if (r.status === 429) {
-      const wait = Number(r.headers.get('retry-after') || 2);
-      if (wait > 120) {
-        console.error(`RATE LIMITED: Spotify asked to wait ${wait}s. Stop and report this.`);
-        process.exit(2);
-      }
-      await new Promise((s) => setTimeout(s, (wait + 1) * 1000));
-      continue;
-    }
-    if (!r.ok) return { err: r.status + ' ' + (await r.text()) };
-    return r.json();
-  }
-  return { err: 'too many retries' };
-}
+// Every request goes through the shared cross-process throttle (see spotify-throttle.mjs).
+const api = (path) => spotifyGet(path, token);
 
 const norm = (s) =>
   s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();

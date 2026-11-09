@@ -8,6 +8,7 @@
 // used as a sanity check: a track can't have been released before it was recorded.
 
 import { writeFile } from 'node:fs/promises';
+import { spotifyGet } from './spotify-throttle.mjs';
 import { songs } from '../src/data/songs.ts';
 
 const { SPOTIFY_CLIENT_ID: id, SPOTIFY_CLIENT_SECRET: secret } = process.env;
@@ -32,26 +33,11 @@ async function token() {
 
 const access = await token();
 
-let lastCall = 0;
+// Every request goes through the shared cross-process throttle (see spotify-throttle.mjs).
 async function api(path) {
-  for (;;) {
-    const gap = lastCall + 400 - Date.now();
-    if (gap > 0) await new Promise((r) => setTimeout(r, gap));
-    lastCall = Date.now();
-    const res = await fetch(`https://api.spotify.com/v1${path}`, { headers: { Authorization: `Bearer ${access}` } });
-    if (res.status === 429) {
-      const wait = Number(res.headers.get('retry-after') ?? 2);
-      // Spotify can ban an account for ~a day; retrying only makes it worse, so stop.
-      if (wait > 120) {
-        console.error(`RATE LIMITED: Spotify asked to wait ${wait}s (~${Math.round(wait / 3600)}h). Stopping.`);
-        process.exit(2);
-      }
-      await new Promise((r) => setTimeout(r, (wait + 1) * 1000));
-      continue;
-    }
-    if (!res.ok) throw new Error(`${path}: ${res.status} ${await res.text()}`);
-    return res.json();
-  }
+  const j = await spotifyGet(path, access);
+  if (j.err) throw new Error(`${path}: ${j.err}`);
+  return j;
 }
 
 const norm = (s) =>

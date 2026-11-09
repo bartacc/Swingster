@@ -36,12 +36,14 @@ export interface Song {
   id: string;
   rank: number;
   title: string;
-  year: number;
+  /** Year of composition; null for traditional tunes ("Trad." on JazzStandards.com). */
+  year: number | null;
   music: string[];
   lyrics: string[];
   origin?: string;
   jazzStandardsUrl: string;
-  firstRecording: FirstRecording;
+  /** null when no source dates the first recording; the reveal card then says it's unknown. */
+  firstRecording: FirstRecording | null;
   facts: string[];
   sources: Source[];
   recordings: Recording[];

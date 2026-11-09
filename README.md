@@ -1,8 +1,8 @@
 # Swingster
 
 A blind-listening game for jazz standards. Swingster plays a random recording of one of the
-[top 20 jazz standards](https://www.jazzstandards.com/compositions/index.htm) through Spotify, with
-no title, artist or artwork shown. Press **Reveal** to see:
+[1000 jazz standards listed on JazzStandards.com](https://www.jazzstandards.com/compositions/index.htm)
+through Spotify, with no title, artist or artwork shown. Press **Reveal** to see:
 
 - the tune's title
 - who is playing this version, with key sidemen
@@ -60,36 +60,42 @@ Dev-only layout preview without Spotify: `http://127.0.0.1:5173/?preview&song=ca
 
 ## The catalog
 
-`src/data/songs.ts` holds 20 tunes and 199 recordings, 8–12 per tune. They run from 1921 to
-2011 and cover New Orleans and Dixieland, 1920s dance bands, stride, swing, bebop, cool and West
-Coast jazz, hard bop, modal, soul jazz and organ, Third Stream and orchestral, free jazz, vocalese,
-Latin, and contemporary jazz.
+`src/data/songs.ts` combines one file per batch (`songs-001-020.ts`, `songs-021-030.ts`, …
+`songs-981-1000.ts`) into the full list of 1000 tunes, in the order of JazzStandards.com's ranking
+(`index.htm`, `index2.htm` … `index10.htm`). Each tune has its writers, year, origin, background facts,
+its first recording, and its Spotify recordings. Tunes without a matched Spotify recording are skipped by
+the game. Traditional tunes ("Trad." on JazzStandards.com) have `year: null`.
+
+**Two research tiers.** JazzStandards.com has full pages (history, analysis, recommended recordings) for
+tunes #1–#300, so those were researched in depth: 3–5 facts each and 5–12 candidate versions. For
+#301–#1000 the site has only a short page (writers, year, a few audio samples), so those tunes have 2–3
+facts from Wikipedia or ClassicJazzStandards.com (sometimes none) and 3–5 candidate versions.
 
 ### How dates and versions were checked
 
 - **Recording dates are session dates.** They come from the dated recording lists on
-  [ClassicJazzStandards.com](https://www.classicjazzstandards.com/), cross-checked against Wikipedia
-  album articles and the [UCSB Discography of American Historical Recordings](https://adp.library.ucsb.edu/).
-  Spotify's `release_date` is the date of the (re)issue on Spotify, so it is never used as a
-  recording date.
+  [ClassicJazzStandards.com](https://www.classicjazzstandards.com/) (which covers 150 of the tunes),
+  Wikipedia song and album articles, and the [UCSB Discography of American Historical Recordings](https://adp.library.ucsb.edu/).
+  Spotify's `release_date` is the date of the (re)issue on Spotify, so it is never used as a recording date.
 - When sources disagree, the date is shown only as precisely as they agree, for example "1962"
   for *Undercurrent*, which was recorded on two dates, and a note explains the disagreement.
 - **Spotify track IDs** were found with the Web API and matched to the session by album, credited
   artists and track length. Pre-1950 records last about 3 minutes, which rules out later remakes
   with the same title. Where a matching take couldn't be confirmed, the recording was left out.
-- **First recordings** are marked either *documented* (a source names it as the first) or
-  *earliest known* (the earliest dated recording found). The app shows which.
-- For some tunes the first recording isn't on Spotify. The reveal card still names it: Hoagy
-  Carmichael's 1927 "Stardust", Cora Vaucaire's "Les feuilles mortes", Ted Fio Rito's "Willow Weep
-  for Me", Victor Young's "Stella by Starlight" and Prince's Orchestra's "St. Louis Blues".
+- **First recordings** are marked either *documented* (a source literally says it was the first
+  recording) or *earliest known* (the earliest dated recording found). "Introduced by" a singer or in a
+  show is not treated as proof. When no source dates any early recording, the first recording is left
+  unknown (`firstRecording: null`) rather than guessed, and the reveal card says so.
+- The first recording isn't always on Spotify. The reveal card still names it.
 
 Every recording has `sources: string[]`, and every song has `sources: {label, url}[]`. Both are
 shown on the reveal card.
 
-The research behind each tune's first recording is in
-[`research/first-recordings.md`](research/first-recordings.md): what each source says, where
-sources disagree, why each pick is labelled "documented" or "earliest known", which date
-conflicts were settled and how, and which candidate versions were left out.
+The research behind each tune's first recording is in [`research/`](research/), one file per batch
+(for example [`research/first-recordings-001-020.md`](research/first-recordings-001-020.md)): what each
+source says, where sources disagree, why each pick is labelled "documented" or "earliest known", which
+date conflicts were settled and how, every correction made in review, and which candidate versions were
+matched on Spotify or left out.
 
 ### Re-checking the Spotify IDs
 
@@ -99,8 +105,13 @@ npm run tracks:verify
 
 This checks every `spotifyId` against the Spotify API for the market in `SPOTIFY_MARKET` (default
 `PL`). It flags wrong titles or artists, releases dated before the recording, duplicates, and
-tracks that can't be played in that market. `npm run tracks:find -- <recording-id>` lists
-candidate tracks when one needs replacing.
+tracks that can't be played in that market. `npm run tracks:verify -- 101-200` checks only those ranks.
+`npm run tracks:find -- <recording-id>` and `npm run tracks:search < queries.txt` list candidate tracks.
+
+Spotify bans an account for about a day when it sees bursts of API requests. All catalog scripts
+therefore send every request through `scripts/spotify-throttle.mjs`: a lock shared by all running
+scripts keeps at least `SPOTIFY_GAP_MS` (default 2000 ms) between any two requests, and a long
+rate-limit response stops every script instead of retrying.
 
 ## Project layout
 
@@ -109,6 +120,9 @@ src/main.ts           UI: screens, reveal card, keyboard shortcuts
 src/player.ts         Web Playback SDK wrapper (plays hidden, masks media session)
 src/auth.ts           Spotify Authorization Code + PKCE (no secret in the browser)
 src/catalog.ts        Types, random picker with no-repeat session memory
-src/data/songs.ts     The catalog, with sources
-scripts/spotify-tracks.mjs   Catalog finder/verifier (client-credentials flow)
+src/data/songs.ts     The catalog: combines src/data/songs-<batch>.ts files (1000 tunes, with sources)
+research/             Per-batch research notes on first recordings and candidate versions
+scripts/spotify-tracks.mjs    Catalog finder/verifier (client-credentials flow)
+scripts/spotify-search.mjs    Batch track search used while matching recordings
+scripts/spotify-throttle.mjs  Shared rate limiter for all Spotify API calls
 ```

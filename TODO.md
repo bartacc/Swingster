@@ -20,3 +20,4 @@ Manually created TODO file:
    - Gordon Webster
    - Heart of Dixie
 6. Experiment with the visual side of the website. Make it more swinging and crazy. Generate a few visual prototypes.
+7. Add an option before starting a game to restrict the game only to the 300 most popular jazz standards, rather than all 1000
