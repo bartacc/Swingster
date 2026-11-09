@@ -1,6 +1,6 @@
 import './style.css';
 import { handleCallback, hasClientId, isLoggedIn, login, logout } from './auth';
-import { formatDate, genreStats, Session, songs, type Pick } from './catalog';
+import { formatDate, genreStats, Session, songs, yearBounds, type Pick } from './catalog';
 import { SwingPlayer, type PlaybackInfo } from './player';
 
 const app = document.querySelector<HTMLDivElement>('#app')!;
@@ -121,6 +121,24 @@ function genrePicker(): string {
     </fieldset>`;
 }
 
+function yearPicker(): string {
+  const b = yearBounds();
+  if (!b || b.min === b.max) return '';
+  return `
+    <fieldset class="years">
+      <legend class="sub">Recorded</legend>
+      <div class="year-readout">
+        <span id="year-label"></span>
+        <button type="button" class="link-btn" id="years-all">Any year</button>
+      </div>
+      <div class="year-slider">
+        <input type="range" id="year-from" min="${b.min}" max="${b.max}" step="1" value="${session.yearFrom}" aria-label="Earliest recording year" />
+        <input type="range" id="year-to" min="${b.min}" max="${b.max}" step="1" value="${session.yearTo}" aria-label="Latest recording year" />
+      </div>
+      <div class="year-ends"><span>${b.min}</span><span>${b.max}</span></div>
+    </fieldset>`;
+}
+
 function startScreen(): void {
   shell(`
     <div class="card center hero">
@@ -128,19 +146,52 @@ function startScreen(): void {
       <h1 class="display">Ready when you are.</h1>
       <p class="lede" id="left"></p>
       ${genrePicker()}
+      ${yearPicker()}
       <button class="btn primary" id="start">Drop the needle</button>
       <p class="error" id="error" hidden></p>
     </div>`);
   renderTopRight();
   const boxes = [...document.querySelectorAll<HTMLInputElement>('.genre-chip input')];
+  const fromInput = document.querySelector<HTMLInputElement>('#year-from');
+  const toInput = document.querySelector<HTMLInputElement>('#year-to');
   const update = () => {
     const left = session.totalCount - session.playedSelectedCount;
-    document.querySelector('#left')!.textContent =
-      session.totalCount === 0
-        ? 'Pick at least one genre.'
+    const anyGenre = boxes.some((b) => b.checked);
+    document.querySelector('#left')!.textContent = !anyGenre
+      ? 'Pick at least one genre.'
+      : session.totalCount === 0
+        ? 'No recordings in these genres from those years. Widen the range or pick more genres.'
         : left === 0
-          ? `You've heard all ${plural(session.totalCount, 'recording')} in these genres. Pick more genres or reset the session.`
+          ? `You've heard all ${plural(session.totalCount, 'recording')} that match. Widen your filters or reset the session.`
           : `${plural(left, 'recording')} of ${plural(session.selectedSongCount, 'tune')} left in this session.`;
+    // Genre counts follow the year range, so players see what each genre holds in the years they picked.
+    const counts = new Map(genreStats((r) => session.inYearRange(r)).map((g) => [g.genre, g]));
+    for (const box of boxes) {
+      const g = counts.get(box.value);
+      const chip = box.closest<HTMLElement>('.genre-chip')!;
+      chip.querySelector('.genre-count')!.textContent = plural(g?.songs ?? 0, 'tune');
+      chip.title = plural(g?.recordings ?? 0, 'recording');
+      chip.classList.toggle('empty', !g);
+    }
+    if (fromInput && toInput) {
+      const from = session.yearFrom;
+      const to = session.yearTo;
+      fromInput.value = String(from);
+      toInput.value = String(to);
+      document.querySelector('#year-label')!.textContent = !session.isYearFiltered
+        ? 'Any year'
+        : from === to
+          ? `In ${from}`
+          : `${from} – ${to}`;
+      document.querySelector<HTMLButtonElement>('#years-all')!.hidden = !session.isYearFiltered;
+      const min = Number(fromInput.min);
+      const span = Number(fromInput.max) - min;
+      // When the thumbs meet, put the one that can still move on top: "from" near the right end, "to" elsewhere.
+      fromInput.style.zIndex = from - min > span / 2 ? '2' : '1';
+      const slider = document.querySelector<HTMLElement>('.year-slider')!;
+      slider.style.setProperty('--from', `${((from - min) / span) * 100}%`);
+      slider.style.setProperty('--to', `${((to - min) / span) * 100}%`);
+    }
     document.querySelector<HTMLButtonElement>('#start')!.disabled = left === 0;
     renderTopRight();
   };
@@ -157,6 +208,24 @@ function startScreen(): void {
       update();
     });
   }
+  if (fromInput && toInput) {
+    // Moving one thumb past the other pushes it along, so the range never inverts.
+    fromInput.addEventListener('input', () => {
+      const from = Number(fromInput.value);
+      session.setYearRange(from, Math.max(from, session.yearTo));
+      update();
+    });
+    toInput.addEventListener('input', () => {
+      const to = Number(toInput.value);
+      session.setYearRange(Math.min(to, session.yearFrom), to);
+      update();
+    });
+    document.querySelector('#years-all')!.addEventListener('click', () => {
+      const b = yearBounds()!;
+      session.setYearRange(b.min, b.max);
+      update();
+    });
+  }
   document.querySelector('#genres-all')!.addEventListener('click', () => setAll(true));
   document.querySelector('#genres-none')!.addEventListener('click', () => setAll(false));
   document.querySelector('#start')!.addEventListener('click', () => nextTune());
@@ -164,14 +233,14 @@ function startScreen(): void {
 }
 
 function doneScreen(): void {
-  const filtered = genreStats().some((g) => !session.isGenreSelected(g.genre));
+  const filtered = session.isYearFiltered || genreStats().some((g) => !session.isGenreSelected(g.genre));
   shell(`
     <div class="card center hero">
       <h1 class="display">That's the whole crate.</h1>
-      <p class="lede">You've heard all ${plural(session.totalCount, 'recording')}${filtered ? ' in the genres you picked' : ''} this session.</p>
+      <p class="lede">You've heard all ${plural(session.totalCount, 'recording')}${filtered ? ' that match your filters' : ''} this session.</p>
       <div class="actions">
         <button class="btn primary" id="again">Start over</button>
-        ${filtered ? '<button class="btn" id="genres">Pick other genres</button>' : ''}
+        ${filtered ? '<button class="btn" id="genres">Change filters</button>' : ''}
       </div>
     </div>`);
   renderTopRight();
