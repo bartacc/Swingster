@@ -1,6 +1,6 @@
 import './style.css';
 import { handleCallback, hasClientId, isLoggedIn, login, logout } from './auth';
-import { formatDate, Session, songs, type Pick } from './catalog';
+import { formatDate, genreStats, Session, songs, type Pick } from './catalog';
 import { SwingPlayer, type PlaybackInfo } from './player';
 
 const app = document.querySelector<HTMLDivElement>('#app')!;
@@ -34,6 +34,10 @@ function hostLabel(url: string): string {
   } catch {
     return url;
   }
+}
+
+function plural(n: number, one: string, many = `${one}s`): string {
+  return `${n} ${n === 1 ? one : many}`;
 }
 
 function mmss(ms: number): string {
@@ -89,9 +93,32 @@ function loginScreen(): void {
       <h1 class="display">Name that standard.</h1>
       <p class="lede">A random jazz standard starts playing. No title, no artist, no hints. Listen, guess, then reveal the story behind the recording.</p>
       <button class="btn primary" id="login">Connect Spotify</button>
-      <p class="fine">Requires Spotify Premium. ${songs.length} standards · ${session.totalCount} recordings.</p>
+      <p class="fine">Requires Spotify Premium. ${songs.length} standards · ${genreStats().reduce((n, g) => n + g.recordings, 0)} recordings.</p>
     </div>`);
   document.querySelector('#login')!.addEventListener('click', () => login());
+}
+
+function genrePicker(): string {
+  const stats = genreStats();
+  const chips = stats
+    .map(
+      (g) => `
+        <label class="genre-chip" title="${plural(g.recordings, 'recording')}">
+          <input type="checkbox" value="${esc(g.genre)}" ${session.isGenreSelected(g.genre) ? 'checked' : ''} />
+          <span class="genre-name">${esc(g.genre)}</span>
+          <span class="genre-count">${plural(g.songs, 'tune')}</span>
+        </label>`,
+    )
+    .join('');
+  return `
+    <fieldset class="genres">
+      <legend class="sub">Genres</legend>
+      <div class="genre-tools">
+        <button type="button" class="link-btn" id="genres-all">All</button>
+        <button type="button" class="link-btn" id="genres-none">None</button>
+      </div>
+      <div class="genre-list">${chips}</div>
+    </fieldset>`;
 }
 
 function startScreen(): void {
@@ -99,32 +126,66 @@ function startScreen(): void {
     <div class="card center hero">
       <div class="vinyl idle" aria-hidden="true"><div class="label">?</div></div>
       <h1 class="display">Ready when you are.</h1>
-      <p class="lede">${session.totalCount - session.playedCount} recordings left in this session.</p>
+      <p class="lede" id="left"></p>
+      ${genrePicker()}
       <button class="btn primary" id="start">Drop the needle</button>
       <p class="error" id="error" hidden></p>
     </div>`);
   renderTopRight();
+  const boxes = [...document.querySelectorAll<HTMLInputElement>('.genre-chip input')];
+  const update = () => {
+    const left = session.totalCount - session.playedSelectedCount;
+    document.querySelector('#left')!.textContent =
+      session.totalCount === 0
+        ? 'Pick at least one genre.'
+        : left === 0
+          ? `You've heard all ${plural(session.totalCount, 'recording')} in these genres. Pick more genres or reset the session.`
+          : `${plural(left, 'recording')} of ${plural(session.selectedSongCount, 'tune')} left in this session.`;
+    document.querySelector<HTMLButtonElement>('#start')!.disabled = left === 0;
+    renderTopRight();
+  };
+  const setAll = (on: boolean) => {
+    for (const box of boxes) {
+      box.checked = on;
+      session.setGenreSelected(box.value, on);
+    }
+    update();
+  };
+  for (const box of boxes) {
+    box.addEventListener('change', () => {
+      session.setGenreSelected(box.value, box.checked);
+      update();
+    });
+  }
+  document.querySelector('#genres-all')!.addEventListener('click', () => setAll(true));
+  document.querySelector('#genres-none')!.addEventListener('click', () => setAll(false));
   document.querySelector('#start')!.addEventListener('click', () => nextTune());
+  update();
 }
 
 function doneScreen(): void {
+  const filtered = genreStats().some((g) => !session.isGenreSelected(g.genre));
   shell(`
     <div class="card center hero">
       <h1 class="display">That's the whole crate.</h1>
-      <p class="lede">You've heard all ${session.totalCount} recordings this session.</p>
-      <button class="btn primary" id="again">Start over</button>
+      <p class="lede">You've heard all ${plural(session.totalCount, 'recording')}${filtered ? ' in the genres you picked' : ''} this session.</p>
+      <div class="actions">
+        <button class="btn primary" id="again">Start over</button>
+        ${filtered ? '<button class="btn" id="genres">Pick other genres</button>' : ''}
+      </div>
     </div>`);
   renderTopRight();
   document.querySelector('#again')!.addEventListener('click', () => {
     session.reset();
     nextTune();
   });
+  document.querySelector('#genres')?.addEventListener('click', () => startScreen());
 }
 
 function renderTopRight(): void {
   const el = document.querySelector('#top-right');
   if (!el) return;
-  el.innerHTML = `<span class="counter">${session.playedCount} / ${session.totalCount} heard</span>
+  el.innerHTML = `<span class="counter">${session.playedSelectedCount} / ${session.totalCount} heard</span>
     <button class="link-btn" id="reset-session" ${session.playedCount === 0 ? 'disabled' : ''}
       title="Forget which recordings you've heard and start a fresh session">Reset session</button>
     <button class="link-btn" id="logout">Log out</button>`;
@@ -206,8 +267,8 @@ function revealCard({ song, recording: r }: Pick): string {
         <dt>Recorded</dt>
         <dd>${esc(formatDate(r.recorded))}${r.location ? `<span class="muted">, ${esc(r.location)}</span>` : ''}</dd>
         ${r.originalRelease ? `<dt>First released on</dt><dd>${esc(r.originalRelease)}</dd>` : ''}
-        <dt>Style</dt>
-        <dd><span class="tag">${esc(r.style)}</span></dd>
+        <dt>Genre</dt>
+        <dd><span class="tag">${esc(r.genre)}</span>${r.style !== r.genre ? `<span class="muted"> · ${esc(r.style)}</span>` : ''}</dd>
         <dt>First version?</dt>
         <dd>${firstLine}${fr?.note ? `<div class="muted small">${esc(fr.note)}</div>` : ''}</dd>
         <dt>Written by</dt>
@@ -301,8 +362,9 @@ document.addEventListener('keydown', (e) => {
 
 async function boot(): Promise<void> {
   document.title = 'Swingster';
-  // Dev-only layout preview without Spotify: /?preview (optionally &song=<id>&reveal)
+  // Dev-only layout preview without Spotify: /?preview (optionally &song=<id>&reveal), or /?preview=start
   const params = new URLSearchParams(location.search);
+  if (import.meta.env.DEV && params.get('preview') === 'start') return startScreen();
   if (import.meta.env.DEV && params.has('preview')) {
     const song = songs.find((s) => s.id === params.get('song')) ?? songs[Math.floor(Math.random() * songs.length)];
     current = { song, recording: song.recordings[Number(params.get('rec') ?? 0)] ?? song.recordings[0] };

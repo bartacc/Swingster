@@ -36,7 +36,8 @@ Open <http://127.0.0.1:5173>, click **Connect Spotify**, then **Drop the needle*
 
 Keyboard: `Space` play/pause · `R` reveal · `N` next tune (after reveal).
 
-Dev-only layout preview without Spotify: `http://127.0.0.1:5173/?preview&song=caravan&rec=0&reveal`.
+Dev-only layout preview without Spotify: `http://127.0.0.1:5173/?preview&song=caravan&rec=0&reveal`,
+or `http://127.0.0.1:5173/?preview=start` for the start screen with the genre picker.
 
 ### Troubleshooting
 
@@ -90,6 +91,23 @@ facts from Wikipedia or ClassicJazzStandards.com (sometimes none) and 3–5 cand
 
 Every recording has `sources: string[]`, and every song has `sources: {label, url}[]`. Both are
 shown on the reveal card.
+
+### Genres
+
+Every recording has a `genre`, which must be one of the `GENRES` listed in `src/catalog.ts`
+(TypeScript rejects anything else), and a free-text `style` with the details (for example
+`genre: 'Hard bop'`, `style: 'Hard bop (live)'`). Rules used to assign genres:
+
+- Classify by the band's style, even when there's a singer: Billie Holiday with Teddy Wilson in 1936
+  is Swing, Chet Baker singing is Cool jazz. Recordings described as vocal jazz, vocal pop, crooner or
+  vocalese are Vocal jazz.
+- Dance and sweet bands recorded before 1930 are Early jazz; from 1930 on they are Swing.
+- When a style names two genres ("Bebop / hard bop"), the first one wins.
+
+Before starting, players choose which genres to play; the picker shows how many tunes each genre has.
+The picker is built from the catalog, so a new genre needs only an entry in `GENRES` (its position
+sets where it appears). The app stores the genres a player turned *off*, so newly added genres start
+switched on.
 
 The research behind each tune's first recording is in [`research/`](research/), one file per batch
 (for example [`research/first-recordings-001-020.md`](research/first-recordings-001-020.md)): what each
