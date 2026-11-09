@@ -1,6 +1,7 @@
 {
   "version": "0.0.1",
   "configurations": [
-    { "name": "swingster", "runtimeExecutable": "bash", "runtimeArgs": ["-lc", "export NVM_DIR=$HOME/.nvm; . $NVM_DIR/nvm.sh; npm run dev"], "port": 5173, "url": "http://127.0.0.1:5173" }
+    { "name": "swingster", "runtimeExecutable": "bash", "runtimeArgs": ["-lc", "export NVM_DIR=$HOME/.nvm; . $NVM_DIR/nvm.sh; npm run dev"], "port": 5173, "url": "http://127.0.0.1:5173" },
+    { "name": "swingster-alt", "runtimeExecutable": "bash", "runtimeArgs": ["-lc", "export NVM_DIR=$HOME/.nvm; . $NVM_DIR/nvm.sh; npm run dev -- --port 5174"], "port": 5174, "url": "http://127.0.0.1:5174" }
   ]
 }
