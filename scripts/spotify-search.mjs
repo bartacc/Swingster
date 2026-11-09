@@ -39,10 +39,12 @@ const len = (ms) => `${Math.floor(ms / 60000)}:${String(Math.floor(ms / 1000) % 
 const lines = readFileSync(0, 'utf8').split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#'));
 for (const line of lines) {
   const [key, title, artist, album = '', year = ''] = line.split('|').map((s) => s.trim());
-  // Two queries per line keeps request volume low.
+  // Spotify bans accounts for a day on heavy use, so each request counts: the second query runs only when
+  // the first (title + artist) finds fewer than 3 tracks.
   const queries = [`track:${title} artist:${artist}`, album ? `track:${title} album:${album}` : `${title} ${artist}`];
   const found = new Map();
   for (const q of queries) {
+    if (q !== queries[0] && found.size >= 3) break;
     const j = await api(`/search?type=track&limit=10&market=${market}&q=${encodeURIComponent(q)}`);
     if (j.err) {
       console.log('ERR', j.err);
@@ -68,6 +70,6 @@ for (const line of lines) {
   console.log(`\n## ${key}  [${title} / ${artist} / ${album} / ${year}]`);
   for (const t of ranked)
     console.log(
-      `  ${score(t)} ${t.id} | ${t.name} | ${t.artists.map((a) => a.name).slice(0, 3).join(', ')} | ${t.album.name} (${t.album.release_date}) | ${len(t.duration_ms)}`,
+      `  ${score(t)} ${t.id} | ${t.name} | ${t.artists.map((a) => a.name).slice(0, 3).join(', ')} | ${t.album.name} (${t.album.release_date}) | ${len(t.duration_ms)}${t.is_playable === false ? ' | NOT PLAYABLE in ' + market : ''}`,
     );
 }

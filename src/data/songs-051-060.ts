@@ -7,13 +7,12 @@
 //   Discography of American Historical Recordings (DAHR).
 // - research/first-recordings-051-060.md records the evidence behind every firstRecording and date decision.
 //
-// STATUS: Spotify search was rate-limited (a ~23-hour ban on the shared app) before any track of this batch
-// could be matched, so every song's `recordings` list is still empty. The candidate versions, with session
-// dates, sources, likely Spotify albums and expected track lengths, are listed in the research notes under
-// "Pending Spotify match".
+// STATUS: Spotify matching was done on 2026-11-09 with tracks:search/tracks:verify. The search hit a rate limit
+// (~23.5 h, until 2026-11-10) after tunes #51 and part of #52, so only those have recordings; the rest are
+// still pending (candidates in the research notes under "Pending Spotify match").
 
 import type { Song } from '../catalog.ts';
-import { JS, cjs, js, wiki } from './helpers.ts';
+import { CJS, JS, cjs, js, wiki } from './helpers.ts';
 
 const DAHR = (path: string) => `https://adp.library.ucsb.edu/index.php/${path}`;
 
@@ -42,8 +41,117 @@ export const songs: Song[] = [
       'Margaret Whiting and, separately, Helen Forrest with Dick Haymes had modest chart hits with it in 1946.',
     ],
     sources: [js('comerainorcomeshine'), cjs('come-rain-or-come-shine'), wiki('Come_Rain_or_Come_Shine')],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'come-rain-or-come-shine--tommy-dorsey-1946',
+        spotifyId: '3uaJAnNrontqIhyPbBLOKy',
+        performer: 'Tommy Dorsey and His Orchestra',
+        personnel: 'Sy Oliver, vocal',
+        recorded: '1946-01-31',
+        location: 'New York',
+        originalRelease: 'Victor 20-1819 (78)',
+        style: 'Big band swing (vocal)',
+        isFirstRecording: true,
+        note: 'Recorded two months before the show opened, this is the earliest recording of the song.',
+        sources: [DAHR('matrix/refer/300004532'), wiki('Come_Rain_or_Come_Shine').url],
+      },
+      {
+        id: 'come-rain-or-come-shine--margaret-whiting-1946',
+        spotifyId: '4Rtj06IXrBinM26upcDQeq',
+        performer: 'Margaret Whiting with Paul Weston and His Orchestra',
+        recorded: '1946-02-17',
+        originalRelease: 'Capitol (78)',
+        style: 'Traditional pop (vocal)',
+        note: 'Her chart hit helped make the song known beyond the stage show.',
+        sources: [CJS('come-rain-or-come-shine')],
+      },
+      {
+        id: 'come-rain-or-come-shine--sarah-vaughan-1950',
+        spotifyId: '0aqQVWaifwDLqpQM2DpEC9',
+        performer: 'Sarah Vaughan',
+        personnel: 'Miles Davis, trumpet; Bennie Green, trombone; Budd Johnson, tenor saxophone; Tony Scott, clarinet; Jimmy Jones, piano; Mundell Lowe, guitar; Billy Taylor Jr., bass; J.C. Heard, drums',
+        recorded: '1950-05-19',
+        location: 'New York',
+        originalRelease: 'Columbia (78)',
+        style: 'Vocal jazz',
+        sources: [CJS('come-rain-or-come-shine')],
+      },
+      {
+        id: 'come-rain-or-come-shine--art-blakey-1958',
+        spotifyId: '6PuOYQZ8mZvvdExeT6uq96',
+        performer: 'Art Blakey and the Jazz Messengers',
+        personnel: 'Lee Morgan, trumpet; Benny Golson, tenor saxophone; Bobby Timmons, piano; Jymie Merritt, bass; Art Blakey, drums',
+        recorded: '1958-10-30',
+        location: 'New York',
+        originalRelease: 'Moanin’ (Blue Note BLP 4003)',
+        style: 'Hard bop',
+        sources: [CJS('come-rain-or-come-shine')],
+      },
+      {
+        id: 'come-rain-or-come-shine--ray-charles-1959',
+        spotifyId: '2htH7r8oqqEwp3BB6oh2cU',
+        performer: 'Ray Charles with the Ralph Burns Orchestra',
+        personnel: 'Ray Charles, vocal and piano',
+        recorded: '1959-05-06',
+        location: 'New York',
+        originalRelease: 'The Genius of Ray Charles (Atlantic)',
+        style: 'Soul jazz (vocal)',
+        sources: [CJS('come-rain-or-come-shine')],
+      },
+      {
+        id: 'come-rain-or-come-shine--bill-evans-1959',
+        spotifyId: '0T3D4VoP2LSP1TemQBX7qV',
+        performer: 'Bill Evans Trio',
+        personnel: 'Bill Evans, piano; Scott LaFaro, bass; Paul Motian, drums',
+        recorded: '1959-12-28',
+        location: 'New York',
+        originalRelease: 'Portrait in Jazz (Riverside RLP 12-315)',
+        style: 'Modern jazz piano trio',
+        sources: [CJS('come-rain-or-come-shine')],
+      },
+      {
+        id: 'come-rain-or-come-shine--art-pepper-1960',
+        spotifyId: '51B0IxdZ2k9RyQ1lJ8ufVq',
+        performer: 'Art Pepper Quartet',
+        personnel: 'Art Pepper, alto saxophone; Dolo Coker, piano; Jimmy Bond, bass; Frank Butler, drums',
+        recorded: '1960-11-23',
+        location: 'Los Angeles',
+        originalRelease: 'Intensity (Contemporary)',
+        style: 'West Coast jazz',
+        sources: [CJS('come-rain-or-come-shine')],
+      },
+      {
+        id: 'come-rain-or-come-shine--ella-fitzgerald-1961',
+        spotifyId: '5icd26v7CGxvgqYv5BPumh',
+        performer: 'Ella Fitzgerald with the Billy May Orchestra',
+        recorded: '1961-01',
+        originalRelease: 'Ella Fitzgerald Sings the Harold Arlen Song Book (Verve)',
+        style: 'Vocal jazz (songbook)',
+        sources: [CJS('come-rain-or-come-shine'), wiki('Ella_Fitzgerald_Sings_the_Harold_Arlen_Song_Book').url],
+      },
+      {
+        id: 'come-rain-or-come-shine--wes-montgomery-1962',
+        spotifyId: '35jPV1DBeSV9RSlwT39FHF',
+        performer: 'Wes Montgomery Quintet',
+        personnel: 'Johnny Griffin, tenor saxophone; Wynton Kelly, piano; Wes Montgomery, guitar; Paul Chambers, bass; Jimmy Cobb, drums',
+        recorded: '1962-06-25',
+        location: 'Tsubo, Berkeley',
+        originalRelease: 'Full House (Riverside)',
+        style: 'Hard bop (live)',
+        sources: [CJS('come-rain-or-come-shine'), wiki('Full_House_(Wes_Montgomery_album)').url],
+      },
+      {
+        id: 'come-rain-or-come-shine--modern-jazz-quartet-1993',
+        spotifyId: '0cEAhkXapR1nLb9EzNnY4i',
+        performer: 'Modern Jazz Quartet with Branford Marsalis',
+        personnel: 'Milt Jackson, vibraphone; John Lewis, piano; Percy Heath, bass; Connie Kay, drums; Branford Marsalis, soprano saxophone',
+        recorded: '1993-04-27',
+        location: 'New York',
+        originalRelease: 'MJQ & Friends: A 40th Anniversary Celebration (Atlantic)',
+        style: 'Third stream / modern jazz',
+        sources: [CJS('come-rain-or-come-shine')],
+      },
+    ],
   },
 
   // ───────────────────────────── 52. There Is No Greater Love ─────────────────────────────
@@ -70,8 +178,29 @@ export const songs: Song[] = [
       'Stefon Harris’s vibraphone version earned a Grammy nomination for best jazz instrumental solo.',
     ],
     sources: [js('thereisnogreaterlove'), cjs('there-is-no-greater-love')],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'there-is-no-greater-love--duke-ellington-1936',
+        spotifyId: '1bc101FUQxcJbBS4emIsfU',
+        performer: 'Duke Ellington and His Famous Orchestra',
+        recorded: '1936-02-27',
+        location: 'New York',
+        originalRelease: 'Brunswick 7625 (78)',
+        style: 'Big band swing',
+        sources: [CJS('there-is-no-greater-love'), DAHR('matrix/refer/2000655976')],
+      },
+      {
+        id: 'there-is-no-greater-love--dinah-washington-1954',
+        spotifyId: '0b31IdZ6sXhuBAocwAYFk0',
+        performer: 'Dinah Washington with Clifford Brown',
+        recorded: '1954-08',
+        location: 'Los Angeles',
+        originalRelease: 'Dinah Jams (EmArcy)',
+        style: 'Vocal jazz (jam session)',
+        note: 'Recorded at a late-night jam-style session with an all-star group.',
+        sources: [CJS('there-is-no-greater-love'), wiki('Dinah_Jams').url],
+      },
+    ],
   },
 
   // ───────────────────────────── 53. You Don't Know What Love Is ─────────────────────────────
@@ -101,7 +230,7 @@ export const songs: Song[] = [
       wiki('You_Don%27t_Know_What_Love_Is'),
       { label: 'UCSB Discography of American Historical Recordings', url: DAHR('matrix/refer/2000297989') },
     ],
-    // TODO pending Spotify match
+    // TODO pending Spotify match (search rate-limited on 2026-11-09 before this tune was searched)
     recordings: [],
   },
 
@@ -129,7 +258,7 @@ export const songs: Song[] = [
       'Ella Fitzgerald’s version from her Gershwin Song Book won a Grammy in 1960.',
     ],
     sources: [js('butnotforme'), cjs('but-not-for-me'), wiki('But_Not_for_Me_(song)')],
-    // TODO pending Spotify match
+    // TODO pending Spotify match (search rate-limited on 2026-11-09 before this tune was searched)
     recordings: [],
   },
 
@@ -157,7 +286,7 @@ export const songs: Song[] = [
       'Its cheerful message made it a Depression-era favourite.',
     ],
     sources: [js('onthesunnysideofthestreet'), cjs('on-the-sunny-side-of-the-street'), wiki('On_the_Sunny_Side_of_the_Street')],
-    // TODO pending Spotify match
+    // TODO pending Spotify match (search rate-limited on 2026-11-09 before this tune was searched)
     recordings: [],
   },
 
@@ -185,7 +314,7 @@ export const songs: Song[] = [
       'ASCAP named it one of the 25 most performed standards of the 20th century.',
     ],
     sources: [js('misty'), cjs('misty'), wiki('Misty_(song)'), wiki('Contrasts_(Erroll_Garner_album)', 'Wikipedia: Contrasts')],
-    // TODO pending Spotify match
+    // TODO pending Spotify match (search rate-limited on 2026-11-09 before this tune was searched)
     recordings: [],
   },
 
@@ -212,7 +341,7 @@ export const songs: Song[] = [
       'The title changed from “It’s Here to Stay” to “Our Love Is Here to Stay” and finally, in 1960, to “Love Is Here to Stay”.',
     ],
     sources: [js('loveisheretostay'), cjs('love-is-here-to-stay'), wiki('Love_Is_Here_to_Stay')],
-    // TODO pending Spotify match
+    // TODO pending Spotify match (search rate-limited on 2026-11-09 before this tune was searched)
     recordings: [],
   },
 
@@ -240,7 +369,7 @@ export const songs: Song[] = [
       'It was a tenor-sax battle piece for Illinois Jacquet and Flip Phillips at a 1947 Carnegie Hall concert.',
     ],
     sources: [js('perdido'), cjs('perdido'), wiki('Perdido_(song)')],
-    // TODO pending Spotify match
+    // TODO pending Spotify match (search rate-limited on 2026-11-09 before this tune was searched)
     recordings: [],
   },
 
@@ -268,7 +397,7 @@ export const songs: Song[] = [
       'The 1971 Broadway revival of No, No, Nanette won four Tony Awards.',
     ],
     sources: [js('teafortwo'), cjs('tea-for-two'), wiki('Tea_for_Two_(song)')],
-    // TODO pending Spotify match
+    // TODO pending Spotify match (search rate-limited on 2026-11-09 before this tune was searched)
     recordings: [],
   },
 
@@ -295,7 +424,7 @@ export const songs: Song[] = [
       'Jazz players took it up around 1950, with versions by Erroll Garner and Bud Powell, and Miles Davis made it a quintet staple in 1956.',
     ],
     sources: [js('itcouldhappentoyou'), cjs('it-could-happen-to-you')],
-    // TODO pending Spotify match
+    // TODO pending Spotify match (search rate-limited on 2026-11-09 before this tune was searched)
     recordings: [],
   },
 ];

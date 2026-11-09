@@ -1,10 +1,6 @@
 # Research notes: first recordings and recording dates (tunes #41–#50)
 
-> **Status: DRAFT, Spotify matching not done.** The first Spotify search call for this batch
-> returned `RATE LIMITED` with a `retry-after` of 82,084 seconds (about 23 hours), so no track
-> could be searched or verified. `src/data/songs-041-050.ts` has all 10 songs (metadata, first recordings, facts, sources) with empty `recordings` arrays. Personnel, releases and album guesses in the tables below are unverified where marked or where no source column backs them; check each before use. The
-> song research below (first recordings, CJS session dates) is complete and ready to use once
-> Spotify access returns.
+> **Status (2026-11-09): Spotify matching done**, see "Spotify matching" at the end. The "Pending Spotify match" tables below are the original candidate lists; their personnel and album columns were partly unverified and have been corrected against CJS in the data file.
 
 ## Method
 
@@ -281,9 +277,56 @@ Dates are session dates, never Spotify release dates.
 | Sarah Vaughan | — | 1957-08-06 (CJS) | *At Mister Kelly’s* (Mercury) | same | LP-era track; no fixed length (live) |
 | Terence Blanchard Quartet | — | 1994-10-29 (CJS) | *The Billie Holiday Songbook* (Columbia) | same | LP-era track; no fixed length |
 
+## Spotify matching
 
-## Still to do
+Done on 2026-11-09 with `npm run -s tracks:search` (one query file, 88 queries, plus one re-search of 8) and
+`npm run -s tracks:verify -- 41-50` (0 flags). No `RATE LIMITED`. The personnel and album columns of the
+candidate tables above were partly from general knowledge; every session was re-checked against the dated
+lists on ClassicJazzStandards.com (CJS), and personnel in the data file comes from CJS (DAHR for the ODJB).
+Corrections found: Wes Montgomery's 1959 trio has Mel Rhyne and Paul Parker; Victor Feldman's trio has Scott
+LaFaro and Stan Levey; Tristano's band is Konitz, Ramey, Taylor; Bill Evans's 1962 "You Go to My Head" is the
+quintet on *Interplay*; the CJS Jo Jones trio has Ray and Tommy Bryant. All Spotify release dates are reissue
+dates and were not used. Takes: Holiday's 1938 and 1941 tracks are "Take 1" of the Columbia complete set.
 
-- Spotify search and matching for every version above (blocked by the rate limit).
-- Indiana: find dated sources for the non-ODJB versions (no CJS page).
-- I Should Care: confirm which Tommy Dorsey session (1944-11-20 or 1944-12-15) was issued.
+Matched = Spotify album and length in parentheses.
+
+### 41. Indiana
+- Matched: ODJB 1917-05 (*Original Dixieland Jazz Band 1917-1918*, 3:18; a second take of 3:32 sits on the same album, so the exact take is unconfirmed; first recording).
+- Left out: Lester Young, Bud Powell, Armstrong, Tatum, Brubeck, Clooney, Burton (no dated source; the Wikipedia article for *Jazz: Red Hot and Cool* gives three sessions for the album, none tied to the track).
+
+### 42. You Go to My Head
+- Matched: Larry Clinton 1938-02-24 (*This Is Larry Clinton*, 3:13; first recording); Teddy Wilson 1938-04-29 (*Complete Jazz Series 1937-1938*, 3:17, track title carries the date); Billie Holiday 1938-05-11 (*Lady Day: Complete on Columbia*, 2:52, take 1); Stan Getz 1950-05-17 (*Complete Roost Recordings*, 3:00); Tristano 1955-06-11 (*Lennie Tristano*, 5:19, live); Armstrong/Peterson 1957-10-14 (6:25); Evans 1962-07-16 (*Interplay*, 5:03); Lee Morgan 1965-07-01 (*The Gigolo*, 7:22); Hargrove 1999-10-04 (*Moment to Moment*, 6:06).
+- Left out: Glen Gray (two compilations of uncertain provenance, 3:09 and 3:18), other 1938 Clinton tracks (transcription sessions, 3:42), Dianne Reeves (no hit searched).
+
+### 43. There Will Never Be Another You
+- Matched: Sammy Kaye 1942-07-03 (*The Sammy Kaye Collection 1937-53*, 3:11; first recording); Lester Young/Peterson 1952-08-04 (*The President Plays...*, 3:25); Chet Baker 1954-02-15 (*Chet Baker Sings*, 3:00); Basie/Williams 1956-04-28 (*The Greatest!!*, 2:51); Getz 1956-11-24 (*The Steamer*, 9:20); Rollins/Hawkins 1963-07-20 (*Sonny Meets Hawk!*, 5:45; the album may have been cut a few days earlier, so the day is CJS's and unconfirmed elsewhere).
+- Left out: Woody Herman (not found, two searches); Max Roach 1958-03-07 (the *Deeds, Not Words* track is a quintet recording from a later session, not the Pettiford duo); Eliane Elias (not searched).
+
+### 44. Georgia on My Mind
+- Matched: Carmichael/Beiderbecke 1930-09-15 (*The Indispensable Bix Beiderbecke 1925-1930*, 3:09; first recording); Trumbauer 1931-09-24 (*Original Recordings 1927-1934*, 3:12); Hot Club 1936-10-15 (*The Incredible Django Reinhardt*, 3:13); Holiday 1941-03-21 (Columbia complete, 3:18, take 1); Ray Charles 1960-03-25 (*The Genius Hits the Road*, 3:35); J.J./Kai 1960-11-08 (*The Great Kai & J.J.*, 3:48); Jimmy Smith 1963-07-25 (*Any Number Can Win*, 2:28); Ray Brown 1977-06-24 (*Something for Lester*, 7:10; Spotify's 1977-06-22 date precedes the CJS session date, but only by two days and the date is a catalog placeholder); Shirley Horn 1993-05-01 (*Light Out of Darkness*, 5:20).
+- Left out: Mildred Bailey (same decade as Trumbauer, budget compilations), the rest of the CJS list.
+
+### 45. Satin Doll
+- Matched: Ellington 1953-04-06 (*The Best of Duke Ellington*, Capitol, 3:01; first recording); Feldman 1958-01-22 (6:02); Wes Montgomery 1959-10-05 (*A Dynamic New Sound*, 3:58); Ella/Basie 1963-07-15 (3:15); Jimmy Smith 1965-06-15 (*Organ Grinder Swing*, 7:04); Earl Hines 1973-03-27 (*At New School*, 6:35); Peterson/Terry 1975-05-18 (7:09).
+- Left out: Jo Jones (matched to *Jo Jones Plus Two* but dropped to avoid padding); McCoy Tyner (album track 5:39 not confirmed against the session).
+
+### 46. Prelude to a Kiss
+- Matched: Ellington 1938-08-09 (*The Essential Duke Ellington*, 2:56; first recording); Sarah Vaughan 1954-04-02 (*Swingin' Easy*, 2:44); Ben Webster 1954-12-15 (*Music for Loving*, 4:46); Holiday 1955-08-23 (*Velvet Mood*, 5:36); Timmons 1960-01-12 (3:23); Hall/Carter 1972-08-04 (*Alone Together*, 5:51, live); Mehldau 1995-04-03 (10:00); Claudia Acuña 1999-11-17 (3:31).
+- Left out: Johnny Hodges/Mary McHugh 1938-08-24 (searched twice, only later Hodges versions found).
+
+### 47. I Should Care
+- Matched: Sinatra 1945-03-06 (*The Columbia Years*, "78 rpm Version", 3:00); Bud Powell 1947-01-10 (*The Roost Sessions*, 3:01); Monk 1957-04-12 (*Thelonious Himself*, 3:15, the original-album track rather than takes 1 and 2); Tormé 1958-06-27 (2:53); Hartman 1959-01 (*And I Thought About You*, 3:14); Evans 1962-06-05 (*How My Heart Sings!*, 4:56); Lincoln/Jones 1992-10-05 (5:45).
+- Left out: Tommy Dorsey (1944-11-20 vs 12-15 not resolved; only anonymous compilations); Ernie Henry (only 2011/1998 compilations, no album link).
+- No first recording on Spotify.
+
+### 48. Stompin' at the Savoy
+- Matched: Chick Webb 1934-05-18 (*Jazz Figures / Chick Webb 1934-1937*, 3:13; first recording); Goodman orchestra 1936-01-24 (*Sing Me a Swing Song 1935-1936*, 3:25); Garner 1949-03-29 (*Savoy Jazz Super EP*, 3:07); Brown-Roach 1954-08-05 (6:27); Ella/Louis 1957-07-23 (5:12); Sarah Vaughan 1964-08 (*Viva! Vaughan*, 2:44); Steve Turre 2000-11-09 (*TNT*, 8:12).
+- Left out: Goodman Quartet 1936 (two lengths, 2:51 and 3:17 take 1, unclear which is the issued take); Carnegie Hall 1938 (Spotify credits the full orchestra, 5:53, CJS says quartet); Charlie Christian Minton's (Spotify credits Kenny Kersey, CJS Monk); Ahmad Jamal (the 1958 live Spotlite tracks cannot be tied to the CJS date).
+
+### 49. How Deep Is the Ocean?
+- Matched: Goodman/Peggy Lee 1941-10-08 (*Complete Recordings 1941-1947*, 3:04); Hawkins 1943-12-08 (*Selected Sessions 1934-1943*, 3:22); Parker 1947-12-17 (*Complete Savoy & Dial Master Takes*, 3:30); Miles Davis 1952-05-09 (*Young Man with a Horn*, 4:39); Holiday 1954-04-14 (*Complete on Verve*, 2:57); Webster/Peterson 1959-11-06 (2:33); Evans 1961-02-02 (*Explorations*, 3:31); Krall 1997 (*Love Scenes*, 4:45).
+- Left out: Paul Whiteman (not found, two searches; so the first recording is not on Spotify); Ethel Merman (budget compilations only).
+
+### 50. I Cover the Waterfront
+- Matched: Eddy Duchin 1933-05-19 (*Eddy Duchin Hits Collection 1932-42*, 3:20; first recording); Connee Boswell 1933-06-10 (*Selected Favorites Vol. 1*, 2:58); Holiday 1941-08-07 (*The Essential Billie Holiday*, 2:55); Garner 1949-03-29 (*Complete Savoy Master Takes*, 3:02); Tatum 1949-07-25 (*Complete Capitol Recordings*, 2:32); Shelly Manne 1956-02-11 (6:07); McLean 1957-02-15 (6:26); Sarah Vaughan 1957-08-06 (*At Mister Kelly's*, 4:07, live).
+- Left out: Lester Young–Buddy Rich (the 1946 session date could not be confirmed); Django Reinhardt (Spotify credits the Hot Club quintet, CJS lists a different 1953 band); Blanchard (search returned the wrong artist).

@@ -4,11 +4,8 @@ These notes record how Swingster decides, for each tune in this batch, which rec
 **first**, and which versions should go into [`src/data/songs-031-040.ts`](../src/data/songs-031-040.ts).
 They were written in November 2026.
 
-**Status:** the shared Spotify app's search was banned (HTTP 429 with `retry-after` of about
-82,000 seconds) on the first search call for this batch, before any track was matched. Every song is
-therefore written in full except its `recordings` list, which is empty and marked
-`// TODO pending Spotify match`. The researched candidates are in
-[Pending Spotify match](#pending-spotify-match) below, ready to be matched once search works again.
+**Status:** Spotify matching was done on 2026-11-09 (see [Spotify matching](#spotify-matching) at the end).
+The candidates it started from are kept under [Pending Spotify match](#pending-spotify-match).
 
 ## Method
 
@@ -124,7 +121,7 @@ Spotify release dates are never used.
 
 ## Pending Spotify match
 
-None of these has been matched yet. "Expected length" is what a matching Spotify track should run;
+These are the candidates the matching started from (matched results are in "Spotify matching" below). "Expected length" is what a matching Spotify track should run;
 78-era sides should be about 2:30–3:30. Sources: CJS = the song's CJS page,
 `https://www.classicjazzstandards.com/songs/<slug>/`.
 
@@ -289,3 +286,52 @@ Personnel in these tables beyond what the cited source states should be re-check
 - Dinah Washington, "Ain't Misbehavin'" (1947-11-13) and the Count Basie 1969 version: lower
   priority; add only if the set is short.
 - Kenny Garrett, "Night and Day" (Trilogy, 1995): CJS has no day; add only with a dated source.
+
+## Spotify matching
+
+Done 2026-11-09 with `npm run -s tracks:search` (one batch call of 105 queries plus one retry call of 7).
+The candidate tables' personnel and album columns were partly from general knowledge, so personnel in the data
+file come only from CJS or the Wikipedia album article, and several table entries were corrected: the Art Pepper
+Vanguard band was Cables/Mraz/Jones (not Haden/Higgins), Hampton and Getz had Levy/Vinnegar/Manne, and the
+Sonny Rollins track used here is the evening set (Ware/Jones). `tracks:verify` could not be run (RATE LIMITED
+at the start), so it is still to do. Lengths below are Spotify's.
+
+### 31. Sophisticated Lady
+- Matched: Casa Loma Orchestra 1933-06-05 (*Casa Loma Orchestra 1933-37*, 3:27); Art Tatum 1933-03-21 (*Piano Starts Here*, 3:15); Monk Trio 1955-07-21 (*Plays Duke Ellington*, 4:27); Clooney with Ellington 1956-01-23 (*Blue Rose*, 2:56); Sarah Vaughan 1961-07-18 (*After Hours*, 3:52); Dexter Gordon 1970-06-18 (*At Montreux With Junior Mance*, 7:54).
+- Left out: both Ellington 1933 versions (the only hit, 3:16 on *Hold That Tiger!*, cannot be told apart from the May Brunswick take, so the Feb 15 first recording is not claimed); Hawkins 1949 (compilations only, no date); James Carter (not on Spotify under that title).
+
+### 32. Ain't Misbehavin'
+- Matched: Charleston Chasers 1929-06-28 (**first**, *1929-1930*, 3:08); Teddy Wilson Quartet 1937-08-29 (*Complete Jazz Series 1937*, track titled 08-29-37, 3:03); Sarah Vaughan 1950-05-18 (*In Hi-Fi*, 3:05); Art Tatum 1953-12-29 (*Solo Masterpieces Vol. 6*, 2:35); Billie Holiday 1955-02-14 (*Complete Jazz Series 1954-1955*, track titled 2-14-55, 4:41); Brubeck/Rushing 1960 (*Brubeck And Rushing*, 3:22); Ray Brown 1960-08-31 (*Jazz Cello*, 5:10); McCoy Tyner 2000-06-14 (*Jazz Roots*, 3:38).
+- Left out: Reisman and Armstrong 1929 (only undated compilations); Waller 1929 (the 3:58 and 3:57 hits look like later remakes, the 2:59 single has unknown provenance).
+
+### 33. Night and Day
+- Matched: Quintette du Hot Club de France 1938-01-31 (*Django Reinhardt 1938-1939*, 2:44); Sinatra 1956-11 (*A Swingin' Affair!*, 4:00); Bill Evans Trio 1958-12-15 (*Everybody Digs Bill Evans*, 7:19, mono mix); Anita O'Day 1959-04 (*Swings Cole Porter With Billy May*, 2:02); Getz and Evans 1964-05-06 (*Stan Getz & Bill Evans*, 6:45 master); Joe Henderson 1964-11-30 (*Inner Urge*, 7:25); Joe Pass 1973-08-28 (*Virtuoso*, 3:31).
+- Left out: Reisman/Astaire first recording (only a 0:42 snippet; Astaire hits are later or UK remakes); Duchin (compilation spanning 1932-42, no date); Holiday 1939 (only Take 1 on a complete set); Sinatra 1942, Hawkins 1944 (no match).
+
+### 34. After You've Gone
+- Matched: Bessie Smith 1927-03-02 (*The Essential Bessie Smith*, 2:55); Roy Eldridge with Krupa 1941-06-05 (*Uptown*, 2:35); Sonny Criss 1956-07-31 (*Go Man!*, 3:41); Dinah Washington 1958-01-07 (*Dinah Sings Bessie Smith*, 3:38); Nicholas Payton 1995-11-28 (*Gumbo Nouveau*, 6:31).
+- Left out: Burr and Campbell first recording (3:04 on a budget "Essential Collection (1918)" of unknown label, so not claimed); Marion Harris (undated budget compilations); Armstrong 1929, Goodman Trio 1935 (only a Take 1), Django 1936 (no dated track); Shirley Horn 1963 (Spotify shows the album released 1963-04-07, before the 1963-12-16 session, so the date could not be reconciled).
+
+### 35. Laura
+- Matched: Don Byas Quartet 1945-09-06 (*Complete Jazz Series 1945 Vol. 1*, track titled 09-06-45, 2:50); Charlie Parker with Strings 1950-07-05 (*Complete Master Takes*, 2:57); Clifford Brown with Strings 1955-01-19 (3:25); Julie London 1955-08 (*Julie Is Her Name*, 1:44); Oscar Peterson Trio 1955-11-08 (*At Zardi's*, 6:37); Mingus Trio 1957-07-09 (*Mingus Three*, 6:33); Ella Fitzgerald 1964-10-19 (*Mercer Song Book*, 3:43); Ellis and Branford Marsalis 1995-09-11 (*Loved Ones*, 6:19).
+- Left out: Woody Herman first recording (no hit); Erroll Garner 1945 (no hit).
+
+### 36. Lush Life
+- Matched: Nat King Cole 1949-03-29 (*Complete Capitol Recordings of the Nat King Cole Trio*, 3:18; slightly longer than the 3:15 in the discography, the 1961 remake at 3:46 was rejected); Coltrane 1958-01-10 (*Lush Life*, 13:57); Ella Fitzgerald 1957 (*Duke Ellington Song Book*, 3:40); Coltrane and Hartman 1963-03-07 (*John Coltrane and Johnny Hartman*, 5:30); Linda Ronstadt 1984 (*Lush Life*, 3:55); Joe Henderson 1991-09 (*Lush Life: The Music of Billy Strayhorn*, 4:56).
+- Left out: Ellington/Davis/Strayhorn Carnegie Hall 1948 first recording (not found on Spotify; the 3:41 and 7:23 hits are other recordings); Stan Getz 1972 (no matching track).
+
+### 37. Sweet Lorraine
+- Matched: The Radiolites 1928-05-18 (**first**, *Columbia Recordings of 1928*, 3:10); Teddy Wilson Orchestra 1935-07-31 (*Complete Jazz Series 1934-1935*, track titled 07-31-35, 3:10); Nat King Cole 1956-08-15 (*After Midnight*, 4:36); Armstrong and Peterson 1957-10-14 (3:11 on the remastered album); Benny Carter and Peterson 1986-11-14 (6:46).
+- Left out: Noone 1928 (several overlapping Part 1/Part 2 and "Version" tracks, no way to tell which is Vocalion 1207); Goodman Trio 1938 (undated, 3:46); Tatum 1940 (the hit is from the private *God Is in the House* recordings, not Decca); King Cole Trio 1940, Cassandra Wilson 1988 (no hit).
+
+### 38. Don't Blame Me
+- Matched: Guy Lombardo 1933-06-07 (**first**, *Hits Collection Vol. 1 1927-37*, 3:16; doubtful provenance, chosen over a 3:15 "Sweet Big Band" album); Ethel Waters 1933-07-18 (*The First Torch Singers Vol. 2*, 3:14); Teddy Wilson 1937-11-12 (track titled 11-12-37, 3:03); Charlie Parker 1947-11-04 (*Complete Savoy & Dial Master Takes*, 2:46); Joe Lovano 2003-06-11 (*I'm All For You*, 7:51).
+- Left out: Hawkins 1944 (4:51, above the 78-era limit); Sarah Vaughan 1947 (undated compilations); Jackie McLean (Wikipedia says McLean does not play on the track); Monk 1963 (the LP track is the 7:04 retake and it is unclear whether it is the dated solo take); King Cole 1944.
+
+### 39. Cherokee
+- Matched: Charlie Barnet 1939-07-17 (*Complete Jazz Series 1939*, track titled 07-17-39, 3:22); Bud Powell Trio 1949-02-23 (*Jazz Giant*, 3:37); Hampton and Getz 1955-08-01 (*Hamp & Getz*, 9:16); Brown-Roach 1955-02-25 (*Study in Brown*, 5:44); Jimmy Smith 1957-02-13 (*The Sounds of Jimmy Smith* CD bonus track, 8:12); Joe Pass 1973-08-28 (*Virtuoso*, 3:36); Wynton Marsalis 1986-05-29 (*Standard Time Vol. 1*, 2:20).
+- Left out: Ray Noble first recording (only compilations without a date); Sarah Vaughan 1955, Dakota Staton 1958 (no match).
+
+### 40. Night in Tunisia
+- Matched: Sarah Vaughan "Interlude" 1944-12-31 (**first**, *Interlude 1944-1947*, 2:33); Parker Septet 1946-03-28 (*Complete Savoy & Dial Master Takes*, 3:03); Bud Powell 1951-05-01 (*The Amazing Bud Powell*, 4:15); Massey Hall 1953-05-15 (7:34); Sonny Rollins 1957-11-03 (evening set, 8:53); Art Blakey 1960-08 (11:16); Ella Fitzgerald 1961-06 (4:10); Dexter Gordon 1963-05-23 (*Our Man in Paris*, 8:15).
+- Left out: Gillespie 1946 (only later recordings found); Lambert, Hendricks and Ross (the track is a disc-two rarity with no dates); Art Pepper (Spotify labels the track July 28, 1977 and 5:57, Wikipedia says July 29 and 5:45).

@@ -102,7 +102,20 @@ if (mode === 'find') {
   const issues0 = [];
   const ids = new Set();
   const [lo, hi] = (filter ?? '1-1000').split('-').map(Number);
-  for (const song of catalog.songs.filter((x) => x.rank >= lo && x.rank <= hi)) {
+  const inRange = catalog.songs.filter((x) => x.rank >= lo && x.rank <= hi);
+  // Fetch tracks 50 at a time (one request per 50 recordings) to keep the request count low.
+  const fetched = new Map();
+  const allIds = [...new Set(inRange.flatMap((x) => x.recordings.map((r) => r.spotifyId)).filter(Boolean))];
+  for (let i = 0; i < allIds.length; i += 50) {
+    const chunk = allIds.slice(i, i + 50);
+    const j = await spotifyGet(`/tracks?ids=${chunk.join(',')}&${marketQ.slice(1)}`, access);
+    if (j.err) {
+      console.error(`Batch lookup failed (${j.err.slice(0, 60)}); falling back to one request per track.`);
+      break;
+    }
+    chunk.forEach((tid, k) => j.tracks[k] && fetched.set(tid, j.tracks[k]));
+  }
+  for (const song of inRange) {
     // Words of the title (or of the alternate title in parentheses) that must appear in the track name.
     const titleWords = norm(song.title.replace(/\(.*\)/, '')).split(' ').filter((w) => w.length > 2 && w !== 'the');
     const altWords = norm((song.title.match(/\((.*)\)/) ?? ['', ''])[1]).split(' ').filter((w) => w.length > 2);
@@ -114,7 +127,7 @@ if (mode === 'find') {
         problems++;
         continue;
       }
-      const t = await api(`/tracks/${r.spotifyId}?${marketQ.slice(1)}`);
+      const t = fetched.get(r.spotifyId) ?? (await api(`/tracks/${r.spotifyId}?${marketQ.slice(1)}`));
       if (seen.has(r.spotifyId)) issues0.push(`duplicate of ${seen.get(r.spotifyId)}`);
       seen.set(r.spotifyId, r.id);
       const d = describe(t);

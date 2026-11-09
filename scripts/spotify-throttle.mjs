@@ -3,8 +3,10 @@
 // Spotify bans an account for about a day when it sees bursts of requests (this happened once while
 // several researchers searched at the same time). So every request, from any process, goes through here:
 //  - a lock directory serializes requests across processes;
-//  - a shared timestamp enforces a minimum gap between ANY two requests (SPOTIFY_GAP_MS, default 2000 ms,
-//    i.e. at most 30 requests a minute in total, however many scripts are running);
+//  - a shared timestamp enforces a minimum gap between ANY two requests (SPOTIFY_GAP_MS, default 12000 ms,
+//    i.e. at most 300 requests an hour in total, however many scripts are running). A 2 s gap was not
+//    enough: about 770 requests in 30 minutes led to a second day-long ban, so Spotify evidently limits
+//    total volume over a long window, not just bursts;
 //  - a 429 response is written to a shared "ban" file that every process honours; a ban longer than two
 //    minutes stops the script (retrying during a long ban only extends it).
 //
@@ -19,7 +21,7 @@ const LOCK = join(DIR, 'lock');
 const LAST = join(DIR, 'last-request');
 const BAN = join(DIR, 'banned-until');
 const LOG = join(DIR, 'requests.log');
-const GAP_MS = Number(process.env.SPOTIFY_GAP_MS || 2000);
+const GAP_MS = Number(process.env.SPOTIFY_GAP_MS || 12000);
 const MAX_WAIT_S = 120;
 
 mkdirSync(DIR, { recursive: true });
@@ -48,7 +50,7 @@ async function acquire() {
     } catch {
       // A crashed process can leave the lock behind; nothing legitimately holds it for more than a few seconds.
       try {
-        if (Date.now() - statSync(LOCK).mtimeMs > 30_000) rmSync(LOCK, { recursive: true, force: true });
+        if (Date.now() - statSync(LOCK).mtimeMs > GAP_MS + (MAX_WAIT_S + 30) * 1000) rmSync(LOCK, { recursive: true, force: true });
       } catch {
         /* already gone */
       }

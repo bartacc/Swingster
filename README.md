@@ -110,7 +110,7 @@ tracks that can't be played in that market. `npm run tracks:verify -- 101-200` c
 
 Spotify bans an account for about a day when it sees bursts of API requests. All catalog scripts
 therefore send every request through `scripts/spotify-throttle.mjs`: a lock shared by all running
-scripts keeps at least `SPOTIFY_GAP_MS` (default 2000 ms) between any two requests, and a long
+scripts keeps at least `SPOTIFY_GAP_MS` (default 12 s, so at most 300 requests an hour) between any two requests, and a long
 rate-limit response stops every script instead of retrying.
 
 ## Project layout
