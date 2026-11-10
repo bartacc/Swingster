@@ -8,6 +8,8 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
+    "admin": "vite --config vite.admin.config.ts",
+    "admin:build": "tsc --noEmit && vite build --config vite.admin.config.ts",
     "tracks:find": "node --env-file=.env scripts/spotify-tracks.mjs find",
     "tracks:verify": "node --env-file=.env scripts/spotify-tracks.mjs verify",
     "tracks:search": "node --env-file=.env scripts/spotify-search.mjs"
