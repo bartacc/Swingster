@@ -8,7 +8,7 @@
 // used as a sanity check: a track can't have been released before it was recorded.
 
 import { writeFile } from 'node:fs/promises';
-import { clientCredentials, spotifyGet } from './spotify-throttle.mjs';
+import { cachedTrack, clientCredentials, spotifyGet } from './spotify-throttle.mjs';
 import { songs } from '../src/data/songs.ts';
 
 const { SPOTIFY_CLIENT_ID: id, SPOTIFY_CLIENT_SECRET: secret } = process.env;
@@ -105,7 +105,8 @@ if (mode === 'find') {
         problems++;
         continue;
       }
-      const t = await api(`/tracks/${r.spotifyId}?${marketQ.slice(1)}`);
+      // Tracks found by tracks:search are cached, so most checks need no request.
+      const t = cachedTrack(r.spotifyId) ?? (await api(`/tracks/${r.spotifyId}?${marketQ.slice(1)}`));
       if (seen.has(r.spotifyId)) issues0.push(`duplicate of ${seen.get(r.spotifyId)}`);
       seen.set(r.spotifyId, r.id);
       const d = describe(t);

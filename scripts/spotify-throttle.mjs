@@ -8,7 +8,14 @@
 //    enough: about 770 requests in 30 minutes led to a second day-long ban, so Spotify evidently limits
 //    total volume over a long window, not just bursts;
 //  - a 429 response is written to a shared "ban" file that every process honours; a ban longer than two
-//    minutes stops the script (retrying during a long ban only extends it).
+//    minutes stops the script (retrying during a long ban only extends it);
+//  - a daily cap (SPOTIFY_DAILY_CAP, default 600) on requests in any rolling 24 hours, counted from the shared
+//    request log. Rate limiting at 300 an hour was not enough either: a third day-long ban followed 1,059
+//    requests in 3.5 hours, after 773 the day before, so Spotify evidently limits the daily total. When the
+//    cap is reached the script stops and says when the next request is allowed.
+//
+// Tracks returned by any request are also kept in a shared cache (tracks-cache.jsonl), so verifying a
+// track found by a search needs no extra request.
 //
 // State lives in the OS temp dir (swingster-spotify/), not in the repo.
 
@@ -20,8 +27,12 @@ const DIR = join(tmpdir(), 'swingster-spotify');
 const LOCK = join(DIR, 'lock');
 const LAST = join(DIR, 'last-request');
 const BAN = join(DIR, 'banned-until');
-const LOG = join(DIR, 'requests.log');
+const LOG = join(DIR, 'requests.log'); // one line per request sent (the daily count reads this)
+const STATUS_LOG = join(DIR, 'responses.log'); // one line per response, with status and path
+const CACHE = join(DIR, 'tracks-cache.jsonl');
 const GAP_MS = Number(process.env.SPOTIFY_GAP_MS || 12000);
+const DAILY_CAP = Number(process.env.SPOTIFY_DAILY_CAP || 600);
+const DAY_MS = 24 * 3600 * 1000;
 const MAX_WAIT_S = 120;
 
 mkdirSync(DIR, { recursive: true });
@@ -59,10 +70,36 @@ async function acquire() {
   }
 }
 
+/** Times (ms) of the requests logged in the last 24 hours, oldest first. */
+function requestsLastDay() {
+  let text = '';
+  try {
+    text = readFileSync(LOG, 'utf8');
+  } catch {
+    return [];
+  }
+  const since = Date.now() - DAY_MS;
+  return text
+    .split('\n')
+    .map((l) => Date.parse(l.slice(0, 24)))
+    .filter((t) => t > since);
+}
+
+function stopForCap(times) {
+  // The next request is allowed once enough of the oldest requests have left the 24-hour window.
+  const next = times[times.length - DAILY_CAP] + DAY_MS;
+  console.error(
+    `DAILY CAP: ${times.length} Spotify requests in the last 24 h (cap ${DAILY_CAP}). Next request allowed at ${new Date(next).toLocaleString()}. Stopping.`,
+  );
+  process.exit(3);
+}
+
 /** Waits for this process's turn, then returns. Call right before each Spotify API request. */
 async function turn() {
   await acquire();
   try {
+    const times = requestsLastDay();
+    if (times.length >= DAILY_CAP) stopForCap(times);
     const ban = readNum(BAN);
     if (ban > Date.now()) {
       if (ban - Date.now() > MAX_WAIT_S * 1000) stopForBan(ban);
@@ -71,6 +108,8 @@ async function turn() {
     const wait = readNum(LAST) + GAP_MS - Date.now();
     if (wait > 0) await sleep(wait);
     writeFileSync(LAST, String(Date.now()));
+    // Log the request while holding the lock, so the daily count can't be overrun by parallel processes.
+    appendFileSync(LOG, `${new Date().toISOString()} request\n`);
   } finally {
     rmSync(LOCK, { recursive: true, force: true });
   }
@@ -112,7 +151,7 @@ export async function spotifyGet(path, token) {
     const bearer = typeof token === 'function' ? await token() : token;
     const res = await fetch(`https://api.spotify.com/v1${path}`, { headers: { Authorization: `Bearer ${bearer}` } });
     try {
-      appendFileSync(LOG, `${new Date().toISOString()} ${res.status} ${path.slice(0, 80)}\n`);
+      appendFileSync(STATUS_LOG, `${new Date().toISOString()} ${res.status} ${path.slice(0, 80)}\n`);
     } catch {
       /* logging is best-effort */
     }
@@ -128,7 +167,49 @@ export async function spotifyGet(path, token) {
       continue;
     }
     if (!res.ok) return { err: `${res.status} ${await res.text()}` };
-    return res.json();
+    const j = await res.json();
+    cacheTracks(j.tracks?.items ?? (j.type === 'track' ? [j] : []));
+    return j;
   }
   return { err: 'too many retries' };
+}
+
+let cache;
+
+function cacheTracks(tracks) {
+  if (!tracks.length) return;
+  try {
+    appendFileSync(CACHE, tracks.map((t) => JSON.stringify({ at: Date.now(), track: t })).join('\n') + '\n');
+  } catch {
+    /* the cache is best-effort */
+  }
+  cache?.clear();
+  cache = undefined;
+}
+
+/**
+ * A track from the shared cache (latest copy, fetched with the same market setting as every script uses),
+ * or undefined. Set SPOTIFY_NO_CACHE=1 to always ask Spotify.
+ */
+export function cachedTrack(id) {
+  if (process.env.SPOTIFY_NO_CACHE) return undefined;
+  if (!cache) {
+    cache = new Map();
+    let text = '';
+    try {
+      text = readFileSync(CACHE, 'utf8');
+    } catch {
+      /* no cache yet */
+    }
+    for (const line of text.split('\n')) {
+      if (!line) continue;
+      try {
+        const { track } = JSON.parse(line);
+        cache.set(track.id, track);
+      } catch {
+        /* skip a torn line */
+      }
+    }
+  }
+  return cache.get(id);
 }

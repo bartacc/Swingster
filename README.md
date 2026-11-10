@@ -135,10 +135,20 @@ This checks every `spotifyId` against the Spotify API for the market in `SPOTIFY
 tracks that can't be played in that market. `npm run tracks:verify -- 101-200` checks only those ranks.
 `npm run tracks:find -- <recording-id>` and `npm run tracks:search < queries.txt` list candidate tracks.
 
-Spotify bans an account for about a day when it sees bursts of API requests. All catalog scripts
-therefore send every request through `scripts/spotify-throttle.mjs`: a lock shared by all running
-scripts keeps at least `SPOTIFY_GAP_MS` (default 12 s, so at most 300 requests an hour) between any two requests, and a long
-rate-limit response stops every script instead of retrying.
+Spotify bans the whole account for about a day when the catalog scripts send too many API requests:
+after 773 requests in 28 minutes, and again after 1,059 requests in 3.5 hours at an even 300 an hour.
+So the limit is the daily total, not only the rate. All catalog scripts therefore send every request
+through `scripts/spotify-throttle.mjs`, shared by all running scripts:
+
+- at least `SPOTIFY_GAP_MS` (default 12 s) between any two requests;
+- at most `SPOTIFY_DAILY_CAP` (default 600) requests in any 24 hours. At the cap a script stops and
+  prints when the next request is allowed;
+- a long rate-limit response stops every script instead of retrying;
+- access tokens are renewed when they expire (they last an hour);
+- every track a request returns is cached, so `tracks:verify` asks Spotify only about tracks that no
+  search has returned. Set `SPOTIFY_NO_CACHE=1` to check everything live.
+
+The request log, the cache and the shared state live in `swingster-spotify/` in the OS temp directory.
 
 ## Project layout
 
