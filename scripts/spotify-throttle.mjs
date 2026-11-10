@@ -3,16 +3,17 @@
 // Spotify bans an account for about a day when it sees bursts of requests (this happened once while
 // several researchers searched at the same time). So every request, from any process, goes through here:
 //  - a lock directory serializes requests across processes;
-//  - a shared timestamp enforces a minimum gap between ANY two requests (SPOTIFY_GAP_MS, default 12000 ms,
-//    i.e. at most 300 requests an hour in total, however many scripts are running). A 2 s gap was not
-//    enough: about 770 requests in 30 minutes led to a second day-long ban, so Spotify evidently limits
-//    total volume over a long window, not just bursts;
+//  - a shared timestamp enforces a minimum gap between ANY two requests (SPOTIFY_GAP_MS, default 30000 ms,
+//    i.e. at most 120 requests an hour in total, however many scripts are running);
 //  - a 429 response is written to a shared "ban" file that every process honours; a ban longer than two
 //    minutes stops the script (retrying during a long ban only extends it);
-//  - a daily cap (SPOTIFY_DAILY_CAP, default 600) on requests in any rolling 24 hours, counted from the shared
-//    request log. Rate limiting at 300 an hour was not enough either: a third day-long ban followed 1,059
-//    requests in 3.5 hours, after 773 the day before, so Spotify evidently limits the daily total. When the
-//    cap is reached the script stops and says when the next request is allowed.
+//  - a daily cap (SPOTIFY_DAILY_CAP, default 1000) on requests in any rolling 24 hours, counted from the shared
+//    request log. When the cap is reached the script stops and says when the next request is allowed.
+//
+// Why these numbers: Spotify documents a daily-ish quota for Development Mode apps, shared by every app of the
+// developer account, but publishes no figures. Day-long bans followed 773 requests in 28 minutes (2 s gap)
+// and 1,059 requests in 3.5 hours (12 s gap). A fixed daily count can't explain both, so the allowance
+// evidently refills over time and the pace matters too: at a 30 s gap, 1,000 requests take about 8 hours.
 //
 // Tracks returned by any request are also kept in a shared cache (tracks-cache.jsonl), so verifying a
 // track found by a search needs no extra request.
@@ -30,8 +31,8 @@ const BAN = join(DIR, 'banned-until');
 const LOG = join(DIR, 'requests.log'); // one line per request sent (the daily count reads this)
 const STATUS_LOG = join(DIR, 'responses.log'); // one line per response, with status and path
 const CACHE = join(DIR, 'tracks-cache.jsonl');
-const GAP_MS = Number(process.env.SPOTIFY_GAP_MS || 12000);
-const DAILY_CAP = Number(process.env.SPOTIFY_DAILY_CAP || 600);
+const GAP_MS = Number(process.env.SPOTIFY_GAP_MS || 30000);
+const DAILY_CAP = Number(process.env.SPOTIFY_DAILY_CAP || 1000);
 const DAY_MS = 24 * 3600 * 1000;
 const MAX_WAIT_S = 120;
 

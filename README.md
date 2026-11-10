@@ -135,13 +135,15 @@ This checks every `spotifyId` against the Spotify API for the market in `SPOTIFY
 tracks that can't be played in that market. `npm run tracks:verify -- 101-200` checks only those ranks.
 `npm run tracks:find -- <recording-id>` and `npm run tracks:search < queries.txt` list candidate tracks.
 
-Spotify bans the whole account for about a day when the catalog scripts send too many API requests:
-after 773 requests in 28 minutes, and again after 1,059 requests in 3.5 hours at an even 300 an hour.
-So the limit is the daily total, not only the rate. All catalog scripts therefore send every request
-through `scripts/spotify-throttle.mjs`, shared by all running scripts:
+Spotify apps in Development Mode have a quota shared by every app on the developer account; Spotify
+publishes no figures for it, and the only way to raise it (extended quota mode) is open only to
+companies with at least 250k monthly users. Exceeding it got the account banned for about a day:
+after 773 requests in 28 minutes, and after 1,059 requests in 3.5 hours. A fixed daily count can't
+explain both, so the pace matters as well as the total. All catalog scripts therefore send every
+request through `scripts/spotify-throttle.mjs`, shared by all running scripts:
 
-- at least `SPOTIFY_GAP_MS` (default 12 s) between any two requests;
-- at most `SPOTIFY_DAILY_CAP` (default 600) requests in any 24 hours. At the cap a script stops and
+- at least `SPOTIFY_GAP_MS` (default 30 s, so at most 120 requests an hour) between any two requests;
+- at most `SPOTIFY_DAILY_CAP` (default 1000) requests in any 24 hours. At the cap a script stops and
   prints when the next request is allowed;
 - a long rate-limit response stops every script instead of retrying;
 - access tokens are renewed when they expire (they last an hour);
