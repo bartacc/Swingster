@@ -149,6 +149,9 @@ through `scripts/spotify-throttle.mjs`, shared by all running scripts:
   search has returned. Set `SPOTIFY_NO_CACHE=1` to check everything live.
 
 The request log, the cache and the shared state live in `swingster-spotify/` in the OS temp directory.
+`responses.log` there records every response; for a refused request it also records Spotify's stated
+reason (for example `QUOTA_EXCEEDED`, the Development Mode daily quota, versus a plain rate limit), the
+`Retry-After` header and the start of the response body.
 
 ## Project layout
 

@@ -45,10 +45,10 @@ const readNum = (f) => {
   }
 };
 
-function stopForBan(untilMs) {
+function stopForBan(untilMs, reason = '') {
   const s = Math.round((untilMs - Date.now()) / 1000);
   console.error(
-    `RATE LIMITED: Spotify asked to wait ${s}s (~${(s / 3600).toFixed(1)}h, until ${new Date(untilMs).toLocaleString()}). Stopping.`,
+    `RATE LIMITED${reason ? ` (${reason})` : ''}: Spotify asked to wait ${s}s (~${(s / 3600).toFixed(1)}h, until ${new Date(untilMs).toLocaleString()}). Stopping.`,
   );
   process.exit(2);
 }
@@ -150,8 +150,24 @@ export async function spotifyGet(path, token) {
     await turn();
     const bearer = typeof token === 'function' ? await token() : token;
     const res = await fetch(`https://api.spotify.com/v1${path}`, { headers: { Authorization: `Bearer ${bearer}` } });
+    // For a refused request, log Spotify's stated reason too (e.g. QUOTA_EXCEEDED vs a plain rate limit),
+    // with the Retry-After header and the start of the response body.
+    let body = '';
+    let reason = '';
+    if (!res.ok) {
+      body = await res.text();
+      try {
+        const e = JSON.parse(body);
+        reason = e.reason ?? e.error?.reason ?? e.error?.message ?? '';
+      } catch {
+        /* not JSON */
+      }
+    }
     try {
-      appendFileSync(STATUS_LOG, `${new Date().toISOString()} ${res.status} ${path.slice(0, 80)}\n`);
+      const detail = res.ok
+        ? ''
+        : ` | reason=${reason || '-'} retry-after=${res.headers.get('retry-after') ?? '-'} body=${body.replace(/\s+/g, ' ').slice(0, 300)}`;
+      appendFileSync(STATUS_LOG, `${new Date().toISOString()} ${res.status} ${path.slice(0, 80)}${detail}\n`);
     } catch {
       /* logging is best-effort */
     }
@@ -159,14 +175,14 @@ export async function spotifyGet(path, token) {
       const s = Number(res.headers.get('retry-after') ?? 5);
       const until = Date.now() + (s + 1) * 1000;
       writeFileSync(BAN, String(until));
-      if (s > MAX_WAIT_S) stopForBan(until);
+      if (s > MAX_WAIT_S) stopForBan(until, reason);
       continue; // turn() waits out the short ban for every process
     }
     if (res.status === 401 && typeof token === 'function') {
       await token(true); // expired token: renew and retry (the retry waits its turn like any request)
       continue;
     }
-    if (!res.ok) return { err: `${res.status} ${await res.text()}` };
+    if (!res.ok) return { err: `${res.status} ${body}` };
     const j = await res.json();
     cacheTracks(j.tracks?.items ?? (j.type === 'track' ? [j] : []));
     return j;
