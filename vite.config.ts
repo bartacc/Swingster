@@ -1,9 +1,26 @@
-import { defineConfig, loadEnv } from 'vite';
+import { defineConfig, loadEnv, type Plugin } from 'vite';
+
+// The admin dashboard (admin/, run with `npm run admin`) lives in this folder but is a separate app: the
+// player's dev server refuses to serve it, and the player's build doesn't include it.
+const hideAdmin: Plugin = {
+  name: 'hide-admin',
+  configureServer(server) {
+    server.middlewares.use((req, res, next) => {
+      if (/^\/admin(?:[/?#.]|$)/.test((req as { url?: string }).url ?? '')) {
+        res.statusCode = 404;
+        res.end('Not found');
+        return;
+      }
+      next();
+    });
+  },
+};
 
 // Spotify no longer accepts "localhost" redirect URIs, so the dev server runs on the loopback IP.
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, '.', '');
   return {
+    plugins: [hideAdmin],
     server: { host: '127.0.0.1', port: 5173, strictPort: true },
     preview: { host: '127.0.0.1', port: 5173, strictPort: true },
     // Only the public Client ID reaches the browser; the secret is used by scripts/ alone.

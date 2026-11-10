@@ -39,6 +39,24 @@ Keyboard: `Space` play/pause · `R` reveal · `N` next tune (after reveal).
 Dev-only layout preview without Spotify: `http://127.0.0.1:5173/?preview&song=caravan&rec=0&reveal`,
 or `http://127.0.0.1:5173/?preview=start` for the start screen with the genre and year pickers.
 
+### Admin dashboard
+
+A separate, read-only dashboard shows how many supported songs (tunes with a playable recording) each
+artist is credited on, most songs first. It is its own Vite app in `admin/`. The player doesn't link to
+it, its dev server returns 404 for `/admin`, and `npm run build` leaves it out.
+
+```bash
+npm run admin
+```
+
+Open <http://127.0.0.1:5175>. Search for an artist to get one total: "count basie" counts both
+"Count Basie and His Orchestra" and "Ella Fitzgerald with Count Basie and His Orchestra", and the same
+record also counts for "ella fitzgerald". Band names are grouped under their leader ("Art Blakey’s Jazz
+Messengers", "Art Blakey Quintet" → Art Blakey). **Billed** counts the artists named in the performer
+credit. **Billed + featured** also counts singers and sidemen in parentheses or in `personnel`
+("Artie Shaw and His Orchestra (Billie Holiday, vocal)"). Searches are kept in the URL (`?q=basie&mode=all`).
+`npm run admin:build` writes a static copy to `dist-admin/`.
+
 ### Troubleshooting
 
 - **"This browser can't play Spotify: it lacks Widevine DRM"**: embedded browsers (such as the one
