@@ -4,11 +4,8 @@ These notes record how Swingster decides, for each tune in this batch, which rec
 **first**, and which dated sessions should be matched on Spotify. They were written in November
 2026.
 
-> **Status:** the Spotify Web API rate-limited this app for about 23 hours (`Retry-After: 82029`)
-> on the very first search of this batch, so **no Spotify track has been matched yet**. Every song
-> in `src/data/songs-071-080.ts` has full metadata, facts and `firstRecording`, but an empty
-> `recordings` array marked `// TODO pending Spotify match`. The candidates to match are listed
-> under [Pending Spotify match](#pending-spotify-match).
+> **Status:** Spotify matching was done on 2026-11-10 (after an earlier ~23-hour rate limit); see
+> [Spotify matching](#spotify-matching) at the end for what was matched and what was left out.
 
 ## Method
 
@@ -297,3 +294,94 @@ No CJS page, so each date needs its own source.
 
 None excluded yet on matching grounds; matching hasn't started. Every exclusion made during the
 Spotify pass should be recorded here.
+
+
+## Spotify matching
+
+Done 2026-11-10 with `npm run tracks:search` (98 candidate queries, one batch) and checked with
+`tracks:verify`. A track was kept only when the credited artist, an original-release or
+chronological/label album and the length fit the documented session. "Take 1"/"Take 3" in an album's
+track title is the same session as the master. The sessions not queried were skipped to save requests
+(year-only, or lower priority).
+
+### 71. All of Me (8 matched)
+- Matched: Whiteman/Bailey 1931 (*Mildred Bailey Vol. III*, 3:21; first recording); Holiday/Heywood 1941
+  (*Lady Day: Complete Columbia*, take 3, 3:57); Garner 1949 (*Complete Savoy Master Takes*, 2:49);
+  Bechet 1953 (*The Fabulous Sidney Bechet*, 4:08); Sinatra 1954 (*Swing Easy!*, 2:06); Young/Wilson 1956
+  (*Pres and Teddy*, 5:10); Vaughan 1957 (*Swingin' Easy*, 3:18); Stitt/McDuff 1962 (*Stitt Meets Brother Jack*, 4:47).
+- Left out: Armstrong 1932 (only 1950s-length or undated compilation tracks, 2:55 on a budget set);
+  Basie 1941 (no track that identifies the OKeh session); King Pleasure, Konitz, Ella 1961 and Echoes of an Era (not queried).
+
+### 72. More Than You Know (8 matched)
+- Matched: Goodman Trio 1936 (*Complete RCA Victor Small Group Recordings*, 3:13); Holiday 1939 (*Lady Day: Complete
+  Columbia*, take 1, 3:05); Rollins/Monk 1954 (*Moving Out*, 10:48); Tatum/Hampton/Rich 1955 (*Group Masterpieces Vol. 3*,
+  4:13); Dearie 1956 (*Blossom Dearie*, 3:29); Scott 1960 (*Like Cozy*, 4:07); Hawkins 1961 (*The Hawk Relaxes*, 4:08);
+  Vaughan 1978 (*How Long Has This Been Going On?*, 6:41).
+- Left out: Helen Morgan 1929 (the first recording) and Ruth Etting 1929: only unspecific budget compilations (2:54-3:06),
+  nothing tying a track to the 1929 session. Not queried: Bailey, Dexter Gordon, Monheit, Mehldau.
+
+### 73. I Got Rhythm (8 matched)
+- Matched: Fred Rich 1930 (*The Columbia House Bands: Fred Rich Vol. 1*, "I Got Rhythm #1" with Paul Small, 3:12; first recording);
+  Nichols 1930 (*Red Nichols 1929-1930*, 2:58); Redman 1932 (*Complete Jazz Series 1931-1933*, track title dated 06-30-32, 3:09);
+  Armstrong 1931 (*Stardust*, 3:03); Tatum Trio 1944 (*I Got Rhythm Vol. 3 1935-1944*, 2:15); Hawes 1955 (*Hampton Hawes Trio Vol. 1*,
+  3:18); Ella 1959 (*Gershwin Song Book*, 3:10); Sims 1975 (*Zoot Sims and the Gershwin Brothers*, 7:09).
+- Left out: Ethel Waters 1930 (undated compilations only), Waller 1935 (no hit), Goodman Quartet 1938 (Carnegie Hall has only a
+  medley; the 5:08 studio-style tracks are a different performance), Grappelli, Byas, Cole, Connor, Murphy, Chambers (not queried).
+
+### 74. Just One of Those Things (10 matched)
+- Matched: Himber 1935 (*Top 100 Classics: Richard Himber*, 2:49; first recording; budget compilation, length fits and it is
+  the only Himber version known); Garland Wilson 1936 (*Complete Jazz Series 1931-1938*, track dated 09-07-36, 3:08); Hawkins 1944
+  (*Complete Coleman Hawkins: Essential Keynote Collection 6*, 4:33); Goodman Sextet 1945 (*I Got Rhythm (1945-1946)*, 3:07);
+  Parker 1954 (*Charlie Parker Plays Cole Porter*, 2:39); Ella 1956 (*Cole Porter Song Book*, 3:31); Roach 1956 (*Max Roach + 4*, 7:20);
+  Holiday 1957 (*Songs for Distingué Lovers*, master take 8, 5:33); Evans 1957 (*Gil Evans & Ten*, 4:23); Adderley/Jackson 1958
+  (*Things Are Getting Better*, 6:45).
+- Left out: Peggy Lee 1952 (compilations of unclear date/label; she also recorded it for Capitol); Lena Horne, Bud Powell, Armstrong/Peterson,
+  Getz/Gilberto (not queried).
+
+### 75. Mean to Me (9 matched)
+- Matched: Hanshaw 1929 (*Volume 6 1929*, 3:17; first recording); Holiday 1937 (*Lady Day: Complete Columbia*, take 1, 3:05);
+  Vaughan/Gillespie 1945 (*The Early Years 1944-48*, 2:41); Young/Cole/Rich 1946 (*The Lester Young-Buddy Rich Trio*, 4:11, stored as `1946`);
+  Vaughan 1950 (*Columbia Jazz Profile*, 2:54); Poll Winners 1957 (6:28); Counce 1957 (*You Get More Bounce*, 4:31);
+  Nat Adderley 1960 (*Work Song*, 5:01); Humes 1960 (*Songs I Like to Sing!*, 3:29).
+- Left out: Helen Morgan and Ruth Etting 1929 (undated budget/compilation tracks only), Betty Carter and Brubeck (not queried).
+
+### 76. September Song (5 matched)
+- Matched: Wilson/Vaughan 1944 (*The Early Years 1944-48*, 3:03); Norvo Trio 1950 (*The Savoy Sessions: The Red Norvo Trio*, 3:33;
+  Savoy reissued the Discovery masters); Vaughan/Brown 1954 (*Sarah Vaughan with Clifford Brown*, 5:46); Tatum All Stars 1955
+  (*Group Masterpieces Vol. 5*, 7:02); Baker 1958 (*Chet*, 3:05).
+- Left out: Walter Huston 1938 (first recording; only budget compilations, can't tell from the 1944 Decca remake), Shaw 1945
+  (compilations mix the 1945 Victor and 1950 Gramercy Five versions), Sinatra 1946 (only 1960s remakes found), Django 1947 (3:21 tracks on
+  compilations without a session date), Pepper 1979 (no hit); Kenton, Bechet, Jimmy Smith, Ella (not queried).
+
+### 77. Someone to Watch Over Me (7 matched)
+- Matched: Lawrence 1926 (*Fascinating Rhythm: The Broadway Gershwin 1919-1933*, "1926 - Remastered 1998", 3:29; first recording);
+  Gershwin piano 1926 (*The Historical Gershwin*, 3:09); Olsen 1926 (*Love Songs of 1926*, 2:57); Hawkins 1945 (*Hollywood Stampede*,
+  2:50); Ella/Larkins 1950 (*Ella Sings Gershwin*, 3:16); Vaughan 1957 (*Sarah Vaughan Sings George Gershwin*, 4:03);
+  Ella/Riddle 1959 (*Gershwin Song Book*, 4:33).
+- Left out: Lee Wiley 1939 (the only hit is a 1989 reissue that may be her 1950s Gershwin sessions), Baker 1955 (found only the Pacific Jazz
+  album, not the strings session), Byrd 1955 (7:39 compilation track, can't tie to the Savoy session), Kirk 1962 (only breakdown and alternate
+  takes found). Not queried: Garner, Grappelli, Dearie, Jarrett.
+
+### 78. I've Found a New Baby (6 matched)
+- Matched: Clarence Williams' Blue Five 1926 (*1924-1926*, "II", with Eva Taylor, 2:57; first recording); Bechet 1932 (*The Legendary Sidney
+  Bechet*, 3:14); Mills Brothers 1934 (*The Decca Singles Vol. 1: 1934-1937*, 2:53); Young/Cole/Rich 1946 (4:03, stored as `1946`);
+  Eldridge/Gillespie 1954 (*Roy and Diz*, 9:17); Rollins 1958 (*Contemporary Leaders*, master take 3:36).
+- Left out: Ted Lewis 1926 (only undated compilations), Goodman Sextet 1941 (3:25/3:34/3:02 versions in compilations, can't pin the 1941-01-15
+  Columbia take), Ellis/Pass 1974 (track found on *Two for the Road*, but no URL-backed source for the date).
+
+### 79. Polka Dots and Moonbeams (9 matched)
+- Matched: Dorsey/Sinatra 1940 (*The Essential Frank Sinatra with the Tommy Dorsey Orchestra*, 3:19; first recording); Thornhill 1947
+  (*Claude Thornhill and His Orchestra, 1947*, 2:38); Young 1950 (*Pres*, 3:38; date from CJS, JazzStandards.com says 1949); Powell 1953
+  (*The Amazing Bud Powell Vol. 2*, 4:06); Vaughan 1954 (*Swingin' Easy*, 2:36); Hope 1956 (*Informal Jazz*, 8:39); Baker 1958
+  (*Chet Baker in New York*, 7:56); Montgomery 1960 (*The Incredible Jazz Guitar*, 4:41); Evans 1962 (*Moon Beams*, 5:01).
+- Left out: Dexter Gordon 1975 (only live tracks and a 6:40 compilation track), Mulligan, Desmond, Cassandra Wilson (not queried).
+
+### 80. Easy Living (7 matched)
+- Matched: Holiday/Wilson 1937 (*Lady Day: Complete Columbia*, 3:02; first recording); Clifford Brown 1953 (*Memorial Album*, 3:44);
+  Miles Davis 1955 (*Blue Moods*, 5:03); Evans 1956 (*New Jazz Conceptions*, 3:50); Nancy Wilson 1969 (*But Beautiful*, 3:07, year only);
+  Vaughan 1978 (*How Long Has This Been Going On?*, 4:36); Elling 2001 (*Flirting with Twilight*, 5:22).
+- Left out: Wardell Gray 1949 (tracks of 4:22+ don't fit a 1949 78-rpm side), Mobley 1956 (only a ballad medley), Dexter Gordon 1975 (only
+  live Keystone Korner tracks), Getz/Basie, June Christy (not queried).
+
+### Other
+- No source URLs: the Mills Brothers link is the DAHR date-browse page for the session date, not a fetched page.

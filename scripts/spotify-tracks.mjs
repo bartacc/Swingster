@@ -8,7 +8,7 @@
 // used as a sanity check: a track can't have been released before it was recorded.
 
 import { writeFile } from 'node:fs/promises';
-import { spotifyGet } from './spotify-throttle.mjs';
+import { clientCredentials, spotifyGet } from './spotify-throttle.mjs';
 import { songs } from '../src/data/songs.ts';
 
 const { SPOTIFY_CLIENT_ID: id, SPOTIFY_CLIENT_SECRET: secret } = process.env;
@@ -18,20 +18,8 @@ if (!id || !secret) {
   process.exit(1);
 }
 
-async function token() {
-  const res = await fetch('https://accounts.spotify.com/api/token', {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/x-www-form-urlencoded',
-      Authorization: 'Basic ' + Buffer.from(`${id}:${secret}`).toString('base64'),
-    },
-    body: 'grant_type=client_credentials',
-  });
-  if (!res.ok) throw new Error(`token: ${res.status} ${await res.text()}`);
-  return (await res.json()).access_token;
-}
-
-const access = await token();
+const access = clientCredentials(id, secret);
+await access(); // fail early on bad credentials
 
 // Every request goes through the shared cross-process throttle (see spotify-throttle.mjs).
 async function api(path) {
@@ -70,6 +58,7 @@ const catalog = { songs };
 const KNOWN_OK = {
   'at-massey-1953': 'Spotify credits the five musicians individually instead of "The Quintet".',
   'wn-crosby-1938': 'The first recording was issued under the tune\'s original title, "I\'m Free".',
+  'night-in-tunisia--the-quintet-1953': 'Massey Hall: Spotify credits the five musicians individually instead of "The Quintet".',
   'pennies-from-heaven--jj-johnson-1955':
     'Spotify dates the album to the 1954 10-inch LP; this 1955 track was added on the 12-inch edition.',
 };
@@ -103,18 +92,7 @@ if (mode === 'find') {
   const ids = new Set();
   const [lo, hi] = (filter ?? '1-1000').split('-').map(Number);
   const inRange = catalog.songs.filter((x) => x.rank >= lo && x.rank <= hi);
-  // Fetch tracks 50 at a time (one request per 50 recordings) to keep the request count low.
-  const fetched = new Map();
-  const allIds = [...new Set(inRange.flatMap((x) => x.recordings.map((r) => r.spotifyId)).filter(Boolean))];
-  for (let i = 0; i < allIds.length; i += 50) {
-    const chunk = allIds.slice(i, i + 50);
-    const j = await spotifyGet(`/tracks?ids=${chunk.join(',')}&${marketQ.slice(1)}`, access);
-    if (j.err) {
-      console.error(`Batch lookup failed (${j.err.slice(0, 60)}); falling back to one request per track.`);
-      break;
-    }
-    chunk.forEach((tid, k) => j.tracks[k] && fetched.set(tid, j.tracks[k]));
-  }
+  // One request per track: Spotify answers the multi-track lookup (/tracks?ids=…) with 403 for this app.
   for (const song of inRange) {
     // Words of the title (or of the alternate title in parentheses) that must appear in the track name.
     const titleWords = norm(song.title.replace(/\(.*\)/, '')).split(' ').filter((w) => w.length > 2 && w !== 'the');
@@ -127,7 +105,7 @@ if (mode === 'find') {
         problems++;
         continue;
       }
-      const t = fetched.get(r.spotifyId) ?? (await api(`/tracks/${r.spotifyId}?${marketQ.slice(1)}`));
+      const t = await api(`/tracks/${r.spotifyId}?${marketQ.slice(1)}`);
       if (seen.has(r.spotifyId)) issues0.push(`duplicate of ${seen.get(r.spotifyId)}`);
       seen.set(r.spotifyId, r.id);
       const d = describe(t);
@@ -135,7 +113,10 @@ if (mode === 'find') {
       const name = norm(t.name);
       const titleOk = [titleWords, altWords].some((ws) => ws.length && ws.every((w) => name.includes(w)));
       if (!titleOk && !(r.originalRelease ?? '').includes(t.name)) issues.push(`title "${t.name}"`);
-      const performerWords = norm(r.performer).split(' ').filter((w) => w.length > 3 && !['orchestra', 'quartet', 'quintet', 'trio', 'sextet', 'with', 'and', 'his', 'band'].includes(w));
+      const allWords = norm(r.performer).split(' ').filter((w) => !['orchestra', 'quartet', 'quintet', 'trio', 'sextet', 'with', 'and', 'his', 'band', 'the'].includes(w));
+      // Ignore short words, unless the name has only short words ("Sun Ra").
+      const longWords = allWords.filter((w) => w.length > 3);
+      const performerWords = longWords.length ? longWords : allWords;
       const artistText = norm(d.artists + ' ' + d.album);
       if (!performerWords.some((w) => artistText.includes(w))) issues.push(`artist "${d.artists}"`);
       const relYear = Number(d.released.slice(0, 4));

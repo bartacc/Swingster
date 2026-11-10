@@ -76,11 +76,41 @@ async function turn() {
   }
 }
 
-/** GET https://api.spotify.com/v1<path>, throttled. Returns parsed JSON, or { err } for non-429 failures. */
+/**
+ * Client-credentials token source. Tokens expire after an hour, and at a 12 s gap a long run outlives one,
+ * so this returns a function that fetches a token, caches it, and fetches a new one shortly before it
+ * expires (or when called with `true` after a 401). Token requests go to accounts.spotify.com, not the Web API.
+ */
+export function clientCredentials(id, secret) {
+  let token = null;
+  let expires = 0;
+  return async (refresh = false) => {
+    if (!refresh && token && Date.now() < expires) return token;
+    const res = await fetch('https://accounts.spotify.com/api/token', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/x-www-form-urlencoded',
+        Authorization: 'Basic ' + Buffer.from(`${id}:${secret}`).toString('base64'),
+      },
+      body: 'grant_type=client_credentials',
+    });
+    if (!res.ok) throw new Error(`token: ${res.status} ${await res.text()}`);
+    const j = await res.json();
+    token = j.access_token;
+    expires = Date.now() + (j.expires_in - 300) * 1000;
+    return token;
+  };
+}
+
+/**
+ * GET https://api.spotify.com/v1<path>, throttled. `token` is a token string or a clientCredentials()
+ * function (preferred: it renews expired tokens). Returns parsed JSON, or { err } for non-429 failures.
+ */
 export async function spotifyGet(path, token) {
   for (let attempt = 0; attempt < 5; attempt++) {
     await turn();
-    const res = await fetch(`https://api.spotify.com/v1${path}`, { headers: { Authorization: `Bearer ${token}` } });
+    const bearer = typeof token === 'function' ? await token() : token;
+    const res = await fetch(`https://api.spotify.com/v1${path}`, { headers: { Authorization: `Bearer ${bearer}` } });
     try {
       appendFileSync(LOG, `${new Date().toISOString()} ${res.status} ${path.slice(0, 80)}\n`);
     } catch {
@@ -92,6 +122,10 @@ export async function spotifyGet(path, token) {
       writeFileSync(BAN, String(until));
       if (s > MAX_WAIT_S) stopForBan(until);
       continue; // turn() waits out the short ban for every process
+    }
+    if (res.status === 401 && typeof token === 'function') {
+      await token(true); // expired token: renew and retry (the retry waits its turn like any request)
+      continue;
     }
     if (!res.ok) return { err: `${res.status} ${await res.text()}` };
     return res.json();

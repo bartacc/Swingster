@@ -8,7 +8,7 @@
 // Lines starting with # are ignored. Availability is checked for SPOTIFY_MARKET (default PL).
 
 import { readFileSync } from 'node:fs';
-import { spotifyGet } from './spotify-throttle.mjs';
+import { clientCredentials, spotifyGet } from './spotify-throttle.mjs';
 
 // A separate app can be used for searching, so a search rate-limit ban doesn't affect playback or verification.
 const id = process.env.SPOTIFY_SEARCH_CLIENT_ID || process.env.SPOTIFY_CLIENT_ID;
@@ -19,15 +19,7 @@ if (!id || !secret) {
   process.exit(1);
 }
 
-const tokenRes = await fetch('https://accounts.spotify.com/api/token', {
-  method: 'POST',
-  headers: {
-    'Content-Type': 'application/x-www-form-urlencoded',
-    Authorization: 'Basic ' + Buffer.from(`${id}:${secret}`).toString('base64'),
-  },
-  body: 'grant_type=client_credentials',
-});
-const token = (await tokenRes.json()).access_token;
+const token = clientCredentials(id, secret);
 
 // Every request goes through the shared cross-process throttle (see spotify-throttle.mjs).
 const api = (path) => spotifyGet(path, token);

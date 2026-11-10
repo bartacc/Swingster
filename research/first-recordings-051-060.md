@@ -116,7 +116,7 @@ facts, sources and `firstRecording`, but every `recordings` list is empty and ma
 
 ## Pending Spotify match
 
-No track has been matched yet. For each candidate: performer (personnel) — session date [source] —
+Matching was done on 2026-11-10; see "Spotify matching" below. For each candidate: performer (personnel) — session date [source] —
 original release — Spotify album(s) to look for — expected length. Lengths: 78-era sides about
 2:30–3:30 (12-inch up to about 4:50); album lengths from Wikipedia track lists where available.
 
@@ -262,6 +262,72 @@ Source URLs for the bracketed tags:
 
 ## Candidates left out
 
-Nothing has been left out on Spotify grounds yet, because no Spotify matching took place. Left out
+See "Spotify matching" below for what was left out on Spotify grounds. Left out
 on date grounds until resolved: Harry Richman's "Sunny Side" (impossible CJS date), Benny Goodman
 (Art Lund) and Harry James (Dick Haymes) "You Don't Know What Love Is" (no exact 1941 dates found).
+
+## Spotify matching
+
+Done 2026-11-10 with `tracks:search` (one query per sourced candidate) and `tracks:verify -- 51-60`. Dates in the
+data are session dates from CJS/DAHR/Wikipedia; Spotify release dates were never used. Candidates with no
+sourced date or an unresolved date conflict (Miles *Walkin'*, Chet Baker *Sings and Plays*, Tristano, Coltrane
+*Ballads*, Cassandra Wilson, Lester Young/Peterson, Quintette du Hot Club, Bud Powell *Jazz Giant*, Tommy Dorsey
+cha-cha, Ahmad Jamal "It Could Happen", Circle) were not searched.
+
+**51. Come Rain or Come Shine** (10 matched). Tommy Dorsey 1946-01-31 (*Tommy Dorsey 1946-50*, 3:14; first
+recording); Whiting (*Complete Capitol Hits*, 2:59); Vaughan (*Divine Sarah Vaughan: Columbia Years*, 3:23);
+Blakey (*Moanin'*, 5:45); Ray Charles (*Genius of Ray Charles*, 3:41); Evans (*Portrait in Jazz*, 3:19 master);
+Pepper (*Intensity*, 4:46); Ella (*Arlen Song Book*, 3:23); Wes Montgomery (*Complete Full House* take 2, 6:59);
+MJQ (*MJQ & Friends*, 5:29). Left out: Clifford Brown Paris (no hit).
+
+**52. There Is No Greater Love** (7). Ellington 1936 (*Ellington in Order Vol. 6*, 3:10); Dinah Washington
+(*Dinah Jams*, 2:15); Miles 1955 (*Miles: The New Miles Davis Quintet*, 5:20); Rollins (*Way Out West*, 5:14);
+Jamal (*Complete Live at the Pershing Lounge*, 3:26); Miles 1964 (*"Four" & More*, 10:06); Getz/Barron
+(*People Time*, 8:55; Spotify title says March 3, CJS says March 6, so `1991-03`). Left out: Isham Jones (not on
+Spotify under that credit), Circle (not searched), Stefon Harris (track is 2:27, too short to be the described version).
+
+**53. You Don't Know What Love Is** (6). Ella 1941 (*Complete Jazz Series 1941-1944*, 3:25, date in title; first
+recording); Hines (*Complete Jazz Series 1941*, 3:22); Rollins (*Saxophone Colossus*, 6:27); Billie Holiday (*Lady
+in Satin*, 3:50 master); Dolphy (*Last Date*, 11:21); Haden/Barron (*Night and the City*, 7:00). Left out: Chet Baker,
+Tristano, Coltrane, Cassandra Wilson, Miles (dates unresolved).
+
+**54. But Not for Me** (9). Lee Wiley 1939-11-15 (*Sings the Songs of George & Ira Gershwin & Cole Porter*, 3:12;
+earliest known); Harry James (Helen Forrest compilation, 3:06); MJQ (*Django*, 3:43); Chet Baker (*Chet Baker
+Sings*, 3:04); Billie Holiday (*All or Nothing at All*, 3:50); Jamal (*At the Pershing: But Not for Me*, 3:32);
+Ella (*Gershwin Song Book*, 3:34); Sun Ra (*Holiday for Soul Dance*, 4:05); Coltrane (*My Favorite Things*, 9:41).
+Left out: Miles *Bags' Groove* (two takes of 4:36 and 5:43, which one is on the issued LP is unclear).
+
+**55. On the Sunny Side of the Street** (7). Ted Lewis 1930 (*Is Everybody Happy? 1923-1931*, 3:35; first
+recording); Hampton 1937 (*In the Mood for Swing 1937-1940*, 3:21); Billie Holiday (*Commodore Master Takes*, 3:02);
+Dorsey 1944 (*Land of Dreams 1944-46*, 3:27); *Sonny Side Up* (5:43); Jimmy Smith (*Back at the Chicken Shack*
+bonus track, 5:46); Diana Krall (*Stepping Out*, 4:52; date 1992-10 per Wikipedia, CJS says 1993). Left out:
+Armstrong Paris (only "Part 2" found), Bechet (no clear match), Lester Young/Peterson (date conflict).
+
+**56. Misty** (9). Garner 1954 (*The Original Misty*, 2:49; first recording); Staton (*The Late, Late Show*,
+2:32); Vaughan (*Vaughan and Violins*, 3:02); Mathis (*Heavenly*, 3:36); Donaldson (*A Man with a Horn*, 8:32);
+Sinatra (*Sinatra & Strings*, 2:42); Holmes (*Soul Message*, 6:00); Joe Pass (*Virtuoso #2*, 5:23); Hubbard (*Sweet
+Return*, 5:58). Left out: Vaughan *Tivoli* live (no hit).
+
+**57. Love Is Here to Stay** (9). Larry Clinton/Bea Wain 1938-01-05 (*All the Hits and More 1937-48*, 3:06; earliest
+known); Norvo (*Complete Jazz Series 1937-1938*, 2:47); Nat Cole (*Sings for Two in Love*, 2:49); McRae (*By Special
+Request*, 2:39); Billie Holiday (*All or Nothing at All*, 3:42); Dexter Gordon (*Our Man in Paris*, 5:39); Ervin
+(*The Song Book*, 6:27); Evans (*You're Gonna Hear from Me*, 3:55); Horn (*I Thought About You*, 3:32). Left out:
+Ella and Louis (the notes' 1957-07-23 date does not fit the album, which Spotify dates February 1957; unresolved).
+
+**58. Perdido** (7). Ellington 1942-01-21 (*Never No Lament*, take 1, 3:07); Vaughan (*Columbia Years*, 2:29);
+Brubeck (*Jazz at Oberlin*, 7:52); Massey Hall (7:50); Tatum (*Group Masterpieces Vol. 3*, 5:03); Ella/Ellington
+(*Duke Ellington Song Book*, 6:16); Ellis/Pass (*Seven, Come Eleven*, 4:51). Left out: 1941 transcription (first
+recording; no labelled track), *Ellington Uptown* (only a wrong 8:20 hit), McRae *Alive!* (length and date
+conflict), Tatum/Patterson (no hit).
+
+**59. Tea for Two** (6). Teddy Wilson (*Complete Jazz Series 1936-1937*, 3:13); Lester Young/Nat Cole (*Complete
+Aladdin Recordings*, 3:08; the 4:48 track is another take); Mulligan/Baker (*Original Quartet*, 2:49); Monk
+(*Criss-Cross*, 3:46 master); Ella/Basie (*Ella and Basie!*, 3:15); Cassandra Wilson/Terrasson (*Rendezvous*, 4:47).
+Left out: Benson (first recording; no hit), Marion Harris (Spotify title says November 1924, CJS October 15),
+Tatum, O'Day, Powell, Quintette du Hot Club, Dorsey cha-cha.
+
+**60. It Could Happen to You** (8). Stafford (*Capitol Collectors Series*, 3:06; first recording); Bud Powell
+(*The Amazing Bud Powell*, 2:27); June Christy (*Something Cool*, 1:57); Miles (*Relaxin'*, 6:36); Rollins
+(*The Sound of Sonny*, 3:43); Chet Baker (*Sings It Could Happen to You*, 2:5x); Dinah Washington (2:21 bonus
+track); Horn (*Close Enough for Love*, 2:57). Left out: Crosby (no hit), Garner (3:45 does not fit 78 era),
+Sinatra (no clear match), Corea (night unknown).
