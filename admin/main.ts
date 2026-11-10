@@ -47,6 +47,15 @@ root.innerHTML = `
       <button type="button" data-mode="all" role="radio" title="Also counts singers and sidemen named in parentheses or in the personnel list, e.g. Billie Holiday in “Artie Shaw and His Orchestra (Billie Holiday, vocal)”">Billed + featured</button>
     </div>
   </section>
+  <section class="explain" aria-live="polite">
+    <p data-mode="billed"><b>Billed</b> counts only the artists named in a recording’s main credit.
+      “Ella Fitzgerald with Count Basie and His Orchestra” counts for Ella Fitzgerald and for Count Basie.
+      A singer or sideman named only in brackets or in the band line-up doesn’t count.</p>
+    <p data-mode="all"><b>Billed + featured</b> also counts singers and sidemen who aren’t in the main credit.
+      Billie Holiday counts for “Artie Shaw and His Orchestra (Billie Holiday, vocal)”, and Teddy Wilson counts for a
+      Benny Goodman Trio record whose line-up lists “Teddy Wilson, piano”. Use it to find everything someone plays or
+      sings on; the artist rows mark those recordings “featured”.</p>
+  </section>
   <section id="summary"></section>
   <section id="list"></section>
   <footer class="foot">Counts include only recordings the game can play (matched on Spotify). Band names are grouped under their leader: “Count Basie and His Orchestra” and “Count Basie’s Kansas City Seven” both count for Count Basie.</footer>
@@ -116,6 +125,7 @@ function update(): void {
   history.replaceState(null, '', url);
 
   root.querySelectorAll<HTMLButtonElement>('.seg button').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.mode === state.mode)));
+  root.querySelectorAll<HTMLElement>('.explain p').forEach((p) => (p.hidden = p.dataset.mode !== state.mode));
 
   const rows: Row[] = artists
     .map((artist) => {
