@@ -159,13 +159,14 @@ kbd { font: 600 10px/1 Inter, sans-serif; border: 1px solid currentColor; border
 .date .year { font: 400 clamp(44px, min(7vw, 10vh), 84px)/0.85 'Archivo Black', sans-serif; color: var(--c-accent); letter-spacing: -0.04em; }
 .date .day { font: 700 clamp(14px, 1.6vw, 18px)/1.25 Inter, sans-serif; }
 .date .day small { display: block; font-weight: 500; font-size: 0.82em; opacity: 0.8; }
-/* First recording: solid pills, so they read on any cover-coloured background. */
 .first { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
-.verdict { display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 999px; font: 400 15px/1 'Archivo Black', sans-serif; color: #fff; }
-.verdict.yes { background: var(--yes); }
-.verdict.no { background: var(--no); }
-.verdict.unknown { background: #5c5852; }
-.first .verdict { width: 100%; justify-content: center; padding: 10px 14px; }
+/* Reads as a fact, not a control: plain text in the body font, no box, no outline. Only the small mark
+   carries colour. */
+.verdict { display: inline-flex; align-items: center; gap: 10px; font: 700 16px/1.2 Inter, sans-serif; color: var(--c-ink); }
+.verdict .mark { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; flex: none; color: #fff; font: 700 12px/1 Inter, sans-serif; }
+.verdict.yes .mark { background: var(--yes); }
+.verdict.no .mark { background: var(--no); }
+.verdict.unknown .mark { background: #6f6a63; }
 /* In the info column the buttons fill the column, one per row. */
 .info .actions { display: grid; grid-template-columns: 1fr; gap: var(--rhythm); }
 /* The big button's 7px drop shadow sits below its box; make room for it so the visible gaps match. */

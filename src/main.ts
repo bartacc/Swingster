@@ -356,6 +356,12 @@ function firstVerdict({ song, recording: r }: Pick): { kind: 'yes' | 'no' | 'unk
   };
 }
 
+/** The verdict as a line of text; only the small ✓ / ✗ / ? disc carries colour. */
+function verdictPill(v: { kind: 'yes' | 'no' | 'unknown'; label: string }): string {
+  const mark = v.kind === 'yes' ? '✓' : v.kind === 'no' ? '✗' : '?';
+  return `<span class="verdict ${v.kind}"><span class="mark" aria-hidden="true">${mark}</span>${esc(v.label)}</span>`;
+}
+
 function playingScreen(): void {
   const p = current!;
   const transport = `
@@ -400,7 +406,7 @@ function playingScreen(): void {
             <span class="year">${recordingYear(r)}</span>
             <span class="day">${day ? esc(day) : 'Recorded'}${r.location ? `<small>${esc(r.location)}</small>` : ''}</span>
           </div>
-          <div class="first"><span class="verdict ${v.kind}">${v.kind === 'yes' ? '✓' : v.kind === 'no' ? '✗' : '?'} ${esc(v.label)}</span></div>
+          <div class="first">${verdictPill(v)}</div>
           <div class="actions">
             <button class="big" id="next">Next tune <kbd>N</kbd></button>
             <button class="more" id="more">More about the tune &amp; band <kbd>I</kbd></button>
@@ -502,7 +508,7 @@ function drawerHtml(p: Pick): string {
     </section>
     <section>
       <h3>First recording?</h3>
-      <p><span class="verdict ${v.kind}">${esc(v.label)}</span></p>
+      <p>${verdictPill(v)}</p>
       ${v.detail ? `<p>${esc(v.detail)}</p>` : ''}
       ${fr?.note ? `<p class="muted small">${esc(fr.note)}</p>` : ''}
     </section>
