@@ -361,11 +361,9 @@ function playingScreen(): void {
   const transport = `
     <div class="transport">
       <button class="round" id="toggle" aria-label="Play/pause"></button>
-      <div class="progress">
-        <input type="range" id="seek" min="0" max="1000" value="0" aria-label="Seek" />
-        <div class="times"><span id="pos">0:00</span><span id="dur">0:00</span></div>
-      </div>
+      <input type="range" id="seek" class="seek" min="0" max="1000" value="0" aria-label="Seek" />
       <input type="range" id="volume" class="volume" min="0" max="100" value="80" aria-label="Volume" />
+      <div class="times"><span id="pos">0:00</span><span id="dur">0:00</span></div>
     </div>
     <p class="error" id="error" hidden></p>`;
   if (!revealed) {
