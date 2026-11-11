@@ -2,10 +2,11 @@
 // config (vite.admin.config.ts); the player app neither links to it nor serves it.
 
 import './style.css';
-import { isPlayable, songs, recordingYear, type Recording, type Song } from '../src/catalog.ts';
+import { GENRES, isPlayable, songs, recordingYear, type Recording, type Song } from '../src/catalog.ts';
 import { buildArtists, matchesQuery, normalize, tally, type Artist, type Credit } from './credits.ts';
 
 type Mode = 'billed' | 'all';
+type Bucket = 'decade' | 'year';
 
 const PAGE = 100;
 const artists = buildArtists();
@@ -14,6 +15,7 @@ const state = {
   query: params.get('q') ?? '',
   mode: (params.get('mode') === 'all' ? 'all' : 'billed') as Mode,
   showAll: false,
+  bucket: (params.get('by') === 'year' ? 'year' : 'decade') as Bucket,
 };
 
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
@@ -25,6 +27,7 @@ function creditsFor(a: Artist): Credit[] {
 
 const root = document.querySelector<HTMLDivElement>('#admin')!;
 const playable = songs.flatMap((s) => s.recordings.filter(isPlayable));
+const allPlayable = songs.flatMap((song) => song.recordings.filter(isPlayable).map((recording) => ({ song, recording })));
 const playableSongs = songs.filter((s) => s.recordings.some(isPlayable)).length;
 
 root.innerHTML = `
@@ -43,18 +46,34 @@ root.innerHTML = `
       <input id="q" type="search" placeholder="Search an artist, e.g. Count Basie" autocomplete="off" spellcheck="false" />
     </label>
     <div class="seg" role="radiogroup" aria-label="Which credits count">
-      <button type="button" data-mode="billed" role="radio" title="Artists named in the performer credit, e.g. both Ella Fitzgerald and Count Basie in “Ella Fitzgerald with Count Basie and His Orchestra”">Billed</button>
-      <button type="button" data-mode="all" role="radio" title="Also counts singers and sidemen named in parentheses or in the personnel list, e.g. Billie Holiday in “Artie Shaw and His Orchestra (Billie Holiday, vocal)”">Billed + featured</button>
+      <button type="button" data-mode="billed" role="radio">Billed</button>
+      <button type="button" data-mode="all" role="radio">Billed + featured</button>
+    </div>
+    <div class="help">
+      <button type="button" class="help-btn" aria-label="What do Billed and Billed + featured mean?" aria-describedby="explain">?</button>
+      <div id="explain" class="explain" role="tooltip">
+        <p><b>Billed</b> counts only the artists named in a recording’s main credit.
+          “Ella Fitzgerald with Count Basie and His Orchestra” counts for Ella Fitzgerald and for Count Basie.
+          A singer or sideman named only in brackets or in the band line-up doesn’t count.</p>
+        <p><b>Billed + featured</b> also counts singers and sidemen who aren’t in the main credit.
+          Billie Holiday counts for “Artie Shaw and His Orchestra (Billie Holiday, vocal)”, and Teddy Wilson counts for a
+          Benny Goodman Trio record whose line-up lists “Teddy Wilson, piano”. Use it to find everything someone plays or
+          sings on; the artist rows mark those recordings “featured”.</p>
+      </div>
     </div>
   </section>
-  <section class="explain" aria-live="polite">
-    <p data-mode="billed"><b>Billed</b> counts only the artists named in a recording’s main credit.
-      “Ella Fitzgerald with Count Basie and His Orchestra” counts for Ella Fitzgerald and for Count Basie.
-      A singer or sideman named only in brackets or in the band line-up doesn’t count.</p>
-    <p data-mode="all"><b>Billed + featured</b> also counts singers and sidemen who aren’t in the main credit.
-      Billie Holiday counts for “Artie Shaw and His Orchestra (Billie Holiday, vocal)”, and Teddy Wilson counts for a
-      Benny Goodman Trio record whose line-up lists “Teddy Wilson, piano”. Use it to find everything someone plays or
-      sings on; the artist rows mark those recordings “featured”.</p>
+  <section class="dist" aria-labelledby="dist-title">
+    <div class="dist-head">
+      <h2 id="dist-title">Distribution <span id="dist-scope" class="muted"></span></h2>
+      <div class="seg small" role="radiogroup" aria-label="Group years by">
+        <button type="button" data-bucket="decade" role="radio">Decade</button>
+        <button type="button" data-bucket="year" role="radio">Year</button>
+      </div>
+    </div>
+    <div class="charts">
+      <figure><figcaption>By year recorded</figcaption><div id="by-year"></div></figure>
+      <figure><figcaption>By genre</figcaption><div id="by-genre"></div></figure>
+    </div>
   </section>
   <section id="summary"></section>
   <section id="list"></section>
@@ -69,9 +88,15 @@ input.addEventListener('input', () => {
   state.showAll = false;
   update();
 });
-root.querySelectorAll<HTMLButtonElement>('.seg button').forEach((b) =>
+root.querySelectorAll<HTMLButtonElement>('[data-mode]').forEach((b) =>
   b.addEventListener('click', () => {
     state.mode = b.dataset.mode as Mode;
+    update();
+  }),
+);
+root.querySelectorAll<HTMLButtonElement>('[data-bucket]').forEach((b) =>
+  b.addEventListener('click', () => {
+    state.bucket = b.dataset.bucket as Bucket;
     update();
   }),
 );
@@ -121,11 +146,13 @@ function update(): void {
   url.searchParams.delete('q');
   url.searchParams.delete('mode');
   if (state.query.trim()) url.searchParams.set('q', state.query.trim());
+  url.searchParams.delete('by');
   if (state.mode === 'all') url.searchParams.set('mode', 'all');
+  if (state.bucket === 'year') url.searchParams.set('by', 'year');
   history.replaceState(null, '', url);
 
-  root.querySelectorAll<HTMLButtonElement>('.seg button').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.mode === state.mode)));
-  root.querySelectorAll<HTMLElement>('.explain p').forEach((p) => (p.hidden = p.dataset.mode !== state.mode));
+  root.querySelectorAll<HTMLButtonElement>('[data-mode]').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.mode === state.mode)));
+  root.querySelectorAll<HTMLButtonElement>('[data-bucket]').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.bucket === state.bucket)));
 
   const rows: Row[] = artists
     .map((artist) => {
@@ -139,7 +166,9 @@ function update(): void {
     .filter((r) => matchesQuery(r.artist.name, q))
     .sort((a, b) => b.songs - a.songs || b.recordings - a.recordings || a.artist.name.localeCompare(b.artist.name));
 
-  renderSummary(q, currentRows);
+  const matched = q ? matchedCredits(q, currentRows) : null;
+  renderSummary(q, currentRows, matched ?? []);
+  renderDistribution(matched ? matched.map((c) => ({ song: c.song, recording: c.recording })) : allPlayable);
   renderList(currentRows);
 }
 
@@ -147,11 +176,7 @@ function update(): void {
  * Everything matching the search, counted once per recording: credits of every matching artist, plus any
  * recording whose credit text mentions the query (in case a name wasn't recognised as an artist).
  */
-function renderSummary(q: string, rows: Row[]): void {
-  if (!q) {
-    summaryEl.innerHTML = '';
-    return;
-  }
+function matchedCredits(q: string, rows: Row[]): Credit[] {
   const byRecording = new Map<string, Credit>();
   for (const r of rows) for (const c of r.credits) if (!byRecording.has(c.recording.id) || c.kind === 'billed') byRecording.set(c.recording.id, c);
   for (const song of songs) {
@@ -161,7 +186,14 @@ function renderSummary(q: string, rows: Row[]): void {
       if (matchesQuery(text, q)) byRecording.set(recording.id, { song, recording, kind: 'billed' });
     }
   }
-  const credits = [...byRecording.values()];
+  return [...byRecording.values()];
+}
+
+function renderSummary(q: string, rows: Row[], credits: Credit[]): void {
+  if (!q) {
+    summaryEl.innerHTML = '';
+    return;
+  }
   const t = tally(credits);
   const names = rows.map((r) => r.artist.name);
   summaryEl.innerHTML = `
@@ -237,5 +269,116 @@ function songList(credits: Credit[]): string {
     )
     .join('')}</ol>`;
 }
+
+interface Bar {
+  label: string;
+  /** Shown under the axis; '' leaves the tick unlabelled. */
+  tick: string;
+  recordings: number;
+  songs: number;
+}
+
+/** Counts recordings (and the distinct songs among them) per bucket, keeping empty buckets so gaps show. */
+function bars(items: { song: Song; recording: Recording }[], keys: string[], keyOf: (r: Recording) => string, tickOf: (k: string, i: number) => string, labelOf = (k: string) => k): Bar[] {
+  const recs = new Map<string, number>();
+  const songIds = new Map<string, Set<string>>();
+  for (const { song, recording } of items) {
+    const k = keyOf(recording);
+    recs.set(k, (recs.get(k) ?? 0) + 1);
+    if (!songIds.has(k)) songIds.set(k, new Set());
+    songIds.get(k)!.add(song.id);
+  }
+  return keys.map((k, i) => ({ label: labelOf(k), tick: tickOf(k, i), recordings: recs.get(k) ?? 0, songs: songIds.get(k)?.size ?? 0 }));
+}
+
+const years = allPlayable.map(({ recording }) => recordingYear(recording));
+const minYear = Math.min(...years);
+const maxYear = Math.max(...years);
+
+function renderDistribution(items: { song: Song; recording: Recording }[]): void {
+  const nSongs = new Set(items.map((i) => i.song.id)).size;
+  root.querySelector('#dist-scope')!.textContent = `· ${plural(items.length, 'recording')} of ${plural(nSongs, 'song')}${state.query.trim() ? ` matching “${state.query.trim()}”` : ''}`;
+  const yearEl = root.querySelector<HTMLElement>('#by-year')!;
+  const genreEl = root.querySelector<HTMLElement>('#by-genre')!;
+  if (items.length === 0) {
+    yearEl.innerHTML = genreEl.innerHTML = '<p class="muted empty">No matching recordings.</p>';
+    return;
+  }
+
+  // Years: the axis always spans the whole catalog, so a search shows where its recordings sit in jazz history.
+  const decade = state.bucket === 'decade';
+  const lo = decade ? Math.floor(minYear / 10) * 10 : minYear;
+  const step = decade ? 10 : 1;
+  const keys: string[] = [];
+  for (let y = lo; y <= maxYear; y += step) keys.push(String(y));
+  const yearBars = bars(
+    items,
+    keys,
+    (r) => String(decade ? Math.floor(recordingYear(r) / 10) * 10 : recordingYear(r)),
+    (k) => (decade ? k : Number(k) % 10 === 0 ? k : ''),
+    (k) => (decade ? `${k}s` : k),
+  );
+  yearEl.innerHTML = columnChart(yearBars, decade);
+
+  const genreBars = bars(items, [...GENRES], (r) => r.genre, () => '').filter((b, i) => b.recordings > 0 || allPlayable.some((x) => x.recording.genre === GENRES[i]));
+  genreEl.innerHTML = rowChart(genreBars);
+}
+
+const tip = (b: Bar) => `${b.label}: ${plural(b.recordings, 'recording')} · ${plural(b.songs, 'song')}`;
+
+/** Vertical columns with a recessive max gridline; each column's full-height hit area carries the tooltip. */
+function columnChart(data: Bar[], wide: boolean): string {
+  const max = Math.max(...data.map((b) => b.recordings), 1);
+  return `
+    <div class="cols${wide ? ' wide' : ''}" style="--n:${data.length}" role="list">
+      <span class="max">${max}</span>
+      ${data
+        .map(
+          (b) => `
+        <div class="col" role="listitem" tabindex="0" aria-label="${esc(tip(b))}" data-tip="${esc(tip(b))}">
+          <i style="height:${(b.recordings / max) * 100}%"></i>
+          <span class="tick">${esc(b.tick)}</span>
+        </div>`,
+        )
+        .join('')}
+    </div>`;
+}
+
+/** Horizontal bars with the count as a direct label: genre names are too long for a column axis. */
+function rowChart(data: Bar[]): string {
+  const max = Math.max(...data.map((b) => b.recordings), 1);
+  return `<div class="hbars" role="list">${data
+    .map(
+      (b) => `
+      <div class="hbar" role="listitem" tabindex="0" aria-label="${esc(tip(b))}" data-tip="${esc(tip(b))}">
+        <span class="lbl">${esc(b.label)}</span>
+        <span class="track"><i style="width:${(b.recordings / max) * 100}%"></i></span>
+        <span class="val">${b.recordings || '<span class="muted">0</span>'}</span>
+      </div>`,
+    )
+    .join('')}</div>`;
+}
+
+// One floating tooltip for every chart mark.
+const tipEl = document.createElement('div');
+tipEl.className = 'tip';
+tipEl.hidden = true;
+document.body.append(tipEl);
+function showTip(el: HTMLElement): void {
+  tipEl.textContent = el.dataset.tip!;
+  tipEl.hidden = false;
+  const r = el.getBoundingClientRect();
+  const w = tipEl.offsetWidth;
+  const x = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), innerWidth - w - 8);
+  tipEl.style.left = `${x}px`;
+  tipEl.style.top = `${r.top + scrollY - tipEl.offsetHeight - 8}px`;
+}
+const charts = root.querySelector<HTMLElement>('.charts')!;
+for (const ev of ['mouseover', 'focusin'] as const)
+  charts.addEventListener(ev, (e) => {
+    const el = (e.target as HTMLElement).closest<HTMLElement>('[data-tip]');
+    if (el) showTip(el);
+  });
+for (const ev of ['mouseleave', 'focusout'] as const) charts.addEventListener(ev, () => (tipEl.hidden = true));
 
 update();
