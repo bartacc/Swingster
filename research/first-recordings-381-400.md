@@ -1,6 +1,6 @@
 # Research notes: first recordings (#381-#400, LIGHT tier)
 
-**Status:** Spotify is off limits for this batch; every song has `recordings: []` marked `// TODO pending Spotify match`.
+**Status:** Spotify matching pending; every song has `recordings: []` marked `// TODO pending Spotify match`.
 Sources: JazzStandards.com stub pages (credits, sample lists), Wikipedia, UCSB DAHR (via search snippets), a few discography sites.
 None of these tunes has a ClassicJazzStandards.com page. `documented` = a source says explicitly it was first; all first recordings here are `earliest-known` or `null`.
 Totals: 0 documented, 17 earliest-known, 3 null (#392, #397, #400).
@@ -21,6 +21,7 @@ Totals: 0 documented, 17 earliest-known, 3 null (#392, #397, #400).
 -  Little Jack Little 1935-06-28 (Columbia 3068, per Wikipedia, not checked in DAHR).
 ### 387. All or Nothing At All — `earliest-known`
 -  Sinatra/Harry James 1939-08-31. Freddy Martin and Jimmy Dorsey versions mentioned by one source, undated.
+-  **Extended research:** a DAHR search snippet gives Decca matrix 65743 by the Jimmy Dorsey Orchestra as recorded 1939-06-06 in New York (Decca 2580), which would be earlier than Sinatra/James. The DAHR page itself refused the request (403), so this is unconfirmed; vocalist not shown. The catalog first recording should be re-checked.
 ### 388. Crazy He Calls Me — `earliest-known`
 -  Billie Holiday/Gordon Jenkins 1949-10-19 (DAHR Decca 75422).
 ### 389. Early Autumn — `earliest-known`
@@ -53,89 +54,182 @@ Totals: 0 documented, 17 earliest-known, 3 null (#392, #397, #400).
 
 ## Pending Spotify match
 
-Album names below come from the JazzStandards.com sample lists. "Session date not found" means only the album is known.
+Album names below come from the JazzStandards.com sample lists or from the album pages named in the "Date source" column. "not found" means no dated source was read. Rows marked "(snippet)" take the date from a search-result snippet that itself showed the date; the page itself was not opened (or refused the request) and the row should be re-checked before it is used in the catalog. Wikipedia album pages usually give a recording date for the whole album, not for each track; where that is the only date, the album's dates are listed as a range.
 
 | Tune | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|---|
-| 381 | Red Nichols Strike Up the Band Orchestra (FIRST) | | 1930-01-17 | DAHR | Brunswick | | ~3:00 | dance band |
-| 381 | Curtis Fuller | | not found | | | The Opener | | hard bop |
-| 381 | Cannonball Adderley | | not found | | | Them Dirty Blues | | soul jazz |
+| 381 | Red Nichols Strike Up the Band Orchestra (FIRST) | | 1930-01-17 | DAHR Brunswick E31884-E31885 https://adp.library.ucsb.edu/index.php/matrix/refer/2000231088 | Brunswick | | ~3:00 | dance band |
+| 381 | Ella Fitzgerald / Ellis Larkins | Ella Fitzgerald vocals, Ellis Larkins piano | 1950-09-12 | Wikipedia https://en.wikipedia.org/wiki/Ella_Sings_Gershwin (Sept 11-12, 1950); musicfactsdb https://musicfactsdb.com/Work/Recordings/10334108 (mx. 76835-A, 1950-09-12) | Decca DL 5300 | Ella Sings Gershwin | 2:44 | vocal and piano |
+| 381 | Sarah Vaughan | Sarah Vaughan vocals, Ernie Wilkins arr/cond, Bernie Glow trumpet, Ernie Royal trumpet, J.J. Johnson trombone, Kai Winding trombone, Cannonball Adderley alto sax, Jimmy Jones piano, Joe Benjamin bass, Roy Haynes drums | 1955-10-26 | musicfactsdb https://musicfactsdb.com/Recording/Index/14760144 (MusicBrainz-derived, no further citation) | EmArcy | In the Land of Hi-Fi | 2:37 | vocal |
+| 381 | Modern Jazz Quartet (Gershwin Medley: Soon / For You, for Me, Forevermore / Love Walked In / Our Love Is Here to Stay) | Milt Jackson vibes, John Lewis piano, Percy Heath bass, Connie Kay drums | 1955-07-02 (snippet) | jazzdisco https://www.jazzdisco.org/the-modern-jazz-quartet/catalog/ (Van Gelder Studio, Hackensack, take 763) | Prestige PRLP 7005 | Concorde | ~7:56 (whole medley) | cool/chamber jazz |
+| 381 | Curtis Fuller | Curtis Fuller trombone, Hank Mobley tenor sax, Bobby Timmons piano, Paul Chambers bass, Art Taylor drums | 1957-06-16 | Wikipedia https://en.wikipedia.org/wiki/The_Opener | Blue Note | The Opener | 5:33 | hard bop |
+| 381 | Ernie Henry | Ernie Henry alto sax, Wynton Kelly piano, Wilbur Ware bass, Philly Joe Jones drums | 1957-09-30 | Wikipedia https://en.wikipedia.org/wiki/Seven_Standards_and_a_Blues | Riverside | Seven Standards and a Blues | 6:00 | hard bop |
+| 381 | Lennie Niehaus (listed as "Lenny Niehaus") | Ed Leddy trumpet, Ken Shroyer bass trumpet, Bill Perkins flute/tenor sax, Lennie Niehaus alto sax, Steve Perlow baritone sax, Lou Levy piano, Red Kelly bass, Jerry McKenzie drums | 1957-10-01 | jazzdisco https://www.jazzdisco.org/lennie-niehaus/catalog/ | EmArcy MG-36118 | I Swing for You | | West Coast nonet |
+| 381 | Cannonball Adderley Quintet | Cannonball Adderley alto sax, Nat Adderley cornet, Bobby Timmons piano, Sam Jones bass, Louis Hayes drums | 1960-02-01 | musicfactsdb https://musicfactsdb.com/Recording/Index/527984 (recorded 01 Feb 1960); Wikipedia https://en.wikipedia.org/wiki/Them_Dirty_Blues (Feb 1 / Mar 29, 1960 sessions; CD tracks 5-9 are Feb 1, with Timmons) | Riverside | Them Dirty Blues | 5:32 | soul jazz |
+| 381 | Sonny Stitt | Sonny Stitt alto/tenor sax, Jimmy Heath, Barry Harris piano, Richard Davis bass, Roy Haynes drums (album personnel as shown in the snippet) | 1975-02-14 (snippet) | jazzmusicarchives https://www.jazzmusicarchives.com/album/sonny-stitt/mellow (Blue Rock Studios) | Muse MR 5067 | Mellow | 3:43 (musicfactsdb) | hard bop/ballad |
 | 381 | Bing Crosby | | not found | | | Bing-His Legendary Years | | vocal |
 | 382 | João Gilberto (FIRST) | | 1960 (day not found) | Wikipedia | Odeon, O Amor, o Sorriso e a Flor | | | bossa nova |
-| 382 | Stan Getz/João Gilberto/Astrud Gilberto, Jobim | | 1963-03-18/19 | Wikipedia | Verve, 1964 | Getz/Gilberto | | bossa nova |
-| 382 | Cannonball Adderley and Bossa Rio Sextet | | not found | | | Cannonball's Bossa Nova | | bossa nova |
-| 382 | Vince Guaraldi | | not found | | | The Latin Side of Vince Guaraldi | | Latin |
-| 383 | Gillespie All Star Quintet with Parker (FIRST) | | 1945-05-11 (partly confirmed) | session listing | Guild | | ~3:00 | bebop |
-| 383 | Parker/Gillespie live | | 1953-05 | Wikipedia | Jazz at Massey Hall | | | bebop |
-| 383 | Stan Getz | | not found | | | Groovin' High | | cool |
-| 384 | The Revelers (FIRST) | | 1927-04-25 | DAHR | Victor 20609 | | ~3:00 | early vocal group |
-| 384 | Pauline Alpert | | 1927-06-03 | DAHR | Victor 20786 | | | piano/dance |
-| 384 | Fats Waller & His Rhythm | | not found | | | A Handful of Keys | | swing |
-| 384 | Bud Powell | | not found | | | Complete Bud Powell on Verve | | bebop |
-| 384 | Kenny Burrell | | not found | | | At the Five Spot Cafe | | hard bop |
-| 385 | Count Basie (FIRST) | Eddie Durham (guitar/trombone), Freddie Green, Basie | 1937-08-09 | DAHR | Decca | Count Basie's Finest Hour | ~3:00 | swing |
+| 382 | Miles Davis (with Gil Evans) | Miles Davis trumpet, Gil Evans arr/cond, Paul Chambers bass, Jimmy Cobb drums, Willie Bobo bongos, Elvin Jones percussion | 1962-07-27 | Wikipedia https://en.wikipedia.org/wiki/Quiet_Nights_(Miles_Davis_album) (first session, produced "Corcovado" and "Aos pés da cruz") | Columbia | Quiet Nights | 2:45 | orchestral jazz |
+| 382 | Cannonball Adderley and Bossa Rio Sextet | Cannonball Adderley alto sax, Sérgio Mendes piano, Durval Ferreira guitar, Octavio Bailly Jr. bass, Dom Um Romão drums | 1962-12-10 | Wikipedia https://en.wikipedia.org/wiki/Cannonball%27s_Bossa_Nova (track 3 listed with the Dec 10 session) | Riverside | Cannonball's Bossa Nova | 6:44 | bossa nova |
+| 382 | Stan Getz/João Gilberto/Astrud Gilberto, Jobim | | 1963-03-18/19 | Wikipedia https://en.wikipedia.org/wiki/Getz/Gilberto | Verve, 1964 | Getz/Gilberto | | bossa nova |
+| 382 | Vince Guaraldi | Vince Guaraldi piano, Eddie Duran guitar, Fred Marshall bass, Jerry Granelli drums, Jack Weeks string arr | 1963 (summer; day not found) | Wikipedia https://en.wikipedia.org/wiki/The_Latin_Side_of_Vince_Guaraldi (Coast Recorders, San Francisco) | Fantasy, 1964 | The Latin Side of Vince Guaraldi | 3:20 | Latin |
+| 382 | Antonio Carlos Jobim | Antonio Carlos Jobim piano/guitar, George Duvivier bass, Edison Machado drums, Leo Wright flute, Claus Ogerman string arr/cond | 1963-05-09/10 | Wikipedia https://en.wikipedia.org/wiki/The_Composer_of_Desafinado,_Plays (A&R Studios, New York) | Verve | The Composer of Desafinado, Plays | 2:25 | bossa nova |
+| 382 | Stan Getz and Astrud Gilberto (live) | Stan Getz tenor sax, Astrud Gilberto vocals, Gary Burton vibes, Kenny Burrell guitar, Gene Cherico bass, Helcio Milito drums | 1964-10-09 | Wikipedia https://en.wikipedia.org/wiki/Getz_Au_Go_Go (Carnegie Hall, tracks 1-3, 8) | Verve | Getz Au Go-Go | 2:51 | bossa nova |
+| 382 | Frank Sinatra / Antonio Carlos Jobim ("Quiet Nights of Quiet Stars (Corcovado)") | Frank Sinatra vocals, Antonio Carlos Jobim piano/guitar, Claus Ogerman arr/cond | 1967-01-30 / 02-01 | Wikipedia https://en.wikipedia.org/wiki/Francis_Albert_Sinatra_%26_Antonio_Carlos_Jobim (track-by-day not given) | Reprise | Francis Albert Sinatra & Antonio Carlos Jobim | 2:45 | vocal bossa nova |
+| 383 | Gillespie All Star Quintet with Parker (FIRST) | Dizzy Gillespie trumpet, Charlie Parker alto sax, Al Haig piano, Curly Russell bass, Sidney Catlett drums | 1945-05-11 | jazzdisco https://jazzdisco.org/savoy-records/discography-1945 (take G568A-1, New York) | Guild 1003 | | ~3:00 | bebop |
+| 383 | Parker/Parker-Gillespie at Massey Hall | Dizzy Gillespie trumpet, Charlie Parker alto sax, Bud Powell piano, Charles Mingus bass, Max Roach drums | 1953-05-15 | Wikipedia https://en.wikipedia.org/wiki/Jazz_at_Massey_Hall | Debut DLP-4 (Vol. 3) | Jazz at Massey Hall | 9:11 | bebop |
+| 383 | Stan Getz | | not found (Wikipedia lists "Groovin' High", 1947, a live recording) | | | Groovin' High | | cool |
+| 383 | Charles McPherson / Carmell Jones | Charles McPherson alto sax, Carmell Jones trumpet, Barry Harris piano, Nelson Boyd bass, Albert Heath drums | 1964-11-20 | Wikipedia https://en.wikipedia.org/wiki/Bebop_Revisited! (Van Gelder Studio) | Prestige | Bebop Revisited! | 7:43 | bebop revival |
+| 383 | Barry Harris Trio | Barry Harris piano, Gene Taylor bass, Leroy Williams drums | 1975-06-04 | Wikipedia https://en.wikipedia.org/wiki/Barry_Harris_Plays_Tadd_Dameron | Xanadu 113 | Barry Harris Plays Tadd Dameron | 4:29 | bebop |
+| 383 | Walter Bishop Jr. | Walter Bishop Jr. piano, Bill Hardman trumpet, Junior Cook tenor sax, Sam Jones bass, Al Foster drums | 1977-12-14 / 1978-03-14 | Wikipedia https://en.wikipedia.org/wiki/Hot_House_(Walter_Bishop_Jr._album) (per-track date not given; the page credits track 3 to Parker, not Dameron) | Muse MR 5183 | Hot House | 4:50 | hard bop |
+| 383 | Emily Remler | Emily Remler guitar, Hank Jones piano, Buster Williams bass, Marvin Smith drums | 1988-05 | Wikipedia https://en.wikipedia.org/wiki/East_to_Wes | Concord | East to Wes | 5:41 | post-bop guitar |
+| 383 | Steve Lacy / Mal Waldron | Steve Lacy soprano sax, Mal Waldron piano | 1990-07-12/13 | Wikipedia https://en.wikipedia.org/wiki/Hot_House_(Steve_Lacy_album) (Studios Ferber, Paris) | RCA Novus, 1991 | Hot House | 4:13 | post-bop duo |
+| 383 | James Moody | James Moody tenor sax, Kenny Barron piano, Todd Coolman bass, Lewis Nash drums | 2008-07-21/22 | Wikipedia https://en.wikipedia.org/wiki/Moody_4B | IPO Recordings, 2010 | Moody 4B | 9:11 | contemporary bebop |
+| 383 | Charlie Parker with Howard McGhee (live, Hi-De-Ho Club) | Charlie Parker alto sax, Howard McGhee trumpet, Hampton Hawes piano, Addison Farmer bass, Roy Porter drums | 1947-03-01/07 | plosin.com Bird sessions https://plosin.com/MilesAhead/BirdSessions.aspx?s=470303 (may have been recorded elsewhere and dubbed) | Mosaic MR10 129 / MD7 129 | (Mosaic set, probably not on Spotify) | 2:16 | bebop |
+| 384 | The Revelers (FIRST) | | 1927-04-25 | DAHR Victor BVE-38489 https://adp.library.ucsb.edu/index.php/matrix/refer/800012749 | Victor 20609 | | ~3:00 | early vocal group |
+| 384 | Pauline Alpert | | 1927-06-03 | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/800013119 | Victor 20786 | | | piano/dance |
+| 384 | Jay's Chelsea Orchestra (Frank Black Orchestra) | | 1927-06-01 (snippet) | DAHR Brunswick E6015-E6018 https://adp.library.ucsb.edu/index.php/matrix/refer/2000224121 (page refused; date from search snippet) | Brunswick | | | dance band |
+| 384 | Red Nichols and His Five Pennies | | 1930-01-24 (snippet) | DAHR Brunswick E31904 https://adp.library.ucsb.edu/index.php/matrix/refer/2000231138 (snippet) | Brunswick | | | hot jazz |
+| 384 | Fats Waller & His Rhythm | | not found (the 1936-11-29 DAHR side "Hallelujah! Things look rosy now" is a different song) | | | A Handful of Keys | | swing |
+| 384 | Bud Powell Trio | Bud Powell piano, Ray Brown bass, Buddy Rich drums | 1950-07-01 | jazzdisco https://www.jazzdisco.org/bud-powell/discography/ (New York) | Mercury 11069 / Norgran MGN-1036 | The Genius of Bud Powell / Complete Bud Powell on Verve | | bebop |
+| 384 | Bud Powell Trio at Massey Hall (listed as "Hallelujah (as Jubilee)" on some issues) | Bud Powell piano, Charles Mingus bass, Max Roach drums | 1953-05-15 | jazzdisco https://www.jazzdisco.org/bud-powell/discography/ | Debut DLP-3 | Jazz at Massey Hall: The Bud Powell Trio | | bebop |
+| 384 | Kenny Burrell with Art Blakey | Kenny Burrell guitar, Ben Tucker bass, Art Blakey drums (pianist for this track not confirmed) | 1959-08-25 (snippet) | Blue Note / jazzdisco listing (snippet; Five Spot Cafe, New York; Blue Note BLP 4021, tk.15) https://www.jazzdisco.org/kenny-burrell/discography/ | Blue Note BLP 4021 | At the Five Spot Cafe / On View at the Five Spot Cafe | 11:38 | hard bop live |
+| 385 | Count Basie (FIRST) | Eddie Durham (guitar/trombone), Freddie Green, Basie | 1937-08-09 | DAHR Decca 62514 https://adp.library.ucsb.edu/index.php/matrix/refer/2000290627 | Decca | Count Basie's Finest Hour | ~3:00 | swing |
+| 385 | Benny Goodman and His Orchestra | | 1938-11-10 (snippet) | DAHR Victor BS-028943 / Victor 26107 https://adp.library.ucsb.edu/index.php/objects/refer/24337 (snippet) | Victor 26107 | | | swing |
+| 385 | Quintette du Hot Club de France (Django Reinhardt) | | 1947-10-04 (snippet) | MusicBrainz mirror https://brainz.musichoarders.xyz/recording/b05abedd-48cc-4100-8a1f-9647db63a2e6 (snippet; not cross-checked) | | The Chronological Classics: Django Reinhardt 1947 | | gypsy jazz |
+| 385 | Chico Hamilton Quintet | Buddy Collette reeds/flute, Fred Katz cello, Jim Hall guitar, Carson Smith bass, Chico Hamilton drums (album personnel; Collette varies by track) | 1956-01-04 / 02-10 / 02-13 (snippet; track-by-session not confirmed) | Fresh Sound listing https://www.freshsoundrecords.com/chico-hamilton-albums/4960-chico-hamilton-quintet-complete-studio-sessions-1956-1957.html (snippet) | Pacific Jazz PJ-1216 | Chico Hamilton Quintet in Hi-Fi / 6th Avenue Romp | 4:43 | cool/chamber jazz |
 | 385 | Cozy Cole | | 1958, day not found | Wikipedia | Love Records single | | ~2:30 | R&B/jazz |
-| 385 | Chico Hamilton | | not found | | | 6th Avenue Romp | | cool |
-| 385 | Stan Getz | | not found | | | Imported from Europe | | hard bop |
-| 386 | Little Jack Little (FIRST) | | 1935-06-28 | Wikipedia | Columbia 3068 | | | dance band |
-| 386 | Teddy Wilson / Billie Holiday | | 1935-07-02 | Wikipedia | Brunswick 7501 | | ~3:00 | swing vocal |
-| 386 | Ray Noble / Al Bowlly | | 1935-07-20 | DAHR/Wikipedia | Victor 25104 | | | dance band |
-| 386 | Bing Crosby / Dorsey Brothers | | 1935-08-14 | Wikipedia | | | | vocal |
+| 385 | Stan Getz | Stan Getz tenor sax, Benny Bailey trumpet, Åke Persson trombone, Erik Nordström tenor sax, Lars Gullin baritone sax, Jan Johansson piano, Gunnar Johnson bass, William Schiopffe drums | 1958-08-26 / 09-15 / 09-16 (Stockholm; per-track not given) | Wikipedia https://en.wikipedia.org/wiki/Imported_from_Europe | Verve | Imported from Europe | 6:25 | hard bop |
+| 385 | Jimmy Giuffre 3 | Jimmy Giuffre clarinet/tenor/baritone sax, Jim Hall guitar, Bob Brookmeyer valve trombone | 1958-12-03 | Wikipedia https://en.wikipedia.org/wiki/Western_Suite | Atlantic 1330 | Western Suite | 11:28 | cool/chamber jazz |
+| 386 | Little Jack Little (FIRST) | | 1935-06-28 | Wikipedia https://en.wikipedia.org/wiki/I_Wished_on_the_Moon | Columbia 3068 | | | dance band |
+| 386 | Ruth Etting | | 1935-07-01 | Wikipedia https://en.wikipedia.org/wiki/I_Wished_on_the_Moon | Columbia 3070 | | | vocal |
+| 386 | Teddy Wilson / Billie Holiday | | 1935-07-02 | Wikipedia https://en.wikipedia.org/wiki/I_Wished_on_the_Moon | Brunswick 7501 | | ~3:00 | swing vocal |
+| 386 | Ray Noble / Al Bowlly | | 1935-07-20 | DAHR/Wikipedia https://en.wikipedia.org/wiki/I_Wished_on_the_Moon | Victor 25104 | | | dance band |
+| 386 | Bing Crosby / Dorsey Brothers | | 1935-08-14 | Wikipedia https://en.wikipedia.org/wiki/I_Wished_on_the_Moon | | | | vocal |
+| 386 | Ella Fitzgerald / Gordon Jenkins | | 1954-03-24 | Wikipedia https://en.wikipedia.org/wiki/I_Wished_on_the_Moon | Decca 29137 | | | vocal |
+| 386 | Billie Holiday | Billie Holiday vocals, Harry Edison trumpet, Ben Webster tenor sax, Jimmy Rowles piano, Barney Kessel guitar, Red Mitchell bass, Alvin Stoller drums | 1957-01-03/09 (album sessions; track-by-day not given) | Wikipedia https://en.wikipedia.org/wiki/Songs_for_Distingu%C3%A9_Lovers (Capitol Studios, Hollywood) | Verve MGV 8329 (All or Nothing at All) | Songs for Distingué Lovers (1997 reissue bonus track) / All or Nothing at All | 3:25 | vocal |
+| 386 | Ella Fitzgerald / Nelson Riddle | Ella Fitzgerald vocals, Nelson Riddle arr/cond | 1961-11-13 / 1962-04-10 (album range) | Wikipedia https://en.wikipedia.org/wiki/Ella_Swings_Gently_with_Nelson | Verve | Ella Swings Gently with Nelson | 2:44 | vocal |
+| 386 | Rahsaan Roland Kirk | Roland Kirk tenor sax/manzello/stritch, Jaki Byard piano, Major Holley bass, Charles Crosby drums | 1965-03-14 | Wikipedia https://en.wikipedia.org/wiki/Here_Comes_the_Whistleman (Atlantic Studios, New York) | Atlantic | Here Comes the Whistleman | 4:48 | post-bop |
 | 386 | Cassandra Wilson | | not found | | | Sings Standards | | contemporary |
-| 387 | Harry James / Frank Sinatra (FIRST) | | 1939-08-31 | Wikipedia | Columbia 35587 | | 2:57 | swing vocal |
-| 387 | John Coltrane | | not found | | | Ballads | | modal/ballad |
-| 387 | Freddie Hubbard | | not found | | | Open Sesame | | hard bop |
-| 387 | Diana Krall | | not found | | | Love Scenes | | contemporary vocal |
-| 388 | Billie Holiday / Gordon Jenkins (FIRST) | Bobby Hackett, Milt Yaner, John Fulton, Bernie Leighton, Tony Mottola | 1949-10-19 | DAHR / search summary | Decca 24796 | Greatest Hits | ~3:00 | vocal |
-| 388 | Dinah Washington | | not found | | | Dinah Jams | | vocal |
-| 388 | Anita O'Day | | not found | | | Trav'lin' Light | | vocal |
+| 387 | Jimmy Dorsey and His Orchestra (earlier than Sinatra, snippet) | | 1939-06-06 (snippet) | DAHR Decca 65743 https://adp.library.ucsb.edu/index.php/matrix/refer/2000293856 (page answered 403; date from search snippet, vocalist not confirmed) | Decca 2580 | | | swing |
+| 387 | Harry James / Frank Sinatra (FIRST) | | 1939-08-31 | Wikipedia https://en.wikipedia.org/wiki/All_or_Nothing_at_All | Columbia 35587 | | 2:57 | swing vocal |
+| 387 | Billie Holiday | | 1956-08-18 | billieholiday.be https://billieholiday.be/album/0014_all_or_nothing_at_all_(mgv_8329).html (Radio Recorders, Los Angeles) | Verve MGV 8329 | All or Nothing at All | 5:41 | vocal |
+| 387 | Freddie Hubbard | Freddie Hubbard trumpet, Tina Brooks tenor sax, McCoy Tyner piano, Sam Jones bass, Clifford Jarvis drums | 1960-06-19 | Wikipedia https://en.wikipedia.org/wiki/Open_Sesame_(Freddie_Hubbard_album) | Blue Note | Open Sesame | 5:36 | hard bop |
+| 387 | John Coltrane | John Coltrane tenor sax, McCoy Tyner piano, Jimmy Garrison bass, Elvin Jones drums | 1961-12-21 / 1962-09-18 / 1962-11-13 (album sessions; per-track not given) | Wikipedia https://en.wikipedia.org/wiki/Ballads_(John_Coltrane_album) | Impulse! | Ballads | 3:39 | modal/ballad |
+| 387 | Wayne Shorter | Wayne Shorter tenor sax, Freddie Hubbard trumpet, Eddie Higgins piano, Jymie Merritt bass, Marshall Thompson drums | 1962 (snippet; day not found) | jazzdisco Wayne Shorter catalog https://www.jazzdisco.org/wayne-shorter/catalog/ (snippet; Vee-Jay) | Vee-Jay VJLP 3029 | Wayning Moments / All or Nothing at All | 2:58 (musicfactsdb) | hard bop |
+| 387 | Ella Fitzgerald | Ella Fitzgerald vocals, Jackie Davis organ, Louie Bellson drums | 1978-06 (snippet) | session listing, via Wikipedia https://en.wikipedia.org/wiki/Lady_Time (snippet) | Pablo | Lady Time | 6:37 (musicfactsdb) | vocal |
+| 387 | Diana Krall | Diana Krall piano/vocals, Russell Malone guitar, Christian McBride bass | not found (Avatar Studio, New York; released 1997-08-26) | Wikipedia https://en.wikipedia.org/wiki/Love_Scenes_(Diana_Krall_album) | Impulse! | Love Scenes | 4:35 | contemporary vocal |
+| 388 | Billie Holiday / Gordon Jenkins (FIRST) | Bobby Hackett, Milt Yaner, John Fulton, Bernie Leighton, Tony Mottola | 1949-10-19 | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/2000303639 / search summary | Decca 24796 | Greatest Hits | ~3:00 | vocal |
+| 388 | Dinah Washington (all-star group with Clifford Brown, Max Roach) | Dinah Washington vocals; album personnel: Clifford Brown, Maynard Ferguson, Clark Terry trumpets, Herb Geller alto sax, Harold Land tenor sax, Richie Powell, Junior Mance piano, George Morrow, Keter Betts bass, Max Roach drums (track-specific not given) | 1954-08-15 | Wikipedia https://en.wikipedia.org/wiki/Dinah_Jams (reissue bonus track, Los Angeles) | EmArcy | Dinah Jams | 4:47 | vocal |
+| 388 | Sarah Vaughan | Sarah Vaughan vocals, Barry Galbraith guitar, Janet Soyer harp, Percy Brice drums | 1960-04 (snippet) | MusicBrainz mirror (Complete Roulette Sarah Vaughan Studio Sessions) https://brainz.musichoarders.xyz/release/4bce627c-0f4d-4e79-a122-c8dfdb547cf5 (snippet; Bell Sound Studios, New York) | Roulette | Dreamy | | vocal |
+| 388 | Anita O'Day | Anita O'Day vocals, Johnny Mandel and Russ Garcia arr/cond (Ben Webster, Mel Lewis on the album) | 1961-01-18/19 | Wikipedia https://en.wikipedia.org/wiki/Trav%27lin%27_Light_(Anita_O%27Day_album) | Verve | Trav'lin' Light | 3:25 | vocal |
+| 388 | Aretha Franklin | Aretha Franklin vocals, Junior Mance piano, Kenny Burrell guitar, Ron Carter bass, Bruno Carr drums (most tracks) | 1968-04-17/18 or 09-23/27 (album sessions; per-track not given) | Wikipedia https://en.wikipedia.org/wiki/Soul_%2769 | Atlantic | Soul '69 | 3:28 | soul/jazz vocal |
+| 388 | Linda Ronstadt | Linda Ronstadt vocals, Nelson Riddle arr/cond, Don Grolnick piano, Tommy Tedesco guitar, Ray Brown bass, John Guerin drums, Plas Johnson tenor sax | 1982-06-30 to 1983-03-04 (album range) | Wikipedia https://en.wikipedia.org/wiki/What%27s_New_(Linda_Ronstadt_album) | Asylum | What's New | 3:33 | pop/traditional |
+| 388 | Dakota Staton | | not found (album Capitol T 1170, 1959) | | Capitol | Crazy He Calls Me | | vocal |
 | 389 | Woody Herman (FIRST, conflicting) | Getz, Sims, Gibbs | 1948-12-30 | jazz history source | Capitol | Keeper of the Flame / Definitive Stan Getz | ~3:00 | big band |
+| 389 | Anita O'Day | Anita O'Day vocals, Marty Paich arr/cond | 1958 (day not found) | Wikipedia https://en.wikipedia.org/wiki/Anita_O%27Day_Sings_the_Winners | Verve | Anita O'Day Sings the Winners | 3:08 | vocal |
+| 389 | Sun Ra and his Arkestra (Ricky Murray vocal) | Sun Ra piano, Phil Cohran cornet, Nate Pryor trombone, John Gilmore tenor sax, Marshall Allen alto sax, Ronnie Boykins bass, Jon Hardy drums, Ricky Murray vocals | 1960-06 (around June 17; the page says the track may come from a rehearsal at the Wonder Inn, Chicago) | Wikipedia https://en.wikipedia.org/wiki/Holiday_for_Soul_Dance | El Saturn, 1970 | Holiday for Soul Dance | 4:53 | avant-garde/vocal |
+| 389 | Ella Fitzgerald / Nelson Riddle | Ella Fitzgerald vocals, Nelson Riddle arr/cond, Paul Smith piano, Plas Johnson tenor sax, Willie Smith alto sax, Buddy DeFranco clarinet, Frank Flynn vibes | 1964-10-19/21 | Wikipedia https://en.wikipedia.org/wiki/Ella_Fitzgerald_Sings_the_Johnny_Mercer_Song_Book (Radio Recorders, Hollywood) | Verve | Ella Fitzgerald Sings the Johnny Mercer Songbook | 3:51 | vocal |
 | 389 | George Shearing | | not found | | | Best of Shearing Vol. 2 | | cool |
-| 389 | Ella Fitzgerald | | not found | | | Johnny Mercer Songbook | | vocal |
-| 389 | Stan Getz | | not found | | | Stan Getz's Finest Hour | | cool |
+| 389 | Stan Getz | | not found (a snippet dates the "Cool Velvet" string album to March 1960, Baden-Baden, while Verve's 1961 index lists the Hershy Kay string sessions for "Focus"; sources conflict) | | | Stan Getz's Finest Hour | | cool |
 | 390 | Doris Day (FIRST) | Frank Comstock orch. | 1950-12-04 (provisional) | reissue listing | Columbia single | | | pop vocal |
-| 390 | Ella Fitzgerald | | not found | | | Cole Porter Songbook | | vocal |
-| 390 | Frank Sinatra | | not found | | | A Swingin' Affair! | | vocal |
-| 390 | Brad Mehldau | | not found | | | Live in Tokyo | | contemporary |
-| 391 | Sammy Davis Jr. (FIRST) | | 1956 (released 1956-03-03) | Wikipedia | Decca single | | | vocal |
-| 391 | Joe Williams / Count Basie | | not found | | | Count Basie Swings, Joe Williams Sings | | swing |
-| 391 | Stan Getz | | not found | | | The Steamer | | hard bop |
-| 391 | Sinatra | | not found | | | Come Dance with Me! | | vocal |
-| 392 | Margaret Whiting (unverified, 1951) | | not found | aggregator | | | 3:03 | vocal |
-| 392 | Art Blakey | | not found | | | The Jazz Messengers | | hard bop |
-| 392 | Dexter Gordon | | not found | | | Dexter Calling | | hard bop |
-| 392 | Wes Montgomery | | 1966 | search snippet | | | | soul jazz |
+| 390 | Ella Fitzgerald | Ella Fitzgerald vocals, Buddy Bregman arr/cond, Paul Smith piano, Barney Kessel guitar, Joe Mondragon bass, Alvin Stoller drums | 1956-02-07/09 and 03-27 (album sessions; per-track not given) | Wikipedia https://en.wikipedia.org/wiki/Ella_Fitzgerald_Sings_the_Cole_Porter_Song_Book (Hollywood) | Verve | Cole Porter Songbook | 3:17 | vocal |
+| 390 | Frank Sinatra | Frank Sinatra vocals | 1956-11-15/28 (album sessions; Capitol Studio A, Hollywood) | Wikipedia https://en.wikipedia.org/wiki/A_Swingin%27_Affair! | Capitol | A Swingin' Affair! | 3:50 | vocal |
+| 390 | Lena Horne | Lena Horne vocals, Lennie Hayton arr/cond, Gene DiNovi piano, George Duvivier bass | 1957 (day not found) | Wikipedia https://en.wikipedia.org/wiki/Stormy_Weather_(Lena_Horne_album) (Webster Hall, New York) | RCA Victor | Stormy Weather | 1:53 | vocal |
+| 390 | Brad Mehldau | Brad Mehldau piano (solo) | 2003-02-15 | Wikipedia https://en.wikipedia.org/wiki/Live_in_Tokyo_(Brad_Mehldau_album) (Sumida Triphony Hall, Tokyo) | Nonesuch, 2004 | Live in Tokyo | 7:55 | contemporary piano |
+| 390 | Sarah Vaughan with the Count Basie Orchestra | | 1981-02 (snippet) | Sondheim Guide annotation, per search result https://sondheimguide.com/porter/recordings/moment.html (snippet; page not opened) | | | | vocal |
+| 391 | Sammy Davis Jr. (FIRST) | | 1956 (released 1956-03-03) | Wikipedia https://en.wikipedia.org/wiki/Too_Close_for_Comfort_(song) | Decca single | | | vocal |
+| 391 | Joe Williams / Count Basie | Joe Williams vocals, Count Basie piano, Thad Jones and Joe Newman trumpets, Frank Wess and Frank Foster saxes, Freddie Green guitar, Eddie Jones bass, Sonny Payne drums | 1956-06-27 | Wikipedia https://en.wikipedia.org/wiki/Count_Basie_Swings,_Joe_Williams_Sings (Fine Sound, New York; CD bonus track) | Clef/Verve | Count Basie Swings, Joe Williams Sings | 2:53 | swing |
+| 391 | Stan Getz Quartet | Stan Getz tenor sax, Lou Levy piano, Leroy Vinnegar bass, Stan Levey drums | 1956-11-24 | Wikipedia https://en.wikipedia.org/wiki/The_Steamer | Verve | The Steamer | 6:19 | cool/hard bop |
+| 391 | Herbie Nichols Trio | Herbie Nichols piano, George Duvivier bass, Dannie Richmond drums | 1957-11 | Wikipedia https://en.wikipedia.org/wiki/Love,_Gloom,_Cash,_Love | Bethlehem | Love, Gloom, Cash, Love | 4:50 | post-bop |
+| 391 | Art Pepper Quartet | Art Pepper alto sax, Dolo Coker piano, Jimmy Bond bass, Frank Butler drums | 1960-11-23/25 | jazzdisco https://www.jazzdisco.org/contemporary-records/discography-1959-1960 | Contemporary M3607 (1963) | Intensity | | West Coast |
+| 391 | Mel Tormé / Marty Paich | Mel Tormé vocals, Marty Paich piano/arr, Art Pepper alto sax, Bill Perkins tenor sax, Frank Rosolino trombone, Red Callender tuba, Joe Mondragon bass, Mel Lewis drums | 1960 (day not found) | Wikipedia https://en.wikipedia.org/wiki/Mel_Torm%C3%A9_Swings_Shubert_Alley | Verve | Swings Shubert Alley | 3:59 | vocal jazz |
+| 391 | Les McCann Ltd. | Les McCann piano, Herbie Lewis bass, Ron Jefferson drums | 1961-12-29 | Wikipedia https://en.wikipedia.org/wiki/Les_McCann_Ltd._Plays_the_Shampoo (live, Village Gate, New York) | Pacific Jazz | Les McCann Ltd. Plays the Shampoo | 4:53 | soul jazz |
+| 391 | Christian McBride | Christian McBride bass, Roy Hargrove trumpet, Joshua Redman tenor sax, Steve Turre trombone, Cyrus Chestnut piano, Lewis Nash drums | 1994-08-30/31 and 09-01 (album sessions) | Wikipedia https://en.wikipedia.org/wiki/Gettin%27_to_It | Verve | Gettin' To It | 5:50 | post-bop |
+| 391 | Sinatra / Sammy Davis Jr. | | not found | | | Come Dance with Me! | | vocal |
+| 392 | Margaret Whiting (FIRST) | Frank De Vol Orchestra | 1951-05-10 | margaretwhiting.com discography https://margaretwhiting.com/discography.htm (Capitol session #2166, Los Angeles) | Capitol, B-side of "Everlasting" | | 3:03 | vocal |
+| 392 | Art Blakey's Jazz Messengers | Art Blakey drums, Donald Byrd trumpet, Hank Mobley tenor sax, Horace Silver piano, Doug Watkins bass | 1956-04-06 / 05-04 (album sessions; per-track not given) | Wikipedia https://en.wikipedia.org/wiki/The_Jazz_Messengers_(album) (Columbia 30th Street Studio) | Columbia | The Jazz Messengers | 6:43 | hard bop |
+| 392 | Billie Holiday | Billie Holiday vocals, Ray Ellis arr/cond, Mal Waldron piano, Barry Galbraith guitar, Milt Hinton bass, Don Lamond drums | 1958-02-20 / 02-21 (billieholiday.be lists the song in both sessions' take lists) | billieholiday.be https://billieholiday.be/session/0166_1958-feb-20.html and https://billieholiday.be/session/0167_1958-feb-21.html | Columbia | Lady in Satin | | vocal with strings |
+| 392 | Wes Montgomery Trio | Wes Montgomery guitar, Melvin Rhyne organ, Paul Parker drums | 1959-10-06 | Wikipedia https://en.wikipedia.org/wiki/The_Wes_Montgomery_Trio (cuts 2-4 on Oct 6; jazzdisco https://www.jazzdisco.org/wes-montgomery/discography/ says Oct 5 and 6) | Riverside | The Wes Montgomery Trio | 3:18 | organ trio |
+| 392 | Dexter Gordon | Dexter Gordon tenor sax, Kenny Drew piano, Paul Chambers bass, Philly Joe Jones drums | 1961-05-09 | Wikipedia https://en.wikipedia.org/wiki/Dexter_Calling... (Van Gelder Studio) | Blue Note | Dexter Calling... | 6:53 | hard bop |
+| 392 | Wes Montgomery (earlier row, "1966") | | 1966 per an earlier search snippet, not confirmed: jazzdisco's Wes Montgomery discography lists the song only for 1959-10-05/06 (Riverside), mid-to-late 1950s Indianapolis tapes and April 1965 London tapes | jazzdisco https://www.jazzdisco.org/wes-montgomery/discography/ | | | | soul jazz |
 | 393 | Arden-Ohman Orchestra / Frank Luther (FIRST) | | 1931-09 (partly) | collector site | Victor | | | dance band |
-| 393 | Freddie Hubbard | | not found | | | Hub-Tones | | hard bop |
-| 393 | Miles Davis Quintet | | not found | | | Plays for Lovers | | hard bop |
-| 393 | Booker Ervin | | not found | | | Structurally Sound | | hard bop |
+| 393 | Miles Davis Quintet | Miles Davis trumpet, John Coltrane tenor sax, Red Garland piano, Paul Chambers bass, Philly Joe Jones drums | 1956-10-26 | Wikipedia https://en.wikipedia.org/wiki/Relaxin%27_with_the_Miles_Davis_Quintet | Prestige 7129 | Relaxin' with the Miles Davis Quintet (also on Plays for Lovers) | 5:18 | hard bop |
+| 393 | Freddie Hubbard | Freddie Hubbard trumpet, James Spaulding alto sax/flute, Herbie Hancock piano, Reggie Workman bass, Clifford Jarvis drums | 1962-10-10 | Wikipedia https://en.wikipedia.org/wiki/Hub-Tones (Van Gelder Studio) | Blue Note | Hub-Tones | 6:33 | hard bop |
+| 393 | Nat King Cole | Nat King Cole vocals, Ralph Carmichael arr | 1964-01-14 to 05-27 (album range) | Wikipedia https://en.wikipedia.org/wiki/I_Don%27t_Want_to_Be_Hurt_Anymore | Capitol | I Don't Want to Be Hurt Anymore | 2:49 | pop vocal |
+| 393 | Booker Ervin | Booker Ervin tenor sax, Charles Tolliver trumpet, John Hicks piano, Red Mitchell bass, Lenny McBrowne drums | 1966-12-14 | Wikipedia https://en.wikipedia.org/wiki/Structurally_Sound (Pacific Jazz Studios, Los Angeles) | Pacific Jazz | Structurally Sound | 4:46 | hard bop |
 | 394 | Brew Moore / Paul Bley (FIRST) | | 1950 | JazzStandards.com | issued on The Kerouac Connection | | | bebop |
-| 394 | Gerry Mulligan Quartet | Chet Baker, Bob Whitlock, Chico Hamilton | 1952-08-16 | search / Wikipedia album | Pacific Jazz | The Original Quartet with Chet Baker | ~3:00 | West Coast |
+| 394 | Gerry Mulligan Quartet | Gerry Mulligan baritone sax, Chet Baker trumpet, Bob Whitlock bass, Chico Hamilton drums | 1952-08-16 | Wikipedia https://en.wikipedia.org/wiki/Gerry_Mulligan_Quartet_Volume_1 (Phil Turetsky's house, Los Angeles) | Pacific Jazz | The Original Quartet with Chet Baker | 2:54 | West Coast |
+| 394 | Gene Krupa / Buddy Rich | Gene Krupa and Buddy Rich drums, Oscar Peterson piano, Ray Brown bass, Herb Ellis guitar, Roy Eldridge and Dizzy Gillespie trumpets, Illinois Jacquet and Flip Phillips tenor saxes (album personnel; track-specific not given) | 1955-11-01 | Wikipedia https://en.wikipedia.org/wiki/Krupa_and_Rich | Clef/Verve | Krupa and Rich | 13:54 | jam session |
+| 394 | Shelly Manne & His Men | Shelly Manne drums, Stu Williamson trumpet/valve trombone, Charlie Mariano alto sax, Russ Freeman piano, Leroy Vinnegar bass | 1956-01-19 / 01-26 / 02-02 (album sessions) | Wikipedia https://en.wikipedia.org/wiki/Swinging_Sounds | Contemporary | Swinging Sounds | 4:27 | West Coast |
+| 394 | Art Pepper + Eleven | Art Pepper alto sax/tenor/clarinet, Al Porcino and Jack Sheldon trumpets, Dick Nash trombone, Vince De Rosa French horn, Charlie Kennedy alto sax, Richie Kamuca tenor sax, Bob Enevoldsen tenor sax/valve trombone, Med Flory baritone sax, Russ Freeman piano, Joe Mondragon bass, Mel Lewis drums, Marty Paich arr/cond | 1959-05-12 | jazzdisco https://www.jazzdisco.org/contemporary-records/discography-1959-1960 | Contemporary M3568 | Art Pepper + Eleven: Modern Jazz Classics | | West Coast big-ish band |
 | 394 | Buck Clayton | | not found | | | Le Vrai Buck Clayton | | mainstream |
-| 395 | Harry James / Dick Haymes (FIRST) | | 1941-10-24 | Wikipedia | Columbia | How High the Moon | ~3:00 | swing vocal |
+| 395 | Harry James / Dick Haymes (FIRST) | | 1941-10-24 | Wikipedia https://en.wikipedia.org/wiki/You%27ve_Changed_(1941_song) | Columbia | How High the Moon | ~3:00 | swing vocal |
+| 395 | Billie Holiday | Billie Holiday vocals, Ray Ellis arr/cond, Mal Waldron piano, Barry Galbraith guitar, Milt Hinton bass, Don Lamond drums | 1958-02-21 | billieholiday.be https://billieholiday.be/session/0167_1958-feb-21.html (master take 4, New York) | Columbia | Lady in Satin | 3:20 | vocal with strings |
+| 395 | Lou Donaldson | Lou Donaldson alto sax, Freddie Hubbard trumpet, Garnett Brown trombone, Jerry Dodgion alto sax/flute, Wayne Shorter tenor sax, Pepper Adams baritone sax, McCoy Tyner piano, Ron Carter bass, Al Harewood drums, Duke Pearson arr | 1967-01-20 | Wikipedia https://en.wikipedia.org/wiki/Lush_Life_(Lou_Donaldson_album) (Van Gelder Studio) | Blue Note GXF 3068 (released 1980) | Lush Life | 4:23 | soul jazz/ballad |
+| 395 | Jimmy Heath | | 1991-08 (snippet; Copenhagen) | Wikipedia https://en.wikipedia.org/wiki/You%27ve_Changed_(album) (snippet) | SteepleChase, 1992 | You've Changed | | post-bop |
 | 395 | Dexter Gordon | | not found | | | Ballads | | hard bop |
-| 395 | Lou Donaldson | | not found | | | Lush Life | | soul jazz |
 | 395 | Sarah Vaughan | | not found | | | | | vocal |
-| 396 | Larry Clinton / Bea Wain (FIRST) | | 1939-01-20 | DAHR | Victor 26151 | | | swing vocal |
-| 396 | Gene Ammons | | not found | | | Gentle Jug Vol. 3 | | soul jazz |
-| 396 | Nancy Wilson / Cannonball Adderley | | not found | | | Nancy Wilson/Cannonball Adderley | | vocal jazz |
-| 396 | Keith Jarrett | | not found | | | Setting Standards | | contemporary |
-| 397 | Gene Krupa | | not found (1946 compilation) | | | Hop, Skip & Jump 1946 Vol. III | | swing |
+| 396 | Larry Clinton / Bea Wain (FIRST) | | 1939-01-20 | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/200035534 | Victor 26151 | | | swing vocal |
+| 396 | Lou Donaldson | Lou Donaldson alto sax, Herman Foster piano, Peck Morrison bass, Dave Bailey drums, Ray Barretto congas | 1958-07-28 | Wikipedia https://en.wikipedia.org/wiki/Blues_Walk (Van Gelder Studio, Hackensack) | Blue Note BLP 1593 | Blues Walk | 5:54 | hard bop |
+| 396 | Gene Ammons | Gene Ammons tenor sax, Walter Bishop Jr. piano, Art Davis bass, Art Taylor drums, Ray Barretto congas | 1961-10-17 | Wikipedia https://en.wikipedia.org/wiki/Boss_Soul! (Van Gelder Studio, Englewood Cliffs) | Prestige PR 7445 (1963) | Boss Soul! (also on Gentle Jug Vol. 3) | 6:00 | soul jazz |
+| 396 | Nancy Wilson / Cannonball Adderley | Nancy Wilson vocals, Cannonball Adderley alto sax, Nat Adderley cornet, Joe Zawinul piano, Sam Jones bass, Louis Hayes drums | 1961-06-27/29 (vocal sessions, New York) | Wikipedia https://en.wikipedia.org/wiki/Nancy_Wilson/Cannonball_Adderley | Capitol | Nancy Wilson/Cannonball Adderley | 4:15 | vocal jazz |
+| 396 | Keith Jarrett Standards Trio | Keith Jarrett piano, Gary Peacock bass, Jack DeJohnette drums | 1983-01-11/12 | Wikipedia https://en.wikipedia.org/wiki/Standards,_Vol._1 (Power Station, New York) | ECM | Standards, Vol. 1 (also Setting Standards) | 6:01 | contemporary piano trio |
+| 397 | Serge A. Borowsky (Nathaniel Shilkret) (FIRST, earliest found) | | 1922-10-19 | DAHR Victor B-26973 https://adp.library.ucsb.edu/index.php/matrix/refer/800000903 | Victor 77515 | | | Russian romance |
+| 397 | Russian Eagle Orchestra | | 1923-11-05 | DAHR Victor B-28908 https://adp.library.ucsb.edu/index.php/matrix/refer/800002964 | Victor | | | Russian orchestra |
+| 397 | Gene Krupa and His Orchestra | Gene Krupa drums/leader; disc personnel listed on the page include Charlie Ventura, Roy Eldridge, Teddy Napoleon (per-track not given) | 1945-03-08 | gkrp.net https://gkrp.net/?p=10316 (matrix HCO-1292-1) | Columbia 38147 (1948) | | 3:24 | swing |
+| 397 | Gene Krupa Trio | Charlie Ventura tenor sax, Teddy Napoleon piano, Gene Krupa drums | 1946-04-01 per a search snippet (gkrp.net session page, exact page not identified; Capitol transcription ET-955) | gkrp.net https://www.gkrp.net/ (snippet) | | Hop, Skip & Jump 1946 Vol. III | | swing |
+| 397 | Dizzy Gillespie / Stan Getz / Sonny Stitt | Dizzy Gillespie trumpet, Sonny Stitt alto sax, Stan Getz tenor sax, John Lewis piano, Herb Ellis guitar, Ray Brown bass, Stan Levey drums | 1956-10-16 | Wikipedia https://en.wikipedia.org/wiki/For_Musicians_Only (Radio Recorders, Hollywood) | Verve | For Musicians Only | 12:10 (alt take 9:50) | bop |
 | 397 | Jack Teagarden | | not found | | | Father of Jazz Trombone | | swing |
-| 397 | Dizzy Gillespie / Getz / Stitt | | 1956-10-16 (alternate take, per search) | search | | | | bop |
 | 397 | Jimmy Smith | | not found | | | Cool Blues | | organ |
 | 398 | Johnny Hodges All-Stars (FIRST) | | 1946, day not found | Daily Kos / van de Leur | Capitol Transcriptions | | | swing |
-| 398 | Vince Guaraldi Trio | | not found | | | A Flower Is a Lovesome Thing | | cool |
-| 398 | Joe Henderson | | not found | | | Lush Life | | contemporary |
-| 398 | Ella Fitzgerald | | not found | | | Ella at Duke's Place | | vocal |
-| 399 | Alfred Drake (FIRST) | | 1943-10-20 | DAHR | Decca 23284 | | | cast album |
-| 399 | Ahmad Jamal | | 1952 | Wikipedia | | | | cool |
-| 399 | Wes Montgomery | | not found | | | Smokin' at the Half Note | | hard bop |
-| 399 | McCoy Tyner | | not found | | | Time for Tyner | | modal |
-| 400 | Tony Bennett (first English, unverified) | Don Costa arr. | 1965, day not found | fan site | | If I Ruled the World | | vocal |
-| 400 | Wes Montgomery | | not found | | | Finest Hour | | soul jazz |
-| 400 | Lena Horne & Gabor Szabo | | not found | | | Empathy | | jazz-pop |
-| 400 | Shirley Horn | | not found | | | May the Music Never End | | vocal |
+| 398 | Vince Guaraldi Trio | Vince Guaraldi piano, Eddie Duran guitar, Dean Reilly bass | 1957-04-16 (snippet) | jazzmusicarchives https://jazzmusicarchives.com/album/vince-guaraldi/a-flower-is-a-lovesome-thing (snippet; San Francisco) | Fantasy F-3257 / 3357 | A Flower Is a Lovesome Thing | | cool |
+| 398 | Billy Strayhorn (string quartet, Paris) | | 1961 (snippet; day not found) | SFJazz https://www.sfjazz.org/onthecorner/billy-strayhorn-five-deep-cuts/ (snippet) | issued 1963 | The Peaceful Side | | chamber jazz |
+| 398 | Ella Fitzgerald with the Duke Ellington Orchestra | Ella Fitzgerald vocals, Duke Ellington conductor/piano, Johnny Hodges alto sax, Russell Procope alto sax, Paul Gonsalves tenor sax, Harry Carney baritone sax, Louis Bellson drums | 1965-10-18/20 | Wikipedia https://en.wikipedia.org/wiki/Ella_at_Duke%27s_Place (United Recorders, Hollywood) | Verve | Ella at Duke's Place | 5:00 | vocal with big band |
+| 398 | Joe Henderson | Joe Henderson tenor sax, Wynton Marsalis trumpet, Stephen Scott piano, Christian McBride bass, Gregory Hutchinson drums | 1991-09-03/06/08 (album sessions) | Wikipedia https://en.wikipedia.org/wiki/Lush_Life:_The_Music_of_Billy_Strayhorn | Verve | Lush Life: The Music of Billy Strayhorn | 6:58 | contemporary |
+| 398 | Frank Morgan | | 1991-09-06 (snippet) | Presto listing, per search result https://live.prestomusic.com/jazz/products/8496593--lush-life-the-billy-strayhorn-songbook (snippet; BMG Studios, New York) | Antilles | Lush Life: The Billy Strayhorn Songbook | | alto sax ballad |
+| 399 | Alfred Drake (FIRST) | | 1943-10-20 | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/2000299676 | Decca 23284 | | | cast album |
+| 399 | Ahmad Jamal | | 1952 | Wikipedia https://en.wikipedia.org/wiki/The_Surrey_with_the_Fringe_on_Top | | | | cool |
+| 399 | Miles Davis Quintet | Miles Davis trumpet, John Coltrane tenor sax, Red Garland piano, Paul Chambers bass, Philly Joe Jones drums | 1956-05-11 | Wikipedia https://en.wikipedia.org/wiki/Steamin%27_with_the_Miles_Davis_Quintet (Van Gelder Studio, Hackensack) | Prestige 7200 | Steamin' with the Miles Davis Quintet | 9:05 | hard bop |
+| 399 | Ahmad Jamal Trio (live, Pershing Lounge) | Ahmad Jamal piano, Israel Crosby bass, Vernell Fournier drums | 1958-01-16 (snippet) | musicfactsdb https://musicfactsdb.com/Recording/Index/919642 (snippet) | Argo | At the Pershing: But Not for Me | 2:35 | cool |
+| 399 | Mel Tormé / Marty Paich | Mel Tormé vocals, Marty Paich piano/arr | 1960 (day not found) | Wikipedia https://en.wikipedia.org/wiki/Mel_Torm%C3%A9_Swings_Shubert_Alley | Verve | Swings Shubert Alley | 2:57 | vocal jazz |
+| 399 | Wes Montgomery with the Wynton Kelly Trio (live, Half Note) | Wes Montgomery guitar, Wynton Kelly piano, Paul Chambers bass, Jimmy Cobb drums | 1965-06-25 | jazzdisco https://www.jazzdisco.org/wes-montgomery/discography/ (Half Note, New York; Verve V6-8765) | Verve | Smokin' at the Half Note (CD edition) / Willow Weep for Me | 6:12 | hard bop |
+| 399 | McCoy Tyner Trio | McCoy Tyner piano, Herbie Lewis bass, Freddie Waits drums | 1968-05-17 | Wikipedia https://en.wikipedia.org/wiki/Time_for_Tyner (Van Gelder Studio) | Blue Note | Time for Tyner | 5:12 | modal |
+| 400 | Michel Legrand (film soundtrack, Georges Blaness) (FIRST) | | 1964 (day not found) | Wikipedia | Philips | | | film soundtrack |
+| 400 | Tony Bennett | Don Costa arr. | 1965-01-04 (snippet) | Blogging Tony Bennett discography https://discography.bloggingtonybennett.com/?p=2285 (snippet) | Columbia | If I Ruled the World | | vocal |
+| 400 | Wes Montgomery | Wes Montgomery guitar, Herbie Hancock piano, Ron Carter bass, Grady Tate drums, Ray Barretto, Jack Jennings and Joe Wohletz percussion, Don Sebesky arr/cond | 1967-06-06/07/08/26 (Van Gelder Studio, Englewood Cliffs) | jazzdisco https://www.jazzdisco.org/wes-montgomery/discography/ | A&M LP-2001 | A Day in the Life | | soul jazz/orchestral |
+| 400 | Lena Horne & Gabor Szabo | Lena Horne vocals, Cornell Dupree, Eric Gale, Gabor Szabo guitars, Richard Tee organ, Chuck Rainey bass, Grady Tate drums, Gary McFarland arr/cond | 1969-10 / 11 (Los Angeles and New York; per-track not given) | Wikipedia https://en.wikipedia.org/wiki/Lena_%26_Gabor | Skye | Lena & Gabor (Empathy) | 4:01 | jazz-pop |
+| 400 | Shirley Horn | Shirley Horn vocals, George Mesterhazy piano/arr, Ed Howard bass, Steve Williams drums | 2003-02-03/05 | Wikipedia https://en.wikipedia.org/wiki/May_the_Music_Never_End | Verve | May the Music Never End | 3:29 | vocal |
+
+### Dated candidates
+
+Count of rows above with a sourced session date (not counting release-only or "not found" rows). Tunes with 8 or more need no note.
+
+- 381: 9 (2 by snippet: Modern Jazz Quartet, Sonny Stitt).
+- 382: 8 (João Gilberto and Vince Guaraldi are year- or season-level only).
+- 383: 9.
+- 384: Dated candidates: 7 (fewer than 8: the DAHR 78 dates for Frank Black and Red Nichols and the Kenny Burrell date are snippets; Fats Waller's Youmans recording could not be dated, and the DAHR Waller side found is a different song). Pauline Alpert and Bud Powell count as written.
+- 385: Dated candidates: 7 (fewer than 8: after trying Charlie Christian, Buck Clayton, Benny Waters, Clare Fischer, Cozy Cole, Django Reinhardt, Chico Hamilton, Giuffre, Getz, Goodman, Basie and Meco, only these had a date; Chico Hamilton and Django Reinhardt dates are snippets; Cozy Cole counts as year-level only (1958), no session date in pages read).
+- 386: 9.
+- 387: Dated candidates: 7 (fewer than 8: Dorsey, Shorter and Ella Fitzgerald dates are snippets; Sinatra's 1943 Columbia reissue and Freddy Martin versions are undated).
+- 388: Dated candidates: 6 (fewer than 8: Dakota Staton, Ahmad Jamal, Frank Wess, Cassandra Wilson, Natalie Cole, Bennie Wallace and Jimmy Rowles/Red Mitchell have no session date in pages read; Sarah Vaughan's 1960-04 date is a snippet).
+- 389: Dated candidates: 4 (fewer than 8: Jo Stafford's June 24, 1952 session appears only as an unsourced user comment on a 78rpm listing, Johnny Mathis, Mel Tormé, Ella Fitzgerald's 1952 Decca single and Shearing/Getz dates were not found).
+- 390: Dated candidates: 6 (fewer than 8: Les Brown 1953 Palladium, Krall 2006, Carpenters and others have no dated session page; Doris Day date is provisional, Lena Horne is year only, Sarah Vaughan/Basie is a snippet).
+- 391: 8 (Sammy Davis Jr. and Mel Tormé are year-level only).
+- 392: Dated candidates: 5 (fewer than 8: Mabel Mercer 1953, Stan Kenton and others have no dated source in pages read).
+- 393: Dated candidates: 5 (fewer than 8; one is unconfirmed: Arden-Ohman's 1931-09 date is unconfirmed; Joni James, Nat King Cole's other album, Chick Corea, Sarah Vaughan and Michael Feinstein/George Shearing session dates were not found).
+- 394: Dated candidates: 5 (fewer than 8: Brew Moore 1950 is year-level only; Konitz Meets Mulligan session dates conflict between sources (Wikipedia: January 23 and 30 and February 1, 1953; NYPL: January 25, February 1, March 27 and May 20, 1953) and the track is not tied to a session, so it is not included; Cal Tjader, Mel Tormé, Milt Buckner, Earl Hines, Stan Kenton and Scott Hamilton were not dated).
+- 395: Dated candidates: 4 (fewer than 8: Heath date is a snippet; Dexter Gordon, Sarah Vaughan, Connie Russell and others have no session date in pages read).
+- 396: Dated candidates: 5 (fewer than 8: Gene Ammons' other session (Blue Groove, 1962-04-27, Chicago, appeared only in a search snippet) is not listed; Kenny Burrell, Helen Merrill, Carmen McRae, Benny Golson (his Gone with Golson album does not contain the tune) were not confirmed).
+- 397: Dated candidates: 4 (fewer than 8: early recordings are mostly Russian or dance-band records with no dates in pages read; Don Byas 1945-09-06 and Krupa Trio 1946-04-01 appear only as snippets without a clear page; Jimmy Smith, Teagarden, Erroll Garner, Ted Heath and Lena Horne not dated).
+- 398: Dated candidates: 6 (fewer than 8: Hodges 1946 and Strayhorn 1961 are year-only; Guaraldi and Frank Morgan are snippets; Ellington orchestra versions have no confirmed session date).
+- 399: Dated candidates: 7 (fewer than 8: Ahmad Jamal 1952 and Mel Tormé 1960 are year-level only; the Jamal Pershing date is a snippet; Joshua Redman and others were not found).
+- 400: Dated candidates: 5 (fewer than 8: the tune dates from 1964; Legrand's soundtrack session date is not published in pages read; Tony Bennett's date is a snippet; Sarah Vaughan, Charlie Byrd, Lou Rawls, Buddy Greco and Oscar Peterson sessions were not found).
+
+
+## Method
+
+Extended research (November 2026): session dates for the Pending Spotify match rows were taken from Wikipedia album pages (infobox "Recorded" and track lists), jazzdisco.org discographies (Savoy 1945, Contemporary 1959-1960, Bud Powell, Wes Montgomery, Lennie Niehaus; the Modern Jazz Quartet and Kenny Burrell pages only through search snippets), UCSB DAHR (search snippets only; the one DAHR page opened, Jimmy Dorsey's, answered 403 and was not retried; the Frank Black row was not opened), billieholiday.be session pages, gkrp.net (Krupa), plosin.com (Parker sessions), musicfactsdb.com (aggregator, used for track lengths and a few dates), margaretwhiting.com and JazzStandards.com "Listen and Compare" lists. Some Wikipedia titles returned 404 and were retried with other titles or replaced by search results. No site answered 429; DAHR answered 403 once. Rows marked "(snippet)" were not opened. No fetched page contained instructions aimed at the agent. One earlier-recording candidate was found: Jimmy Dorsey's "All or Nothing at All" (see #387).
 
 ## Checker notes
 - #382: first recording year (1960) precedes JazzStandards.com's year (1962); the song was written in 1960.
