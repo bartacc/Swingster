@@ -371,8 +371,10 @@ function playingScreen(): void {
       `<section class="deck">
         ${pack(null)}
         <div class="info mystery">
-          <h1 class="title">Name that standard.</h1>
-          <p class="lede">Listen. Guess the tune, the band and the year. Then reveal.</p>
+          <div class="head">
+            <h1 class="title">Name that standard.</h1>
+            <p class="lede">Listen. Guess the tune, the band and the year. Then reveal.</p>
+          </div>
           <div class="actions">
             <button class="big" id="reveal">Reveal <kbd>R</kbd></button>
           </div>
@@ -389,9 +391,11 @@ function playingScreen(): void {
       `<section class="deck">
         ${pack(coverUrl)}
         <div class="info">
-          <p class="eyebrow">${esc(r.genre)}</p>
-          <h1 class="title ${song.title.length > 22 ? 'long' : ''}">${esc(song.title)}</h1>
-          <p class="performer">${esc(r.performer)}</p>
+          <div class="head">
+            <p class="eyebrow">${esc(r.genre)}</p>
+            <h1 class="title ${song.title.length > 22 ? 'long' : ''}">${esc(song.title)}</h1>
+            <p class="performer">${esc(r.performer)}</p>
+          </div>
           <div class="date">
             <span class="year">${recordingYear(r)}</span>
             <span class="day">${day ? esc(day) : 'Recorded'}${r.location ? `<small>${esc(r.location)}</small>` : ''}</span>

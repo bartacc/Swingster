@@ -145,14 +145,17 @@ kbd { font: 600 10px/1 Inter, sans-serif; border: 1px solid currentColor; border
 
 /* ---------- playing screen ---------- */
 .deck { display: grid; grid-template-columns: auto minmax(0, 440px); gap: clamp(20px, 4vw, 48px); align-items: center; }
-.info { display: grid; gap: 10px; min-width: 0; }
+/* One vertical rhythm: the heading lines sit close together (6px); every block after them (date, verdict,
+   each button, the playback bar) is --rhythm apart. */
+.info { --rhythm: 16px; display: grid; gap: var(--rhythm); min-width: 0; }
+.head { display: grid; gap: 6px; }
 .eyebrow { margin: 0; font: 700 12px/1 Inter, sans-serif; letter-spacing: 0.22em; text-transform: uppercase; color: var(--c-accent); }
 .title { margin: 0; font: 400 clamp(28px, min(4.6vw, 7vh), 58px)/0.95 'Archivo Black', sans-serif; letter-spacing: -0.035em; overflow-wrap: anywhere; }
 .title.long { font-size: clamp(24px, min(3.6vw, 5.4vh), 44px); }
 .mystery .title { font-family: 'Special Elite', monospace; letter-spacing: 0; }
 .performer { margin: 0; font: 400 clamp(16px, 2vw, 21px)/1.15 'Archivo Black', sans-serif; color: var(--c-accent); }
 /* The recording date is the headline fact: a big year with the day and place beside it. */
-.date { display: flex; align-items: center; gap: 14px; margin-top: 6px; padding: 10px 0; border-top: 2px solid var(--c-accent); border-bottom: 2px solid var(--c-accent); }
+.date { display: flex; align-items: center; gap: 14px; padding: 10px 0; border-top: 2px solid var(--c-accent); border-bottom: 2px solid var(--c-accent); }
 .date .year { font: 400 clamp(44px, min(7vw, 10vh), 84px)/0.85 'Archivo Black', sans-serif; color: var(--c-accent); letter-spacing: -0.04em; }
 .date .day { font: 700 clamp(14px, 1.6vw, 18px)/1.25 Inter, sans-serif; }
 .date .day small { display: block; font-weight: 500; font-size: 0.82em; opacity: 0.8; }
@@ -164,12 +167,14 @@ kbd { font: 600 10px/1 Inter, sans-serif; border: 1px solid currentColor; border
 .verdict.unknown { background: #5c5852; }
 .first .verdict { width: 100%; justify-content: center; padding: 10px 14px; }
 /* In the info column the buttons fill the column, one per row. */
-.info .actions { margin-top: 6px; display: grid; grid-template-columns: 1fr; gap: 10px; }
+.info .actions { display: grid; grid-template-columns: 1fr; gap: var(--rhythm); }
+/* The big button's 7px drop shadow sits below its box; make room for it so the visible gaps match. */
+.info .actions .big { margin-bottom: 7px; }
 .info .actions > * { width: 100%; justify-content: center; }
 
 /* Playback: a slim bar under the buttons. */
 /* Play button, seek line and volume share one centre line; the times sit on their own row under the seek line. */
-.transport { display: grid; grid-template-columns: auto 1fr 84px; align-items: center; gap: 2px 12px; margin-top: 6px; }
+.transport { display: grid; grid-template-columns: auto 1fr 84px; align-items: center; gap: 2px 12px; }
 .round { width: 38px; height: 38px; border-radius: 50%; border: 2px solid var(--c-ink); background: transparent; color: var(--c-ink); font-size: 13px; cursor: pointer; }
 .seek, .volume { width: 100%; accent-color: var(--c-accent); margin: 0; }
 .times { grid-column: 2; display: flex; justify-content: space-between; font-size: 11px; opacity: 0.75; font-variant-numeric: tabular-nums; }
@@ -220,7 +225,7 @@ kbd { font: 600 10px/1 Inter, sans-serif; border: 1px solid currentColor; border
   .top-right .counter { display: none; }
   .deck { width: 100%; grid-template-columns: 1fr; justify-items: center; gap: 16px; }
   /* Everything in the column stretches to its full width (the year block included); text stays centred. */
-  .info { width: 100%; max-width: 440px; justify-items: stretch; text-align: center; gap: 8px; }
+  .info { --rhythm: 12px; width: 100%; max-width: 440px; justify-items: stretch; text-align: center; }
   .big { padding: 15px 24px; }
   .date, .first, .actions { justify-content: center; }
   .transport { width: 100%; grid-template-columns: auto 1fr; }
