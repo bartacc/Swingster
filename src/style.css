@@ -193,7 +193,7 @@ kbd { font: 600 10px/1 Inter, sans-serif; border: 1px solid currentColor; border
 .drawer-open .drawer { transform: none; }
 .drawer[hidden], .scrim[hidden] { display: none; }
 .d-head { position: sticky; top: 0; display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; padding: 22px 0 14px; background: var(--c-bg); border-bottom: 2px solid var(--c-accent); z-index: 1; }
-.d-head h2 { margin: 6px 0 0; font: 400 28px/1.05 'Archivo Black', sans-serif; letter-spacing: -0.03em; }
+.d-head h2 { margin: 4px 0 0; font: 400 28px/1.05 'Archivo Black', sans-serif; letter-spacing: -0.03em; }
 .close { flex: none; width: 38px; height: 38px; border-radius: 50%; border: 2px solid var(--c-ink); background: transparent; color: var(--c-ink); font-size: 16px; cursor: pointer; }
 .drawer section { padding: 18px 0 4px; }
 .drawer h3 { margin: 0 0 10px; font: 700 12px/1 Inter, sans-serif; letter-spacing: 0.2em; text-transform: uppercase; color: var(--c-accent); }

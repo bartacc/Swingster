@@ -1,6 +1,6 @@
 import './style.css';
 import { handleCallback, hasClientId, isLoggedIn, login, logout } from './auth';
-import { formatDate, genreStats, recordingYear, Session, songs, yearBounds, type Pick } from './catalog';
+import { formatDate, genreStats, isPlayable, recordingYear, Session, songs, yearBounds, type Pick } from './catalog';
 import { iconImg } from './icons';
 import { parseLineup } from './lineup';
 import { SwingPlayer, type PlaybackInfo } from './player';
@@ -489,7 +489,7 @@ function drawerHtml(p: Pick): string {
     : `Written by <b>${esc(list(song.music))}</b>`;
   return `
     <header class="d-head">
-      <div><p class="eyebrow">#${song.rank} on JazzStandards.com · ${song.year ?? 'Traditional'}</p><h2>${esc(song.title)}</h2></div>
+      <h2>${esc(song.title)}</h2>
       <button class="close" id="close" aria-label="Close">✕</button>
     </header>
     <section>
@@ -514,7 +514,7 @@ function drawerHtml(p: Pick): string {
     </section>
     <section>
       <h3>The tune</h3>
-      <p>${writers}</p>
+      <p>${writers}${song.year ? ` in ${song.year}` : ''}.</p>
       ${song.origin ? `<p class="muted">${esc(song.origin)}</p>` : ''}
       ${song.facts.length ? `<ul class="facts">${song.facts.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
     </section>
@@ -640,8 +640,10 @@ async function boot(): Promise<void> {
   if (import.meta.env.DEV && params.get('preview') === 'start') return startScreen();
   if (import.meta.env.DEV && params.has('preview')) {
     preview = true;
+    // A tune with no playable recording yet falls back to a random pick instead of crashing.
     const song = songs.find((s) => s.id === params.get('song'));
-    const pick = song ? { song, recording: song.recordings[Number(params.get('rec') ?? 0)] ?? song.recordings[0] } : session.next();
+    const recs = song?.recordings.filter(isPlayable) ?? [];
+    const pick = song && recs.length ? { song, recording: recs[Number(params.get('rec') ?? 0)] ?? recs[0] } : session.next();
     previewNext(pick);
     if (params.has('reveal')) reveal();
     return;
