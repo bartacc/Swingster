@@ -1,96 +1,114 @@
+/* The admin dashboard in the player's "LP sleeve" look (src/style.css): brown sleeve background, cream
+   ink, gold accents, Archivo Black for the brand and big numbers. Toggles look like the player's genre
+   chips (solid cream when on), secondary buttons like its outlined pills. */
 :root {
-  --bg: #f6f1e7;
-  --surface: #fffaf0;
-  --ink: #1c1915;
-  --muted: #6d6458;
-  --line: #e2d8c6;
-  --accent: #c2410c;
-  --accent-ink: #fff;
-  --hover: rgb(194 65 12 / 0.06);
-  color-scheme: light;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #12100e;
-    --surface: #1c1916;
-    --ink: #f1e9dc;
-    --muted: #a59a8a;
-    --line: #342e28;
-    --accent: #f08a3c;
-    --accent-ink: #1a0f05;
-    --hover: rgb(240 138 60 / 0.08);
-    color-scheme: dark;
-  }
+  --c-bg: #2a2420;
+  --c-ink: #efe4cc;
+  --c-accent: #d9a54a;
+  --muted: color-mix(in srgb, var(--c-ink) 68%, var(--c-bg));
+  --line: color-mix(in srgb, var(--c-ink) 18%, transparent);
+  --soft: color-mix(in srgb, var(--c-ink) 7%, transparent);
+  color-scheme: dark;
 }
 
 * { box-sizing: border-box; }
 html, body { margin: 0; }
-body { background: var(--bg); color: var(--ink); font: 15px/1.5 Inter, system-ui, sans-serif; }
-a { color: var(--accent); }
+body { background: var(--c-bg); color: var(--c-ink); font: 15px/1.5 Inter, system-ui, sans-serif; }
+a { color: var(--c-accent); }
 .muted { color: var(--muted); }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 
-#admin { max-width: 860px; margin: 0 auto; padding: 0 16px 24px; }
+#admin { max-width: 880px; margin: 0 auto; padding: 0 24px 24px; }
 
-.top { display: flex; align-items: center; justify-content: space-between; padding: 22px 0 16px; gap: 12px; }
-.brand { font: 28px/1 'DM Serif Display', Georgia, serif; }
-.brand span { color: var(--accent); }
-.badge { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; }
+/* Header: the player's brand, with "admin" in gold, and a quiet read-only tag. */
+.top { display: flex; align-items: center; justify-content: space-between; padding: 18px 0 20px; gap: 12px; }
+.brand { font: 400 24px/1 'Archivo Black', sans-serif; letter-spacing: -0.02em; display: flex; align-items: center; gap: 10px; }
+.brand::before {
+  content: ''; width: 24px; height: 24px; border-radius: 50%; flex: none;
+  background: radial-gradient(circle, var(--c-bg) 0 8%, var(--c-accent) 9% 30%, #0e0d0c 31%);
+}
+.brand span { color: var(--c-accent); }
+.badge { font: 700 11px/1 Inter, sans-serif; text-transform: uppercase; letter-spacing: 0.2em; color: var(--muted); border: 2px dashed var(--line); border-radius: 999px; padding: 6px 12px; white-space: nowrap; }
 
-.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 18px; }
-.stats div { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; }
-.stats b { font-size: 24px; font-variant-numeric: tabular-nums; }
+/* Totals: big gold numbers between gold rules, like the year on the reveal screen. */
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); margin-bottom: 20px; border-top: 2px solid var(--c-accent); border-bottom: 2px solid var(--c-accent); }
+.stats div { padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; }
+.stats div + div { border-left: 1px solid var(--line); }
+.stats b { font: 400 clamp(26px, 4vw, 38px)/0.9 'Archivo Black', sans-serif; color: var(--c-accent); letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
 .stats span { color: var(--muted); font-size: 13px; }
 
-.controls { display: flex; gap: 10px; flex-wrap: wrap; position: sticky; top: 0; background: var(--bg); padding: 10px 0; z-index: 2; }
+/* Search and the Billed / Billed + featured switch stick to the top while scrolling. */
+.controls { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; position: sticky; top: 0; background: var(--c-bg); padding: 12px 0; z-index: 2; }
 .search { flex: 1 1 260px; }
-.search input { width: 100%; font: inherit; font-size: 16px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); }
-.search input:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
-.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--surface); }
-.seg button { font: inherit; font-size: 14px; border: 0; background: none; color: var(--muted); padding: 0 14px; cursor: pointer; min-height: 42px; }
-.seg button[aria-checked='true'] { background: var(--accent); color: var(--accent-ink); font-weight: 600; }
+.search input {
+  width: 100%; font: inherit; font-size: 16px; padding: 11px 18px; border-radius: 999px;
+  border: 2px solid var(--line); background: var(--soft); color: var(--c-ink);
+}
+.search input::placeholder { color: var(--muted); }
+.search input:focus { outline: none; border-color: var(--c-ink); }
+.seg { display: inline-flex; gap: 8px; }
+.seg button {
+  font: 700 14px/1 Inter, sans-serif; border-radius: 999px; cursor: pointer; min-height: 44px; padding: 0 16px;
+  border: 2px dashed var(--line); background: transparent; color: var(--muted);
+}
+.seg button:hover { border-color: var(--c-ink); color: var(--c-ink); }
+.seg button[aria-checked='true'] { background: var(--c-ink); border-style: solid; border-color: var(--c-ink); color: var(--c-bg); }
+.seg button[aria-checked='true']::before { content: '✓ '; }
+.seg button:focus-visible, .more:focus-visible, .all-songs > summary:focus-visible, #list summary.row:focus-visible { outline: 3px solid var(--c-accent); outline-offset: 2px; }
 
-.explain p { margin: 0 0 14px; font-size: 13px; color: var(--muted); max-width: 70ch; }
-.explain b { color: var(--ink); font-weight: 600; }
+.explain p { margin: 0 0 16px; font-size: 13px; color: var(--muted); max-width: 72ch; }
+.explain b { color: var(--c-ink); font-weight: 700; }
 
-.summary { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin: 6px 0 18px; }
-.answer { font-size: 18px; }
-.answer b { font: 40px/1 'DM Serif Display', Georgia, serif; font-variant-numeric: tabular-nums; }
-.summary p { margin: 6px 0 0; font-size: 14px; }
-.summary p b { color: var(--ink); font-weight: 500; }
-.all-songs { margin-top: 10px; }
-.all-songs > summary { cursor: pointer; color: var(--accent); font-size: 14px; }
+/* Search result: the total in the same big gold type. */
+.summary { padding: 16px 0 18px; margin: 4px 0 20px; border-top: 2px solid var(--c-accent); border-bottom: 2px solid var(--c-accent); }
+.answer { font-size: 18px; font-weight: 700; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.answer b { font: 400 52px/0.85 'Archivo Black', sans-serif; color: var(--c-accent); letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+.answer .muted { font-weight: 500; }
+.summary p { margin: 10px 0 0; font-size: 14px; }
+.summary p b { color: var(--c-ink); font-weight: 700; }
+.all-songs { margin-top: 12px; }
+.all-songs > summary { cursor: pointer; color: var(--c-accent); font-weight: 700; font-size: 14px; }
 
-.row { display: grid; grid-template-columns: 40px 1fr 70px 90px; gap: 10px; align-items: baseline; padding: 9px 10px; }
-.row.head { font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); border-bottom: 1px solid var(--line); }
+/* The artist table. */
+.row { display: grid; grid-template-columns: 40px 1fr 70px 96px; gap: 10px; align-items: baseline; padding: 10px 12px; }
+.row.head { font: 700 12px/1 Inter, sans-serif; text-transform: uppercase; letter-spacing: 0.2em; color: var(--c-accent); border-bottom: 2px solid var(--c-accent); }
 .pos { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 13px; }
 .num { text-align: right; font-variant-numeric: tabular-nums; }
 #list details { border-bottom: 1px solid var(--line); }
-#list summary.row { cursor: pointer; list-style: none; }
+#list summary.row { cursor: pointer; list-style: none; border-radius: 10px; }
 #list summary.row::-webkit-details-marker { display: none; }
-#list summary.row:hover { background: var(--hover); }
-#list details[open] > summary.row { background: var(--hover); }
-.name { font-weight: 500; min-width: 0; }
+#list summary.row:hover, #list details[open] > summary.row { background: var(--soft); }
+.name { font-weight: 700; min-width: 0; }
 .name small { display: block; font-weight: 400; color: var(--muted); font-size: 12px; }
-.row > .num:nth-child(3) { font-weight: 600; }
-.detail { padding: 2px 10px 14px 60px; }
+.row > .num:nth-child(3) { font: 400 17px/1 'Archivo Black', sans-serif; color: var(--c-accent); }
+.row.head > .num:nth-child(3) { font: inherit; }
+.detail { padding: 4px 12px 16px 62px; }
 
-.songs { list-style: none; padding: 0; margin: 8px 0 0; display: flex; flex-direction: column; gap: 10px; }
-.song { font-weight: 500; }
-.rank { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
-.songs ul { list-style: none; padding: 0 0 0 14px; margin: 2px 0 0; border-left: 2px solid var(--line); }
+/* Songs under an artist (and under a search result). */
+.songs { list-style: none; padding: 0; margin: 8px 0 0; display: flex; flex-direction: column; gap: 12px; }
+.song { font-weight: 700; }
+.rank { color: var(--muted); font-size: 12px; font-weight: 500; font-variant-numeric: tabular-nums; }
+.songs ul { list-style: none; padding: 0 0 0 14px; margin: 4px 0 0; border-left: 2px solid var(--c-accent); }
 .songs ul li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 12px; font-size: 14px; padding: 2px 0 2px 8px; }
 .meta { color: var(--muted); font-size: 13px; white-space: nowrap; }
 
-.more { display: block; margin: 16px auto 0; font: inherit; font-size: 14px; padding: 8px 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); cursor: pointer; }
-.foot { color: var(--muted); font-size: 13px; margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--line); }
+.more {
+  display: block; margin: 20px auto 0; padding: 12px 20px; border-radius: 999px; cursor: pointer;
+  font: 700 14px/1 Inter, sans-serif; border: 2px solid var(--c-ink); background: transparent; color: var(--c-ink);
+}
+.more:hover { background: var(--c-ink); color: var(--c-bg); }
+.foot { font-size: 12px; color: var(--muted); margin-top: 32px; padding: 14px 0 6px; border-top: 1px solid var(--line); }
 
 @media (max-width: 560px) {
-  .stats b { font-size: 20px; }
-  .row { grid-template-columns: 28px 1fr 52px 52px; gap: 8px; padding: 9px 4px; }
+  #admin { padding: 0 16px 24px; }
+  .stats div { padding: 12px 10px; }
+  .stats b { font-size: 24px; }
+  .seg { width: 100%; }
+  .seg button { flex: 1; padding: 0 10px; }
+  .row { grid-template-columns: 28px 1fr 52px 52px; gap: 8px; padding: 10px 4px; }
   .row.head .num:last-child { font-size: 0; }
   .row.head .num:last-child::after { content: 'Recs'; font-size: 12px; }
-  .detail { padding: 2px 4px 14px 36px; }
+  .detail { padding: 4px 4px 16px 36px; }
   .meta { white-space: normal; }
+  .answer b { font-size: 44px; }
 }
