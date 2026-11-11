@@ -281,3 +281,49 @@ Coltrane trio sidemen from general knowledge of *Lush Life*; confirm.
 | King/Groody, "Sometimes I'm Happy" | `1927-04-12` | DAHR and CJS date; CJS's prose ("two days after the NY premiere") contradicts it. |
 | Ellington, "C Jam Blues" | `1942-01-21`, Chicago | DAHR; not Hollywood. |
 | Gillespie, "Gee Baby" | `1964-07-05` | CJS; JS says 1963 for *Dizzy for President*. Doubtful — check. |
+
+## Spotify matching
+
+Done 2026-11-11 with `tracks:search` (92 query lines in one call, plus a 4-line re-search of candidates that found nothing; no DAILY CAP or RATE LIMITED; no query lines left unrun). Candidates marked year-only, release-only or unverified in the table above were not searched. Matches use the album/label release that holds the session, plus track length; Spotify release dates were not used.
+
+### 141. Moonlight in Vermont (12)
+Matched: Whiting/Butterfield (Capitol Collectors Series, 3:12; titled "1945 Version" — the 1944 session, slightly doubtful), King Cole Trio (Instrumental Classics, 3:14), Smith/Getz (Complete Roost Recordings, 3:15), McPartland (On Savoy, 3:04; All My Life is 2:59, a different transfer), Mulligan/Baker (Complete Gerry Mulligan Quartet with Chet Baker, 4:10, track title names Jan 3, 1953), Betty Carter (Meet Betty Carter and Ray Bryant, 3:26), Ella and Louis (Ella and Louis, 3:42), Holiday (Billie Holiday For Lovers, 3:47, compiles Songs for Distingué Lovers), Sinatra (Come Fly with Me Expanded, 3:32), Jamal (Cross Country Tour, 3:09), Getz (Reflections, 2:25), Pass (Unforgettable, 3:28).
+
+### 142. Sweet and Lovely (6)
+Matched: Lombardo (Hits Collection Vol. 1 1927-37, 3:14; budget compilation, only a plausible provenance), Crosby (Classic Crosby 1930-1934, 3:03), Monk Trio (Thelonious Monk Trio, 3:30), Cecil Taylor (Jazz Advance, 6:39), Bill Evans (Explorations, 5:52), Monk 1962 (Monk's Dream, 7:52).
+Left out: Arnheim/Novis (only a 3:59 transfer, too long for the 78), Ella (no session date).
+
+### 143. Gone with the Wind (8)
+Matched: Maxine Sullivan (Selected Hits Vol. 1, 2:45; budget compilation), Heidt (Hits Collection 1937-45, 2:56), Tatum (Finest Hour, 2:50), Getz (Complete Roost, 2:56), Clifford Brown (Jazz Immortal RVG, 3:40), Brubeck (Gone with the Wind, 6:21), Wes Montgomery (Incredible Jazz Guitar, 6:24), Ella in Berlin (2:34).
+Left out: Lombardo 1937 and Ben Webster/Kenny Drew 1965 (not found, searched twice), Julie London (year only). The first recording is not on Spotify.
+
+### 144. Old Folks (6)
+Matched: Clinton/Wain (All The Hits And More 1937-48, 3:08), Mildred Bailey (Complete Columbia Recording Sessions Vol. 2 - 1938, 2:58), Byas (Savoy Jam Party, 3:02), Dorham (Quiet Kenny, 5:13), Jimmy Smith (Open House, 4:48), Miles Davis (Someday My Prince Will Come, 5:14).
+Left out: Crosby (not found, searched twice), Wes Montgomery/Harold Land (unissued, no date) and Keith Jarrett (no session date).
+
+### 145. Three Little Words (8)
+Matched: Ellington/Rhythm Boys (Ellington In Order Vol. 3, take 1, 3:05), Ethel Waters (Selected Favorites Vol. 9, 3:08), Ella 1941 (Complete Jazz Series 1940-1941, track dated 01-08-41), Kansas City Six (The Best of Lester Young, 2:52), Getz/Peterson (6:39), Jackson/Coltrane (Bags & Trane, 7:27), Willis Jackson/McDuff (Together Again!, 4:59), Carmen McRae (Something To Swing About, 1:51).
+Left out: Claude Hopkins (only "Live" and generic compilation hits, unclear which is the 1934 session), Sonny Rollins (Impulse! 6:57 is the 1965 session; the 1964 RCA track could not be confirmed), Branford Marsalis (month-only date, not searched).
+
+### 146. Flamingo (11)
+Matched: Ellington (Never No Lament, 3:22), Heywood (Complete Jazz Series 1944, track dated 05-26-44), Ellington/Strayhorn (Great Times!, 2:56), Bostic (The Best Of Bostic, 2:42; budget compilation), Benny Carter (Verve Story, 2:50), Getz (Stan Getz and the Cool Sounds, 7:36), Mingus (Tijuana Moods, 5:34), Jimmy Smith (The Sermon!, 8:02), McRae (Birds of a Feather, 3:43), Peterson/Grappelli (Peterson-Grappelli Quartet Vol. 1, 5:36; not the "Jazz in Paris" album named in the table), Gibbs (The Latin Connection, 4:41).
+Left out: Brubeck Newport 1958 (the CJS date 1958-07-28 looks inconsistent with the festival's early-July dates).
+
+### 147. Like Someone in Love (5)
+Matched: Crosby (The Best Of Bing Crosby, 3:05), Chet Baker (Chet Baker Sings, 2:26), Getz (The Steamer, 6:30), Coltrane (Lush Life, 4:57), Blakey (Like Someone in Love, 8:04).
+Left out: Dinah Shore (only budget compilation), Ella, Art Farmer, Dolphy/Little and Björk (no session date).
+
+### 148. C Jam Blues (4)
+Matched: Barney Bigard "C" Blues (The Great Ellington Units, 2:51), Armstrong All Stars (Satchmo at Symphony Hall, 3:30), Ellington/Armstrong "Duke's Place" (The Great Summit, 5:03), Oscar Peterson (Night Train, 3:23).
+Left out: Ellington 1942-01-21 (not found, searched twice), Peterson JATP 1952 (no match), Clark Terry and Mingus (no session date).
+
+### 149. Sometimes I'm Happy (9)
+Matched: Roger Wolfe Kahn (Ain't She Sweet? The Original Charleston 1927, 2:56; compilation), Goodman 1935 (The Birth Of Swing, 3:45), Goodman Carnegie Hall (4:13), Lester Young (Complete Keynote Collection 1, 3:06), Bud Powell (Jazz Giant, 3:38), King Pleasure (2:56), McRae (By Special Request, 2:32), Bennie Green (Blows His Horn, 3:54), Jimmy Smith (Softly as a Summer Breeze, 8:23).
+Left out: Arden/Ohman and King/Groody (no Spotify track), Joe Williams (month only) and Sun Ra (not searched).
+
+### 150. Gee Baby, Ain't I Good to You (8)
+Matched: McKinney's Cotton Pickers (The Band Don Redman Built, 3:27), Chu Berry (Leon "Chu" Berry Vol. 2, 4:12), King Cole Trio (Complete Capitol Recordings, 2:56), Billie Holiday 1957 (Billie Holiday For Lovers, 5:34), Turrentine/Three Sounds (Blue Hour, 5:23), Blakey (Impulse!, 4:58), Kenny Burrell (Midnight Blue, 4:25), Diana Krall (All for You, 4:07).
+Left out: Basie 1944 (V-Disc not identifiable), Holiday 1946 JATP (not found), Gillespie (date doubtful), Cassandra Wilson (month only, not searched).
+
+### Query lines not run
+None; the search finished without DAILY CAP.

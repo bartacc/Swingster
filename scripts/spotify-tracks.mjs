@@ -63,6 +63,8 @@ const KNOWN_OK = {
   'it-dont-mean-a-thing--stephane-grappelli-hot-four-1935': 'Django Reinhardt\'s chronological Djangology 1934-1935; Spotify credits Django, the Hot Club Quintet and the composer instead of Grappelli\'s Hot Four.',
   'dont-get-around-much-anymore--duke-ellington-never-no-lament-1940': 'Recorded as the instrumental "Never No Lament", the tune\'s first form.',
   'mack-the-knife--sonny-rollins-moritat-1956': 'Saxophone Colossus titles it "Moritat", the song\'s German name.',
+  'c-jam-blues--barney-bigard-1941': 'The first recording was issued as "C" Blues.',
+  'c-jam-blues--duke-ellington-louis-armstrong-1961': '"Duke\'s Place" is C Jam Blues with lyrics.',
   'do-nothin-till-you-hear-from-me--duke-ellington-1940': 'Recorded as the instrumental "Concerto for Cootie", the tune\'s first form.',
   'pennies-from-heaven--jj-johnson-1955':
     'Spotify dates the album to the 1954 10-inch LP; this 1955 track was added on the 12-inch edition.',
