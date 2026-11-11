@@ -14,5 +14,5 @@
     "skipLibCheck": true,
     "noEmit": true
   },
-  "include": ["src", "admin", "vite.config.ts", "vite.admin.config.ts"]
+  "include": ["src", "admin", "prototypes", "vite.config.ts", "vite.admin.config.ts"]
 }

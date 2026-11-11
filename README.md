@@ -39,6 +39,13 @@ Keyboard: `Space` play/pause · `R` reveal · `N` next tune (after reveal).
 Dev-only layout preview without Spotify: `http://127.0.0.1:5173/?preview&song=caravan&rec=0&reveal`,
 or `http://127.0.0.1:5173/?preview=start` for the start screen with the genre and year pickers.
 
+### Visual prototypes
+
+`prototypes/` holds experimental visual themes (neon juke joint, era posters, a cover kaleidoscope and a
+bandstand) that react to a simulated swing beat, the recording's era and the album cover's colours. They
+run on the normal dev server and `npm run build` leaves them out. With `npm run dev` running, open
+<http://127.0.0.1:5173/prototypes/>.
+
 ### Admin dashboard
 
 A separate, read-only dashboard shows how many supported songs (tunes with a playable recording) each
