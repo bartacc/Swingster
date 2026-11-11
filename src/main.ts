@@ -129,10 +129,20 @@ function shell(inner: string, fit = false): void {
     </footer>`;
 }
 
+/** The blank record label: a band across it, the name, a ring of small text and a big "?". */
+const LABEL_ART = `<svg class="label-art" viewBox="0 0 100 100" aria-hidden="true">
+  <defs><path id="label-ring" d="M 14 50 A 36 36 0 0 0 86 50" /></defs>
+  <circle class="ground" cx="50" cy="50" r="50" />
+  <rect class="band" x="0" y="20" width="100" height="17" />
+  <text class="word" x="50" y="32.5" text-anchor="middle">SWINGSTER</text>
+  <text class="q" x="34" y="66" text-anchor="middle">?</text>
+  <text class="ring"><textPath href="#label-ring" startOffset="50%" text-anchor="middle">NAME THAT STANDARD</textPath></text>
+</svg>`;
+
 /** The sleeve with the record sliding out of it: a blank paper sleeve, or the album cover. */
 function pack(cover: string | null, small = false): string {
   const front = cover ? `<div class="front cover"><img src="${esc(cover)}" alt="" /></div>` : '<div class="front paper"></div>';
-  const label = cover ? `<img src="${esc(cover)}" alt="" />` : '?';
+  const label = cover ? `<img src="${esc(cover)}" alt="" />` : LABEL_ART;
   return `<div class="pack ${small ? 'small' : ''}" aria-hidden="true"><div class="disc" id="disc"><div class="label">${label}</div></div>${front}</div>`;
 }
 
