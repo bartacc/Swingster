@@ -67,6 +67,10 @@ const KNOWN_OK = {
   'pennies-from-heaven--jj-johnson-1955':
     'Spotify dates the album to the 1954 10-inch LP; this 1955 track was added on the 12-inch edition.',
 };
+// Other spellings Spotify uses for a whole tune's title (song id → title), checked like the catalog title.
+const TITLE_ALIASES = {
+  'in-a-mellotone': 'In a Mellow Tone',
+};
 const mode = process.argv[2];
 const filter = process.argv[3];
 const marketQ = market ? `&market=${market}` : '';
@@ -102,6 +106,7 @@ if (mode === 'find') {
     // Words of the title (or of the alternate title in parentheses) that must appear in the track name.
     const titleWords = norm(song.title.replace(/\(.*\)/, '')).split(' ').filter((w) => w.length > 2 && w !== 'the');
     const altWords = norm((song.title.match(/\((.*)\)/) ?? ['', ''])[1]).split(' ').filter((w) => w.length > 2);
+    const aliasWords = norm(TITLE_ALIASES[song.id] ?? '').split(' ').filter((w) => w.length > 2);
     for (const r of song.recordings) {
       if (ids.has(r.id)) issues0.push(`duplicate recording id ${r.id}`);
       ids.add(r.id);
@@ -117,7 +122,7 @@ if (mode === 'find') {
       const d = describe(t);
       const issues = issues0.splice(0);
       const name = norm(t.name);
-      const titleOk = [titleWords, altWords].some((ws) => ws.length && ws.every((w) => name.includes(w)));
+      const titleOk = [titleWords, altWords, aliasWords].some((ws) => ws.length && ws.every((w) => name.includes(w)));
       if (!titleOk && !(r.originalRelease ?? '').includes(t.name)) issues.push(`title "${t.name}"`);
       const allWords = norm(r.performer).split(' ').filter((w) => !['orchestra', 'quartet', 'quintet', 'trio', 'sextet', 'with', 'and', 'his', 'band', 'the'].includes(w));
       // Ignore short words, unless the name has only short words ("Sun Ra").
