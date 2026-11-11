@@ -1,37 +1,11 @@
-// The look of the playing screen ("LP sleeve"): colours taken from the album cover, with an era palette for
-// each recording year as the fallback for black-and-white covers.
+// The look of the playing screen ("LP sleeve"): after Reveal the page takes its colours from the album
+// cover. Black-and-white covers (common for 1920s–50s reissues) keep the page black and white too.
 //
 // Secrecy: nothing here may reach the screen before Reveal. main.ts applies the cover colours only once the
 // tune is revealed; until then every tune gets the same sleeve colours.
 //
 // Nothing moves to the beat: Spotify answers this app's audio-features and audio-analysis requests (the
 // only tempo data it has) with 403, and the audio is DRM-protected, so the page can't measure it either.
-
-// ---------- eras ----------
-
-export interface Era {
-  id: 'jazz-age' | 'swing-era' | 'bebop' | 'sleeve' | 'fusion';
-  name: string;
-  years: string;
-  /** Hand-picked era palette, used after Reveal when the cover has no usable colour (or hasn't loaded). */
-  colors: { bg: string; ink: string; accent: string; accent2: string };
-}
-
-export const ERAS: Era[] = [
-  { id: 'jazz-age', name: 'The Jazz Age', years: '1917–1934', colors: { bg: '#14110b', ink: '#f3e6c4', accent: '#d4a640', accent2: '#3f7a6d' } },
-  { id: 'swing-era', name: 'The Swing Era', years: '1935–1945', colors: { bg: '#f2e4c8', ink: '#1d2440', accent: '#c8322b', accent2: '#1d4f91' } },
-  { id: 'bebop', name: 'Bebop', years: '1946–1954', colors: { bg: '#16161a', ink: '#f5f1e8', accent: '#f2c230', accent2: '#e2433b' } },
-  { id: 'sleeve', name: 'The LP Sleeve Era', years: '1955–1968', colors: { bg: '#0f2a3d', ink: '#ffffff', accent: '#3fb5d9', accent2: '#f28c28' } },
-  { id: 'fusion', name: 'Fusion & Beyond', years: '1969–today', colors: { bg: '#2a0f3d', ink: '#fff4e0', accent: '#ff5fa2', accent2: '#ffd23f' } },
-];
-
-export function eraFor(year: number): Era {
-  if (year < 1935) return ERAS[0];
-  if (year < 1946) return ERAS[1];
-  if (year < 1955) return ERAS[2];
-  if (year < 1969) return ERAS[3];
-  return ERAS[4];
-}
 
 // ---------- palette ----------
 
@@ -44,9 +18,7 @@ export interface Palette {
   vibrant2: string;
   dark: string;
   light: string;
-  /** Up to 6 representative colours, most common first. */
-  swatches: string[];
-  /** True when the cover is basically black and white (common for 1920s–50s reissues). */
+  /** True when the cover is basically black and white: its "vibrant" colours are then too weak to use. */
   mono: boolean;
 }
 
@@ -72,7 +44,7 @@ function fromHsl(h: number, s: number, l: number): RGB {
   return [f(0) * 255, f(8) * 255, f(4) * 255];
 }
 
-export function loadImage(url: string): Promise<HTMLImageElement> {
+function loadImage(url: string): Promise<HTMLImageElement> {
   return new Promise((resolve, reject) => {
     const img = new Image();
     img.crossOrigin = 'anonymous';
@@ -114,25 +86,26 @@ export async function extractPalette(url: string): Promise<Palette> {
   // Boost vibrant colours so they read as "neon" even when the cover is muted.
   const boost = (c: { hsl: [number, number, number] }, l = 0.58): string => hex(fromHsl(c.hsl[0], Math.max(0.7, c.hsl[1]), l));
   const byLight = [...colors].sort((a, b) => a.hsl[2] - b.hsl[2]);
-  const vibrant = mono ? '#e8b04a' : boost(vibrantC);
-  const vibrant2 = vibrant2C && !mono ? boost(vibrant2C) : hex(fromHsl((hsl(hexToRgb(vibrant))[0] + 160) % 360, 0.75, 0.6));
+  const vibrant = boost(vibrantC);
+  // No second distinct hue in the cover: use the first one's complement.
+  const vibrant2 = vibrant2C ? boost(vibrant2C) : hex(fromHsl((vibrantC.hsl[0] + 160) % 360, 0.75, 0.6));
   return {
     dominant: hex(dominant.rgb),
     vibrant,
     vibrant2,
     dark: hex(fromHsl(byLight[0].hsl[0], Math.min(byLight[0].hsl[1], 0.5), Math.min(byLight[0].hsl[2], 0.1))),
     light: hex(fromHsl(byLight[byLight.length - 1].hsl[0], Math.min(byLight[byLight.length - 1].hsl[1], 0.4), Math.max(byLight[byLight.length - 1].hsl[2], 0.9))),
-    swatches: colors.slice(0, 6).map((c) => hex(c.rgb)),
     mono,
   };
 }
 
-export function hexToRgb(h: string): RGB {
+function hexToRgb(h: string): RGB {
   const n = parseInt(h.slice(1), 16);
   return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
 }
 
 // ---------- contrast ----------
+
 /** WCAG contrast ratio between two hex colours. */
 export function contrast(a: string, b: string): number {
   const lum = (h: string) => {

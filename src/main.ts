@@ -4,7 +4,7 @@ import { formatDate, genreStats, isPlayable, recordingYear, Session, songs, year
 import { iconImg } from './icons';
 import { parseLineup } from './lineup';
 import { SwingPlayer, type PlaybackInfo } from './player';
-import { contrast, eraFor, extractPalette, fetchCover, type Palette } from './theme';
+import { contrast, extractPalette, fetchCover, type Palette } from './theme';
 
 const app = document.querySelector<HTMLDivElement>('#app')!;
 const session = new Session();
@@ -68,21 +68,21 @@ interface Colors {
   accent: string;
 }
 
-/** The plain paper-sleeve colours: every screen before Reveal, whatever is playing. */
+/** The plain paper-sleeve colours: every screen before Reveal, and after it until the cover's colours load. */
 const SLEEVE: Colors = { bg: '#2a2420', ink: '#efe4cc', accent: '#d9a54a' };
 
 /**
- * After Reveal the background is the cover's main colour (the era's, for black-and-white covers), text is
- * black or white, whichever reads better, and the accent is the first cover colour that still reads on it.
- * Before Reveal nothing may depend on the recording, so it's always the sleeve.
+ * After Reveal the background is the cover's main colour, text is black or white, whichever reads better,
+ * and the accent is the first cover colour that still reads on it (else the text colour). A black-and-white
+ * cover stays black and white: its accent is its lightest or darkest tone, never a colour pushed out of a
+ * grey. Before Reveal nothing may depend on the recording, so it's the sleeve (also while the cover loads).
  */
 function themeColors(): Colors {
-  if (!revealed || !current) return SLEEVE;
-  const era = eraFor(recordingYear(current.recording)).colors;
   const p = palette;
-  const bg = p && !p.mono ? p.dominant : era.bg;
+  if (!revealed || !current || !p) return SLEEVE;
+  const bg = p.dominant;
   const ink = contrast('#ffffff', bg) >= contrast('#141414', bg) ? '#ffffff' : '#141414';
-  const inks = [...(p && !p.mono ? [p.vibrant, p.vibrant2, p.light, p.dark] : []), era.accent, era.accent2];
+  const inks = p.mono ? [p.light, p.dark] : [p.vibrant, p.vibrant2, p.light, p.dark];
   return { bg, ink, accent: inks.find((c) => contrast(c, bg) >= 3) ?? ink };
 }
 
