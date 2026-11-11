@@ -149,8 +149,23 @@ export function clientCredentials(id, secret) {
 export async function spotifyGet(path, token) {
   for (let attempt = 0; attempt < 5; attempt++) {
     await turn();
-    const bearer = typeof token === 'function' ? await token() : token;
-    const res = await fetch(`https://api.spotify.com/v1${path}`, { headers: { Authorization: `Bearer ${bearer}` } });
+    let res;
+    try {
+      const bearer = typeof token === 'function' ? await token() : token;
+      res = await fetch(`https://api.spotify.com/v1${path}`, { headers: { Authorization: `Bearer ${bearer}` } });
+    } catch (e) {
+      // A dropped connection (timeout, network down) never reached Spotify: wait a minute and retry
+      // instead of losing the rest of a long batch.
+      const why = e.cause?.code ?? e.message;
+      console.error(`Network error (${why}); retrying in 60 s.`);
+      try {
+        appendFileSync(STATUS_LOG, `${new Date().toISOString()} NETWORK ${path.slice(0, 80)} | ${why}\n`);
+      } catch {
+        /* logging is best-effort */
+      }
+      await sleep(60000);
+      continue;
+    }
     // For a refused request, log Spotify's stated reason too (e.g. QUOTA_EXCEEDED vs a plain rate limit),
     // with the Retry-After header and the start of the response body.
     let body = '';
