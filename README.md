@@ -2,13 +2,15 @@
 
 A blind-listening game for jazz standards. Swingster plays a random recording of one of the
 [1000 jazz standards listed on JazzStandards.com](https://www.jazzstandards.com/compositions/index.htm)
-through Spotify, with no title, artist or artwork shown. Press **Reveal** to see:
+through Spotify, with no title, artist or artwork shown: just a blank paper record sleeve. Press **Reveal**
+to see the album cover (the page takes on its colours) and:
 
-- the tune's title
-- who is playing this version, with key sidemen
+- the tune's title and who is playing this version
 - the **original recording date** of this version (the session date, not a reissue date)
-- whether this is the tune's first recording; if not, who recorded it first, and who wrote it
-- background on the tune, with links to JazzStandards.com and to the sources for every fact
+- whether this is the tune's first recording
+
+**More about the tune & band** opens a panel with the full lineup and who plays what, who recorded the tune
+first, who wrote it, background on the tune, and links to JazzStandards.com and to the sources for every fact.
 
 Then press **Next tune**. Within a browser session, the same recording never plays twice.
 
@@ -34,17 +36,10 @@ npm run dev
 
 Open <http://127.0.0.1:5173>, click **Connect Spotify**, then **Drop the needle**.
 
-Keyboard: `Space` play/pause · `R` reveal · `N` next tune (after reveal).
+Keyboard: `Space` play/pause · `R` reveal · `N` next tune and `I` more about the tune & band (after reveal).
 
 Dev-only layout preview without Spotify: `http://127.0.0.1:5173/?preview&song=caravan&rec=0&reveal`,
 or `http://127.0.0.1:5173/?preview=start` for the start screen with the genre and year pickers.
-
-### Visual prototypes
-
-`prototypes/` holds experimental visual themes (neon juke joint, era posters, a cover kaleidoscope and a
-bandstand) that react to a simulated swing beat, the recording's era and the album cover's colours. They
-run on the normal dev server and `npm run build` leaves them out. With `npm run dev` running, open
-<http://127.0.0.1:5173/prototypes/>.
 
 ### Admin dashboard
 

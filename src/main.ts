@@ -1,7 +1,10 @@
 import './style.css';
 import { handleCallback, hasClientId, isLoggedIn, login, logout } from './auth';
-import { formatDate, genreStats, Session, songs, yearBounds, type Pick } from './catalog';
+import { formatDate, genreStats, recordingYear, Session, songs, yearBounds, type Pick } from './catalog';
+import { iconSvg } from './icons';
+import { parseLineup } from './lineup';
 import { SwingPlayer, type PlaybackInfo } from './player';
+import { contrast, eraFor, extractPalette, fetchCover, type Palette } from './theme';
 
 const app = document.querySelector<HTMLDivElement>('#app')!;
 const session = new Session();
@@ -11,6 +14,10 @@ let current: Pick | null = null;
 let revealed = false;
 let busy = false;
 let coverUrl: string | null = null;
+let palette: Palette | null = null;
+/** Dev-only layout preview without Spotify (see boot()). */
+let preview = false;
+let previewPaused = false;
 
 // ---------- helpers ----------
 
@@ -45,7 +52,71 @@ function mmss(ms: number): string {
   return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 }
 
-function shell(inner: string): void {
+/** "1956-09-10" → "September 10"; "1956-09" → "September"; "1956" → "". */
+function dayAndMonth(recorded: string): string {
+  const [y, m, d] = recorded.split('-').map(Number);
+  if (!m) return '';
+  const date = new Date(Date.UTC(y, m - 1, d || 1));
+  return date.toLocaleDateString('en-US', { month: 'long', ...(d ? { day: 'numeric' } : {}), timeZone: 'UTC' });
+}
+
+// ---------- colours ----------
+
+interface Colors {
+  bg: string;
+  ink: string;
+  accent: string;
+}
+
+/** The plain paper-sleeve colours: every screen before Reveal, whatever is playing. */
+const SLEEVE: Colors = { bg: '#2a2420', ink: '#efe4cc', accent: '#d9a54a' };
+
+/**
+ * After Reveal the background is the cover's main colour (the era's, for black-and-white covers), text is
+ * black or white, whichever reads better, and the accent is the first cover colour that still reads on it.
+ * Before Reveal nothing may depend on the recording, so it's always the sleeve.
+ */
+function themeColors(): Colors {
+  if (!revealed || !current) return SLEEVE;
+  const era = eraFor(recordingYear(current.recording)).colors;
+  const p = palette;
+  const bg = p && !p.mono ? p.dominant : era.bg;
+  const ink = contrast('#ffffff', bg) >= contrast('#141414', bg) ? '#ffffff' : '#141414';
+  const inks = [...(p && !p.mono ? [p.vibrant, p.vibrant2, p.light, p.dark] : []), era.accent, era.accent2];
+  return { bg, ink, accent: inks.find((c) => contrast(c, bg) >= 3) ?? ink };
+}
+
+function applyTheme(): void {
+  const c = themeColors();
+  const s = document.documentElement.style;
+  s.setProperty('--c-bg', c.bg);
+  s.setProperty('--c-ink', c.ink);
+  s.setProperty('--c-accent', c.accent);
+}
+
+/** Remember the cover and work out its palette in the background. Nothing shows it until Reveal. */
+function setCover(url: string | null): void {
+  if (!url || url === coverUrl) return;
+  coverUrl = url;
+  palette = null;
+  extractPalette(url)
+    .then((p) => {
+      if (coverUrl !== url) return;
+      palette = p;
+      if (revealed) applyTheme();
+    })
+    .catch(() => {});
+  // A cover arriving after Reveal replaces the blank sleeve.
+  if (revealed && document.querySelector('.front.paper')) playingScreen();
+}
+
+// ---------- layout ----------
+
+/** `fit`: the screen is sized to the window and never scrolls (the playing screen). */
+function shell(inner: string, fit = false): void {
+  closeDrawer();
+  document.documentElement.classList.toggle('fit', fit);
+  applyTheme();
   app.innerHTML = `
     <header class="top">
       <div class="brand"><span class="disc-icon" aria-hidden="true"></span>Swingster</div>
@@ -58,14 +129,21 @@ function shell(inner: string): void {
     </footer>`;
 }
 
+/** The sleeve with the record sliding out of it: a blank paper sleeve, or the album cover. */
+function pack(cover: string | null, small = false): string {
+  const front = cover ? `<div class="front cover"><img src="${esc(cover)}" alt="" /></div>` : '<div class="front paper"></div>';
+  const label = cover ? `<img src="${esc(cover)}" alt="" />` : '?';
+  return `<div class="pack ${small ? 'small' : ''}" aria-hidden="true"><div class="disc" id="disc"><div class="label">${label}</div></div>${front}</div>`;
+}
+
 function showError(msg: string): void {
   const el = document.querySelector('#error');
   if (el) {
     el.textContent = msg;
     el.removeAttribute('hidden');
   } else {
-    shell(`<div class="card center"><h1 class="display">Hmm.</h1><p class="error">${esc(msg)}</p>
-      <button class="btn" id="retry">Try again</button></div>`);
+    shell(`<div class="panel center"><h1 class="display">Hmm.</h1><p class="error">${esc(msg)}</p>
+      <button class="big" id="retry">Try again</button></div>`);
     document.querySelector('#retry')!.addEventListener('click', () => location.reload());
   }
 }
@@ -74,7 +152,7 @@ function showError(msg: string): void {
 
 function setupScreen(): void {
   shell(`
-    <div class="card center">
+    <div class="panel center">
       <h1 class="display">Almost ready</h1>
       <p>Swingster needs a Spotify app Client ID.</p>
       <ol class="steps">
@@ -88,11 +166,11 @@ function setupScreen(): void {
 
 function loginScreen(): void {
   shell(`
-    <div class="card center hero">
-      <div class="vinyl idle" aria-hidden="true"><div class="label">?</div></div>
+    <div class="panel center">
+      ${pack(null, true)}
       <h1 class="display">Name that standard.</h1>
       <p class="lede">A random jazz standard starts playing. No title, no artist, no hints. Listen, guess, then reveal the story behind the recording.</p>
-      <button class="btn primary" id="login">Connect Spotify</button>
+      <button class="big" id="login">Connect Spotify</button>
       <p class="fine">Requires Spotify Premium. ${songs.length} standards · ${genreStats().reduce((n, g) => n + g.recordings, 0)} recordings.</p>
     </div>`);
   document.querySelector('#login')!.addEventListener('click', () => login());
@@ -141,13 +219,12 @@ function yearPicker(): string {
 
 function startScreen(): void {
   shell(`
-    <div class="card center hero">
-      <div class="vinyl idle" aria-hidden="true"><div class="label">?</div></div>
+    <div class="panel center">
       <h1 class="display">Ready when you are.</h1>
       <p class="lede" id="left"></p>
       ${genrePicker()}
       ${yearPicker()}
-      <button class="btn primary" id="start">Drop the needle</button>
+      <button class="big start" id="start"><span class="needle" aria-hidden="true"></span>Drop the needle</button>
       <p class="error" id="error" hidden></p>
     </div>`);
   renderTopRight();
@@ -235,12 +312,13 @@ function startScreen(): void {
 function doneScreen(): void {
   const filtered = session.isYearFiltered || genreStats().some((g) => !session.isGenreSelected(g.genre));
   shell(`
-    <div class="card center hero">
+    <div class="panel center">
+      ${pack(null, true)}
       <h1 class="display">That's the whole crate.</h1>
       <p class="lede">You've heard all ${plural(session.totalCount, 'recording')}${filtered ? ' that match your filters' : ''} this session.</p>
       <div class="actions">
-        <button class="btn primary" id="again">Start over</button>
-        ${filtered ? '<button class="btn" id="genres">Change filters</button>' : ''}
+        <button class="big" id="again">Start over</button>
+        ${filtered ? '<button class="more" id="genres">Change filters</button>' : ''}
       </div>
     </div>`);
   renderTopRight();
@@ -266,39 +344,78 @@ function renderTopRight(): void {
   });
 }
 
+/** Was this the first recording of the tune? The answer the game cares most about after the title. */
+function firstVerdict({ song, recording: r }: Pick): { kind: 'yes' | 'no' | 'unknown'; label: string; detail: string } {
+  const fr = song.firstRecording;
+  if (!fr) return { kind: 'unknown', label: 'First recording unknown', detail: '' };
+  if (r.isFirstRecording) return { kind: 'yes', label: fr.certainty === 'documented' ? 'The first recording' : 'Earliest known recording', detail: '' };
+  return {
+    kind: 'no',
+    label: 'Not the first recording',
+    detail: `The ${fr.certainty === 'documented' ? 'first' : 'earliest known'} recording was by ${fr.performer} (${formatDate(fr.recorded)}).`,
+  };
+}
+
 function playingScreen(): void {
   const p = current!;
-  shell(`
-    <section class="deck">
-      <div class="turntable">
-        <div class="vinyl" id="vinyl">
-          ${revealed && coverUrl ? `<img class="label-img" src="${esc(coverUrl)}" alt="" />` : '<div class="label">?</div>'}
+  const transport = `
+    <div class="transport">
+      <button class="round" id="toggle" aria-label="Play/pause"></button>
+      <div class="progress">
+        <input type="range" id="seek" min="0" max="1000" value="0" aria-label="Seek" />
+        <div class="times"><span id="pos">0:00</span><span id="dur">0:00</span></div>
+      </div>
+      <input type="range" id="volume" class="volume" min="0" max="100" value="80" aria-label="Volume" />
+    </div>
+    <p class="error" id="error" hidden></p>`;
+  if (!revealed) {
+    shell(
+      `<section class="deck">
+        ${pack(null)}
+        <div class="info mystery">
+          <h1 class="title">Name that standard.</h1>
+          <p class="lede">Listen. Guess the tune, the band and the year. Then reveal.</p>
+          <div class="actions">
+            <button class="big" id="reveal">Reveal <kbd>R</kbd></button>
+          </div>
+          ${transport}
         </div>
-      </div>
-      <div class="controls">
-        <button class="round" id="toggle" aria-label="Play/pause">❚❚</button>
-        <div class="progress">
-          <input type="range" id="seek" min="0" max="1000" value="0" aria-label="Seek" />
-          <div class="times"><span id="pos">0:00</span><span id="dur">0:00</span></div>
+      </section>`,
+      true,
+    );
+  } else {
+    const { song, recording: r } = p;
+    const day = dayAndMonth(r.recorded);
+    const v = firstVerdict(p);
+    shell(
+      `<section class="deck">
+        ${pack(coverUrl)}
+        <div class="info">
+          <p class="eyebrow">${esc(r.genre)}</p>
+          <h1 class="title ${song.title.length > 22 ? 'long' : ''}">${esc(song.title)}</h1>
+          <p class="performer">${esc(r.performer)}</p>
+          <div class="date">
+            <span class="year">${recordingYear(r)}</span>
+            <span class="day">${day ? esc(day) : 'Recorded'}${r.location ? `<small>${esc(r.location)}</small>` : ''}</span>
+          </div>
+          <div class="first"><span class="verdict ${v.kind}">${v.kind === 'yes' ? '✓' : v.kind === 'no' ? '✗' : '?'} ${esc(v.label)}</span></div>
+          <div class="actions">
+            <button class="big" id="next">Next tune <kbd>N</kbd></button>
+            <button class="more" id="more">More about the tune &amp; band <kbd>I</kbd></button>
+          </div>
+          ${transport}
         </div>
-        <input type="range" id="volume" class="volume" min="0" max="100" value="80" aria-label="Volume" />
-      </div>
-      <p class="error" id="error" hidden></p>
-      <div class="actions">
-        ${
-          revealed
-            ? `<button class="btn primary" id="next">Next tune <kbd>N</kbd></button>`
-            : `<button class="btn primary" id="reveal">Reveal <kbd>R</kbd></button>`
-        }
-      </div>
-    </section>
-    ${revealed ? revealCard(p) : `<p class="hint">Who's playing? What's the tune? When was it cut?</p>`}
-  `);
+      </section>`,
+      true,
+    );
+    document.querySelector('.info')!.classList.add('in');
+  }
   renderTopRight();
 
-  document.querySelector('#toggle')!.addEventListener('click', () => player.togglePlay());
+  document.querySelector('#toggle')!.addEventListener('click', togglePlay);
   document.querySelector('#reveal')?.addEventListener('click', reveal);
   document.querySelector('#next')?.addEventListener('click', () => nextTune());
+  document.querySelector('#more')?.addEventListener('click', openDrawer);
   const seek = document.querySelector<HTMLInputElement>('#seek')!;
   seek.addEventListener('change', () => {
     const info = player.info();
@@ -306,70 +423,133 @@ function playingScreen(): void {
   });
   const vol = document.querySelector<HTMLInputElement>('#volume')!;
   vol.addEventListener('input', () => player.setVolume(Number(vol.value) / 100));
-  updateTransport(player.info());
+  updateTransport(playbackInfo());
 }
 
-function revealCard({ song, recording: r }: Pick): string {
-  const fr = song.firstRecording;
-  const firstLine = !fr
-    ? `<span class="badge no">Unknown</span> No source we checked dates the tune's first recording.`
-    : r.isFirstRecording
-      ? fr.certainty === 'documented'
-        ? `<span class="badge yes">Yes, this is the first recording</span>`
-        : `<span class="badge yes">Yes, the earliest known recording</span>`
-      : `<span class="badge no">No</span> The ${fr.certainty === 'documented' ? 'first' : 'earliest known'} recording was by <b>${esc(fr.performer)}</b> (${esc(formatDate(fr.recorded))}).`;
-  const recSources = r.sources.map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(hostLabel(u))}</a>`).join(', ');
-  const songSources = song.sources
-    .map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a></li>`)
-    .join('');
-  const writers =
-    song.lyrics.length > 0
-      ? `Music by <b>${esc(list(song.music))}</b>, lyrics by <b>${esc(list(song.lyrics))}</b>`
-      : `Written by <b>${esc(list(song.music))}</b>`;
-  return `
-    <article class="card reveal">
-      <p class="kicker">#${song.rank} on JazzStandards.com · ${song.year ?? 'Traditional'}</p>
-      <h2 class="display title">${esc(song.title)}</h2>
-      <dl class="facts-grid">
-        <dt>Performed by</dt>
-        <dd><b>${esc(r.performer)}</b>${r.personnel ? `<span class="muted"> (${esc(r.personnel)})</span>` : ''}</dd>
-        <dt>Recorded</dt>
-        <dd>${esc(formatDate(r.recorded))}${r.location ? `<span class="muted">, ${esc(r.location)}</span>` : ''}</dd>
-        ${r.originalRelease ? `<dt>First released on</dt><dd>${esc(r.originalRelease)}</dd>` : ''}
-        <dt>Genre</dt>
-        <dd><span class="tag">${esc(r.genre)}</span>${r.style !== r.genre ? `<span class="muted"> · ${esc(r.style)}</span>` : ''}</dd>
-        <dt>First version?</dt>
-        <dd>${firstLine}${fr?.note ? `<div class="muted small">${esc(fr.note)}</div>` : ''}</dd>
-        <dt>Written by</dt>
-        <dd>${writers}${song.origin ? `<div class="muted small">${esc(song.origin)}</div>` : ''}</dd>
-      </dl>
-      ${r.note ? `<p class="rec-note">${esc(r.note)}</p>` : ''}
-      ${song.facts.length ? `<h3 class="sub">About the tune</h3>
-      <ul class="trivia">${song.facts.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
-      <h3 class="sub">Sources</h3>
-      <p class="sources small">Recording details: ${recSources}</p>
-      <p class="sources small">Song history &amp; first recording:</p>
-      <ul class="sources small">${songSources}</ul>
-      <div class="links">
-        <a class="btn ghost" href="${esc(song.jazzStandardsUrl)}" target="_blank" rel="noopener">Learn more on JazzStandards.com ↗</a>
-        <a class="btn ghost" href="https://open.spotify.com/track/${esc(r.spotifyId)}" target="_blank" rel="noopener">Open in Spotify ↗</a>
-      </div>
-    </article>`;
+function playbackInfo(): PlaybackInfo {
+  if (preview) return { paused: previewPaused, position: 0, duration: 0, ended: false, coverUrl: null };
+  return player.info();
 }
 
 function updateTransport(info: PlaybackInfo): void {
-  coverUrl = info.coverUrl ?? coverUrl;
+  setCover(info.coverUrl);
+  document.documentElement.style.setProperty('--spin', info.paused ? 'paused' : 'running');
   const toggle = document.querySelector('#toggle');
-  if (!toggle) return;
-  toggle.textContent = info.paused ? '▶' : '❚❚';
-  document.querySelector('#vinyl')?.classList.toggle('spinning', !info.paused);
-  const seek = document.querySelector<HTMLInputElement>('#seek')!;
+  if (toggle) toggle.textContent = info.paused ? '▶' : '❚❚';
+  const seek = document.querySelector<HTMLInputElement>('#seek');
+  if (!seek) return;
   if (document.activeElement !== seek && info.duration > 0) seek.value = String(Math.round((info.position / info.duration) * 1000));
   document.querySelector('#pos')!.textContent = mmss(info.position);
   document.querySelector('#dur')!.textContent = mmss(info.duration);
 }
 
+// ---------- More about the tune & band ----------
+
+const drawer = document.createElement('aside');
+drawer.className = 'drawer';
+drawer.setAttribute('aria-label', 'About this recording');
+drawer.hidden = true;
+const scrim = document.createElement('div');
+scrim.className = 'scrim';
+scrim.hidden = true;
+document.body.append(scrim, drawer);
+scrim.addEventListener('click', closeDrawer);
+let drawerOpener: HTMLElement | null = null;
+
+function lineupHtml({ recording: r }: Pick): string {
+  const { members, notes } = parseLineup(r.personnel);
+  if (!members.length && !notes.length) return `<p class="muted">Our sources don't list the musicians on this recording.</p>`;
+  // One row per player: a swinging instrument badge, the name, and the instrument (blank when unknown).
+  const rows = members
+    .map(
+      (m) => `<li class="player">
+          <span class="badge ${m.icon ? '' : 'none'}">${m.icon ? iconSvg(m.icon) : ''}</span>
+          <b>${esc(m.name)}</b>
+          <span class="inst">${esc(m.instruments.join(', '))}</span>
+        </li>`,
+    )
+    .join('');
+  return `${rows ? `<ul class="players">${rows}</ul>` : ''}${notes.length ? `<p class="muted small">${notes.map(esc).join(' · ')}</p>` : ''}`;
+}
+
+function drawerHtml(p: Pick): string {
+  const { song, recording: r } = p;
+  const v = firstVerdict(p);
+  const fr = song.firstRecording;
+  const writers = song.lyrics.length
+    ? `Music by <b>${esc(list(song.music))}</b>, lyrics by <b>${esc(list(song.lyrics))}</b>`
+    : `Written by <b>${esc(list(song.music))}</b>`;
+  return `
+    <header class="d-head">
+      <div><p class="eyebrow">#${song.rank} on JazzStandards.com · ${song.year ?? 'Traditional'}</p><h2>${esc(song.title)}</h2></div>
+      <button class="close" id="close" aria-label="Close">✕</button>
+    </header>
+    <section>
+      <h3>This recording</h3>
+      <dl>
+        <dt>Billed as</dt><dd><b>${esc(r.performer)}</b></dd>
+        <dt>Recorded</dt><dd>${esc(formatDate(r.recorded))}${r.location ? `, ${esc(r.location)}` : ''}</dd>
+        ${r.originalRelease ? `<dt>First released on</dt><dd>${esc(r.originalRelease)}</dd>` : ''}
+        <dt>Style</dt><dd>${esc(r.genre)}${r.style !== r.genre ? ` · ${esc(r.style)}` : ''}</dd>
+      </dl>
+      ${r.note ? `<p class="note">${esc(r.note)}</p>` : ''}
+    </section>
+    <section>
+      <h3>The band</h3>
+      ${lineupHtml(p)}
+    </section>
+    <section>
+      <h3>First recording?</h3>
+      <p><span class="verdict ${v.kind}">${esc(v.label)}</span></p>
+      ${v.detail ? `<p>${esc(v.detail)}</p>` : ''}
+      ${fr?.note ? `<p class="muted small">${esc(fr.note)}</p>` : ''}
+    </section>
+    <section>
+      <h3>The tune</h3>
+      <p>${writers}</p>
+      ${song.origin ? `<p class="muted">${esc(song.origin)}</p>` : ''}
+      ${song.facts.length ? `<ul class="facts">${song.facts.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
+    </section>
+    <section>
+      <h3>Sources</h3>
+      <p class="small">Recording details: ${r.sources.map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(hostLabel(u))}</a>`).join(', ')}</p>
+      <p class="small">Song history &amp; first recording:</p>
+      <ul class="small">${song.sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a></li>`).join('')}</ul>
+      <p class="links">
+        <a href="${esc(song.jazzStandardsUrl)}" target="_blank" rel="noopener">Learn more on JazzStandards.com ↗</a>
+        <a href="https://open.spotify.com/track/${esc(r.spotifyId)}" target="_blank" rel="noopener">Open in Spotify ↗</a>
+      </p>
+    </section>
+    <button class="big wide" id="d-next">Next tune <kbd>N</kbd></button>`;
+}
+
+function openDrawer(): void {
+  if (!current || !revealed) return;
+  drawerOpener = document.activeElement as HTMLElement | null;
+  drawer.innerHTML = drawerHtml(current);
+  drawer.hidden = scrim.hidden = false;
+  drawer.scrollTop = 0;
+  requestAnimationFrame(() => document.documentElement.classList.add('drawer-open'));
+  drawer.querySelector('#close')!.addEventListener('click', closeDrawer);
+  drawer.querySelector('#d-next')!.addEventListener('click', () => nextTune());
+  drawer.querySelector<HTMLButtonElement>('#close')!.focus();
+}
+
+function closeDrawer(): void {
+  if (drawer.hidden) return;
+  document.documentElement.classList.remove('drawer-open');
+  drawer.hidden = scrim.hidden = true;
+  if (drawerOpener?.isConnected) drawerOpener.focus();
+}
+
 // ---------- actions ----------
+
+function togglePlay(): void {
+  if (preview) {
+    previewPaused = !previewPaused;
+    updateTransport(playbackInfo());
+  } else player.togglePlay();
+}
 
 async function resetSession(): Promise<void> {
   if (busy || session.playedCount === 0) return;
@@ -386,11 +566,20 @@ function reveal(): void {
   if (!current || revealed) return;
   revealed = true;
   playingScreen();
-  document.querySelector('.reveal')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+/** Clear everything the last tune left on screen, so nothing from it shows before the next Reveal. */
+function startPick(pick: Pick): void {
+  current = pick;
+  revealed = false;
+  coverUrl = null;
+  palette = null;
+  playingScreen();
 }
 
 async function nextTune(): Promise<void> {
   if (busy) return;
+  if (preview) return previewNext();
   busy = true;
   try {
     // Try picks until one plays; recordings Spotify refuses (e.g. region locks) are skipped silently.
@@ -398,14 +587,12 @@ async function nextTune(): Promise<void> {
       const pick = session.next();
       if (!pick) {
         current = null;
+        revealed = false;
         doneScreen();
         return;
       }
       session.markPlayed(pick.recording.id);
-      current = pick;
-      revealed = false;
-      coverUrl = null;
-      playingScreen();
+      startPick(pick);
       if (await player.play(pick.recording.spotifyId)) return;
       console.warn('Skipping unplayable recording', pick.recording.id);
     }
@@ -417,13 +604,22 @@ async function nextTune(): Promise<void> {
   }
 }
 
+/** Dev preview: no player, so the cover comes from Spotify's public oEmbed endpoint instead of the SDK. */
+function previewNext(pick = session.next()): void {
+  if (!pick) return doneScreen();
+  startPick(pick);
+  fetchCover(pick.recording.spotifyId).then((url) => current === pick && setCover(url));
+}
+
 document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') return closeDrawer();
   if (e.target instanceof HTMLInputElement || e.metaKey || e.ctrlKey || e.altKey || !current) return;
   if (e.key === 'r' || e.key === 'R') reveal();
   else if ((e.key === 'n' || e.key === 'N') && revealed) nextTune();
-  else if (e.key === ' ') {
+  else if ((e.key === 'i' || e.key === 'I') && revealed) (drawer.hidden ? openDrawer() : closeDrawer());
+  else if (e.key === ' ' && !(e.target instanceof HTMLButtonElement)) {
     e.preventDefault();
-    player.togglePlay();
+    togglePlay();
   }
 });
 
@@ -431,21 +627,23 @@ document.addEventListener('keydown', (e) => {
 
 async function boot(): Promise<void> {
   document.title = 'Swingster';
-  // Dev-only layout preview without Spotify: /?preview (optionally &song=<id>&reveal), or /?preview=start
+  // Dev-only layout preview without Spotify: /?preview (optionally &song=<id>&rec=<n>&reveal), or /?preview=start
   const params = new URLSearchParams(location.search);
   if (import.meta.env.DEV && params.get('preview') === 'start') return startScreen();
   if (import.meta.env.DEV && params.has('preview')) {
-    const song = songs.find((s) => s.id === params.get('song')) ?? songs[Math.floor(Math.random() * songs.length)];
-    current = { song, recording: song.recordings[Number(params.get('rec') ?? 0)] ?? song.recordings[0] };
-    revealed = params.has('reveal');
-    return playingScreen();
+    preview = true;
+    const song = songs.find((s) => s.id === params.get('song'));
+    const pick = song ? { song, recording: song.recordings[Number(params.get('rec') ?? 0)] ?? song.recordings[0] } : session.next();
+    previewNext(pick);
+    if (params.has('reveal')) reveal();
+    return;
   }
   if (!hasClientId()) return setupScreen();
   const err = await handleCallback();
   if (err) return showError(err);
   if (!isLoggedIn()) return loginScreen();
 
-  shell(`<div class="card center"><div class="vinyl spinning small" aria-hidden="true"><div class="label">?</div></div><p>Warming up the turntable…</p></div>`);
+  shell(`<div class="panel center">${pack(null, true)}<p>Warming up the turntable…</p></div>`);
   player.onChange(updateTransport);
   try {
     await player.connect(showError);
