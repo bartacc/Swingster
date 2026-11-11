@@ -59,6 +59,9 @@ const KNOWN_OK = {
   'at-massey-1953': 'Spotify credits the five musicians individually instead of "The Quintet".',
   'wn-crosby-1938': 'The first recording was issued under the tune\'s original title, "I\'m Free".',
   'night-in-tunisia--the-quintet-1953': 'Massey Hall: Spotify credits the five musicians individually instead of "The Quintet".',
+  'perdido--the-quintet-1953': 'Massey Hall: the band name "The Quintet" is made only of words the artist check ignores.',
+  'it-dont-mean-a-thing--stephane-grappelli-hot-four-1935': 'Django Reinhardt\'s chronological Djangology 1934-1935; Spotify credits Django, the Hot Club Quintet and the composer instead of Grappelli\'s Hot Four.',
+  'do-nothin-till-you-hear-from-me--duke-ellington-1940': 'Recorded as the instrumental "Concerto for Cootie", the tune\'s first form.',
   'pennies-from-heaven--jj-johnson-1955':
     'Spotify dates the album to the 1954 10-inch LP; this 1955 track was added on the 12-inch edition.',
 };
