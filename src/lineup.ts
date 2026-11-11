@@ -21,6 +21,7 @@ export interface Lineup {
 }
 
 // Most specific first: "bass clarinet" is a clarinet, "bass saxophone" a sax, plain "bass" the double bass.
+// "oboe", "bassoon" and generic "reeds" fall back to the saxophone picture.
 const INSTRUMENTS: [RegExp, IconId][] = [
   [/vocal|voice|sing/, 'mic'],
   [/clarinet/, 'clarinet'],
@@ -40,6 +41,9 @@ const INSTRUMENTS: [RegExp, IconId][] = [
 ];
 
 function classify(instrument: string): IconId | null {
+  // "alto sax & flute", "trumpet and vocal": the first instrument named is the main one.
+  const main = instrument.toLowerCase().split(/\s+(?:&|and)\s+/)[0];
+  for (const [re, icon] of INSTRUMENTS) if (re.test(main)) return icon;
   const s = instrument.toLowerCase();
   for (const [re, icon] of INSTRUMENTS) if (re.test(s)) return icon;
   return null;

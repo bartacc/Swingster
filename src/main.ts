@@ -1,7 +1,7 @@
 import './style.css';
 import { handleCallback, hasClientId, isLoggedIn, login, logout } from './auth';
 import { formatDate, genreStats, recordingYear, Session, songs, yearBounds, type Pick } from './catalog';
-import { iconSvg } from './icons';
+import { iconImg } from './icons';
 import { parseLineup } from './lineup';
 import { SwingPlayer, type PlaybackInfo } from './player';
 import { contrast, eraFor, extractPalette, fetchCover, type Palette } from './theme';
@@ -459,11 +459,11 @@ let drawerOpener: HTMLElement | null = null;
 function lineupHtml({ recording: r }: Pick): string {
   const { members, notes } = parseLineup(r.personnel);
   if (!members.length && !notes.length) return `<p class="muted">Our sources don't list the musicians on this recording.</p>`;
-  // One row per player: a swinging instrument badge, the name, and the instrument (blank when unknown).
+  // One row per player: a picture of their instrument, the name, and the instrument (blank when unknown).
   const rows = members
     .map(
       (m) => `<li class="player">
-          <span class="badge ${m.icon ? '' : 'none'}">${m.icon ? iconSvg(m.icon) : ''}</span>
+          <span class="badge ${m.icon ? '' : 'none'}">${m.icon ? iconImg(m.icon) : ''}</span>
           <b>${esc(m.name)}</b>
           <span class="inst">${esc(m.instruments.join(', '))}</span>
         </li>`,

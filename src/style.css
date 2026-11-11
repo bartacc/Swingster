@@ -58,11 +58,15 @@ code { background: var(--soft); border: 1px solid var(--line); padding: 1px 6px;
   position: relative; display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; cursor: pointer;
   border: 2px solid var(--line); color: var(--c-ink); font-size: 14px; user-select: none;
 }
-.genre-chip:hover { border-color: var(--c-ink); }
 .genre-chip input { position: absolute; opacity: 0; pointer-events: none; }
-.genre-chip:has(input:checked) { background: var(--soft); border-color: var(--c-ink); }
-.genre-chip:has(input:checked) .genre-name::before { content: '✓ '; color: var(--c-accent); }
-.genre-chip:has(input:focus-visible) { outline: 3px solid var(--c-ink); outline-offset: 2px; }
+/* Off: a faint dashed outline and dimmed text with a "+". On: solid cream with dark text and a tick.
+   Gold stays reserved for the Drop the needle button. */
+.genre-chip { border-style: dashed; color: color-mix(in srgb, var(--c-ink) 55%, transparent); }
+.genre-chip .genre-name::before { content: '+'; display: inline-block; width: 1em; font-weight: 700; }
+.genre-chip:hover { border-color: var(--c-ink); color: var(--c-ink); }
+.genre-chip:has(input:checked) { background: var(--c-ink); border-style: solid; border-color: var(--c-ink); color: var(--c-bg); }
+.genre-chip:has(input:checked) .genre-name::before { content: '✓'; }
+.genre-chip:has(input:focus-visible) { outline: 3px solid var(--c-accent); outline-offset: 2px; }
 .genre-chip.empty { opacity: 0.45; }
 .genre-name { font-weight: 700; }
 .genre-count { font-size: 12px; opacity: 0.8; font-variant-numeric: tabular-nums; }
@@ -193,15 +197,15 @@ kbd { font: 600 10px/1 Inter, sans-serif; border: 1px solid currentColor; border
 .drawer ul.small, .facts { margin: 0 0 8px; padding-left: 20px; display: grid; gap: 6px; }
 .links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 12px !important; font-weight: 700; }
 .players { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
-.player { display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 5px 0; border-bottom: 1px solid var(--line); }
+.player { display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 5px 0; border-bottom: 1px solid var(--line); }
 .player b { font-size: 15px; line-height: 1.2; }
 .player .inst { font-size: 13px; opacity: 0.75; text-align: right; }
-/* Instrument badges: a little record label each. */
+/* Instrument pictures: full colour on a round paper disc, so they read on any cover colour. */
 .badge {
-  width: 40px; height: 40px; border-radius: 50%; padding: 7px; display: block; color: var(--c-bg);
-  background: radial-gradient(circle, var(--c-accent) 0 64%, color-mix(in srgb, var(--c-accent) 70%, #000) 65% 69%, var(--c-accent) 70%);
-  box-shadow: 0 0 0 2px var(--c-ink);
+  width: 52px; height: 52px; border-radius: 50%; padding: 6px; display: grid; place-items: center;
+  background: #fbf6ea; box-shadow: 0 0 0 2px var(--c-accent), 0 2px 6px rgb(0 0 0 / 0.25);
 }
+.badge img { width: 100%; height: 100%; object-fit: contain; display: block; }
 .badge.none { background: none; box-shadow: none; border: 2px dashed var(--line); }
 
 /* ---------- phones: everything stacks and centres ---------- */
