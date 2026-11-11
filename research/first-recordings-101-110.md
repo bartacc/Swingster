@@ -306,3 +306,50 @@ of Elegance* (JS: 1961), Jessica Williams, Roger Kellaway (2005).
 | Bowlly/Liter vs Noble, "The Very Thought of You" | Bowlly/Liter first | JS and CJS put the Liter recording first; Wikipedia calls Noble's the first. |
 | Lombardo, "My Old Flame" | `1934-04-05` | CJS only; not confirmed in DAHR. |
 | Undecided, composition year | `1939` | Batch list / JS; CJS says 1938. |
+
+## Spotify matching
+
+Done on 2026-11-10/11 with one batch of `tracks:search` queries (110 lines; every line has results) and one
+`tracks:verify` run. A track was accepted only when artist, album and length fit the documented session;
+`recorded` is always the session date, never Spotify's release date. Where a compilation is the only source
+of a recording, it is named below. Genres follow the README rules; no new genre was added.
+
+### 101. My Old Flame (10 matched)
+- Matched: Lombardo (*Hits Collection Vol. 1 1927–37*, 3:06; compilation, first recording), Ellington/Anderson (*Raisin' The Rent*, 3:21), Goodman/Peggy Lee (*The Complete Recordings 1941–1947*, 3:08), Holiday (*The Complete Commodore/Decca Masters*, 3:01), Benny Morton (*Victory Stride: Swing Sessions featuring Ben Webster*, 4:19), Parker (*The Complete Savoy & Dial Master Takes*, 3:09), Mulligan/Baker (*The Original Quartet with Chet Baker*, 3:13), Dinah Washington (*For Those in Love*, 3:08), Kenton (*Back to Balboa*, 4:02), Joe Pass (*Virtuoso*, 5:17).
+- Left out: J.J. Johnson (*The Trombone Master* 4:38 vs the live *J.J. in Person!*: could not tell which holds the 1958-02-19 session), Helen Humes and Sonny Rollins (not searched: no sourced day / month only).
+
+### 102. Everything Happens to Me (9)
+- Matched: Dorsey/Sinatra (*The Essential Frank Sinatra with the Tommy Dorsey Orchestra*, 3:11, first), Herman (*Blues on Parade*, 3:12), Parker with Strings (*Complete Master Takes*, 3:14), Getz (*At Storyville Vol I & II*, 3:24), Pepper (*Timeless: Art Pepper*, take 4, 3:06), Baker (*Chet Baker Sings: It Could Happen to You*, 5:05), Rollins (*On Impulse!*, 11:15), Marsalis (*Bloomington*, 7:53), Claire Martin (*The Waiting Game*, 6:51).
+- Left out: Billie Holiday 1955 (only 6:2x tracks, far longer than the expected single; unclear which take), Monk (*Solo Monk*: two takes of different lengths, could not tell which one is the 1964-10-31 album track).
+
+### 103. My Foolish Heart (10)
+- Matched: Jenkins (*A Musical Prodigy*, 3:19, credits Sandy Evans; compilation, first recording), Eckstine (*My Foolish Heart (1945–1951)*, 3:10, credits Russ Case), Ammons (*Young Jug*, 2:48), McRae (*Blue Moon*, 3:09), Ray Brown (*Bass Hit!*, 4:05), Bill Evans (*Waltz for Debby*, 4:57), Bennett/Evans (*The Tony Bennett/Bill Evans Album*, 4:51), McLaughlin (*Electric Guitarist*, 3:24), Elling (*Live in Chicago*, 12:17), Monheit (*Never Never Land*, 4:32).
+- Left out: Stefon Harris/Jacky Terrasson (*Kindred* 3:19, much shorter than the 5:00–8:00 expected).
+
+### 104. Don't Get Around Much Anymore (5)
+- Matched: Ellington "Never No Lament" (*Never No Lament: The Blanton–Webster Band*, 3:16, first), Ink Spots (*The Anthology*, 2:59), Milt Jackson (*Wizard of the Vibes*, 3:01), Ella (*Duke Ellington Song Book*, 5:02), Ellington/Armstrong (*The Great Summit – The Master Tapes*, 3:31).
+- Left out: Glen Gray (only budget compilations), Al Hibbler (search found only 1963 live versions), Ben Webster (no hit on *King of the Tenors*), Brubeck/Konitz (hit credits Brubeck alone, 2:47, too short for the duo), the month-only rows.
+
+### 105. Undecided (10)
+- Matched: Kirby (*Complete Jazz Series 1938–1939*, track dated 10-28-38, 3:01, first), Webb/Fitzgerald (*The Early Years – Part 2*, 3:19), Garner (*The Complete Savoy Master Takes*, 2:42), Eldridge (*Complete Jazz Series 1950–1951*, dated 06-09-50, 3:24), Tatum/Carter/Bellson (*Makin' Whoopee*, 4:53), Garland (*Dig It!*, 6:53), Fuller (*Blues-ette*, 7:12), Armstrong (*Happy Birthday Louis – Newport 1960*, 2:21), McDuff (*The Classic Albums 1960–1963*, 8:16), Bridgewater (*Dear Ella*, 6:22).
+- Left out: Goodman 1938 (only an undated *Jam Session* compilation), Shavers (alternate takes only).
+
+### 106. Stormy Weather (4)
+- Matched: Reisman/Arlen (*Hits of the 1930s Vol. 2 (1931–1933)*, 3:19, compilation, first), Ethel Waters (*Ethel Waters 1929–1939*, 3:10), Garland (*All Kinds of Weather*, 10:35), Ella (*Harold Arlen Song Book*, 5:15).
+- Left out: Ellington 1933 and 1940 (budget compilations, 1940 hit only 2:34), Tatum (date conflict 1937/1940), Lena Horne (hits credit Lou Bring, probably the film version), Billie Holiday 1952 (only unclear compilations), Mingus (hits are the 1954 session), Eckstine (not searched).
+
+### 107. The Very Thought of You (8)
+- Matched: Noble/Bowlly (*Ray Noble and His British and American Orchestras*, 3:34), Holiday (*Lady Day: The Complete Billie Holiday on Columbia*, 2:44), Art Farmer (*Portrait of Art Farmer*, 5:44), Nat King Cole (*The Very Thought of You*, 3:48), Pee Wee Russell (*Swingin' with Pee Wee*, 4:43), Marmarosa (*Jug & Dodo*, 4:02, credited Ammons/Marmarosa), Sarah Vaughan (*Sarah Plus Two*, 4:14), Haden/Barron (*Night and the City*, 11:02).
+- Left out: Bowlly/Liter (the first recording; only the Noble version, 3:3x, was found), Jimmy Smith (hit's album release date precedes the session), Sheila Jordan (no hit), the month-only rows.
+
+### 108. I Thought About You (9)
+- Matched: Goodman/Mildred Bailey (*The Complete Columbia Recording Sessions Vol. 3*, 2:32), Mose Allison (*Back Country Suite*, 3:48), Hartman (*And I Thought About You*, 3:12), Miles Davis (*Someday My Prince Will Come*, studio), Burrell/Hawkins (*Bluesy Burrell*, 4:40), McRae (*The Great American Songbook*, live, 3:53), Shirley Horn (*I Thought About You (Live at Vine St.)*, 5:58), Jarrett (*Bye Bye Blackbird*, 4:01), Ray Brown/Morrison (*Some of My Best Friends Are… the Trumpet Players*, 5:45).
+- Left out: Chester, Bradley and Crosby 1939 (no results; the first recording, Chester, is not on Spotify).
+
+### 109. Avalon (5)
+- Matched: Red Nichols (*Avalon (Brunswick 3854) [Recorded 1928]*), Calloway (*The Chronological Cab Calloway 1930–1934*, 3:22), Hawkins/Warlop (*Django Reinhardt and His American Friends*, 3:06), Sonny Stitt (*Personal Appearance*, 2:52), Jazztet (*Meet the Jazztet*, 3:32).
+- Left out: Jolson (hits are 2:17–2:20, probably later Decca remakes), Whiteman (compilations, one a 4:00 medley), Quintette du Hot Club de France and Lunceford (only month-level or undated compilations), Goodman Carnegie Hall (hits are the RCA studio quartet), Connick (no session date).
+
+### 110. Mack the Knife (6)
+- Matched: Armstrong (*I Like Jazz*, 3:21), Rollins "Moritat" (*Saxophone Colossus*, 10:01), Darin (*That's All*, 3:04), Giuffre 3 (*The Easy Way*, 4:53), Ella in Berlin (*Mack the Knife: Ella in Berlin*, 5:13), Peterson/Terry (*Oscar Peterson Trio + One*, 5:20).
+- Left out: Paulsen and Gerron (only 1928 *Dreigroschenoper* ensemble compilations, not the Homocord single; the first recording is not on Spotify), Wayne Shorter (6:29 on the album vs 4:27 in Wikipedia), Ella at Juan-les-Pins (no hit).
