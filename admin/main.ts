@@ -2,11 +2,12 @@
 // config (vite.admin.config.ts); the player app neither links to it nor serves it.
 
 import './style.css';
-import { GENRES, isPlayable, songs, recordingYear, type Recording, type Song } from '../src/catalog.ts';
-import { buildArtists, matchesQuery, normalize, tally, type Artist, type Credit } from './credits.ts';
-
-type Mode = 'billed' | 'all';
-type Bucket = 'decade' | 'year';
+import { isPlayable, songs } from '../src/catalog.ts';
+import { attachTooltips } from './charts.ts';
+import { buildArtists, matchedCredits, matchesQuery, normalize, tally, type Artist, type Credit, type Mode } from './credits.ts';
+import { allPlayable, renderDistribution, type Bucket } from './distribution.ts';
+import { esc, plural } from './format.ts';
+import { songList } from './song-list.ts';
 
 const PAGE = 100;
 const artists = buildArtists();
@@ -18,16 +19,12 @@ const state = {
   bucket: (params.get('by') === 'year' ? 'year' : 'decade') as Bucket,
 };
 
-const esc = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
-const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
 
 function creditsFor(a: Artist): Credit[] {
   return state.mode === 'billed' ? a.credits.filter((c) => c.kind === 'billed') : a.credits;
 }
 
 const root = document.querySelector<HTMLDivElement>('#admin')!;
-const playable = songs.flatMap((s) => s.recordings.filter(isPlayable));
-const allPlayable = songs.flatMap((song) => song.recordings.filter(isPlayable).map((recording) => ({ song, recording })));
 const playableSongs = songs.filter((s) => s.recordings.some(isPlayable)).length;
 
 root.innerHTML = `
@@ -37,7 +34,7 @@ root.innerHTML = `
   </header>
   <section class="stats">
     <div><b>${playableSongs}</b><span>supported songs</span></div>
-    <div><b>${playable.length}</b><span>playable recordings</span></div>
+    <div><b>${allPlayable.length}</b><span>playable recordings</span></div>
     <div><b id="artist-count"></b><span>credited artists</span></div>
   </section>
   <section class="controls">
@@ -108,6 +105,8 @@ document.addEventListener('keydown', (e) => {
   }
 });
 
+attachTooltips(root.querySelector<HTMLElement>('.charts')!);
+
 const summaryEl = root.querySelector<HTMLElement>('#summary')!;
 const listEl = root.querySelector<HTMLElement>('#list')!;
 
@@ -166,28 +165,12 @@ function update(): void {
     .filter((r) => matchesQuery(r.artist.name, q))
     .sort((a, b) => b.songs - a.songs || b.recordings - a.recordings || a.artist.name.localeCompare(b.artist.name));
 
-  const matched = q ? matchedCredits(q, currentRows) : null;
+  const matched = q ? matchedCredits(q, currentRows.flatMap((r) => r.credits), state.mode) : null;
   renderSummary(q, currentRows, matched ?? []);
-  renderDistribution(matched ? matched.map((c) => ({ song: c.song, recording: c.recording })) : allPlayable);
+  renderDistribution(root, matched ?? allPlayable, state.bucket, state.query);
   renderList(currentRows);
 }
 
-/**
- * Everything matching the search, counted once per recording: credits of every matching artist, plus any
- * recording whose credit text mentions the query (in case a name wasn't recognised as an artist).
- */
-function matchedCredits(q: string, rows: Row[]): Credit[] {
-  const byRecording = new Map<string, Credit>();
-  for (const r of rows) for (const c of r.credits) if (!byRecording.has(c.recording.id) || c.kind === 'billed') byRecording.set(c.recording.id, c);
-  for (const song of songs) {
-    for (const recording of song.recordings) {
-      if (!isPlayable(recording) || byRecording.has(recording.id)) continue;
-      const text = state.mode === 'billed' ? recording.performer.replace(/\([^)]*\)/g, '') : `${recording.performer} ${recording.personnel ?? ''}`;
-      if (matchesQuery(text, q)) byRecording.set(recording.id, { song, recording, kind: 'billed' });
-    }
-  }
-  return [...byRecording.values()];
-}
 
 function renderSummary(q: string, rows: Row[], credits: Credit[]): void {
   if (!q) {
@@ -239,146 +222,5 @@ function renderList(rows: Row[]): void {
       .join('')}
     ${rows.length > shown.length ? `<button id="show-all" class="more" type="button">Show all ${rows.length} artists</button>` : ''}`;
 }
-
-/** Songs of a set of credits, by catalog rank, with every matching recording under each. */
-function songList(credits: Credit[]): string {
-  const bySong = new Map<string, { song: Song; recs: { recording: Recording; kind: Credit['kind'] }[] }>();
-  for (const c of credits) {
-    const e = bySong.get(c.song.id) ?? { song: c.song, recs: [] };
-    if (!e.recs.some((r) => r.recording.id === c.recording.id)) e.recs.push({ recording: c.recording, kind: c.kind });
-    bySong.set(c.song.id, e);
-  }
-  return `<ol class="songs">${[...bySong.values()]
-    .sort((a, b) => a.song.rank - b.song.rank)
-    .map(
-      ({ song, recs }) => `
-      <li>
-        <div class="song"><span class="rank">#${song.rank}</span> <a href="${esc(song.jazzStandardsUrl)}" target="_blank" rel="noreferrer">${esc(song.title)}</a></div>
-        <ul>${recs
-          .sort((a, b) => a.recording.recorded.localeCompare(b.recording.recorded))
-          .map(
-            ({ recording: r, kind }) => `
-          <li>
-            <span>${esc(r.performer)}${r.personnel && kind === 'featured' ? ` <span class="muted">(${esc(r.personnel)})</span>` : ''}</span>
-            <span class="meta">${recordingYear(r)} · ${esc(r.genre)}${kind === 'featured' ? ' · <em>featured</em>' : ''}
-              · <a href="https://open.spotify.com/track/${esc(r.spotifyId)}" target="_blank" rel="noreferrer">Spotify</a></span>
-          </li>`,
-          )
-          .join('')}</ul>
-      </li>`,
-    )
-    .join('')}</ol>`;
-}
-
-interface Bar {
-  label: string;
-  /** Shown under the axis; '' leaves the tick unlabelled. */
-  tick: string;
-  recordings: number;
-  songs: number;
-}
-
-/** Counts recordings (and the distinct songs among them) per bucket, keeping empty buckets so gaps show. */
-function bars(items: { song: Song; recording: Recording }[], keys: string[], keyOf: (r: Recording) => string, tickOf: (k: string, i: number) => string, labelOf = (k: string) => k): Bar[] {
-  const recs = new Map<string, number>();
-  const songIds = new Map<string, Set<string>>();
-  for (const { song, recording } of items) {
-    const k = keyOf(recording);
-    recs.set(k, (recs.get(k) ?? 0) + 1);
-    if (!songIds.has(k)) songIds.set(k, new Set());
-    songIds.get(k)!.add(song.id);
-  }
-  return keys.map((k, i) => ({ label: labelOf(k), tick: tickOf(k, i), recordings: recs.get(k) ?? 0, songs: songIds.get(k)?.size ?? 0 }));
-}
-
-const years = allPlayable.map(({ recording }) => recordingYear(recording));
-const minYear = Math.min(...years);
-const maxYear = Math.max(...years);
-
-function renderDistribution(items: { song: Song; recording: Recording }[]): void {
-  const nSongs = new Set(items.map((i) => i.song.id)).size;
-  root.querySelector('#dist-scope')!.textContent = `· ${plural(items.length, 'recording')} of ${plural(nSongs, 'song')}${state.query.trim() ? ` matching “${state.query.trim()}”` : ''}`;
-  const yearEl = root.querySelector<HTMLElement>('#by-year')!;
-  const genreEl = root.querySelector<HTMLElement>('#by-genre')!;
-  if (items.length === 0) {
-    yearEl.innerHTML = genreEl.innerHTML = '<p class="muted empty">No matching recordings.</p>';
-    return;
-  }
-
-  // Years: the axis always spans the whole catalog, so a search shows where its recordings sit in jazz history.
-  const decade = state.bucket === 'decade';
-  const lo = decade ? Math.floor(minYear / 10) * 10 : minYear;
-  const step = decade ? 10 : 1;
-  const keys: string[] = [];
-  for (let y = lo; y <= maxYear; y += step) keys.push(String(y));
-  const yearBars = bars(
-    items,
-    keys,
-    (r) => String(decade ? Math.floor(recordingYear(r) / 10) * 10 : recordingYear(r)),
-    (k) => (decade ? k : Number(k) % 10 === 0 ? k : ''),
-    (k) => (decade ? `${k}s` : k),
-  );
-  yearEl.innerHTML = columnChart(yearBars, decade);
-
-  const genreBars = bars(items, [...GENRES], (r) => r.genre, () => '').filter((b, i) => b.recordings > 0 || allPlayable.some((x) => x.recording.genre === GENRES[i]));
-  genreEl.innerHTML = rowChart(genreBars);
-}
-
-const tip = (b: Bar) => `${b.label}: ${plural(b.recordings, 'recording')} · ${plural(b.songs, 'song')}`;
-
-/** Vertical columns with a recessive max gridline; each column's full-height hit area carries the tooltip. */
-function columnChart(data: Bar[], wide: boolean): string {
-  const max = Math.max(...data.map((b) => b.recordings), 1);
-  return `
-    <div class="cols${wide ? ' wide' : ''}" style="--n:${data.length}" role="list">
-      <span class="max">${max}</span>
-      ${data
-        .map(
-          (b) => `
-        <div class="col" role="listitem" tabindex="0" aria-label="${esc(tip(b))}" data-tip="${esc(tip(b))}">
-          <i style="height:${(b.recordings / max) * 100}%"></i>
-          <span class="tick">${esc(b.tick)}</span>
-        </div>`,
-        )
-        .join('')}
-    </div>`;
-}
-
-/** Horizontal bars with the count as a direct label: genre names are too long for a column axis. */
-function rowChart(data: Bar[]): string {
-  const max = Math.max(...data.map((b) => b.recordings), 1);
-  return `<div class="hbars" role="list">${data
-    .map(
-      (b) => `
-      <div class="hbar" role="listitem" tabindex="0" aria-label="${esc(tip(b))}" data-tip="${esc(tip(b))}">
-        <span class="lbl">${esc(b.label)}</span>
-        <span class="track"><i style="width:${(b.recordings / max) * 100}%"></i></span>
-        <span class="val">${b.recordings || '<span class="muted">0</span>'}</span>
-      </div>`,
-    )
-    .join('')}</div>`;
-}
-
-// One floating tooltip for every chart mark.
-const tipEl = document.createElement('div');
-tipEl.className = 'tip';
-tipEl.hidden = true;
-document.body.append(tipEl);
-function showTip(el: HTMLElement): void {
-  tipEl.textContent = el.dataset.tip!;
-  tipEl.hidden = false;
-  const r = el.getBoundingClientRect();
-  const w = tipEl.offsetWidth;
-  const x = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), innerWidth - w - 8);
-  tipEl.style.left = `${x}px`;
-  tipEl.style.top = `${r.top + scrollY - tipEl.offsetHeight - 8}px`;
-}
-const charts = root.querySelector<HTMLElement>('.charts')!;
-for (const ev of ['mouseover', 'focusin'] as const)
-  charts.addEventListener(ev, (e) => {
-    const el = (e.target as HTMLElement).closest<HTMLElement>('[data-tip]');
-    if (el) showTip(el);
-  });
-for (const ev of ['mouseleave', 'focusout'] as const) charts.addEventListener(ev, () => (tipEl.hidden = true));
 
 update();
