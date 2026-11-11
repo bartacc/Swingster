@@ -15,6 +15,9 @@ import { isPlayable, songs, type Recording, type Song } from '../src/catalog.ts'
 
 export type CreditKind = 'billed' | 'featured';
 
+/** Which credits count: only billed ones, or featured ones too. */
+export type Mode = 'billed' | 'all';
+
 export interface Credit {
   song: Song;
   recording: Recording;
@@ -206,4 +209,22 @@ export function matchesQuery(text: string, query: string): boolean {
   if (!query) return true;
   const hay = ` ${normalize(text)}`;
   return query.split(' ').every((w) => hay.includes(` ${w}`));
+}
+
+/**
+ * Everything matching the search, counted once per recording: `artistCredits` (the credits of every artist whose
+ * name matches), plus any recording whose credit text mentions the query (in case a name wasn't recognised as an
+ * artist). `mode` decides whether the text includes the parentheses and the personnel list.
+ */
+export function matchedCredits(q: string, artistCredits: Credit[], mode: Mode): Credit[] {
+  const byRecording = new Map<string, Credit>();
+  for (const c of artistCredits) if (!byRecording.has(c.recording.id) || c.kind === 'billed') byRecording.set(c.recording.id, c);
+  for (const song of songs) {
+    for (const recording of song.recordings) {
+      if (!isPlayable(recording) || byRecording.has(recording.id)) continue;
+      const text = mode === 'billed' ? recording.performer.replace(/\([^)]*\)/g, '') : `${recording.performer} ${recording.personnel ?? ''}`;
+      if (matchesQuery(text, q)) byRecording.set(recording.id, { song, recording, kind: 'billed' });
+    }
+  }
+  return [...byRecording.values()];
 }

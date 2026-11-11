@@ -2,10 +2,12 @@
 // config (vite.admin.config.ts); the player app neither links to it nor serves it.
 
 import './style.css';
-import { isPlayable, songs, recordingYear, type Recording, type Song } from '../src/catalog.ts';
-import { buildArtists, matchesQuery, normalize, tally, type Artist, type Credit } from './credits.ts';
-
-type Mode = 'billed' | 'all';
+import { isPlayable, songs } from '../src/catalog.ts';
+import { attachTooltips } from './charts.ts';
+import { buildArtists, matchedCredits, matchesQuery, normalize, tally, type Artist, type Credit, type Mode } from './credits.ts';
+import { allPlayable, renderDistribution, type Bucket } from './distribution.ts';
+import { esc, plural } from './format.ts';
+import { songList } from './song-list.ts';
 
 const PAGE = 100;
 const artists = buildArtists();
@@ -14,17 +16,15 @@ const state = {
   query: params.get('q') ?? '',
   mode: (params.get('mode') === 'all' ? 'all' : 'billed') as Mode,
   showAll: false,
+  bucket: (params.get('by') === 'year' ? 'year' : 'decade') as Bucket,
 };
 
-const esc = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
-const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
 
 function creditsFor(a: Artist): Credit[] {
   return state.mode === 'billed' ? a.credits.filter((c) => c.kind === 'billed') : a.credits;
 }
 
 const root = document.querySelector<HTMLDivElement>('#admin')!;
-const playable = songs.flatMap((s) => s.recordings.filter(isPlayable));
 const playableSongs = songs.filter((s) => s.recordings.some(isPlayable)).length;
 
 root.innerHTML = `
@@ -34,7 +34,7 @@ root.innerHTML = `
   </header>
   <section class="stats">
     <div><b>${playableSongs}</b><span>supported songs</span></div>
-    <div><b>${playable.length}</b><span>playable recordings</span></div>
+    <div><b>${allPlayable.length}</b><span>playable recordings</span></div>
     <div><b id="artist-count"></b><span>credited artists</span></div>
   </section>
   <section class="controls">
@@ -43,18 +43,34 @@ root.innerHTML = `
       <input id="q" type="search" placeholder="Search an artist, e.g. Count Basie" autocomplete="off" spellcheck="false" />
     </label>
     <div class="seg" role="radiogroup" aria-label="Which credits count">
-      <button type="button" data-mode="billed" role="radio" title="Artists named in the performer credit, e.g. both Ella Fitzgerald and Count Basie in “Ella Fitzgerald with Count Basie and His Orchestra”">Billed</button>
-      <button type="button" data-mode="all" role="radio" title="Also counts singers and sidemen named in parentheses or in the personnel list, e.g. Billie Holiday in “Artie Shaw and His Orchestra (Billie Holiday, vocal)”">Billed + featured</button>
+      <button type="button" data-mode="billed" role="radio">Billed</button>
+      <button type="button" data-mode="all" role="radio">Billed + featured</button>
+    </div>
+    <div class="help">
+      <button type="button" class="help-btn" aria-label="What do Billed and Billed + featured mean?" aria-describedby="explain">?</button>
+      <div id="explain" class="explain" role="tooltip">
+        <p><b>Billed</b> counts only the artists named in a recording’s main credit.
+          “Ella Fitzgerald with Count Basie and His Orchestra” counts for Ella Fitzgerald and for Count Basie.
+          A singer or sideman named only in brackets or in the band line-up doesn’t count.</p>
+        <p><b>Billed + featured</b> also counts singers and sidemen who aren’t in the main credit.
+          Billie Holiday counts for “Artie Shaw and His Orchestra (Billie Holiday, vocal)”, and Teddy Wilson counts for a
+          Benny Goodman Trio record whose line-up lists “Teddy Wilson, piano”. Use it to find everything someone plays or
+          sings on; the artist rows mark those recordings “featured”.</p>
+      </div>
     </div>
   </section>
-  <section class="explain" aria-live="polite">
-    <p data-mode="billed"><b>Billed</b> counts only the artists named in a recording’s main credit.
-      “Ella Fitzgerald with Count Basie and His Orchestra” counts for Ella Fitzgerald and for Count Basie.
-      A singer or sideman named only in brackets or in the band line-up doesn’t count.</p>
-    <p data-mode="all"><b>Billed + featured</b> also counts singers and sidemen who aren’t in the main credit.
-      Billie Holiday counts for “Artie Shaw and His Orchestra (Billie Holiday, vocal)”, and Teddy Wilson counts for a
-      Benny Goodman Trio record whose line-up lists “Teddy Wilson, piano”. Use it to find everything someone plays or
-      sings on; the artist rows mark those recordings “featured”.</p>
+  <section class="dist" aria-labelledby="dist-title">
+    <div class="dist-head">
+      <h2 id="dist-title">Distribution <span id="dist-scope" class="muted"></span></h2>
+      <div class="seg small" role="radiogroup" aria-label="Group years by">
+        <button type="button" data-bucket="decade" role="radio">Decade</button>
+        <button type="button" data-bucket="year" role="radio">Year</button>
+      </div>
+    </div>
+    <div class="charts">
+      <figure><figcaption>By year recorded</figcaption><div id="by-year"></div></figure>
+      <figure><figcaption>By genre</figcaption><div id="by-genre"></div></figure>
+    </div>
   </section>
   <section id="summary"></section>
   <section id="list"></section>
@@ -69,9 +85,15 @@ input.addEventListener('input', () => {
   state.showAll = false;
   update();
 });
-root.querySelectorAll<HTMLButtonElement>('.seg button').forEach((b) =>
+root.querySelectorAll<HTMLButtonElement>('[data-mode]').forEach((b) =>
   b.addEventListener('click', () => {
     state.mode = b.dataset.mode as Mode;
+    update();
+  }),
+);
+root.querySelectorAll<HTMLButtonElement>('[data-bucket]').forEach((b) =>
+  b.addEventListener('click', () => {
+    state.bucket = b.dataset.bucket as Bucket;
     update();
   }),
 );
@@ -82,6 +104,8 @@ document.addEventListener('keydown', (e) => {
     input.select();
   }
 });
+
+attachTooltips(root.querySelector<HTMLElement>('.charts')!);
 
 const summaryEl = root.querySelector<HTMLElement>('#summary')!;
 const listEl = root.querySelector<HTMLElement>('#list')!;
@@ -121,11 +145,13 @@ function update(): void {
   url.searchParams.delete('q');
   url.searchParams.delete('mode');
   if (state.query.trim()) url.searchParams.set('q', state.query.trim());
+  url.searchParams.delete('by');
   if (state.mode === 'all') url.searchParams.set('mode', 'all');
+  if (state.bucket === 'year') url.searchParams.set('by', 'year');
   history.replaceState(null, '', url);
 
-  root.querySelectorAll<HTMLButtonElement>('.seg button').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.mode === state.mode)));
-  root.querySelectorAll<HTMLElement>('.explain p').forEach((p) => (p.hidden = p.dataset.mode !== state.mode));
+  root.querySelectorAll<HTMLButtonElement>('[data-mode]').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.mode === state.mode)));
+  root.querySelectorAll<HTMLButtonElement>('[data-bucket]').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.bucket === state.bucket)));
 
   const rows: Row[] = artists
     .map((artist) => {
@@ -139,29 +165,18 @@ function update(): void {
     .filter((r) => matchesQuery(r.artist.name, q))
     .sort((a, b) => b.songs - a.songs || b.recordings - a.recordings || a.artist.name.localeCompare(b.artist.name));
 
-  renderSummary(q, currentRows);
+  const matched = q ? matchedCredits(q, currentRows.flatMap((r) => r.credits), state.mode) : null;
+  renderSummary(q, currentRows, matched ?? []);
+  renderDistribution(root, matched ?? allPlayable, state.bucket, state.query);
   renderList(currentRows);
 }
 
-/**
- * Everything matching the search, counted once per recording: credits of every matching artist, plus any
- * recording whose credit text mentions the query (in case a name wasn't recognised as an artist).
- */
-function renderSummary(q: string, rows: Row[]): void {
+
+function renderSummary(q: string, rows: Row[], credits: Credit[]): void {
   if (!q) {
     summaryEl.innerHTML = '';
     return;
   }
-  const byRecording = new Map<string, Credit>();
-  for (const r of rows) for (const c of r.credits) if (!byRecording.has(c.recording.id) || c.kind === 'billed') byRecording.set(c.recording.id, c);
-  for (const song of songs) {
-    for (const recording of song.recordings) {
-      if (!isPlayable(recording) || byRecording.has(recording.id)) continue;
-      const text = state.mode === 'billed' ? recording.performer.replace(/\([^)]*\)/g, '') : `${recording.performer} ${recording.personnel ?? ''}`;
-      if (matchesQuery(text, q)) byRecording.set(recording.id, { song, recording, kind: 'billed' });
-    }
-  }
-  const credits = [...byRecording.values()];
   const t = tally(credits);
   const names = rows.map((r) => r.artist.name);
   summaryEl.innerHTML = `
@@ -206,36 +221,6 @@ function renderList(rows: Row[]): void {
       })
       .join('')}
     ${rows.length > shown.length ? `<button id="show-all" class="more" type="button">Show all ${rows.length} artists</button>` : ''}`;
-}
-
-/** Songs of a set of credits, by catalog rank, with every matching recording under each. */
-function songList(credits: Credit[]): string {
-  const bySong = new Map<string, { song: Song; recs: { recording: Recording; kind: Credit['kind'] }[] }>();
-  for (const c of credits) {
-    const e = bySong.get(c.song.id) ?? { song: c.song, recs: [] };
-    if (!e.recs.some((r) => r.recording.id === c.recording.id)) e.recs.push({ recording: c.recording, kind: c.kind });
-    bySong.set(c.song.id, e);
-  }
-  return `<ol class="songs">${[...bySong.values()]
-    .sort((a, b) => a.song.rank - b.song.rank)
-    .map(
-      ({ song, recs }) => `
-      <li>
-        <div class="song"><span class="rank">#${song.rank}</span> <a href="${esc(song.jazzStandardsUrl)}" target="_blank" rel="noreferrer">${esc(song.title)}</a></div>
-        <ul>${recs
-          .sort((a, b) => a.recording.recorded.localeCompare(b.recording.recorded))
-          .map(
-            ({ recording: r, kind }) => `
-          <li>
-            <span>${esc(r.performer)}${r.personnel && kind === 'featured' ? ` <span class="muted">(${esc(r.personnel)})</span>` : ''}</span>
-            <span class="meta">${recordingYear(r)} · ${esc(r.genre)}${kind === 'featured' ? ' · <em>featured</em>' : ''}
-              · <a href="https://open.spotify.com/track/${esc(r.spotifyId)}" target="_blank" rel="noreferrer">Spotify</a></span>
-          </li>`,
-          )
-          .join('')}</ul>
-      </li>`,
-    )
-    .join('')}</ol>`;
 }
 
 update();
