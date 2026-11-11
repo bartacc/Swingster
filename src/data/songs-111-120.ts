@@ -520,7 +520,7 @@ export const songs: Song[] = [
         performer: 'The New Stan Getz Quartet with Astrud Gilberto',
         recorded: '1964-08-19',
         originalRelease: 'Getz Au Go Go (Verve)',
-        genre: 'Mainstream jazz',
+        genre: 'Latin jazz',
         style: 'Bossa nova, live',
         note: 'Recorded live at the Café Au Go Go in New York.',
         sources: [CJS('it-might-as-well-be-spring')],

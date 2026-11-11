@@ -9,6 +9,7 @@ export const GENRES = [
   'Early jazz',
   'Swing',
   'Bebop',
+  'Latin jazz',
   'Cool jazz',
   'Hard bop',
   'Soul jazz',

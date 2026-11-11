@@ -122,6 +122,8 @@ Every recording has a `genre`, which must be one of the `GENRES` listed in `src/
   is Swing, Chet Baker singing is Cool jazz. Recordings described as vocal jazz, vocal pop, crooner or
   vocalese are Vocal jazz.
 - Dance and sweet bands recorded before 1930 are Early jazz; from 1930 on they are Swing.
+- Afro-Cuban, mambo, bossa nova and other Latin-rhythm jazz is Latin jazz; bossa nova sung by a singer
+  is Vocal jazz.
 - When a style names two genres ("Bebop / hard bop"), the first one wins.
 
 Before starting, players choose which genres to play; the picker shows how many tunes each genre has.

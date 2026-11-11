@@ -4,10 +4,8 @@ These notes record how Swingster decides, for each tune in this batch, which rec
 **first**, and how the recording dates in [`src/data/songs-121-130.ts`](../src/data/songs-121-130.ts)
 were chosen. Written in November 2026.
 
-**Status:** Spotify is off limits (the account's API access is banned), so **no Spotify track has
-been matched**. Every song is fully written in the data file, but its `recordings` list is empty
-and marked `// TODO pending Spotify match`. The researched candidates are listed under
-[Pending Spotify match](#pending-spotify-match) below.
+**Status:** Spotify matching was done on 2026-11-11 (see [Spotify matching](#spotify-matching) at the end).
+The candidates it started from are listed under [Pending Spotify match](#pending-spotify-match).
 
 ## Method
 
@@ -268,3 +266,96 @@ Wikipedia album article. ⚠ = date only partly confirmed.
 | Ella Fitzgerald & Louis Armstrong | Oscar Peterson, Ray Brown, Buddy Rich | 1956-08-16 | CJS, WP | Verve | *Ella and Louis* (JS) | 6:30–6:50 | Vocal jazz |
 | Thelonious Monk (solo) | | 1957-04 (CJS 04-12; WP album: April 5 & 16) ⚠ | CJS, WP | Riverside | *Thelonious Himself* (JS) | 3:50–4:00 | Solo piano |
 | Kurt Elling | Laurence Hobgood | 1994-07 ⚠ (JS gives 1997, likely release) | CJS | Blue Note | *The Messenger* (JS) | 4:00–7:00 | Contemporary vocal |
+
+
+## Spotify matching
+
+Done on 2026-11-11 with `tracks:search` (86 query lines, one per candidate with a sourced session date;
+rows marked year-only, release-only or unverified were not queried). The first call died with a network
+timeout (ETIMEDOUT, not a rate limit or cap) after the Moonglow lines, a second one after Blue Skies/Dorsey;
+the lines not yet run (plus two empty results retried with other wording) were run in a third call. No
+DAILY CAP or RATE LIMITED message appeared. `tracks:verify 121-130`: 63 recordings, 0 flags.
+Spotify album dates are reissue dates and were not used as `recorded`.
+
+### 121. Autumn in New York (8)
+Matched: Himber (first; *What a Difference a Day Makes*, 2:55, credits Ritz-Carlton Hotel Orch. + Joey Nash);
+Stafford (*Capitol Sings Coast To Coast: Route 66*, 2:40); Sinatra (*The Columbia Years 1943-1952*, "78 rpm
+Version", 3:14); Parker (*Charlie Parker With Strings: Complete Master Takes*, 3:29); Holiday (*Lady in Autumn*,
+3:54); Bud Powell (*The Amazing Bud Powell, Vol. 2*, 2:56); Manne/Giuffre/Rogers (*The Three & The Two*, 4:29);
+Ella & Louis (*Ella and Louis Again*, 5:56).
+Left out: MJQ (only compilations of uncertain provenance; one on a combined *Concorde & Django* title);
+Jimmy Smith (Spotify album date 1957-02-20 is earlier than the 1957-05-08 session, so it cannot be the same
+album); Sun Ra (not queried, date unsure).
+
+### 122. Easy to Love (9)
+Matched: Langford (first; *We Call It Jazz! Vol. 28*, credit Langford + Jimmy Dorsey Orch., 2:43); Holiday
+(*Complete Billie Holiday on Columbia*, 3:11); Sullivan (*Maxine Sullivan & Her Orchestra*, 1938, 3:03);
+Parker (*Complete Master Takes*, 3:29); Byas (*Complete Jazz Series 1951-1952*, track titled "04-19-51", 2:57);
+Garner (*This Is Jazz #13*, 2:50); Baker (*Quartet Featuring Russ Freeman*, 3:11); Ella (*Cole Porter Song
+Book*, 3:26); Wilkerson (*The Texas Twister*, 4:37).
+Not queried: Cannonball Adderley (date only partly confirmed), Konitz/Mitchell.
+
+### 123. This Can't Be Love (7)
+Matched: Goodman (first; *The Essential Benny Goodman*, 2:45); Garner (*Complete Savoy Master Takes*, 2:19);
+Tjader (*Mambo with Tjader*, Modern Mambo Quintet credit, 3:05; genre "Other" because "Latin jazz" is not in
+GENRES and it is the only such recording); Tatum/Eldridge (*Art Tatum & Roy Eldridge Quartet*, 3:52, album
+not the one named in the notes, so less certain); Basie/Williams (*The Greatest!!*, 2:33); Getz/Mulligan
+(*Getz Meets Mulligan in Hi-Fi*, 8:47, longer than estimated); Ella (*Ella Returns to Berlin*, 4:29).
+Left out: Holloway (only *Cookin' Together* found, not *Brother Red*, so the session could not be confirmed).
+Not queried: Shaw, Norvo, Krall (date doubts).
+
+### 124. Little Girl Blue (4)
+Matched: Whiteman (first; *King of Jazz: Complete A to Z Collection Vol. 24*, 2:59, no singer credited);
+Ella (*Rodgers and Hart Song Book*, 3:59, month only); Simone (*Little Girl Blue*, 4:17); Jarrett (*Standards
+in Norway*, 6:43).
+Left out: Brubeck (*Jazz: Red, Hot and Cool*, 10:39, but the notes give three possible session dates over two
+years). Not queried: Jimmy Smith (session date not found).
+
+### 125. East of the Sun (and West of the Moon) (7)
+Matched: Dorsey/Sinatra (*Essential Sinatra with the Tommy Dorsey Orchestra*, 3:19); Gillespie/Vaughan
+(Naxos *Sarah Vaughan: Interlude 1944-1947*, 2:54); Lester Young (*Complete Aladdin Recordings*, 3:10, year only
+because JazzStandards.com says 1946/1947); Shearing (*The Shearing Sound ~ 1949*, 3:08); Vaughan (*Columbia Jazz
+Profile*, 3:07; the *In Hi-Fi* album shows a release date before the session); Zoot Sims (*Zoot Sims Quartets*,
+11:07); Getz (*West Coast Jazz*, 6:21).
+Left out: Casa Loma first recording (two searches, nothing found); Tom Coakley (only a budget compilation, credit
+without Ravazza). Not queried: Charles Lloyd, Krall.
+
+### 126. Bye Bye Blackbird (7)
+Matched: Gene Austin (*Popular 1920's Jazz Vocals (Recorded 1925-1930)*, track marked "Recorded 1926", 3:08);
+Nick Lucas (*The Grandfather of the Jazz Guitar*, 3:01); Peggy Lee (*Songs From Pete Kelly's Blues*, 3:39);
+Miles Davis (*'Round About Midnight*, 7:54); Jimmy Smith (*Standards*, 6:11); Webster/Peterson (6:42); Etta
+Jones (*Don't Go to Strangers*, 3:14).
+Left out: Sam Lanin first recording (Spotify only has Lanin Cameo/other-label tracks; the Plaza session could
+not be matched, so the first recording is not on Spotify here); Miles Davis Blackhawk (no matching album hit).
+Not queried: Jarrett, Terrasson, Bennie Krueger.
+
+### 127. If You Could See Me Now (3)
+Matched: Vaughan (first; *Complete Sarah Vaughan Masters 1944-1952*, 2:51); Chet Baker (*Chet*, mono, 5:19);
+Lateef (*Cry! Tender*, 4:47).
+Left out: Gil Evans & Ten (no Spotify track found in two searches). Not queried: Dameron/Winfield, Bill Evans,
+Wes Montgomery (session dates only approximate).
+
+### 128. Moonglow (7)
+Matched: Venuti (first; "78 rpm Version", *Venuti and Lang Columbia and Okeh Sessions Vol. 4*, 2:53, less
+certain: Sony catalogue, label not shown); Calloway (*Remastered Collection Vol. 3*, 3:09); Ethel Waters
+(*Moonglow (Original Recordings 1934)*, 3:23); Ellington (*Ellington in Order Vol. 6*, 3:04); Holiday
+(*Solitude*, 2:59); Gillespie (*Have Trumpet, Will Excite!*, 6:24); Ammons (*Up Tight!*, 5:05).
+Left out: Goodman 1934 (only an unissued-take compilation hit), Goodman Quartet 1936 (only alternate takes and
+2012 budget compilations), Tatum (hits are 1953 solo masterpieces and unclear compilations). Not queried:
+Venuti 2nd version, Benny Green/Malone.
+
+### 129. Blue Skies (5)
+Matched: Sullivan (*Moments Like This*, 2:58); Goodman Carnegie Hall (*Live at Carnegie Hall 1938 Complete*,
+3:14); Dorsey/Sinatra (*Essential Sinatra with the Tommy Dorsey Orchestra*, 3:15); Tatum (*Complete Capitol
+Recordings*, 2:52); Hawes (*The Green Leaves of Summer*, 5:22).
+Left out: Arthur Fields first recording, Basie/Rushing, Cassandra Wilson (nothing found); Selvin and Olsen (only
+budget compilations with a different credit); Goodman 1935 (lengths 3:36-3:43 do not fit the 78); Ella (two
+Ella versions of about 3:45 on Spotify, not clearly the Song Book one).
+
+### 130. April in Paris (6)
+Matched: Monk (*Genius of Modern Music Vol. 1*, 3:20); Parker (*April in Paris: The Genius of Charlie Parker
+#2*, 3:07); Basie (*April in Paris*, 3:48); Garner (*Concert by the Sea*, 4:55); Thad Jones (*The Magnificent
+Thad Jones*, 6:39); Ella & Louis (*Ella and Louis*, 6:33).
+Left out: Henry King first recording (nothing found); Freddy Martin (only 1940s-looking 2:58 albums); Coleman
+Hawkins 1945 and 1947 (compilations, the credit with Manny Albam points to a later 1950s session). Not queried:
+Sarah Vaughan/Brown, Monk solo, Elling (dates only partly confirmed).

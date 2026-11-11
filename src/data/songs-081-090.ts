@@ -938,7 +938,7 @@ export const songs: Song[] = [
         personnel: 'Roger Glenn; Mark Levine; Poncho Sanchez',
         recorded: '1979-07',
         originalRelease: 'La Onda Va Bien (Concord Picante)',
-        genre: 'Mainstream jazz',
+        genre: 'Latin jazz',
         style: 'Latin-tinged vibraphone jazz',
         sources: [CJS('star-eyes')],
       },
