@@ -1,6 +1,6 @@
 # Research notes: first recordings and recording dates (#301–#320)
 
-Light-tier batch. Written November 2026. **No Spotify track has been matched** (Spotify matching pending); every `recordings` list in [`src/data/songs-301-320.ts`](../src/data/songs-301-320.ts) is empty and marked `// TODO pending Spotify match`. Candidate versions are in [Pending Spotify match](#pending-spotify-match).
+Light-tier batch. Written November 2026. Spotify matching is partly done (see “Spotify matching” at the end); most `recordings` lists in [`src/data/songs-301-320.ts`](../src/data/songs-301-320.ts) is empty and marked `// TODO pending Spotify match`. Candidate versions are in [Pending Spotify match](#pending-spotify-match).
 
 ## Method
 
@@ -354,3 +354,16 @@ Dated candidates: 5 (fewer than 8: Gordon had no dated page, and Wikipedia descr
 | Sonny Stitt |  | session date not found | JazzStandards.com listing |  |  |  | Hard bop |
 
 Dated candidates: 7 (fewer than 8: four of the seven dates are search snippets or unverified; Turrentine and Stitt had no dated page).
+
+## Spotify matching
+
+Done 2026-11-12 with `tracks:search`. The search stopped with **RATE LIMITED (QUOTA_EXCEEDED)** (Spotify asked to wait about 17.5 h, until 2026-11-13 12:55) after 33 of 113 query lines (through `kps--henderson`). Tunes #301–#305 and the Morton version of #306 are matched; everything else keeps its `// TODO pending Spotify match`. The 80 unrun lines plus 14 extra lines (candidates with only a recording year or an original release date, added under the later brief rules; not yet checked against sources) are in `/tmp/claude-1000/-home-bart-Projects-Swingster/41e1c6f3-3c01-49cb-b21a-d9e7e49b7d3c/scratchpad/match/301-320/remaining.txt`. They start at `kps--miller` and cover #306 (rest) to #320.
+
+- **301 Con Alma** (7): Gillespie *Afro* (5:05, first recording, year 1954 only), Wes Montgomery *Bumpin’* (3:25), Oscar Peterson *Jazz Soul* (6:55), Jazztet *Big City Sounds* (5:00), Getz *Sweet Rain* (8:05), McPherson *Con Alma!* (5:31), Burrell *Ode to 52nd Street* (3:29). Left out: McDuff (no search hit). Sonny Stitt has not been searched (release year only).
+- **302 Always** (2): Eckstine/Vaughan *Sing the Best of Irving Berlin* (2:37), Ella *Irving Berlin Song Book* (3:08). Left out: Paul Ash (no hit; the first recording is not on Spotify), Kaplan’s Melodists (only an undated 1923 “Collection”), Henry Burr (hits are compilations; session date source not readable), Nick Lucas (Spotify has a track marked “Recorded February, 1926” but the issued Lucas side is DAHR 1926-02-14 and no readable page ties the track to it). First-recording check: the Nick Lucas 1926-02-06 DAHR entry (matrix E17846-E17849) has takes of status “Unknown”; the version issued on Brunswick 3088 is dated 1926-02-14, after Paul Ash. Kaplan’s (1926-02-08) not confirmed as issued. Paul Ash stays.
+- **303 I Never Knew** (2): McLean *Makin’ the Changes* (2:57, 1957 year only), Hawkins *Hawk Eyes* (5:43). Left out: Radio Franks (hit is a different 1928 Wright and Bessinger track), Roger Wolfe Kahn (only compilations with doubtful release dates).
+- **304 I’ve Grown Accustomed to Her Face** (5): Manne (3:23, first), Eckstine *No Cover, No Minimum* (2:26), Cole (2:47), Desmond *Easy Living* (4:15), Tyner *Time for Tyner* (4:26, 2005 reissue of the original album).
+- **305 The Christmas Song** (2): Tormé *My Kind of Music* (2:47), Krall *Christmas Songs* (4:23). Left out: Cole Trio 1946 and Cole 1953/1961 (Spotify offers several near-identical 3:10–3:14 Cole tracks on compilations and the Expanded Edition, and nothing separates the June 1946, August 1946 and 1961 versions), Bing Crosby 1947 and Ella (no hit).
+- **306 King Porter Stomp** (1): Morton (Classics *1923/24*, 2:36, first). Henderson 1928 left out: the Spotify tracks are 2:51–2:57 and none is tied to the 1928 Columbia session rather than the 1933 remake.
+- **308 Jeepers Creepers: first recording changed** from Paul Whiteman (1938-12-08) to Ethel Waters with the Edward Mallory Orchestra, 1938-11-09 (DAHR Victor matrix BS-028390, issued on Bluebird B-10025 with “They say”; seen in a search-result listing, the DAHR page returns 403). Larry Clinton (Victor 26108, 1938-11-11) and Whiteman follow. Still `earliest-known`. Not yet searched on Spotify.
+- **311 Secret Love**: Gogi Grant (July 1953) has no exact date; Doris Day stays.

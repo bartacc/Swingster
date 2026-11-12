@@ -318,3 +318,22 @@ Dated candidates: 4 (fewer than 8: Billie Holiday/Teddy Wilson (Brunswick B21985
 | Julie London | | 1960 (album year; date unconfirmed) | Wikipedia | | *Around Midnight* | 3:00-4:00 | Vocal jazz |
 
 Dated candidates: 6 (fewer than 8: Wikipedia lists years only for other versions; Ella Mister Kelly's day not given).
+
+## Spotify matching
+
+Run on 2026-11-12. One search call (87 query lines, saved in the work folder) hit RATE LIMITED (QUOTA_EXCEEDED, Spotify
+asked for a wait until 2026-11-13 12:55) after 34 lines, i.e. after the 328 Red Garland line. Tunes #329–#340 and the last
+two #328 lines were not searched. They stay `recordings: []` with the TODO comment; the unrun lines (plus a few re-searches
+and release-date-only candidates) are in `match/321-340/remaining.txt` in the scratchpad.
+The 323 first-recording date was refined from 1969 to 1969-12-09 in the data file (Wikipedia, *Muses for Richard Davis*).
+No earlier first recordings were found in this batch's notes.
+
+- **321 Bemsha Swing** (5): Monk Trio 1952 (*Thelonious Monk Trio* RVG remaster, 3:07, first recording); Monk/Rollins/Terry (*Brilliant Corners*, 7:43); Cecil Taylor (*Jazz Advance*, 1991 CD, 7:27); Coltrane/Cherry (*The Avant-Garde*, 5:05, year only because the page does not say which of two days); Bill Evans (*Conversations with Myself*, 2:54, bonus track). Left out: Galper (search found only a 1990 Maybeck live version), McPartland (snippet, not queried).
+- **322 Please Send Me Someone to Love** (2): Mayfield (*The Voice Within: Specialty Singles*, 2:53, first recording); Dinah Washington (*Complete Dinah Washington on Mercury Vol. 2*, 3:03, date from a DAHR snippet). Left out: Hank Crawford (*The Soul Clinic* found, but its sessions span 1960-10 to 1961-05 and the page maps no track to a day, so no single date); Jimmy Smith (only a compilation, 6:14, no *Rockin' the Boat*); Nancy Wilson (album span only, not queried).
+- **323 A Child Is Born** (2): Richard Davis (*The Muses for Richard Davis*, 2015 reissue, 5:15, first recording); Bennett/Evans (*Together Again*, 3:14). Left out: Thad Jones/Mel Lewis (only a "Remixed & Remastered 1994" track of 4:06, session dates only months).
+- **324 Born to Be Blue** (4): Tormé/Burke 1946 (*Great Entertainers: Mel Torme Vol. 1*, 2:41, first recording, compilation matched on credits and 78-era length); Getz (*Cool Velvet*, 3:53); Grant Green (*Born to Be Blue*, 4:54); Chet Baker (*Baby Breeze* expanded, 4:06). Left out: Spivak (two Spotify compilations of 3:04 and 3:10, not clear which holds the 1947-01-24 side).
+- **325 Midnight Sun** (5): Hampton (*Legendary Decca Recordings*, 3:18, first recording); Ella 1957 (3:58); Lou Donaldson (*Complete Blue Note Sessions 1957-60*, 5:47); Sarah Vaughan (*Sarah Vaughan Sings Soulfully*, 5:34); Ella 1964 (*Johnny Mercer Song Book*, 4:54).
+- **326 Winter Wonderland** (4): Himber (*The Complete Richard Himber Vol. 2 (1934)*, 3:01, first recording, year only); Ella (2:15, year only); Tony Bennett (2:13); Diana Krall (3:14, year only).
+- **327 Blue and Sentimental** (4): Basie 1938 (*Complete Decca Recordings*, 3:12, first recording); Nat King Cole Trio (*Complete Capitol Recordings*, track marked 1947 version, 2:35); Legrand (*Legrand Jazz*, 3:24); Ike Quebec (*Blue and Sentimental*, 7:28, "1961-12" since the page does not state the day outright). Left out: Basie 1947 with Bob Bailey (search found only the 1938 side and compilations).
+- **328 Will You Still Be Mine** (1 so far): Red Garland (*Groovy*, 4:44). Left out for doubt: Dorsey/Haines first recording (search found Dorsey compilations of 3:19-3:23 that cannot be tied to the Victor session). Benson line not run.
+- **329–340**: not searched (rate limit).

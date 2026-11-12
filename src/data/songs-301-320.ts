@@ -6,8 +6,10 @@
 // - Recording dates are ORIGINAL session dates, never reissue dates, from Wikipedia and from the UCSB
 //   Discography of American Historical Recordings (DAHR) as seen in search results. Where a source was only a
 //   search snippet, the research notes say so.
-// - No Spotify matching has been done (the account is banned), so every song's recordings list is empty. The
-//   candidate versions are listed under "Pending Spotify match" in research/first-recordings-301-320.md.
+// - Spotify matching was done on 2026-11-12 through the throttled search tool. The search hit RATE LIMITED
+//   (quota, about 17 hours) after the first 33 of 113 query lines, so only tunes #301–#305 and the first
+//   King Porter Stomp version are matched; every other tune keeps its TODO. See "Spotify matching" in
+//   research/first-recordings-301-320.md; unrun query lines are in the 301-320 work folder (remaining.txt).
 
 import type { Song } from '../catalog.ts';
 import { wiki } from './helpers.ts';
@@ -39,8 +41,92 @@ export const songs: Song[] = [
       wiki('Con_Alma'),
       wiki('Afro_(album)'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'con-alma--dizzy-gillespie-1954',
+        spotifyId: '79dhjqvk5LOW1Ah1dQDGgU',
+        performer: 'Dizzy Gillespie and His Orchestra',
+        recorded: '1954',
+        location: 'New York',
+        originalRelease: 'Norgran MGN 1003 (LP)',
+        genre: 'Latin jazz',
+        style: 'Afro-Cuban bop',
+        isFirstRecording: true,
+        note: 'The Afro album was made in two 1954 sessions (May 24 and June 3), and Wikipedia does not say which one produced this track.',
+        sources: ['https://en.wikipedia.org/wiki/Afro_(album)'],
+      },
+      {
+        id: 'con-alma--wes-montgomery-1965',
+        spotifyId: '4s7Jb3R0TPMyQHgB5qcKWk',
+        performer: 'Wes Montgomery',
+        personnel: 'Wes Montgomery, guitar; Roger Kellaway, piano; Bob Cranshaw, bass; Grady Tate, drums; Candido Camero, conga; Helcio Milito, drums',
+        recorded: '1965',
+        originalRelease: 'Bumpin’ (Verve, 1965)',
+        genre: 'Soul jazz',
+        style: 'Soul jazz guitar with strings',
+        note: 'Don Sebesky arranged and conducted the strings; the album was cut in sessions in March and May 1965.',
+        sources: ['https://en.wikipedia.org/wiki/Bumpin%27_(Wes_Montgomery_album)'],
+      },
+      {
+        id: 'con-alma--oscar-peterson-1959',
+        spotifyId: '27SM7bLtCde3PHa0B2yUbk',
+        performer: 'Oscar Peterson Trio',
+        personnel: 'Oscar Peterson, piano; Ray Brown, bass; Ed Thigpen, drums',
+        recorded: '1959',
+        originalRelease: 'The Jazz Soul of Oscar Peterson (Verve, 1959)',
+        genre: 'Mainstream jazz',
+        style: 'Piano trio',
+        note: 'Taken from sessions in July and August 1959.',
+        sources: ['https://en.wikipedia.org/wiki/The_Jazz_Soul_of_Oscar_Peterson'],
+      },
+      {
+        id: 'con-alma--jazztet-1960',
+        spotifyId: '1Q7m8iG2Km78V2JQx6Hana',
+        performer: 'The Jazztet',
+        personnel: 'Art Farmer, trumpet; Benny Golson, tenor saxophone; Tom McIntosh, trombone; Cedar Walton, piano; Tommy Williams, bass; Albert Heath, drums',
+        recorded: '1960-09',
+        originalRelease: 'Big City Sounds (Argo, 1960)',
+        genre: 'Hard bop',
+        style: 'Hard bop',
+        note: 'Recorded across three days in September 1960 (16, 19 and 20); the page gives no per-track date.',
+        sources: ['https://en.wikipedia.org/wiki/Big_City_Sounds'],
+      },
+      {
+        id: 'con-alma--stan-getz-1967',
+        spotifyId: '70XKlUf9V0L60Flm5yjiOu',
+        performer: 'Stan Getz',
+        personnel: 'Stan Getz, tenor saxophone; Chick Corea, piano; Ron Carter, bass; Grady Tate, drums',
+        recorded: '1967-03-30',
+        originalRelease: 'Sweet Rain (Verve, 1967)',
+        genre: 'Modal & post-bop',
+        style: 'Post-bop',
+        sources: ['https://en.wikipedia.org/wiki/Sweet_Rain'],
+      },
+      {
+        id: 'con-alma--charles-mcpherson-1965',
+        spotifyId: '1WE1K2x1EuoAkMMOUGI8uE',
+        performer: 'Charles McPherson',
+        personnel: 'Charles McPherson, alto saxophone; Clifford Jordan, tenor saxophone; Barry Harris, piano; George Tucker, bass; Alan Dawson, drums',
+        recorded: '1965-08-04',
+        originalRelease: 'Con Alma! (Prestige, 1965)',
+        genre: 'Hard bop',
+        style: 'Hard bop',
+        sources: ['https://en.wikipedia.org/wiki/Con_Alma!'],
+      },
+      {
+        id: 'con-alma--kenny-burrell-1967',
+        spotifyId: '4SC3YyooWE3AKLEVyWhGdV',
+        performer: 'Kenny Burrell',
+        personnel: 'Kenny Burrell, guitar',
+        recorded: '1967-09',
+        location: 'Chicago',
+        originalRelease: 'Ode to 52nd Street (Cadet, 1967)',
+        genre: 'Mainstream jazz',
+        style: 'Jazz guitar with orchestra',
+        note: 'Richard Evans arranged the orchestra for this album.',
+        sources: ['https://en.wikipedia.org/wiki/Ode_to_52nd_Street'],
+      },
+    ],
   },
 
   // ───────────────────────────── 302. Always ─────────────────────────────
@@ -57,7 +143,7 @@ export const songs: Song[] = [
       performer: 'Paul Ash Orchestra (Milton Watson, vocal)',
       recorded: '1926-02-09',
       certainty: 'earliest-known',
-      note: 'Earliest dated issued side found (Columbia, Chicago, DAHR search snippet); Henry Burr’s Victor version is dated February 10, 1926 on a Wikipedia-derived page. A Victor trial of Berlin singing with piano (1925-12-21) appears to be an unissued test, not counted. Other 1926 sides (e.g. Brunswick, Frivolity Club Orchestra) were undated in what I read, so an earlier one cannot be ruled out.',
+      note: 'Checked against two DAHR entries dated earlier (Nick Lucas, Brunswick matrix E17846-E17849, 1926-02-06, takes of unknown status; the Lucas version actually issued, Brunswick 3088, is dated 1926-02-14, after Paul Ash; Kaplan’s Melodists, Edison 1926-02-08, not confirmed as issued), so Paul Ash stays. Earliest dated issued side found (Columbia, Chicago, DAHR search snippet); Henry Burr’s Victor version is dated February 10, 1926 on a Wikipedia-derived page. A Victor trial of Berlin singing with piano (1925-12-21) appears to be an unissued test, not counted. Other 1926 sides (e.g. Brunswick, Frivolity Club Orchestra) were undated in what I read, so an earlier one cannot be ruled out.',
     },
     facts: [
       'Berlin gave the song, and the substantial royalties, to his wife Ellin Mackay as a wedding present; they married in 1926.',
@@ -68,8 +154,32 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-3/always.htm' },
       wiki('Always_(Irving_Berlin_song)'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'always--billy-eckstine-sarah-vaughan-1957',
+        spotifyId: '25BGLEchxWjGgzbCQQEszT',
+        performer: 'Billy Eckstine and Sarah Vaughan',
+        personnel: 'Billy Eckstine, vocal; Sarah Vaughan, vocal; Hal Mooney, conductor; Harry “Sweets” Edison, trumpet',
+        recorded: '1957-04-25',
+        location: 'New York',
+        originalRelease: 'Mercury MG 20316 (LP)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz duet',
+        sources: ['https://microgroove.jp/mercury/MG20316a.shtml'],
+      },
+      {
+        id: 'always--ella-fitzgerald-1958',
+        spotifyId: '0QiQ6A1cLicnfD7lYbZlcY',
+        performer: 'Ella Fitzgerald',
+        personnel: 'Ella Fitzgerald, vocal; Paul Weston, arranger, conductor',
+        recorded: '1958-03',
+        originalRelease: 'Ella Fitzgerald Sings the Irving Berlin Song Book (Verve, 1958)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz',
+        note: 'Recorded in sessions on March 13 and 19, 1958; the page gives no per-track date.',
+        sources: ['https://en.wikipedia.org/wiki/Ella_Fitzgerald_Sings_the_Irving_Berlin_Song_Book'],
+      },
+    ],
   },
 
   // ───────────────────────────── 303. I Never Knew ─────────────────────────────
@@ -94,8 +204,33 @@ export const songs: Song[] = [
     sources: [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-3/ineverknew.htm' },
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'i-never-knew--jackie-mclean-1957',
+        spotifyId: '5oAIUTfkInMEhaRt3KWG9u',
+        performer: 'Jackie McLean',
+        personnel: 'Jackie McLean, alto saxophone; Mal Waldron, piano; Arthur Phipps, bass; Art Taylor, drums',
+        recorded: '1957',
+        location: 'Hackensack, New Jersey',
+        originalRelease: 'Makin’ the Changes (New Jazz, 1960)',
+        genre: 'Hard bop',
+        style: 'Hard bop',
+        note: 'Wikipedia gives two possible 1957 session dates (February 15 or August 30) for this group of tracks, so only the year is shown.',
+        sources: ['https://en.wikipedia.org/wiki/Makin%27_the_Changes'],
+      },
+      {
+        id: 'i-never-knew--coleman-hawkins-1959',
+        spotifyId: '5fmwpWLdTMnuNATdEEP65f',
+        performer: 'Coleman Hawkins',
+        personnel: 'Coleman Hawkins, tenor saxophone; Ray Bryant, piano; George Duvivier, bass; Osie Johnson, drums',
+        recorded: '1959-04-03',
+        location: 'Hackensack, New Jersey',
+        originalRelease: 'Hawk Eyes (Prestige/Swingville)',
+        genre: 'Mainstream jazz',
+        style: 'Swing-era tenor in a small group',
+        sources: ['https://en.wikipedia.org/wiki/Hawk_Eyes_(album)'],
+      },
+    ],
   },
 
   // ───────────────────────────── 304. I’ve Grown Accustomed to Her Face ─────────────────────────────
@@ -124,8 +259,73 @@ export const songs: Song[] = [
       wiki('I%27ve_Grown_Accustomed_to_Her_Face'),
       wiki('My_Fair_Lady_(Shelly_Manne_album)'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'ive-grown-accustomed-to-her-face--shelly-manne-1956',
+        spotifyId: '312N89k7svhZ4w71fma2b5',
+        performer: 'Shelly Manne & His Friends',
+        personnel: 'Shelly Manne, drums; André Previn, piano; Leroy Vinnegar, bass',
+        recorded: '1956-08-17',
+        location: 'Los Angeles',
+        originalRelease: 'My Fair Lady (Contemporary, 1956)',
+        genre: 'Cool jazz',
+        style: 'West Coast piano trio',
+        isFirstRecording: true,
+        note: 'The album, a jazz treatment of the My Fair Lady score, was made in a single session.',
+        sources: ['https://en.wikipedia.org/wiki/My_Fair_Lady_(Shelly_Manne_album)'],
+      },
+      {
+        id: 'ive-grown-accustomed-to-her-face--billy-eckstine-1960',
+        spotifyId: '2psnddgrlbWYqbKz7HDjxP',
+        performer: 'Billy Eckstine',
+        personnel: 'Billy Eckstine, vocal; Charlie Walp, trumpet; Bucky Manieri, trombone; Buddy Balboa, saxophone; Charlie McLean, saxophone; Bobby Tucker, piano; Buddy Grievey, drums',
+        recorded: '1960',
+        location: 'Las Vegas',
+        originalRelease: 'No Cover, No Minimum (Roulette, 1960)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz (live)',
+        note: 'Recorded live at the New Frontier Hotel.',
+        sources: ['https://en.wikipedia.org/wiki/No_Cover,_No_Minimum'],
+      },
+      {
+        id: 'ive-grown-accustomed-to-her-face--nat-king-cole-1963',
+        spotifyId: '7omzaIg0PnTOrCCPPW4b2J',
+        performer: 'Nat King Cole',
+        personnel: 'Nat King Cole, vocal; Ralph Carmichael, arranger, conductor',
+        recorded: '1963-09',
+        location: 'Philadelphia',
+        originalRelease: 'Nat King Cole Sings My Fair Lady (Capitol)',
+        genre: 'Vocal jazz',
+        style: 'Vocal pop / jazz with orchestra',
+        note: 'Recorded on September 17 and 20, 1963 with members of the Philadelphia Orchestra.',
+        sources: ['https://en.wikipedia.org/wiki/Nat_King_Cole_Sings_My_Fair_Lady'],
+      },
+      {
+        id: 'ive-grown-accustomed-to-her-face--paul-desmond-1965',
+        spotifyId: '7jb1yv3CBoMHCM00EnuY1J',
+        performer: 'Paul Desmond',
+        personnel: 'Paul Desmond, alto saxophone; Jim Hall, guitar; Percy Heath, bass; Connie Kay, drums',
+        recorded: '1965-06-01',
+        location: 'New York',
+        originalRelease: 'Easy Living (RCA Victor, 1966)',
+        genre: 'Cool jazz',
+        style: 'Cool jazz quartet',
+        sources: ['https://en.wikipedia.org/wiki/Easy_Living_(Paul_Desmond_album)'],
+      },
+      {
+        id: 'ive-grown-accustomed-to-her-face--mccoy-tyner-1968',
+        spotifyId: '3JhKwlE3WBUSydeTw5qWOF',
+        performer: 'McCoy Tyner',
+        personnel: 'McCoy Tyner, piano',
+        recorded: '1968-05-17',
+        location: 'Englewood Cliffs, New Jersey',
+        originalRelease: 'Time for Tyner (Blue Note, 1969)',
+        genre: 'Modal & post-bop',
+        style: 'Solo piano',
+        note: 'This Spotify track is from the 2005 Rudy Van Gelder Edition reissue of the original album.',
+        sources: ['https://en.wikipedia.org/wiki/Time_for_Tyner'],
+      },
+    ],
   },
 
   // ───────────────────────────── 305. The Christmas Song ─────────────────────────────
@@ -153,8 +353,32 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-3/thechristmassong.htm' },
       wiki('The_Christmas_Song'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'the-christmas-song--mel-torme-1961',
+        spotifyId: '4j5BSu3jZo3q870WyedmjX',
+        performer: 'Mel Tormé',
+        personnel: 'Mel Tormé, vocal; Wally Stott, arranger, conductor',
+        recorded: '1961-07',
+        originalRelease: 'My Kind of Music (Verve, 1961)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz',
+        note: 'The co-writer of the song recorded it for this album on July 18 and 21, 1961.',
+        sources: ['https://en.wikipedia.org/wiki/My_Kind_of_Music_(Mel_Torm%C3%A9_album)'],
+      },
+      {
+        id: 'the-christmas-song--diana-krall-2005',
+        spotifyId: '0R8ToSezKHzfpaQDDSY89S',
+        performer: 'Diana Krall',
+        personnel: 'Diana Krall, piano, vocal; Anthony Wilson, guitar; John Clayton, bass; Jeff Hamilton, drums',
+        recorded: '2005',
+        originalRelease: 'Christmas Songs (Verve, 2005)',
+        genre: 'Vocal jazz',
+        style: 'Contemporary vocal jazz',
+        note: 'Recorded with the Clayton/Hamilton Jazz Orchestra.',
+        sources: ['https://en.wikipedia.org/wiki/Christmas_Songs_(Diana_Krall_album)'],
+      },
+    ],
   },
 
   // ───────────────────────────── 306. King Porter Stomp ─────────────────────────────
@@ -182,8 +406,22 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-3/kingporterstomp.htm' },
       wiki('King_Porter_Stomp'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'king-porter-stomp--jelly-roll-morton-1923',
+        spotifyId: '0BSmm3x2fXczZuML8c8IlT',
+        performer: 'Jelly Roll Morton',
+        personnel: 'Jelly Roll Morton, piano',
+        recorded: '1923-07',
+        location: 'Richmond, Indiana',
+        originalRelease: 'Gennett 5289 (78)',
+        genre: 'Early jazz',
+        style: 'New Orleans piano solo',
+        isFirstRecording: true,
+        note: 'Wikipedia gives July 17 or 18 for the Gennett session, so only the month is shown.',
+        sources: ['https://en.wikipedia.org/wiki/King_Porter_Stomp'],
+      },
+    ],
   },
 
   // ───────────────────────────── 307. My Shining Hour ─────────────────────────────
@@ -227,10 +465,10 @@ export const songs: Song[] = [
     origin: 'Film Going Places (1938); sung in the film by Louis Armstrong to a racehorse named Jeepers Creepers.',
     jazzStandardsUrl: 'https://www.jazzstandards.com/compositions-3/jeeperscreepers.htm',
     firstRecording: {
-      performer: 'Paul Whiteman and His Swing Wing',
-      recorded: '1938-12-08',
+      performer: 'Ethel Waters with the Edward Mallory Orchestra',
+      recorded: '1938-11-09',
       certainty: 'earliest-known',
-      note: 'DAHR (Decca matrix 64793, via search snippet) dates Whiteman’s Decca 2222 to December 8, 1938, with Jack Teagarden. Louis Armstrong’s Decca studio version is 1939-01-18, and he sang the song in the film (shot 1938). No source names a first recording.',
+      note: 'DAHR lists Victor matrix BS-028390 (Bluebird B-10025, paired with “They say”) as recorded in New York on November 9, 1938, earlier than Larry Clinton’s Victor 26108 (November 11, 1938) and Paul Whiteman’s Decca 2222 (December 8, 1938). The DAHR page itself could not be opened (403); the date and issue come from its search-result listing. No source calls it the first recording.',
     },
     facts: [
       'Mercer said the title came from a line spoken by Henry Fonda in an earlier film.',
