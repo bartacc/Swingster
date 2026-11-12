@@ -49,7 +49,7 @@ Findings are per tune under "Pending Spotify match" below; rows marked "snippet"
 
 ### 265. Almost Like Being in Love — `earliest-known`
 - **Earliest dated:** Sinatra, **1947** (candidate days 1947-01-09 or 1947-03-11, unresolved). Other 1947 versions: Mildred Bailey, Mary Martin/Guy Lombardo (Decca 74011), Victor cast recording (Marion Bell), Gordon Jenkins (Decca) - all undated here.
-- Charlie Parker with Joe Lippman, **1952-03-25** (MusicBrainz via search). Sonny Rollins/MJQ **1953-10-07** (JazzStandards.com's "1951" text is wrong). Konitz Meets Mulligan: 1953, day not found.
+- Charlie Parker with Joe Lippman, **1952-03-25** (jazzdisco Parker discography). Sonny Rollins/MJQ **1953-10-07** (JazzStandards.com's "1951" text is wrong). Konitz Meets Mulligan: 1953, day not found.
 - Extended round: Konitz track date conflict (Wikipedia 1953-01-30 vs NYPL listing), only 1953 kept. Erroll Garner Campus Concert dated 1962 or 1964 by different sources. No exact Sinatra 1947 day found; nothing earlier than 1947.
 
 ### 266. As Time Goes By — `earliest-known`
@@ -136,7 +136,7 @@ Dated candidates: 9 (Coltrane counted as 6 rows; only 3 other artists. Not added
 | Gus Arnheim / Rhythm Boys **FIRST** | Bing Crosby | 1930-11-20 | [Wikipedia](https://en.wikipedia.org/wiki/Them_There_Eyes) | | In Hollywood (1928-1933) | ~3:00 | dance band |
 | Louis Armstrong | Lindsay, Hall | 1931-04-29 | [DAHR](https://adp.library.ucsb.edu/index.php/matrix/refer/2000213947) | OKeh 41501 | Satchmo: A Musical Autobiography | ~3:00 | early jazz |
 | Kansas City Six (Lester Young) | Buck Clayton, Eddie Durham, Freddie Green, Walter Page, Jo Jones (personnel from a search-result listing) | 1938 (CONFLICT: one blog says 1938-03-27, another listing 1938-09-27/28; only the year is shared) | [jazzdisco Kansas City Five](https://www.jazzdisco.org/kansas-city-five/discography) confirms release Commodore 511 (credited Kansas City Six) but gives no session date | Commodore 511 | The "Kansas City" Sessions | | swing |
-| Quintette du Hot Club de France | Django Reinhardt, Stéphane Grappelli | 1938-06-14, Paris (snippet: MusicBrainz-style aggregator entries via search; DAHR matrix 4211 page found but shows no date; not verified in a primary discography) | search-result snippet | Decca (matrix 4211) | Parisian Swing / Swing From Paris | ~3:02 | gypsy jazz |
+| Quintette du Hot Club de France | Django Reinhardt, Stéphane Grappelli | date unconfirmed (1938-06-14 appears only in MusicBrainz-style aggregator entries, which this project doesn't use; DAHR matrix 4211 page shows no date) | none | Decca (matrix 4211) | Parisian Swing / Swing From Paris | ~3:02 | gypsy jazz |
 | Billie Holiday | Tab Smith, Charlie Shavers | 1939-07-05 | [DAHR search snippet] | Vocalion | Quintessential Vol. 8 | ~3:00 | vocal jazz |
 | Gene Ammons Quartet | Clarence Anderson piano, Earl May bass, Teddy Stewart drums | 1951-08-14 (jazzdisco lists Van Gelder, Hackensack; listed as NYC) | [jazzdisco Ammons](https://www.jazzdisco.org/gene-ammons/discography/) | Prestige PRLP 149 | The Gene Ammons Story: The 78 Era | | bebop/soul |
 | Anita O'Day | Oscar Peterson piano, Herb Ellis guitar, Ray Brown bass, John Poole / Milt Holland drums | 1957-01 (Chicago) | [Wikipedia, Anita Sings the Most](https://en.wikipedia.org/wiki/Anita_Sings_the_Most) | Verve, April 1958 | Anita Sings the Most | 2:39 | vocal jazz |
