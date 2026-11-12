@@ -4,9 +4,8 @@ These notes record how Swingster decides, for each tune in this batch, which rec
 **first**, and how the recording dates in [`src/data/songs-201-210.ts`](../src/data/songs-201-210.ts)
 were chosen. Written in November 2026.
 
-**Status:** Spotify access is banned for this account, so **no Spotify track has been matched**.
-Every song is fully written in the data file, but its `recordings` list is empty and marked
-`// TODO pending Spotify match`. The researched candidates are listed under
+**Status:** Spotify matching was done on 2026-11-12 (one search batch of 54 queries, no rate limit hit);
+see [Spotify matching](#spotify-matching) at the end. The researched candidates remain listed under
 [Pending Spotify match](#pending-spotify-match) below.
 
 ## Method
@@ -247,3 +246,69 @@ source I read names them.
 | Rosetta 1934 remake | September | DAHR 12th vs JS 24th. |
 | Wild Bill Davison "Baby…" | 1943-11-30 | JS says 1944. |
 | Venuti "Little Buttercup" | 1931 | June 10 vs a November 1930 Blue Four session. |
+
+## Spotify matching
+
+One `tracks:search` batch (54 lines, saved as `search.txt` in the work folder). A second batch for lines that
+found nothing (Kardos, Olsen, Hines 1933, Garner, King) was not run. Rule applied: a candidate is kept only
+if its session date has a source URL (Wikipedia, CJS or a DAHR matrix page seen while researching); notes that
+cite only unnamed discographies or search snippets were left out. Lengths are Spotify's.
+
+- **201 Love Walked In (4):** Jimmy Dorsey (*Jimmy Dorsey Hits Collection 1935-57*, 2:50); Sammy Kaye with Tommy
+  Ryan (*Sammy Kaye Collection 1937-53*, 3:05); Armstrong (*Jeepers Creepers 1938-1939*, 2:29, Decca 1842); Artie
+  Shaw (*Bluebird Recordings in Chronological Order Vol. 12, 1945*, 2:51). Left out: Kardos (not on Spotify per
+  search), Brubeck, Ella, Dinah Washington, Kai Winding (no exact date).
+- **202 Makin' Whoopee (2):** Whiteman/Crosby (Naxos *Paul Whiteman and His Dance Band*, 3:12); Tatum-Hampton-Rich
+  trio (7:05). Left out: Olsen (nothing found); Cantor (several compilations, 2:58-3:08, cannot tell the 1928
+  Victor from the 1944 remake); the rest have no exact date.
+- **203 Rosetta (0):** Hines and Newton tracks exist (e.g. Newton on *Frankie Newton 1937-39*, 3:03; Hines on
+  *Hines Rhythm*, 3:07), but I could not tie any Hines track to the 1933, 1934 or 1939 session, and the Newton date
+  came from a DAHR snippet without a URL.
+- **204 Royal Garden Blues (1):** ODJB (*The First Jazz Recordings 1917-1921*, 3:07). Left out for lack of a date URL:
+  Mamie Smith (3:06), Bix 1927 (3:05), Edmond Hall (4:09). Ellington: only 1958 versions found.
+- **205 Baby Won't You Please Come Home (1):** Eva Taylor/Clarence Williams (3:02 on *Original Recordings 1918-1926*,
+  2:58), the first recording. Left out: Davison (*Commodore Master Takes*, 2:55; date from a discography without URL
+  and JS says 1944), Miles Davis (8:25; partial date).
+- **206 Love Me or Leave Me (6):** Etting (3:21, first recording), Waller (2:43, *Complete Recorded Works Vol. 2*),
+  Goodman 1933 (2:45, *1931-1935*), Holiday 1941 (3:19), Young/Wilson (6:50), O'Day (2:36). Left out: Goodman 1936
+  (cannot tell master from alternate take), Heywood (2:58-3:07, unclear which is the 1944 record), Tjader (the
+  hit is a Fantasy album, notes say Savoy), Garner (nothing found).
+- **207 Blues in the Night (11):** all from CJS-dated sessions: Shaw (*Self Portrait*, 3:15, first recording), Herman
+  (3:13), Calloway (3:10), Lunceford (Parts I, II, 5:32), Goodman Sextet/Peggy Lee (Naxos, 3:18), Stafford/Mercer
+  (*Capitol Collectors Series*, 3:15), Ella (3:42), Sinatra (4:44), Tormé (*Tormé* 1958, 8:04), Sonny Clark
+  (5:54), Jimmy Smith (*The Cat*, 4:46). Julie London and Ann Hampton Callaway not searched (no exact date).
+- **208 Where or When (0):** Henry King not found; Johnny Smith's Spotify track is credited without Getz; Clifford
+  Brown and Ella tracks found (3:27; 2:49) but their session dates have no URL.
+- **209 In the Still of the Night (1):** Tommy Dorsey/Jack Leonard (3:20, first recording). Left out for lack of a
+  date URL: Parker/Evans (master take 3:22), Ella (2:40).
+- **210 I'll Never Be the Same (2):** Venuti's Blue Four as "Little Buttercup" (*Stringing the Blues*, 3:12; year
+  only; first recording); Whiteman/Mildred Bailey (3:18). Left out for lack of a date URL: Holiday 1937 (3:01),
+  Shaw 1945 (found, 3:17), Sinatra 1955 (3:05), Hawkins 1957 (3:29).
+
+### Second pass (2026-11-12): dates looked up on the web
+
+Tracks are the ones already found in the first search batch. A second small search (Ella and Kai Winding on
+Love Walked In) was refused by the tool permission check, so those two were **not searched**.
+
+| Tune | Recording | Date | Page that states it | Spotify track |
+|---|---|---|---|---|
+| 203 | Frankie Newton Orch., Bluebird B-10176 | 1939-01-13 | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/200035437 | *Frankie Newton 1937-39*, 3:03 |
+| 204 | Mamie Smith's Jazz Hounds, OKeh 4254 | 1921-01 (day not given) | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/2000200016 | *Mamie Smith & Her Jazz Hounds*, 3:06 |
+| 204 | Bix and His Gang, OKeh 8544 | 1927-10-05 | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/2000208179; personnel https://jazzomat.hfm-weimar.de/dbformat/synopsis/solo29.html | *Golden Age of Bix Beiderbecke - 1927*, 3:05 |
+| 204 | Edmond Hall's Blue Note Jazzmen | 1943-11-29 | https://bluenotehistory.blogspot.com/2022/11/1943-november-29.html | *Blue Note Hot Jazz Collection Vol. Two*, 4:09 |
+| 205 | Wild Bill Davison, Commodore | 1943-11-30 | https://search.notebeast.com/recording/ff6fc81f-e520-432d-938d-2f3d7a29e021 (JS says 1944; weaker source) | *Commodore Master Takes*, 2:55 |
+| 205 | Miles Davis | 1963-04 ("April 16 or 17") | https://en.wikipedia.org/wiki/Seven_Steps_to_Heaven | *Seven Steps to Heaven (Expanded)*, 8:25 |
+| 208 | Clifford Brown with Strings | 1955-01 (Jan 18-20) | https://en.wikipedia.org/wiki/Clifford_Brown_with_Strings | 3:27 |
+| 208 | Ella, Rodgers and Hart Song Book | 1956-08 (Aug 21-31) | https://en.wikipedia.org/wiki/Ella_Fitzgerald_Sings_the_Rodgers_%26_Hart_Song_Book | 2:49 |
+| 209 | Parker/Evans, Mercury 11100 | 1953-05 (25th per Microgroove, 22nd per MusicFactsDB) | https://microgroove.jp/mercury/11100.shtml ; https://musicfactsdb.com/Recording/Index/546452 | *Bird: Complete on Verve*, master take 3:22 |
+| 209 | Ella, Cole Porter Song Book | 1956 (Feb 7-9 and Mar 27; track day not stated) | https://en.wikipedia.org/wiki/Ella_Fitzgerald_Sings_the_Cole_Porter_Song_Book | 2:40 |
+| 210 | Billie Holiday/Teddy Wilson/Lester Young, Brunswick 7926 | 1937-06-01 | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/2000472237 | *Lady Day: Complete on Columbia*, 3:01 |
+| 210 | Frank Sinatra | 1955-03-04 | https://en.wikipedia.org/wiki/In_the_Wee_Small_Hours (session table; its prose gives other dates) | 3:05 |
+
+Still left out: Hines 1933/1934/1939 and Teddy Wilson 1934 on Rosetta (cannot tie a Spotify track to a
+session; Wilson's Brunswick Rosetta is dated 1935-10-07 by jazzdisco, not 1934-05-22); Red Allen 1937 (DAHR ARC
+17395 shows no date); Shaw 1945 on 210 (DAHR lists D5VB-0028 under the Orchestra, 1945-01-09, but the track found is
+the Gramercy Five); Hawkins (Wikipedia dates his Spotify-found album track to *The Hawk Relaxes*, 1961, not 1957);
+Johnny Smith/Getz, Henry King, Kardos, Olsen, Garner (no usable track); Brubeck 1950 and Dinah Washington (no
+page found); Ella 1959 (Wikipedia: Jan, Mar and Jul 1959; Disc 3 track 5) and Kai Winding (Wikipedia: Love Walked
+In recorded 1960-11-21, track 4, 2:56) on Love Walked In are datable but **not searched**.
