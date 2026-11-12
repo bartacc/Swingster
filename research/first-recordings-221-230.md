@@ -3,8 +3,8 @@
 Notes on how the first recording and the recording dates in
 [`src/data/songs-221-230.ts`](../src/data/songs-221-230.ts) were chosen. Written November 2026.
 
-**Status:** Spotify is off limits (API access banned), so every song has `recordings: []` marked
-`// TODO pending Spotify match`. Candidates are in [Pending Spotify match](#pending-spotify-match).
+**Status:** Spotify matching done 2026-11-12 (see [Spotify matching](#spotify-matching)); the candidate tables
+under [Pending Spotify match](#pending-spotify-match) are kept as the research record.
 
 ## Method
 
@@ -204,3 +204,56 @@ or "date not found"; refine them before matching if possible.
 | Jimmy Heath & Brass | | 1963 (year only) | JS | *Swamp Seed* | same | | Hard bop |
 | Scott Hamilton | | 1986 | JS | *The Right Time* | same | | Mainstream |
 | Joshua Redman Quartet | | released 1995, session date not found | JS | *Spirit of the Moment* (live) | same | | Contemporary post-bop |
+
+## Spotify matching
+
+Done 2026-11-12: one batch of 48 query lines through `tracks:search` (no DAILY CAP or RATE LIMITED), then
+`tracks:verify 221-230` (0 flags). Session dates were looked up by web search (Wikipedia album/song articles,
+DAHR, Mosaic, bixbeiderbecke.com, michaelminn.net, AllMusic, ECU library catalog); the DAHR matrix pages for
+Chelsea Bridge (HTTP 403) and the Wikipedia album articles were seen only through search-result summaries.
+Rows with only a year, or whose track/session could not be tied to a date, were left out.
+
+- **221 Chelsea Bridge.** Matched: Ellington, 1941-12-02 Hollywood (Victor 27740; Wikipedia song article and DAHR
+  matrix PBS-061687 say December 2; this also settles the earlier "year only" question), *Never No Lament: The
+  Blanton-Webster Band*, 2:53. Strayhorn solo, 1961 (year only, sources disagree on the month),
+  *The Peaceful Side Of Jazz*, 3:17 (Wikipedia lists 3:15). Left out: Ben Webster with strings (the album page lists
+  three 1954 dates and the song is credited to an earlier album; no track date), Mulligan/Webster (track date not
+  assigned within Nov 3 - Dec 2, 1959), Ella (Song Book, year only), Four Freshmen, Strayhorn 1965, others without dates.
+- **222 Have You Met Miss Jones.** Matched: Ella Fitzgerald, 1956-08-30 (Wikipedia/AllMusic give Aug 21-31; the day is
+  from a session database), *Rodgers And Hart Song Book*, 3:45; McCoy Tyner Trio, 1962-11-14, *Reaching Fourth*, 3:46.
+  Left out: Rines (no Spotify hit), Getz and Shearing (year only, only compilations found), Tjader (discography dates
+  this track 1956-02-21 but no named page read), Lennie Niehaus, Roy Eldridge, Art Tatum, Joe Williams (year only).
+- **223 In Your Own Sweet Way.** Matched: Miles Davis/Rollins, 1956-03-16 (Wikipedia *Collectors' Items*), RVG remaster, 4:37
+  (marked first recording); Brubeck solo, 1956-04, *Brubeck Plays Brubeck*, 4:57; Wes Montgomery, 1960-01 (Jan 26 and 28),
+  *The Incredible Jazz Guitar*, 4:55; Keith Jarrett Trio, 1994-06 (June 3-5), *At The Blue Note*, 17:59. Left out: Davis with
+  Coltrane on *Workin'* (May 11 vs Oct 26, 1956 sessions; could not tell which holds this track), Newport Brubeck, Bill Evans,
+  Glasper (no dated session).
+- **224 Bugle Call Rag.** Matched: New Orleans Rhythm Kings, 1922-08-29 (first recording), issued as "Bugle Call Blues",
+  Spotify album *Crying*, 2:22 (verify passes; the same group's *Bugle Call Rag* 2:16 on a Brunis compilation was not
+  taken since its session is unknown). Left out: Chocolate Dandies, Rhythmakers (MusicBrainz 1932-04-18 only,
+  personnel for this track unconfirmed), Goodman, Miller, Ella, Ray Charles, Stuff Smith, Buddy Rich (no sourced dates).
+- **225 When You're Smiling.** Matched: Teddy Wilson/Billie Holiday/Lester Young, 1938-01-06 (DAHR matrix B22194, Mosaic),
+  take 3 as on Brunswick 8070, *Lady Day: The Complete Billie Holiday On Columbia*, 2:49. Left out: Seger Ellis, Bruner
+  (no Spotify hit), Armstrong 1929 (DAHR says 1929-09-11 but only later remakes surfaced), Armstrong 1956, Art Pepper
+  (original *Modern Art* tracklist does not show the tune; Spotify copy is of unclear provenance), Wilson instrumental.
+- **226 I'm Coming Virginia.** Matched: Ethel Waters 1926-09-18 (first), *Complete Jazz Series 1926 - 1929*, 3:05;
+  Trumbauer/Bix 1927-05-13 (matrix 81083-B, OKeh 40843), *Bix And Tram*, 3:14; Whiteman/Crosby 1927-04-29 (Wikipedia song
+  article), *The Essential Bing Crosby*, 3:11; Charlie Byrd live 1974-03 (Mar 1-3, venue disputed), *Byrd by the Sea*, 5:18.
+  Left out: Teddy Wilson 1937, Goodman Carnegie Hall, Jimmy Rushing (not found / year only).
+- **227 I Hear a Rhapsody.** Matched: Coltrane 1957-05-31, *Lush Life*, 6:01; Jackie McLean 1957-02-15, *Makin' the Changes*, 5:08.
+  Left out: Barnet and Dorsey (only compilations of uncertain provenance with disagreeing lengths), Evans/Hall (sessions
+  Apr 24 and May 14, 1962; track not assigned), Sinatra, Shearing, Sims/Brookmeyer, Blakey (year only).
+- **228 Spring Is Here.** Matched: Leo Reisman/Felix Knight 1938-05-05 (DAHR, first), *Leo Reisman Hits Collection 1921-40*, 3:11;
+  Miles Davis at Carnegie Hall 1961-05-19, complete-concert edition, 4:02; Haden/Barron live, Iridium, 1996-09 (Sept 20-22),
+  *Night And The City*, 10:20. Left out: Shirley Scott (same performance appears on both *Like Cozy* and *The Shirley Scott
+  Trio*, whose sessions differ), Getz (year only, long versions), Pell, Manne, Ella, Sinatra, Tjader.
+- **229 I'm Beginning to See the Light.** Matched: Mulligan Quartet with Chet Baker 1953-04 (Apr 27/29/30), 10" LP take, 3:37;
+  Basie/Joe Williams 1956 (Apr 28 and May 1), *The Greatest!!*, 3:06. Left out: Harry James/Kallen and Ellington/Sherrill
+  (only unlabelled compilations or later remakes found), Ella/Ink Spots (no session date found), Peggy Lee (1:48 track,
+  no sourced date), Don Byas, Armstrong/Ellington.
+- **230 Just in Time.** Matched: Tony Bennett 1956-09-19 (first), *The Columbia Singles, Vol. 4*, 2:32; Shirley Horn 1960
+  (year only), *Embers and Ashes*; Sarah Vaughan 1962-08-07, *Sarah Plus Two*, 2:20; Blossom Dearie 1959-04 (Apr 8-9),
+  *Sings Comden and Green*; Joshua Redman Quartet 1995-03 (Mar 21-26), *Spirit of the Moment*, 8:49. Left out: Scott
+  Hamilton (only a different album found), Sinatra, Peggy Lee, Anita O'Day, Jimmy Heath (year only, no search).
+- **Not queried (year-only rows, no budget spent):** Seger Ellis search found nothing; Lennie Niehaus, Roy Eldridge, Art Tatum,
+  Joe Williams, Four Freshmen, Strayhorn/Ruff, Stuff Smith, Ray Charles, Buddy Rich, Sinatra, Shearing and similar.

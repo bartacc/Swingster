@@ -6,9 +6,10 @@
 //   page for any tune in this batch, so dates come from Wikipedia song/album articles, the UCSB Discography
 //   of American Historical Recordings (DAHR) and the JazzStandards.com text; where those give only a year
 //   or disagree, the date is kept at the precision they agree on (see note fields).
-// - Spotify matching is on hold (API access banned), so every song's recordings list is still empty. The
-//   researched candidate versions are listed under "Pending Spotify match" in
-//   research/first-recordings-221-230.md.
+// - Each spotifyId was found via the Spotify Web API (one batch of throttled searches on 2026-11-12) and matched
+//   to the session by album, credited artists and track length. Spotify's own release dates are reissue dates
+//   and are never used as recording dates. Candidates without a confident match to a sourced session were left
+//   out; see "Spotify matching" in research/first-recordings-221-230.md.
 
 import type { Song } from '../catalog.ts';
 import { wiki } from './helpers.ts';
@@ -40,8 +41,32 @@ export const songs: Song[] = [
     sources: [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-2/chelseabridge.htm' },
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'chelsea-bridge--duke-ellington-1941',
+        spotifyId: '2DV4aoy4uNcezLwmQjcmHm',
+        performer: 'Duke Ellington and His Famous Orchestra',
+        recorded: '1941-12-02',
+        location: 'Hollywood',
+        originalRelease: 'Victor 27740 (78)',
+        genre: 'Swing',
+        style: 'Big band',
+        note: 'The Victor master of the Blanton–Webster band, cut in Hollywood on December 2, 1941; earlier 1941 broadcast and transcription performances exist, so this is not claimed as the first.',
+        sources: ['https://en.wikipedia.org/wiki/Chelsea_Bridge_(song)', 'https://adp.library.ucsb.edu/index.php/matrix/refer/200049314'],
+      },
+      {
+        id: 'chelsea-bridge--billy-strayhorn-1961',
+        spotifyId: '6Igo9NFu2820FluMR6m9kE',
+        performer: 'Billy Strayhorn',
+        personnel: 'Billy Strayhorn, piano',
+        recorded: '1961',
+        location: 'Paris',
+        genre: 'Mainstream jazz',
+        style: 'Solo piano',
+        note: 'The composer himself, alone at the piano, on his 1961 Paris album The Peaceful Side; sources give the month differently, so only the year is stated.',
+        sources: ['https://en.wikipedia.org/wiki/The_Peaceful_Side'],
+      },
+    ],
   },
 
   // ───────────────────────────── 222. Have You Met Miss Jones ─────────────────────────────
@@ -71,8 +96,32 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-2/haveyoumetmissjones.htm' },
       wiki('Have_You_Met_Miss_Jones%3F'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'have-you-met-miss-jones--ella-fitzgerald-1956',
+        spotifyId: '2u4wHfVqPISRyi2HvdsgmQ',
+        performer: 'Ella Fitzgerald',
+        recorded: '1956-08-30',
+        location: 'Hollywood',
+        originalRelease: 'Verve (Ella Fitzgerald Sings the Rodgers and Hart Song Book)',
+        genre: 'Vocal jazz',
+        style: 'Songbook vocal with orchestra',
+        note: 'Recorded at Capitol Studios during the August 1956 Rodgers and Hart sessions; the exact day of this track comes from a session database, the album pages give only the August 21–31 range.',
+        sources: ['https://en.wikipedia.org/wiki/Ella_Fitzgerald_Sings_the_Rodgers_%26_Hart_Song_Book', 'https://www.allmusic.com/album/r138761'],
+      },
+      {
+        id: 'have-you-met-miss-jones--mccoy-tyner-1962',
+        spotifyId: '4UkPxXIECTNDLAawA5zdsR',
+        performer: 'McCoy Tyner Trio',
+        personnel: 'McCoy Tyner, piano; Henry Grimes, bass; Roy Haynes, drums',
+        recorded: '1962-11-14',
+        location: 'Englewood Cliffs, New Jersey',
+        originalRelease: 'Impulse! A-33 (LP)',
+        genre: 'Modal & post-bop',
+        style: 'Piano trio',
+        sources: ['https://en.wikipedia.org/wiki/Reaching_Fourth'],
+      },
+    ],
   },
 
   // ───────────────────────────── 223. In Your Own Sweet Way ─────────────────────────────
@@ -102,8 +151,59 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-2/inyourownsweetway.htm' },
       wiki('In_Your_Own_Sweet_Way'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'in-your-own-sweet-way--miles-davis-1956',
+        spotifyId: '3dUML7ng4ScVmf3jqpaWsb',
+        performer: 'Miles Davis Quintet',
+        personnel: 'Miles Davis, trumpet; Sonny Rollins, tenor saxophone; Tommy Flanagan, piano; Paul Chambers, bass; Art Taylor, drums',
+        recorded: '1956-03-16',
+        location: 'Hackensack, New Jersey',
+        originalRelease: 'Prestige (Collectors\' Items)',
+        genre: 'Hard bop',
+        style: 'Hard bop quintet with Harmon mute',
+        isFirstRecording: true,
+        sources: ['https://en.wikipedia.org/wiki/Collectors%27_Items'],
+      },
+      {
+        id: 'in-your-own-sweet-way--dave-brubeck-1956',
+        spotifyId: '6G0drtQGCB8HSkFrzGrete',
+        performer: 'Dave Brubeck',
+        personnel: 'Dave Brubeck, piano',
+        recorded: '1956-04',
+        location: 'Oakland, California',
+        originalRelease: 'Columbia CL 878 (Brubeck Plays Brubeck)',
+        genre: 'Cool jazz',
+        style: 'Solo piano',
+        note: 'The composer alone at the piano, recorded at his own home on April 18 and 19, 1956; the album page does not say which day this track was cut.',
+        sources: ['https://en.wikipedia.org/wiki/Brubeck_Plays_Brubeck'],
+      },
+      {
+        id: 'in-your-own-sweet-way--wes-montgomery-1960',
+        spotifyId: '01zdWVXJkI4O0srGHVX8hH',
+        performer: 'Wes Montgomery',
+        personnel: 'Wes Montgomery, guitar; Tommy Flanagan, piano; Percy Heath, bass; Albert Heath, drums',
+        recorded: '1960-01',
+        location: 'New York',
+        originalRelease: 'Riverside (The Incredible Jazz Guitar of Wes Montgomery)',
+        genre: 'Hard bop',
+        style: 'Guitar quartet',
+        note: 'Cut at Reeves Sound Studios on January 26 and 28, 1960; the source does not say which day this track was recorded.',
+        sources: ['https://en.wikipedia.org/wiki/The_Incredible_Jazz_Guitar_of_Wes_Montgomery'],
+      },
+      {
+        id: 'in-your-own-sweet-way--keith-jarrett-1994',
+        spotifyId: '60g4nLbhIG0i3enS2OSiXr',
+        performer: 'Keith Jarrett Trio',
+        personnel: 'Keith Jarrett, piano; Gary Peacock, bass; Jack DeJohnette, drums',
+        recorded: '1994-06',
+        location: 'Blue Note, New York',
+        genre: 'Modal & post-bop',
+        style: 'Standards trio, live',
+        note: 'Opens the live Blue Note box recorded over the weekend of June 3–5, 1994; the 18-minute performance is the longest version here.',
+        sources: ['https://en.wikipedia.org/wiki/Keith_Jarrett_at_the_Blue_Note'],
+      },
+    ],
   },
 
   // ───────────────────────────── 224. Bugle Call Rag ─────────────────────────────
@@ -133,8 +233,21 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-2/buglecallrag.htm' },
       wiki('Bugle_Call_Rag'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'bugle-call-rag--new-orleans-rhythm-kings-1922',
+        spotifyId: '0Kozpcylnv1iHLjlVBuTuW',
+        performer: 'New Orleans Rhythm Kings',
+        recorded: '1922-08-29',
+        location: 'Richmond, Indiana',
+        originalRelease: 'Gennett 4967-B (78), as "Bugle Call Blues"',
+        genre: 'Early jazz',
+        style: 'New Orleans ensemble',
+        isFirstRecording: true,
+        note: 'Issued under the title "Bugle Call Blues", which is why the Spotify track carries that name.',
+        sources: ['https://en.wikipedia.org/wiki/Bugle_Call_Rag', 'https://www.jazzstandards.com/compositions-2/buglecallrag.htm'],
+      },
+    ],
   },
 
   // ───────────────────────────── 225. When You’re Smiling ─────────────────────────────
@@ -164,8 +277,21 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-2/whenyouresmiling.htm' },
       wiki('When_You%27re_Smiling'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'when-youre-smiling--teddy-wilson-billie-holiday-1938',
+        spotifyId: '0zPDtpfrhlBX3LwJBHuqCk',
+        performer: 'Teddy Wilson and His Orchestra (Billie Holiday, vocal)',
+        personnel: 'Buck Clayton, trumpet; Benny Morton, trombone; Lester Young, tenor saxophone; Teddy Wilson, piano; Freddie Green, guitar; Walter Page, bass; Jo Jones, drums; Billie Holiday, vocal',
+        recorded: '1938-01-06',
+        location: 'New York',
+        originalRelease: 'Brunswick 8070 (78), take 3',
+        genre: 'Swing',
+        style: 'Small-group swing with vocal',
+        note: 'The take issued on the original Brunswick 78 (take 3); take 4 appeared later on Columbia.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000472243', 'https://www.mosaicrecords.com/lester-young-and-billie-holiday/'],
+      },
+    ],
   },
 
   // ───────────────────────────── 226. I’m Coming Virginia ─────────────────────────────
@@ -195,8 +321,53 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-2/imcomingvirginia.htm' },
       wiki('I%27m_Coming_Virginia'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'im-coming-virginia--ethel-waters-1926',
+        spotifyId: '6A7Zl8zF4GR71ufNVgj87Y',
+        performer: 'Ethel Waters (with Will Marion Cook’s Singing Orchestra)',
+        recorded: '1926-09-18',
+        location: 'New York',
+        originalRelease: 'Columbia (78)',
+        genre: 'Early jazz',
+        style: 'Blues-tinged vocal',
+        isFirstRecording: true,
+        sources: ['https://en.wikipedia.org/wiki/I%27m_Coming_Virginia', 'https://www.jazzstandards.com/compositions-2/imcomingvirginia.htm'],
+      },
+      {
+        id: 'im-coming-virginia--frankie-trumbauer-bix-beiderbecke-1927',
+        spotifyId: '3qcbWf61caGGxRkLP1vn8j',
+        performer: 'Frankie Trumbauer and His Orchestra',
+        personnel: 'Bix Beiderbecke, cornet; Frankie Trumbauer, C-melody saxophone; Eddie Lang, guitar',
+        recorded: '1927-05-13',
+        location: 'New York',
+        originalRelease: 'OKeh 40843 (78)',
+        genre: 'Early jazz',
+        style: 'Hot dance-band jazz',
+        note: 'Bix’s cornet solo here made the song a favourite among jazz musicians.',
+        sources: ['https://bixbeiderbecke.com/?p=2756', 'https://en.wikipedia.org/wiki/I%27m_Coming_Virginia'],
+      },
+      {
+        id: 'im-coming-virginia--paul-whiteman-bing-crosby-1927',
+        spotifyId: '6pEuJvxbJD1LeqOAvRwoBA',
+        performer: 'Paul Whiteman and His Orchestra (Bing Crosby, vocal)',
+        recorded: '1927-04-29',
+        genre: 'Early jazz',
+        style: 'Dance band with vocal',
+        sources: ['https://en.wikipedia.org/wiki/I%27m_Coming_Virginia'],
+      },
+      {
+        id: 'im-coming-virginia--charlie-byrd-1974',
+        spotifyId: '6LTPbIOpKnDi7MmbwkapvD',
+        performer: 'Charlie Byrd',
+        recorded: '1974-03',
+        originalRelease: 'Fantasy (Byrd by the Sea)',
+        genre: 'Mainstream jazz',
+        style: 'Guitar jazz, live',
+        note: 'Live recording from March 1–3, 1974; sources disagree on the venue (Redondo Beach or Hermosa Beach), so no location is given.',
+        sources: ['https://www.jazzmusicarchives.com/album/charlie-byrd/byrd-by-the-sea(live)', 'https://www.allaboutjazz.com/byrd-by-the-sea-charlie-byrd-fantasy-jazz-review-by-derek-taylor'],
+      },
+    ],
   },
 
   // ───────────────────────────── 227. I Hear a Rhapsody ─────────────────────────────
@@ -226,8 +397,33 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-2/iheararhapsody.htm' },
       wiki('I_Hear_a_Rhapsody'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'i-hear-a-rhapsody--john-coltrane-1957',
+        spotifyId: '4OPLH2UblzNmILgeHiIFfE',
+        performer: 'John Coltrane',
+        personnel: 'John Coltrane; Red Garland, piano; Paul Chambers, bass; Albert Heath, drums',
+        recorded: '1957-05-31',
+        location: 'Hackensack, New Jersey',
+        originalRelease: 'Prestige PRLP 7188 (Lush Life, 1961)',
+        genre: 'Hard bop',
+        style: 'Hard bop ballad quartet',
+        note: 'Cut in 1957 but not issued until the 1961 album Lush Life, which Prestige assembled from three sessions.',
+        sources: ['https://en.wikipedia.org/wiki/Lush_Life_(John_Coltrane_album)'],
+      },
+      {
+        id: 'i-hear-a-rhapsody--jackie-mclean-1957',
+        spotifyId: '6Cd4gpIoGHqGItVE12lRQC',
+        performer: 'Jackie McLean',
+        personnel: 'Jackie McLean, alto saxophone; Mal Waldron, piano; Arthur Phipps, bass',
+        recorded: '1957-02-15',
+        location: 'Hackensack, New Jersey',
+        originalRelease: 'New Jazz NJ 8231 (Makin\' the Changes, 1960)',
+        genre: 'Hard bop',
+        style: 'Hard bop quartet',
+        sources: ['https://en.wikipedia.org/wiki/Makin%27_the_Changes'],
+      },
+    ],
   },
 
   // ───────────────────────────── 228. Spring Is Here ─────────────────────────────
@@ -257,8 +453,45 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-2/springishere.htm' },
       { label: 'UCSB DAHR: Victor matrix BS-022989', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/200032278' },
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'spring-is-here--leo-reisman-1938',
+        spotifyId: '7K1nuIPxl3OAipzgYbkbgp',
+        performer: 'Leo Reisman and His Orchestra (Felix Knight, vocal)',
+        recorded: '1938-05-05',
+        location: 'New York',
+        originalRelease: 'Victor 25842 (78)',
+        genre: 'Swing',
+        style: 'Dance band with vocal',
+        isFirstRecording: true,
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200032278'],
+      },
+      {
+        id: 'spring-is-here--miles-davis-1961',
+        spotifyId: '0iWp9AyqylxWlVdAjZQGLq',
+        performer: 'Miles Davis (with Gil Evans and his Orchestra)',
+        personnel: 'Miles Davis, trumpet; Hank Mobley, tenor saxophone; Wynton Kelly, piano; Paul Chambers, bass; Jimmy Cobb, drums',
+        recorded: '1961-05-19',
+        location: 'Carnegie Hall, New York',
+        genre: 'Modal & post-bop',
+        style: 'Orchestral jazz, live',
+        note: 'Played in a Gil Evans arrangement at the Carnegie Hall concert of May 19, 1961; the Spotify album is the complete-concert edition of the same performance.',
+        sources: ['https://en.wikipedia.org/wiki/Miles_Davis_at_Carnegie_Hall'],
+      },
+      {
+        id: 'spring-is-here--charlie-haden-kenny-barron-1996',
+        spotifyId: '192mTnywC3DeXDEeOCXikO',
+        performer: 'Charlie Haden and Kenny Barron',
+        personnel: 'Charlie Haden, bass; Kenny Barron, piano',
+        recorded: '1996-09',
+        location: 'Iridium, New York',
+        originalRelease: 'Verve (Night and the City, 1998)',
+        genre: 'Mainstream jazz',
+        style: 'Piano and bass duo, live',
+        note: 'Live at the Iridium on September 20–22, 1996; the sources do not say which night this track comes from.',
+        sources: ['https://en.wikipedia.org/wiki/Night_and_the_City_(album)', 'https://www.allmusic.com/album/mw0000598110'],
+      },
+    ],
   },
 
   // ───────────────────────────── 229. I’m Beginning to See the Light ─────────────────────────────
@@ -288,8 +521,33 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-2/imbeginningtoseethelight.htm' },
       wiki('I%27m_Beginning_to_See_the_Light'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'im-beginning-to-see-the-light--gerry-mulligan-quartet-1953',
+        spotifyId: '0HEZYpuyNxVO56XTLJMWWt',
+        performer: 'Gerry Mulligan Quartet (with Chet Baker)',
+        personnel: 'Gerry Mulligan, baritone saxophone; Chet Baker, trumpet; Carson Smith, bass; Larry Bunker, drums',
+        recorded: '1953-04',
+        location: 'Los Angeles',
+        originalRelease: 'Pacific Jazz (10-inch LP)',
+        genre: 'Cool jazz',
+        style: 'Pianoless quartet',
+        note: 'The 10-inch LP take (a separate 12-inch LP take exists); sessions were April 27, 29 and 30, 1953 and the sources do not say which day this was cut.',
+        sources: ['https://en.wikipedia.org/wiki/Gerry_Mulligan_Quartet_Volume_2'],
+      },
+      {
+        id: 'im-beginning-to-see-the-light--count-basie-joe-williams-1956',
+        spotifyId: '3w9aqoFw14q4p0YgwBZrhJ',
+        performer: 'Count Basie and His Orchestra (Joe Williams, vocal)',
+        recorded: '1956',
+        location: 'Hollywood',
+        originalRelease: 'Verve MGV 2016 (The Greatest!!)',
+        genre: 'Swing',
+        style: 'Big band with blues-ballad singer',
+        note: 'The album was cut at Capitol Studios on April 28 and May 1, 1956; the source does not say on which day this track was recorded.',
+        sources: ['https://en.wikipedia.org/wiki/The_Greatest!!_Count_Basie_Plays,_Joe_Williams_Sings_Standards'],
+      },
+    ],
   },
 
   // ───────────────────────────── 230. Just in Time ─────────────────────────────
@@ -319,7 +577,67 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-2/justintime.htm' },
       wiki('Just_in_Time_(song)'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'just-in-time--tony-bennett-1956',
+        spotifyId: '07ieATuHmQCB0IgnKzOyMT',
+        performer: 'Tony Bennett',
+        recorded: '1956-09-19',
+        location: 'New York',
+        originalRelease: 'Columbia single (issued October 8, 1956)',
+        genre: 'Vocal jazz',
+        style: 'Pop-jazz vocal with orchestra',
+        isFirstRecording: true,
+        sources: ['https://en.wikipedia.org/wiki/Just_in_Time_(song)'],
+      },
+      {
+        id: 'just-in-time--shirley-horn-1960',
+        spotifyId: '4XA36cR6iu1m12cR4nh6Kt',
+        performer: 'Shirley Horn',
+        personnel: 'Shirley Horn, vocal and piano; Joe Benjamin, bass',
+        recorded: '1960',
+        originalRelease: 'Stere-O-Craft (Embers and Ashes)',
+        genre: 'Vocal jazz',
+        style: 'Voice and piano trio',
+        sources: ['https://en.wikipedia.org/wiki/Embers_and_Ashes'],
+      },
+      {
+        id: 'just-in-time--sarah-vaughan-1962',
+        spotifyId: '0fmwGzGziqcRhACfLnWoj0',
+        performer: 'Sarah Vaughan',
+        personnel: 'Sarah Vaughan, vocal; Barney Kessel, guitar; Joe Comfort, bass',
+        recorded: '1962-08-07',
+        location: 'Los Angeles',
+        originalRelease: 'Roulette (Sarah + 2)',
+        genre: 'Vocal jazz',
+        style: 'Voice and guitar trio',
+        sources: ['https://en.wikipedia.org/wiki/Sarah_%2B_2', 'https://michaelminn.net/discographies/vaughan/1960s/index.html'],
+      },
+      {
+        id: 'just-in-time--blossom-dearie-1959',
+        spotifyId: '5K3cHrkgN7gw1zPo6R3EhG',
+        performer: 'Blossom Dearie',
+        personnel: 'Blossom Dearie, vocal and piano; Ray Brown, bass; Kenny Burrell, guitar; Ed Thigpen, drums',
+        recorded: '1959-04',
+        originalRelease: 'Verve MG V-2109 (Blossom Dearie Sings Comden and Green)',
+        genre: 'Vocal jazz',
+        style: 'Voice and piano quartet',
+        note: 'The album was recorded April 8–9, 1959; the source does not say which day this track was cut.',
+        sources: ['https://en.wikipedia.org/wiki/Blossom_Dearie_Sings_Comden_and_Green'],
+      },
+      {
+        id: 'just-in-time--joshua-redman-1995',
+        spotifyId: '36rX9VjOzM5VOvU8L7SFQn',
+        performer: 'Joshua Redman Quartet',
+        personnel: 'Joshua Redman, saxophone; Peter Martin, piano; Christopher Thomas, bass; Brian Blade, drums',
+        recorded: '1995-03',
+        location: 'Village Vanguard, New York',
+        originalRelease: 'Warner Bros. (Spirit of the Moment: Live at the Village Vanguard)',
+        genre: 'Modal & post-bop',
+        style: 'Post-bop quartet, live',
+        note: 'Taken from the March 21–26, 1995 Village Vanguard engagement; the sources do not say which night.',
+        sources: ['https://librarycatalog.ecu.edu/catalog/1003866', 'https://www.allmusic.com/album/spirit-of-the-moment-live-at-the-village-vanguard-mw0000174946'],
+      },
+    ],
   },
 ];
