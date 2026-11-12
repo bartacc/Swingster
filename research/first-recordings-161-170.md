@@ -4,10 +4,9 @@ These notes record how Swingster decides, for each tune in this batch, which rec
 **first**, and how the recording dates in [`src/data/songs-161-170.ts`](../src/data/songs-161-170.ts)
 were chosen. Written in November 2026.
 
-**Status:** Spotify access is banned for this account, so **no Spotify track has been matched**.
-Every song is fully written in the data file, but its `recordings` list is empty and marked
-`// TODO pending Spotify match`. The researched candidates are listed under
-[Pending Spotify match](#pending-spotify-match) below.
+**Status:** Spotify matching was done on 2026-11-12 (one batch of 66 searches, no rate limit). See
+[Spotify matching](#spotify-matching) at the end; the "Pending Spotify match" tables below are the
+original candidate list.
 
 ## Method
 
@@ -255,3 +254,61 @@ is the range to accept. CJS = the song's ClassicJazzStandards.com page; JS = Jaz
 | Blood, Sweat & Tears | David Clayton-Thomas | 1968-10 (7–22), 30th Street | Wikipedia | *Blood, Sweat & Tears* | same | 5:50–6:00 | Jazz-rock fusion |
 | Keith Jarrett Trio | Gary Peacock, Jack DeJohnette | 1983-01 (11–12), Power Station | Wikipedia | *Standards, Vol. 1* | same | 15:25–15:40 | Contemporary trio |
 | Andy Bey & the Bey Sisters | Salome & Geraldine Bey | 1965 per JS, session date not found | JS | | *Andy Bey & the Bey Sisters* | | Vocal group / gospel jazz |
+
+
+## Spotify matching
+
+Done 2026-11-12: one search call (66 query lines), then `tracks:verify`. Candidates marked unlikely on
+Spotify, year/month-only (partial) rows and release-only rows were not queried. Spotify release dates were
+never used as `recorded`. Date sources for DAHR-only rows (Lunceford, Nichols 1930, Bechet, Whiteman, Miller)
+had no linkable URL in these notes, so those recordings cite JazzStandards.com / Wikipedia and the matrix
+number is given in the note.
+
+**161 Mood Indigo (7).** Matched: Ellington 1930 (*Early Ellington: Complete Brunswick and Vocalion*, 2:58,
+credited "The Jungle Band"; first recording); Lunceford (*King of the Swing Era Vol 1*, 2:53); Sinatra (*In the
+Wee Small Hours*, 3:30); Monk (*Plays Duke Ellington*, 3:13); Ellington 1957 (*Ellington Indigos* Expanded,
+3:03); Ellington/Hawkins (5:56); Mingus (4:45). Not queried: Boswell Sisters, Jimmy Smith (no sourced date).
+
+**162 I Can't Give You Anything but Love (9).** Matched: Nichols (*1928, Vol. 3*, 2:51; album-to-session link
+is moderately confident), Cliff Edwards (budget compilation, 3:07), Armstrong (*Essential*, 3:22), Waters with
+Ellington (*Ellington In Order Vol. 5*, take B, 3:08), Hot Club (*Best of Django*, 3:20), Holiday (*Complete
+Columbia*, 3:26), Goodman Sextet (*Best of Charlie Christian*, 3:23), Lester Young (3:23), Garland (5:01).
+Left out: Sarah Vaughan 1962 (only undated compilations found), Swanee Syncopators (first; unlikely on
+Spotify, not queried), Diana Krall (no day).
+
+**163 Straight No Chaser (6).** Matched: Monk 1951 (*Genius of Modern Music Vol. 2*, 3:00; first), Mulligan
+Meets Monk (take 3 on the 2025 remaster, 7:01), Davis *Milestones* (10:35), Monk *5 by Monk by 5* (9:21),
+McRae live "Get It Straight" (3:55), Jarrett (6:44). Left out: Adderley 1959 and Monk 1966-67 (partial dates).
+
+**164 My Melancholy Baby (10).** Matched: Austin (*Best of Gene Austin*, 3:23, compilation), Dorsey Brothers
+(*Vol. 1 - 1928*, 3:08), Fitzgerald/Wilson (3:01), Goodman Quartet (3:27), Parker/Gillespie (master take,
+3:25), Ray Charles (*The Great Ray Charles*, 4:22), Hawkins (4:08), Konitz (6:54), Brubeck/Rushing (3:59), Bill
+Evans (*Complete Bill Evans on Verve*, 5:16; the 1966-10-04 session link rests on length and album only).
+Left out: Van Brunt (first; unlikely on Spotify).
+
+**165 Sheik of Araby (3).** Matched: Nichols 1930 (track titled Brunswick 4885, 3:10), Django 1937 (*Djangologie
+Vol. 3*, 3:05), Bechet one-man band (2:12, shorter than the notes' estimate but a 78 side). Left out: Club Royal
+(first; unlikely), Goodman Sextet, Peterson, Benny Green (partial/undated).
+
+**166 I Can't Believe That You're in Love with Me (8).** Matched: Armstrong (3:03), Holiday/Wilson (*Complete
+Columbia*, 2:51), Basie/Rushing (compilation *Jimmy Rushing*, 2:42), Chocolate Dandies (*Tenor Giants*, 4:13;
+the 4:22 "#2" is the alternate), Konitz/Mulligan (3:09), Brew Moore Quintet (OJC album, 4:22; also exists as a
+live album dated Jan 15 and Feb 22 1956, so the exact day is CJS-only), Basie/Joe Williams (2:39), Pepper
+*Intensity* (4:24). Left out: Edwards 1927 (month only), Kahn, Blanchard.
+
+**167 Stairway to the Stars (6).** Matched: Whiteman "Park Avenue Fantasy" (4:33; first), Miller (2:52),
+Dorsey (2:51), Fitzgerald (3:17), Jackson/Montgomery (3:38), Gordon (6:57). Left out: Bill Evans, Rollins (partial/undated).
+
+**168 Yardbird Suite (3).** Matched: Parker (*Genius of Charlie Parker*, 2:55; first), McRae (1:57), Hawes
+*Four!* (6:40). Left out: Thornhill, Coleman/Navarro (partial), Hargrove, Allyson (undated).
+
+**169 Get Happy (8).** Matched: Trumbauer (*Complete Jazz Series 1929-1931*, "05-10-30"), Tatum (2:44), Hawkins'
+Swing Four (3:24), Bud Powell (2:53), J.J. Johnson (4:51), Jimmy Smith (*Baby Grand Vol. 2*, 7:25), Rollins
+(*Night at the Village Vanguard*, 8:51, longer than the notes' estimate; take choice not checked against the
+session), Fitzgerald (3:32). Left out: Red Norvo (several takes and two-part issues; unclear which is meant),
+Ted Wallace (first; unlikely), Mehldau (no day).
+
+**170 God Bless the Child (5).** Matched: Holiday 1956 (*Lady Sings the Blues*, 3:58), Rollins (*The Bridge*,
+7:29), Turrentine (3:56), Blood, Sweat & Tears (5:54), Jarrett (15:32). Left out: the 1941 first recording: the
+only candidate (3:11 on a 1985 compilation, 3:09 on Decca-era compilations) could not be tied to the Okeh
+session rather than Holiday's 1950 Decca remake. Andy Bey (undated).
