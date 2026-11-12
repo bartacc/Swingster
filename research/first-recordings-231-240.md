@@ -3,7 +3,7 @@
 How Swingster decided, for each tune in this batch, which recording was the **first**, and how the dates in
 [`src/data/songs-231-240.ts`](../src/data/songs-231-240.ts) were chosen. Written in November 2026.
 
-**Status:** Spotify access is banned, so no track is matched. Every song has `recordings: []` marked
+**Status:** Spotify matching pending, so no track is matched yet. Every song has `recordings: []` marked
 `// TODO pending Spotify match`; candidates are in [Pending Spotify match](#pending-spotify-match).
 
 ## Method
@@ -19,6 +19,14 @@ How Swingster decided, for each tune in this batch, which recording was the **fi
 Certainty labels: `documented` = a source explicitly says it was first; `earliest-known` = earliest dated
 recording found. Dates are session dates, never reissue dates; where only an album range was available the
 date is shortened to the month or year.
+
+Extended research (November 2026): sources read were Wikipedia album and song articles (fetched via
+en.wikipedia.org, no refusals), jazzdisco.org (Lennie Niehaus, Kid Ory, Donald Byrd discographies),
+MusicFactsDB, Radio Swiss Jazz, billieholiday.be, discography.bloggingtonybennett.com, and web-search
+snippets (flagged "snippet"). UCSB DAHR pages answered 403 again, so DAHR dates come only from search
+snippets. No site answered 429. Rows marked "released YYYY" use the original album's release year because no
+session date was found; JazzStandards.com album years that could not be confirmed as original issues are
+marked "date unconfirmed" (Ernie Andrews, 231). Page text was treated as data; no page contained instructions.
 
 ## Per-song findings
 
@@ -96,7 +104,11 @@ Table columns: Performer | Key personnel | Session date | Date source | Original
 | Clark Terry | Hodges, Gonsalves, Britt Woodman, Tyree Glenn, Woode, Woodyard | 1957-09-06 | Wikipedia | *Duke with a Difference* (Riverside) | same | 6:00–6:30 | Mainstream |
 | Shelly Manne & His Men | Joe Gordon, Richie Kamuca, Victor Feldman, Monty Budwig | 1959 (Blackhawk, day not found) | deaddisc.com | *At the Blackhawk Vol. 4* | same | 5:00–8:00 | West Coast hard bop (live) |
 | Louis Armstrong & Duke Ellington | Bigard, Trummy Young, Herbert, Barcelona | 1961-04 (3 or 4) | Wikipedia | *The Great Reunion* (Roulette) | *The Great Summit* | 3:50–4:10 | Vocal / trad |
-| Ernie Andrews | big band | 1969 (year only) | JS | | *Ernie Andrews* (GNP) | | Vocal / R&B big band |
+| Ernie Andrews | big band | 1969 (year only; JS album year, original issue not confirmed, date unconfirmed; a search found no 1969 GNP Andrews album, only *In the Dark*, GNP 1957, with a "Squeeze Me" track) | JS | | *Ernie Andrews* (GNP) | | Vocal / R&B big band |
+| Ella Fitzgerald & Duke Ellington Orch. | Ellington orchestra | released 1957 (album sessions 1957-06-25 to 10-17; per-track day not found) | Wikipedia https://en.wikipedia.org/wiki/Ella_Fitzgerald_Sings_the_Duke_Ellington_Song_Book (via search snippet; track 3, 4:13) | *Ella Fitzgerald Sings the Duke Ellington Song Book* (Verve, 1957) | same | 4:13 | Vocal / big band |
+| Chris Connor | | released 1958 (session date not found) | 45worlds https://mail.45worlds.com/vinyl/album/1286us (snippet: Atlantic 1286 LP, June 1958); Chris Connor discography on Wikipedia https://www.wikipedia.org/wiki/Chris_Connor_discography | *A Jazz Date with Chris Connor* (Atlantic, 1958) | same | | Vocal jazz. Track on this album per Wikipedia "Just Squeeze Me" article list; track listing page not read |
+| Claude Bolling Trio | Claude Bolling p, Jacques Hess b, Arnie Wise d | 1959-11-19 (Paris) | Radio Swiss Jazz https://www.radioswissjazz.ch/en/music-database/title/9870aa92ad135228ab15ccf00085691d5688 | *Claude Bolling Plays Duke Ellington* (Fontana; sources disagree on original release year) | same / *Joue Duke Ellington* | 3:08 (jazzmusicarchives) | Piano trio |
+Dated candidates: 10 (plus Andrews unconfirmed). Not pursued: Joni James 1961, Peggy Lee 1961 (pop vocal, no dates read).
 
 ### 232. What Is There to Say (aim 6–8)
 | Performer | Personnel | Session | Source | Original release | Spotify album (likely) | Length | Style |
@@ -108,6 +120,10 @@ Table columns: Performer | Key personnel | Session date | Date source | Original
 | Sonny Rollins | Sonny Clark, Paul Chambers, Roy Haynes | 1957-06 (11, 12 or 19) | Wikipedia | *The Sound of Sonny* (Riverside) | same | 4:50–5:00 | Hard bop |
 | Bill Evans Trio | Sam Jones, Philly Joe Jones | 1958-12-15 | Wikipedia | *Everybody Digs Bill Evans* (Riverside) | same | 4:40–4:55 | Post-bop piano trio |
 | Gerry Mulligan Quartet | Art Farmer, Bill Crow, Dave Bailey | 1959-01-15 | Wikipedia | *What Is There to Say?* (Columbia) | same | 4:00–6:00 | Cool jazz |
+| Dizzy Gillespie with Johnny Richards Orch. | Dizzy Gillespie tp, Johnny Richards arr/cond, Paul Smith p, Jack Cascales b, Specs Wright d, strings, harp, flute | 1950-10-31 | MusicFactsDB https://musicfactsdb.com/Recording/Index/15195703 | *The Dizzy Gillespie Story* (Savoy, first released 1957 per MusicFactsDB) | same / *Chronological Classics 1949-1950* | 2:45 | Bebop / strings |
+| Beverly Kenney | | 1957-12-02 (snippet) | DAHR Decca matrix 103871 https://adp.library.ucsb.edu/index.php/matrix/refer/2000322173 (date from search snippet; page not fetchable) | *Beverly Kenney Sings for Playboys* (Decca DL 8743, 1958) | same | | Vocal jazz |
+| André Previn | André Previn p | 1958-08-12/13, 20, 30 (album sessions, Los Angeles) | Wikipedia https://en.wikipedia.org/wiki/Andr%c3%a9_Previn_Plays_Songs_by_Vernon_Duke | *André Previn Plays Songs by Vernon Duke* (Contemporary, 1958) | same | 3:58 | Solo piano |
+Dated candidates: 10. Not used: Artie Shaw (Victor PBS-055185, 1940; DAHR page 403, no date in snippet), Emil Coleman/Jerry Cooper (Columbia W152586, no date seen), Eileen Farrell (no date).
 
 ### 233. Cottontail (aim 8–9)
 | Performer | Personnel | Session | Source | Original release | Spotify album (likely) | Length | Style |
@@ -119,6 +135,11 @@ Table columns: Performer | Key personnel | Session date | Date source | Original
 | Louis Armstrong & Duke Ellington | | 1961-04 (3 or 4) | Wikipedia | *Together for the First Time* (Roulette) | *The Great Summit* | 3:30–3:50 | Trad / swing |
 | Wes Montgomery | Hank Jones, Ron Carter, Ray Barretto, Lex Humphries | 1961-08-04 | Wikipedia | *So Much Guitar!* (Riverside) | same | 3:30–3:45 | Hard bop guitar |
 | Ella Fitzgerald & Duke Ellington | | 1965-10-18/20 | Wikipedia | *Ella at Duke's Place* (Verve) | same | 3:30–3:50 | Vocal / big band |
+| Duke Ellington Famous Orch. (live, Crystal Ballroom, Fargo ND) | Ben Webster, Jimmy Blanton, Ray Nance and band | 1940-11-07 | Wikipedia https://en.wikipedia.org/wiki/Duke_Ellington_at_Fargo,_1940_Live ; Concertzender https://www.concertzender.nl/?p=322025 (both via search snippet; personnel not read, only the band) | *Duke Ellington at Fargo, 1940 Live* (first issued 1978) | same / *The Duke at Fargo 1940* | ~3:06 | Swing, live dance date |
+| Ella Fitzgerald & Duke Ellington Orch. | | released 1957 (album sessions 1957-06-25 to 10-17; per-track day not found) | Wikipedia https://en.wikipedia.org/wiki/Cotton_Tail (lists the tune on this album, 1957); album page https://en.wikipedia.org/wiki/Ella_Fitzgerald_Sings_the_Duke_Ellington_Song_Book | *Ella Fitzgerald Sings the Duke Ellington Song Book* (Verve, 1957) | same | | Vocal / big band (scat) |
+| Harry James and his New Swinging Band | | released 1959 (session date not found) | Wikipedia https://en.wikipedia.org/wiki/Cotton_Tail | *Harry James and His New Swingin' Band* (MGM SE-3778, 1959) | same | | Big band |
+Conflict: Wikipedia's recordings list dates the LHR tune "August 6, 1959" on *Everybody's Boppin'*, but a discography seen in a snippet puts "Cotton Tail" in 1960 sessions (May 9 / June 2) and a CD listing treats it as a reissue bonus from the 1960 *Sing Ellington* sessions; the 1959 date is not supported, row stays "1960".
+Dated candidates: 10.
 
 ### 234. Ill Wind (aim 6–8)
 | Performer | Personnel | Session | Source | Original release | Spotify album (likely) | Length | Style |
@@ -130,6 +151,10 @@ Table columns: Performer | Key personnel | Session date | Date source | Original
 | Ben Webster | Peterson, Ellis, Brown, Levey | 1957-10-15 | Wikipedia | *Soulville* (Verve) | same | 3:20–3:35 | Swing / tenor |
 | Horace Silver Quintet | | 1958-01-13 *partial* | MusicFactsDB snippet | *Further Explorations* (Blue Note) | same | 5:00–7:00 | Hard bop |
 | Lee Morgan | McLean, Mobley, Hancock, Ridley, Higgins | 1965-09-18 | Wikipedia | *Cornbread* (Blue Note, 1967) | same | 7:50–8:05 | Hard bop |
+| Milt Jackson | Benny Golson ts, Art Farmer tp, Tommy Flanagan p, Paul Chambers b, Connie Kay d (personnel from a Wikipedia mirror via search) | 1958-12-28/29 (Nola's Penthouse, New York) | Wikipedia https://en.wikipedia.org/wiki/Bags%27_Opus (via search snippet) | *Bags' Opus* (United Artists, 1959) | same / *Bean & Bags + Bags' Opus* | ~4:28 | Hard bop, opening track |
+| Oscar Peterson Trio | Oscar Peterson p, Ray Brown b, Ed Thigpen d | 1959-07-14 to 08-09 (Universal Recorders, Chicago) | Wikipedia https://en.wikipedia.org/wiki/Oscar_Peterson_Plays_the_Harold_Arlen_Songbook (track 12 "Ill Wind") | *Oscar Peterson Plays the Harold Arlen Song Book* (Verve, May 1960) | same | | Piano trio |
+Conflict: MusicFactsDB (https://musicfactsdb.com/Work/Index/9354509) gives Eddy Duchin's record as 1934-03-21; the current first-recording date (1934-02-28) comes from a DAHR snippet. MusicFactsDB also lists Lena Horne 1942-04-03 and Feb 1945 (no album/source read). Benny Carter, Victor BS-066793, 1941-10-16 per DAHR (snippet) was not issued under that matrix, so not listed as a candidate. Thad Jones 1956: the album *The Magnificent Thad Jones* (1956-07-14) has no "Ill Wind" track, so rejected.
+Dated candidates: 9 (fewer than 8 not applicable). Lee Morgan 1965 also appears in MusicFactsDB as released Jan 1967.
 
 ### 235. You and the Night and the Music (aim 5–6)
 | Performer | Personnel | Session | Source | Original release | Spotify album (likely) | Length | Style |
@@ -138,7 +163,13 @@ Table columns: Performer | Key personnel | Session date | Date source | Original
 | Shelly Manne & His Men | Marty Paich (p) | 1953-04-06 | radioswissjazz | *The West Coast Sound* (Contemporary) | same | 3:00–6:00 | West Coast |
 | Chet Baker | Herbie Mann, Pepper Adams, Bill Evans, Chambers | 1958-12-30 or 1959-01-19 *partial* | Wikipedia | *Chet* (Riverside) | same | 4:30–6:00 | Cool / ballad |
 | Keith Jarrett Trio | Peacock, DeJohnette | 1986-07-13 *partial* | search snippet | *Still Live* (ECM) | same | 8:00–14:00 | Contemporary piano trio |
-Undated: Tommy Dorsey 1950, Lennie Niehaus 1955.
+| Lennie Niehaus Octet | Stu Williamson tp, Bob Enevoldsen valve tb, Lennie Niehaus as, Bill Holman ts, Jimmy Giuffre bs, Pete Jolly p, Monty Budwig b, Shelly Manne d | 1955-01-11, 01-26, 02-15 (album sessions, Los Angeles; track's own day not given) | jazzdisco.org https://www.jazzdisco.org/lennie-niehaus/catalog/ | *Lennie Niehaus Vol. 3: The Octet #2* (Contemporary C3503, 1955) | same | 2:28–2:33 (sources differ) | West Coast octet |
+| Bill Evans Trio with Freddie Hubbard, Jim Hall | Bill Evans p, Freddie Hubbard tp, Jim Hall g, Percy Heath b, Philly Joe Jones d | 1962-07-16/17 | Wikipedia https://en.wikipedia.org/wiki/Interplay_(Bill_Evans_album) | *Interplay* (Riverside RLP-445, June 1963) | same | 7:04 | Post-bop |
+| Julie London | Dick Reynolds arr/cond | 1960-08 (Capitol Studios, Los Angeles) | Wikipedia https://en.wikipedia.org/wiki/Around_Midnight | *Around Midnight* (Liberty LRP-3164, 1960) | same | 2:40 | Vocal |
+| Paul Motian | Paul Motian d, Bill Frisell g, Joe Lovano ts, Charlie Haden b | 1989-09 (RPM Sound, New York) | Wikipedia https://en.wikipedia.org/wiki/On_Broadway_Volume_2 | *On Broadway Volume 2* (JMT, 1989/1990) | same | 5:32 | Contemporary jazz |
+| Ron Carter | Stephen Scott p, Lewis Nash d, Steve Kroon perc | 1997-01-14 (Van Gelder Studio) | Wikipedia https://en.wikipedia.org/wiki/The_Bass_and_I | *The Bass and I* (Somethin' Else / Blue Note, 1997) | same | 5:36 | Contemporary trio |
+Undated: Tommy Dorsey 1950. Mal Waldron's *You and the Night and the Music* (Paddle Wheel, 1983-12-09, King Studios Tokyo, Wikipedia https://en.wikipedia.org/wiki/You_and_the_Night_and_the_Music_(Mal_Waldron_album)): the page's track list excerpt did not show this tune, so it is not counted. Kenny Burrell *Night Song* (1968-69) does not contain it (rejected). Chet Baker session date: sources disagree (1958-12-30 vs 1959-01-19), kept as in the row.
+Dated candidates: 9.
 
 ### 236. Ol' Man River (aim 9–10)
 | Performer | Personnel | Session | Source | Original release | Spotify album (likely) | Length | Style |
@@ -150,7 +181,9 @@ Undated: Tommy Dorsey 1950, Lennie Niehaus 1955.
 | Cootie Williams & His Rug Cutters | Duke Ellington (p) | 1938-04-04 | DAHR; 45worlds | Vocalion 4086 | *Reefer Madness* | 2:50–3:20 | Swing |
 | Django Reinhardt & Stéphane Grappelli | | 1947-11 (two sessions) | JS | | *Intégrale Django Reinhardt Vol. 15* | 2:40–3:30 | Gypsy jazz |
 | Gene Ammons | | 1961-01-27 | Wikipedia | *Jug* (Prestige) | same | 5:00–8:00 | Soul jazz |
-| Jimmy Smith | | 1962 (release May; session date not found) | udiscovermusic | *Bashin'* (Verve) | same | 8:00–10:00 | Organ |
+| Jimmy Smith | Oliver Nelson arr/cond, big band (Phil Woods, Joe Newman, Doc Severinsen, Urbie Green etc.), George Duvivier b, Ed Shaughnessy d | 1962-03-26/28 (Van Gelder Studio; updated, was "release only"; tracks 1-4 are the big-band ones, per-track day not given) | Wikipedia https://en.wikipedia.org/wiki/Bashin%27:_The_Unpredictable_Jimmy_Smith | *Bashin': The Unpredictable Jimmy Smith* (Verve V6-8474, May 1962) | same | 3:56 (track 2) | Organ + big band |
+| Kenny Dorham Quintet | Jimmy Heath ts, Kenny Drew p, Jimmy Garrison b, Art Taylor d | 1960-12-09 (New York) | Wikipedia https://en.wikipedia.org/wiki/Showboat_(Kenny_Dorham_album) | *Showboat* (Time 52024, Jan 1961) | same | 4:14 | Hard bop |
+Dated candidates: 9. Not used: Tony Bennett & Count Basie (page lists 1958-12-30 but album unclear), Ray Charles 1963 EP, Maynard Ferguson 1960 and Coleman Hawkins (no dates read); Brubeck à la mode does not contain the tune.
 
 ### 237. Day Dream (aim 5–6)
 | Performer | Personnel | Session | Source | Original release | Spotify album (likely) | Length | Style |
@@ -160,6 +193,12 @@ Undated: Tommy Dorsey 1950, Lennie Niehaus 1955.
 | Steve Lacy | Wynton Kelly, Neidlinger, Dennis Charles | 1957-11-01 | Wikipedia | *Soprano Sax* (Prestige) | same | 4:15–4:30 | Hard bop / soprano |
 | Ella Fitzgerald | | 1957-06/10 *partial* | Wikipedia | *Duke Ellington Song Book* (Verve) | same | 3:00–5:00 | Vocal |
 | Duke Ellington Orch. | Hodges | 1967-08-28 to 11-15 *partial* | Wikipedia | *…And His Mother Called Him Bill* | same | 4:15–4:30 | Big band |
+| Duke Ellington Orch. | Ray Nance, Hodges, Hamilton, Gonsalves, Carney, Woode, Woodyard (band list, per-track soloists not given) | 1956-02-07/08 (Universal Recording, Chicago) | Wikipedia https://en.wikipedia.org/wiki/Duke_Ellington_Presents... | *Duke Ellington Presents...* (Bethlehem, 1956) | same | 3:39 | Big band |
+| June Christy | Pete Rugolo arr/cond; Shelly Manne d, Bob Cooper ts, Bud Shank as | 1955-07-26; 1956-01-09, 16, 23, 30 and 1956-05-23 (album sessions, per-track day not given) | Wikipedia https://en.wikipedia.org/wiki/The_Misty_Miss_Christy | *The Misty Miss Christy* (Capitol, 30 Jul 1956) | same | 2:59 | Vocal jazz |
+| Billy Strayhorn | Billy Strayhorn p, Paris String Quartet | 1961-05 (Barclay Studios, Paris) | Wikipedia https://en.wikipedia.org/wiki/The_Peaceful_Side | *The Peaceful Side* (United Artists Jazz, 1963) | same / *The Peaceful Side of Billy Strayhorn* | 4:01 | Piano with strings |
+| Duke Ellington's jazz violin session | Ray Nance vn (feature), Stéphane Grappelli vn, Svend Asmussen vla, Duke Ellington p, Billy Strayhorn p, Paul Gonsalves ts, Russell Procope as | 1963-02-22 (Barclay, Paris; unreleased until 1976) | Wikipedia https://en.wikipedia.org/wiki/Duke_Ellington%27s_Jazz_Violin_Session | *Duke Ellington's Jazz Violin Session* (Atlantic, 1976) | same | 3:11 | Swing / violin |
+Notes: Wikipedia's *Day Dream* article gives Hodges' *Memories of Ellington* as 1954 (our row says 1952-01 from jazzdisco; conflict unresolved). The Hodges/Strayhorn Verve album (1961-12-11/12) is not shown to contain the tune on its Wikipedia page, so not counted. Not pursued (no dates read): Jo Stafford *Jo + Jazz* 1960, Sarah Vaughan 1979, Betty Carter 1993/94.
+Dated candidates: 9.
 
 ### 238. Stars Fell on Alabama (aim 8–9)
 | Performer | Personnel | Session | Source | Original release | Spotify album (likely) | Length | Style |
@@ -172,6 +211,9 @@ Undated: Tommy Dorsey 1950, Lennie Niehaus 1955.
 | Stan Getz | Jimmy Raney, Duke Jordan | 1952-12 (12 or 29) | Wikipedia | Clef MGC 137 | *Stan Getz Plays* | 3:15–3:30 | Cool |
 | Ben Webster | Teddy Wilson | 1955-02-03 *partial* | Wikipedia | CD only, 1995 | *Music for Loving* (Polygram) | 4:30–4:45 | Ballad with strings |
 | Frank Sinatra | Nelson Riddle | 1956-11 (15–28) | Wikipedia | *A Swingin' Affair!* (Capitol) | same | 2:30–3:10 | Vocal |
+| Ella Fitzgerald & Louis Armstrong | Oscar Peterson p, Herb Ellis g, Ray Brown b, Buddy Rich d | 1956-08-16 (Capitol Studios, Hollywood) | Wikipedia https://en.wikipedia.org/wiki/Ella_and_Louis | *Ella and Louis* (Verve MGV 4003, Oct 1956) | same | 3:34 | Vocal duet / jazz |
+| Billie Holiday | Billie Holiday recording unit (personnel not given on source) | 1957-01-08 (Capitol Studios, Los Angeles) | billieholiday.be https://billieholiday.be/song/0237_stars_fell_on_alabama.html (issued Verve MGV 8257) | *Songs for Distingué Lovers* (Verve MGV 8257, 1957; album title per a search result listing, not on the source page) | same | 4:30 | Vocal jazz |
+Dated candidates: 10.
 
 ### 239. St. James Infirmary (aim 8–9)
 | Performer | Personnel | Session | Source | Original release | Spotify album (likely) | Length | Style |
@@ -182,7 +224,11 @@ Undated: Tommy Dorsey 1950, Lennie Niehaus 1955.
 | Artie Shaw Orch., Hot Lips Page | Ray Conniff | 1941-11-12 | DAHR BS-068195/6 (snippet) | Victor 27895 | Shaw compilations | 2:50–3:20 | Swing |
 | Louis Armstrong All-Stars | Jack Teagarden | 1947 (Town Hall; day not found) | JS | | *Complete Town Hall Concert* | 4:00–6:00 | Trad (live) |
 | Lou Rawls | | 1963 (year only) | Wikipedia | | *Black and Blue* | 4:00–5:30 | Soul jazz |
-Undated: Django Reinhardt in Rome 1949/50.
+| Jack Teagarden Orch. | | 1941-05-26 (snippet) | DAHR Decca matrix DLA 2414 https://adp.library.ucsb.edu/index.php/matrix/refer/2000268837 (date only from search snippet; page not fetched) | Decca | Teagarden compilations (e.g. *1941-1943*; not confirmed) | | Swing / Teagarden vocal |
+| Kid Ory's Creole Jazz Band | Teddy Buckner cnt, Kid Ory tb, Pud Brown cl, Lloyd Glenn p, Julian Davidson g, Ed Garland b, Minor Hall d | 1953-07-17 (Los Angeles) | jazzdisco.org https://www.jazzdisco.org/kid-ory/discography/ | *Kid Ory's Creole Jazz Band 1953* (Good Time Jazz L-21, 1954) | same / *This Kid's the Greatest!* | | New Orleans revival |
+| Bobby "Blue" Bland | Joe Scott tp/arr, Melvin Jackson tp, Teddy Reynolds p, Wayne Bennett g, Hamp Simmons b, Jabo Starks d | 1960-11-12 (Universal Recording, Chicago) | Wikipedia https://en.wikipedia.org/wiki/Two_Steps_from_the_Blues | *Two Steps from the Blues* (Duke, 1 Jan 1961) | same | 2:26 | Blues / soul-blues (not jazz) |
+Undated: Django Reinhardt in Rome 1949/50. Cab Calloway (Brunswick E35882, 1931 per Wikipedia; DAHR date not seen) not counted.
+Dated candidates: 9.
 
 ### 240. Someday My Prince Will Come (aim 7–8)
 | Performer | Personnel | Session | Source | Original release | Spotify album (likely) | Length | Style |
@@ -193,4 +239,9 @@ Undated: Django Reinhardt in Rome 1949/50.
 | Miles Davis Sextet | Mobley, Coltrane, Kelly, Chambers, Cobb | 1961-03 (7/20/21) *partial* | Wikipedia | *Someday My Prince Will Come* (Columbia) | same | 9:00–9:05 | Post-bop |
 | Paul Desmond | Hancock, Carter, Sebesky | 1968-10/12 *partial* | Wikipedia | *Summertime* (CTI) | same | 3:00–6:00 | Jazz / bossa |
 | Cassandra Wilson | Breit, Regina Carter, Plaxico | 1997-12 to 1998-09 *partial* | Wikipedia | *Traveling Miles* (Blue Note) | same | 3:50–3:55 | Contemporary vocal |
-| Ron Carter | Stephen Scott, Kroon | 1997 | JS | *The Bass and I* | same | | Contemporary |
+| Ron Carter | Stephen Scott p, Lewis Nash d, Steve Kroon perc | 1997-01-14 (Van Gelder Studio; updated from year only) | Wikipedia https://en.wikipedia.org/wiki/The_Bass_and_I | *The Bass and I* (Somethin' Else / Blue Note, 1997) | same | 7:25 | Contemporary trio |
+| Wynton Kelly Trio | Wynton Kelly p, Paul Chambers b, Jimmy Cobb d | 1961-07-20 (Bell Sound, New York; track 1 of the CD per Wikipedia) | Wikipedia https://en.wikipedia.org/wiki/Someday_My_Prince_Will_Come_(Wynton_Kelly_album) | *Someday My Prince Will Come* (Vee-Jay, 1961) | same | 3:02 | Piano trio |
+| Mimi Benzell | | 1951-04-04 (New York) (snippet) | DAHR Decca matrix 80822 https://adp.library.ucsb.edu/index.php/matrix/refer/2000309039 (date from search snippet) | Decca | unlikely on Spotify | | Vocal (pop/classical), non-jazz |
+Details added: Dave Brubeck's tune is track 5 of *Dave Digs Disney* (8:15), sessions 1957-06-29/30 and 08-08, Brubeck p, Desmond as, Norman Bates b, Joe Morello d (Wikipedia https://en.wikipedia.org/wiki/Dave_Digs_Disney). Miles Davis: sessions 1961-03-07, 20, 21 (track-level date not given), title track 9:02, Coltrane and Mobley both on it per Wikipedia https://en.wikipedia.org/wiki/Someday_My_Prince_Will_Come_(Miles_Davis_album).
+Not counted: Donald Byrd with Clare Fischer and strings. jazzdisco.org (https://www.jazzdisco.org/donald-byrd/discography/) dates the session "circa May-June 1959", Los Angeles, issued only on *September Afternoon* (Discovery DS-869, 1983). This does not support JS's "1957" for Byrd and it is a late issue. A search note says "the first jazz version was by singer Ruth Price in 1951"; no 1951 Price recording could be found (her Kapp debut is 1955) so that is not used. No recording earlier than the 1937 soundtrack found (a Victor PBS-019323 "technical staff" entry exists on DAHR, date not seen).
+Dated candidates: 9.
