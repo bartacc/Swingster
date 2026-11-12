@@ -43,20 +43,29 @@ or `http://127.0.0.1:5173/?preview=start` for the start screen with the genre an
 
 ### Admin dashboard
 
-A separate, read-only dashboard shows how many supported songs (tunes with a playable recording) each
-artist is credited on, most songs first. It is its own Vite app in `admin/`. The player doesn't link to
+A separate, read-only dashboard about the catalog. It is its own Vite app in `admin/`. The player doesn't link to
 it, its dev server returns 404 for `/admin`, and `npm run build` leaves it out.
 
 ```bash
 npm run admin
 ```
 
-Open <http://127.0.0.1:5175>. Search for an artist to get one total: "count basie" counts both
-"Count Basie and His Orchestra" and "Ella Fitzgerald with Count Basie and His Orchestra", and the same
-record also counts for "ella fitzgerald". Band names are grouped under their leader ("Art Blakey’s Jazz
-Messengers", "Art Blakey Quintet" → Art Blakey). **Billed** counts the artists named in the performer
-credit. **Billed + featured** also counts singers and sidemen in parentheses or in `personnel`
-("Artie Shaw and His Orchestra (Billie Holiday, vocal)"). Searches are kept in the URL (`?q=basie&mode=all`).
+Open <http://127.0.0.1:5175>. It has three tabs, and every filter is kept in the URL so views can be bookmarked:
+
+- **Songs**: how many songs have how many recordings (a histogram; click a column to list those songs), how many
+  songs have their original recording on Spotify (the first recording is one of the song's playable recordings), and
+  a table sortable by most or fewest recordings. Open a song to see its recordings by decade, its first recording,
+  and whether that is on Spotify. The two charts filter each other: pick "Known, not on Spotify" to see how many
+  recordings those songs have.
+- **Years & genres**: recordings by decade (or year) and by genre. Click genres to see when they were recorded, and
+  decades or years to see their genres (shift-click selects a range). The artist search narrows both charts.
+- **Artists**: how many supported songs each artist is credited on, most songs first. Search for an artist to get
+  one total: "count basie" counts both "Count Basie and His Orchestra" and "Ella Fitzgerald with Count Basie and His
+  Orchestra", and the same record also counts for "ella fitzgerald". Band names are grouped under their leader
+  ("Art Blakey’s Jazz Messengers", "Art Blakey Quintet" → Art Blakey). **Billed** counts the artists named in the
+  performer credit. **Billed + featured** also counts singers and sidemen in parentheses or in `personnel`
+  ("Artie Shaw and His Orchestra (Billie Holiday, vocal)").
+
 `npm run admin:build` writes a static copy to `dist-admin/`.
 
 ### Troubleshooting
