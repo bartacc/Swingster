@@ -4,10 +4,7 @@ These notes record how Swingster decides, for each tune in this batch, which rec
 **first**, and how the recording dates in [`src/data/songs-171-180.ts`](../src/data/songs-171-180.ts)
 were chosen. Written in November 2026.
 
-**Status:** Spotify is off limits (the account's API access is banned), so **no Spotify track has
-been matched**. Every song is fully written in the data file, but its `recordings` list is empty
-and marked `// TODO pending Spotify match`. The researched candidates are listed under
-[Pending Spotify match](#pending-spotify-match) below.
+**Status:** Spotify matching done on 2026-11-12 (see "Spotify matching" at the end).
 
 ## Method
 
@@ -278,3 +275,22 @@ Joe Williams *Music for Lovers* (1959), Walt Dickerson (1961), Jimmy Scott.
 | Gillespie, "Algo Bueno" | `1947-12-22` | Often given as December 30 (the "Manteca" date). |
 | Benny Carter, "That Old Black Magic" | left out | CJS: 1954-09-04 with Kessel/J.C. Heard; jazzdisco: 1954-09-14 with Bill Harris/Buddy Rich (matches JS). Not used until settled. |
 | Oscar Peterson Trio, JATP Tokyo | left out | CJS: 1953-11-04; jazzdisco: November 4, 7 and 8, 1953 — track day uncertain. |
+
+## Spotify matching
+
+Done 2026-11-12 with `tracks:search` (69 query lines, one per candidate with a sourced session date; no DAILY CAP or
+RATE LIMITED) and `tracks:verify` (0 flags). Year-only, month-only-from-one-source and snippet-only candidates were
+not queried. 51 recordings written; 5 first recordings are on Spotify (Bailey, Hawkins, Basie, Dorsey Brothers, Himber).
+
+- **171 Squeeze Me (6):** Bailey (*Complete Jazz Series 1925–1940*, track titled 05-20-25, 2:57); Halfway House Orchestra (*1925–1928*, 2:56); Blue Five/Eva Taylor (*1924–1926*, 3:07); Bessie Smith (*Complete Recordings Vol. 3*, 2:52); Armstrong Hot Five (*Hot Fives & Sevens Vol. 3*, 3:26); Jimmy Smith (*Plays Fats Waller*, 5:27). Not queried: Mildred Bailey 1935.
+- **172 Somebody Loves Me (2):** Henderson 1930 (*The Fletcher Henderson Story*, 3:01); Bud Powell 1947 (*The Bud Powell Trio Plays*, 2:48). Left out: Whiteman 1924 (only 2:37–2:40 compilation tracks, length too short to trust); Four Lads (1:52, too short); Teddy Wilson (unissued) and Lester Young (date unconfirmed) not queried.
+- **173 Woody'n You (6):** Hawkins 1944 (*Bop Lives!*, 3:00; compilation, original Apollo album not found); Gillespie "Algo Bueno" (*Complete RCA Victor*); Miles 1956 (*Relaxin'*); Max Roach (*Max Roach Plus Four*); Rollins (*A Night at the Village Vanguard*, evening take); Jimmy Smith (*Damn!*). Left out: Miles 1952 (not found), Bud Powell 1953 (no clear *Inner Fires* track), Roy & Diz 1954 not queried.
+- **174 Limehouse Blues (2):** Cannonball (*In Chicago*); Joe Henderson (*Straight, No Chaser*). Left out: Rollins (only the studio *Big Brass* track found, not the Music Inn live session), Clooney (2:17, outside expected length and day unknown); Hylton and Radio Dance Orchestra not queried (month from one source / snippet).
+- **175 One O'Clock Jump (4):** Basie 1937 (*Complete Decca*, 3:02); Goodman Carnegie Hall (6:47); Basie Newport (9:26); Jimmy Smith (*Midnight Special*, 7:00). Left out: Red Garland *At the Prelude* (several differing lengths, 2:42/3:23, unclear which is the original); Lambert, Hendricks & Ross not queried (sessions span months).
+- **176 I'm Getting Sentimental Over You (7):** Dorsey Brothers/Bowes (*Mood Hollywood*, 2:52); Getz & Swedish All Stars (*Swedish All Stars Vol. 2*); Ella (*Let No Man Write My Epitaph*); Evans/Hall (*Undercurrent*, credited to Jim Hall on Spotify); Mingus; Shirley Scott (*Great Scott!!*); Phil Woods (*Heaven*). Left out: Dorsey/Crosby 1934 (2:37, doubtful), Tommy Dorsey (only 4:27 and later versions), Ink Spots (no provenance), Jimmy Smith/Donaldson (only a 1985 live track found); Monk and Getz-era others not queried (day unconfirmed).
+- **177 Don't Worry 'Bout Me (5):** Getz 1946 (*Complete Savoy*); Sarah Vaughan (*Complete Masters 1944–1952*); Poll Winners; Billie Holiday (*Last Recording* / Ray Ellis; recorded `1959-03`, one compilation title says 3/4/59 while Wikipedia says March 11); Lou Donaldson (*Good Gracious!*). Left out: Les Brown 1939 and Red Garland (not found; the Garland hit is Grappelli). Brubeck not queried (month only).
+- **178 Imagination (5):** Glenn Miller (*Complete Glenn Miller*); Dorsey/Sinatra (*Essential Frank Sinatra with the Tommy Dorsey Orchestra*); Getz (*Complete Roost*); Art Pepper; Curtis Fuller (*Imagination*). Left out: Ella 1940 (only 1950s Ellis Larkins versions found); Johnny Griffin not queried (day uncertain).
+- **179 If I Should Lose You (6):** Himber 1935 (*Top 100 Classics*, 2:55; budget compilation, accepted because artist, title and length fit and nothing better exists); Parker with Strings (*Complete Master Takes*); Wynton Kelly (*Piano Interpretations*); Mobley (*Soul Station*); Roy Haynes (*Out of the Afternoon*); Carmen McRae/George Shearing (*Two for the Road*, 2:17).
+- **180 That Old Black Magic (9):** Miller (*Complete Glenn Miller*); Garland (Decca, on a 2022 tribute compilation); Slack/Whiting; Gillespie/Hartman (*Complete RCA Victor*); Garner (*Mambo Moves Garner*); Prima/Keely Smith (*Pennies from Heaven*, accepted as the 1958 session by CJS date); Ella (*Harold Arlen Song Book*); Ike Quebec (*Blue & Sentimental*); Hartman (*Unforgettable*). Left out: Jenkins 1942 (first recording, not on Spotify); Bud Powell 1954 (master take unclear: 2:14/2:20 vs expected 3:00+); Shirley Horn (Spotify release date earlier than the claimed session); Herbie Hancock and Mel Powell not queried.
+
+Personnel instruments are given only where a source states them; other names stand alone.
