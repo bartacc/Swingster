@@ -2,7 +2,7 @@
 
 Data file: [`src/data/songs-421-440.ts`](../src/data/songs-421-440.ts). Written November 2026.
 
-**Status:** Spotify is not being queried (API access banned), so no track is matched; every song has `recordings: []`
+**Status:** Spotify matching pending, so no track is matched; every song has `recordings: []`
 marked `// TODO pending Spotify match`. Candidates are in the tables below.
 
 ## Method
@@ -15,6 +15,8 @@ marked `// TODO pending Spotify match`. Candidates are in the tables below.
 - Dates are session dates; where sources gave only a year, the year is used. Personnel and album fields are filled only
   from sources read; blanks mean not found. Expected lengths are blank unless a tracklist showed them.
 - JazzStandards.com's `year` is kept as the catalog year even where the first recording is earlier or later.
+
+Extended research (November 2026): candidates were extended to 6-12 dated versions per tune. Main sources: jazzdisco.org discographies (Miles Davis, Bill Evans, Charlie Parker, Dizzy Gillespie, Stan Getz, Red Garland, Verve 1947-48/1958/1960/1962, and snippets of the Booker Ervin, Savoy and Three Sounds pages), Wikipedia song and album articles (read directly for 7 song articles and via search snippets for most albums), DAHR matrix listings and billieholiday.be, musicfactsdb, MusicBrainz, AllMusic and Radio Swiss Jazz entries seen only as search snippets (marked "snippet" in the rows), and Fresh Sound/Presto/ECU catalogue records. No Spotify calls were made. Refusals: DAHR matrix pages (adp.library.ucsb.edu) returned 403 Forbidden when fetched directly, billieholiday.be refused the connection, and guessed jazzdisco.org addresses for Count Basie and Lester Young returned 404 (not retried); Wikipedia did not answer 429. Where sources disagreed on a session date, the rows give only what they agree on and say so. Several albums whose title is the tune's title (Giuffre, O'Day, Scott/Burrell, Horn, Benton, Adams/Byrd, Edwards, Farmer, Hicks) are included on the assumption the title track is the song; check at matching time.
 
 ## Per-song findings
 
@@ -34,7 +36,7 @@ marked `// TODO pending Spotify match`. Candidates are in the tables below.
 
 ### 424. Stablemates — `earliest-known`
 - **First recording found:** Miles Davis Quintet (with John Coltrane), **1955**. Wikipedia and other sources name the Miles Davis Quintet as first to record it, on the album Miles (The New Miles Davis Quintet), issued 1956. One source gives the session as November 16, 1955; others say only 1955, so only the year is used.
-- No CJS page. Session day (1955-11-16) from a single search source; Wikipedia gives only years.
+- No CJS page. Session day 1955-11-16 is now confirmed by jazzdisco.org (Miles Davis discography: Van Gelder Studio, Hackensack; Davis, Coltrane, Garland, Chambers, Philly Joe Jones). Extended research (November 2026): the catalog's `recorded` can be updated from '1955' to '1955-11-16'.
 
 ### 425. Travelin’ Light — `earliest-known`
 - **First recording found:** Paul Whiteman and His Orchestra (Billie Holiday, vocal), **1942-06-12**. Recorded in Los Angeles for Capitol, issued under the name “Lady Day” because Holiday was contracted to Columbia. Wikipedia lists this as the first recording; JazzStandards.com dates the song 1943 (the hit year).
@@ -72,6 +74,7 @@ marked `// TODO pending Spotify match`. Candidates are in the tables below.
 ### 433. 52nd Street Theme — `documented`
 - **First recording found:** Dizzy Gillespie Sextet, **1946-02-22**. Wikipedia’s list of Monk compositions states the tune was first recorded by Gillespie’s sextet on February 22, 1946, under this title (a discography lists Al Haig, Don Byas and Milt Jackson at that date). One site lists a live Parker–Gillespie Town Hall performance of June 22, 1945, issued in 2006, which is unconfirmed.
 - No CJS page. Conflict: unconfirmed June 22, 1945 live performance (musicfactsdb) predates the 1946 studio date; Wikipedia’s “first recorded” statement is followed.
+- **Extended research (November 2026), possible earlier recording:** jazzdisco.org's Dizzy Gillespie discography lists “52nd Street Theme” as track 7 of the Town Hall concert of **1945-06-22** (Gillespie, Parker, Byas, Haig, Curly Russell, Sid Catlett; issued 2006 on Uptown UPCD 27.51), earlier than the studio date. The same page puts the 1946-02-22 session on RCA Victor (matrix D6VB1682, takes 1 and 2; Victor 40-0130), not Musicraft, with Gillespie, Byas, Jackson, Haig, DeArango, Ray Brown and J.C. Heard. If a live concert counts, the earliest dated recording is the 1945 one; the catalog entry should be reviewed.
 
 ### 434. Out of This World — `earliest-known`
 - **First recording found:** Jo Stafford with Paul Weston and His Orchestra, **1944-09**. Wikipedia lists Stafford’s September 1944 session (issued 1945, peak No. 9) first among recordings; Bing Crosby followed December 4, 1944. No source says first outright; the exact day was not found.
@@ -100,6 +103,7 @@ marked `// TODO pending Spotify match`. Candidates are in the tables below.
 ### 440. Be-Bop — `earliest-known`
 - **First recording found:** Dizzy Gillespie All Stars, **1945-01-09**. Discography listings date the first recording of “Be-Bop” (also issued as “Dizzy’s Fingers”) to January 9, 1945 in New York; sources disagree on the group name (sextet vs. all-stars). JazzStandards.com files the tune under 1944. A Wikipedia article was not found.
 - No CJS page. Personnel on 1945-01-09 per a discography listing: Dizzy Gillespie (tp), Trummy Young (tb), Don Byas (ts), Clyde Hart (p), Oscar Pettiford (b), Shelly Manne (d); one source calls it a sextet. Confidence moderate.
+- **Extended research (November 2026):** jazzdisco.org's Dizzy Gillespie discography confirms 1945-01-09 in New York (matrix W-1226, listed as “Be-Bop (as Dizzy’s Fingers)”, Dizzy Gillespie Sextet) but names Irv Kluger, not Shelly Manne, on drums. The group is a sextet.
 
 ## Pending Spotify match
 
@@ -107,186 +111,291 @@ marked `// TODO pending Spotify match`. Candidates are in the tables below.
 
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
-| Count Basie and His Orchestra | Thad Jones (tp) solo | 1955-07-26 or 1956-01-04 (not resolved) | April in Paris album sessions, Wikipedia (search snippet) | April in Paris (Verve MGV 8012), 1957 | April in Paris | 5:14 (per a tracklist) | Big band swing; likely the first recording (unconfirmed) |
-| Ella Fitzgerald with Count Basie |  | 1963-07 | JazzStandards.com page text | Ella and Basie! On the Sunny Side of the Street, 1963 | Ella and Basie |  | Vocal jazz / big band |
-| Jon Hendricks (Hendricks lyric) |  | 1963-01 | JazzStandards.com page text | Recorded in Person at the Trident |  |  | Vocal jazz |
-| Dexter Gordon |  | session date not found |  | Gettin’ Around (Blue Note) | Gettin’ Around |  | Hard bop |
-| Booker Ervin |  | session date not found |  | Structurally Sound | Structurally Sound |  | Hard bop / soul |
-| Sarah Vaughan |  | 1964 (year only, JazzStandards.com) | JazzStandards.com | Viva Vaughan | Viva Vaughan |  | Vocal jazz |
+| Count Basie and His Orchestra | Thad Jones (tp) solo | 1956-01-04 (master 2621-2, New York; resolved by the earlier sweep) | jazzdisco.org Verve 1956 https://www.jazzdisco.org/verve-records/discography-1956/ | April in Paris (Verve MGV 8012), 1957 | April in Paris | 5:14 (per a tracklist) | Big band swing; likely the first recording (unconfirmed) |
+| Ella Fitzgerald with Count Basie | Quincy Jones (arr.) | 1963-07 (sources give 07-15/16 or 07-16/17; musicfactsdb: 1963-07-16; a Swiss database says 16.6.1963, conflict) | JazzStandards.com; Wikipedia https://en.wikipedia.org/wiki/Ella_and_Basie! (snippet); musicfactsdb https://musicfactsdb.com/Recording/Index/689255 | Ella and Basie! On the Sunny Side of the Street, 1963 | Ella and Basie |  | Vocal jazz / big band |
+| Jon Hendricks (Hendricks lyric) |  | 1963-01 (day not found) | JazzStandards.com page text (Foster interview) | Recorded in Person at the Trident |  |  | Vocal jazz |
+| Dexter Gordon | Dexter Gordon (ts), Bobby Hutcherson (vib), Barry Harris (p), Bob Cranshaw (b), Billy Higgins (d) | 1965-05-29 (Van Gelder Studio; the album was cut 05-28/29, track in the 05-29 group per a Blue Note discography listing) | Wikipedia https://www.wikipedia.com/wiki/Gettin%27_Around (snippet) | Gettin’ Around (Blue Note), 1966 | Gettin’ Around |  | Hard bop |
+| Booker Ervin | Charles Tolliver (tp), Booker Ervin (ts), John Hicks (p), Red Mitchell (b), Lenny McBrowne (d) | 1966-12-14 (Pacific Jazz Studios, Los Angeles) | jazzdisco.org Booker Ervin https://jazzdisco.org/booker-ervin/catalog (snippet) | Structurally Sound (Pacific Jazz), 1967 | Structurally Sound |  | Hard bop / soul |
+| Sarah Vaughan | Frank Foster (arr., cond.) | 1964-08-13/18 (album sessions at A&R, New York; track date not given) | AllMusic https://www.allmusic.com/album/r149464 (snippet); JazzStandards.com | Viva Vaughan | Viva Vaughan |  | Vocal jazz |
+| Count Basie and His Orchestra (live, Palais de Chaillot, Paris) |  | 1960-03-29 | Jazz Music Archives https://www.jazzmusicarchives.com/album/count-basie/1960-03-29-live-at-palais-de-chaillot(live) (snippet) | Live at Palais de Chaillot (1999 issue) |  |  | Big band, live |
+| Milt Jackson with Count Basie | Milt Jackson (vib) | 1978-01 (Group IV Studios, Hollywood) | search snippet (no page named) | Pablo, 1978 |  |  | Big band / vibes |
+
+Dated candidates: 8 (Frank Foster's own 1978 album and Basie in London, 1956, not added: dates too broad or not confirmed)
 
 ### 422. Baubles, Bangles and Beads
 
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
 | Peggy Lee |  | 1953-09-16 | Wikipedia | Capitol single, 1953 |  |  | Vocal pop; first dated recording |
-| Gerry Mulligan Quartet |  | 1956 (year only; live at Storyville) | Wikipedia (year); JazzStandards.com sample title | At Storyville | At Storyville |  | Cool / West Coast |
-| Wes Montgomery |  | 1957 (year only) | Wikipedia | Fingerpickin’ | Fingerpickin’ |  | Hard bop guitar |
-| Frank Sinatra |  | 1958-59 (album year; session date not found) | Wikipedia (album listed 1959) | Come Dance with Me! | Come Dance with Me! |  | Vocal jazz |
-| Sarah Vaughan |  | 1962 (year only) | Wikipedia | You’re Mine You | You’re Mine You |  | Vocal jazz |
+| Gerry Mulligan Quartet | Gerry Mulligan (bs), Bob Brookmeyer (vtb), Bill Crow (b), Dave Bailey (d) | 1956-12-06 (live, Storyville, Boston; track not confirmed in the snippet's list) | Wikipedia https://en.wikipedia.org/wiki/Recorded_in_Boston_at_Storyville (snippet); JazzStandards.com sample title | At Storyville | At Storyville |  | Cool / West Coast |
+| Wes Montgomery | not confirmed | 1957-12-30 (Fingerpickin' main session) or 1958-04 (a discography puts the track at 1958-04-18/22 in a Los Angeles session; conflict, not resolved) | Wikipedia https://en.wikipedia.org/wiki/Fingerpickin%27 (snippet) | Fingerpickin’ | Fingerpickin’ |  | Hard bop guitar |
+| Frank Sinatra | Billy May (arr., cond.) | 1958-12-09/22/23 (album sessions, Capitol Studio A, Hollywood; track date not found) | Wikipedia mirror of Come Dance with Me! (snippet) | Come Dance with Me! | Come Dance with Me! |  | Vocal jazz |
+| Sarah Vaughan | Quincy Jones (arr., cond.) | 1962-01 or 1962-02 (sources conflict; only 1962 agreed) | Wikipedia https://en.wikipedia.org/wiki/You%27re_Mine_You; Michael Minn discography (snippet) | You’re Mine You | You’re Mine You |  | Vocal jazz |
 | Eliane Elias |  | session date not found |  | Dreamer | Dreamer |  | Contemporary |
+| Pepper Adams Quintet | Pepper Adams (bs), Carl Perkins (p), Leroy Vinnegar (b), Mel Lewis (d) | 1957-07-10 | allaboutjazz.com via search snippet https://news.allaboutjazz.com/pepper-adams-in-hollywood.php | The Pepper Adams Quintet (Mode), 1957 | The Pepper Adams Quintet |  | West Coast hard bop |
+| The Mastersounds | Buddy Montgomery (p), Wes Montgomery (g), Monk Montgomery (b) and others (conflicting lineups in snippets) | 1958-04-22 (one source says 04-18) | Wikipedia https://www.wikipedia.com/wiki/Kismet_(The_Mastersounds_album) (snippet) | Kismet (World Pacific), 1958 | Kismet |  | Jazz interpretation of Kismet |
+| Ray Brown with the All-Star Big Band (Cannonball Adderley guest) | Ray Brown (cello), Cannonball Adderley (as), Ernie Wilkins (arr., cond.), Hank Jones (p) and others | 1962-01-22 | jazzdisco.org Verve 1962 https://www.jazzdisco.org/verve-records/discography-1962/ (inferred from a "same as above" marker) | Ray Brown with the All-Star Big Band (Verve), 1962 | Ray Brown with the All-Star Big Band |  | Big band |
+| Oscar Peterson Trio | Oscar Peterson (p), Ray Brown (b), Ed Thigpen (d) | 1962-09-27 (Chicago) | jazzdisco.org Verve 1962 https://www.jazzdisco.org/verve-records/discography-1962/ (inferred from a "same as above" marker) | Affinity (Verve), 1963 | Affinity |  | Piano trio |
+| Count Basie and His Orchestra | Roy Eldridge (tp), Eddie "Lockjaw" Davis (ts), Chico O'Farrill (arr.) | 1966-09 | search snippet (title/date only) | album not identified |  |  | Big band |
+| Benny Carter and Oscar Peterson | Benny Carter (as), Oscar Peterson (p) | 1986-11 | search snippet (Wikipedia-derived) | Benny Carter Meets Oscar Peterson (Pablo), 1986 | Benny Carter Meets Oscar Peterson |  | Mainstream duo |
+
+Dated candidates: 10 (Eliane Elias, Mulligan 1962-02-24 unissued, Dukes of Dixieland, Dick Jacobs, Kirby Stone Four 1958, Herbie Mann/Buddy Collette 1957 left undated or year-only)
 
 ### 423. Cry Me a River
 
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
-| Julie London | Barney Kessel (g), Ray Leatherwood (b) | 1955 (session date not found) | Wikipedia | Liberty single, 1955; album Julie Is Her Name (1955) | The Very Best of Julie London |  | Vocal jazz; first recording found |
-| Ella Fitzgerald |  | 1961 (year only) | Wikipedia | Clap Hands, Here Comes Charlie!, 1961 | Clap Hands, Here Comes Charlie! |  | Vocal jazz |
-| Dinah Washington |  | session date not found |  |  | Verve Remixed 4 (as on JazzStandards.com) |  | Vocal jazz / R&B |
+| Julie London | Barney Kessel (g), Ray Leatherwood (b) | 1955 (sources conflict: Wikipedia mirror says 08-08/09 at Western Recorders, Hollywood; Fresh Sound liner notes say July; only 1955 agreed) | Wikipedia https://en.wikipedia.org/wiki/Julie_Is_Her_Name (snippet); Fresh Sound (snippet) | Liberty single, 1955; album Julie Is Her Name (1955) | The Very Best of Julie London |  | Vocal jazz; first recording found |
+| Ella Fitzgerald | Lou Levy (p), Herb Ellis (g), Joe Mondragon (b), Gus Johnson (d) | 1961-06-22/23 (Los Angeles) | Wikipedia https://en.wikipedia.org/wiki/Clap_Hands,_Here_Comes_Charlie! (snippet); MusicBrainz (snippet) | Clap Hands, Here Comes Charlie!, 1961 | Clap Hands, Here Comes Charlie! |  | Vocal jazz |
+| Dinah Washington | Belford Hendricks (arr.) | 1959-04-07 (Fine Recording Studios, New York) | Presto listing of The Complete Dinah Washington on Mercury Vol. 6 https://www.prestomusic.com/jazz/products/8534352--the-complete-dinah-washington-on-mercury-vol-6-1958-1960 (snippet) | Mercury single / Jazz for Broken Hearts, 1959 | Verve Remixed 4 (as on JazzStandards.com); What a Diff'rence a Day Makes! |  | Vocal jazz / R&B |
 | Sonny Stitt |  | session date not found |  |  | Legends of Acid Jazz |  | Soul jazz |
-| Diana Krall |  | session date not found |  | The Look of Love | The Look of Love |  | Contemporary vocal |
-| Joe Cocker (Mad Dogs & Englishmen) |  | 1970-03-27/28 | Wikipedia | Mad Dogs & Englishmen, 1970 |  |  | Rock (not jazz; fallback only) |
+| Diana Krall | Diana Krall (v, p), Russell Malone (g), Christian McBride (b), Claus Ogerman (arr.) | 2001-01-22 (one database; studio location conflicts: New York vs Capitol Studios) | Radio Swiss Jazz database https://radioswissjazz.ch/en/music-database/title/7444aefd619900cf71abd73c18b0452ec925 (snippet) | The Look of Love (Verve), 2001 | The Look of Love |  | Contemporary vocal |
+| Joe Cocker (Mad Dogs & Englishmen) |  | 1970-03-27/28 (Fillmore East, New York) | Wikipedia https://en.wikipedia.org/wiki/Cry_Me_a_River_(Arthur_Hamilton_song) | Mad Dogs & Englishmen, 1970 |  |  | Rock (not jazz; fallback only) |
+| Dexter Gordon | Dexter Gordon (ts), Carl Perkins (p), Leroy Vinnegar (b), Chuck Thompson (d) (per library record snippet) | 1955-11-11/12 | Wikipedia https://en.wikipedia.org/wiki/Dexter_Blows_Hot_and_Cool (snippet) | Dexter Blows Hot and Cool (Dootone), 1955 | Dexter Blows Hot and Cool |  | Hard bop / West Coast |
+
+Dated candidates: 6 (fewer than 8: about 12 versions tried, including Ray Charles 1963 (track not confirmed on the album), Sonny Stitt (live album, no date found), Barbra Streisand, Sarah Vaughan, Tommy Flanagan and Wikipedia's pop covers; no jazz-label discography listed further dated versions). Julie London counts as 1955 (sources conflict on July/August).
 
 ### 424. Stablemates
 
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
-| Miles Davis Quintet | John Coltrane (ts), Red Garland (p), Paul Chambers (b), Philly Joe Jones (d) — personnel not verified in a source I read | 1955 (possibly 1955-11-16) | Wikipedia; one search result for the day | Miles: The New Miles Davis Quintet (Prestige), 1956 | Miles: The New Miles Davis Quintet |  | Hard bop; first recording |
-| Paul Chambers (with Coltrane) |  | 1956 (year only) | Wikipedia | Chambers’ Music |  |  | Hard bop |
-| Dizzy Gillespie |  | 1957 (year only) | Wikipedia | Dizzy in Greece | Dizzy in Greece |  | Big band / hard bop |
-| Benny Golson | Lee Morgan | 1958 (year only) | Wikipedia | Benny Golson and the Philadelphians | Benny Golson and the Philadelphians |  | Hard bop; composer’s own |
-| Blue Mitchell |  | session date not found |  | Stablemates | Stablemates |  | Hard bop |
+| Miles Davis Quintet | Miles Davis (tp), John Coltrane (ts), Red Garland (p), Paul Chambers (b), Philly Joe Jones (d) | 1955-11-16 | jazzdisco.org Miles Davis https://www.jazzdisco.org/miles-davis/discography/ (Van Gelder Studio, Hackensack; confirmed) | Miles: The New Miles Davis Quintet (Prestige), 1956 | Miles: The New Miles Davis Quintet |  | Hard bop; first recording |
+| Paul Chambers (with Coltrane) | John Coltrane (ts), Kenny Drew (p), Philly Joe Jones (d) | 1956-03 (Wikipedia: March 1 or 2; Fresh Sound liner data: March 2; Western Recorders, Los Angeles) | Wikipedia https://en.wikipedia.org/wiki/Chambers%27_Music; Fresh Sound (snippet) | Chambers’ Music (Jazz West), 1956 | Chambers' Music: A Jazz Delegation from the East |  | Hard bop |
+| Dizzy Gillespie |  | 1956-05-18/19, 1956-06-06 or 1957-04-07/08 (album sessions; track-by-track date unresolved, so not counted) | Wikipedia; thejazztome.info https://thejazztome.info/dizzy-gillespie-dizzy-in-greece/ (snippet) | Dizzy in Greece (Verve), 1957 | Dizzy in Greece |  | Big band / hard bop |
+| Benny Golson | Lee Morgan (tp), Ray Bryant (p), Percy Heath (b), Philly Joe Jones (d) | 1958-11-17 (Nola's Penthouse, NYC) | Wikipedia https://en.wikipedia.org/wiki/Benny_Golson_and_the_Philadelphians; MusicBrainz https://musicbrainz.org/release/35532791-82b6-4874-a2d5-cddda46b518f (snippet) | Benny Golson and the Philadelphians (United Artists), 1958 | Benny Golson and the Philadelphians |  | Hard bop; composer’s own |
+| Blue Mitchell | Blue Mitchell (tp), Dick Spencer (as), Victor Feldman (p), John Heard (b), Dick Berk (d) | 1977-04-28/29 (one source says 28-30) | Wikipedia https://en.wikipedia.org/wiki/Stablemates_(album) (snippet) | Stablemates (Discomate; Candid CD 2006) | Stablemates |  | Hard bop |
+| Miles Davis Quintet (live, Cafe Bohemia radio broadcast) | Miles Davis (tp), John Coltrane (ts), Red Garland (p), Paul Chambers (b), Philly Joe Jones (d) | 1956-09-29 | jazzdisco.org Miles Davis https://www.jazzdisco.org/miles-davis/discography/ | The Unissued Cafe Bohemia Broadcasts (Domino, 2013) | The Unissued Cafe Bohemia Broadcasts |  | Hard bop, live |
+| Mal Waldron Quintet | Mal Waldron (p), Idrees Sulieman (tp), Gigi Gryce (as), Julian Euell (b), Arthur Edgehill (d) | 1956-11-09 | Wikipedia https://en.wikipedia.org/wiki/Mal-1 (search; some sources say only November 1956) | Mal-1 (Prestige), 1957 | Mal-1 |  | Hard bop |
+| Benny Golson (Paris session) | Roger Guerin (tp), Bobby Timmons (p) and others (MusicBrainz) | 1958-12-12 | MusicBrainz https://musicbrainz.org/release/35532791-82b6-4874-a2d5-cddda46b518f (snippet) | Benny Golson and the Philadelphians (bonus/second version) | Benny Golson and the Philadelphians |  | Hard bop |
+| Jackie McLean | Jackie McLean (as), Walter Bishop Jr. (p), Jimmy Garrison (b), Art Taylor (d) | 1959-10-20 | Wikipedia https://en.wikipedia.org/wiki/Swing,_Swang,_Swingin%27 (snippet) | Swing, Swang, Swingin' (Blue Note), 1960 | Swing, Swang, Swingin' | 5:47 | Hard bop |
+
+Dated candidates: 8 (Miles 1955, Chambers 1956-03, Miles 1956-09, Waldron, Golson x2, McLean, Mitchell; Dizzy in Greece not counted)
 
 ### 425. Travelin’ Light
 
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
-| Paul Whiteman and His Orchestra with Billie Holiday | Trummy Young (tb); Jimmy Mundy arr. | 1942-06-12 | Wikipedia; billieholiday.be discography (search) | Capitol 143, 1942 |  | ~3:00 | Swing vocal; first recording |
-| Ella Fitzgerald |  | session date not found |  | Jukebox Ella (Verve singles) |  |  | Vocal jazz |
+| Paul Whiteman and His Orchestra with Billie Holiday | Trummy Young (tb); Jimmy Mundy arr. | 1942-06-12 | Wikipedia https://en.wikipedia.org/wiki/Trav%27lin%27_Light_(song); billieholiday.be https://billieholiday.be/session/0057_1942-jun-12.html (search) | Capitol 143, 1942 |  | ~3:00 | Swing vocal; first recording |
+| Ella Fitzgerald (Johnny Mercer Song Book) | Nelson Riddle (arr., cond.), Paul Smith (p) | 1964-10-19/21 (Radio Recorders, Los Angeles; album sessions, track date not given) | Wikipedia https://en.wikipedia.org/wiki/Ella_Fitzgerald_Sings_the_Johnny_Mercer_Song_Book (snippet) | Ella Fitzgerald Sings the Johnny Mercer Song Book (Verve), 1964 | Ella Fitzgerald Sings the Johnny Mercer Song Book |  | Vocal jazz |
 | Charlie Spivak and His Orchestra |  | 1943-46 compilation; date not found |  |  |  |  | Big band |
 | Page Cavanaugh Trio |  | session date not found |  | Live |  |  | Piano trio vocal |
 | Gil Evans |  | session date not found |  |  |  |  | Big band / cool |
 | Diane Schuur and the Count Basie Orchestra |  | 1987 (not verified) |  | Diane Schuur and the Count Basie Orchestra |  |  | Contemporary vocal |
+| Jimmy Giuffre 3 | Jimmy Giuffre (cl, ts), Bob Brookmeyer (vtb), Jim Hall (g) (not read; presumed from album) | 1957-12-02 (New York) | Wikipedia https://www.wikipedia.com/wiki/Trav%27lin%27_Light_(Jimmy_Giuffre_3_album) (snippet; title track presumed to be this song) | Trav'lin' Light (Verve), 1958 | Trav'lin' Light |  | Cool / chamber jazz |
+| Anita O'Day | Johnny Mandel, Russ Garcia (arr.) | 1961-01-18/19 (Los Angeles) | Wikipedia https://en.wikipedia.org/wiki/Trav%27lin%27_Light_(Anita_O%27Day_album) (snippet; title track presumed) | Trav'lin' Light (Verve), 1961 | Trav'lin' Light |  | Vocal jazz |
+| Shirley Scott and Kenny Burrell | Shirley Scott (org), Kenny Burrell (g) | 1964-02-17 (Van Gelder Studio, Englewood Cliffs) | Wikipedia https://en.wikipedia.org/wiki/Travelin%27_Light_(Shirley_Scott_%26_Kenny_Burrell_album) (snippet; title track presumed) | Travelin' Light (Prestige), 1965 | Travelin' Light |  | Soul jazz |
+| Shirley Horn | Shirley Horn (v, p) | 1965-02-09 and 1965-10-19 (provisional; Bell Sound, New York) | Wikipedia https://en.wikipedia.org/wiki/Travelin%27_Light_(Shirley_Horn_album) (snippet; single source) | Travelin' Light (Mercury), 1965 | Travelin' Light |  | Vocal jazz |
+| Zoot Sims | Zoot Sims (ts) | 1978-04-10 (New York) | Radio Swiss Jazz database (snippet; page https://www.radioswissjazz.ch/en/music-database/title/77949bb3b0cd8f9950c863beae30842a0e09) | album not identified |  |  | Mainstream tenor |
+
+Dated candidates: 9 (the Giuffre, O'Day, Scott/Burrell and Horn albums are named Travelin' Light, so the track is presumed the title song; verify when matching. billieholiday.be fetch refused the connection)
 
 ### 426. Blue in Green
 
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
-| Miles Davis | Bill Evans (p), John Coltrane (ts), Paul Chambers (b), Jimmy Cobb (d) — Wikipedia says Cannonball Adderley is absent | 1959-03-02 | Wikipedia | Kind of Blue (Columbia), 1959-08-17 | Kind of Blue | 5:37 (not verified) | Modal; first recording |
-| Bill Evans Trio |  | 1959-12-28 | Wikipedia | Portrait in Jazz, 1960 | Portrait in Jazz |  | Modal / piano trio |
+| Miles Davis | Bill Evans (p), John Coltrane (ts), Paul Chambers (b), Jimmy Cobb (d) — Wikipedia says Cannonball Adderley is absent | 1959-03-02 | Wikipedia; jazzdisco.org Miles Davis https://www.jazzdisco.org/miles-davis/discography/ | Kind of Blue (Columbia), 1959-08-17 | Kind of Blue | 5:37 (not verified) | Modal; first recording |
+| Bill Evans Trio | Bill Evans (p), Scott LaFaro (b), Paul Motian (d) | 1959-12-28 | jazzdisco.org Bill Evans https://www.jazzdisco.org/bill-evans/discography/ (Reeves Sound Studios, NYC); Wikipedia | Portrait in Jazz (Riverside), 1960 | Portrait in Jazz |  | Modal / piano trio |
 | John McLaughlin |  | 1970 (Wikipedia year; JazzStandards.com sample is from My Goal’s Beyond) | Wikipedia | My Goal’s Beyond | My Goal’s Beyond |  | Fusion / acoustic |
 | Cassandra Wilson |  | 1986 (Wikipedia year) | Wikipedia |  |  |  | Vocal jazz |
 | Gonzalo Rubalcaba |  | 1991 (year only) | Wikipedia | The Blessing | The Blessing |  | Latin / contemporary |
 | Marian McPartland |  | 2008 (year only) | Wikipedia | Twilight World | Twilight World |  | Contemporary piano |
+| Bill Evans (live, Village Vanguard) | Bill Evans (p), Eddie Gomez (b), Philly Joe Jones (d) | 1967-05-19 | jazzdisco.org Bill Evans https://www.jazzdisco.org/bill-evans/discography/ | The Secret Sessions (Milestone, 1996) | The Secret Sessions: Live at the Village Vanguard 1966-1975 |  | Piano trio, live |
+| Bill Evans (live, Camp Fortune, Ottawa) | Bill Evans (p), Eddie Gomez (b), Marty Morell (d) | 1974-08 | jazzdisco.org Bill Evans https://www.jazzdisco.org/bill-evans/discography/ | Blue in Green: The Concert in Canada (Milestone, 1991) | Blue in Green: The Concert in Canada |  | Piano trio, live |
+| Bill Evans and Toots Thielemans | Bill Evans (p), Toots Thielemans (harmonica), Marc Johnson (b), Eliot Zigmund (d) | 1978-10-30 / 11-02 | Wikipedia https://en.wikipedia.org/wiki/Affinity_(Bill_Evans_album) (track mislabelled "Blue and Green") | Affinity (Warner Bros., 1979) | Affinity | ~4:09 | Mainstream / harmonica |
+| Bill Evans Trio (live, Balboa Jazz Club, Madrid) | Bill Evans (p), Marc Johnson (b), Joe LaBarbera (d) | 1979-12-12 | jazzdisco.org Bill Evans https://www.jazzdisco.org/bill-evans/discography/ | Live at Balboa Jazz Club Vol. 3 (Ivory) | Live at Balboa Jazz Club (verify) |  | Piano trio, live |
+| Tierney Sutton | Tierney Sutton (v), Christian Jacob (p), Trey Henry (b) | 2000-11-14/16 | AllMusic https://www.allmusic.com/album/blue-in-green-mw0000011721 (snippet); ECU library catalogue (snippet) | Blue in Green (Telarc), 2001 | Blue in Green | | Vocal jazz (Meredith d'Ambrosio lyric) |
+| Jack DeJohnette, Ravi Coltrane, Matthew Garrison | Jack DeJohnette (d, p), Ravi Coltrane (saxes), Matthew Garrison (b, electronics) | 2015-10 | ECM listing https://ecmrecords.com/product/in-movement-jack-dejohnette-ravi-coltrane-matthew-garrison/ (snippet) | In Movement (ECM), 2016 | In Movement | ~5:57 | Contemporary post-bop |
+
+Dated candidates: 12 (8 with a day or month: Miles, Evans 1959/1967/1974/1978/1979, Sutton, DeJohnette; plus 4 year-only: McLaughlin, Cassandra Wilson, Rubalcaba, McPartland). McLaughlin My Goal's Beyond: Wikipedia infobox says March 1971, other sources say 1970 (conflict, left undated). Wikipedia's list of covers (Ambrosetti 1965, Kevin Eubanks 1982, Art Farmer 1983, Hersch 1986, Rubalcaba 1991, Terrasson 2015) gives years only.
 
 ### 427. A Fine Romance
 
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
-| Fred Astaire | Johnny Green’s orchestra per MusicBrainz (credit varies) | 1936-07-28 | Wikipedia | Brunswick 7716 |  | ~3:00 | Swing; earliest found |
-| Bing Crosby and Dixie Lee Crosby with Victor Young |  | 1936-08-19 | Wikipedia |  |  |  | Pop |
-| Billie Holiday and Her Orchestra | Bunny Berigan (tp) | 1936-09-29 | Wikipedia; bunnyberiganmrtrumpet.com (search) | Vocalion 3333 |  |  | Swing vocal |
-| Marian McPartland |  | 1952 (year only) | Wikipedia |  |  |  | Bebop / mainstream piano |
-| Count Basie and Joe Williams |  | 1956 (year only) | Wikipedia |  |  |  | Big band blues vocal |
-| Louis Armstrong and Ella Fitzgerald |  | 1957 (year only) | Wikipedia | Ella and Louis Again | Ella and Louis Again |  | Vocal jazz |
-| Frank Sinatra |  | 1961 (year only) | Wikipedia |  |  |  | Vocal jazz |
+| Fred Astaire | Johnny Green’s orchestra per MusicBrainz (credit varies) | 1936-07-28 | Wikipedia https://en.wikipedia.org/wiki/A_Fine_Romance_(song) | Brunswick 7716 |  | ~3:00 | Swing; earliest found |
+| Bing Crosby and Dixie Lee Crosby with Victor Young |  | 1936-08-19 | Wikipedia https://en.wikipedia.org/wiki/A_Fine_Romance_(song) |  |  |  | Pop |
+| Billie Holiday and Her Orchestra | Bunny Berigan (tp) | 1936-09-29 | Wikipedia https://en.wikipedia.org/wiki/A_Fine_Romance_(song); bunnyberiganmrtrumpet.com https://bunnyberiganmrtrumpet.com/2019/04/19/a-fine-romance-1936-billie-holiday-with-bunny-berigan/ (search) | Vocalion 3333 |  |  | Swing vocal |
+| Marian McPartland |  | 1952 (year only; Savoy trio sessions were 1952-12-12 and 12-22 per jazzdisco.org snippet, tune not tied to either) | Wikipedia; jazzdisco.org Savoy 1952 https://www.jazzdisco.org/savoy-records/discography-1952/ (snippet) |  |  |  | Bebop / mainstream piano |
+| Count Basie and Joe Williams | Joe Williams (v), Count Basie orchestra | 1956-04-28 (Capitol Studios, Hollywood; Wikipedia-derived track listing; Swiss database says 1957: conflict) | Wikipedia https://en.wikipedia.org/wiki/The_Greatest!!_Count_Basie_Plays,_Joe_Williams_Sings_Standards (snippet) | The Greatest!! Count Basie Plays, Joe Williams Sings Standards (Verve) | The Greatest!! Count Basie Plays, Joe Williams Sings Standards |  |  |  | Big band blues vocal |
+| Louis Armstrong and Ella Fitzgerald | Oscar Peterson (p), Herb Ellis (g), Ray Brown (b), Louis Bellson (d) | 1957-07-23 to 08-13 (four sessions: 07-23, 07-31, 08-01, 08-13; track date not given) | uDiscover Music https://www.udiscovermusic.com/louis-armstrong/ella-and-louis-again/ (snippet) | Ella and Louis Again | Ella and Louis Again |  | Vocal jazz |
+| Frank Sinatra | Johnny Mandel (arr.) | 1960-12-20 or 21 (Ring-a-Ding-Ding!; fan wiki gives both dates; released 1961) | sinatra.fandom.com https://sinatra.fandom.com/wiki/A_Fine_Romance (snippet) | Ring-a-Ding-Ding! (Reprise), 1961 | Ring-a-Ding-Ding! |  | Vocal jazz |
+| Dave Brubeck Quartet | Dave Brubeck (p), Paul Desmond (as), Bob Bates (b), Joe Dodge (d) | 1954-10-12 (musicfactsdb; Brubeck Time sessions were 1954-10-12/14 and 11-10) | musicfactsdb https://musicfactsdb.com/Recording/Index/644565 (snippet) | Brubeck Time (Columbia), 1955 | Brubeck Time |  | Cool / West Coast |
+| Oscar Peterson Trio | Oscar Peterson (p) and trio | 1959-07/08 (Chicago; album sessions, track date not given) | search snippet (Oscar Peterson Plays the Jerome Kern Songbook, Verve 1960) | Oscar Peterson Plays the Jerome Kern Songbook (Verve), 1960 | Oscar Peterson Plays the Jerome Kern Song Book |  | Piano trio |
+| Ella Fitzgerald (Jerome Kern Song Book) | Nelson Riddle (arr., cond.) | 1963-01-05 (Radio Recorders, Los Angeles) | jazzdisco.org Verve 1963 https://www.jazzdisco.org/verve-records/discography-1963 (snippet) | Ella Fitzgerald Sings the Jerome Kern Song Book (Verve), 1963 | Ella Fitzgerald Sings the Jerome Kern Song Book |  | Vocal jazz |
+| Erroll Garner | Erroll Garner (p), Eddie Calhoun (b) | 1964-08 | search snippet (Jazz Journal https://jazzjournal.co.uk/2020/09/03/erroll-garner-plays-gershwin-kern/; tune not confirmed on the Mack Avenue release) | Plays Gershwin and Kern (Mack Avenue, 2020) | Plays Gershwin and Kern |  | Piano trio |
+
+Dated candidates: 11 (McPartland left year-only; Erroll Garner track not confirmed)
 
 ### 428. I’ll Never Smile Again
 
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
-| Glenn Miller and His Orchestra | Ray Eberle (v) | 1940-02-19 | Wikipedia | Bluebird, 1940-04-12 |  | ~3:00 | Swing; first recording |
-| Tommy Dorsey and His Orchestra | Frank Sinatra (v), the Pied Pipers | 1940-05-23 | Wikipedia | Victor, 1940 | The Song Is You | ~3:10 | Swing vocal |
-| The Ink Spots |  | 1940-08 | Wikipedia (month only) |  |  |  | Vocal group |
-| Billie Holiday |  | 1959 (year only) | Wikipedia | Songs for Distingué Lovers / Verve | The Complete Verve Studio Master Takes |  | Vocal jazz |
-| Bill Evans |  | 1963 (year only) | Wikipedia |  |  |  | Piano trio |
+| Glenn Miller and His Orchestra | Ray Eberle (v) | 1940-02-19 | Wikipedia https://en.wikipedia.org/wiki/I%27ll_Never_Smile_Again; DAHR Victor matrix BS-047069 https://adp.library.ucsb.edu/index.php/matrix/refer/200042352 (search listing) | Bluebird, 1940-04-12 |  | ~3:00 | Swing; first recording |
+| Tommy Dorsey and His Orchestra | Frank Sinatra (v), the Pied Pipers | 1940-05-23 | Wikipedia https://en.wikipedia.org/wiki/I%27ll_Never_Smile_Again; DAHR date listing https://adp.library.ucsb.edu/index.php/date/browse/1940-05-23 (search) | Victor 26628, 1940 | The Song Is You | ~3:10 | Swing vocal |
+| The Ink Spots |  | 1940-08 | Wikipedia https://en.wikipedia.org/wiki/I%27ll_Never_Smile_Again (month only) |  |  |  | Vocal group |
+| Billie Holiday | Ray Ellis (arr., cond.) | 1959-03-03 (Metropolitan Studio, New York) | billieholiday.be https://billieholiday.be/session/0178_1959-mar-03.html (search snippet) | Last Recording (MGM EP, 1959; not Verve) | Last Recording |  | Vocal jazz |
+| Bill Evans (Interplay) | Freddie Hubbard (tp), Bill Evans (p), Jim Hall (g), Percy Heath (b), Philly Joe Jones (d) | 1962-07-16/17 (Nola Penthouse Sound Studios, NYC; Wikipedia gives 1963 = release year) | jazzdisco.org Bill Evans https://www.jazzdisco.org/bill-evans/discography/ | Interplay (Riverside), 1963 | Interplay |  | Post-bop quintet |
 | George Shearing Quintet |  | session date not found |  | As Requested | As Requested |  | Cool / mainstream |
+| Quintette du Hot Club de France |  | 1947-07-18 | musicfactsdb https://musicfactsdb.com/Recording/Index/3313971 (snippet) |  |  |  | Gypsy jazz |
+| Dave Brubeck Quartet (live, College of the Pacific) | Dave Brubeck (p), Paul Desmond (as), Ron Crotty (b), Joe Dodge (d) (not read; presumed) | 1953-12 (Stockton, CA; Wikipedia gives the album as 1954 = release year) | search snippet (recording month) ; Wikipedia song article | Jazz at the College of the Pacific (Fantasy), 1954 | Jazz at the College of the Pacific |  | Cool / West Coast, live |
+| Frank Sinatra | Gordon Jenkins (arr.), Nelson Riddle (cond.) | 1959-03-24/26 or 1959-05-14 (album sessions; probably 05-14, inferred, not confirmed) | Wikipedia https://en.wikipedia.org/wiki/No_One_Cares (snippet) | No One Cares (Capitol), 1959 | No One Cares |  | Vocal / saloon ballads |
+
+Dated candidates: 8 (George Shearing left undated; a DAHR matrix page for a Fats Waller version returned 403 Forbidden)
 
 ### 429. Blue Room
 
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
-| The Revelers |  | 1926-06-08 | Wikipedia; DAHR | Victor 20082 |  | ~3:00 | Vocal quartet; first recording |
-| Dorsey Brothers Orchestra |  | 1933-10-17 | Wikipedia | Brunswick 6722 |  |  | Dance band / early swing |
-| Isham Jones and His Orchestra |  | 1934-07-16 | Wikipedia | Victor 24701 |  |  | Dance band |
-| Benny Goodman Orchestra (Carnegie Hall) |  | 1938-01-16 | Wikipedia |  |  |  | Swing (live) |
+| The Revelers |  | 1926-06-08 | Wikipedia https://en.wikipedia.org/wiki/Blue_Room_(1926_song); DAHR Lorenz Hart listing | Victor 20082 |  | ~3:00 | Vocal quartet; first recording |
+| Dorsey Brothers Orchestra |  | 1933-10-17 | Wikipedia https://en.wikipedia.org/wiki/Blue_Room_(1926_song) | Brunswick 6722 |  |  | Dance band / early swing |
+| Isham Jones and His Orchestra |  | 1934-07-16 | Wikipedia https://en.wikipedia.org/wiki/Blue_Room_(1926_song) | Victor 24701 |  |  | Dance band |
+| Benny Goodman Orchestra (Carnegie Hall) |  | 1938-01-16 | Wikipedia https://en.wikipedia.org/wiki/Blue_Room_(1926_song) |  |  |  | Swing (live) |
 | Bud Freeman Trio |  | session date not found |  | The Commodore Story |  |  | Chicago / swing |
-| Miles Davis |  | 1951 (year only) | Wikipedia |  |  |  | Bebop |
+| Miles Davis Sextet | Miles Davis (tp), Bennie Green (tb), Sonny Rollins (ts), John Lewis (p), Percy Heath (b), Roy Haynes (d) | 1951-01-17 (Apex Studios, NYC; takes 1 and 2) | jazzdisco.org Miles Davis https://www.jazzdisco.org/miles-davis/discography/ | Take 1: Blue Period (Prestige); take 2: Miles Davis and Horns (Prestige), 1956 | Miles Davis and Horns / Dig |  | Bebop |
+| Hank Jones (solo piano) | Hank Jones (p) | 1947 (probably September-October, NYC) | jazzdisco.org Verve 1947-1948 https://www.jazzdisco.org/verve-records/discography-1947-1948/ | Mercury 1132 single; Hank Jones' Piano (Mercury MG-25022) | Hank Jones Piano / Urbanity |  | Bebop / mainstream piano |
+| Thad Jones | Thad Jones (tp) and others (not read) | 1956-03-13 | search snippet of a Blue Note discography page (album inferred as Detroit-New York Junction; not stated) | Blue Note, 1956 | Detroit-New York Junction (unconfirmed) |  | Hard bop (snippet) |
+| Ella Fitzgerald (Rodgers and Hart Song Book) | Ella Fitzgerald (v), Buddy Bregman (arr., cond.) | 1956-08-31 (Capitol Studios, Hollywood; album sessions 1956-08-21/31) | search snippet (single discography entry; Wikipedia album page https://en.wikipedia.org/wiki/Ella_Fitzgerald_Sings_the_Rodgers_%26_Hart_Song_Book gives the range) | Ella Fitzgerald Sings the Rodgers and Hart Song Book (Verve), 1956 | Ella Fitzgerald Sings the Rodgers and Hart Song Book |  | Vocal jazz (snippet) |
+| Red Garland Trio with Eddie "Lockjaw" Davis | Red Garland (p), Sam Jones (b), Art Taylor (d) | 1959-12-11 (Van Gelder Studio, Englewood Cliffs) | jazzdisco.org Red Garland https://www.jazzdisco.org/red-garland/catalog/ | The Red Garland Trio + Eddie "Lockjaw" Davis (Moodsville), 1960 | Moodsville Volume 1 |  | Piano trio |
+
+Dated candidates: 9 (a DAHR fetch returned 403 Forbidden; Bud Freeman left undated)
 
 ### 430. Dear Old Stockholm
 
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
-| Stan Getz | Bengt Hallberg (p) and Swedish musicians (per search; not fully verified) | 1951-03-23 (year confirmed by Wikipedia) | Wikipedia; Roost discography article (search) | Roost / Swedish Metronome | Stan Getz with European Friends / The Song Is You |  | Cool; first jazz recording found |
-| Miles Davis Sextet | J.J. Johnson (tb), Jackie McLean (as), Gil Coggins (p), Oscar Pettiford (b), Kenny Clarke (d) | 1952-05-09 | plosin.com Miles Ahead session page (search) | Blue Note 10-in. | Miles Davis Vol. 1 |  | Bebop / early hard bop |
-| Miles Davis Quintet |  | 1956 (year only) | Wikipedia | ’Round About Midnight | ’Round About Midnight |  | Hard bop |
-| John Coltrane |  | 1963 (year only) | Wikipedia |  |  |  | Post-bop |
+| Stan Getz | Stan Getz (ts), Bengt Hallberg (p), Gunnar Johnson (b), Jack Noren (d) (a Jazz Journal search snippet names Yngve Akerberg on bass: bassist conflict) | 1951-03-23 (Stockholm; issued as "Ack Varmeland Du Skona" / Dear Old Stockholm) | jazzdisco.org Stan Getz https://www.jazzdisco.org/stan-getz/discography/ | Roost / Swedish Metronome | Stan Getz with European Friends / The Song Is You |  | Cool; first jazz recording found |
+| Miles Davis Sextet | Miles Davis (tp), J.J. Johnson (tb), Jackie McLean (as), Gil Coggins (p), Oscar Pettiford (b), Kenny Clarke (d) | 1952-05-09 (WOR Studios, NYC) | jazzdisco.org Miles Davis https://www.jazzdisco.org/miles-davis/discography/ (confirms plosin.com) | Blue Note 10-in. | Miles Davis Vol. 1 |  | Bebop / early hard bop |
+| Miles Davis Quintet | Miles Davis (tp), John Coltrane (ts), Red Garland (p), Paul Chambers (b), Philly Joe Jones (d) | 1956-06-05 (Columbia 30th Street Studio) | jazzdisco.org Miles Davis https://www.jazzdisco.org/miles-davis/discography/; jazzdisco.org Red Garland https://www.jazzdisco.org/red-garland/catalog/ | ’Round About Midnight (Columbia), 1957 | ’Round About Midnight | ~7:50 (per a catalogue snippet) | Hard bop |
+| John Coltrane | John Coltrane (ts), McCoy Tyner (p), Jimmy Garrison (b), Roy Haynes (d) | 1963-04-29 (Van Gelder Studio, Englewood Cliffs) | jazzdisco.org search snippet; Wikipedia Impressions article https://en.wikipedia.org/wiki/Impressions_(John_Coltrane_album) (snippet) | Impressions (Impulse!, CD bonus track 2000); Dear Old Stockholm (Impulse! 1993) | Impressions / Dear Old Stockholm | ~10:33 | Post-bop |
 | Quincy Jones and His Orchestra |  | session date not found |  | Jazz ’Round Midnight |  |  | Big band |
 | Philly Joe Jones Quintet |  | session date not found |  | Philly Joe Jones |  |  | Hard bop |
+| Paul Chambers Quartet | Paul Chambers (b), Kenny Burrell (g), Hank Jones (p), Art Taylor (d) | 1957-07-14 (Van Gelder Studio, Hackensack) | search snippet (Wikipedia Bass on Top, https://www.wikipedia.com/wiki/Bass_on_Top) | Bass on Top (Blue Note BLP 1569), 1957 | Bass on Top | 6:44 | Hard bop |
+| Red Garland Trio (live, Keystone Korner) | Red Garland (p), Leroy Vinnegar (b), Philly Joe Jones (d) | 1977-05 | jazzdisco.org Red Garland https://www.jazzdisco.org/red-garland/catalog/ | Groovin' Red (Key'stone, Japan) |  |  | Piano trio, live |
+| Red Garland Trio (live, Keystone Korner) | Red Garland (p), Leroy Vinnegar (b), Philly Joe Jones (d) | 1977-12-06/10 | jazzdisco.org Red Garland https://www.jazzdisco.org/red-garland/catalog/ | Swingin' On The Korner: Live At Keystone Korner (Elemental, 2014) | Swingin' on the Korner |  | Piano trio, live |
+| Jutta Hipp (not confirmed on album) | Jutta Hipp (p), Peter Ind (b), Ed Thigpen (d) | 1956-04-05 (album session; whether this track is on it not confirmed) | Wikipedia song article lists Hipp; At the Hickory House Wikipedia (snippet) | At the Hickory House (Blue Note) | At the Hickory House |  | Piano trio, live (not counted) |
+
+Dated candidates: 7 (fewer than 8: about 14 versions tried, including Hipp, Quincy Jones, Philly Joe Jones, Bill Evans Stockholm 1964, JATP 1957-10-20 Chicago and Getz Birdland 1955-01-23; the rest are on unissued or obscure releases in jazzdisco.org).
 
 ### 431. Why Do I Love You?
 
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
-| Charlie Parker Sextet |  | session date not found |  | The Complete Jerome Kern Songbooks |  |  | Bebop |
-| Blue Mitchell |  | session date not found |  | The Cup Bearers | The Cup Bearers |  | Hard bop |
-| Margaret Whiting |  | session date not found |  | Sings the Jerome Kern Song Book |  |  | Vocal pop/jazz |
+| Charlie Parker's Jazzers (with Latin percussion) | Charlie Parker (as), Walter Bishop Jr. (p), Teddy Kotick (b), Roy Haynes (d), Luis Miranda (conga), Jose Mangual (bongo) | 1951-03-12 (NYC) | jazzdisco.org Charlie Parker https://www.jazzdisco.org/charlie-parker/discography/ | Fiesta / The Magnificent Charlie Parker (Clef/Verve) | Charlie Parker: The Verve Years 1950-51 / Complete Jerome Kern Songbooks |  | Bebop with Latin rhythm |
+| Blue Mitchell | Blue Mitchell (tp), Junior Cook (ts), Cedar Walton (p), Gene Taylor (b), Roy Brooks (d) | 1962-08-28/30 (Plaza Sound Studios, NYC) | Wikipedia https://en.wikipedia.org/wiki/The_Cup_Bearers (snippet) | The Cup Bearers (Riverside), 1963 | The Cup Bearers | ~5:28 | Hard bop |
+| Margaret Whiting | Margaret Whiting (v), Russell Garcia (arr., cond.) | 1960-02-09 (Los Angeles) | jazzdisco.org Verve 1960 https://www.jazzdisco.org/verve-records/discography-1960/ | Margaret Whiting Sings the Jerome Kern Song Book Vol. 1 (Verve MGV-4039), 1960 | Margaret Whiting Sings the Jerome Kern Songbook |  | Vocal pop/jazz |
 | Judi Silvano |  | session date not found |  | Let Yourself Go |  |  | Contemporary vocal |
+| Nat Shilkret and the Victor Orchestra |  | 1927-12-13 | DAHR Victor matrix BVE-41170 https://adp.library.ucsb.edu/index.php/matrix/refer/800015401 (read in earlier sweep) | Victor 21215 |  |  | Dance band; earliest found |
+| Kenn Sisson Orchestra |  | 1927-12-27 | DAHR Brunswick matrix E25775 https://adp.library.ucsb.edu/index.php/matrix/refer/2000225423 (earlier sweep) | Brunswick |  |  | Dance band |
+| Miles Davis Nonet (Royal Roost radio broadcast) | Miles Davis (tp), Mike Zwerin (tb), Junior Collins (fhn), John Barber (tuba), Lee Konitz (as), Gerry Mulligan (bs), John Lewis (p), Al McKibbon (b), Max Roach (d), Kenny Pancho Hagood (v), Gil Evans (arr.) | 1948-09-04 | jazzdisco.org Miles Davis https://www.jazzdisco.org/miles-davis/discography/ | The Real Birth of the Cool / Rare Broadcast Performances | The Real Birth of the Cool (verify) |  | Cool jazz nonet, live |
+| Dave Brubeck Quartet | Dave Brubeck (p), Paul Desmond (as), Bob Bates (b), Joe Dodge (d) | 1954-10-12/14 (album sessions; musicfactsdb snippet says 10-14) | Wikipedia https://en.wikipedia.org/wiki/Brubeck_Time (search); musicfactsdb https://musicfactsdb.com/Recording/Index/644562 | Brubeck Time (Columbia), 1955 | Brubeck Time |  | Cool / West Coast |
+| Erroll Garner | Erroll Garner (p), Eddie Calhoun (b) | 1964-08 (Chicago; Jazz Journal: Aug 5-6, 1964) | Jazz Journal https://jazzjournal.co.uk/2020/09/03/erroll-garner-plays-gershwin-kern/ (snippet; track-level date not given) | Plays Gershwin and Kern (Mack Avenue, 2020 bonus track) | Plays Gershwin and Kern |  | Piano trio |
+
+Dated candidates: 8 (Judi Silvano left undated; DAHR matrices for Shilkret and Sisson were read in the earlier sweep; this session's DAHR fetch returned 403)
 
 ### 432. Black and Blue
 
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
 | Louis Armstrong and His Orchestra |  | 1929-07-22 | DAHR (OKeh W402535); search | OKeh 8714 (flip of “Ain’t Misbehavin’”) | The Essential Louis Armstrong | ~3:20 | Early jazz; first recording found |
-| Ethel Waters |  | 1930 (year only) | Wikipedia |  |  |  | Vocal blues |
+| Ethel Waters |  | 1930-04-01 (New York) | DAHR Columbia matrix W150160 https://adp.library.ucsb.edu/index.php/matrix/refer/2000039706 (search snippet); 45worlds https://mail.45worlds.com/78rpm/record/2184d | Columbia 2184-D (with "Porgy"), 1930 |  |  | Vocal blues |
 | Frankie Laine |  | 1946 (year only) | Wikipedia |  |  |  | Vocal pop |
-| Louis Armstrong (later version) |  | 1955 (per a jazz.com title; not verified) |  |  | Louis Armstrong’s Greatest Hits |  | Dixieland |
-| Dinah Washington |  | session date not found |  | The Fats Waller Songbook | The Fats Waller Songbook |  | Vocal R&B / jazz |
-| Carmen McRae |  | session date not found |  | Fine and Mellow | Fine and Mellow |  | Vocal jazz |
+| Louis Armstrong (Satch Plays Fats) | Louis Armstrong (tp, v), Trummy Young (tb), Billy Kyle (p), Arvell Shaw (b), Barrett Deems (d) | 1955-04-26 (provisional, single user-maintained database; album sessions 1955-04-26 and 05-03) | brainz.musichoarders.xyz https://brainz.musichoarders.xyz/release/b5b60e71-8bf1-41e8-a620-4bd8db30cf44 (snippet); Pure Pleasure reissue listing | Satch Plays Fats (Columbia), 1955 | Satch Plays Fats |  | Dixieland / New Orleans revival |
+| Dinah Washington | (not read) | 1957-10-01/02/04 or 1957-11-20 (album sessions; track-level date not resolved; New York) | search snippet (Wikipedia https://en.wikipedia.org/wiki/Dinah_Washington_Sings_Fats_Waller; Ruppli/Novitsky via microgroove.jp) | Dinah Washington Sings Fats Waller (EmArcy), 1957 | The Fats Waller Songbook |  | Vocal R&B / jazz |
+| Carmen McRae | Red Holloway (sax), Jack McDuff (org), Phil Upchurch (g), John Clayton (b), Paul Humphrey (d) | 1987-12 (live, Birdland West, Long Beach) | Wikipedia https://en.wikipedia.org/wiki/Fine_and_Mellow:_Live_at_Birdland_West (snippet) | Fine and Mellow: Live at Birdland West (Concord), 1988 | Fine and Mellow: Live at Birdland West | 7:37 | Vocal jazz, live |
+| Reuben Reeves and the River Boys |  | 1929-08-13 (Chicago) | DAHR Brunswick matrix C4029 https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000238636 (search listing) | Brunswick, 1929 |  |  | Early jazz |
+| Edith Wilson |  | 1929-12 (New York; day not shown) | DAHR Brunswick matrix E31558 https://adp.library.ucsb.edu/index.php/matrix/refer/2000230853 (search listing) | Brunswick, 1929-30 |  |  | Vocal blues (introduced the song in Hot Chocolates) |
+| Louis Armstrong (live, Symphony Hall, Boston) | Louis Armstrong (tp, v) and his All Stars (not read) | 1947-11-30 | notebeast.com https://search.notebeast.com/recording/cf89bed2-b4e6-40b2-a607-69a409c73dce (search listing) | Satchmo at Symphony Hall (Decca) | Satchmo at Symphony Hall |  | Dixieland, live |
+
+Dated candidates: 8 (Frankie Laine 1946 is year only; Armstrong 1955 day is provisional)
 
 ### 433. 52nd Street Theme
 
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
-| Dizzy Gillespie Sextet | Al Haig (p), Don Byas (ts), Milt Jackson (vib) (per a discography listing) | 1946-02-22 | Wikipedia; discography listing (search) | Musicraft |  | ~3:00 | Bebop; first recording |
-| Charlie Parker (Bird on 52nd Street) |  | session date not found (possibly 1945 live) |  | Bird on 52nd Street | Bird on 52nd Street |  | Bebop live |
-| Oscar Peterson |  | session date not found |  | At Newport | At Newport |  | Piano trio |
-| Donald Byrd Quintet |  | session date not found |  | Jazz in Paris |  |  | Hard bop |
+| Dizzy Gillespie Sextet | Dizzy Gillespie (tp), Don Byas (ts), Milt Jackson (vib), Al Haig (p), Bill DeArango (g), Ray Brown (b), J.C. Heard (d) | 1946-02-22 (NYC; RCA matrix D6VB1682, takes 1 and 2) | Wikipedia; jazzdisco.org Dizzy Gillespie https://www.jazzdisco.org/dizzy-gillespie/discography/ | RCA Victor 40-0130 (not Musicraft) | Dizzy Gillespie: The Bluebird Sessions (RCA Bluebird 07863-66528-2) |  | ~3:00 | Bebop; first recording |
+| Charlie Parker Quintet (Onyx Club) | Charlie Parker (as), Miles Davis (tp), Duke Jordan (p), Tommy Potter (b), Max Roach (d), Kenny Hagood (v) | 1948-07-06 (Onyx Club, NYC; several takes) | jazzdisco.org Charlie Parker https://www.jazzdisco.org/charlie-parker/discography/ | Debut / Prestige (Bird on 52nd Street) | Bird on 52nd Street (verify) |  | Bebop live |
+| Oscar Peterson Trio | Oscar Peterson (p), Herb Ellis (g), Ray Brown (b) | 1956 (live, Stratford Shakespearean Festival; day not found) | search snippet (MusicBrainz listing, https://mb.videolan.org/release/79fdc166-aab6-4d73-919b-3eb65e7b6b3f); this replaces the earlier "At Newport" guess | At the Stratford Shakespearean Festival (Verve), 1956 | Oscar Peterson at the Stratford Shakespearean Festival |  | Piano trio, live |
+| Donald Byrd Quintet | Donald Byrd (tp) and quintet (not read) | 1958-10-22 (live, Olympia, Paris) | MusicBrainz https://musicbrainz.org/release/f2d75967-2c55-471c-ac14-be2bb5abdb0f (snippet) | Jazz in Paris: Parisian Thoroughfare (Brunswick LP 87 904) | Jazz in Paris: Parisian Thoroughfare | 6:42 | Hard bop, live |
 | Paul Bley |  | session date not found |  | Paul Bley |  |  | Free / modern |
-| Joe Lovano |  | session date not found |  | 52nd Street Themes | 52nd Street Themes |  | Contemporary |
+| Joe Lovano Nonet | Joe Lovano (ts), Tim Hagans (tp), Willie "Face" Smith (arr.) and others | 1999-11-03/04 (Avatar Studio A, New York) | Library catalogue record via search snippet (NYPL https://www.nypl.org/research/research-catalog/bib/b15384261) | 52nd Street Themes (Blue Note), 2000 | 52nd Street Themes |  | Contemporary |
+| Dizzy Gillespie and Charlie Parker (live, Town Hall) | Dizzy Gillespie (tp), Charlie Parker (as), Don Byas (ts), Al Haig (p), Curly Russell (b), Sid Catlett (d) | 1945-06-22 | jazzdisco.org Dizzy Gillespie https://www.jazzdisco.org/dizzy-gillespie/discography/ (track 7 of the Uptown issue) | Dizzy Gillespie, Charlie Parker: Town Hall, New York City, June 22, 1945 (Uptown UPCD 27.51), 2006 | Town Hall, New York City, June 22, 1945 | ~2:14 (per a database) | Bebop, live; EARLIER than 1946-02-22 |
+| Barry Ulanov's All Star Modern Jazz Musicians (WOR radio) | Dizzy Gillespie (tp), Charlie Parker (as), John LaPorta (cl), Lennie Tristano (p), Billy Bauer (g), Ray Brown (b), Max Roach (d) | 1947-09-20 | jazzdisco.org Dizzy Gillespie https://www.jazzdisco.org/dizzy-gillespie/discography/ | Lullaby in Rhythm Featuring Charlie Parker (Spotlite) |  |  | Bebop, broadcast |
+| Charlie Parker Quintet (Royal Roost) | Charlie Parker (as), Miles Davis (tp), Duke Jordan (p), Tommy Potter (b), Max Roach (d) (jazzdisco lists the quintet; personnel for this date not read in detail) | 1948-09-04 | jazzdisco.org Charlie Parker https://www.jazzdisco.org/charlie-parker/discography/ | Savoy (The Complete Royal Roost) |  |  | Bebop, live |
+| Charlie Parker Quintet (Royal Roost) | Charlie Parker (as), Kenny Dorham (tp), Al Haig (p), Tommy Potter (b), Max Roach (d) | 1948-12-25 | jazzdisco.org Charlie Parker https://www.jazzdisco.org/charlie-parker/discography/ | Savoy ZDS 4412 |  |  | Bebop, live |
+| Bud Powell | Bud Powell (p), Fats Navarro (tp), Roy Haynes (d) (per database) | 1949-08-08 (WOR Studios, New York) | musicfactsdb https://musicfactsdb.com/Recording/Index/9112154 (snippet) | first released 1955 | The Amazing Bud Powell (verify) |  | Bebop |
+| Thelonious Monk (London) | Thelonious Monk (p) | 1971-11-15 | Wikipedia https://en.wikipedia.org/wiki/List_of_compositions_by_Thelonious_Monk (cited via search snippet) | The London Collection: Volume One (Black Lion) | The London Collection Vol. 1 |  | Post-bop solo/trio |
+
+Dated candidates: 11 (Paul Bley left undated; Eric Dolphy Uppsala 1961-09-04 appeared in a search result but was not added)
 
 ### 434. Out of This World
 
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
-| Jo Stafford with Paul Weston |  | 1944-09 (day not found) | Wikipedia | Capitol, 1945 |  |  | Vocal pop; earliest found |
-| Bing Crosby with John Scott Trotter |  | 1944-12-04 | Wikipedia | Decca |  |  | Vocal pop |
-| Gerry Mulligan Concert Jazz Band |  | 1960 (year only) | Wikipedia | The Concert Jazz Band | The Concert Jazz Band |  | Cool big band |
-| Cal Tjader (Clare Fischer arr.) |  | 1960 (released 1962) | Wikipedia |  |  |  | Latin jazz |
-| John Coltrane Quartet |  | 1962 (year only) | Wikipedia | Coltrane (Impulse!) | Coltrane |  | Modal / post-bop |
-| The Three Sounds |  | 1962 (year only) | Wikipedia | Out of This World | Out of This World |  | Soul jazz / piano trio |
+| Jo Stafford with Paul Weston |  | 1944-09 (day not found) | Wikipedia https://en.wikipedia.org/wiki/Out_of_This_World_(Johnny_Mercer_song) | Capitol, 1945 |  |  | Vocal pop; earliest found |
+| Bing Crosby with John Scott Trotter |  | 1944-12-04 | Wikipedia https://en.wikipedia.org/wiki/Out_of_This_World_(Johnny_Mercer_song) | Decca |  |  | Vocal pop |
+| Gerry Mulligan Concert Jazz Band | Bob Brookmeyer (vtb), Zoot Sims (ts), Mel Lewis (d) and others; Bill Holman arr. (per snippets) | 1960-07 (musicfactsdb; album sessions 1960-05-21 and 07-25/27 at Plaza Sound, New York; track date unresolved) | search snippets (musicfactsdb https://musicfactsdb.com/Recording/Index/6244928); Wikipedia | The Concert Jazz Band | The Concert Jazz Band |  | Cool big band |
+| Cal Tjader (Clare Fischer arr.) |  | 1960-06-01/02 | Wikipedia https://en.wikipedia.org/wiki/Cal_Tjader_Plays_Harold_Arlen (snippet) | Cal Tjader Plays Harold Arlen (Fantasy), 1962 | Cal Tjader Plays Harold Arlen | 2:50 | Latin jazz |
+| John Coltrane Quartet | John Coltrane (ts), McCoy Tyner (p), Jimmy Garrison (b), Elvin Jones (d) | 1962-06-19 (Van Gelder Studio; one edition's data; album sessions 1962-04-11 and 06-19/20/29; track mapping conflicts between sources) | Wikipedia https://www.wikipedia.org/wiki/Coltrane_(1962_album) (snippet) | Coltrane (Impulse!), 1962 | Coltrane |  | Modal / post-bop |
+| The Three Sounds | Gene Harris (p), Andrew Simpkins (b), Bill Dowdy (d) | 1962-02-04 and/or 1962-03-07/08 (Van Gelder Studio; album sessions; track-level mapping in Jazz Music Archives not read) | jazzdisco.org The Three Sounds https://www.jazzdisco.org/the-three-sounds/catalog/ (snippet); Wikipedia https://en.wikipedia.org/wiki/Out_of_This_World_(The_Three_Sounds_album) | Out of This World (Blue Note), 1966 | Out of This World |  | Soul jazz / piano trio |
 | Sarah Vaughan |  | session date not found |  | Mercury | The Complete Sarah Vaughan on Mercury Vol. 3 |  | Vocal jazz |
+| Ella Fitzgerald (Harold Arlen Song Book) | Billy May (arr., cond.) | 1960-08 to 1961 (album sessions in Hollywood, from 1960-08-01; track date not found) | Wikipedia https://en.wikipedia.org/wiki/Ella_Fitzgerald_Sings_the_Harold_Arlen_Song_Book (snippet) | Ella Fitzgerald Sings the Harold Arlen Song Book (Verve), 1961 | Ella Fitzgerald Sings the Harold Arlen Song Book |  | Vocal jazz |
+| Walter Benton | Walter Benton (ts) and others (not read) | 1960-09-19/21 (Plaza Sound Studios, New York) | Wikipedia (Out of This World, Walter Benton album) via search snippet; title track presumed to be this song | Out of This World (Jazzland), 1960 | Out of This World |  | Hard bop |
+| Pepper Adams and Donald Byrd Quintet | Pepper Adams (bs), Donald Byrd (tp), Herbie Hancock (p) | 1961-03-02 | Wikipedia (Out of This World, Pepper Adams/Donald Byrd Quintet album) via search snippet; title track presumed to be this song | Out of This World (Warwick), 1961 | Out of This World |  | Hard bop |
+| Teddy Edwards Quartet | Teddy Edwards (ts) | 1980-12-05 (Denmark) | Wikipedia (Out of This World, Teddy Edwards album) via search snippet; title track presumed to be this song | Out of This World (SteepleChase) | Out of This World |  | Mainstream tenor |
+
+Dated candidates: 9 (the Benton, Adams/Byrd and Edwards albums share the song's title; check that the track is Arlen's song when matching. Sarah Vaughan left undated.)
 
 ### 435. So What
 
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
-| Miles Davis | Bill Evans (p), John Coltrane (ts), Cannonball Adderley (as), Paul Chambers (b), Jimmy Cobb (d) — not verified in a source I read | 1959-03-02 | Wikipedia | Kind of Blue, 1959-08-17 | Kind of Blue | 9:22 (not verified) | Modal; first recording |
-| Miles Davis Quintet (Four & More) |  | 1964 (mid-1960s per Wikipedia; date not found) | Wikipedia | Four & More |  |  | Post-bop (fast tempo) |
-| Miles Davis with Gil Evans (Carnegie Hall) |  | 1961 (not verified) |  | Miles Davis at Carnegie Hall |  |  | Orchestral jazz |
+| Miles Davis | Bill Evans (p), John Coltrane (ts), Cannonball Adderley (as), Paul Chambers (b), Jimmy Cobb (d) — not verified in a source I read | 1959-03-02 | Wikipedia; jazzdisco.org Miles Davis https://www.jazzdisco.org/miles-davis/discography/ (Columbia 30th Street Studio) | Kind of Blue, 1959-08-17 | Kind of Blue | 9:22 (not verified) | Modal; first recording |
+| Miles Davis Quintet (Four & More) | Miles Davis (tp), George Coleman (ts), Herbie Hancock (p), Ron Carter (b), Tony Williams (d) | 1964-02-12 (Philharmonic Hall, Lincoln Center, set one) | jazzdisco.org Miles Davis https://www.jazzdisco.org/miles-davis/discography/ | Four & More (Columbia), 1966 | Four & More |  | Post-bop (fast tempo), live |
+| Miles Davis with Gil Evans (Carnegie Hall) | Miles Davis (tp), Hank Mobley (ts), Wynton Kelly (p), Paul Chambers (b), Jimmy Cobb (d), Gil Evans orchestra | 1961-05-19 | jazzdisco.org Miles Davis https://www.jazzdisco.org/miles-davis/discography/ | Miles Davis at Carnegie Hall (Columbia), 1962 | Miles Davis at Carnegie Hall |  | Orchestral jazz, live |
 | Barney Kessel |  | session date not found |  | The Poll Winners: Exploring the Scene |  |  | Mainstream guitar |
 | Donald Harrison Jr. |  | session date not found |  | For Art’s Sake | For Art’s Sake |  | Contemporary |
+| Miles Davis Sextet (Robert Herridge Theater, CBS TV) | Miles Davis (tp), John Coltrane (ts), Wynton Kelly (p), Paul Chambers (b), Jimmy Cobb (d), plus trombones | 1959-04-02 | jazzdisco.org Miles Davis https://www.jazzdisco.org/miles-davis/discography/ | The Sound of Miles Davis (TV broadcast) |  |  | Modal, TV |
+| Miles Davis Quintet (Stockholm, first concert) | Miles Davis (tp), John Coltrane (ts), Wynton Kelly (p), Paul Chambers (b), Jimmy Cobb (d) | 1960-03-22 | jazzdisco.org Miles Davis https://www.jazzdisco.org/miles-davis/discography/ | Legacy 88985448392 (Bootleg Series; title not verified) |  |  | Modal, live |
+| Miles Davis Quintet (Blackhawk, set 1) | Miles Davis (tp), Hank Mobley (ts), Wynton Kelly (p), Paul Chambers (b), Jimmy Cobb (d) | 1961-04-22 | jazzdisco.org Miles Davis https://www.jazzdisco.org/miles-davis/discography/ | Saturday Night at the Blackhawk, Vol. II (Columbia CL 1670) | Saturday Night at the Blackhawk |  | Hard bop / modal, live |
+| Miles Davis Quintet (Monterey Jazz Festival) | Miles Davis (tp), George Coleman (ts), Herbie Hancock (p), Ron Carter (b), Tony Williams (d) | 1963-09-20 | jazzdisco.org Miles Davis https://www.jazzdisco.org/miles-davis/discography/ | Japanese bootleg-type issues only (So What! sw-042) |  |  | Post-bop, live |
+| Miles Davis Quintet (Tokyo) | Miles Davis (tp), Sam Rivers (ts), Herbie Hancock (p), Ron Carter (b), Tony Williams (d) | 1964-07-14 (Koseinenkin Kaikan; an earlier concert on 07-12) | jazzdisco.org Miles Davis https://www.jazzdisco.org/miles-davis/discography/ | Miles in Tokyo (CBS/Sony), 1969 | Miles in Tokyo |  | Post-bop, live |
+| Miles Davis Quintet (Berlin) | Miles Davis (tp), Wayne Shorter (ts), Herbie Hancock (p), Ron Carter (b), Tony Williams (d) | 1964-09-25 | jazzdisco.org Miles Davis https://www.jazzdisco.org/miles-davis/discography/ | Miles in Berlin (Columbia), 1965 | Miles in Berlin |  | Post-bop, live |
+| Miles Davis Quintet (Plugged Nickel, 2nd set) | Miles Davis (tp), Wayne Shorter (ts), Herbie Hancock (p), Ron Carter (b), Tony Williams (d) | 1965-12-23 | jazzdisco.org Miles Davis https://www.jazzdisco.org/miles-davis/discography/ | Cookin' at the Plugged Nickel (CBS/Sony 1980s); Mosaic complete | Cookin' at the Plugged Nickel / The Complete Live at the Plugged Nickel |  | Post-bop, live |
+
+Dated candidates: 10 (all Miles Davis; sessions per jazzdisco.org). Barney Kessel and Donald Harrison rows left undated (not searched further, enough dated rows).
 
 ### 436. Jumpin’ At the Woodside
 
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
 | Count Basie and His Orchestra (Famous Door broadcast) |  | 1938-07-23 | JazzStandards.com sample title | Count Basie Live 1938 at the Famous Door |  |  | Swing (live); earliest found |
-| Count Basie and His Orchestra (studio) |  | 1938-08-22 | Wikipedia | Decca |  | ~3:00 | Swing |
-| Oscar Peterson |  | 1955 (year only) | Wikipedia | Oscar Peterson Plays Count Basie | Oscar Peterson Plays Count Basie |  | Piano trio |
-| Lambert, Hendricks & Ross |  | 1957 (year only) | Wikipedia |  |  |  | Vocalese |
-| Buddy Rich |  | 1958 (year only) | Wikipedia | Buddy Rich in Miami |  |  | Big band drummer-led |
+| Count Basie and His Orchestra (studio) |  | 1938-08-22 | Wikipedia https://en.wikipedia.org/wiki/Jumpin%27_at_the_Woodside | Decca (issued 1938-12-17) |  | ~3:00 | Swing |
+| Oscar Peterson | Oscar Peterson (p) and quartet (Herb Ellis, g and others; not read) | 1955-12-27 (Los Angeles; album session) | AllMusic https://www.allmusic.com/album/r145496 (snippet); jazzdisco.org Oscar Peterson session index (snippet) | Oscar Peterson Plays Count Basie (Clef), 1956 | Oscar Peterson Plays Count Basie | 5:42 | Oscar Peterson Plays Count Basie |  | Piano trio |
+| Lambert, Hendricks & Ross |  | 1957-08-26 to 11-26 (Sing a Song of Basie album sessions: 08-26, 09-16, 09-27, 10-11, 11-26; track date not given; whether the track is Woodside under another title unconfirmed) | Wikipedia https://en.wikipedia.org/wiki/Sing_a_Song_of_Basie (snippet) |  |  |  | Vocalese |
+| Buddy Rich | Flip Phillips (ts) and others | 1957-05 or 06 (live, Dream Bar, Johnina Hotel, Miami Beach; Wikipedia gives 1958 as release year) | Wikipedia https://en.wikipedia.org/wiki/Buddy_Rich_in_Miami (snippet) | Buddy Rich in Miami (Verve MGV 8285), 1958 |  |  | Big band drummer-led |
 | Pérez Prado |  | 1955 (year only) | Wikipedia |  |  |  | Mambo |
+| Alix Combelle and his Swing Band (with Django Reinhardt) | Alix Combelle (ts), Django Reinhardt (g) and others (not read) | 1940-02 (one database says 02-15, another 02-20; only month agreed) | brainz.musichoarders.xyz https://brainz.musichoarders.xyz/recording/02a224a2-e4ef-4dc1-8cb4-cc3ce2a48b35 (snippet) | Swing (Paris), 1940 | Django Reinhardt and his American Friends / Swing in Paris |  | Swing, European |
+| Lionel Hampton and Stan Getz | Lionel Hampton (vib), Stan Getz (ts), Lou Levy (p), Leroy Vinnegar (b), Shelly Manne (d) | 1955-08-01 (Radio Recorders, Hollywood) | Wikipedia https://en.wikipedia.org/wiki/Hamp_and_Getz (snippet) | Hamp and Getz (Norgran), 1955 | Hamp and Getz | ~8:24 | Swing / cool |
+| Count Basie and Oscar Peterson | Count Basie (p), Oscar Peterson (p), Freddie Green (g), Ray Brown (b), Louie Bellson (d) | 1974-12-02 (Group IV Studios, Hollywood) | Wikipedia https://en.wikipedia.org/wiki/Satch_and_Josh (snippet) | Satch and Josh (Pablo), 1974 | Satch and Josh | ~2:53 | Piano duo / swing |
+
+Dated candidates: 9 (Pérez Prado left undated; Buck Clayton's Jumpin' at the Woodside album not added: tune not confirmed)
 
 ### 437. Rockin’ Chair
 
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
-| Hoagy Carmichael |  | 1929-02-19 | Wikipedia | Victor test, unissued |  |  | Early pop; first recording (unissued) |
-| Louis Armstrong with Hoagy Carmichael |  | 1929-12-13 | Wikipedia | Okeh, 1930 |  | ~3:00 | Early jazz |
-| Mildred Bailey |  | 1932-08-18 | Wikipedia | Bluebird |  |  | Vocal swing |
-| Roy Eldridge with Gene Krupa and Anita O’Day |  | 1941 (not verified) |  | Uptown | Uptown |  | Swing |
-| Bill Charlap |  | session date not found |  | Stardust: The Music of Hoagy Carmichael |  |  | Contemporary piano |
-| Ray Bryant |  | session date not found |  | Alone with the Blues |  |  | Piano blues |
+| Hoagy Carmichael |  | 1929-02-19 | Wikipedia https://en.wikipedia.org/wiki/Rockin%27_Chair_(1929_song) | Victor test, unissued; later issued on Historical HLA-37 |  |  | Early pop; first recording (unissued) |
+| Louis Armstrong with Hoagy Carmichael |  | 1929-12-13 | Wikipedia https://en.wikipedia.org/wiki/Rockin%27_Chair_(1929_song) | Okeh 8756, 1930 |  | ~3:00 | Early jazz |
+| Mildred Bailey |  | 1932-08-18 | Wikipedia https://en.wikipedia.org/wiki/Rockin%27_Chair_(1929_song) | Bluebird 6945 |  |  | Vocal swing |
+| Roy Eldridge with Gene Krupa and Anita O’Day |  | 1941 (day not found; Krupa's Okeh sessions of March 1941 were not tied to this tune) | search snippets (gkrp.net https://www.gkrp.net/?p=209; NPR) | Okeh, 1941 | Uptown (Columbia) |  | Swing |
+| Bill Charlap Trio | Bill Charlap (p), Peter Washington (b), Kenny Washington (d) | 2001-09-06/08 (Hit Factory, New York; album sessions, track not confirmed) | search snippet (Radio Swiss Jazz; album listing) | Stardust: The Music of Hoagy Carmichael (Blue Note), 2002 | Stardust: The Music of Hoagy Carmichael |  | Contemporary piano trio |
+| Ray Bryant | Ray Bryant (p) | 1958-12-19 (Van Gelder Studio, Hackensack) | Wikipedia https://en.wikipedia.org/wiki/Alone_with_the_Blues_(Ray_Bryant_album) (snippet) | Alone with the Blues (New Jazz), 1959 | Alone with the Blues | 5:16 | Solo piano blues |
+| Hoagy Carmichael and His Orchestra (with Bix Beiderbecke) |  | 1930-05-21 | Wikipedia https://en.wikipedia.org/wiki/Rockin%27_Chair_(1929_song) | Victor V-38139 |  |  | Early jazz / hot dance |
+| Anita Boyer with the King Cole Trio |  | 1941-02-25 | Wikipedia https://en.wikipedia.org/wiki/Rockin%27_Chair_(1929_song) |  |  |  | Vocal with jazz trio |
+| Jo Stafford |  | 1944-11-29 (issued 2007) | Wikipedia https://en.wikipedia.org/wiki/Rockin%27_Chair_(1929_song) |  |  |  | Vocal pop |
+| Frankie Laine |  | 1949-06-07 | Wikipedia https://en.wikipedia.org/wiki/Rockin%27_Chair_(1929_song) | Mercury 1180 |  |  | Vocal pop |
+
+Dated candidates: 10 (Roy Eldridge/Krupa 1941 day not found, Charlap track unconfirmed; Wikipedia's other jazz-adjacent covers, e.g. Harry James 1964, give years only)
 
 ### 438. Frenesi
 
@@ -294,29 +403,45 @@ marked `// TODO pending Spotify match`. Candidates are in the tables below.
 |---|---|---|---|---|---|---|---|
 | Lupita Palomera | Alberto Domínguez’s band | 1939 (year only) | Wikipedia | Victor 76161 |  |  | Latin; one of two earliest |
 | Ramón Armengod |  | 1939 (year only) | Wikipedia | Decca 21035 |  |  | Latin vocal |
-| Artie Shaw and His Orchestra |  | 1940-03-03 | Wikipedia | Victor/Bluebird, 1940-03-29 | The Essential Artie Shaw | ~3:20 | Swing |
-| Glenn Miller and His Orchestra |  | 1941-02 | Wikipedia (month only) | Bluebird B-10994 |  |  | Swing |
-| Lester Young |  | session date not found |  | Lester Swings | Lester Swings |  | Mainstream |
-| Gerry Mulligan Quartet (with Chet Baker) |  | session date not found |  | The Original Quartet with Chet Baker |  |  | Cool / West Coast |
-| Anita O’Day |  | session date not found |  | Sings the Winners |  |  | Vocal jazz |
+| Artie Shaw and His Orchestra |  | 1940-03-03 | Wikipedia https://en.wikipedia.org/wiki/Frenesi; DAHR Victor matrix PBS-042546 https://adp.library.ucsb.edu/index.php/matrix/refer/200040067 (search listing) | Victor 26542, 1940-03-29 | The Essential Artie Shaw | ~3:20 | Swing |
+| Glenn Miller and His Orchestra |  | 1941-02 | Wikipedia https://en.wikipedia.org/wiki/Frenesi (month only); DAHR Victor matrix BS-058174 | Bluebird B-10994 |  |  | Swing |
+| Lester Young | John Lewis (p), Gene Ramey (b), Jo Jones (d) (per a reissue tracklist) | session date unresolved (sources give New York 1950-06, 1951-01-16 and 1956-01-13; no agreement) | search snippets (Verve Complete Studio Sessions listings) | Lester Swings (Norgran/Verve) | Lester Swings |  | Mainstream (not counted) |
+| Gerry Mulligan Quartet (with Chet Baker) | Gerry Mulligan (bs), Chet Baker (tp), Bob Whitlock (b), Chico Hamilton (d) | 1952-10-15/16 (Gold Star Studios, Los Angeles) | musicfactsdb https://musicfactsdb.com/Recording/Index/13347783 (snippet); Wikipedia Gerry Mulligan Quartet Volume 1 (snippet) | Gerry Mulligan Quartet Volume 1 (Pacific Jazz), 1952 | The Original Quartet with Chet Baker |  | Cool / West Coast |
+| Anita O’Day | Russell Garcia (arr., cond.), Bud Shank (as), Marty Paich (p), Mel Lewis (d) and others | 1958-04-02 (Los Angeles) | jazzdisco.org Verve 1958 https://www.jazzdisco.org/verve-records/discography-1958/ | Anita O'Day Sings the Winners (Verve MGV-8283), 1958 | Anita O'Day Sings the Winners |  | Vocal jazz |
+| Woody Herman and His Orchestra |  | 1940-09-27 (New York) | DAHR Decca matrix 68157 (via search snippet; NYPL catalogue record agrees) https://adp.library.ucsb.edu/index.php/objects/refer/312377 | Decca 3427, 1940 |  |  | Swing |
+| Ray Charles (live, Herndon Stadium, Atlanta) | Ray Charles (p, v) and band | 1959-05-29 | raycharles.cydstumpel.nl https://raycharles.cydstumpel.nl/?p=764 (snippet) | Ray Charles in Person (Atlantic), 1960 | Ray Charles in Person |  | R&B / soul jazz, live |
+
+Dated candidates: 8 (Lester Young left undated: sources conflict; Palomera and Armengod are year-only)
 
 ### 439. Something to Live For
 
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
-| Duke Ellington and His Famous Orchestra |  | 1939-03-21 | Wikipedia | Brunswick, 1939-05-04 |  | 2:51 | Swing; first recording |
-| Ella Fitzgerald |  | session date not found (Côte d’Azur concerts live) |  | The Ella Fitzgerald & Duke Ellington Côte d’Azur Concerts |  |  | Vocal jazz |
-| Carmen McRae |  | session date not found |  | Finest Hour |  |  | Vocal jazz |
-| Steve Lacy |  | session date not found |  | Evidence | Evidence |  | Free / modern |
-| André Previn |  | session date not found |  | Hallelujah! |  |  | Contemporary piano |
-| Roberta Gambarini |  | session date not found |  | You Are There |  |  | Contemporary vocal |
+| Duke Ellington and His Famous Orchestra |  | 1939-03-21 | Wikipedia https://en.wikipedia.org/wiki/Something_to_Live_For_(song) | Brunswick, 1939-05-04 |  | 2:51 | Swing; first recording |
+| Ella Fitzgerald with Duke Ellington (live, Juan-les-Pins) | Ella Fitzgerald (v), Duke Ellington and his orchestra | 1966-07-26/29 (album concerts; track date not found; track listed at musicfactsdb https://musicfactsdb.com/Recording/Index/731195) | Wikipedia https://en.wikipedia.org/wiki/Ella_and_Duke_at_the_Cote_D%27Azur (snippet) | The Ella Fitzgerald & Duke Ellington Côte d’Azur Concerts |  |  | Vocal jazz |
+| Carmen McRae | Billy Strayhorn (p), Wendell Marshall (b) (per snippet) | 1955-06-14 | Wikipedia song article via search snippet (single date, other McRae dates not given) https://en.wikipedia.org/wiki/Something_to_Live_For_(song) | Decca; later on Finest Hour | Finest Hour |  | Vocal jazz |
+| Steve Lacy | Steve Lacy (ss), Don Cherry (tp) (one review says he sits out the track), Carl Brown (b), Billy Higgins (d) | 1961-11 (Van Gelder Studio; sources conflict: 11-01 vs jazzdisco.org 11-14) | Wikipedia https://en.wikipedia.org/wiki/Evidence_(Steve_Lacy_album); jazzdisco.org https://www.jazzdisco.org/steve-lacy/discography/ (snippets) | Evidence (New Jazz), 1962 | Evidence |  | Free / modern |
+| André Previn | André Previn (p) | session date not found (A Touch of Elegance was March 1961; this track not confirmed there) |  | Hallelujah! |  |  | Contemporary piano |
+| Roberta Gambarini and Hank Jones | Roberta Gambarini (v), Hank Jones (p) and others | 2005-09-27 (album; per-track date not given) | Wikipedia https://en.wikipedia.org/wiki/You_Are_There_(Roberta_Gambarini_%26_Hank_Jones_album) (snippet) | You Are There (EmArcy), 2007 | You Are There |  | Contemporary vocal |
+| Ella Fitzgerald (Duke Ellington Song Book) | Duke Ellington and his orchestra | 1956-09-04 to 1957-10-17 (album sessions; the track's own date not found) | Wikipedia https://en.wikipedia.org/wiki/Ella_Fitzgerald_Sings_the_Duke_Ellington_Song_Book (snippet); track inclusion not confirmed | Ella Fitzgerald Sings the Duke Ellington Song Book (Verve), 1957 | Ella Fitzgerald Sings the Duke Ellington Song Book |  | Vocal jazz |
+| Art Farmer | Art Farmer (flh) and others | 1987-01-14/15 (New York) | Wikipedia https://wikipedia.com/wiki/Something_to_Live_For:_The_Music_of_Billy_Strayhorn (snippet; title track presumed to be this song) | Something to Live For: The Music of Billy Strayhorn (Contemporary), 1987 | Something to Live For: The Music of Billy Strayhorn |  | Hard bop / mainstream |
+| John Hicks | John Hicks (p) | 1997-06-17 (Pittsburgh) | Radio Swiss Jazz database via search snippet (title track presumed) | Something to Live For: A Billy Strayhorn Songbook (HighNote), 1998 | Something to Live For: A Billy Strayhorn Songbook |  | Piano |
+
+Dated candidates: 8 (Tony Bennett 1970-12-03 or 1971-08-11 conflict, Previn undated; Ella songbook track date unresolved; Farmer and Hicks albums are Strayhorn tributes, so check the track exists)
 
 ### 440. Be-Bop
 
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
-| Dizzy Gillespie All Stars | Trummy Young (tb), Don Byas (ts), Clyde Hart (p), Oscar Pettiford (b), Shelly Manne (d) | 1945-01-09 | discography listing (search) | Continental / Manor 78 | Dizzy Gillespie 1945 compilations | ~3:00 | Bebop; first recording found |
+| Dizzy Gillespie Sextet | Dizzy Gillespie (tp), Trummy Young (tb), Don Byas (ts), Clyde Hart (p), Oscar Pettiford (b), Irv Kluger (d) (jazzdisco.org; the earlier note named Shelly Manne, which jazzdisco does not support) | 1945-01-09 (NYC; matrix W-1226, issued as Dizzy's Fingers) | jazzdisco.org Dizzy Gillespie https://www.jazzdisco.org/dizzy-gillespie/discography/ | Manor 5000 / Regal 132 (as Dizzy's Fingers) | Dizzy Gillespie 1945 compilations | ~3:00 | Bebop; first recording found |
 | Bud Powell |  | session date not found |  | The Complete Bud Powell on Verve |  |  | Bebop piano |
-| Milt Jackson and John Coltrane |  | 1959 (not verified) |  | Bags & Trane | Bags & Trane |  | Hard bop |
-| Sonny Clark Trio |  | session date not found |  | Sonny Clark Trio |  |  | Hard bop piano |
+| Milt Jackson and John Coltrane | Milt Jackson (vib), John Coltrane (ts), Hank Jones (p), Paul Chambers (b), Connie Kay (d) | 1959-01-15 (Atlantic Studios, New York) | Wikipedia https://en.wikipedia.org/wiki/Bags_%26_Trane (snippet) | Bags & Trane (Atlantic), 1961 | Bags & Trane |  | Hard bop |
+| Sonny Clark Trio | Sonny Clark (p), George Duvivier (b), Max Roach (d) | 1960-01-05/06 (New York; Fresh Sound gives 1960-03-23: conflict, only 1960 agreed) | Analog Planet https://www.analogplanet.com/content/sonny-clark-trio-1960-time-sessions-george-duvivier-and-max-roach (snippet); Fresh Sound (snippet) | Sonny Clark Trio (Time), 1960 | Sonny Clark Trio / The 1960 Time Sessions |  | Hard bop piano trio |
 | Greg Abate with Alan Barnes |  | session date not found |  | Birds of a Feather |  |  | Contemporary bebop |
+| Dizzy Gillespie and Charlie Parker (live, Town Hall, track listed as "Bebop") | Dizzy Gillespie (tp), Charlie Parker (as), Don Byas (ts), Al Haig (p), Curly Russell (b), Max Roach (d) | 1945-06-22 | jazzdisco.org Dizzy Gillespie https://www.jazzdisco.org/dizzy-gillespie/discography/ | Uptown UPCD 27.51 (2006) | Town Hall, New York City, June 22, 1945 |  | Bebop, live |
+| Charlie Parker Quintet (Royal Roost, "Bebop aka Be-Bop") | Charlie Parker (as), Kenny Dorham (tp), Al Haig (p), Tommy Potter (b), Joe Harris (d) | 1949-01-01 | jazzdisco.org Charlie Parker https://www.jazzdisco.org/charlie-parker/discography/ | Savoy ZDS 4412 / ESP-Disk' | The Complete Royal Roost Performances (verify) |  | Bebop, live |
+| Charlie Parker Quintet (Royal Roost) | Charlie Parker (as), Kenny Dorham (tp), Al Haig (p), Tommy Potter (b), Max Roach (d) | 1949-02-12 | jazzdisco.org Charlie Parker https://www.jazzdisco.org/charlie-parker/discography/ | Savoy SJL 1108 / ZDS 4413 | The Complete Royal Roost Performances (verify) |  | Bebop, live |
+| Dizzy Gillespie (For Musicians Only) | Dizzy Gillespie (tp), Sonny Stitt (as), Stan Getz (ts), John Lewis (p), Herb Ellis (g), Ray Brown (b), Stan Levey (d) | 1956-10-16 (Radio Recorders, Los Angeles) | jazzdisco.org Dizzy Gillespie https://www.jazzdisco.org/dizzy-gillespie/discography/ | For Musicians Only (Verve MGV-8198), 1958 | For Musicians Only |  | Bebop, jam session |
+| Dizzy Gillespie Quintet | Dizzy Gillespie (tp), James Moody (ts, as, fl), Kenny Barron (p), Chris White (b), Rudy Collins (d) | 1963-04-25 (A&R Studios, NYC) | jazzdisco.org Dizzy Gillespie https://www.jazzdisco.org/dizzy-gillespie/discography/ | Something Old, Something New (Philips), 1963 | Something Old, Something New |  | Bebop / hard bop |
+
+Dated candidates: 8 (Bud Powell and Greg Abate left undated; Sonny Clark is year-level; Gillespie's jazzdisco.org page was read to 200000 characters)
