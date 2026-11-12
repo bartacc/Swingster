@@ -68,6 +68,7 @@ const KNOWN_OK = {
   'do-nothin-till-you-hear-from-me--duke-ellington-1940': 'Recorded as the instrumental "Concerto for Cootie", the tune\'s first form.',
   'straight-no-chaser--carmen-mcrae-1988': 'Sung as "Get It Straight", the lyric version of the tune.',
   'ill-never-be-the-same--joe-venuti-blue-four-1931': 'Recorded as the instrumental "Little Buttercup", before Gus Kahn\'s lyric.',
+  'shes-funny-that-way--billie-holiday-1937': 'Holiday sang it as "He\'s Funny That Way".',
   'pennies-from-heaven--jj-johnson-1955':
     'Spotify dates the album to the 1954 10-inch LP; this 1955 track was added on the 12-inch edition.',
 };
