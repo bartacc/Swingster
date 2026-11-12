@@ -4,9 +4,8 @@ These notes record how Swingster decides, for each tune in this batch, which rec
 **first**, and how the recording dates in [`src/data/songs-211-220.ts`](../src/data/songs-211-220.ts)
 were chosen. Written in November 2026.
 
-**Status:** Spotify access is banned for this account, so **no Spotify track has been matched**.
-Every song is written in the data file, but its `recordings` list is empty and marked
-`// TODO pending Spotify match`. The candidates are listed under [Pending Spotify match](#pending-spotify-match).
+**Status:** Spotify matching done on 2026-11-12 (one search batch); see [Spotify matching](#spotify-matching) at the end.
+The candidates searched are listed under [Pending Spotify match](#pending-spotify-match).
 
 ## Method
 
@@ -225,3 +224,21 @@ Original release and Spotify album are filled only where a source I read names t
 | Kurt Elling | Laurence Hobgood | 1998-01 | CJS | Blue Note | *This Time It's Love* | 4:00–6:00 | Contemporary vocal |
 
 Notes: The Sonny Rollins row's album is uncertain (JazzStandards.com's recommendation names *The Sound of Sonny*, Riverside, 1957; CJS gives 1957-06-11, which should be checked against the album's sessions). Several "Original release" entries come from memory-free sources only where cited; blanks mean not found.
+
+## Spotify matching
+
+Done 2026-11-12: 27 query lines in one search call (no DAILY CAP or RATE LIMITED). Only candidates whose session date
+had a page I read were queried. No second search was run, so lines that found nothing were not retried.
+
+- **211 Django:** matched MJQ 1954-12-23 (*Django*, 7:07, Wikipedia album article; first recording), Gil Evans (*Great Jazz Standards*, 8:05, 1959 only), Joe Pass (*For Django*, 3:20, 1964-10), Bill Evans/Eddie Gomez (*Montreux III*, 6:10, 1975-07-20). Left out: Jazztet and John Lewis (Wikipedia gives two possible sessions, Dec 20-21 1960 or Jan 9 1961); Modern Jazz Society, Guaraldi, Kenton, Grant Green, John Lewis solo (no dated source).
+- **212 Tangerine:** matched Jimmy Dorsey 1941-12-10 (*Contrasts*, 3:12, a compilation; title, artists and length fit). Others had no sourced date.
+- **213 How Long Has This Been Going On?:** none. Arnst is unverified; Lee Wiley, Goodman/Peggy Lee (peggylee.com not read) and Kenton/Christy lacked a read source page for the date; the Wikipedia pages tried for Chet Baker (404) and Kenton/Christy (404) gave nothing.
+- **214 Taking a Chance on Love:** none. Sammy Kaye (DAHR 1940-11-12) was found only on compilations (*The Sammy Kaye Collection*, 2:56, credit "Three Cadets") that I could not tie to the Victor side; Goodman/Forrest 1940-11-29 came from 45worlds (the page could not be read; Wikipedia gives only 1940), so it was not queried.
+- **215 I Want to Be Happy:** matched Getz/Peterson Trio (*Stan Getz and the Oscar Peterson Trio*, 7:34, 1957-10-10). Carl Fenton 1924 found nothing on Spotify. Chick Webb 1937-12-17: DAHR page returned 403, not used; Lester Young trio Wikipedia page 404.
+- **216 Wave:** matched Jobim (*Wave*, 2:56; recorded 1967, day unknown; first recording).
+- **217 When Your Lover Has Gone:** matched Armstrong 1931-04 (Classics, *1930-1931*, 3:07; first dated). Others had no dates.
+- **218 Confirmation:** matched Parker 1953 (*Now's the Time*, 2:58; day disputed). The Gillespie 1946 Dial first recording was not queried (no known Spotify release); Carnegie 1947, Blakey Birdland 1954 had no read date source. verify flags it only because Spotify dates that album 1952-12-12, an incorrect date for the 1956 LP.
+- **219 Lester Leaps In:** matched Basie's Kansas City Seven 1939-09-05 (Classics-style Columbia/OKeh/Vocalion set, "78rpm Version", 3:15; first recording) and Gil Evans 1958-04-09 (*New Bottle Old Wine*, 4:15). Basie at Newport 1957-07-07 (3:02) was searched but no Newport track appeared.
+- **220 Ev'ry Time We Say Goodbye:** matched Goodman Quintet (first, *Small Groups 1941-1945*, 3:26), Ella 1956-02-07 (3:33), Dinah Washington (2:31), Rollins (3:20), June Christy/Kenton (3:49), Shelly Manne (4:29), Sarah Vaughan (2:26), Milt Jackson (2:44), Bill Evans/Warne Marsh (3:31). Not found on Spotify: Wilson/Sullivan, Coltrane 1960 studio (only live 1962 hits), Konitz/Mitchell, Elling (no results). Jeri Southern, Joe Williams, Tony Bennett, Carmen McRae, Tormé, Peterson not queried (to limit requests).
+
+Not re-searched (a second call was not allowed): Basie Newport, Fenton, Wilson/Sullivan, Coltrane studio, Konitz, Elling.

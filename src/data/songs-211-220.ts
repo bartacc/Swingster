@@ -6,10 +6,10 @@
 //   list on ClassicJazzStandards.com (CJS; it has a page only for Ev’ry Time We Say Goodbye), Wikipedia
 //   song/album articles and the UCSB Discography of American Historical Recordings (DAHR, read through
 //   search-result snippets).
-// - Spotify access is banned for this account, so no track has been matched yet and every song's
-//   recordings list is empty. The researched candidate versions, with session dates, sources, likely
-//   Spotify albums and expected track lengths, are listed under "Pending Spotify match" in
-//   research/first-recordings-211-220.md.
+// - Spotify matching was done on 2026-11-12 with one batch of searches through the throttled tools; each
+//   spotifyId was matched to its session by album, credited artist and track length. Spotify release dates
+//   are reissue dates and are never used as recordings dates. Candidates without a sourced session date or
+//   a confident match were left out; see "Spotify matching" in research/first-recordings-211-220.md.
 
 import type { Song } from '../catalog.ts';
 import { cjs, wiki } from './helpers.ts';
@@ -44,8 +44,70 @@ export const songs: Song[] = [
       JSC('django'),
       wiki('Django_(composition)'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'django--modern-jazz-quartet-1954',
+        spotifyId: '1HGaLjR3KojASFAD2lqAIP',
+        performer: 'Modern Jazz Quartet',
+        personnel: 'Milt Jackson, vibraphone; John Lewis, piano; Percy Heath, bass; Kenny Clarke, drums',
+        recorded: '1954-12-23',
+        location: 'Hackensack, NJ',
+        originalRelease: 'Prestige PRLP 170 (10-inch LP)',
+        genre: 'Cool jazz',
+        style: 'Chamber jazz',
+        isFirstRecording: true,
+        note: 'Lewis’s memorial to Django Reinhardt, cut at the quartet’s second Prestige session.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Django_(album)',
+          'https://en.wikipedia.org/wiki/Django_(composition)',
+        ],
+      },
+      {
+        id: 'django--gil-evans-1959',
+        spotifyId: '5cG6ccoNmWDXfteNImjaPF',
+        performer: 'Gil Evans Orchestra',
+        personnel: 'Gil Evans, piano, arranger, conductor; Steve Lacy, soprano saxophone; Johnny Coles, trumpet; Curtis Fuller, trombone',
+        recorded: '1959',
+        location: 'New York',
+        originalRelease: 'World Pacific (Great Jazz Standards)',
+        genre: 'Cool jazz',
+        style: 'Arranged big band',
+        note: 'Evans’s long, brooding arrangement fills 8 minutes; Wikipedia gives only “early 1959” for this track’s session.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Great_Jazz_Standards',
+        ],
+      },
+      {
+        id: 'django--joe-pass-1964',
+        spotifyId: '1LgoYJ5IYe74pDyayo3QHH',
+        performer: 'Joe Pass',
+        personnel: 'Joe Pass, guitar; John Pisano, guitar; Jim Hughart, bass; Colin Bailey, drums',
+        recorded: '1964-10',
+        location: 'Hollywood',
+        originalRelease: 'Pacific Jazz (For Django)',
+        genre: 'Mainstream jazz',
+        style: 'Guitar quartet',
+        note: 'Opening track of Pass’s tribute album to Django Reinhardt.',
+        sources: [
+          'https://en.wikipedia.org/wiki/For_Django',
+        ],
+      },
+      {
+        id: 'django--bill-evans-1975',
+        spotifyId: '24Nrnd8EGre9wLwqgYV5Ol',
+        performer: 'Bill Evans and Eddie Gómez',
+        personnel: 'Bill Evans, piano; Eddie Gómez, bass',
+        recorded: '1975-07-20',
+        location: 'Montreux Jazz Festival, Switzerland',
+        originalRelease: 'Fantasy (Montreux III)',
+        genre: 'Modal & post-bop',
+        style: 'Piano duo, live',
+        note: 'Live duo reading of Lewis’s tune from the Montreux festival.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Montreux_III',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 212. Tangerine ─────────────────────────────
@@ -76,8 +138,25 @@ export const songs: Song[] = [
       wiki('Tangerine_(1941_song)'),
       { label: 'UCSB DAHR: Decca matrix 70028 (Jimmy Dorsey)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000298141' },
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'tangerine--jimmy-dorsey-1941',
+        spotifyId: '3slZPJNIslQBksal1hX1zk',
+        performer: 'Jimmy Dorsey and His Orchestra',
+        personnel: 'Helen O’Connell, vocal; Bob Eberly, vocal',
+        recorded: '1941-12-10',
+        location: 'New York',
+        originalRelease: 'Decca 4123 (78)',
+        genre: 'Swing',
+        style: 'Big band (vocal duo)',
+        isFirstRecording: true,
+        note: 'The hit record that preceded the film, six weeks at number one; this is a compilation issue of the Decca side.',
+        sources: [
+          'https://adp.library.ucsb.edu/index.php/matrix/refer/2000298141',
+          'https://en.wikipedia.org/wiki/Tangerine_(1941_song)',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 213. How Long Has This Been Going On? ─────────────────────────────
@@ -108,7 +187,7 @@ export const songs: Song[] = [
       wiki('How_Long_Has_This_Been_Going_On%3F'),
       { label: 'The Originals: Bobbe Arnst', url: 'https://originals.be/en/originals/2571' },
     ],
-    // TODO pending Spotify match
+    // No Spotify match: no sourced, Spotify-verified candidate session
     recordings: [],
   },
 
@@ -140,7 +219,7 @@ export const songs: Song[] = [
       wiki('Taking_a_Chance_on_Love'),
       { label: 'UCSB DAHR: Victor matrix BS-057387 (Sammy Kaye)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/200047385' },
     ],
-    // TODO pending Spotify match
+    // No Spotify match: no sourced, Spotify-verified candidate session
     recordings: [],
   },
 
@@ -172,8 +251,23 @@ export const songs: Song[] = [
       wiki('I_Want_to_Be_Happy'),
       { label: 'UCSB DAHR: Brunswick matrix 13410 (Carl Fenton)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000218576' },
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'i-want-to-be-happy--stan-getz-1957',
+        spotifyId: '4sA7F6wOKndI7PQUzLR7FL',
+        performer: 'Stan Getz and the Oscar Peterson Trio',
+        personnel: 'Stan Getz, tenor saxophone; Oscar Peterson, piano; Herb Ellis, guitar; Ray Brown, bass',
+        recorded: '1957-10-10',
+        location: 'Hollywood',
+        originalRelease: 'Verve MGV 8251',
+        genre: 'Cool jazz',
+        style: 'Cool / bop quartet',
+        note: 'Opens the album, a 7-minute workout produced by Norman Granz.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Stan_Getz_and_the_Oscar_Peterson_Trio',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 216. Wave ─────────────────────────────
@@ -203,8 +297,24 @@ export const songs: Song[] = [
       JSC('wave'),
       wiki('Wave_(Ant%C3%B4nio_Carlos_Jobim_song)'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'wave--antonio-carlos-jobim-1967',
+        spotifyId: '2hXBS8q9rGMovfG1S8FB4F',
+        performer: 'Antônio Carlos Jobim',
+        personnel: 'Antônio Carlos Jobim, piano, guitar; Claus Ogerman, arranger, conductor; Urbie Green, trombone; Ron Carter, double bass',
+        recorded: '1967',
+        location: 'Englewood Cliffs, NJ',
+        originalRelease: 'A&M (Wave)',
+        genre: 'Latin jazz',
+        style: 'Bossa nova',
+        isFirstRecording: true,
+        note: 'Title track of the album; the Wikipedia album article gives the sessions as May 22–24 and June 15, 1967, without saying which produced this track.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Wave_(Ant%C3%B4nio_Carlos_Jobim_album)',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 217. When Your Lover Has Gone ─────────────────────────────
@@ -235,8 +345,24 @@ export const songs: Song[] = [
       wiki('When_Your_Lover_Has_Gone'),
       { label: 'UCSB DAHR: OKeh matrix W404873 (Louis Armstrong)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000213948' },
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'when-your-lover-has-gone--louis-armstrong-1931',
+        spotifyId: '5uPz55Xn5Bvs6h1CVcEWFs',
+        performer: 'Louis Armstrong and His Orchestra',
+        recorded: '1931-04',
+        location: 'Chicago',
+        originalRelease: 'OKeh 41498 (78)',
+        genre: 'Swing',
+        style: 'Hot jazz big band',
+        isFirstRecording: true,
+        note: 'DAHR gives April 29 and Wikipedia April 28, 1931; Spotify has it on the Classics chronological volume.',
+        sources: [
+          'https://adp.library.ucsb.edu/index.php/matrix/refer/2000213948',
+          'https://en.wikipedia.org/wiki/When_Your_Lover_Has_Gone',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 218. Confirmation ─────────────────────────────
@@ -266,8 +392,23 @@ export const songs: Song[] = [
       JSC('confirmation'),
       wiki('Confirmation_(composition)'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'confirmation--charlie-parker-1953',
+        spotifyId: '29erJjtgdbh1KbG7MuPJCj',
+        performer: 'Charlie Parker',
+        personnel: 'Charlie Parker; Al Haig, piano; Percy Heath, bass; Max Roach, drums',
+        recorded: '1953',
+        originalRelease: 'Verve (Now’s the Time)',
+        genre: 'Bebop',
+        style: 'Bebop quartet',
+        note: 'Parker’s only studio recording of his own tune; sources disagree between July 30 and August 4, 1953.',
+        sources: [
+          'https://www.jazzstandards.com/compositions-2/confirmation.htm',
+          'https://en.wikipedia.org/wiki/Confirmation_(composition)',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 219. Lester Leaps In ─────────────────────────────
@@ -297,8 +438,40 @@ export const songs: Song[] = [
       JSC('lesterleapsin'),
       wiki('Lester_Leaps_In'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'lester-leaps-in--count-basie-kansas-city-seven-1939',
+        spotifyId: '1VlYzeEYNHCPFJPmVIKTNZ',
+        performer: 'Count Basie’s Kansas City Seven',
+        personnel: 'Count Basie, piano; Lester Young, tenor saxophone; Buck Clayton, trumpet; Dicky Wells, trombone; Freddie Green, guitar; Walter Page, bass; Jo Jones, drums',
+        recorded: '1939-09-05',
+        location: 'New York',
+        originalRelease: 'Vocalion 5118 (78)',
+        genre: 'Swing',
+        style: 'Small-group swing',
+        isFirstRecording: true,
+        note: 'The original small-group recording, the issued 78-rpm master take.',
+        sources: [
+          'https://www.jazzstandards.com/compositions-2/lesterleapsin.htm',
+          'https://en.wikipedia.org/wiki/Lester_Leaps_In',
+        ],
+      },
+      {
+        id: 'lester-leaps-in--gil-evans-1958',
+        spotifyId: '2x753kTbDAZcgh8qZjEr4Q',
+        performer: 'Gil Evans and His Orchestra',
+        personnel: 'Gil Evans, piano, arranger, conductor; Cannonball Adderley, alto saxophone; Johnny Coles, trumpet; Julius Watkins, French horn; Paul Chambers, bass; Art Blakey, drums',
+        recorded: '1958-04-09',
+        location: 'New York',
+        originalRelease: 'World Pacific (New Bottle, Old Wine)',
+        genre: 'Mainstream jazz',
+        style: 'Arranged big band',
+        note: 'Evans’s big-band recasting with Cannonball Adderley as the featured soloist.',
+        sources: [
+          'https://en.wikipedia.org/wiki/New_Bottle,_Old_Wine',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 220. Ev'ry Time We Say Goodbye ─────────────────────────────
@@ -329,7 +502,135 @@ export const songs: Song[] = [
       cjs('ev-ry-time-we-say-goodbye'),
       wiki('Ev%27ry_Time_We_Say_Goodbye'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'evry-time-we-say-goodbye--benny-goodman-1944',
+        spotifyId: '1Q0ODbX0O5dWO0s7ktfRr4',
+        performer: 'Benny Goodman Quintet',
+        personnel: 'Benny Goodman, clarinet; Red Norvo, vibraphone; Teddy Wilson, piano; Sid Weiss, bass; Morey Feld, drums; Peggy Mann, vocal',
+        recorded: '1944-11-16',
+        originalRelease: 'Columbia (78)',
+        genre: 'Swing',
+        style: 'Small-group swing (vocal)',
+        isFirstRecording: true,
+        note: 'Cut three weeks before Seven Lively Arts opened.',
+        sources: [
+          'https://www.classicjazzstandards.com/songs/ev-ry-time-we-say-goodbye/',
+        ],
+      },
+      {
+        id: 'evry-time-we-say-goodbye--ella-fitzgerald-1956',
+        spotifyId: '7ysEyNjZTOWaH64tQE76sH',
+        performer: 'Ella Fitzgerald',
+        personnel: 'Ella Fitzgerald, vocal; Buddy Bregman, director',
+        recorded: '1956-02-07',
+        originalRelease: 'Verve (Cole Porter Song Book)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz with strings',
+        note: 'From the Cole Porter Song Book with Buddy Bregman’s orchestra.',
+        sources: [
+          'https://www.classicjazzstandards.com/songs/ev-ry-time-we-say-goodbye/',
+        ],
+      },
+      {
+        id: 'evry-time-we-say-goodbye--dinah-washington-1956',
+        spotifyId: '6LrSOIL5rSYHaoKE6DbmKo',
+        performer: 'Dinah Washington',
+        personnel: 'Dinah Washington, vocal; Quincy Jones, director',
+        recorded: '1956-12-05',
+        originalRelease: 'EmArcy (The Swingin’ Miss “D”)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz with big band',
+        note: 'Ballad with Quincy Jones’s large studio orchestra.',
+        sources: [
+          'https://www.classicjazzstandards.com/songs/ev-ry-time-we-say-goodbye/',
+        ],
+      },
+      {
+        id: 'evry-time-we-say-goodbye--sonny-rollins-1957',
+        spotifyId: '1yDo6fQWj0cDHoti6oKIlV',
+        performer: 'Sonny Rollins Quartet',
+        personnel: 'Sonny Rollins, tenor saxophone; Sonny Clark, piano; Percy Heath, bass; Roy Haynes, drums',
+        recorded: '1957-06-11',
+        originalRelease: 'Riverside (The Sound of Sonny)',
+        genre: 'Hard bop',
+        style: 'Hard bop ballad',
+        note: 'Rollins’s tenor ballad version; the date is from CJS.',
+        sources: [
+          'https://www.classicjazzstandards.com/songs/ev-ry-time-we-say-goodbye/',
+        ],
+      },
+      {
+        id: 'evry-time-we-say-goodbye--june-christy-1955',
+        spotifyId: '4BqEz2TUMauNV0TiCvwJgY',
+        performer: 'June Christy and Stan Kenton',
+        personnel: 'June Christy, vocal; Stan Kenton, piano',
+        recorded: '1955-05-19',
+        originalRelease: 'Capitol (Duet)',
+        genre: 'Vocal jazz',
+        style: 'Voice and piano duet',
+        note: 'Voice-and-piano duet from the Duet album.',
+        sources: [
+          'https://www.classicjazzstandards.com/songs/ev-ry-time-we-say-goodbye/',
+        ],
+      },
+      {
+        id: 'evry-time-we-say-goodbye--shelly-manne-1961',
+        spotifyId: '1SsFltXHNvgrr4gpVseB77',
+        performer: 'Shelly Manne and His Men',
+        personnel: 'Conte Candoli, trumpet; Richie Kamuca, tenor saxophone; Russ Freeman, piano; Chuck Berghofer, bass; Shelly Manne, drums',
+        recorded: '1961-03-05',
+        location: 'Los Angeles',
+        originalRelease: 'Contemporary (At the Manne-Hole)',
+        genre: 'Hard bop',
+        style: 'West Coast hard bop, live',
+        note: 'Live at Manne’s Hollywood club.',
+        sources: [
+          'https://www.classicjazzstandards.com/songs/ev-ry-time-we-say-goodbye/',
+        ],
+      },
+      {
+        id: 'evry-time-we-say-goodbye--sarah-vaughan-1961',
+        spotifyId: '28aKT19nYEeUvfUK2o7TIW',
+        performer: 'Sarah Vaughan',
+        personnel: 'Sarah Vaughan, vocal; Mundell Lowe, guitar; George Duvivier, bass',
+        recorded: '1961-07-18',
+        originalRelease: 'Roulette (After Hours)',
+        genre: 'Vocal jazz',
+        style: 'Voice, guitar and bass',
+        note: 'Spare trio accompaniment from the After Hours album.',
+        sources: [
+          'https://www.classicjazzstandards.com/songs/ev-ry-time-we-say-goodbye/',
+        ],
+      },
+      {
+        id: 'evry-time-we-say-goodbye--milt-jackson-1964',
+        spotifyId: '2v5w849bM2Q5Hp8onihEwF',
+        performer: 'Milt Jackson Quintet',
+        personnel: 'Jimmy Heath, flute; Milt Jackson, vibraphone; McCoy Tyner, piano; Bob Cranshaw, bass; Connie Kay, drums',
+        recorded: '1964-12-28',
+        originalRelease: 'Limelight (In a New Setting)',
+        genre: 'Hard bop',
+        style: 'Vibraphone quintet ballad',
+        note: 'Jackson’s vibraphone ballad with flute by Jimmy Heath.',
+        sources: [
+          'https://www.classicjazzstandards.com/songs/ev-ry-time-we-say-goodbye/',
+        ],
+      },
+      {
+        id: 'evry-time-we-say-goodbye--bill-evans-warne-marsh-1977',
+        spotifyId: '6Xmv7sLGU7o1BQE0SNkeEj',
+        performer: 'Bill Evans Trio with Warne Marsh',
+        personnel: 'Warne Marsh, tenor saxophone; Bill Evans, piano; Eddie Gomez, bass; Eliot Zigmund, drums',
+        recorded: '1977-03-28',
+        originalRelease: 'Crosscurrents (Fantasy)',
+        genre: 'Cool jazz',
+        style: 'Cool-school quartet',
+        note: 'One of Evans’s late reunions with Marsh from the Tristano school.',
+        sources: [
+          'https://www.classicjazzstandards.com/songs/ev-ry-time-we-say-goodbye/',
+        ],
+      },
+    ],
   },
 ];
