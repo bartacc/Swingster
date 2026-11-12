@@ -107,6 +107,9 @@ facts from Wikipedia or ClassicJazzStandards.com (sometimes none) and 3–5 cand
   [ClassicJazzStandards.com](https://www.classicjazzstandards.com/) (which covers 150 of the tunes),
   Wikipedia song and album articles, and the [UCSB Discography of American Historical Recordings](https://adp.library.ucsb.edu/).
   Spotify's `release_date` is the date of the (re)issue on Spotify, so it is never used as a recording date.
+- When no source gives a session date, a recording may instead carry the date it was first released (its
+  original issue, never a reissue or compilation). It is marked `dateIsRelease: true` and the reveal card
+  says "Released" instead of "Recorded".
 - When sources disagree, the date is shown only as precisely as they agree, for example "1962"
   for *Undercurrent*, which was recorded on two dates, and a note explains the disagreement.
 - **Spotify track IDs** were found with the Web API and matched to the session by album, credited

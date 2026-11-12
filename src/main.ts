@@ -414,7 +414,7 @@ function playingScreen(): void {
           </div>
           <div class="date">
             <span class="year">${recordingYear(r)}</span>
-            <span class="day">${day ? esc(day) : 'Recorded'}${r.location ? `<small>${esc(r.location)}</small>` : ''}</span>
+            <span class="day">${r.dateIsRelease ? `Released${day ? ` ${esc(day)}` : ''}` : day ? esc(day) : 'Recorded'}${r.location ? `<small>${esc(r.location)}</small>` : ''}</span>
           </div>
           <div class="first">${verdictPill(v)}</div>
           <div class="actions">
@@ -506,7 +506,7 @@ function drawerHtml(p: Pick): string {
       <h3>This recording</h3>
       <dl>
         <dt>Billed as</dt><dd><b>${esc(r.performer)}</b></dd>
-        <dt>Recorded</dt><dd>${esc(formatDate(r.recorded))}${r.location ? `, ${esc(r.location)}` : ''}</dd>
+        <dt>${r.dateIsRelease ? 'Released' : 'Recorded'}</dt><dd>${esc(formatDate(r.recorded))}${r.dateIsRelease ? ' (recording date unknown)' : ''}${r.location ? `, ${esc(r.location)}` : ''}</dd>
         ${r.originalRelease ? `<dt>First released on</dt><dd>${esc(r.originalRelease)}</dd>` : ''}
         <dt>Style</dt><dd>${esc(r.genre)}${r.style !== r.genre ? ` · ${esc(r.style)}` : ''}</dd>
       </dl>
