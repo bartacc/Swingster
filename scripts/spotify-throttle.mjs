@@ -7,7 +7,7 @@
 //    i.e. at most 120 requests an hour in total, however many scripts are running);
 //  - a 429 response is written to a shared "ban" file that every process honours; a ban longer than two
 //    minutes stops the script (retrying during a long ban only extends it);
-//  - a daily cap (SPOTIFY_DAILY_CAP, default 1000) on requests in any rolling 24 hours, counted from the shared
+//  - a daily cap (SPOTIFY_DAILY_CAP, default 850) on requests in any rolling 24 hours, counted from the shared
 //    request log. When the cap is reached the script stops and says when the next request is allowed.
 //
 // Why these numbers: Spotify documents a daily-ish quota for Development Mode apps, shared by every app of the
@@ -32,7 +32,7 @@ const LOG = join(DIR, 'requests.log'); // one line per request sent (the daily c
 const STATUS_LOG = join(DIR, 'responses.log'); // one line per response, with status and path
 const CACHE = join(DIR, 'tracks-cache.jsonl');
 const GAP_MS = Number(process.env.SPOTIFY_GAP_MS || 30000);
-const DAILY_CAP = Number(process.env.SPOTIFY_DAILY_CAP || 1000);
+const DAILY_CAP = Number(process.env.SPOTIFY_DAILY_CAP || 850);
 const DAY_MS = 24 * 3600 * 1000;
 const MAX_WAIT_S = 120;
 
