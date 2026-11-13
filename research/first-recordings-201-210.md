@@ -6,7 +6,7 @@ were chosen. Written in November 2026.
 
 **Status:** Spotify matching was done on 2026-11-12 (one search batch of 54 queries, no rate limit hit);
 see [Spotify matching](#spotify-matching) at the end. The researched candidates remain listed under
-[Pending Spotify match](#pending-spotify-match) below. The candidate lists were extended in November 2026 (see the Method paragraph "Extended research"); Spotify matching of the new and updated candidates is pending.
+[Pending Spotify match](#pending-spotify-match) below. The candidate lists were extended in November 2026 (see the Method paragraph "Extended research"); The new and updated candidates were matched on 2026-11-13 (see "Re-match, 2026-11-13" at the end).
 
 ## Method
 
@@ -369,3 +369,76 @@ the Gramercy Five); Hawkins (Wikipedia dates his Spotify-found album track to *T
 Johnny Smith/Getz, Henry King, Kardos, Olsen, Garner (no usable track); Brubeck 1950 and Dinah Washington (no
 page found); Ella 1959 (Wikipedia: Jan, Mar and Jul 1959; Disc 3 track 5) and Kai Winding (Wikipedia: Love Walked
 In recorded 1960-11-21, track 4, 2:56) on Love Walked In are datable but **not searched**.
+
+### Re-match, 2026-11-13
+
+One more `tracks:search` batch of 53 lines (all run; no DAILY CAP or RATE LIMITED), for dated candidates from the
+extended research that were not yet in the data file. The earlier `search.txt` was reused for lines already
+searched on 12 Nov (no repeat searches). `tracks:verify -- 201-210`: 0 recordings need attention. Every new
+recording cites a page that states its date; where the notes cited a song page or an unnamed discography, the
+page was read again (jazzdisco Verve 1954/1955/1956/1957/1959, Mercury 1960, Pacific Jazz 1952-54, Fantasy
+1941-50, Teddy Wilson catalog; Wikipedia album articles; the Nat Cole live discography; the Mosaic Pass list).
+
+Existing recordings re-checked: all kept. Source fixes: Tatum/Hampton/Rich (202) now cites jazzdisco Verve 1955
+(August 1, 1955) instead of the song article, which does not mention it; Ella's "In the Still of the Night" (209)
+is now `1956-02` from jazzdisco Verve 1956 (February 8; a MusicBrainz snippet says the 9th), with personnel.
+
+Recordings per tune (before → after): 201 4 → 9; 202 2 → 10; 203 1 → 5; 204 4 → 9; 205 3 → 11; 206 6 → 9;
+207 11 → 11 (not re-searched); 208 2 → 5; 209 3 → 7; 210 4 → 6. Total 40 → 82.
+
+- **201 Love Walked In (+5):** Brubeck Octet (*Dave Brubeck Octet*, Fantasy, 2:36; `1950`, jazzdisco says July,
+  a snippet June); Ella 1959-03-26 (*Gershwin Song Book*, 3:54); Oscar Peterson Trio (*Plays the George Gershwin
+  Song Book*, 2:48; `1959`, July 14-Aug 9 range); Dinah Washington 1960-02-16 (*The Two of Us*, 2:11); Kai Winding
+  1960-11-21 (*The Incredible Kai Winding Trombones*, 2:53). Not searched: Kardos (not found on 12 Nov), Brubeck
+  College of the Pacific (track presence on Vol. 2 unconfirmed).
+- **202 Makin' Whoopee (+8):** Mulligan/Baker 1953-02-24 (*The Original Quartet With Chet Baker*, 3:28); Tatum-
+  Carter-Bellson 1954-06-25 (*Tatum Group Masterpieces Vol. 1*, Pablo, 6:12, same length as the Verve LP track
+  on a reissue); Tatum-DeFranco 1956-02-06 (*Vol. 7*, 3:34); Armstrong 1957-07-31 (jazzdisco; *Ella and Louis
+  Again*, 3:56, Armstrong solo vocal); Ray Charles 1964-09-20 (*Live In Concert*, 2026 remaster, 6:10 = the 2011
+  reissue length); Nilsson 1973-03 (4:30); Branford Marsalis 1988-01 (*Trio Jeepy*, "Reprise" 9:05; the 0:47
+  track is only a fragment); Stacey Kent 2003-02 (*The Boy Next Door* remastered, 3:08). Left out: Olsen and
+  Cantor (see 12 Nov).
+- **203 Rosetta (+4):** Teddy Wilson solo 1935-10-07 ("Rosetta (10-07-35)", *Complete Jazz Series 1934-1935*,
+  2:56); Nat Cole at the first JATP, 1944-07-02 (Verve JATP box, 6:40; personnel left out, the bass player
+  differs between sources); Red Allen All-Stars, *The Sound of Jazz* 1957-12-04 (4:56); Joe Pass 1964-09-02
+  (*For Django*, 3:05). Left out: Wilson 1934 (no issue at the time shown; two unlabelled solo tracks), Wilson
+  Trio 1941 (two takes on different issues; the one Spotify track can't be tied to a take), Wilson 1956 and 1959
+  and V-Disc All Stars (not found), Hines 1933/1934/1939 (as before). A Spotify track "Rosetta (04-29-35)" by Red
+  Allen exists, but no researched page dates a 1935 Allen session, so it was not used.
+- **204 Royal Garden Blues (+5):** Mary Stafford 1921-01-05 (3:02); Goodman Sextet 1940-11-07 (*The Genius of
+  the Electric Guitar*, 3:00; date and personnel from Wikipedia's *Solo Flight* article); George Lewis at Newport
+  1957-07-04 (Verve *Live At Newport Festival*, 4:28); Herb Ellis 1957-10-11 (*Nothing but the Blues*, 4:49);
+  Branford Marsalis (*Royal Garden Blues*, 7:05; `1986`, `dateIsRelease`, no session date published). Left out:
+  Lawson-Haggart (only on a budget "Limitless Jazz" compilation, 2:35, provenance unclear), Ellington 1946 (only
+  1958 versions found on 12 Nov).
+- **205 Baby Won't You Please Come Home (+8):** Bessie Smith 1923-04-11 (*The Complete Recordings, Vol. 1*,
+  2:55); McKinney's Cotton Pickers 1930-07-28 (*1927-1940, Vol. 1*, 3:10); Mills Brothers 1931-11-19 (DAHR
+  Brunswick 6225 object page; Naxos *Early Classics*, 2:27); Lunceford 1939-01-31 (*Quintessence 1934-1941*,
+  2:56); Armstrong 1939-06-15 (DAHR Decca 2729 page; Naxos *Jeepers Creepers*, 3:14); Barnet 1944-02-23
+  (*Skyliner*, 3:09); Sinatra 1957 (*Where Are You?*, 3:00); Ella live 1961-05 (*Ella In Hollywood*, 3:43). Not
+  found: Bing Crosby/Heywood 1945.
+- **206 Love Me or Leave Me (+3):** Basie's Bad Boys 1939-02-13 (*The Essential Count Basie, Vol. I*, 2:29;
+  date from a Mosaic snippet and a MusicBrainz mirror listing: crowd-edited, flagged in the note); Nina Simone
+  `1957` (*Little Girl Blue*, 3:21; Wikipedia: late 1957, possibly December); Jane Monheit `2004` (3:33).
+- **207 Blues in the Night:** unchanged (11); Julie London and Callaway not searched (range/year only).
+- **208 Where or When (+3):** Johnny Smith Quintet with Getz 1952-03-11 (*Moonlight In Vermont*, 2:26; leader
+  credit only on Spotify, date from MusicFactsDB, a single source, plus DAHR Roost 1106 for the line-up);
+  Lawrence Brown 1955-01-26 (*Slide Trombone*, 3:18); Harry Connick Jr. 1989-06 (soundtrack, 3:50). Left out:
+  Hampton 1955 (only a "Hamp's Gumbo" track, not the Verve album); Sinatra (the 2:25 track is on *Concepts*;
+  the notes say it is a 1987 CD bonus with no session day, so it can't be dated); Goodman/Peggy Lee 1941
+  (Spotify credits Peggy Lee alone; year only); Hal Kemp (Spotify has a 1939 remake with Bob Allen and undated
+  compilations; can't tell the 1937 Skinnay Ennis record).
+- **209 In the Still of the Night (+4):** Leo Reisman/Lee Sullivan `1937` (*Hits Collection 1921-40*, 3:05;
+  year only, the record charted in late 1937); Oscar Peterson Trio `1959` (*Plays the Cole Porter Songbook*, 2:49;
+  jazzdisco range July 14-Aug 9); Sinatra 1960-12 (*Ring-A-Ding-Ding!*, 3:24); Monheit `2004` (5:05). Not found:
+  DeFranco 1956. Not searched: Della Reese and Dion (release-only, conflicting years).
+- **210 I'll Never Be the Same (+2):** Armstrong/Peterson `1957` (3:30); Hawkins 1961-02-28 (*The Hawk Relaxes*,
+  6:08). Not found: Adelaide Hall/Tatum 1932 (only later Tatum trio tracks). Shaw 1945 still left out.
+
+**First-recording check, 204 Royal Garden Blues.** The Al B. White record (Columbia matrix 78919, 1920-01-09)
+rests on one DAHR search snippet; a new search found the DAHR matrix page title again but nothing showing that
+it was issued, and no second source. It fails the "issued at the time" test, so the first recording stays
+Morrison's Jazz Orchestra (`documented`, per JazzStandards.com). Its date is now `1920-04-02` instead of `1920`,
+since DAHR matrix 79097 (snippet), the Syncopated Times discography and KUVO agree; those sources were added.
+Side note: DAHR also lists a Brunswick matrix 4859 by Benny Krueger's Orchestra (Brunswick 2077), undated in the
+snippet; it may be one of the first issued versions and is worth a look.
