@@ -3,8 +3,8 @@
 How Swingster decided, for each tune in this batch, which recording was the **first** and which dates
 go in [`src/data/songs-241-250.ts`](../src/data/songs-241-250.ts). Written in November 2026.
 
-**Status:** Spotify matching pending. Every song is fully written, but its
-`recordings` list is empty and marked `// TODO pending Spotify match`. The candidate versions are in
+**Status:** Spotify matching done on 2026-11-13 (see [Spotify matching](#spotify-matching)). The original note follows: every song was fully written, but its
+`recordings` list was empty and marked `// TODO pending Spotify match`. The candidate versions are in
 [Pending Spotify match](#pending-spotify-match).
 
 ## Method
@@ -33,6 +33,7 @@ Extended research (November 2026): Wikipedia album and song articles (per-track 
 - Margaret Whiting (No. 11) and Gene Krupa/Carolyn Grey (No. 21) charted in 1947; no session dates found.
 
 ### 243. You're Driving Me Crazy — `earliest-known`
+- **Update 2026-11-13:** DAHR snippets date Lombardo's W150944 to 1930-11-11, a day after Vallée's 1930-11-10, so `firstRecording` is now Rudy Vallée. Details under [Spotify matching](#spotify-matching).
 - **Earliest:** Guy Lombardo and His Royal Canadians (Carmen Lombardo, vocal), **1930** (Columbia W150944). JazzStandards.com: Lombardo "introduced" it. Wikipedia: Lee Morse, Rudy Vallée (Victor BVE-64351) and Lombardo all recorded it in 1930; no dates. No source says who was first.
 - Extended research: DAHR (snippet) dates Rudy Vallee's Victor BVE-64351 to **1930-11-10** (New York) and McKinney's Cotton Pickers (BVE-64056) to 1930-12-17. Lombardo's matrix W150944 has no confirmed day (the adjacent matrix is 1930-11-11), so Vallee may be earlier than Lombardo; not confirmed, catalog unchanged.
 - Dated: Louis Armstrong **1930-12-23**, Los Angeles (a blog, not checked against DAHR); Django Reinhardt **1937-04-21** (Wikipedia).
@@ -250,3 +251,100 @@ Dated candidates: 9 (Moten, Goodman and Basie 1940 are year or day-level; Lofton
 | Ryan Kisor | Sam Yahel (org), Peter Bernstein, Brian Blades | released 1998 | JazzStandards.com | Battle Cry | Battle Cry | | Organ / contemporary |
 
 Dated candidates: 11 (Astaire, Brubeck (snippet), Coltrane, Baker (snippet), Whiting (released 1960), Ella, Desmond, Wilson, Burrell, Kisor (released 1998)). The 1957 Kenny Drew solo and Mariano rows stay undated. Wikipedia also lists Judy Garland (Judy, 1956), Dinah Shore (1959), Eileen Farrell (1960): not dated here. No first-recording change.
+
+## Spotify matching
+
+Done on 2026-11-13: one `tracks:search` batch of 95 queries (all ran; no DAILY CAP or RATE LIMITED) and a re-search of
+5 candidates that found nothing (only Selvin turned up). 78 recordings in all; 8 of 10 first recordings are on Spotify
+(not Spivak #242 or Astaire #250). `tracks:verify` flags only the Armstrong #243 track, whose Spotify title is spelled
+"You're Drivin' Me Crazy" (Columbia's Louis Armstrong Collection Vol. 7); it needs a KNOWN_OK entry in scripts/. Spotify release dates were never used as recording dates. "dateIsRelease" =
+no session date known, so the original release year is shown.
+
+### First-recording change (#243)
+DAHR (read through search-result snippets, since its pages answer 403) dates Rudy Vallée and His Connecticut Yankees'
+Victor matrix BVE-64351 to **1930-11-10**, New York, issued on Victor 22572, and Guy Lombardo's Columbia matrix
+W150944 to **1930-11-11** (issued Columbia 2335-D). Later DAHR dates for the same song: Nick Lucas's Crooning
+Troubadours (Brunswick E35404) 1930-11-15, Lee Morse (Columbia W150986) 1930-11-26, Grace Johnston (Brunswick E35251)
+1930-11-30, McKinney's Cotton Pickers 1930-12-17, Louis Armstrong (OKeh W404418) 1930-12-23. Vallée's record has a
+sourced date, was issued, and is the same Donaldson song, so `firstRecording` now names Vallée (`earliest-known`).
+Other challenges in these notes stay open with no dated evidence: Abe Lyman (#245), Jessie Matthews / Hamilton
+Sisters (#246), Spivak's 1946/1947 conflict (#242).
+
+### 241. We'll Be Together Again — 12
+Matched: Pied Pipers (Capitol Collectors Series, 3:12, first recording, year only); Benny Carter (3,4,5 The Verve
+Small Group Sessions, 4:01; sidemen conflict, so only Carter named); Stan Getz (Stan Getz at the Shrine, 8:43);
+Billie Holiday (All or Nothing at All, 4:26); Sinatra (Songs for Swingin' Lovers!, 4:26, dateIsRelease 1956: album
+spans Oct 1955–Jan 1956); Louis Armstrong (I've Got the World on a String, 4:06); Anita O'Day (Anita Sings the Most,
+3:40); Ella (Like Someone in Love, 3:21); McCoy Tyner (Nights of Ballads & Blues, 3:40); Bennett/Evans (Tony Bennett /
+Bill Evans Album, 4:38); Lena Horne (We'll Be Together Again, 3:41, 1993); Ruby Braff (Watch What Happens, 5:45).
+Left out: Dianne Reeves (release-year only; the tune already had 12); Ben Webster (undated).
+
+### 242. Old Devil Moon — 8
+Matched: Miles Davis (Blue Haze, 3:22); Bob Dorough (Devil May Care, 4:18, Oct 1956 per snippets); Sinatra (Songs
+for Swingin' Lovers!, 3:56, dateIsRelease 1956); Anita O'Day (Anita Sings the Most, 2:55); Sonny Rollins (A Night at
+the Village Vanguard, evening take, 7:43; the LP lists 8:19, the difference is probably the spoken intro); Mel Tormé
+(Swings Shubert Alley, 2:47, dateIsRelease 1960); McCoy Tyner (Reaching Fourth, 7:29); Milt Jackson / Hubert Laws
+(Goodbye, 5:50). Left out: Charlie Spivak (first recording): only compilations at 2:32–2:38 of unclear source
+(including a Palladium broadcast album), and the year is unsettled.
+
+### 243. You're Driving Me Crazy — 7
+Matched: Rudy Vallée (I'm Just a Vagabond Lover 1929–1931, 3:20, new first recording); McKinney's Cotton Pickers
+(Complete Jazz Series 1930–1940, title "(12-17-30)", 2:45); Louis Armstrong (Louis Armstrong Collection Vol. 7,
+3:04; DAHR W404418 has issued takes B and C, take not identified); Django Reinhardt (Djangologie Vol. 2, 2:55);
+Lee Konitz (You and Lee, 4:14); Gene Ammons (Jug & Dodo, 6:45); Van Morrison / Joey DeFrancesco (2018 album, 4:46).
+Left out: Guy Lombardo (Spotify tracks at 2:28 credit Kenny Gardner, and the 3:15–3:24 ones are compilations;
+DAHR shows Lombardo remade it for Decca, so the 1930 Columbia side could not be identified).
+
+### 244. That Old Feeling — 7
+Matched: Shep Fields (1937 compilation, 2:25, first recording; short for a 78 side, see report); Adelaide Hall with
+Fats Waller (Duets, 3:03); Eddie Fisher (I'm in the Mood for Love, 2:58); Frankie Laine / Buck Clayton (Jazz
+Spectacular, 6:12); Chet Baker (Chet Baker Sings, 3:03); Sinatra (Nice 'n' Easy, 3:33, year 1960); Art Blakey (Three
+Blind Mice, 6:36). Left out: Bud Shank 1986 (not found in two searches).
+
+### 245. I Cried for You — 7
+Matched: Benny Krueger (single upload with a made-up 1926 date, 3:25, first recording, doubtful source); Billie
+Holiday / Teddy Wilson (Lady Day: Complete on Columbia, take 2, 3:11); Bing Crosby (Selected Favorites Vol. 5,
+"Original Mono", 3:05); Sarah Vaughan (Swingin' Easy, 1:42, dateIsRelease 1957); Jimmy Rushing (Rushing Lullabies,
+4:01; NYPL catalog gives sessions June 11/17/19, 1959, so year 1959 is a session year); Zoot Sims (Down Home, 6:48);
+John Pizzarelli (Naturally, 4:01, dateIsRelease 1993). Left out: JATP 1946 (search found only Holiday's 1954 Recital);
+Goodman Quintet (year conflict).
+
+### 246. My Heart Stood Still — 8
+Matched: Ben Selvin as the Broadway Nitelites (The Hits Collection 1919-34, 3:18, found by the re-search under the label name, first recording); Kenny Dorham (Complete 'Round About Midnight at the Cafe Bohemia, title gives May 31, 1956, 7:49); Kenny
+Burrell (Introducing Kenny Burrell: The First Blue Note Sessions, 5:13); Ella (Rodgers & Hart Song Book, 3:05); Chet
+Baker (It Could Happen to You, 3:28); Oscar Peterson (Jazz Soul of Oscar Peterson, 5:39); Bill Evans (Time
+Remembered, 4:31, May 1963); Shirley Horn (You're My Thrill, 4:38, dateIsRelease 2001). Left out: Artie Shaw 1939 (only compilations at 2:48–2:50 of unclear source, plus 1940s broadcasts); Art Blakey
+Hard Bop (Spotify's track is 7:18, Wikipedia gives 5:33; may be a different take).
+
+### 247. Begin the Beguine — 9 (all dates from CJS)
+Matched: Xavier Cugat (Waldorf Astoria Orchestra 1933–1942, 3:15, first recording); Artie Shaw (Bluebird CD Begin
+the Beguine, 3:16); Mildred Bailey (Complete Jazz Series 1939, title "(01-18-39)", 2:46); Sinatra (Columbia Years
+complete set, 2:54); Django Reinhardt (Djangologie Vol. 17 / 1949, 3:46); Charlie Parker (South of the Border, 3:16);
+Ella (Cole Porter Song Book, 3:38); Art Pepper (The Art of Pepper Vol. 1, 7:21: CJS's 1957-04-01 line-up of Perkins,
+Tucker, Flores is the Art of Pepper session, not Modern Art); Doc Severinsen (The Tonight Show Band, 3:52). Left out:
+Art Tatum 1940 (several solo versions on Spotify, none tied to the Decca session); Eddie Heywood (CJS lists both a
+1944 and a 1945 version, and Spotify's 5:13 tracks are too long to place); Stan Kenton 1945 (Spotify has 1944
+transcriptions and the 1953 Sketches on Standards).
+
+### 248. All Blues — 5
+Matched: Miles Davis (Kind of Blue, 11:32, first); Miles Davis / Coltrane Stockholm 1960-03-22 second concert (The
+Final Tour: Bootleg Series Vol. 6, 16:10; Losin's Miles Ahead session page lists it at 16:07); My Funny Valentine
+(8:54); Mary Lou Williams (Live at the Cookery, 4:46; Chiaroscuro says recorded November 1975, track first on CD);
+Freddie Hubbard / Oscar Peterson (Face to Face, 13:56). Left out: Plugged Nickel 1965-12-23 (fourth set per Losin; not
+found on Spotify in two searches); Great Jazz Trio (not found in two searches); Gary Bartz / Miles from India (not
+found).
+
+### 249. Moten Swing — 6
+Matched: Bennie Moten (Planet Jazz: Swing, RCA, 3:24, first); Kenny Burrell 1956 (Kenny Burrell, 6:08); Bob
+Brookmeyer (Kansas City Revisited, 10:11); Tricky Lofton / Carmell Jones (Brass Bag mono, 5:27); Kenny Burrell 1962
+(Bluesin' Around, 6:20); Oscar Peterson (Night Train, 2:52). Left out: Benny Goodman 1938 broadcast (On the Air
+1937–38, 2:45, but the broadcast date is only a year in Wikipedia and could not be tied to this track); Count Basie
+1940 Southland and 1983 Me and You (not found on Spotify).
+
+### 250. I'm Old Fashioned — 9
+Matched: Dave Brubeck (Plays and Plays and Plays, 4:58); John Coltrane (Blue Train, 7:59); Chet Baker (It Could
+Happen to You, 5:06); Margaret Whiting (Jerome Kern Song Book, 2:42; Wikipedia gives recorded 1960); Ella (Jerome Kern
+Song Book, 3:27); Paul Desmond (Pure Desmond, 4:54); Cassandra Wilson (on the 1994 compilation A Fine Romance: The
+Jerome Kern Songbook, 3:06; Blue Skies itself not found; length fits the 3:07 album track); Kenny Burrell (Sunup to
+Sundown, 7:01); Ryan Kisor (Battle Cry, 10:43; Criss Cross gives the session as 1997-10-11). Left out: Fred Astaire
+1942 Decca (first recording): two searches found only the film soundtrack with Nan Wynn, not the Decca record.

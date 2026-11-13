@@ -56,6 +56,7 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'youre-driving-me-crazy--louis-armstrong-1930': 'Spotify spells the title "You\'re Drivin\' Me Crazy".',
   'someday-my-prince-will-come--adriana-caselotti-1937': 'The soundtrack spells the title "Some Day My Prince Will Come".',
   'my-favorite-things--tony-bennett-1967': 'Spotify uses the British spelling "My Favourite Things".',
   'when-its-sleepy-time-down-south--al-hirt-1963': 'Spotify\'s album date (1962-10-21) precedes the 1963 original release given by Wikipedia and Billboard.',
