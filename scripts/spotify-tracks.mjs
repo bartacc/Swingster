@@ -56,6 +56,8 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'im-confessin-that-i-love-you--lester-young-1952': 'Titled with the short form "I\'m Confessin\'" on the original album.',
+  'im-confessin-that-i-love-you--thelonious-monk-1965': 'Spotify dates Solo Monk 1964, when its sessions began; the track uses the 1965 original release date.',
   'youre-driving-me-crazy--louis-armstrong-1930': 'Spotify spells the title "You\'re Drivin\' Me Crazy".',
   'someday-my-prince-will-come--adriana-caselotti-1937': 'The soundtrack spells the title "Some Day My Prince Will Come".',
   'my-favorite-things--tony-bennett-1967': 'Spotify uses the British spelling "My Favourite Things".',
