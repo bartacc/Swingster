@@ -3,8 +3,7 @@
 Notes on how the first recording and the recording dates in
 [`src/data/songs-221-230.ts`](../src/data/songs-221-230.ts) were chosen. Written November 2026.
 
-**Status:** first Spotify matching pass done 2026-11-12 (see [Spotify matching](#spotify-matching)); the extended
-candidates under [Pending Spotify match](#pending-spotify-match) are research only: Spotify matching pending.
+**Status:** Spotify matching done 2026-11-12 and re-matched 2026-11-13 from the extended candidates (see [Spotify matching](#spotify-matching)).
 
 ## Method
 
@@ -315,3 +314,71 @@ Rows with only a year, or whose track/session could not be tied to a date, were 
   Hamilton (only a different album found), Sinatra, Peggy Lee, Anita O'Day, Jimmy Heath (year only, no search).
 - **Not queried (year-only rows, no budget spent):** Seger Ellis search found nothing; Lennie Niehaus, Roy Eldridge, Art Tatum,
   Joe Williams, Four Freshmen, Strayhorn/Ruff, Stuff Smith, Ray Charles, Buddy Rich, Sinatra, Shearing and similar.
+
+### Re-match, 2026-11-13
+
+One batch of 44 query lines through `tracks:search` (no DAILY CAP or RATE LIMITED; all 44 ran), plus reuse of
+the 2026-11-12 output for candidates already searched (Webster, Mulligan/Webster, *Workin'*, Undercurrent, Sinatra
+*Swing Along*, Ella/Ink Spots, Peggy Lee, Art Pepper, Bridgewater). Then `tracks:verify 221-230`: 0 flags. Every
+earlier recording was kept. Dates were re-read on the album page where one exists; DAHR pages answer 403, so DAHR
+dates come from search-result snippets of the matrix pages. Recordings per tune: 221 2→10, 222 2→8, 223 4→7,
+224 1→6, 225 1→3, 226 4→8, 227 2→6, 228 3→8, 229 2→9, 230 5→10 (26→75).
+
+- **221 Chelsea Bridge.** Added: Ben Webster with strings 1954-05-28 (the *Music for Loving* page dates this track to
+  May 28 and says it first appeared on *Music with Feeling*), *Music For Loving*, 3:56; Ella Fitzgerald 1957 (album
+  page gives two different 1957 ranges), Song Book Expanded Edition master take, 3:25 (rehearsal takes skipped);
+  Tommy Flanagan 1957-08-15, *Overseas*, 3:46; Mulligan/Webster 1959 (Nov 3 – Dec 2), Complete Sessions master
+  take, 7:17; Joe Henderson 1967-08-10, *The Kicker*, 4:38; Kenny Burrell 1975-02 (Feb 4–5), *Ellington Is Forever,
+  Vol. 1*, 4:37; Joe Lovano 1994 (Apr–Jun range), *Rush Hour*, 3:41; Ahmad Jamal 1994-06 (Jun 2–3), 4:37. Left out:
+  Four Freshmen, Strayhorn 1965 (no date). Ellington's firstRecording stays year-only: the Dec 2, 1941 Victor master
+  is dated, but earlier 1941 transcription/broadcast performances are reported, so it is not called the first.
+- **222 Have You Met Miss Jones.** Added: Tatum–Webster Quartet 1956-09-11 (album page), *Tatum Group Masterpieces
+  Vol. 8*, 4:45 (main take, not the alternate); Anita O'Day 1960-06, *Swings Rodgers And Hart*, 1:51; Sinatra
+  1961-05, *Swing Along With Me*, 2:31; Oscar Peterson 1964-10-19, *We Get Requests*, 4:10; Ahmad Jamal 1968 (live,
+  Village Gate), 3:47; Joe Pass 1973-08-28, *Virtuoso*, 4:43. Left out: Cal Tjader (AllMusic gives only the album
+  range Sep 1954 – Feb 1956; the 1956-02-21 track date comes from an unnamed session database), Getz (year only,
+  personnel conflict), Rines, Shearing, Norvo, Niehaus, Eldridge, Joe Williams (year only or no match).
+- **223 In Your Own Sweet Way.** Added: Miles Davis/Coltrane 1956-05-11, *Workin'*, 5:42; Bill Evans Trio
+  1962-06-05 (album page assigns the track), take 1 (the original-album take), 6:57; Norma Winstone & John Taylor,
+  live August 1988 (song article), *In Concert*, 8:45. Left out: Brubeck at Newport (search found only the solo
+  studio version), Clare Fischer (no match), Brubeck Basin Street (date conflict), Glasper (no album).
+- **224 Bugle Call Rag.** Added: The Washingtonians (Ellington) 1928-01-09 (DAHR Columbia matrix 145490, snippet),
+  *Ellington In Order, Vol. 1*, 2:40; Chocolate Dandies 1930-12 (DAHR says Dec 30, others Dec 31), 2:53; Benny
+  Goodman Music Hall Orch. 1934-08-16 (oldtimeblues/45worlds, Columbia 2958-D), credited as the Music Hall
+  Orchestra, 2:56; Goodman Victor 1936-11-05 (DAHR BS-02460, snippet), RCA *Sing, Sing, Sing*, 2:58; Stuff Smith
+  Trio 1943-11-17 (DAHR C 24961, snippet), track titled "(11-17-43)", 2:13 (= take 2). Left out: Rhythmakers (the
+  1932-04-18 date rests on a Discogs mirror and MusicBrainz; another page lists only July/October 1932 sessions),
+  Buddy Rich (the Spotify track is titled "Chez Club, Hollywood/1966" while the album page says Feb–Mar 1967, so
+  the session is unclear), Glenn Miller (issue disputed), Ray Charles, Ella.
+- **225 When You're Smiling.** Added: Art Pepper 1957-01-14 (jazzdisco; the *Modern Art* Wikipedia page lists the
+  tune as track 3 of the original Intro LP, which settles the first pass's doubt), *Modern Art*, 4:51; Sinatra 1960
+  (Aug 22 – Sep 1 sessions), *Swingin' Session!!!*, 2:00. Left out: Armstrong 1929 (DAHR shows two matrices made on
+  Sep 11, 1929, a vocal and an instrumental; Spotify offered only the 1950s Decca remake and an unlabelled
+  compilation), Teddy Wilson Trio 1956 (no match), Seger Ellis, Bruner (no match). Fewer than 5.
+- **226 I'm Coming Virginia.** Added: Fletcher Henderson 1927-05-11 (DAHR Columbia W144133, snippet; Wikipedia),
+  Columbia 1059-D, Frémeaux *Quintessence*, 3:08 (only compilations carry it; the only Henderson recording of the
+  tune found); Goodman Carnegie Hall 1938-01-16, 2:08; Jimmy Rushing 1958 (song article; DAHR CO60472), *Little
+  Jimmy Rushing and the Big Brass*, 2:19; Grappelli & Shearing 1976-04-11 (album page), *The Reunion*, 3:01. Left
+  out: Teddy Wilson 1937 (year only, not queried), Art Tatum (session range spans two years).
+- **227 I Hear a Rhapsody.** Added: Tommy Dorsey/Sinatra NBC broadcast 1941-01-30 (song article), *The Song Is You*,
+  2:10; Zoot Sims & Bob Brookmeyer 1956-01-31, *Tonite's Music Today*, 2:31; Blakey 1961-06 (Jun 13–14), 6:33; Bill
+  Evans & Jim Hall 1962-04-24 (album note assigns original track 2 to Apr 24), *Undercurrent*, 4:40. Left out:
+  Barnet and Jimmy Dorsey (compilations with disagreeing lengths), Ellington 1941 (one budget compilation, 4:08,
+  too long for a 1941 side).
+- **228 Spring Is Here.** Added: Getz Quintet 1953-07-30 (album page assigns the track), *Interpretations*, 6:08;
+  Ella 1956-08, *Rodgers and Hart Song Book*, 3:41; Sinatra 1958 (May 29 / Jun 24 / Jun 26; the page does not
+  assign the track), *Only the Lonely* 1958 mono mix, 4:43; Coltrane 1958-07-11, *Standard Coltrane*, 6:53; Anita
+  O'Day 1960-06, 2:43. Left out: Shirley Scott (two issues, sessions differ).
+- **229 I'm Beginning to See the Light.** Added: Harry James/Kitty Kallen 1944-11-21 (first recording; compilation
+  *The Kitty Kallen Story* credits Kallen, 3:15; James's 1950s remake has no Kallen vocal); Ella Fitzgerald & the Ink
+  Spots 1945-02-26 (newly dated: DAHR Decca matrix 72746, Decca 23399), *The War Years*, 2:42; Mel Tormé
+  1957-02-22, *At the Crescendo*, 2:25; Peggy Lee 1958-05, *Things Are Swingin'*, 1:48; Cal Tjader & Mary Stallings
+  1961-05-19 (45worlds and MusicFactsDB listings; flagged as database-only), 3:07; Sinatra 1962-04, *Swingin'
+  Brass*, 2:34; Dee Dee Bridgewater 1996, *Prelude to a Kiss*, 5:03. Left out: Ellington/Joya Sherrill 1944 (only
+  compilations; Sherrill also sang it on broadcasts, so the session can't be confirmed), Don Byas.
+- **230 Just in Time.** Added: Sinatra 1958-12, *Come Dance With Me!*, 2:24; Dean Martin 1960-05-17, *This Time I'm
+  Swingin'*, 2:15; Nina Simone 1961-03, *At the Village Gate*, 6:36; Anita O'Day & Cal Tjader 1962-02 (Feb 26–28),
+  *Time for 2*, 2:50; Jimmy Heath 1963, *Swamp Seed*, 5:30. Left out: Peggy Lee (sessions span Dec 1957 – Jan
+  1958, so not even a year), Streisand (sessions span 1963–64), Scott Hamilton (different album).
+- **Earlier first recordings:** none raised by the extended research (it states that no dated recording earlier
+  than any current firstRecording was found); all firstRecording entries unchanged.
