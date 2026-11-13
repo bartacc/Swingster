@@ -56,6 +56,7 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'someday-my-prince-will-come--adriana-caselotti-1937': 'The soundtrack spells the title "Some Day My Prince Will Come".',
   'my-favorite-things--tony-bennett-1967': 'Spotify uses the British spelling "My Favourite Things".',
   'when-its-sleepy-time-down-south--al-hirt-1963': 'Spotify\'s album date (1962-10-21) precedes the 1963 original release given by Wikipedia and Billboard.',
   'at-massey-1953': 'Spotify credits the five musicians individually instead of "The Quintet".',
@@ -78,6 +79,7 @@ const KNOWN_OK = {
 // Other spellings Spotify uses for a whole tune's title (song id → title), checked like the catalog title.
 const TITLE_ALIASES = {
   'in-a-mellotone': 'In a Mellow Tone',
+  cottontail: 'Cotton Tail',
 };
 const mode = process.argv[2];
 const filter = process.argv[3];

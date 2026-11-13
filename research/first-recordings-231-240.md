@@ -3,8 +3,9 @@
 How Swingster decided, for each tune in this batch, which recording was the **first**, and how the dates in
 [`src/data/songs-231-240.ts`](../src/data/songs-231-240.ts) were chosen. Written in November 2026.
 
-**Status:** Spotify matching pending, so no track is matched yet. Every song has `recordings: []` marked
-`// TODO pending Spotify match`; candidates are in [Pending Spotify match](#pending-spotify-match).
+**Status:** Spotify matching done on 2026-11-13 (82 recordings, 7–10 per tune); see
+[Spotify matching](#spotify-matching). The candidate tables stay under
+[Pending Spotify match](#pending-spotify-match) for reference.
 
 ## Method
 
@@ -52,8 +53,14 @@ marked "date unconfirmed" (Ernie Andrews, 231). Page text was treated as data; n
   12 Aug disagree) were left out of the usable list.
 
 ### 234. Ill Wind — `earliest-known`
-- **Earliest:** Eddy Duchin with Harold Arlen vocal, 1934-02-28, Victor BS-81755 (DAHR snippet).
-  SecondHandSongs reportedly lists an unnamed first recording on 1934-02-06 (not verified).
+- **Earliest (changed 2026-11-13):** Harold Arlen (vocal) with Arthur Schutt (piano), 1934-02-06, Victor
+  BS-81701, issued on Victor 24569 (released 1934-03-07), per a DAHR search snippet showing date and matrix
+  (https://adp.library.ucsb.edu/index.php/matrix/refer/200016096). This is the unnamed February 6, 1934
+  recording SecondHandSongs lists. Next: Edith Caldwell with Ted Black's orchestra, 1934-02-15, Victor
+  BS-81395, issued on Bluebird B-5387 (DAHR snippet). Then Eddy Duchin with Harold Arlen vocal, 1934-02-28,
+  Victor BS-81755 (DAHR snippet), the earlier `firstRecording`.
+- **Duchin date conflict resolved:** MusicFactsDB's 1934-03-21 is the release date of Duchin's Victor 24579
+  (45worlds gives the same release date); DAHR's 1934-02-28 is the session date, so the session date stands.
 - Leo Reisman (Thelma Nevins or Phil Neely vocal; sources disagree) undated.
 
 ### 235. You and the Night and the Music — `earliest-known`
@@ -245,3 +252,122 @@ Dated candidates: 9.
 Details added: Dave Brubeck's tune is track 5 of *Dave Digs Disney* (8:15), sessions 1957-06-29/30 and 08-08, Brubeck p, Desmond as, Norman Bates b, Joe Morello d (Wikipedia https://en.wikipedia.org/wiki/Dave_Digs_Disney). Miles Davis: sessions 1961-03-07, 20, 21 (track-level date not given), title track 9:02, Coltrane and Mobley both on it per Wikipedia https://en.wikipedia.org/wiki/Someday_My_Prince_Will_Come_(Miles_Davis_album).
 Not counted: Donald Byrd with Clare Fischer and strings. jazzdisco.org (https://www.jazzdisco.org/donald-byrd/discography/) dates the session "circa May-June 1959", Los Angeles, issued only on *September Afternoon* (Discovery DS-869, 1983). This does not support JS's "1957" for Byrd and it is a late issue. A search note says "the first jazz version was by singer Ruth Price in 1951"; no 1951 Price recording could be found (her Kapp debut is 1955) so that is not used. No recording earlier than the 1937 soundtrack found (a Victor PBS-019323 "technical staff" entry exists on DAHR, date not seen).
 Dated candidates: 9.
+
+## Spotify matching
+
+Done 2026-11-13: one search call with 93 query lines (`queries.txt` / `search.txt` in the session's
+`match/231-240` folder) and one re-search call with 8 lines (`queries2.txt` / `search2.txt`) for candidates
+that found nothing plus two new ones (Arlen 1934, the Ellington violin-session "Cotton Tail"). No DAILY CAP
+or RATE LIMITED, so no lines are left to run. Recordings per tune: 0 → 82. `tracks:verify -- 231-240`: 8
+flags, all title spellings (see the end of this section).
+
+- **231 Just Squeeze Me (8):** matched "Subtle Slough" 1941-07-03 (*The Great Ellington Units*, 3:18, credited
+  Rex Stewart and His Orchestra / Duke Ellington; first recording, DAHR date re-checked: Bluebird B-11258,
+  released 1941-08-15), Miles Davis 1955-11-16 (*Miles: The New Miles Davis Quintet*, 7:28), Clark Terry
+  1957-09-06 (*Duke with a Difference*, 6:15; WP gives Sept 6 for track 4), Ella 1957 (*Duke Ellington Song
+  Book*, 4:16; WP gives only the June–October 1957 span), Chris Connor released 1958 (*A Jazz Date with Chris
+  Connor*, 4:16; `dateIsRelease`, WP Chris Connor discography), Shelly Manne 1959-09 (*The Vinyl Masters: At
+  the Black Hawk Vol. 4*, 13:04; WP gives Sept 22–24, 1959), Claude Bolling 1959-11-19 (*Claude Bolling Plays
+  Duke Ellington (Mono Version)*, 3:12), Armstrong/Ellington 1961-04 (*The Great Summit – The Master Tapes*,
+  3:58). Not found: the Ellington Victor side of 1946-07-09 (only live and compilation tracks of unclear
+  source). Not queried: Ernie Andrews (date unconfirmed).
+- **232 What Is There to Say (10):** matched Connecticut Yankees/Rudy Vallée 1933-11-24 (single "What Is There
+  To Say", 3:25; a reissue of uncertain provenance, accepted because title, artist and a 78-length fit and
+  no better release turned up; DAHR gives Victor 24476; first recording), Bud Freeman 1935-12-04 (Complete
+  Jazz Series 1928-1938, 3:31, track title carries "12-04-35"), Gillespie/Johnny Richards 1950-10-31 (*The
+  Dizzy Gillespie Story*, 2:46), Ella/Larkins 1954-03 (*Songs in a Mellow Mood*, 3:20), Nat King Cole 1956
+  (*After Midnight: The Complete Session*, 3:36; WP gives Aug–Sept 1956), Rollins 1957-06 (*The Sound of Sonny*,
+  4:52), Beverly Kenney 1957-12-02 (*Beverly Kenney Sings for Playboys*, 3:54; DAHR snippet), Previn 1958-08
+  (*André Previn Plays Vernon Duke*, 3:55), Bill Evans 1958-12-15 (*Everybody Digs Bill Evans*, 4:55),
+  Mulligan 1959-01-15 (*What Is There to Say?*, 4:03; WP's recording-dates list gives Jan 15 for track 1).
+- **233 Cottontail (8):** matched Ellington 1940-05-04 (*Never No Lament*, 3:11; first recording), Ellington
+  1956-02 (*Duke Ellington Presents*, 2:54; a find from the Fargo query, WP gives Feb 7–8, 1956), Ella 1957
+  (*Song Book*, 3:26), Clark Terry 1957-09-06 (6:54), Lambert, Hendricks & Ross 1960 (*The Hottest New Group
+  in Jazz*, 2:59), Armstrong/Ellington 1961-04 (3:42), Wes Montgomery 1961-08-04 (*So Much Guitar!*, 3:38),
+  Ella/Ellington 1965-10 (*Ella at Duke's Place*, 3:41, found on the re-search).
+  **LHR date:** the Spotify track is a CD bonus on *The Hottest New Group in Jazz*; WP's album page says the
+  CD adds the 1960–61 LPs, and the track belongs to *Lambert, Hendricks & Ross Sing Ellington* (Columbia CL
+  1510; bsnpubs lists "Cottontail" on it). Fresh Sound's page for that album gives the recording year 1960
+  and the personnel (Ike Isaacs trio); a mediatheque.be listing (snippet; the page refused connections)
+  gives May, June and August 1960. WP's *Cotton Tail* list date "August 6, 1959, *Everybody's Boppin'*" is
+  not supported: the 1959 LP has no "Cotton Tail" and *Everybody's Boppin'* is a later compilation. So
+  `recorded: '1960'`. Not found: Fargo 1940 (twice; only studio tracks), the violin-session "Cotton Tail"
+  1963 (re-search found only the 1940 track). Left out: Harry James 1959 (hits of 2:48, 3:17, 3:19 on
+  compilations, none tied to the MGM album), Flip Phillips (no hits; day also unresolved).
+- **234 Ill Wind (8):** matched Sinatra 1955-02-16 (*In the Wee Small Hours*, 3:46; WP's session table puts
+  side 2 track 4 = track 12 on Feb 16 with Harry Edison and Skeets Herfurt, who solo on it), Blakey 1956
+  (*The Jazz Messengers*, 2:51; track 9, first issued on *Originally* 1982, from the April 6 or May 4
+  sessions), Billie Holiday 1956-08-14 (*All or Nothing at All*, 6:17; billieholiday.be song and session
+  pages), Ben Webster 1957-10-15 (*Soulville*, 3:34), Horace Silver 1958-01-13 (*Further Explorations*, 6:56),
+  Milt Jackson 1958-12 (*Bags' Opus*, 4:29; Dec 28–29), Oscar Peterson 1959 (*Plays the Harold Arlen Song
+  Book*, 2:33; July 14–Aug 9, 1959), Lee Morgan 1965-09-18 (*Cornbread*, 7:59).
+  **First recording:** changed to Harold Arlen with Arthur Schutt, 1934-02-06 (see Per-song findings): a DAHR
+  snippet shows matrix and date, it was issued (Victor 24569), and it is the same Arlen–Koehler song. Not on
+  Spotify with confidence: the re-search found Arlen tracks of 3:03 ("Porter and Arlen Play Their
+  Classics") and 3:34 ("The Elegant Eddy Duchin"), neither tied to a session, so no recording carries
+  `isFirstRecording`. Duchin 1934-02-28 left out: compilations give 3:05 and 3:47–3:53 versions, so the
+  1934 Victor side can't be told apart.
+- **235 You and the Night and the Music (7):** matched Himber/Libby Holman 1934-12-19 (*Libby Holman: Moanin'
+  Low*, 2:51; first recording), Shelly Manne 1953-04-06 (*The West Coast Sound, Vol. 1*, 3:09; WP gives track
+  5 on April 6), Lennie Niehaus 1955 (*Vol. 3: The Octet #2*, 2:32; jazzdisco gives three 1955 sessions),
+  Chet Baker 1959-01-19 (*Chet (Mono)*, 4:06; WP puts track 9 on Jan 19, so the research row's 1958/1959
+  conflict is settled), Julie London 1960-08 (*Around Midnight*, 2:39), Bill Evans 1962-07 (*Interplay*,
+  7:05), Keith Jarrett 1986-07-13 (*Still Live*, 19:08; Spotify joins the tune with the "Extension" and
+  "Someday My Prince Will Come" into one track, so the track is used here only). Not found: Ron Carter *The
+  Bass and I* (twice). Left out: Paul Motian (only *Standards Plus One*, 5:35, a compilation not tied to *On
+  Broadway Vol. 2*).
+- **236 Ol' Man River (9):** matched Whiteman/Crosby 1928-01-11 (*The Essential Bing Crosby*, 3:11; DAHR,
+  MusicFactsDB), Robeson/Whiteman 1928-03-01 (*Songs from Early Broadway Musicals*, 4:01; track title carries
+  "Victor 35912A", DAHR CVE-43122), Bix and His Gang 1928-07-07 (Columbia *Vol. II: At the Jazz Band Ball*,
+  2:57; DAHR), Horace Henderson 1933-10-03 (*1933*, 3:11), Cootie Williams 1938-04-04 (*Swing Time – The
+  Encyclopedia of Jazz Vol. 18*, 2:50; DAHR M804, Vocalion 4086), Django/Grappelli 1947-11 (*Djangologie
+  Vol. 15 / 1946-1947*, 2:37; JazzStandards.com says two sessions a week apart in November 1947, and which
+  one this take is from is not known), Dorham 1960-12-09 (*Jerome Kern Show Boat*, 4:14; the 1960-02-12 Spotify
+  album was avoided because its date precedes the session), Ammons 1961-01-27 (*Jug*, 5:11), Jimmy Smith
+  1962-03 (*Bashin'*, 3:59). Not found: Kenn Sisson 1927 (first recording, twice). DAHR does list the record
+  (Brunswick E25772-E25774), added to the song's sources.
+- **237 Day Dream (9):** matched Hodges 1940-11-02 (*The Great Ellington Units*, 2:59; first recording),
+  Ellington 1956-02 (*Duke Ellington Presents*, 3:41), June Christy released 1956-07-30 (*The Misty Miss
+  Christy*, 2:58; `dateIsRelease`, as the album's sessions run July 1955–May 1956 without per-track dates),
+  Ella 1957 (3:59), Steve Lacy 1957-11-01 (*Soprano Sax*, 4:23), Strayhorn 1961-05 (*The Peaceful Side of
+  Jazz*, 4:03; WP: Paris Blue Notes choir on this track, not the string quartet), Hodges with Strayhorn
+  1961-12 (*Johnny Hodges with Billy Strayhorn and the Orchestra*, 3:56; WP album page gives Dec 11–12, 1961
+  but no track list; the Spotify album holds the track and WP's *Day Dream* article lists that album among the
+  tune's recordings), Ellington violin session 1963-02-22 (*Jazz Violin Sessions*, 3:11), Ellington 1967 (*…And His
+  Mother Called Him Bill*, 4:26; Aug–Nov 1967). Left out: Hodges/Lovett 1952 (no track tied to it; date
+  conflict with WP's 1954).
+- **238 Stars Fell on Alabama (9):** matched Goodman 1934-09-11 (*King of Swing, Vol. I*, 3:13, credited with
+  Tony Sacco, who MusicFactsDB lists as the vocalist; first issued 1994), Teagarden 1934-09-18 (*Jack
+  Teagarden Stars Fell on Alabama*, 3:03, credits Goodman and Trumbauer; 45worlds listing for Brunswick 01913
+  and JazzStandards.com), Himber/Joey Nash 1934-10-05 (*With Every Breath I Take*, 3:13; the "Complete Richard
+  Himber Vol. 2" copy was avoided because Spotify dates it 1934-07-01), Armstrong/Teagarden at Symphony Hall
+  1947-11-30 (*Satchmo at Symphony Hall*, 5:18; Louis Armstrong House Museum page), Getz 1952-12-12 (*Stan
+  Getz Plays*, 3:22; WP puts track 7 on Dec 12), Ben Webster 1955-02-03 (*Music for Loving*, 4:32, the master
+  rather than the 4:37 alternate), Ella & Louis 1956-08-16 (3:34), Sinatra 1956-11 (*A Swingin' Affair!*,
+  2:38), Billie Holiday 1957-01-08 (*Songs for Distingué Lovers*, 4:31).
+  **Left out: Guy Lombardo (first recording).** Spotify has several Lombardo tracks of 3:06–3:10 on
+  compilations, but DAHR lists a later Decca remake (matrix 87186) besides the 1934 Decca 104 side, so the
+  tracks can't be tied to the 1934 session.
+- **239 St. James Infirmary (7):** matched Fess Williams "Gambler's Blues" 1927-02-25 (*Fess Williams
+  1926-1930*, 2:54; first recording; DAHR shows Brunswick master E4598 on that date, issued on Vocalion 1087),
+  Armstrong 1928-12-12 (*The Essential Louis Armstrong*, 3:20), Artie Shaw/Hot Lips Page 1941-11-12 (*The
+  Essential Artie Shaw*, "Parts I & II", 6:20; DAHR BS-068195), Armstrong All Stars at Town Hall 1947-05-17
+  (Naxos *Stop Playing Those Blues (1946-1947)*, 3:38, credited with Teagarden; re-search; date from the
+  Louis Armstrong House Museum page), Kid Ory 1953-07-17 (*This Kid's the Greatest*, 3:17; jazzdisco lists
+  that album as a reissue of this session), Bobby Bland 1960-11-12 (*Two Steps from the Blues*, 2:24), Lou
+  Rawls released 1963 (*Black and Blue*, 4:42; `dateIsRelease`, WP Lou Rawls article). Not found: Harlem Hot
+  Chocolates 1930. Left out: Teagarden 1941-05-26 (hits of 3:39–4:15 from different sessions, none tied to
+  the Decca date).
+- **240 Someday My Prince Will Come (7):** matched Caselotti 1937 (*Songs and Story: Snow White*, 1:51,
+  "From Snow White … Soundtrack"; first recording), Brubeck 1957 (*Dave Digs Disney (Legacy Edition)*, 8:13;
+  sessions June 29/30 and Aug 8), Bill Evans 1959-12-28 (*Portrait in Jazz*, 4:52), Miles Davis 1961-03
+  (title track, 9:02), Wynton Kelly 1961-07-20 (3:06; WP puts track 1 and take 5 on July 20), Paul Desmond
+  1968-10-24 (*Summertime*, 3:08; WP puts track 5 on Oct 24), Cassandra Wilson released 1999-03-23 (*Traveling
+  Miles*, 3:53; `dateIsRelease`, sessions Dec 1997–Sept 1998). Not found: Ron Carter *The Bass and I*
+  (twice). Jarrett's *Still Live* medley is filed under 235.
+
+**`tracks:verify` flags (justified, need entries in `scripts/spotify-tracks.mjs`):** the seven #233 tracks
+are titled "Cotton Tail" on Spotify while the catalog title is "Cottontail" (one `TITLE_ALIASES` entry,
+`cottontail: 'Cotton Tail'`, would clear them); the Caselotti track is spelled "Some Day My Prince Will
+Come". The "Subtle Slough" and "Gambler's Blues" tracks pass because their `originalRelease` names the
+issued title.
