@@ -2,8 +2,8 @@
 
 LIGHT tier. Data file: [`src/data/songs-321-340.ts`](../src/data/songs-321-340.ts). Written November 2026.
 
-**Status:** Spotify matching pending. Every song has `recordings: []` marked
-`// TODO pending Spotify match`; candidates are in [Pending Spotify match](#pending-spotify-match).
+**Status:** Spotify matching done (2026-11-12/13); see [Spotify matching](#spotify-matching). Every tune has
+recordings; candidates are in [Pending Spotify match](#pending-spotify-match).
 
 ## Method
 
@@ -335,5 +335,48 @@ No earlier first recordings were found in this batch's notes.
 - **325 Midnight Sun** (5): Hampton (*Legendary Decca Recordings*, 3:18, first recording); Ella 1957 (3:58); Lou Donaldson (*Complete Blue Note Sessions 1957-60*, 5:47); Sarah Vaughan (*Sarah Vaughan Sings Soulfully*, 5:34); Ella 1964 (*Johnny Mercer Song Book*, 4:54).
 - **326 Winter Wonderland** (4): Himber (*The Complete Richard Himber Vol. 2 (1934)*, 3:01, first recording, year only); Ella (2:15, year only); Tony Bennett (2:13); Diana Krall (3:14, year only).
 - **327 Blue and Sentimental** (4): Basie 1938 (*Complete Decca Recordings*, 3:12, first recording); Nat King Cole Trio (*Complete Capitol Recordings*, track marked 1947 version, 2:35); Legrand (*Legrand Jazz*, 3:24); Ike Quebec (*Blue and Sentimental*, 7:28, "1961-12" since the page does not state the day outright). Left out: Basie 1947 with Bob Bailey (search found only the 1938 side and compilations).
-- **328 Will You Still Be Mine** (1 so far): Red Garland (*Groovy*, 4:44). Left out for doubt: Dorsey/Haines first recording (search found Dorsey compilations of 3:19-3:23 that cannot be tied to the Victor session). Benson line not run.
-- **329–340**: not searched (rate limit).
+- **328 Will You Still Be Mine** (3): Dorsey/Haines 1941 (*The Connie Haines Collection 1939-54*, 3:20, first recording, year only; matched on the collection credited to Dorsey's orchestra with Haines, see 2026-11-13 below); Red Garland (*Groovy*, 4:44); George Benson (*The New Boss Guitar*, 4:26; Wikipedia's track list says 2:25, but Prestige's Bandcamp listing gives 4:28, so the Wikipedia time looks like a slip).
+
+### Resumed run, 2026-11-13
+
+The 69 unrun or extra lines ran in one search call (`search-resume.txt`); one line (329 Bellson) hit a Spotify 502 and was
+re-run with two re-searches (Armstrong 1931, Crosby) in a 3-line call (`search-resume2.txt`). No rate limit, no daily cap.
+Dates of the year- or release-only candidates were checked before use:
+- Nancy Wilson, *Yesterday's Love Songs/Today's Blues*: Wikipedia gives the album session as 1963-10-08 to 10-10 (used as 1963-10).
+- Paul Desmond, *Easy Living*: the Wikipedia track list dates "Bewitched" (track 7, 6:25) to 1965-06-01.
+- Shelly Manne, *At the Black Hawk 1*: Wikipedia dates "Poinciana" to 1959-09-22.
+- Ella Fitzgerald, *Live at Mister Kelly's*: Wikipedia gives 1958-08-10.
+- Julie London, *Around Midnight*: Wikipedia gives August 1960, Capitol Studios.
+- Sound of Music cast album: Rodgers & Hammerstein and the NYPL catalogue give 1959-11-22 (AllMusic gives a Sept-Nov 1959 span); used for the #333 first recording too.
+- Nat King Cole, "Never Let Me Go": Wikipedia's *This Is Nat King Cole* track list dates it 1956-01-04, Hollywood; #332's first recording refined from 1956.
+- Sarah Vaughan 1964-08-15 (song article) is on *¡Viva! Vaughan* (Wikipedia: recorded 1964-08-13 to 08-18).
+- Whiteman/Bailey "Sleepy Time Down South": DAHR matrix BVE-70611, 1931-10-04, Chicago, Victor 22828 (search summary).
+- Ruth Etting "'Deed I Do": DAHR matrix W142974, 1926-12-01, Chicago, Columbia 865-D (search summary). Johnny Marvin: DAHR BVE-37150, 1926-12-17, Victor 20397. Ben Pollack's BVE-37219 is 12-09 on one DAHR listing and 12-17 on the matrix page, so it is now given as 1926-12.
+- Al Hirt, *Our Man in New Orleans*: no session date; Wikipedia gives 1963 for the album (Billboard chart entry in March 1963), so it is entered as `dateIsRelease`. Spotify's album date (1962-10-21) disagrees.
+- Dave Brubeck, *My Favorite Things*: sessions 1962-1965 with no track dates; entered as the 1965 release (`dateIsRelease`).
+- Moonglows: left out. Wikipedia puts the hit in June 1957, but a catalogue snippet suggests a late-1956 Chess issue, so the first-release date is uncertain.
+
+**Earlier first recording, #338 'Deed I Do:** Ruth Etting's Columbia session (1926-12-01, matrix W142974, issued on
+Columbia 865-D at the time) predates Ben Pollack's Victor session (December 9 or 17, 1926). It rests on a DAHR listing
+read as a search summary that showed the date and matrix, so `firstRecording` now names Etting (`earliest-known`).
+The Al Lentz 1926-11-03 claim is still unconfirmed.
+
+- **322 Please Send Me Someone to Love** (now 4): adds Jimmy Smith (Blue Note compilation *Midnight Blue The (Be)Witching Hour*, 6:14 = the *Rockin' the Boat* track length) and Nancy Wilson (*Yesterday's Love Songs, Today's Blues* expanded, 2:35). Left out: Moonglows (see above), Hank Crawford (no single date).
+- **324, 327**: unchanged. Spivak re-search found *The Complete Charlie Spivak Vol. 8* (3:04), but no citable page for the 1947-01-24 date was found, so it stays out. Basie/Bailey 1947 again not found.
+- **321**: Galper re-search again found only the 1990 Maybeck live version; left out.
+- **329 Fascinating Rhythm** (6): Cliff Edwards (*Art Deco Series: This Is Art Deco*, 2:50, first recording); Whiteman (*Fascinating Rhythm - The Broadway Gershwin 1919-1933*, track marked 1924, 2:51); Fred and Adele Astaire with Gershwin (*The Complete London Sessions*, 2:29); Guaraldi (*Vince Guaraldi Trio*, 2:45); Ella (*Gershwin Song Book*, 3:26, year only); Sarah Vaughan (*Viva Vaughan*, 2:37). Left out: Tommy Dorsey 1943 (film recording; hits are 5:29 compilations or a 2:53 "2010 Remaster" of unclear source), Bellson (only *Skin Deep*, not the album in the notes).
+- **330 On the Street Where You Live** (4): cast/John Michael King (*My Fair Lady* 1956, 2:56, first recording); Shelly Manne (*My Fair Lady*, 5:38); Chet Baker (*Plays the Best of Lerner & Loewe* OJC, 8:36); Nat King Cole (*My Fair Lady*, 3:12).
+- **331 When It's Sleepy Time Down South** (2): Whiteman/Bailey (budget compilation *100% Classical Classics*, 3:31, credited to Whiteman & Mildred Bailey); Al Hirt (*Our Man in New Orleans*, 4:00, release year). Left out: Armstrong 1931 first recording (two searches found only his 1959 Decca remake and live versions), Harry James (only an unrelated compilation track of 2:34).
+- **332 Never Let Me Go** (4): Nat King Cole (*This Is Nat King Cole*, 2:58, first recording); Bill Evans (*Alone*, 14:32, year only); Keith Jarrett (*Standards, Vol. 2*, 7:49); Shirley Horn (*May the Music Never End*, 5:15).
+- **333 My Favorite Things** (6): Mary Martin/Patricia Neway (cast album, 2:49, first recording); Coltrane (*My Favorite Things*, 13:44); Mark Murphy (*Rah!* Keepnews, 2:16); Brubeck (*My Favorite Things*, 2:53, release year); Grant Green (*Matador*, 10:23); Tony Bennett (*Snowfall*, 3:16).
+- **334 Poinciana** (3): Ahmad Jamal (*At the Pershing: But Not for Me*, 8:08); Shelly Manne (*The Vinyl Masters: At the Black Hawk Vol. 1*, 13:19); Booker Ervin (*That's It!*, 8:01). Left out: Crosby first recording (two searches found nothing).
+- **335 Bewitched** (4): Doris Day (*The Essential Doris Day*, 2:41, first recording); Mel Tormé (*Great Entertainers: Mel Torme Vol. 1*, credited with Pete Rugolo Orchestra, 3:22); Ella (*Rodgers and Hart Song Book*, 7:02); Paul Desmond (*Easy Living*, 6:22, master take, not the 7:47 alternate).
+- **336 The Lady Is a Tramp** (3): Dorsey Clambake Seven (*Tommy Dorsey And His Clambake Seven 1936-1938*, 2:57, first recording); Lena Horne (*Words and Music* soundtrack, 2:54); Bennett/Lady Gaga (*Duets II*, 3:18).
+- **337 Isn't It Romantic** (4): Hildegarde (*Song Hits by Rodgers and Hart*, 3:04); Tal Farlow (*Tal*, 10:15); Ella (*Rodgers and Hart Song Book*, 3:03); Bill Evans (*At Shelly's Manne-Hole*, 4:41). Left out: Jeanette MacDonald first recording (hits of 3:18-3:31 on compilations; one credits Nat Finston, the film's music director, so it may be the soundtrack, and a French version also exists; none could be tied to Victor 24067).
+- **338 'Deed I Do** (6): Ruth Etting (*Happy Days and Lonely Nights (Original Recordings 1926-1928)*, 2:49, first recording); Ben Pollack (*Ben Pollack Vol. 1, Chicago 1926-1929*, 3:24); Johnny Marvin ("Deed I Do (Recorded December 1926)", 2:49; his 1927 Edison version is a separate track); Lena Horne (*Lena Horne Sings: The M-G-M Singles*, 2:28); Blossom Dearie (*Blossom Dearie* expanded, 2:13); Ella and Basie (*Ella and Basie*, 2:42).
+- **339 Can't Help Lovin' Dat Man** (3): Helen Morgan (*The First Torch Singers, Vol. I: The Twenties*, 3:02, first recording); Bunny Berigan (*Bunny*, 2:38); Ella (*Jerome Kern Song Book*, 3:54).
+- **340 In the Wee Small Hours of the Morning** (7): Sinatra (*In the Wee Small Hours*, 3:00, first recording); Ella (*Live at Mister Kelly's*, main show, 3:55); Julie London (*Around Midnight*, 2:47); Blakey (*Caravan* Keepnews, 4:06); Mulligan (*Night Lights*, 5:39, year only); Johnny Hartman (*I Just Dropped by to Say Hello*, 2:49); Keith Jarrett (*At the Blue Note*, 8:45).
+
+`tracks:verify` flags two entries, both judged correct: Tony Bennett's "My Favourite Things" (British spelling of the
+title on Spotify) and Al Hirt (Spotify's album date 1962-10-21 is earlier than the 1963 release year from Wikipedia and Billboard).
+No query lines remain unrun.

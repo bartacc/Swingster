@@ -56,6 +56,8 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'my-favorite-things--tony-bennett-1967': 'Spotify uses the British spelling "My Favourite Things".',
+  'when-its-sleepy-time-down-south--al-hirt-1963': 'Spotify\'s album date (1962-10-21) precedes the 1963 original release given by Wikipedia and Billboard.',
   'at-massey-1953': 'Spotify credits the five musicians individually instead of "The Quintet".',
   'wn-crosby-1938': 'The first recording was issued under the tune\'s original title, "I\'m Free".',
   'night-in-tunisia--the-quintet-1953': 'Massey Hall: Spotify credits the five musicians individually instead of "The Quintet".',
