@@ -3,8 +3,7 @@
 How the first recordings and dates in [`src/data/songs-281-290.ts`](../src/data/songs-281-290.ts) were chosen.
 Written in November 2026.
 
-**Status:** Spotify matching pending (no Spotify call was made for this batch). Every song's `recordings` list is empty and marked
-`// TODO pending Spotify match`; the candidates are in [Pending Spotify match](#pending-spotify-match).
+**Status:** Spotify matching done on 2026-11-14 (82 search lines plus one five-line re-search); 62 recordings matched, see [Spotify matching](#spotify-matching). Pollack (#281) and Dorsey (#290) first recordings are not on Spotify as far as found.
 
 ## Method
 
@@ -245,3 +244,47 @@ Dated candidates: 10. Not used: Anita O'Day/Billy May 1960, Carmen McRae 1960, S
 | Dinah Washington (Dinah Washington Sings Cole Porter) | | released 1960 (session date not found; a 1955 single is also mentioned by Wikipedia) | Wikipedia https://en.wikipedia.org/wiki/I_Concentrate_on_You and AllMusic via snippet (Mercury MG-20604, Dec 1960 per 45worlds snippet) | Mercury 1960 | I Concentrate on You | | Vocal jazz |
 | Tito Puente | | released 1960 (session date not found) | Wikipedia https://en.wikipedia.org/wiki/I_Concentrate_on_You | RCA Victor 1960 | Revolving Bandstand | | Latin jazz |
 Dated candidates: 8 counting release-year rows (Astaire, Kenton, Washington, Puente) and the Dorsey first recording. Not used for lack of dates: Eddy Duchin (not in Wikipedia article), Carmen McRae When You're Away (1959), Oscar Peterson Cole Porter Song Book (1959), Mel Torme (1958), Dianne Reeves (2002 snippet, album unnamed).
+
+## Spotify matching
+
+Done 2026-11-14: one search of 82 lines, then one re-search of five lines with shorter queries (sun-stitt-mcduff, sun-pollack, ic-dorsey, ms-antibes, ms-plugged); none found a usable track. No DAILY CAP or RATE LIMITED. No track was reported "NOT PLAYABLE in PL". Spotify release dates were never used as session dates.
+
+### 281. Sunday (7)
+- Matched: Bud Freeman 1939-09-18 (Chicago Tenor compilation, 3:02; DAHR matrix 66605); Goldkette/Keller Sisters and Lynch 1926-10-15 (We Call It Jazz! Vol. 31, 2:58; archive.org page and DAHR name page for Frank Lynch, date not from a full matrix page); Getz and Oscar Peterson Trio 1957-10-10 (6:10); Stitt, Saxophone Supremacy 1959-12-23 (3:56); Stitt with Blakey, A Jazz Message 1963-07-16 (7:20); Peterson and Eldridge 1974-12-08 (5:45); Sinatra, Swing Easy! (2:28; year 1954 by release, `dateIsRelease`).
+- Left out: Ben Pollack 1926 (first recording; two searches found only unrelated tracks); Benny Carter 1941 (hits 2:49/3:14 cannot be tied to the Bluebird side); Stitt/McDuff Soul Shack 1963 (no hit; a 7:56 "Night Letter" track is of unknown provenance).
+
+### 282. When the Saints Go Marching In (5)
+- Matched: Paramount Jubilee Singers 1923-11 (first; Take 1, 3:01, issued as "When All the Saints Come Marching In"; verify title is by design); Armstrong Decca 1938-05-13 (Decca Singles, 2:40; DAHR 63778); Bunk Johnson Victor 1945-12-19 (New York 1945-1946 compilation, 3:01, mild doubt on compilation provenance); Kid Ory 1954 (Kid Ory's Creole Jazz Band - 1954, 5:52; date from a dealer listing quoting liner notes, flagged); Armstrong All-Stars BBC 1968-07-02 (Louis in London, 3:42).
+- Left out: Al Hirt (Wikipedia gives 1963 release but Spotify dates the album 1962-10-21, so dropped), Armstrong Monterey 1958 (no matching hit), Armstrong Hollywood Bowl and Chicago live (no hits).
+
+### 283. A Time for Love (5)
+- Matched: Bennett (first; album release 1966-08-29, 3:30, `dateIsRelease`); Evans, Alone 1968 (5:06); Joe Pass trio Donte's 1974-12 (note: Spotify title gives December 8-9, 1974); Hargrove 1999-10 (6:10); Watrous 1993 (5:52; year from a Radio Swiss Jazz snippet, flagged).
+- Left out: Peterson Helsinki 1987 and Shirley Horn 1991/92 (dates only from snippets with no URL); Hackett, Monheit (no usable date).
+
+### 284. There's a Small Hotel (6)
+- Matched: Kemp 1936 (first; hits compilation, 3:02, year only); Goodman/Ward 1936-06-16 (Birth of Swing, 2:30; DAHR BS-102066); Getz 1950-01-06 (2:53); Chet Baker 1955-10-24 (3:47); Garner 1954-07-27 (3:10); Ella 1956-08 (2:49).
+- Left out: Peterson at Zardi's 1955 (hit 5:39 fits, but no URL for the year-only date); Benny Carter 1937 (MusicBrainz-derived, no hit searched).
+
+### 285. I Know That You Know (5)
+- Matched: Revelers 1926-12-08 (first; 2:50; DAHR BVE-37113, title "I know, that you know"); Shilkret 1927-01-12 (2:41; DAHR BVE-37539); Noone 1928-05-16 (3:00; Jazz Journal); Rollins/Gillespie/Stitt 1957-12-19 (5:27); Nat King Cole 1956 (2:30).
+- Left out: Goodman 1936 and Quartet 1938 (several near-identical hits, cannot tie to a session; 1938-12-29 vs 1937 conflict); Noone 1937 remake; Hawkins 1938-06-14 (MusicBrainz snippet only); Tatum 1949 (Spotify hits are Zenph re-performances or other concerts); Cole 1943/1946 transcriptions.
+
+### 286. I Hadn't Anyone Till You (8)
+- Matched: Noble (first; 1938, year only, 3:00); Dorsey 1938-04-27 (2:59; DAHR BS-022921); Boswell 1938-06-15 (3:06); Holiday 1955-08 (4:04); Hawkins 1958-11-07 (4:36); Sinatra 1961-11 (3:44); Lena Horne 1961 (2:47); Vaughan 1962 (3:21).
+- Left out: Ella 1949, Jeri Southern, Ruby Braff (not searched; no usable date or hit).
+
+### 287. Milestones (5)
+- First recording: `firstRecording.recorded` changed to '1958' because sources split on February 4 against April 2-3. Miles Davis's first issue was titled "Miles". Booker Little's and Joe Pass's "Milestones" are John Lewis's tune and are not counted.
+- Matched: Miles 1958 (first; 5:45 album); Evans Vanguard 1961-06-25 (6:32); Gerald Wilson 1962 (5:34); Miles Berlin 1964-09-25 (8:58); Henderson 1992-10 (5:58).
+- Left out: Antibes 1963 and Plugged Nickel 1965 (two searches found only the studio track and compilations); Smith/Wes Montgomery 1966 (MusicBrainz snippet only, album not confirmed).
+
+### 288. China Boy (6)
+- Matched: McKenzie/Condon 1927-12-08 (first; 2:51; DAHR W82031); Whiteman 1929-05-03 (2:43; DAHR W148409); Goodman Trio 1936-04-23 (2:31; DAHR BS-100395); Goodman Carnegie 1938-01-16 (4:52); Hammond Five/Lester Young 1939-06-26 (2:49; DAHR snippet, personnel not read); Bechet/Spanier 1940-03-28 (3:57; which of two takes is on Spotify is unknown).
+- Left out: Nichols 1930, Teagarden 1931, Trumbauer 1934 (dates from MusicBrainz or snippets with no URL); Django 1935, Teddy Hill 1937 (no hit searched).
+
+### 289. Falling in Love with Love (9)
+- Matched: Langford 1938-12-13 (first; 3:04; DAHR DLA 1655); Brown/Swedish All Stars 1953-09-15 (5:25); Merrill 1954-12 (3:53, CD compilation with Gil Evans); Adderley 1955-10-27 (2:35); Jimmy Smith 1957-02-11 (12:06); Dorham/Rollins 1957-05-21 (9:09); Wes Montgomery 1958 (Montgomeryland mono, 6:16); Jamal 1962 (4:20); Jarrett 1985-07-02 (8:41).
+
+### 290. I Concentrate on You (6)
+- Matched: Astaire 1953 (release; 2:44; session 1952 vs 1953 conflict); Ella 1956 (3:13); Puente 1960 (release; 3:13); Dinah Washington 1960 (release; 2:42); J.J. and Kai 1960-11-02 (4:00); Sinatra/Jobim 1967 (2:38).
+- Left out: Dorsey/Boyer 1939-12-28 (first; re-search found only a 3:25 "Collection" track that cannot be tied to the session); Kenton Tropicana (hit 3:36 vs expected 3:12, session date conflict).
