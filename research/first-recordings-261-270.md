@@ -2,9 +2,9 @@
 
 Notes for [`src/data/songs-261-270.ts`](../src/data/songs-261-270.ts). Written November 2026.
 
-**Status:** Spotify matching pending, so no track is matched; every song has
-`recordings: []` with a `// TODO pending Spotify match` comment. Candidates are in the
-[Pending Spotify match](#pending-spotify-match) tables below.
+**Status:** Spotify matching done on 2026-11-14 (65 recordings across the ten tunes); see
+[Spotify matching](#spotify-matching) at the end. The candidate tables under "Pending Spotify match" are kept as
+the research record.
 
 ## Method
 
@@ -62,6 +62,7 @@ Findings are per tune under "Pending Spotify match" below; rows marked "snippet"
 - **Earliest dated vocal version:** Dorsey/Jack Leonard, **1939-09-27** (DAHR, BS-042738). JazzStandards.com's "Dorsey with Sinatra, 1940" not confirmed.
 - Glenn Miller/Ray Eberle 1939-11-05; Bechet **1940-02-05** (DAHR BS-046832); Coleman Hawkins 1945 (Esquire All-Stars); Getz 1949 (year only).
 - **Earlier recording found (snippet):** DAHR shows Victor Herbert's Orchestra, matrix C-25768, first take 1921-11-18 (instrumental), and Victor Young Orchestra, Decca DLA 1647, 1938-12-13, both before Dorsey's lyric version (1939-09-27). The catalog's firstRecording may need updating if instrumentals count.
+- **Resolved 2026-11-14:** firstRecording changed to Victor Herbert's Orchestra, issued takes of 1923-06-07 (the 1921 takes were not issued); see "First-recording checks" under Spotify matching.
 
 ### 268. Margie — `earliest-known`
 - **Earliest:** Rega Dance Orchestra, **1920-10** (DAHR OKeh S-7615). ODJB **1920-12-01** (Victor B-24581; one source claims earlier unissued takes 1920-11-24).
@@ -235,4 +236,134 @@ Dated candidates: 7 (fewer than 8: Whiteman, Rollini and Damone are year-only fr
 | Keith Jarrett | solo piano | 1998 (Cavelight Studio, New Jersey; day not given) | [Wikipedia](https://en.wikipedia.org/wiki/The_Melody_at_Night,_with_You) | ECM 1675 (Oct 1999) | The Melody at Night, With You | 5:50 | contemporary |
 
 Dated candidates: 8.
+
+## Spotify matching
+
+Done 2026-11-14: one throttled `tracks:search` run of 78 query lines (all ran; no DAILY CAP, RATE LIMITED or
+QUOTA_EXCEEDED), no re-search. Each match was checked by album, credited artist and track length against the
+documented session; Spotify release dates were not used as dates. `tracks:verify` flags two entries that need
+KNOWN_OK (see the end of this section). Counts below match `src/data/songs-261-270.ts`.
+
+### First-recording checks (2026-11-14)
+- **#267 Indian Summer, changed** to Victor Herbert's Orchestra, Herbert conducting, Victor matrix C-25768, issued on
+  Victor 55200 as "Indian summer" (instrumental). DAHR (search-result snippets; the pages answer 403 to fetches) gives
+  the matrix session as 6/7/1923, New York, takes 5–10, with Herbert as composer. DAHR's date browse also lists the
+  matrix on 11/18/1921, but the issued takes are the 1923 ones, so the unissued 1921 attempt does not count and the
+  first recording is dated **1923-06-07** (`earliest-known`). Victor Young's Decca DLA 1647 (12/13/1938, issued on
+  Decca 2319) is issued and dated but later. Earlier Victor "Indian summer" sides by Arthur Pryor's Band (B-9469) and
+  Fred Van Eps (B-9898, credited to Neil Moret) are a different composition. Edison's American Concert Orchestra
+  version (matrix 10356, 5/7/1925) is later. The 1923 record was not found on Spotify, and Dorsey's 1939 record stays
+  in as the first recording of the lyric version. The song's year stays 1919.
+- **#261 That's All:** the Capitol discography page (patsyclinediscography.com, read in full this time) puts "That's
+  All" (matrix 11046) on the **1953-01-20** session with Nelson Riddle; the 01-14 session only shares its 78 coupling,
+  so `firstRecording.recorded` is now 1953-01-20. Wikipedia's King of the Tenors gives Ben Webster's "That's All" as
+  **1953-12-08**, Los Angeles (not 05-21, which is the album's other session); the data note was corrected.
+- **#263 Naima:** the 1959-03-26 alternate is on Spotify (1975 Alternate Takes LP; Wikipedia's Alternate Takes article
+  credits Walton/Chambers/Humphries for the track, which matches the March 26 session in jazzdisco and the Giant Steps
+  article). One search snippet mentions an April 1, 1959 Walton session; not followed, since jazzdisco and two
+  Wikipedia articles agree on March 26.
+- **#270 I Loves You Porgy:** the 1935 Tibbett/Jepson Victor highlights (Album C-25) were checked: the side lists found
+  (DAHR snippets, castalbums) contain "Bess, You Is My Woman Now" and other numbers but not this one, and Wikipedia's
+  Selections article puts "I Loves You, Porgy" on the 1942 Decca vol. 2. First recording unchanged.
+- Other tunes: no earlier recording found in the notes; unchanged.
+
+### 261. That's All: 9
+- Matched: Nat King Cole 1953-01-20 FIRST (Nat King Cole 1992 Capitol box, 3:00; that box is in the discography's issue
+  list); Ben Webster 1953-12-08 (King of the Tenors, 3:50, LP take; the 2:55 single version was not used); Lester Young
+  and Harry Edison 1955-11-01 (Pres & Sweets, 4:38); Peggy Lee 1957 (The Man I Love, 2:53); Billy Eckstine 1958-01-02
+  (Billy Eckstine's Imagination, 4:40); Sarah Vaughan 1958-07-07 (Vaughan and Violins, 3:31; this is the Paris album
+  with Quincy Jones the notes call "Sarah Vaughan à Paris"); Bobby Darin, released 1959-03, `dateIsRelease`
+  (That's All, 2:01); Johnny Griffin 1963 (Do Nothing 'Til You Hear From Me, 6:23); Mel Tormé, released 1965-07-19,
+  `dateIsRelease` (That's All, 3:49).
+- Left out: Ray Brown Trio (undated). The "This Is Nat King Cole" track (same master) was not used in favour of the box.
+
+### 262. Once in a While: 7
+- Matched: Tommy Dorsey 1937-07-21 FIRST (The Seventeen Number Ones, 2:39; DAHR says male vocal quartet, Spotify
+  credits the Four Esquires); Gene Ammons 1949-02-28 (Young Jug, Chess, 3:23; jazzdisco lists only this Ammons session
+  of the tune); Jimmy Raney 1954-02-06 (Jimmy Raney Visits Paris 1, 4:33); Art Blakey 1954-02-21 (A Night at Birdland
+  Vol. 1, 5:19); Jimmy Smith 1958-04-07 (Cool Blues, 6:46); Lem Winchester / Ramsey Lewis 1958-10-08 (Perform a Tribute
+  to Clifford Brown, 5:30); Roland Kirk 1965-01-13 (Rip, Rig and Panic, 3:58).
+- Left out: Don Byas 1945-10-03 (found as "Once In A While (10-03-45)" on a Complete Jazz Series CD, but the date rests
+  on search snippets of musicfactsdb and a MusicBrainz mirror, and a blog says "mid-1945"); Ella Fitzgerald 30 by Ella
+  medley (no hit); Louis Armstrong 1937 (no day; not queried).
+
+### 263. Naima: 6
+- Matched: Coltrane 1959-03-26 FIRST (Alternate Takes, 4:31); Coltrane 1959-12-02 (Giant Steps 2020 Remaster, 4:25);
+  Coltrane Quartet 1964-06-24 (Blue World, take 1, 4:36; Wikipedia Blue World article, added from the search hits);
+  Archie Shepp 1964-08-10 (Four for Trane, 7:09); Coltrane 1966-05-28 (Live at the Village Vanguard Again!, 15:11);
+  John Handy 1967-06-28 (New View!, 9:35).
+- Left out: 1961 Village Vanguard, 1961 Copenhagen and 1963 Stockholm (the searches returned only studio takes);
+  Karrin Allyson (year only, possibly a release year). Giant Steps 60th Anniversary "Alternate, Take 3/Take 6" and the
+  Heavyweight Champion take 2/4/5 tracks were not used: the take numbering could not be tied to a session for certain.
+
+### 264. Them There Eyes: 7
+- Matched: Gus Arnheim / Rhythm Boys 1930-11-20 FIRST (Rhythm King (1926-1930), 3:38; DAHR PBVE-61057); Louis Armstrong
+  1931-04-29 (Volume 7 You're Driving Me Crazy (1930-1931), 3:04); Quintette du Hot Club de France 1938-06-14 (Parisian
+  Swing, 3:01; date: MusicBrainz, crowd-edited, sole source, cited as musicbrainz.org/recording/de6ffbb9-… (the ID the
+  notes' mirror showed); a Rosenberg Academy page gives the same day; nothing contradicts it); Billie Holiday 1939-07-05
+  (Lady Day Complete Columbia Vol. 6, 2:48); Gene Ammons 1951-08-14 (The Gene Ammons Story: The 78 Era, 2:15); Anita O'Day
+  1957-01 (Complete Anita O'Day Verve-Clef Sessions, 2:39, same as the album length); Carmen McRae 1961 (Carmen McRae
+  Sings Lover Man, 2:45).
+- Left out: Kansas City Six (date conflict, and Spotify has only budget compilations with two different takes, so the
+  issued take could not be identified); Diane Schuur (undated).
+
+### 265. Almost Like Being in Love: 8
+- Matched: Frank Sinatra 1947 FIRST (The Columbia Years Complete Recordings Vol. 6, 2:41; a SecondHandSongs listing adds
+  a third candidate day, 1947-06-02, so the year stays); Charlie Parker 1952-03-25 (Big Band, 2:38); Lester Young
+  1952-11-28 (Lester Young With The Oscar Peterson Trio, 3:34); Lee Konitz / Mulligan 1953 (Konitz Meets Mulligan,
+  2:58); Sonny Rollins / MJQ 1953-10-07 (Sonny Rollins With The Modern Jazz Quartet, 3:23); Red Garland 1957-03-22
+  (Red Garland's Piano, 4:50); Frank Sinatra 1961-03 (Come Swing With Me!, 2:02); Ella Fitzgerald 1962-10 (Ella Sings
+  Broadway, 3:03).
+- Left out: none of the dated candidates; Erroll Garner was not queried (date conflict).
+
+### 266. As Time Goes By: 5
+- Matched: Rudy Vallée 1931-07-25 FIRST (Stein Song, 3:33, credited "Rudy Vallee and His Connecticut Yankees" as on
+  DAHR BRC-70128; the 1:53 tracks are later remakes); Jacques Renard 1931-10-17 (Top 60 Classics budget compilation,
+  3:06; DAHR E37251; accepted because title, artist and 78-era length fit and no better release was found); Billie
+  Holiday 1944-04-01 (The Commodore Master Takes, 3:16); Lucky Thompson 1965-02-16 (Happy Days, 5:20); Chet Baker
+  1986-12 (As Time Goes By, 6:50).
+- Left out: Dooley Wilson 1943-10-11 Decca (Spotify has the film soundtrack performance, a different recording, and an
+  unclear 2:58 compilation track); Sonny Stitt 1982 (date snippet not tied to the track); Jo Stafford (undated).
+
+### 267. Indian Summer: 6
+- Matched: Tommy Dorsey / Jack Leonard 1939-09-27 (The Seventeen Number Ones, 3:27; first lyric version); Glenn Miller
+  1939-11-05 (Complete Bluebird RCA Victor Recordings Vol. 4, 3:17); Sidney Bechet 1940-02-05 (The Legendary Sidney
+  Bechet, 3:07); Stan Getz 1949-06-21 (Stan Getz Quartets, 2:47); Sinatra / Ellington 1967-12-11 (Francis A. & Edward
+  K., 4:12); Paul Desmond 1973 (Skylark, 3:57; the 5:28 alternate not used).
+- Left out: Victor Herbert's Orchestra 1923 (new first recording) and Victor Young 1938: not on Spotify; Tony Martin
+  1939-12-19 (Spotify tracks may be later remakes); Bing Crosby 1951 (only radio-show versions on Spotify); Coleman
+  Hawkins, Charlie Barnet (undated, not queried).
+
+### 268. Margie: 6
+- Matched: Original Dixieland Jazz Band 1920-12-01 (Jazz Figures / ODJB (1917-1921), 3:10); Billy Banks and His
+  Rhythmakers 1932 (Eddie Condon & Friends, 2:51; year from JazzStandards.com, the 1932-04-18 snippet date not used);
+  Jimmie Lunceford 1938-01-06 (The Decca Singles Vol. 3, 3:06; DAHR matrix 63133); Louis Armstrong All Stars 1954-03-19
+  (Satchmo On Stage, 2:19; Mosaic Decca discography); Gene Krupa / Mulligan 1958-10 (Plays Gerry Mulligan
+  Arrangements, 3:12; AllMusic, MusicBrainz release as crowd-edited support); Pete and Conte Candoli 1962-03-21 (There Is
+  Nothing Like a Dame, 3:21).
+- Left out: Rega Dance Orchestra 1920-10 (first recording; not on Spotify); Cab Calloway (date conflict, not queried).
+
+### 269. Sugar (That Sugar Baby O' Mine): 3 (fewer than 5)
+- Matched: Ethel Waters 1926-02-20 FIRST ("Sugar (02-20-26)", Complete Jazz Series 1925-1926, 3:14); Billie Holiday /
+  Teddy Wilson 1939-01-30 (Lady Day Complete Columbia Vol. 5, 2:45); Peggy Lee 1955-05-06 (Songs From Pete Kelly's
+  Blues, 2:35; DAHR matrix L 8389 states 5/6/1955; the April date came only from a Wikipedia mirror, which is not
+  citable).
+- Left out: Lee Wiley / Muggsy Spanier (no hit, and a 1940/1944 conflict); Whiteman 1928, Rollini 1929, Damone 1953
+  (year-only, not queried); Goodman Quartet, Teddy Wilson, Jo Stafford (undated). Gene Krupa's 1958 Mulligan LP also has
+  a "Sugar" (dated October 1958 by AllMusic); not queried and not verified as this tune, so a candidate for later.
+
+### 270. I Loves You Porgy: 8
+- Matched: Anne Brown / Todd Duncan 1942-05-23 FIRST (Gershwin: Porgy and Bess, Original Cast Recordings (1935-1942),
+  Naxos, 3:24); Billie Holiday 1948-12-10 (The Decca Singles Vol. 2, "Porgy", 2:57); Ella Fitzgerald / Louis Armstrong
+  1957 (Sing George Gershwin's Porgy & Bess, "I Wants to Stay Here", 4:38); Nina Simone 1957 (Little Girl Blue, 4:09);
+  Ella Fitzgerald 1958-04-25 (Ella in Rome, 4:56); Miles Davis 1958-08-18 (Porgy and Bess, album take, 3:39); Bill Evans
+  1968-06-15 (At the Montreux Jazz Festival, 6:00; Wikipedia album article, added from the search hits); Keith Jarrett
+  1998 (The Melody At Night, With You, 5:44).
+- Left out: Bill Evans Solo Sessions Vol. 2 1963 (not found on Spotify).
+
+### KNOWN_OK entries needed by `tracks:verify`
+- `thats-all--mel-torme-1965`: dated by the original release (Columbia, 1965-07-19, `dateIsRelease`); Spotify's album
+  date says 1964, which is Spotify metadata (sessions ran December 1964 to March 1965).
+- `i-loves-you-porgy--ella-louis-1957`: the track is titled "I Wants to Stay Here", the number's opening words; Wikipedia's
+  album article links that title to "I Loves You, Porgy".
 
