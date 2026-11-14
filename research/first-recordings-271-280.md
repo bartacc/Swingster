@@ -2,9 +2,9 @@
 
 Notes for [`src/data/songs-271-280.ts`](../src/data/songs-271-280.ts). Written in November 2026.
 
-**Status:** Spotify matching pending, so no track is matched. Every song has
-`recordings: []` marked `// TODO pending Spotify match`. Candidates are in
-[Pending Spotify match](#pending-spotify-match).
+**Status:** Spotify matching done on 2026-11-14 (70 recordings across the ten tunes); see
+[Spotify matching](#spotify-matching) at the end. The candidate tables under "Pending Spotify match" are kept as
+the research record.
 
 ## Method
 
@@ -238,3 +238,51 @@ Dated candidates: 9. Seen but not researched: J.J. Johnson/Kai Winding (Savoy 19
 | Lee Konitz Trio | Dick Katz piano, Wilbur Little bass | 1975-01 (New York, day not given) | Wikipedia (Oleo, album) https://en.wikipedia.org/wiki/Oleo_(Lee_Konitz_album) | Sonet SNTF 690 (1975) | Oleo | | Cool/post-bop |
 
 Dated candidates: 10. Wikipedia also names Michael Brecker, Pat Martino, Patrice Rushen and Larry Coryell without albums or dates (a Pat Martino 1970-03-09 date appeared only on a MusicBrainz snippet, not used).
+
+## Spotify matching
+
+Done 2026-11-14 from one batch of 91 throttled `tracks:search` queries (no DAILY CAP or RATE LIMITED). No
+`firstRecording` was changed. Dates were checked against the pages named in each recording's `sources`; per-track
+Wikipedia dates and personnel were re-read for the album articles (Wikipedia, jazzdisco.org). A day's
+conflicts are noted in the recording's `note`.
+
+### 271. Scrapple from the Apple (10)
+- Matched: Parker 1947-11-04 (Complete Savoy & Dial Master Takes, 2:56, first recording); Gordon 1963 (Our Man in Paris RVG, 7:22); Stitt/Peterson 1959 (4:19); Mulligan/Getz 1957-10-12 (Getz Meets Mulligan in Hi-Fi Expanded, 8:09, CD bonus track); Woods/Garland 1957 (Sugan, 7:38); Blue Mitchell 1960 (Blue's Moods, 3:58); Stitt 1963 (Stitt Plays Bird, 3:46); Ammons 1961 (Live! In Chicago, 5:17); Curtis Fuller 1961-03-11 (Jazz Conference Abroad, 10:18, jazzdisco; line-up conflict so no personnel); Jarrett 1998 (After the Fall, 8:46).
+- Left out: Sonny Criss (no hit).
+
+### 272. I'll Be Around (7)
+- Matched: Calloway 1942-02-02 (Hi De Ho Man, 3:05, first recording); Mills Brothers 1942-02-18 (Anthology 1931-1968, 3:00; Wikipedia "Paper Doll" article); Mildred Bailey/Red Norvo 1942 (Complete Columbia Vol. 3, 3:19, year from JazzStandards only); Sinatra 1955-02-08 (track 11, per Wikipedia's per-track session table); Merrill 1957-02-21 (2:43); Bennett 1964 (release date 1964-01-20, `dateIsRelease`); Morgan 2005-11-14 (4:51).
+- Left out: Shearing 1951 (year from JazzStandards only, and three different Spotify lengths 2:43/2:56/3:02 cannot be tied to one session).
+
+### 273. The Night Has a Thousand Eyes (5)
+- Matched: Silver 1956-07-18 (Wikipedia: track 7 on the July 18 session; 8:56); Coltrane 1960-10-26 (Wikipedia track table; 6:49); Rollins 1962-04-05 (jazzdisco, matrix N2PW1952; 9:10); Desmond 1964-07-29 (jazzdisco, PRA1-6046, the issued 5:08 master, not the 7:33 alternate of 1963); Sanders 1989-10 (12:19; album sessions Oct 12 and 23).
+- Left out: Lombardo 1947 (first recording, not on Spotify), Heywood (no hit), McRae (no hit), Buddy Clark (no date).
+
+### 274. September in the Rain (6)
+- Matched: Shep Fields 1937-02-01 (DAHR BS-04355, Bluebird B-6805; Old School Big Band Jazz 2:19, same length as a second compilation, with Goday credited; first recording; another compilation, "All The Hits And More", runs 2:14 and was not used); Lombardo 1937-02-02 (DAHR BS-04553, Victor 25526; 2:54); Garland 1956-08-17 (4:45); Vaughan 1957-08 live (3:34); Sinatra 1960 (2:58); Dinah Washington 1960 (2:09, `dateIsRelease`, album release year).
+- Left out: Spanier 1944 (compilation 3:39; date source had no URL), Byas 1946 (partial date, jazzdisco snippet only, personnel doubtful), Shearing 1949 (Discogs/Verve notes, no URL), Rhythm Wreckers (no hit). The Songbook page cited earlier is now a private site, so DAHR is used for the 1937 dates.
+
+### 275. Jingle Bells (8)
+- Matched: Edison Male Quartette 1898 (Cylinder Christmas, 2:28, first recording); Goodman 1935-07-01 (Birth of Swing, 2:37; DAHR snippet); Waller 1936-11-29 (budget album, 3:01, issued as "Swingin' Them Jingle Bells"; DAHR snippet); Crosby/Andrews 1943-09 (27 vs 29 Sept conflict; 2:35); Ellington 1962-06-28 (Jingle Bell Jazz, 3:03); Fitzgerald 1960 (2:22); Jimmy Smith 1964 (3:15); Benny Carter 1936 (album "1936", 3:16, year only).
+- Left out: Glenn Miller 1941 (two lengths 3:02 and 3:23, cannot tell which is the Bluebird side).
+
+### 276. The Shadow of Your Smile (6)
+- Matched: Wes Montgomery 1965-05-18 (Bumpin', 2:19; jazzdisco, Wikipedia gives a range); Bennett 1965-09-26 (Movie Song Album, 3:41); Evans 1967-08-09 (8:01); Donaldson 1967-10-27 (6:25); Mathis 1966-01-12 (3:08); Vaughan 1966 (3:54, year only).
+- Left out: Mandel soundtrack (first recording, not on Spotify), Astrud Gilberto (album session range of Oct 1964 to Feb 1965 predates the film score), MJQ (no hit), Peterson (only 1971 In Tune).
+
+### 277. Good Bait (6)
+- Matched: Coltrane 1958-02-07 (12:04); Gillespie big band 1947-12 (RCA, 2:47; month from JazzStandards only); Gillespie 1963-04 (3:06); Gordon 1976-06-15 (CD bonus track, 8:29); Simone 1957 (late 1957, 5:27); Patterson/Stitt 1969 (8:31, year).
+- Left out: Gillespie Manor 1945 (first recording; Spotify 3:02/3:05 hits cannot be tied to the Manor session), Navarro/Dameron 1948 (two broadcasts, which take unclear).
+
+### 278. Thou Swell (6)
+- Matched: Bix Beiderbecke 1928-04-17 (DAHR W400617; 2:59); Fitzgerald 1956-08 (2:05); Dearie 1956-09 (3:01); Silver 1952-10-09 (jazzdisco; 2:55); Carter 1955-05-13 (1:42); Vaughan 1957-08 live (2:45).
+- Left out: Selvin 1927 (first recording; 3:18 vs 3:29 hits likely different versions or pseudonym labels), Lester Young (partial date, 1956 version also exists).
+
+### 279. It's All Right with Me (8)
+- Matched: Can-Can cast 1953-05-17 (Cookson, 1:58, first recording); Garner 1955-09-19 (3:30); Fitzgerald 1956-02 (3:08); Rollins 1955-12-02 (6:06); Jazztet 1960-02 (3:56); Connor 1955-04 (2:28); Quebec 1961-12 (CD bonus track, 6:04); Mehldau 1997 (12:38).
+- Left out: Sinatra 1959 Can-Can soundtrack (only the 1984 remake found).
+
+### 280. Oleo (8)
+- Matched: Davis/Rollins 1954-06-29 (Ken Burns Definitive Sonny Rollins, 5:14, first recording); Davis 1956-10-26 (Relaxin', 6:20); Davis 1958-09-09 (Plaza, 10:38); Evans 1958-12-15 (4:09); Rollins 1962-07 (25:25, live range July 27-30); Dolphy 1961-09 (7:35); Pass 1978-11-19 (5:08); Jarrett 2001-07-22 (6:37).
+- Left out: Blackhawk 1961, Konitz 1975 (no hits).
+
