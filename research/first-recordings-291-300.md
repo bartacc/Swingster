@@ -4,8 +4,7 @@ These notes record how Swingster decides, for each tune in this batch, which rec
 **first**, and how the dates in [`src/data/songs-291-300.ts`](../src/data/songs-291-300.ts) were
 chosen. Written in November 2026.
 
-**Status:** Spotify matching pending, so **no track has been matched**. Every song is
-written in the data file with `recordings: []` marked `// TODO pending Spotify match`. The candidates
+**Status:** Spotify matching done on 2026-11-14 (see [Spotify matching](#spotify-matching)). The candidates
 are listed under [Pending Spotify match](#pending-spotify-match).
 
 ## Method
@@ -271,3 +270,84 @@ Findings: **Possible earlier first recording.** Jo Stafford 1944-01-21 (two snip
 | Tony Bennett (second version) | Ralph Sharon arr. | 1992-06 | Blogging Tony Bennett via snippet | Columbia CK 52965, 1992 | Perfectly Frank | | Vocal |
 
 Dated candidates: 11. Not added: Eugenie Baird (1943/1945 per sources, chart year only), Jacky Terrasson (1995, Blue Note, no session date).
+
+
+## Spotify matching
+
+Done on 2026-11-14: 97 throttled `tracks:search` queries plus a second run of 11 re-searches for candidates that
+found nothing; no DAILY CAP or rate limit occurred. Spotify release dates were never used as `recorded`. DAHR page
+URLs for several rows were found by web search on 2026-11-14 (matrix pages: Whiteman CS-84259, Dorsey L 3214,
+Shaw BS-032964, Forrest/Haymes 71714; Tatum cited by the Decca 2456 object page).
+
+### First-recording decisions
+- **#292 My Ship:** changed to Hildegarde (Decca matrix 68648, 1941-02-02, Decca 23208, DAHR snippet). Dated by DAHR,
+  issued, same song, so it meets the rule; Sammy Kaye (02-03) and Bob Chester (02-04) are also before Lawrence
+  (02-23). Spotify has a Hildegarde "Lady in the Dark" compilation track (3:08), flagged as a provenance doubt.
+- **#296 All God's Chillun:** changed to Jimmy Dorsey (Decca DLA 728, 1937-02-26; Brunswick UK 02423 issue), single
+  DAHR snippet, flagged as single-source. Spotify track is a mono compilation cut (2:53), flagged.
+- **#299 Long Ago:** changed to Jo Stafford, Capitol 153, 1944-01-21: SecondHandSongs and a 45worlds listing agree
+  on date and label (the Cover Girl in the 45worlds entry is the film), which resolves the Capitol/Columbia
+  conflict. Neither is a primary discography, so this is the weakest of the three; revert to Forrest/Haymes
+  (1944-01-27, DAHR) if a stricter source is wanted.
+
+### 291. Li'l Darlin' (8)
+Matched: Basie (The Complete Atomic Basie, 4:50; first recording), Kessel (Exploring the Scene, 5:26), Newman/Foster
+(Good 'N' Groovy, 5:37), Murphy (Rah, 5:01), Tormé and Darin as "Don't Dream of Anybody But Me" (Back in Town 2:43;
+This Is Darin 4:11), Elling (Flirting with Twilight, 5:40), Lambert/Hendricks/Ross with Basie (Sing A Song Of &
+Along With Basie, 4:37; 1958-05-26). Left out: Garland (Spotify only has Bright and Breezy, 7:21, a different
+session from the 10:07 Prelude set), Ray Charles Newport (not found, re-searched), Hendricks & Company (not found),
+Taft Jordan, Joe Pass, New York Allstars (not searched, no sourced session date or no Spotify).
+
+### 292. My Ship (6)
+Matched: Hildegarde (3:08), Bob Chester/Betty Bradley (1940-1941, 3:22), Lawrence (Lady in the Dark, 2:58; which
+compilation holds the Victor take is uncertain), Miles Davis (Miles Ahead mono, 4:30), Hartman (The Voice That Is!,
+3:10), Tjader (Soul Burst, 2:59). Left out: Sammy Kaye (not found twice), Southern (no DAHR URL found; Spotify
+album When Your Heart's On Fire fits but the date is only a batch date), Vaughan (dates conflict 1956/1957),
+June Christy (dates conflict) and Kirk (no date) were not searched.
+
+### 293. Airegin (9)
+Matched: Davis 1954 (Bags' Groove RVG remaster, 4:59; found only on the second search), Davis 1956 (Cookin', 4:24),
+Woods/Quill (6:25), LHR (The Swingers!, 3:32; release year only because the session date conflicts), Pepper
+(3:00; year only), Montgomery (4:28), Green (Nigeria, 7:34), Patterson/Stitt (Legends of Acid Jazz vol. 2, a
+Prestige compilation of the Funk You! session, 4:33), Manhattan Transfer (3:21). Left out: Ferguson (Spotify only has
+Dues/Highstream/other albums, 4:31-4:34 against 4:20 on Color Him Wild).
+
+### 294. Besame Mucho (6)
+Matched: Tuero (RCA compilation, 2:58; year only), Dorsey (Presenting Jimmy Dorsey, 3:04), Hall (Classics, track
+title dated 12-04-44; year only), Shaw Gramercy Five (Besamé Mucho, 2:46; year only), Montgomery (Boss Guitar, 6:31),
+Tjader/McRae (Heat Wave, 5:22; release month). Left out: Russell (unclear which of four Spotify tracks is Capitol 149),
+Conniff (easy listening, Wikipedia URL not confirmed), Krall (Spotify hit is the studio The Look of Love, not the
+Paris live album), Pepper Tokyo (only the 10:59 Live in Japan found, not the 9:11 Tokyo '79 track), Spivak (not found),
+Edmond Hall kept as year-only.
+
+### 295. Deep Purple (5)
+Matched: Whiteman (The Concert Whiteman, 4:53 on a 12-inch side), Shaw/Forrest (3:13), Tatum (3:16), Grant (3:11),
+Sloane (3:11). Left out: Larry Clinton (3:42, longer than a 78 side), Bostic (four different lengths on Spotify),
+Dominoes (unsure which release), Sun Ra (only the 1993 Stuff Smith tribute found), Marterie and Crosby (not found),
+Harry James (original album not found).
+
+### 296. All God's Chillun Got Rhythm (6)
+Matched: Dorsey (2:53), Anderson (Ivie and Duke Vol. 2, 2:29), Berigan (Classics, dated 06-18-37), Brown/Roach
+(In Concert, 6:11; year only), Getz (Award Winner expanded, 7:42), Bennett (The Playground, 2:09).
+Left out: Ellington's instrumental (Ellington in Order lists both takes, unclear which was issued), Garland (lengths
+differ), Stitt/Powell (1949 vs 1950 conflict).
+
+### 297. Whisper Not (8)
+Matched: Morgan (first), Gillespie (Birks' Works, 5:16), Golson (6:01), Kelly (Piano, 7:07), Manne (Black Hawk 3,
+10:06), O'Day/Three Sounds (2:55), Ella (3:04), Jarrett (8:04). Left out: Thad Jones (the date spans two years).
+
+### 298. Close Your Eyes (8)
+Matched: Duchin (Talk of the Town, 2:59), Noble (3:20; year only), Konitz (3:53), Ella (2:56; year only), Hawkins/
+Jackson (6:49), Blakey (10:57), Ammons (3:47), Elling (6:08). Left out: Freddy Martin (not found twice).
+
+### 299. Long Ago (and Far Away) (6)
+Matched: Stafford (Capitol Collectors Series, 2:55; first recording), Forrest/Haymes (3:22), Como (3:10), Rumsey
+(Lighthouse Vol. 6, 6:29; year only), Baker (3:57), Ammons/Stitt (6:17). Left out: Lombardo and Crosby (not found twice),
+Hartman (date unconfirmed).
+
+### 300. I Fall in Love Too Easily (9)
+Matched: Sinatra (3:12; first recording), Bennett 1954 (Cloud 7, 2:47; year only), O'Day (Anita, 2:53; year only),
+Evans (Moon Beams, 2:42; year only), Davis (6:43), Jarrett 1983 (5:12), Jarrett Blue Note 1994 (27:08 medley),
+Mehldau (7:18), Bennett 1992 (2:01). Left out: Chet Baker Sings (1953/1954 date conflict).
+
+Not run: nothing; every query line was searched.

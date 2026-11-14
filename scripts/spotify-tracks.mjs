@@ -56,6 +56,8 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'lil-darlin--mel-torme-dont-dream-1959': 'Sung as "Don\'t Dream of Anybody But Me", Bart Howard\'s lyric to the tune.',
+  'lil-darlin--bobby-darin-dont-dream-1960': 'Sung as "Don\'t Dream of Anybody But Me", Bart Howard\'s lyric to the tune.',
   'thats-all--mel-torme-1965': 'Spotify dates the album 1964; the track uses its 1965-07-19 original release date.',
   'i-loves-you-porgy--ella-louis-1957': 'Titled "I Wants to Stay Here", the song\'s opening words; Wikipedia\'s album article links it to this song.',
   'crazy-rhythm--dave-brubeck-1953': 'Spotify dates Jazz at the College of the Pacific, Vol. 2 to 1952-11-30, before the 1953-12-14 concert named in the track title.',
