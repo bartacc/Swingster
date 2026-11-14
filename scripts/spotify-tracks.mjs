@@ -56,6 +56,8 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'bags-groove--j-j-johnson-kai-winding-1954': 'Spotify spells the tune "Bag\'s Groove".',
+  '12th-street-rag--louis-armstrong-hot-seven-1927': 'Spotify and the original OKeh issue spell it "Twelfth Street Rag".',
   'lil-darlin--mel-torme-dont-dream-1959': 'Sung as "Don\'t Dream of Anybody But Me", Bart Howard\'s lyric to the tune.',
   'lil-darlin--bobby-darin-dont-dream-1960': 'Sung as "Don\'t Dream of Anybody But Me", Bart Howard\'s lyric to the tune.',
   'thats-all--mel-torme-1965': 'Spotify dates the album 1964; the track uses its 1965-07-19 original release date.',
