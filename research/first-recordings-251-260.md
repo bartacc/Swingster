@@ -3,9 +3,9 @@
 How Swingster decided which recording was the **first** for each tune in this batch, and where the
 dates in [`src/data/songs-251-260.ts`](../src/data/songs-251-260.ts) come from. Written November 2026.
 
-**Status:** Spotify matching partly done on 2026-11-13: 36 recordings matched; Spotify's QUOTA_EXCEEDED
-stopped the search after 47 of 90 query lines. See [Spotify matching](#spotify-matching) for the matches and
-the query lines still to run.
+**Status:** Spotify matching done on 2026-11-13 (36 recordings; QUOTA_EXCEEDED stopped the search after 47 of
+90 query lines) and finished on 2026-11-14 with the remaining 45 lines (31 more recordings, 67 in all). See
+[Spotify matching](#spotify-matching).
 
 ## Method
 
@@ -60,7 +60,8 @@ Extended research (November 2026): second round for the Pending Spotify match ta
 - JazzStandards.com says Arthur Schwartz himself recorded it in 1941 (no date).
 
 ### 258. I'm Confessin' That I Love You — `earliest-known`
-- **Earliest found:** Rudy Vallée and His Connecticut Yankees, **1930-07** (search snippet from a discography gave 07-14; Guy Lombardo 07-22; page not read so only the month is kept). Chester Gaylord and Seger Ellis 1930, undated.
+- **Earliest (changed 2026-11-14):** Fats Waller's Buddies, "Lookin' for Another Sweetie", **1929-12-18**, Victor, New York (DAHR matrix BVE-57926 https://adp.library.ucsb.edu/index.php/matrix/refer/800028754, search snippet; MusicFactsDB https://musicfactsdb.com/Recording/Index/11522616 gives take 57926-1 and first release February 1930; 45worlds lists it as Victor V-38110). The Wikipedia *Confessin'* article (read 2026-11-14) says the song "was first produced, with different lyrics, as 'Lookin' For Another Sweetie'", credited to Chris Smith and Sterling Grant, and was "reborn" in 1930 as "Confessin'". Under the user's rule for earlier recordings issued under another title, this becomes the first recording. Caveats: the claim that it is the same melody rests on Wikipedia, and the composer credits differ. The song's `year` stays 1930 (the year of "Confessin'" as such). The Waller side was not searched on Spotify.
+- **Earliest "Confessin'":** Rudy Vallée and His Connecticut Yankees, **1930-07** (search snippet from a discography gave 07-14; Guy Lombardo 07-22; page not read so only the month is kept). Chester Gaylord and Seger Ellis 1930, undated.
 - Armstrong: **1930-08-19**, Los Angeles, OKeh 41448 ([Dippermouth](https://dippermouth.blogspot.com/2010/08/80-years-of-confessin-part-1-original.html)). That blog calls it Armstrong's first, not the song's. JazzStandards.com calls the band "Les Hite"; the discography/blog say Sebastian New Cotton Club Orchestra (same session, band label differs).
 - Dating conflicts for Wild Bill Davison (JS text: 1945; "original recording 1944") and Lester Young Aladdin (text: 1947; listing: 1946).
 
@@ -241,118 +242,113 @@ Note: Wikipedia lists Fats Waller & His Babies, "Lookin' for Another Sweetie", 1
 
 ## Spotify matching
 
-Done 2026-11-13 with one `tracks:search` batch of 90 lines, ordered so that each tune's first recording and
-best-dated versions came first. Spotify answered **QUOTA_EXCEEDED** (HTTP 429, retry after ~18 h) on line 48,
-so lines 48-90 were not run. No re-search was made. Spotify release dates were never used as recording dates.
+Done in two runs. 2026-11-13: one `tracks:search` batch of 90 lines, ordered so that each tune's first
+recording and best-dated versions came first; Spotify answered **QUOTA_EXCEEDED** on line 48. 2026-11-14:
+one resume batch with the 45 lines not run (43 + 2 re-searches); all 45 ran, no rate limit. No other re-search
+was made. Spotify release dates were never used as recording dates. Result: **67 recordings**.
 
-### Matched (36)
+### Matched
 
-| Tune | Recording | Spotify album | Length |
-|---|---|---|---|
-| 251 | Anita O'Day, 1952-01-22 | The Complete Anita O'Day Verve-Clef Sessions | 3:09 |
-| 251 | Gerry Mulligan Quartet, 1952-08-16 | The Original Quartet With Chet Baker | 3:15 |
-| 251 | Billy Eckstine / Pete Rugolo, 1958-01-02 | Imagination (1958) | 2:45 |
-| 251 | Ella Fitzgerald, 1964-03-03 | Hello Dolly! | 2:54 |
-| 252 | Cal Tjader, 1956 | Latin Kick | 4:12 |
-| 252 | John Coltrane, 1958-07-11 | Standard Coltrane (RVG Remaster) | 10:22 |
-| 252 | Art Blakey & the Jazz Messengers, 1961-06 | !! Impulse!! Art Blakey!! Jazz Messengers!! | 7:28 |
-| 252 | Bill Evans / Eddie Gomez, 1974-11 | Intuition | 6:28 |
-| 253 | Billie Holiday / Bob Haggart, 1945-08-14 | The Decca Singles Vol. 1: 1945-1949 | 3:24 |
-| 253 | Helen Merrill, 1954-12 | Helen Merrill With Clifford Brown & Gil Evans | 5:11 |
-| 253 | Mal Waldron (with Coltrane), 1957-04-19 | Mal/2 (1957) | 6:58 |
-| 253 | Abbey Lincoln, 1957-10-28 | That's Him (Keepnews Collection) | 6:43 |
-| 254 | John Coltrane, 1959-05-05 (master) | Giant Steps (2020 Remaster) | 4:47 |
-| 254 | Woody Herman, 1973-04 | Giant Steps (1973) | 3:58 |
-| 254 | Tommy Flanagan Trio, 1982-02 | Giant Steps (Enja reissue) | 6:14 |
-| 255 | Fletcher Henderson, 1933-09-22 | Complete Jazz Series 1932-1934 (track title carries "09-22-33") | 3:33 |
-| 255 | Dexter Gordon Quartet, 1947-06-12 | The Chase (credits Bunn, Callender, Thompson: the Dial personnel) | 3:27 |
-| 255 | Dizzy Gillespie / Stan Getz, 1953-12-09 | Diz And Getz | 6:49 |
-| 255 | Lester Young / Harry Edison, 1955-11-01 | Pres & Sweets | 5:39 (notes 5:42) |
-| 256 | Benny Goodman Sextet, 1939-10 (**first**) | The Essential Charlie Christian | 3:12 |
-| 256 | Lionel Hampton / Illinois Jacquet, 1942-05-26 | Hamp: The Legendary Decca Recordings | 3:09 |
-| 256 | Ella Fitzgerald, 1945-10-04 (DAHR snippet) | Ella: The Legendary Decca Recordings | 2:29 |
-| 257 | Fred Waring's Pennsylvanians, 1931-05-18 (**first**) | Fred Waring (1931) | 2:49 |
-| 257 | Artie Shaw, 1941-01-23 | The Essential Artie Shaw | 3:01 |
-| 257 | Charlie Parker with Strings, 1950-07-05 | Complete Master Takes | 3:09 |
-| 257 | Cannonball Adderley, 1958-03-09 | Somethin' Else (RVG Edition) | 4:07 |
-| 257 | Frank Sinatra, 1958-12-22 | Come Dance With Me! (Remastered) | 2:26 |
-| 258 | Louis Armstrong & Sebastian New Cotton Club Orch., 1930-08-19 | The Essential Louis Armstrong | 3:22 |
-| 258 | Lester Young / Oscar Peterson Trio, 1952-08-04 | The President Plays With The Oscar Peterson Trio | 3:39 |
-| 258 | Thelonious Monk, released 1965 (`dateIsRelease`) | Solo Monk (Expanded Edition) | 2:37 |
-| 259 | ODJB, 1918-03-25 (Victor) | Tiger Rag (Century Edition), "Original Recording Nyc 1918" | 3:05 |
-| 259 | Wolverines (Bix), 1924-06-20 | Bix Beiderbecke and the Wolverines 1924-1925 | 2:43 |
-| 259 | Duke Ellington (Jungle Band), 1929-01-08, part 1 | Tiger Rag (Version of a Jazz Track Vol. 4) | 2:53 |
-| 260 | Roger Wolfe Kahn, 1928-04-12 (**first**) | Crazy Rhythm (Original Recordings 1928-1932) | 3:15 |
-| 260 | Stan Getz / Chet Baker, 1954-08-17 | West Coast Live | 8:44 |
-| 260 | Benny Carter / Coleman Hawkins, 1961-11 | Further Definitions | 3:24 |
+| Tune | Recording | Spotify album | Length | Run |
+|---|---|---|---|---|
+| 251 | Anita O'Day, 1952-01-22 | The Complete Anita O'Day Verve-Clef Sessions | 3:09 | 11-13 |
+| 251 | Gerry Mulligan Quartet, 1952-08-16 | The Original Quartet With Chet Baker | 3:15 | 11-13 |
+| 251 | Tal Farlow Quartet, 1955-04-25 (take 2318-2, the only issued take) | The Tal Farlow Album (= Norgran MGN-1047) | 3:48 | 11-14 |
+| 251 | Illinois Jacquet, 1956-10-16 | Swing's the Thing (1957) | 5:46 (notes 5:49) | 11-14 |
+| 251 | Billy Eckstine / Pete Rugolo, 1958-01-02 | Imagination (1958) | 2:45 | 11-13 |
+| 251 | Ella Fitzgerald, 1964-03-03 | Hello Dolly! | 2:54 | 11-13 |
+| 252 | Cal Tjader, 1956 | Latin Kick | 4:12 | 11-13 |
+| 252 | John Coltrane, 1958-07-11 | Standard Coltrane (RVG Remaster) | 10:22 | 11-13 |
+| 252 | Art Blakey & the Jazz Messengers, 1961-06 | !! Impulse!! Art Blakey!! Jazz Messengers!! | 7:28 | 11-13 |
+| 252 | Milt Jackson Sextet, 1962 (album sessions Aug-Nov 1962) | Invitation (Riverside) | 3:53 | 11-14 |
+| 252 | Sarah Vaughan (Quincy Jones), 1962 | You're Mine You (1997 Remaster) | 2:18 | 11-14 |
+| 252 | Joe Henderson Quintet, live Lighthouse, 1970-09 | At The Lighthouse (2004) | 7:33 | 11-14 |
+| 252 | Bill Evans / Eddie Gomez, 1974-11 | Intuition | 6:28 | 11-13 |
+| 253 | Billie Holiday / Bob Haggart, 1945-08-14 | The Decca Singles Vol. 1: 1945-1949 | 3:24 | 11-13 |
+| 253 | Helen Merrill, 1954-12 | Helen Merrill With Clifford Brown & Gil Evans | 5:11 | 11-13 |
+| 253 | Mal Waldron (with Coltrane), 1957-04-19 | Mal/2 (1957) | 6:58 | 11-13 |
+| 253 | Abbey Lincoln, 1957-10-28 | That's Him (Keepnews Collection) | 6:43 | 11-13 |
+| 253 | Charlie Byrd Trio (Ginny Byrd), 1958 | Byrd's Word (Remastered) | 3:29 | 11-14 |
+| 253 | Anita O'Day, 1961-01 | Trav'lin' Light | 3:11 | 11-14 |
+| 253 | Dexter Gordon, 1962-08-29 | A Swingin' Affair | 6:06 | 11-14 |
+| 253 | Carmen McRae, live Village Gate, 1965-11 | Women Talk [sic] | 4:19 | 11-14 |
+| 253 | Nina Simone, released 1966 (`dateIsRelease`) | Let It All Out | 4:18 | 11-14 |
+| 254 | John Coltrane, 1959-05-05 (master) | Giant Steps (2020 Remaster) | 4:47 | 11-13 |
+| 254 | Woody Herman, 1973-04 | Giant Steps (1973) | 3:58 | 11-13 |
+| 254 | Rahsaan Roland Kirk, 1975 | The Return Of The 5,000 Lb Man | 6:20 | 11-14 |
+| 254 | Tommy Flanagan Trio, 1982-02 | Giant Steps (Enja reissue) | 6:14 | 11-13 |
+| 254 | Gonzalo Rubalcaba, 1991-05 | ブレッシング (The Blessing, Japanese issue) | 5:26 | 11-14 |
+| 254 | John Patitucci, 1998-01 | Now | 4:28 | 11-14 |
+| 254 | David Murray Octet, 1999 (Apr 30 / May 1) | Octet Plays Trane | 14:02 (notes 13:57) | 11-14 |
+| 255 | Fletcher Henderson, 1933-09-22 | Complete Jazz Series 1932-1934 (track title "09-22-33") | 3:33 | 11-13 |
+| 255 | Roy Eldridge, 1946-09-24 | Complete Jazz Series 1945-1947 (track title "09-24-46") | 3:02 | 11-14 |
+| 255 | Dexter Gordon Quartet, 1947-06-12 | The Chase | 3:27 | 11-13 |
+| 255 | Dizzy Gillespie / Stan Getz, 1953-12-09 | Diz And Getz | 6:49 | 11-13 |
+| 255 | Erroll Garner, 1955-03-14 (snippet) | Solitaire | 6:03 | 11-14 |
+| 255 | Lester Young / Harry Edison, 1955-11-01 | Pres & Sweets | 5:39 | 11-13 |
+| 256 | Benny Goodman Sextet, 1939-10 (**first**) | The Essential Charlie Christian | 3:12 | 11-13 |
+| 256 | Lionel Hampton / Illinois Jacquet, 1942-05-26 | Hamp: The Legendary Decca Recordings | 3:09 | 11-13 |
+| 256 | Ella Fitzgerald, 1945-10-04 (DAHR snippet) | Ella: The Legendary Decca Recordings | 2:29 | 11-13 |
+| 257 | Fred Waring's Pennsylvanians, 1931-05-18 (**first**) | Fred Waring (1931) | 2:49 | 11-13 |
+| 257 | Bing Crosby, 1931-08-19 | Bing: His Legendary Years 1931-1957 ("Single Version") | 2:31 | 11-14 |
+| 257 | Artie Shaw, 1941-01-23 | The Essential Artie Shaw | 3:01 | 11-13 |
+| 257 | Charlie Parker with Strings, 1950-07-05 | Complete Master Takes | 3:09 | 11-13 |
+| 257 | Fred Astaire, 1952-12 | The Astaire Story | 4:46 | 11-14 |
+| 257 | Sarah Vaughan, 1957-08-08 | Sarah Vaughan Sings Broadway: Great Songs From Hit Shows | 2:37 | 11-14 |
+| 257 | Cannonball Adderley, 1958-03-09 | Somethin' Else (RVG Edition) | 4:07 | 11-13 |
+| 257 | Frank Sinatra, 1958-12-22 | Come Dance With Me! (Remastered) | 2:26 | 11-13 |
+| 257 | Diana Krall, 2001-06-04 | The Look Of Love | 5:48 | 11-14 |
+| 258 | Louis Armstrong & Sebastian New Cotton Club Orch., 1930-08-19 | The Essential Louis Armstrong | 3:22 | 11-13 |
+| 258 | Django Reinhardt / QHCF, 1934 | Quintet Of The Hot Club Of France - First Recordings! | 2:50 | 11-14 |
+| 258 | Lester Young / Oscar Peterson Trio, 1952-08-04 | The President Plays With The Oscar Peterson Trio | 3:39 | 11-13 |
+| 258 | Thelonious Monk, released 1965 (`dateIsRelease`) | Solo Monk (Expanded Edition) | 2:37 | 11-13 |
+| 259 | ODJB, 1918-03-25 (Victor) | Tiger Rag (Century Edition) | 3:05 | 11-13 |
+| 259 | Wolverines (Bix), 1924-06-20 | Bix Beiderbecke and the Wolverines 1924-1925 | 2:43 | 11-13 |
+| 259 | Duke Ellington (Jungle Band), 1929-01-08, part 1 | Tiger Rag (Version of a Jazz Track Vol. 4) | 2:53 | 11-13 |
+| 259 | Louis Armstrong, 1930-05-04 | Vol. 6 St. Louis Blues (Columbia chronological series) | 3:09 | 11-14 |
+| 259 | Paul Whiteman, "New Tiger Rag", 1930-07-25 | 50 Greatest Hits (budget compilation) | 3:17 | 11-14 |
+| 259 | Mills Brothers, 1931-10-03 | The Anthology: 1931-1968 | 1:55 | 11-14 |
+| 259 | Art Tatum, 1933-03-21 | Piano Starts Here (the 1933 studio sides) | 2:18 | 11-14 |
+| 259 | Nicholas Payton, 2000 (Sept-Oct) | Dear Louis | 6:03 | 11-14 |
+| 260 | Roger Wolfe Kahn, 1928-04-12 (**first**) | Crazy Rhythm (Original Recordings 1928-1932) | 3:15 | 11-13 |
+| 260 | Coleman Hawkins All-Star Jam Band, 1937-04-28 | Djangologie Vol. 4 / 1937 | 3:02 | 11-14 |
+| 260 | Dave Brubeck Quartet, live, 1953-12-14 | Jazz At The College Of The Pacific, Vol. 2 (track title carries the date) | 6:30 | 11-14 |
+| 260 | Stan Getz / Chet Baker, 1954-08-17 | West Coast Live | 8:44 | 11-13 |
+| 260 | Herman's Norwegian Jazz Group, 1954-10-27 | Jazz in Norway Vol. 3: 1950-1960 | 2:24 | 11-14 |
+| 260 | Bud Powell Trio, 1955-04-25 | Piano Interpretations (= Norgran MGN-1077) | 3:35 | 11-14 |
+| 260 | Tony Bennett, 1957-06-27 | The Beat Of My Heart | 2:06 | 11-14 |
+| 260 | Benny Carter / Coleman Hawkins, 1961-11 | Further Definitions | 3:24 | 11-13 |
 
-Hampton 1942: the date is backed by the Wikipedia *Flying Home* article (Decca, May 26, 1942, Milt
-Buckner arrangement), checked by web search on 2026-11-13.
+Counts: 251: 6, 252: 7, 253: 9, 254: 7, 255: 6, 256: 3, 257: 9, 258: 4, 259: 8, 260: 8.
+
+Sources checked on 2026-11-14:
+- **Hampton 1942 "Flying Home":** the Wikipedia *Flying Home* article (now read) gives only "In 1942" for Hampton, no day, label or arranger. Citation replaced by DAHR Decca matrix 70773 (https://adp.library.ucsb.edu/index.php/matrix/refer/2000298886, search snippet: 5/26/1942, New York, Decca 18394) and All About Jazz (https://www.allaboutjazz.com/lionel-hampton-flying-home-lionel-hampton-by-david-rickert.php, May 26, 1942, Milt Buckner arrangement). The arranger credit was dropped from `personnel` because a Mosaic essay credits Hampton instead. The same article gives **November 6, 1939** for the Goodman Sextet, confirming the day conflict for #256.
+- jazzdisco Verve 1955 (read): Bud Powell 2336-1 Crazy Rhythm on Norgran MGN-1077 *Piano Interpretations By Bud Powell*; Tal Farlow 2318-2 on MGN-1033 / MGN-1047 *The Tal Farlow Album*; Hampton 1955 Flying Home 2393-1 / 2393-2 on Clef MGC-670 / 89165.
+- Wikipedia *The Beat of My Heart* (read): "Crazy Rhythm" recorded June 27, 1957, CBS 30th Street, Columbia CL 1079.
+- Wikipedia *Jazz at the College of the Pacific* (read): concert 1953-12-14; "Crazy Rhythm" is not on the six-track original LP; seven more performances from the concert came out in 2002 as Vol. 2.
+- Wikipedia *Tiger Rag* (read): Armstrong May 4, 1930; Whiteman July 25, 1930; Mills Brothers Oct 3, 1931; Tatum March 21, 1933; Goodman/Powell Aug 29, 1945; Armstrong Stockholm Jan 16, 1959; Payton Sept-Oct 2000.
+- Wikipedia *Crazy Rhythm* (read): Herman's Norwegian Jazz Group Oct 27, 1954 ("re-released" on Odeon GEON 2, so that EP is not given as the original issue); the article does not date the 1937 Paris session, so the Phil Schaap essay (https://philschaapjazz.com/essays/coleman-hawkins-and-his-all-star-jam-band-april-28-1937) is cited for it.
+- Wikipedia *Confessin'* (read): Django Reinhardt 1934; Les Paul & Mary Ford 1952; the "Lookin' for Another Sweetie" precursor (see 258 above).
 
 ### Searched but left out
-- **251 Carl Snyder (first):** no hit. George Olsen and Henry Hall hits are undated candidates, not added.
-- **252 Les Brown (first, Coral 1953):** hits are *The Les Brown Story* (1959 re-recordings), live Palladium sets and undated compilations; none can be tied to the Coral side.
-- **253 Billie Holiday 1944-11-08 (first):** the hits cannot be told apart from the 1945 remake (2:54 vs 3:24 versions, no take information), so only the issued 1945 single (on *The Decca Singles*) was used.
-- **254 Coltrane 1959-03-26 (first, shelved):** not among the hits (the 2020 deluxe's "Alternate, Take 1, Incomplete" is not tied to the March session). **Shepp/Roach 1979:** no hit.
-- **255 Casa Loma (first, 1933):** three hits of 3:05-3:13 on undated compilations; Casa Loma remade the song in 1942, so none can be tied to the 1933 Brunswick.
-- **256 Charlie Barnet 1940:** only budget compilations with differing lengths (2:54-3:25). **Art Tatum 1944:** only live/undated hits.
-- **258 Rudy Vallée (first):** only 2014 budget "Original Mix" compilations (3:30), and the date rests on an unread snippet.
-- **259 ODJB 1917 (first, Aeolian-Vocalion):** no hit identifiable as the 1917 record; compilations carry the 1918 Victor.
-- **260 Hawkins/Carter/Reinhardt 1937:** no hit (query too long); re-search planned.
+- **251 Carl Snyder (first):** no hit (11-13). **Benny Goodman Sextet 1950:** hit on *Benny Goodman Sextet* (2:41), but the date rests on one source (Radio Swiss Jazz, 1950-11-24) while Wikipedia says 1951; no shared date, left out. **Mat Mathews 1954:** only *Meditation* (5:32), an album that cannot be tied to the Brunswick session. **Tristano 1965:** hits are *In Europe* with Lee Konitz (2:36) and a 2014 single (2:55), neither matching the Copenhagen solo concert (3:07).
+- **252 Les Brown (first):** see 11-13 (no hit tied to the Coral side).
+- **253 Billie Holiday 1944 (first):** cannot be told apart from the 1945 remake (11-13).
+- **254 Coltrane 1959-03-26 (first):** not found (11-13). **Shepp / Roach 1979:** re-search found only Max Roach with Sam Rivers, a different recording.
+- **255 Casa Loma (first):** see 11-13. **Bing Crosby / Jimmy Dorsey 1945:** no hit (query returned other artists). **Sir Charles Thompson / Hawkins 1954:** no hit (query too long).
+- **256 Gene Krupa / Charlie Ventura 1964:** the search returned nothing. **Hampton 1955 (Clef):** hits are the 1942 Decca track and the 1965 Decca *Flying Home* LP; none is from the 1955 session.
+- **258 Rudy Vallée:** see 11-13. **Rex Stewart / Django 1947:** no hit. **Lester Young Aladdin:** hit on *The Complete Aladdin Recordings* (2:31), but the date sources conflict (snippet: December 1945; JazzStandards.com: 1946/1947) with nothing shared; left out. **Les Paul & Mary Ford:** only budget compilations, and the only date is a chart year; left out.
+- **259 Goodman / Mel Powell 1945:** hits are the 1930s RCA Victor Goodman Quartet, not the 1945 date. **Armstrong 1959 Stockholm:** only a Copenhagen January 1959 concert (8:05), a different concert.
+- **260 Barney Kessel 1952:** hits on *Swing Guitars Archive '52-'55* and a compilation (3:00), but jazzdisco lists no issue for matrix 813-8, so the track cannot be tied to that session.
 
-### First-recording challenges
-- 251: the Roy Fox (London, 1932-06-10) date comes from one collector site, not DAHR. Evidence weak; Carl Snyder kept.
-- 255: Fletcher Henderson has a full date (1933-09-22) while Casa Loma has only "1933" (Brunswick release September 1933, so very likely recorded before Henderson). Casa Loma kept as `earliest-known`.
-- 256: day conflict (Oct 2 vs Nov 6, 1939) unresolved; month kept.
-- 258: Fats Waller's "Lookin' for Another Sweetie" (1929) is a different title; Vallée kept.
+### First-recording decisions
+- 251: Roy Fox (London, 1932-06-10) rests on one collector site; Carl Snyder kept.
+- 255: Casa Loma (1933, Brunswick release September 1933) kept as `earliest-known` over Henderson's 1933-09-22.
+- 256: the Oct 2 vs Nov 6, 1939 conflict remains (Wikipedia, now read, says Nov 6); month kept.
+- 258: **changed** to Fats Waller's Buddies, "Lookin' for Another Sweetie", 1929-12-18 (see the 258 findings). Not on Spotify as far as known (not searched).
 
-### Not run yet (43 lines + 2 re-searches)
-Lines 48-90 of the query file (saved as `remaining.txt` in the work folder), in order:
-
-```
-confessin--rex-stewart-1947 | I'm Confessin' That I Love You | Rex Stewart Django Reinhardt | | 1947
-tiger-rag--armstrong-1930 | Tiger Rag | Louis Armstrong | | 1930
-crazy-rhythm--bud-powell-1955 | Crazy Rhythm | Bud Powell | | 1955
-lullaby--jacquet-1956 | Lullaby of the Leaves | Illinois Jacquet | Swing's the Thing | 1956
-invitation--milt-jackson-1962 | Invitation | Milt Jackson | Invitation | 1962
-dont-explain--dexter-1962 | Don't Explain | Dexter Gordon | A Swingin' Affair | 1962
-giant-steps--rubalcaba-1991 | Giant Steps | Gonzalo Rubalcaba | The Blessing | 1991
-talk-of-town--crosby-1945 | It's the Talk of the Town | Bing Crosby Jimmy Dorsey | | 1945
-flying-home--krupa-1964 | Flying Home | Gene Krupa Charlie Ventura | The Great New Gene Krupa Quartet | 1964
-dancing-dark--vaughan-1957 | Dancing in the Dark | Sarah Vaughan | Sings Broadway | 1957
-confessin--lester-young-1945 | I'm Confessin' That I Love You | Lester Young | Aladdin | 1945
-tiger-rag--mills-1931 | Tiger Rag | Mills Brothers | | 1931
-crazy-rhythm--bennett-1957 | Crazy Rhythm | Tony Bennett | The Beat of My Heart | 1957
-lullaby--farlow-1955 | Lullaby of the Leaves | Tal Farlow | | 1955
-invitation--vaughan-1962 | Invitation | Sarah Vaughan | You're Mine You | 1962
-dont-explain--oday-1961 | Don't Explain | Anita O'Day | Trav'lin' Light | 1961
-giant-steps--murray-1999 | Giant Steps | David Murray | Octet Plays Trane | 1999
-talk-of-town--eldridge-1946 | It's the Talk of the Town | Roy Eldridge | | 1946
-flying-home--hampton-1955 | Flying Home | Lionel Hampton | Clef | 1955
-dancing-dark--crosby-1931 | Dancing in the Dark | Bing Crosby | | 1931
-confessin--django-1934 | I'm Confessin' That I Love You | Django Reinhardt Quintette du Hot Club de France | | 1934
-tiger-rag--tatum-1933 | Tiger Rag | Art Tatum | | 1933
-crazy-rhythm--brubeck-1953 | Crazy Rhythm | Dave Brubeck | Jazz at the College of the Pacific | 1953
-lullaby--tristano-1965 | Lullaby of the Leaves | Lennie Tristano | Concert in Copenhagen | 1965
-invitation--henderson-1970 | Invitation | Joe Henderson | At the Lighthouse | 1970
-dont-explain--mcrae-1965 | Don't Explain | Carmen McRae | Woman Talk | 1965
-giant-steps--kirk-1975 | Giant Steps | Rahsaan Roland Kirk | The Return of the 5000 Lb. Man | 1975
-talk-of-town--garner-1955 | It's the Talk of the Town | Erroll Garner | Solitaire | 1955
-dancing-dark--astaire-1952 | Dancing in the Dark | Fred Astaire | | 1952
-confessin--les-paul-1952 | I'm Confessin' That I Love You | Les Paul Mary Ford | | 1952
-tiger-rag--goodman-1945 | Tiger Rag | Benny Goodman Mel Powell | | 1945
-crazy-rhythm--kessel-1952 | Crazy Rhythm | Barney Kessel | | 1952
-lullaby--goodman-1950 | Lullaby of the Leaves | Benny Goodman Sextet | | 1950
-dont-explain--byrd-1958 | Don't Explain | Charlie Byrd | Byrd's Word | 1958
-giant-steps--patitucci-1998 | Giant Steps | John Patitucci | Now | 1998
-talk-of-town--hawkins-thompson-1954 | It's the Talk of the Town | Sir Charles Thompson Coleman Hawkins | | 1954
-dancing-dark--krall-2001 | Dancing in the Dark | Diana Krall | The Look of Love | 2001
-tiger-rag--whiteman-1930 | Tiger Rag | Paul Whiteman | | 1930
-tiger-rag--armstrong-1959 | Tiger Rag | Louis Armstrong | Scandinavia | 1959
-tiger-rag--payton-2000 | Tiger Rag | Nicholas Payton | Dear Louis | 2000
-crazy-rhythm--norwegian-1954 | Crazy Rhythm | Herman's Norwegian Jazz Group | | 1954
-lullaby--mathews-1954 | Lullaby of the Leaves | Mat Mathews | | 1954
-dont-explain--simone-1966 | Don't Explain | Nina Simone | Let It All Out | 1966
-crazy-rhythm--hawkins-carter-1937-re | Crazy Rhythm | Coleman Hawkins | Django Reinhardt | 1937
-giant-steps--shepp-roach-1979-re | Giant Steps | Max Roach | | 1979
-```
+### Not run
+None of the queued lines is left. Possible re-searches with shorter queries (not run; kept in the work folder as
+`research-suggested.txt`): Gene Krupa "Flying Home" 1964, Bing Crosby "It's the Talk of the Town" 1945,
+Sir Charles Thompson "It's the Talk of the Town" 1954, Rex Stewart "Confessin'" 1947. Fats Waller's Buddies
+"Lookin' for Another Sweetie" could also be searched for the new first recording of #258.

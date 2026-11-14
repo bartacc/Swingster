@@ -56,6 +56,7 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'crazy-rhythm--dave-brubeck-1953': 'Spotify dates Jazz at the College of the Pacific, Vol. 2 to 1952-11-30, before the 1953-12-14 concert named in the track title.',
   'im-confessin-that-i-love-you--lester-young-1952': 'Titled with the short form "I\'m Confessin\'" on the original album.',
   'im-confessin-that-i-love-you--thelonious-monk-1965': 'Spotify dates Solo Monk 1964, when its sessions began; the track uses the 1965 original release date.',
   'youre-driving-me-crazy--louis-armstrong-1930': 'Spotify spells the title "You\'re Drivin\' Me Crazy".',
