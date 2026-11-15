@@ -1,7 +1,7 @@
 # Research notes: first recordings and recording dates (#361–#380, LIGHT tier)
 
-Written November 2026. **Spotify matching pending**: every song's `recordings` list in
-[`src/data/songs-361-380.ts`](../src/data/songs-361-380.ts) is empty and marked `// TODO pending Spotify match`.
+Written November 2026. Spotify matching was done on 2026-11-14 and 2026-11-15 (see "Spotify matching" at the end); the matched `recordings` are in
+[`src/data/songs-361-380.ts`](../src/data/songs-361-380.ts).
 
 ## Method
 
@@ -355,125 +355,86 @@ Dated candidates: 7 (fewer than 8: about 11 versions checked; the ODJB, Garber-D
 
 ## Spotify matching
 
-**2026-11-14.** All 124 query lines (all 20 tunes, in order) were written to the work folder (queries.txt). The search ran 19 lines (all of #361 and #362 up to Monk) and then stopped with RATE LIMITED (QUOTA_EXCEEDED): Spotify asked to wait about 18 h (until 2026-11-15 12:58 local). No retry. The other 105 lines are saved in order in /tmp/claude-1000/-home-bart-Projects-Swingster/41e1c6f3-3c01-49cb-b21a-d9e7e49b7d3c/scratchpad/match/361-380/remaining.txt (first line: 362 Hank Mobley) to be run after the quota resets. Their dates all have sources in the tables above, so no new research is needed. The recordings for #363-#380 stay `// TODO pending Spotify match`.
+**2026-11-14:** the first 19 query lines (#361 and #362 up to Monk) ran, then Spotify's quota stopped the search (RATE LIMITED / QUOTA_EXCEEDED). **2026-11-15:** the remaining 105 lines ran (the Hank Mobley line as a probe in the morning, the other 104 in one resumed search; no DAILY CAP or RATE LIMITED). No unrun lines are left (remaining.txt is empty). 94 recordings in total; all 20 tunes have at least one, and 10 tunes reach 5 or more (361, 362, 363, 365, 366, 368, 369, 374, 377, 378; 375 has 4).
 
 ### 361. It Had to Be You (10 recordings; dates from CJS)
 - Matched: Marion Harris (Brunswick compilation, track titled "Recorded March 1924", 3:12; first recording); Isham Jones (single "It Had to Be You", 3:00); Artie Shaw 1938 (The Essential Artie Shaw, 2:28); Earl Hines (Complete Jazz Series 1941, track titled 08-20-41, 2:42); Edmond Hall (Complete Jazz Series 1944-1945, track titled 07-11-44, 3:00); Tony Bennett (Tony, 1957, 2:57); Ray Charles (The Genius of Ray Charles, 2:44); Billie Holiday (Music for Torching, 4:03); Frank Sinatra (Trilogy, 3:54); Harry Connick Jr. trio (When Harry Met Sally soundtrack, trio instrumental 1:41).
 - Left out: Red Nichols 1929 (all hits run 4:44-4:48, too long for a 1929 78, so they are later Five Pennies remakes or doubtful), Art Tatum 1938 (five Spotify tracks of 2:28-2:39 on Decca/transcription compilations, could not tell which holds the 1938-08-01 session), Artie Shaw 1941 with strings (only budget compilations at 2:42-2:44), Ella Fitzgerald 1962 (the only hit was the 1961 Crescendo live album, a different recording), Sam Lanin and Grappelli/Django (not queried; month unclear for Grappelli).
 - Remastered 2026 "Super Stereo by Good Gold Records" Marion Harris tracks were skipped as processed audio.
 
-### 362. Remember (5 recordings)
-- Matched: Jean Goldkette (single "Remember", 3:09; first recording; Wikipedia date); Benny Goodman 1936 (The Birth of Swing, 2:43; date is a DAHR search snippet); Billie Holiday (An Evening with Billie Holiday, 2:34, session month 1952-04); Ella Fitzgerald (Irving Berlin Song Book, 3:30; March 1958 range); Thelonious Monk (Alone in San Francisco, 2:45; October 1959 album range).
-- Not yet searched: Hank Mobley, Betty Carter, Julie London (in remaining.txt).
+### 362. Remember (8 recordings)
+- Matched: Jean Goldkette (first); Benny Goodman 1936; Billie Holiday; Ella Fitzgerald; Thelonious Monk; Hank Mobley (Soul Station, 1960-02-07, 5:42); Betty Carter (The Modern Sound of Betty Carter, 2:22; August 1960 range); Julie London (Lonely Girl, 1:47; 1956-04).
+
+### 363. I'm Just a Lucky So and So (5 recordings)
+- Matched: Ella Fitzgerald 1946 (The War Years 1941-1947, 2:53); Armstrong/Ellington (The Great Summit - The Master Tapes, 3:09; April 1961 range); Wes Montgomery (So Much Guitar!, 5:53); Eddie "Lockjaw" Davis (Cookbook Vol. III, 6:14; year 1958 only, album range from a search summary); Diana Krall (Stepping Out, remastered 2016 issue of the 1992 recording, 4:20).
+- Left out: the Ellington 1945 first recording (only a 3:07 "Duke Ellington Collection" track of unknown provenance, not matched); Kenny Burrell (no date).
+
+### 364. Someday Sweetheart (2 recordings)
+- Matched: Jelly Roll Morton's Red Hot Peppers 1926-12-16 (Jazz King of New Orleans, RCA/Bluebird, 3:30; DAHR snippet); Benny Goodman Trio 1935-07-13 (After You've Gone: The Original Benny Goodman Trio And Quartet, 2:48; DAHR snippet).
+- Left out: Alberta Hunter 1921 first recording (several Spotify tracks of 2:43-3:07 on compilations, none could be tied to the May 1921 session), Teddy Wilson 1980 (the only date is one unopened MusicFactsDB snippet and the album link is unconfirmed).
+
+### 365. As Long as I Live (5 recordings)
+- Matched: Benny Goodman 1934-05-14 (Benny Goodman 1931-1935, 3:09; first recording); Goodman Sextet 1940-11-07 (The Genius of the Electric Guitar, 3:21); Oscar Peterson 1954 (Oscar Peterson Plays Harold Arlen, 4:21); Anita O'Day (Anita, 3:39; December 1955 range); Ella Fitzgerald (Ella Swings Lightly, 2:50).
+- Left out: Red McKenzie 1934 (two compilation tracks of 3:10 and 3:14 credited only to McKenzie, no Spirits of Rhythm, provenance unclear).
+
+### 366. Broadway (5 recordings)
+- Matched: Count Basie 1940 (Swinging the Blues, 2:55; year only; first recording); Art Pepper (The Return of Art Pepper, 5:00); Hampton Hawes (All Night Session Vol. 1, 6:53); Dakota Staton (The Late, Late Show, 2:48; year only); Dexter Gordon (Our Man in Paris, 6:44).
+- Left out: Gerry Mulligan 1953 (the only Spotify hits were the later Sextet, not the quartet).
+
+### 367. What a Difference a Day Made (1 recording)
+- Matched: Dinah Washington (What A Diff'rence A Day Makes!, Expanded Edition, 2:31; year 1959 only). The Spotify title reads "What A Diff'rence A Day Made", so verify flags the title.
+- Left out: Orquesta Pedro Via (no Spotify hit), Sarah Vaughan 1947 (only 2:27-2:47 tracks on budget compilations, not tied to the Musicraft session), Albert Mangelsdorff (no hit), Jacky Terrasson (the search returned nothing).
+
+### 368. Way Down Yonder in New Orleans (6 recordings)
+- Matched: The Georgians 1922 (The Georgians 1922-1923, 2:55; first recording, track title cites "Strut Miss Lizzie" from the same record); Frankie Trumbauer (Complete Jazz Series 1927-1928, track titled 05-13-27, 2:53); Kansas City Six (The Commodore Story, 3:00; month only); Louis Armstrong All Stars (Satchmo at Pasadena, 5:42); Dean Martin (Swingin' Down Yonder, 2:21); Bing Crosby and Louis Armstrong (Bing & Satchmo, 3:09; June 1960 range).
+
+### 369. Rockin' in Rhythm (6 recordings)
+- Matched: Ellington Jungle Band 1931-01-14 (Creole Rhapsody: Complete American Decca Recordings 1930-1931, 3:03; first recording; Decca holds the Brunswick masters); Charlie Barnet (Complete Jazz Series 1940 vol. 2, track titled 06-19-40, 3:11); Steve Lacy (Soprano Sax, 4:05); Oscar Peterson (Plays the Duke Ellington Song Book, 2:15; year only); Sonny Criss (Rockin' in Rhythm, 4:42); Ella Fitzgerald (Fine and Mellow, 5:58).
+- Not queried: the Victor 1931-01-16 Ellington version (snippet date that conflicts with the Brunswick date).
+
+### 370. Without a Song (4 recordings)
+- Matched: Billy Eckstine 1946-03 (The Savoy Sessions, 2:53); Sonny Rollins (The Bridge, 1997 remaster, 7:26); Bill Evans (You Must Believe in Spring, 8:05; August 1977 range; the notes say this track first appeared on the 2003 reissue); Stanley Turrentine (Never Let Me Go, 5:28).
+- Left out: Paul Whiteman 1929 first recording (the only hits are two tracks of 3:18 on a 2025 budget "A to Z" series, with no vocalist credited), Perry Como 1951 (only compilation tracks, none on Dream Along With Me), Eckstine 1960 live (no hit).
+
+### 371. St. Thomas (2 recordings)
+- Matched: Randy Weston Trio, "Fire Down There" (Get Happy, 2:55; 1955-08, first recording); Sonny Rollins (Saxophone Colossus, 6:46).
+- Left out: Ron Carter and Jim Hall (the only hits were 4:44 live tracks on Alone Together (1972) and Standard Bearer, with no session date; the Live at Village West album was not found).
+
+### 372. It's You or No One (2 recordings)
+- Matched: Dick Haymes 1947-12-21 (The Song Is Ended, 3:05; compilation of unclear provenance, matched on title, artist and length); Art Blakey (The Jazz Messengers, 5:33).
+- Left out: Tony Martin 1947 first recording (no Spotify hit), Dexter Gordon live 1964 (the 14:47 SteepleChase track was not found; other hits are different recordings).
+
+### 373. What Am I Here For (3 recordings)
+- Matched: Duke Ellington 1960 (Piano in the Background, 4:07); Ben Webster (Music for Loving, 3:57; year 1954 only); Ella Fitzgerald with Duke Ellington (Ella at Duke's Place, 5:35; October 1965 range).
+- Left out: Ellington 1942 first recording (the hits were 3:28 and 3:34 tracks of unknown provenance and live versions).
+
+### 374. You're My Thrill (6 recordings)
+- Matched: Julie London (Make Love to Me, 1:57; year 1957 only); Kenny Drew (This Is New, 5:21; year only); Pepper Adams live (The Vinyl Masters: 10 to 4 at the 5-Spot, 5:09); Nat King Cole (The Unforgettable Nat King Cole Sings the Great Songs, 3:18); Ella Fitzgerald (Clap Hands, Here Comes Charlie! Expanded Edition, 3:39; year only); Chet Baker (Baker's Holiday, 2:59).
+- Left out: Mike Doty 1933 first recording (no Spotify hit).
+
+### 375. You Can Depend on Me (4 recordings)
+- Matched: Louis Armstrong 1931-11-05 (Stardust, Columbia, 3:15; first recording, match rests on title, artist and length); Count Basie Sextet 1939 (The Complete Decca Recordings, 3:09); Ammons/Stitt 1950 (All Star Sessions With Sonny Stitt, Take 1, 2:49); Armstrong All Stars (Satchmo at Pasadena, 4:06).
+- Left out: Brenda Lee 1961 (Wikipedia's date is a release date and the tracks are pop; not added).
+
+### 376. Street of Dreams (4 recordings)
+- Matched: Peggy Lee (Dream Street, 3:20); Grant Green (Street of Dreams, 9:03); Frank Sinatra live (Sinatra at the Sands, 2:16; year 1966); Lou Rawls (The Best of Lou Rawls: The Capitol Jazz & Blues Sessions, 2:57).
+- Left out: Bing Crosby 1932 first recording (no Spotify hit), Ella Fitzgerald (the album session range crosses 1961-1962 and Spotify's album date is January 1962, so the date is unreliable).
+
+### 377. Why Was I Born (6 recordings)
+- Matched: Helen Morgan 1929-10-16 (Kern: The Song Is You, Naxos, 3:27; first recording); Billie Holiday 1937-01-25 (Lady Day: The Complete Billie Holiday on Columbia, 2:49); Frank Sinatra 1947-12-28 (The Columbia Years 1943-1952, 2:49); Jackie McLean (4, 5 and 6, 5:16); Kenny Burrell/John Coltrane (3:10); Ella Fitzgerald (Jerome Kern Song Book, 3:44).
+- Left out: Sonny Rollins 2001 (no 16:14 track; the 15:45 "Live" on Milestone Profiles could not be tied to the 9/11 concert).
+
+### 378. Keepin' Out of Mischief Now (5 recordings)
+- Matched: Fats Waller 1937-06-11 (Bluebird's Best At the Piano, 3:10; DAHR search result); Louis Armstrong 1955 (Satch Plays Fats, 3:22; year only); Dinah Washington (2:38; year only); Barbra Streisand (2:10); Sammy Davis Jr. with Count Basie (2:51).
+- Left out: Armstrong 1932 first recording (only 3:18 tracks on compilations of unclear provenance), Ralph Sutton 1951 (unverified snippet, no citable page), Shirley Horn 1995 (the date was a snippet with no citable page).
+
+### 379. My Ideal (4 recordings)
+- Matched: Margaret Whiting 1942-07-31 (Capitol Collectors Series, 2:52; snippet date); Chet Baker (Chet Baker Sings, 4:22; July 1956 range); John Coltrane (Bahia, 7:32; year only); Donald Byrd (Slow Drag, 6:21).
+- Left out: Maurice Chevalier 1930 first recording (compilation tracks of 2:34-3:07, none tied to the Victor 22542 session).
+
+### 380. Jazz Me Blues (6 recordings)
+- Matched: Original Dixieland Jass Band 1921 (First Jass Recordings, 3:08; first recording, budget compilation); Bix Beiderbecke and the Wolverines (Bix Beiderbecke and the Wolverines 1924, 2:45); Bix and His Gang (Bix Lives!, Naxos, 3:07); Bunny Berigan (The Complete Bunny Berigan Vol. 3, 3:17); Bob Cats 1940 (Vol. 3: 1940, 2:58); Sidney Bechet with Sammy Price's Bluesicians (3:52).
+- Left out: Garber-Davis Orchestra (no hit).
 
 ### First-recording challenges
 - No tune in this batch has a dated earlier first recording that qualifies; no change to any firstRecording. #361 (Sam Lanin same day as Marion Harris), #365 (Lew Stone 1934, undated), #376 (Russ Columbo 1932, undated) and #380 (Lucille Hegamin 1920-11 vs 1921, disputed) were examined: evidence is a single undated or conflicting source in each case, so the current first recording is kept. #372 was already updated to Tony Martin (1947-11-19) in the sweep.
-
-### Unrun query lines (in order; also in remaining.txt)
-```
-362-mobley-1960 | Remember | Hank Mobley | Soul Station | 1960
-362-carter-1960 | Remember | Betty Carter | The Modern Sound of Betty Carter | 1960
-362-london-1956 | Remember | Julie London | Lonely Girl | 1956
-363-ellington-1945 | I'm Just a Lucky So and So | Duke Ellington | | 1945
-363-fitzgerald-1946 | I'm Just a Lucky So and So | Ella Fitzgerald | The War Years | 1946
-363-davis-1958 | I'm Just a Lucky So and So | Eddie Lockjaw Davis | The Eddie Lockjaw Davis Cookbook Volume 3 | 1958
-363-armstrong-1961 | I'm Just a Lucky So and So | Louis Armstrong | The Great Summit | 1961
-363-montgomery-1961 | I'm Just a Lucky So and So | Wes Montgomery | So Much Guitar | 1961
-363-krall-1992 | I'm Just a Lucky So and So | Diana Krall | Stepping Out | 1992
-364-hunter-1921 | Someday Sweetheart | Alberta Hunter | | 1921
-364-morton-1926 | Someday Sweetheart | Jelly Roll Morton | | 1926
-364-goodman-1935 | Someday Sweetheart | Benny Goodman Trio | | 1935
-364-wilson-1980 | Someday Sweetheart | Teddy Wilson | | 1980
-365-goodman-1934 | As Long as I Live | Benny Goodman | | 1934
-365-mckenzie-1934 | As Long as I Live | Red McKenzie | | 1934
-365-goodman-1940 | As Long as I Live | Benny Goodman Sextet | | 1940
-365-peterson-1954 | As Long as I Live | Oscar Peterson | Oscar Peterson Plays Harold Arlen | 1954
-365-oday-1955 | As Long as I Live | Anita O'Day | This Is Anita | 1955
-365-fitzgerald-1958 | As Long as I Live | Ella Fitzgerald | Ella Swings Lightly | 1958
-366-basie-1940 | Broadway | Count Basie | | 1940
-366-mulligan-1953 | Broadway | Gerry Mulligan | | 1953
-366-pepper-1956 | Broadway | Art Pepper | The Return of Art Pepper | 1956
-366-hawes-1956 | Broadway | Hampton Hawes | All Night Session Vol. 1 | 1956
-366-staton-1957 | Broadway | Dakota Staton | The Late, Late Show | 1957
-366-gordon-1963 | Broadway | Dexter Gordon | Our Man in Paris | 1963
-367-via-1934 | Cuando vuelva a tu lado | Orquesta Pedro Via | | 1934
-367-vaughan-1947 | What a Diff'rence a Day Made | Sarah Vaughan | | 1947
-367-mangelsdorff-1957 | What a Diff'rence a Day Made | Albert Mangelsdorff | | 1957
-367-washington-1959 | What a Diff'rence a Day Makes | Dinah Washington | What a Diff'rence a Day Makes | 1959
-367-terrasson-1994 | What a Diff'rence a Day Made | Jacky Terrasson | Jacky Terrasson | 1994
-368-georgians-1922 | Way Down Yonder in New Orleans | The Georgians | | 1922
-368-trumbauer-1927 | Way Down Yonder in New Orleans | Frankie Trumbauer | | 1927
-368-young-1938 | Way Down Yonder in New Orleans | Lester Young Kansas City Six | The Kansas City Sessions | 1938
-368-armstrong-1951 | Way Down Yonder in New Orleans | Louis Armstrong | Satchmo at Pasadena | 1951
-368-martin-1954 | Way Down Yonder in New Orleans | Dean Martin | Swingin' Down Yonder | 1954
-368-crosby-1960 | Way Down Yonder in New Orleans | Bing Crosby | Bing & Satchmo | 1960
-369-ellington-1931 | Rockin' in Rhythm | Duke Ellington | | 1931
-369-barnet-1940 | Rockin' in Rhythm | Charlie Barnet | | 1940
-369-lacy-1957 | Rockin' in Rhythm | Steve Lacy | Soprano Sax | 1957
-369-peterson-1959 | Rockin' in Rhythm | Oscar Peterson | Plays the Duke Ellington Song Book | 1959
-369-criss-1968 | Rockin' in Rhythm | Sonny Criss | Rockin' in Rhythm | 1968
-369-fitzgerald-1974 | Rockin' in Rhythm | Ella Fitzgerald | Fine and Mellow | 1974
-370-whiteman-1929 | Without a Song | Paul Whiteman | | 1929
-370-eckstine-1946 | Without a Song | Billy Eckstine | Together | 1946
-370-como-1951 | Without a Song | Perry Como | Dream Along With Me | 1951
-370-eckstine-1960 | Without a Song | Billy Eckstine | No Cover, No Minimum | 1960
-370-rollins-1962 | Without a Song | Sonny Rollins | The Bridge | 1962
-370-turrentine-1963 | Without a Song | Stanley Turrentine | Never Let Me Go | 1963
-370-evans-1977 | Without a Song | Bill Evans | You Must Believe in Spring | 1977
-371-weston-1955 | Fire Down There | Randy Weston | Get Happy | 1955
-371-rollins-1956 | St. Thomas | Sonny Rollins | Saxophone Colossus | 1956
-371-carter-hall-1982 | St. Thomas | Ron Carter Jim Hall | Live at Village West | 1982
-372-martin-1947 | It's You or No One | Tony Martin | | 1947
-372-haymes-1947 | It's You or No One | Dick Haymes | | 1947
-372-blakey-1956 | It's You or No One | Art Blakey | The Jazz Messengers | 1956
-372-gordon-1964 | It's You or No One | Dexter Gordon | It's You or No One | 1964
-373-ellington-1942 | What Am I Here For | Duke Ellington | | 1942
-373-ellington-1960 | What Am I Here For | Duke Ellington | Piano in the Background | 1960
-373-fitzgerald-1965 | What Am I Here For | Ella Fitzgerald | Ella at Duke's Place | 1965
-373-webster-1954 | What Am I Here For | Ben Webster | Music for Loving | 1954
-374-doty-1933 | You're My Thrill | Mike Doty | | 1933
-374-london-1957 | You're My Thrill | Julie London | Make Love to Me | 1957
-374-drew-1957 | You're My Thrill | Kenny Drew | This Is New | 1957
-374-adams-1958 | You're My Thrill | Pepper Adams | 10 to 4 at the 5 Spot | 1958
-374-cole-1958 | You're My Thrill | Nat King Cole | The Unforgettable Nat King Cole Sings the Great Songs | 1958
-374-fitzgerald-1961 | You're My Thrill | Ella Fitzgerald | Clap Hands, Here Comes Charlie | 1961
-374-baker-1965 | You're My Thrill | Chet Baker | Baker's Holiday | 1965
-375-armstrong-1931 | You Can Depend on Me | Louis Armstrong | | 1931
-375-basie-1939 | You Can Depend on Me | Count Basie | | 1939
-375-ammons-1950 | You Can Depend on Me | Gene Ammons Sonny Stitt | All Star Sessions | 1950
-375-armstrong-1951 | You Can Depend on Me | Louis Armstrong | Satchmo at Pasadena | 1951
-375-lee-1961 | You Can Depend on Me | Brenda Lee | | 1961
-376-crosby-1932 | Street of Dreams | Bing Crosby | | 1932
-376-lee-1956 | Street of Dreams | Peggy Lee | Dream Street | 1956
-376-green-1964 | Street of Dreams | Grant Green | Street of Dreams | 1964
-376-sinatra-1966 | Street of Dreams | Frank Sinatra | Sinatra at the Sands | 1966
-376-rawls-1967 | Street of Dreams | Lou Rawls | | 1967
-376-fitzgerald-1961 | Street of Dreams | Ella Fitzgerald | Ella Swings Gently with Nelson | 1961
-377-morgan-1929 | Why Was I Born | Helen Morgan | | 1929
-377-holiday-1937 | Why Was I Born | Billie Holiday | | 1937
-377-sinatra-1947 | Why Was I Born | Frank Sinatra | | 1947
-377-mclean-1956 | Why Was I Born | Jackie McLean | 4, 5 and 6 | 1956
-377-burrell-1958 | Why Was I Born | Kenny Burrell John Coltrane | Kenny Burrell & John Coltrane | 1958
-377-fitzgerald-1963 | Why Was I Born | Ella Fitzgerald | Jerome Kern Song Book | 1963
-377-rollins-2001 | Why Was I Born | Sonny Rollins | Without a Song: The 9/11 Concert | 2001
-378-armstrong-1932 | Keepin' Out of Mischief Now | Louis Armstrong | | 1932
-378-waller-1937 | Keepin' Out of Mischief Now | Fats Waller | | 1937
-378-sutton-1951 | Keepin' Out of Mischief Now | Ralph Sutton | | 1951
-378-armstrong-1955 | Keepin' Out of Mischief Now | Louis Armstrong | Satch Plays Fats | 1955
-378-washington-1957 | Keepin' Out of Mischief Now | Dinah Washington | Dinah Washington Sings Fats Waller | 1957
-378-streisand-1963 | Keepin' Out of Mischief Now | Barbra Streisand | The Barbra Streisand Album | 1963
-378-davis-1964 | Keepin' Out of Mischief Now | Sammy Davis Jr. | Our Shining Hour | 1964
-378-horn-1995 | Keepin' Out of Mischief Now | Shirley Horn | The Main Ingredient | 1995
-379-chevalier-1930 | My Ideal | Maurice Chevalier | | 1930
-379-whiting-1942 | My Ideal | Margaret Whiting | | 1942
-379-baker-1956 | My Ideal | Chet Baker | Chet Baker Sings | 1956
-379-coltrane-1958 | My Ideal | John Coltrane | Bahia | 1958
-379-byrd-1967 | My Ideal | Donald Byrd | Slow Drag | 1967
-380-odjb-1921 | Jazz Me Blues | Original Dixieland Jass Band | | 1921
-380-garber-1921 | Jazz Me Blues | Garber-Davis Orchestra | | 1921
-380-wolverines-1924 | Jazz Me Blues | Bix Beiderbecke Wolverines | | 1924
-380-bix-1927 | Jazz Me Blues | Bix Beiderbecke | | 1927
-380-berigan-1939 | Jazz Me Blues | Bunny Berigan | | 1939
-380-bobcats-1940 | Jazz Me Blues | Bob Crosby's Bob Cats | | 1940
-380-bechet-1956 | Jazz Me Blues | Sidney Bechet | | 1956
-```

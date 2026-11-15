@@ -56,6 +56,8 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'what-a-difference-a-day-made--dinah-washington-1959': 'Spotify spells the title "What A Diff\'rence A Day Made".',
+  'st-thomas--randy-weston-1955': 'Recorded under the title "Fire Down There".',
   'bags-groove--j-j-johnson-kai-winding-1954': 'Spotify spells the tune "Bag\'s Groove".',
   '12th-street-rag--louis-armstrong-hot-seven-1927': 'Spotify and the original OKeh issue spell it "Twelfth Street Rag".',
   'lil-darlin--mel-torme-dont-dream-1959': 'Sung as "Don\'t Dream of Anybody But Me", Bart Howard\'s lyric to the tune.',
