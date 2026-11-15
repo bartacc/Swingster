@@ -372,3 +372,18 @@ Dated candidates: 9 (Ellington 1940, Scott 1946 and O'Day 1962 are year-level)
 | Ricky Nelson | | 1963 (album year) | Wikipedia | Decca | | | pop |
 
 Dated candidates: 11
+
+## Spotify matching
+
+Run on 2026-11-15. 144 query lines were prepared (queries and remaining lines in the work folder `match/441-460/`: `queries.txt`, `search.txt`, `remaining.txt`). The first **34** ran (#441 to #445 complete); Spotify then answered RATE LIMITED (QUOTA_EXCEEDED, asked to wait 64647 s, until 2026-11-16 13:03). The other **110 lines (#446 to #460) were not run** and resume from `remaining.txt`; those tunes keep `// TODO pending Spotify match`. `tracks:verify -- 441-460`: all 24 recordings ok.
+
+- **441 Chloe** (3): Eva Taylor 1928-06-02 (Eva Taylor Vol. 3, 3:39); Ellington 1940-10-28 (Never No Lament, 3:24; same session as the Ko-Ko track, not duplicated); Milt Jackson Quartet (Soul Route, 3:20; date from a snippet, notes expected about 5:00 but the album and artist fit). Left out: Douglas Richardson (first recording) not found on Spotify; Bunk Johnson (Last Testament, 2:34) because the notes say 1948 while that album is generally dated to his 1947 to 1948 sessions, so the match is unclear; Tatum (date conflict, not searched).
+- **442 Dream** (3): Buddy Rich 1956-01-06 (3:21); Sinatra 1960 (Nice 'n' Easy, 2:57); Clooney 1987-08-31 (medley, 5:50). Left out: Pied Pipers (first; several compilations, 2:47 to 3:07, none provably the Capitol 185 master); Sinatra 1945 (not found); Dinah Washington (only 1961 and 1963 versions found, not the 1954 session); Ella 1964 (not found).
+- **443 So in Love** (5): Crosby, Bushkin, Hawes, Milt Jackson, Ella (Ella's day for this song is not known, so year only). Dinah Shore (first, earliest) not found.
+- **444 Teach Me Tonight** (6): Dinah Washington, Garner, Red Garland (snippet date), Dearie, Burrell, Vaughan (snippet date). Janet Brace (first) and Lockjaw Davis not found.
+- **445 Night We Called It a Day** (7): Sinatra 1942 (first, The Song Is You, 3:23, matched by title and length; the same recording is on Just As Though You Were Here), Christy 1955 (original mono Something Cool, not the 1960 remake), Sinatra 1957, Baker, McRae, Kral (snippet date), Milt Jackson/Coltrane. Chris Connor (Chris Craft, 3:21) left out: date only seen via AllMusic snippet and no album page URL known.
+
+### First-recording changes (2026-11-15)
+- **#457** (rule: only records issued at the time count): the 1943-12-04 Garland film pre-recording was a soundtrack track not issued at the time, so `firstRecording` is now her Decca single, 1944 (year only, release year; session date not found). The pre-recording is named in the note and is not a Spotify recording here.
+- **#458 Lady Bird**: refined from 1948-09 to 1948-09-13 (jazzdisco Blue Note 1945-1950 and Fats Navarro pages state it; Musica Jazz agrees); both pages added to the song sources.
+- **#450** Garland 1941 (Babes on Broadway): not checked for being issued at the time; kept, doubtful.
