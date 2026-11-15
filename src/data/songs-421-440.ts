@@ -1571,10 +1571,10 @@ export const songs: Song[] = [
     origin: 'Count Basie big-band head arrangement, named for the Woodside Hotel in Harlem.',
     jazzStandardsUrl: 'https://www.jazzstandards.com/compositions-4/jumpinatthewoodside.htm',
     firstRecording: {
-      performer: 'Count Basie and His Orchestra (live from the Famous Door)',
-      recorded: '1938-07-23',
+      performer: 'Count Basie and His Orchestra',
+      recorded: '1938-08-22',
       certainty: 'earliest-known',
-      note: 'Earliest dated recording found: a July 23, 1938 broadcast from the Famous Door in New York, issued later on Count Basie Live 1938 at the Famous Door (date from the JazzStandards.com sample title). Wikipedia dates the studio version to August 22, 1938 (Decca).',
+      note: 'The Decca studio session of August 22, 1938 (Wikipedia), issued December 17, 1938, is the earliest recording issued at the time. A July 23, 1938 broadcast from the Famous Door in New York is earlier but was issued only decades later (Count Basie Live 1938 at the Famous Door; date from a JazzStandards.com sample title), so it is not counted.',
     },
     facts: [
       'It is named for the Woodside Hotel in Harlem, where Basie’s band stayed and rehearsed; during segregation jazz musicians and Negro-league ball teams lodged there.',
@@ -1594,6 +1594,7 @@ export const songs: Song[] = [
         originalRelease: 'Decca, issued December 17, 1938',
         genre: 'Swing',
         style: 'Kansas City swing band',
+        isFirstRecording: true,
         sources: ['https://en.wikipedia.org/wiki/Jumpin%27_at_the_Woodside'],
       },
       {
