@@ -1,6 +1,6 @@
 # Research notes: first recordings (#381-#400, LIGHT tier)
 
-**Status:** Spotify matching pending; every song has `recordings: []` marked `// TODO pending Spotify match`.
+**Status:** Spotify matching done on 2026-11-15 (see "Spotify matching" at the end); #387's first recording changed to Jimmy Dorsey (see there).
 Sources: JazzStandards.com stub pages (credits, sample lists), Wikipedia, UCSB DAHR (via search snippets), a few discography sites.
 None of these tunes has a ClassicJazzStandards.com page. `documented` = a source says explicitly it was first; all first recordings here are `earliest-known` or `null`.
 Totals: 0 documented, 17 earliest-known, 3 null (#392, #397, #400).
@@ -234,3 +234,51 @@ Extended research (November 2026): session dates for the Pending Spotify match r
 ## Checker notes
 - #382: first recording year (1960) precedes JazzStandards.com's year (1962); the song was written in 1960.
 - #394: first recording 1950 precedes the 1953 copyright year used by JazzStandards.com.
+
+## Spotify matching
+
+Done on 2026-11-15 with one batch of 119 `tracks:search` queries (all ran; no DAILY CAP, RATE LIMITED or QUOTA_EXCEEDED; nothing left in remaining.txt). 101 recordings were written. Track lengths are Spotify's. Candidates marked "(snippet)" in the table above were only used where a page opened this session confirmed the date.
+
+**First-recording challenge (#387).** The DAHR search results show Decca matrix 65743, "All or nothing at all", Jimmy Dorsey Orchestra, New York, June 6, 1939, issued on Decca 2580 (the other side was recorded June 23, 1939). The matrix page itself answered 403 but the search-result entry shows the date, matrix and issue. It is the same composition (title and Arthur Altman/Jack Lawrence song) and was issued at the time, so it predates Harry James/Frank Sinatra (Columbia, August 31, 1939, per Wikipedia). `firstRecording` was changed to Dorsey, `earliest-known` (no source calls it the first). Bob Eberly is named as vocalist only by secondary sources (Songfacts, originals.be). On Spotify it is "All or Nothing at All - Remastered" on the compilation All of Me (Remastered), 3:11, which is the only 1939 Dorsey version found. #389 (Woody Herman, 1948-12-30 vs Wikipedia's 1947-12-27) was left unchanged: conflict, and no third source was reachable (All About Jazz answered 403). #394 (Brew Moore, 1950) and #397 unchanged.
+
+**#381 Soon (6).** Matched: Red Nichols (first), Complete Jazz Series 1929-1930 "Soon (01-17-30)", 3:29; Ella Fitzgerald, Ella Sings Gershwin, 2:47 (month only: Wikipedia says Sept 11-12); Curtis Fuller, The Opener, 5:37; Ernie Henry, Seven Standards and a Blues, 6:00; Lennie Niehaus, I Swing for You, 4:14; Cannonball Adderley, Them Dirty Blues, 5:37. Left out: Sarah Vaughan 1955 (date only from musicfactsdb), Modern Jazz Quartet medley and Sonny Stitt (snippet dates), Bing Crosby (undated).
+
+**#382 Corcovado (8).** Matched: Sylvia Telles, Amor em Hi-Fi, 2:34 (1960, `dateIsRelease`); Miles Davis/Gil Evans, Quiet Nights, 2:45; Cannonball Adderley, Cannonball's Bossa Nova, 6:43; Getz/Gilberto, 4:16 (album version, 1963-03); Vince Guaraldi, 3:21; Jobim, The Composer of Desafinado, Plays, 2:26; Getz/Astrud Gilberto live, Getz Au Go-Go, 2:59 (Wikipedia puts track 1 at Carnegie Hall, 1964-10-09, while Spotify's 2025 reissue title says Café Au Go Go; other sources date the club tracks to August, so the date is single-source); Sinatra/Jobim, 2:46 (1967, month not tied). Left out: João Gilberto 1960 (the search found only Getz/Gilberto, no O Amor, o Sorriso e a Flor track).
+
+**#383 Hot House (6).** Matched: Gillespie/Parker (first), Naxos Parker: Ornithology (1945-1947), 3:12; Massey Hall Quintet, 9:10; McPherson/Jones, Bebop Revisited!, 7:45; Barry Harris, 4:32; Emily Remler, East to Wes, 5:41; James Moody, Moody 4B, 9:11. Left out: Steve Lacy/Mal Waldron (no hit), Walter Bishop Jr. (the Wikipedia page credits the track to Parker), Getz and the Hi-De-Ho Club tape (undated or not on Spotify).
+
+**#384 Hallelujah (5).** Matched: The Revelers (first), 2:28, album "The Revelers (1927)"; Pauline Alpert, The Whirlwind Pianist, 3:29; Bud Powell 1950, The Genius of Bud Powell, 2:59; Bud Powell Trio at Massey Hall, 3:53; Kenny Burrell, On View at the Five Spot Cafe, 11:43 (date and personnel confirmed on the jazzdisco Kenny Burrell page this session: August 25, 1959, 3rd set, take 15). Left out: Frank Black and Red Nichols (snippet dates, not searched), Fats Waller (undated).
+
+**#385 Topsy (3).** Matched: Count Basie (first), Complete Decca Recordings, 3:14; Stan Getz, Imported from Europe, 6:26 (1958 only); Jimmy Giuffre 3, Western Suite, 11:24. Left out: Cozy Cole (his "Topsy" is a drum-solo single whose link to this composition is only a passing remark; year-only), Django Reinhardt 1947 (MusicBrainz mirror snippet, not cross-checked), Chico Hamilton (snippet, session-by-track unconfirmed), Benny Goodman (snippet, not searched).
+
+**#386 I Wished on the Moon (7).** Matched: Little Jack Little (first), Top 20 Classics, 3:17; Ruth Etting, 2:45; Billie Holiday/Teddy Wilson ("7/2/35" in the Spotify title), 3:08; Ray Noble/Al Bowlly, 3:19; Ella Fitzgerald 1954, Complete Decca Singles Vol. 4, 3:07; Ella Fitzgerald/Nelson Riddle, 2:45 (1962 release year, Wikipedia gives only a span from 1961-11-13 to 1962-04-10); Rahsaan Roland Kirk, Here Comes the Whistleman, 5:54. Left out: Bing Crosby/Dorsey Brothers (no hit), Billie Holiday 1957 (no way to tie the Verve track to a session), Cassandra Wilson (undated).
+
+**#387 All or Nothing at All (8).** Matched: Jimmy Dorsey (first, see above); Harry James/Sinatra, 2:56; Billie Holiday, All or Nothing at All, 5:43 (1956-08-18); Freddie Hubbard, Open Sesame, 5:36; John Coltrane, Ballads, 3:35 (1963 release, `dateIsRelease`: three sessions, track not dated); Wayne Shorter, Wayning Moments (take 3, 2:58, recorded November 2 and 6, 1961, Wikipedia); Ella Fitzgerald, Lady Time, 6:31 (June 19-20, 1978, Wikipedia); Diana Krall, Love Scenes, 4:38 (release date).
+
+**#388 Crazy He Calls Me (5).** Matched: Billie Holiday (first), Decca Singles Vol. 2, 3:05; Dinah Washington/Clifford Brown All Stars, Dinah Jams, 4:47; Sarah Vaughan, Dreamy, 3:08 (1960-04 from a MusicBrainz snippet, crowd-edited, sole source, nothing contradicts it); Anita O'Day, Trav'lin' Light, 3:27; Aretha Franklin, Soul '69, 3:28 (1968, sessions April and September). Left out: Linda Ronstadt (1982-83 span), Dakota Staton (no dated source).
+
+**#389 Early Autumn (3).** Matched: Anita O'Day, Sings the Winners, 3:11 (1958); Sun Ra, Holiday for Soul Dance, 4:52 (1960-06, Wikipedia; possibly a rehearsal; two near-identical Spotify tracks, 4:45 and 4:52, the 4:52 one matches the notes); Ella Fitzgerald, Johnny Mercer Song Book, 3:50. Left out: Woody Herman (first recording): several Herman tracks exist (3:08 to 3:13) but the date is disputed (1948-12-30 vs 1947-12-27) and no available source tells the Capitol from the Columbia recording; the Spotify track cannot be tied to either. Shearing, Getz (undated).
+
+**#390 From This Moment On (4).** Matched: Ella Fitzgerald, Cole Porter Song Book, 3:21 (1956 only); Frank Sinatra, A Swingin' Affair!, 3:52 (1956-11); Lena Horne, Stormy Weather, 1:55 (1957); Brad Mehldau, Live in Tokyo, 7:55. Left out: Doris Day (first; the only date is an unlinked reissue listing, "provisional"), Sarah Vaughan/Basie (snippet).
+
+**#391 Too Close for Comfort (7).** Matched: Joe Williams/Count Basie, Every Day: The Best of the Verve Years, 2:55; Stan Getz, The Steamer, 6:19; Herbie Nichols, 4:57; Art Pepper, Intensity (1963 reissue), 6:44; Mel Tormé, Swings Shubert Alley, 4:05; Les McCann, Plays the Shampoo, 5:01; Christian McBride, Gettin' To It, 5:50 (1994, album sessions). Left out: Sammy Davis Jr. (first): the only hits are Reprise-era compilations (1962), not the 1956 Decca single.
+
+**#392 The End of a Love Affair (5).** Matched: Margaret Whiting (first), The One and Only, 3:03; Art Blakey, The Jazz Messengers, 6:41; Billie Holiday, Lady in Satin, 4:53 (1958-02: the song is in both the Feb 20 and 21 take lists); Wes Montgomery Trio, 3:18 (Wikipedia Oct 6, jazzdisco Oct 5-6, so month only); Dexter Gordon, Dexter Calling, 6:53.
+
+**#393 You're My Everything (4).** Matched: Miles Davis Quintet, Relaxin', 5:21; Freddie Hubbard, Hub-Tones, 6:37; Nat King Cole, 2:49 (1964 album span); Booker Ervin, Structurally Sound, 4:48. Left out: Arden-Ohman/Frank Luther (first; the search found nothing).
+
+**#394 Bernie's Tune (4).** Matched: Gerry Mulligan Quartet, 2:53; Krupa and Rich, 13:54; Shelly Manne, Swinging Sounds, 4:27 (1956 only); Art Pepper + Eleven, 2:45. Left out: Brew Moore (first): the one hit is "The Adventures of Brew Moore - The Kerouac Collection", 2:41, not the album named in the notes, so it was not accepted as the 1950 recording.
+
+**#395 You've Changed (4).** Matched: Harry James/Dick Haymes (first), 3:15; Billie Holiday, Lady in Satin, 3:19; Lou Donaldson, Lush Life, 4:23 (shelved until 1980); Jimmy Heath, You've Changed, 8:21 (Spotify dates the album 1991-01-01, before the August 1991 session; the year check does not flag it).
+
+**#396 The Masquerade Is Over (5).** Matched: Larry Clinton/Bea Wain (first), 2:46; Lou Donaldson, Blues Walk, 5:51; Nancy Wilson/Cannonball Adderley, 4:18; Gene Ammons, Boss Soul!, 6:03; Keith Jarrett, Standards Vol. 1, 5:57 (1983-01).
+
+**#397 Dark Eyes (2).** Matched: Gene Krupa Orchestra (1945-03-08, gkrp.net), Drummin' Man, 3:26 (the research gives 3:24); Gillespie/Getz/Stitt, For Musicians Only, 12:08. Left out: Borowsky 1922, Russian Eagle Orchestra (no Spotify hits), Krupa Trio (the hits are live JATP tracks, not the 1946 transcription), Teagarden and Jimmy Smith (undated).
+
+**#398 A Flower Is a Lovesome Thing (4).** Matched: Vince Guaraldi Trio, 5:40 (1957-04-16, Wikipedia); Billy Strayhorn, The Peaceful Side of Jazz, 4:43 (1961, month disputed); Ella Fitzgerald/Ellington, 5:01; Joe Henderson, 6:57. Left out: Johnny Hodges (first; year-only, and no hit could be tied to the Capitol transcription), Frank Morgan (snippet; Spotify's album date precedes the session).
+
+**#399 The Surrey with the Fringe on Top (6).** Matched: Oklahoma! cast with Alfred Drake (first), 3:08; Miles Davis, Steamin', 9:03; Ahmad Jamal at the Pershing (1958-01-16), 2:35; Mel Tormé, 3:00; Wes Montgomery, Half Note, 6:11; McCoy Tyner, Time for Tyner, 5:11. Left out: Ahmad Jamal 1952 (no album given).
+
+**#400 Watch What Happens (5).** Matched: Michel Legrand soundtrack, sung by Georges Blanès as "Récit de Cassard" (first; 1964, release year), 3:38; Tony Bennett, 2:57 (1965 release; the January 4, 1965 session date comes from one fan blog only); Wes Montgomery, A Day in the Life, 2:44 (1967-06); Lena Horne/Gábor Szabó, 4:00 (1969); Shirley Horn, 3:27 (2003-02).
+
+**KNOWN_OK needed:** `watch-what-happens--georges-blanes-legrand-1964` (the tune is the film song "Récit de Cassard", so the track title has none of the words of "Watch What Happens").

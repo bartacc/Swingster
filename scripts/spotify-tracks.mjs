@@ -56,6 +56,8 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'watch-what-happens--georges-blanes-legrand-1964': 'The film\'s cue is titled "Récit de Cassard"; the melody later became "Watch What Happens".',
+  'early-autumn--sun-ra-1960': 'Credited to "Sun Ra and His Arkestra", which Spotify lists as Sun Ra alone.',
   'what-a-difference-a-day-made--dinah-washington-1959': 'Spotify spells the title "What A Diff\'rence A Day Made".',
   'st-thomas--randy-weston-1955': 'Recorded under the title "Fire Down There".',
   'bags-groove--j-j-johnson-kai-winding-1954': 'Spotify spells the tune "Bag\'s Groove".',
