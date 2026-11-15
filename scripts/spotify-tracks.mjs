@@ -56,6 +56,9 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'white-christmas--bing-crosby-1947': 'Spotify shows a placeholder album date (1945-01-01); the track is titled "1947 Version".',
+  'raincheck--art-farmer-1962': 'Spotify spells the title "Rain Check".',
+  'santa-claus-is-coming-to-town--frank-sinatra-1947': 'Spotify spells the title with "Comin\'".',
   'watch-what-happens--georges-blanes-legrand-1964': 'The film\'s cue is titled "Récit de Cassard"; the melody later became "Watch What Happens".',
   'early-autumn--sun-ra-1960': 'Credited to "Sun Ra and His Arkestra", which Spotify lists as Sun Ra alone.',
   'what-a-difference-a-day-made--dinah-washington-1959': 'Spotify spells the title "What A Diff\'rence A Day Made".',

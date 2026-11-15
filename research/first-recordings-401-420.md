@@ -2,8 +2,7 @@
 
 Data file: [`src/data/songs-401-420.ts`](../src/data/songs-401-420.ts). Written November 2026.
 
-**Status:** Spotify matching pending; every `recordings` list is empty with a
-`// TODO pending Spotify match` comment.
+**Status:** Spotify matching done on 2026-11-15 (see "Spotify matching" at the end).
 
 ## Method
 
@@ -398,3 +397,32 @@ Dated candidates: 8 dated rows. The existing Evans row (Verve, Time Remembered, 
 | Oscar Peterson & Joe Pass (Porgy and Bess) | Peterson clavichord, Joe Pass guitar | 1976-01-26 | Wikipedia https://en.wikipedia.org/wiki/Porgy_and_Bess_(Oscar_Peterson_and_Joe_Pass_album) | Pablo | Porgy and Bess | 3:30 | duo |
 
 Dated candidates: 11 dated rows. The existing Oscar Peterson row is the 1952 Plays George Gershwin sessions (December 1952).
+
+## Spotify matching
+
+Done 2026-11-15: one throttled `tracks:search` run of 150 query lines (all completed; no DAILY CAP, RATE LIMITED or QUOTA_EXCEEDED), 109 recordings written. Per tune: matched (Spotify album, length) / left out. Year-only or release-year dates are marked in the data. `tracks:verify` flags three justified exceptions (see end).
+
+- **401** (10): Waters (Complete Jazz Series 1921–1923, 3:25, first), Tucker (After You've Gone 1927–28, 2:59), Chicago Rhythm Kings (Jazz from the Windy City, 3:02; take assumed), Boswell Sisters (Collection Vol. 1, 3:09), Goodman/Tobin (Great Vocalists, 2:45), Tatum (God Is in the House, 3:30; date July 26 or 27), Peggy Lee (Miss Peggy Lee, 3:08; matched by length), Dinah Washington (Dinah! Expanded, 3:02), Holiday (Ray Ellis album, 2:53), Brubeck/Rushing (2:07). Left out: Josie Miles, Marion Harris 1924, Condon 1939 (not searched), Fats Waller (undated).
+- **402** (7): Davis (Walkin' remaster, 4:45, first), Baker (5:52), Evans (8:53), Garland (5:03), Pass/Johnson (4:21, jazzdisco snippet), Metheny (8:25), Jarrett (11:21). Left out: Abercrombie/Scofield and Mehldau (date not isolated to a session), Woods (undated).
+- **403** (4): Hawkins (Soul, 3:14), Coltrane Africa/Brass (10:00), Wes Montgomery (Road Song, 2:02), Desmond/MJQ (live, 3:22; Past Daily snippet). Left out: Dolmetsch 1932 (not on Spotify), Coltrane Vanguard (no such track found), Toots (no match), Marsalis (no URL for the Radio Swiss Jazz date).
+- **404** (5): Crosby 1947 re-recording (3:03), Drifters (2:38), Ella 1960 (3:01), Sinatra 1954 single (2:35, release year), Krall (4:31). Left out: Crosby 1942 original (only the 1947 version found).
+- **405** (4): Tucker/Lewis (2:55), Waters (2:59), Calloway (2:59, year only), Armstrong 1956 (3:02). Left out: Tucker cylinder 1911, ODJB 1923 (compilations also hold the 1919–20 London versions), Tucker 1929 and Armstrong 1929/1962 (could not tie a Spotify track to the session).
+- **406** (5): Austin (3:34), Hawkins octet (2:48), Shaw Gramercy Five (2:52), Sinatra (2:03; sessions Aug 22–Sep 1, 1960), Connick (3:15; sessions May 13–22, 2003). Left out: Whiteman 1927 (first recording; several 2:53–2:59 candidates, none tied to Victor 1927), Lunceford (track title carries 12-23-35 but no citable page), Django, Domino (undated).
+- **407** (6): Dorsey Brothers (3:11), Lombardo (3:03), Ink Spots (3:07), Armstrong 1942 (2:36), Eckstine (3:09, year), Domino (2:27, year). Left out: Whiteman 1928 (first; 2:31 vs 3:06 candidates, unclear), Django (snippet via a mirror), Dinah 1962.
+- **408** (5): Pollack (3:17, first), Whiteman/Crosby (3:22), Trumbauer (2:56), Goodman (2:41), Young/Wilson (5:18). Left out: Chevalier 1929 and 1946 (remake risk, none found for 1946), Rhythm Boys (unclear), Condon.
+- **409** (6): La Vizzo (3:00, first), Georgia White (2:35, year), Allison (3:15), Simone Newport (5:42), Simone 1961 single (2:10, release year), Simone Pastel Blues (2:40, release year 1965). Left out: Chippie Hill (date conflict), Dinah 1952 (several candidates).
+- **410** (6): Shaw/Tormé (3:18), Tormé live (3:22, album year; the Spotify title says Dec 15, 1954 but no page was read), Connor (3:09, year), Horne (2:26, year), O'Day (2:31), Mulligan (4:12). Left out: Simms and Langford (no Spotify track).
+- **411** (6): Hodges (The Great Ellington Units, 3:10, first), Ellington piano (3:05), Ellington Blue Note (5:13), Nelson (6:50), Ella/Ellington (4:42), Grover Washington (5:36). Left out: Ellington 1945, Hodges 1955 (medley, no match).
+- **412** (4): Ellington 1941 (Never No Lament, 2:29, first), Rollins (5:58), Farmer 1962 (Complete Argo Mercury Sessions, 3:40), Ellington 1967 (4:38, year). Left out: Ellington 1942, Farmer 1987 and Brignola 1988 (found on Spotify but dates only from unnamed snippets), Webster.
+- **413** (4): Friars Society (The Complete Set, 2:40, first), Georgians (3:00), Ted Lewis (2:59), Manone (2:40). Left out: Charleston Chasers (1927 vs 1928 conflict), Venuti/Lang, Basie, Condon (no citable URL or track not tied to the session).
+- **414** (7): Holiday (2:41, first), Daye/Krupa (2:56), Cole (3:05, year), Dearie (2:07), Lee (2:08, release year), Ella 1961 (2:20), Ella/Oscar (5:12). Left out: Crosby 1968 (only an unrelated 1:41 track).
+- **415** (2): Tatum (3:18, Discogs/DAHR snippet), Prima medley (4:44). Left out: Marion Harris (first; Spotify title says April 1920, conflicting with 1921), Etting, Waller (three sessions, no way to tell the 2:51–3:10 tracks apart), Jazzmania.
+- **416** (6): Miller (Miller Plays Mercer, 2:59, first), Parker Onyx 1948 (take 1, 2:20), Parker Birdland (6:14, year), Burrell (4:58), Wilson (2:17), Ella (4:37, release year). Left out: Parker 1951 and 1952 (no matching albums), Herman, Christy.
+- **417** (6): Reser (2:43, first), Dorsey (3:23), Sinatra (2:34), Ella (2:18; the research note gave 2:56, but every Spotify copy is 2:18), Evans (4:30), Krall (2:53). Left out: George Hall, Springsteen (not jazz).
+- **418** (3): Blakey (11:48, first, year only), Silver (6:48), Palmieri (5:52). Left out: Bridgewater (found, 5:13, but no citable page for its date).
+- **419** (5): O'Day (3:14), Davis/McRae (2:33), Ella (3:08), Adderley (5:58), Evans (5:22). Left out: Astaire/Goodman (no Spotify track), Garland (2:06 vs 1:46 expected).
+- **420** (8): Tibbett (2:59, first), Peterson 1952 (3:12), Jamal (3:00), Ella/Armstrong (6:33), Davis (4:23), Jazztet (4:29), Roach (5:01), Peterson/Pass (3:30). Left out: Heifetz (only studio takes, not the TV session), Reisman (undated).
+
+First-recording challenges: none in this batch; the tune-level first recordings stand as set in the sweep (403 Dolmetsch and 420 Tibbett; only Tibbett is on Spotify). Wikipedia pages fetched this run: My Blue Heaven (song), Sinatra's Swingin' Session!!!, Only You (Connick); the Tormé album title guess returned 404.
+
+`tracks:verify` flags accepted: `white-christmas--bing-crosby-1947` (Spotify shows a placeholder album date 1945-01-01; the track is the 1947 re-recording), `raincheck--art-farmer-1962` (Spotify spells "Rain Check"), `santa-claus-is-coming-to-town--frank-sinatra-1947` (Spotify spells "Comin'").
