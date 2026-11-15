@@ -56,6 +56,8 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'travelin-light--paul-whiteman-billie-holiday-1942': 'Spotify spells it "Trav\'lin\' Light"; the 1942 side is only on the later Lady Love compilation.',
+  'so-what--miles-davis-hague-1960': 'Live 1960-04-09 bonus track on the Kind of Blue Legacy Edition, which keeps the 1959 album date.',
   'white-christmas--bing-crosby-1947': 'Spotify shows a placeholder album date (1945-01-01); the track is titled "1947 Version".',
   'raincheck--art-farmer-1962': 'Spotify spells the title "Rain Check".',
   'santa-claus-is-coming-to-town--frank-sinatra-1947': 'Spotify spells the title with "Comin\'".',

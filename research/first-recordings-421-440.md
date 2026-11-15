@@ -2,8 +2,8 @@
 
 Data file: [`src/data/songs-421-440.ts`](../src/data/songs-421-440.ts). Written November 2026.
 
-**Status:** Spotify matching pending, so no track is matched; every song has `recordings: []`
-marked `// TODO pending Spotify match`. Candidates are in the tables below.
+**Status:** Spotify matching done on 2026-11-15 (see "Spotify matching" at the end); the tables below are the
+pre-matching candidates.
 
 ## Method
 
@@ -445,3 +445,73 @@ Dated candidates: 8 (Tony Bennett 1970-12-03 or 1971-08-11 conflict, Previn unda
 | Dizzy Gillespie Quintet | Dizzy Gillespie (tp), James Moody (ts, as, fl), Kenny Barron (p), Chris White (b), Rudy Collins (d) | 1963-04-25 (A&R Studios, NYC) | jazzdisco.org Dizzy Gillespie https://www.jazzdisco.org/dizzy-gillespie/discography/ | Something Old, Something New (Philips), 1963 | Something Old, Something New |  | Bebop / hard bop |
 
 Dated candidates: 8 (Bud Powell and Greg Abate left undated; Sonny Clark is year-level; Gillespie's jazzdisco.org page was read to 200000 characters)
+
+## Spotify matching
+
+Done on 2026-11-15: 162 `tracks:search` queries in one run plus a second run of 6 re-searches for candidates the first
+run missed. Nothing was stopped by a cap or rate limit, so no query lines are left over. Every matched track was
+checked by album, credited artists and track length; Spotify release dates were never used as `recorded`. 121
+recordings in total.
+
+- **First-recording decisions.** #424: the session day 1955-11-16 is now in `firstRecording` (jazzdisco.org Miles Davis
+  discography, already confirmed in the notes). #433: kept the 1946-02-22 RCA Victor studio session (the "Musicraft" label
+  was not in the data; the note now says RCA Victor, matrix D6VB1682, Victor 40-0130). The 1945-06-22 Town Hall concert is
+  earlier, but it was not issued at the time (first issued 2006 on Uptown UPCD 27.51), so under the "issued at the time"
+  rule it does not replace the first recording; it is added as a normal recording and the first-recording note explains it.
+  #436's existing first recording (Famous Door broadcast, 1938-07-23) is unchanged and not on Spotify; the 1938-08-22
+  Decca studio version is matched instead. No other tune had an earlier-recording challenge.
+- **Not matched / left out, by tune.** Matched entries show album and length.
+- **#421 (6):** Basie, April in Paris 5:14 (first, jazzdisco 1956-01-04); Dexter Gordon, Gettin' Around 6:18; Booker Ervin,
+  Structurally Sound 4:50; Sarah Vaughan, Viva Vaughan 3:27 (August 1964, AllMusic album page); Ella and Basie 3:32
+  (year only, June/July conflict); Jon Hendricks, "Shiny Silk Stockings" live at the Trident (compilation, 4:07, January
+  1963 from the JazzStandards page). Left out: Basie at Palais de Chaillot 1960 and Milt Jackson 1978 (no Spotify hit or no
+  citable page).
+- **#422 (9):** Peggy Lee, Songs in an Intimate Style 3:22 (album is an assumption; other compilations run 3:14-3:16);
+  Mulligan Quartet live at Storyville 1956-12-06 (Wikipedia, 3:36 on the Expanded Edition); Mastersounds, Kismet; Sinatra,
+  Come Dance with Me! 2:46; Ray Brown big band; Sarah Vaughan; Oscar Peterson, Affinity 4:15; Pepper Adams 8:29; Carter and
+  Peterson 8:15. Left out: Wes Montgomery (session dates conflict), Eliane Elias (no date).
+- **#423 (5):** Julie London (1955, first), Ella 4:16, Dexter Gordon 3:42, Dinah Washington (Complete Mercury Vol. 6, 2:52,
+  while a 1959 album version runs 2:30, so the take is not certain), Diana Krall 5:03. Left out: Joe Cocker (rock), Sonny Stitt
+  (no date).
+- **#424 (5):** Miles 5:19 (first), Chambers 5:54, Waldron 4:51, Golson 5:47, McLean 5:44. Left out: Cafe Bohemia
+  broadcast and Blue Mitchell (no Spotify hit), the Golson "Second Version" (8:07, only a crowd-edited MusicBrainz date).
+- **#425 (4):** Whiteman/Holiday (only on the 1962 compilation Lady Love, 3:17, first); Giuffre 4:25; O'Day 3:35; Shirley Horn
+  2:47 (year only). Left out: Shirley Scott/Burrell, Ella 1964, Zoot Sims (no Spotify hit), Spivak/Cavanaugh/Evans/Schuur (no date).
+- **#426 (8):** Miles 5:35 (first), Evans Portrait in Jazz take 3 5:23, Evans "Concert in Canada" (album "Blue In Green"
+  1991, 3:54, not checked against a tracklist), Evans/Thielemans (track "Blue and Green" 4:13), Sutton 4:48, DeJohnette 5:57,
+  Rubalcaba 1991 6:50, McPartland 5:16. Left out: Evans 1967 and 1979 live (no hit), Cassandra Wilson 1986 (unsure album).
+- **#427 (7):** Brubeck 3:48, Basie/Williams 2:29, Ella and Louis Again 3:54, Sinatra 2:11, Ella Kern songbook 3:36, Garner
+  2:35, Bing and Dixie Lee Crosby (single version on a compilation, 3:07). Left out: Astaire 1936 and Holiday 1936 (could not
+  tell which Spotify track is the 1936 take), Peterson 1959 (no citable page), McPartland (no album).
+- **#428 (5):** Miller 2:34 (first), Dorsey/Sinatra 3:11, Holiday 3:26, Evans Interplay 6:33, Sinatra No One Cares 3:46. Left
+  out: Ink Spots (month only, album unclear), Hot Club (no hit), Brubeck College of the Pacific (album not confirmed).
+- **#429 (7):** Revelers (label compilation, 3:24, first), Dorsey Brothers 3:05, Goodman Carnegie 2:44, Miles take 2 3:00,
+  Thad Jones 6:49, Ella 2:31, Garland/Lockjaw 5:45. Left out: Isham Jones (unclear which recording), Hank Jones 1947 (could be
+  the 1955 Urbanity version).
+- **#430 (6):** Getz 2:47 (first), Miles 1952 4:10, Miles 1956 about 7 min, Chambers 6:41, Coltrane 10:35, Garland live 6:23. Left
+  out: Garland Groovin' Red (no hit).
+- **#431 (7):** Shilkret 3:04 (first), Miles nonet 3:41, Parker 3:05, Brubeck 5:40, Whiting 2:32, Mitchell 5:25, Garner 2:55.
+  Left out: Sisson (no hit).
+- **#432 (5):** Armstrong (Ken Burns compilation, 3:08, first), Reeves 3:40, Edith Wilson 3:05, Ethel Waters 3:01
+  (compilation), Dinah 2:56. Left out: Armstrong 1955 (only a "Shorter Version", provisional date), Carmen McRae (no hit).
+- **#433 (6):** Gillespie sextet take 1 (3:14, first), Town Hall 1945 2:14, Bud Powell 2:49, Peterson Stratford 4:13, Byrd
+  Paris 6:42, Lovano 4:32. Left out: Parker Royal Roost/Onyx (several nights, track not tied to a date), Ulanov (no hit).
+- **#434 (8):** Stafford 3:11 (first), Crosby 3:00, Tjader 2:52, Benton 5:45, Adams/Byrd 9:37, Three Sounds 6:33,
+  Coltrane 14:02, Edwards 11:09. Left out: Mulligan (dates conflict).
+- **#435 (5):** Miles Kind of Blue 9:07 (first), Hague 1960-04-09, Antibes 1963-07-26, Four & More 1964-02-12, Plugged Nickel
+  1965-12-23 (all jazzdisco.org, read for this). Left out: Blackhawk, Carnegie Hall, Berlin, Tokyo, Stockholm, Monterey,
+  Herridge TV (not found on Spotify even after a second search).
+- **#436 (6):** Basie Decca 3:10, Combelle/Reinhardt 2:54 (MusicBrainz, sole source), Hamp and Getz 8:24, Peterson 5:38, Rich
+  10:11, Satch and Josh 2:51. Left out: the Famous Door broadcast (first recording, not on Spotify).
+- **#437 (5):** Armstrong 3:04, Carmichael/Bix 3:26, Eldridge/Krupa/O'Day (1941, year only), Stafford (issued 2007), Ray Bryant
+  5:22. Left out: Carmichael's unissued 1929 test, Bailey (unsure which recording), Laine (Spotify has a 1957 remake), Charlap
+  and Charlap 2001 (no citable page for the date).
+- **#438 (6):** Palomera 2:49 (year only, first), Shaw 3:02, Miller 3:26, Mulligan/Baker 3:10, O'Day 3:05, Ray Charles
+  5:01 (month only: title says May 28, notes say May 29). Left out: Herman (unsure), Armengod (no hit).
+- **#439 (6):** Ellington 2:42 (first; notes expected 2:51), McRae By Special Request 3:11, Lacy 5:48, Ella/Duke live July 1966,
+  Farmer 6:05, Gambarini 5:14. Left out: John Hicks (no citable page for the date), Previn (no date).
+- **#440 (5):** Gillespie sextet "Be Bop (Dizzy's Fingers)" 3:05 on a 2023 compilation (first), Town Hall 1945 7:09, Milt
+  Jackson/Coltrane 8:00, For Musicians Only 12:46, Something Old Something New 6:22. Left out: Parker Royal Roost (not tied
+  to a date), Sonny Clark (Spotify's track is the 1957 Blue Note album, not the 1960 Time session).
+
+`tracks:verify` result: 119 ok, 2 CHECK (both justified, KNOWN_OK entries listed in the report).
