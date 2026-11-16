@@ -2,8 +2,8 @@
 
 Data file: [`src/data/songs-461-480.ts`](../src/data/songs-461-480.ts). Written November 2026.
 
-**Status:** Spotify matching pending. Every song has `recordings: []` marked `// TODO pending Spotify match`;
-candidates are listed below. No ClassicJazzStandards page exists for any of these tunes.
+**Status:** Spotify matching done on 2026-11-16 (see "Spotify matching" at the end); the candidate tables below are the
+research input. In the data file #461, #467, #469 and #470 now have a different firstRecording than the first pass. No ClassicJazzStandards page exists for any of these tunes.
 
 ## Method
 
@@ -342,3 +342,56 @@ Dated candidates: 7 (fewer than 8: Getz/Gilberto, Jobim, Sinatra and Ella solid;
 
 Dated candidates: 8 (George Hall's date still unconfirmed on a matrix page; Hodges is inferred by lineup; Ella's range end conflicts). Wikipedia also lists Ella's 1959 *Sweet Songs for Swingers* (no session date read), Vic Damone, Shirley Bassey, Diana Krall (1999) at year level only; the Wikipedia page for the Peterson Arlen album was not found at the address tried.
 
+## Spotify matching
+
+Done on 2026-11-16: 133 `tracks:search` queries and 4 re-searches (137 requests), no DAILY CAP, RATE LIMITED or QUOTA_EXCEEDED. All
+lines were run (nothing left over). A recording was written in only where the Spotify album, credited artist and length fit a documented
+session and a page states its date; Spotify's own release dates were never used. 99 recordings in total.
+
+### First-recording decisions
+
+- **#461**: changed to Duke Ellington's Victor session of 1941-06-05 (Ben Webster solo; Radio Swiss Jazz gives the date, DAHR matrix
+  PBS-061285 seen as a search-result title, issued on Victor 27587). It was an instrumental issued as "Just A-Settin' and A-Rockin'",
+  before Lee Gaines's lyric, so it counts under the instrumental rule. The Delta Rhythm Boys (1945-07-09) is now an ordinary dated
+  version, not on the list below because Spotify has a fast and a slow take and the 1945 Decca 18739 one cannot be told apart.
+- **#467**: date corrected to 1946-06-10 (jazzdisco, Musicraft 399, matrix 5550); Wikipedia's 1946-07-09 is a different session and Navarro is not in
+  the band. Issued at the time, so it stays the first.
+- **#469**: changed to Roger Wolfe Kahn, Victor BVE-38468, 1927-04-14 (DAHR snippet shows date and matrix; issued as Victor 20602), earlier than
+  Fradkin/White 1927-06-03. Flagged: the date rests on a snippet, and Franklyn Baur's BVE-38363 is still undated.
+- **#470**: changed to Sacha Distel's instrumental "Marina" (recorded December 1961, released early 1962; Wikipedia), the same tune under another
+  title, per the instrumental rule. It is not on Spotify with confidence (the "Marina" tracks are compilation and film-extract releases whose session cannot
+  be tied to the 1961 recording), so Tony Bennett (1962-12-19) is an ordinary recording. The tune's `year` (1962) was left as is.
+- Existing firstRecordings checked for "issued at the time": all are commercial discs (Dial 1002, Columbia A2327, Clarion 11002, Decca, Paramount 12252,
+  Brunswick 2788, Blue Note 1591, Victor 4511, PRLP 7112). Not verified as issued: #478 Standard Quartette 1894 (year only, Wikipedia), #479
+  Pery Ribeiro (year only), #480 George Hall (date from a Montgomery Ward reissue listing). Also #475: jazzdisco shows the "Ask Me Now" takes are
+  a trio (the alto and vibes are only on the earlier tunes of the session), so the existing trio credit stands.
+
+### Per tune (album and Spotify length; Spotify marks the album, not the session)
+
+- **#461 (5)**: Ellington 1941 (compilation "Ben Webster meets Duke Ellington", 3:37; no better release found, expected 3:33); Jacquet, *Groovin' with Jacquet* (2:55);
+  Clooney/Ellington, *Blue Rose* (2:40; orchestra Jan 23/27, vocals Feb 8/11, so `1956-01`); Ella, *Duke Ellington Song Book* (3:34, `1957`); Oscar Peterson,
+  *Plays Duke Ellington* (1952 Clef, 3:41; Wikipedia lists 3:45). Left out: Delta Rhythm Boys (two takes, see above), Peterson 1959 (track not confirmed on its page),
+  Schoenberg 1989 (not on Spotify), Gonsalves/Ellington 1962 and Gonsalves/Nance 1970 (snippets without a page to cite).
+- **#462 (3)**: Parker (Savoy and Dial Master Takes, 3:01); Mulligan/Baker, *Reunion* (5:14); Donaldson, *Caracas* (7:08). Left out: Bud Powell (the Spotify
+  "Ornithology" tracks are 2:2x Fantasy/Roost items, not the 5:06 *Bud Plays Bird* track), Royal Roost broadcasts (listed under another title).
+- **#463 (2)**: Dorsey 1937-05-26 (Classics, 3:18, snippet date); Armstrong, *Plays W. C. Handy* (4:56). Left out: Prince's Band (not on Spotify), Ted Lewis, Venuti/Lang, Miff Mole (only
+  compilations whose provenance is unclear), Ellington 1946 (not found), Morton (date conflict).
+- **#464 (8)**: Sherwood (2:47), Thornhill (2:56), Sinatra (*The Voice of Frank Sinatra*, 2:42), Auld (2:58), Heywood (Classics, 3:14), Garner (*Piano Moods*, 3:26), Lockjaw Davis (*Big Beat Jazz*, 2:05), Donaldson (*Caracas*, 4:58). Left out: Keating (not found), DeMarco Sisters/Freeman (1955 compilation).
+- **#465 (5)**: Crosby (compilation, 2:54), Eckstine (MGM best-of, 3:04, month from Wikipedia), Baker (*Chet Baker Sings*, 4:29), Christy (1:52), Peterson live (*The Trio*, 5:34). Left out: Monty Alexander and Jolly/Lundgren (snippets, no page).
+- **#466 (6)**: Doris Day (Columbia singles set, 2:49), Dinah (2:04), Miles (8:19), Garland (6:38), Dearie (3:08), Ella (2:36). Left out: Crosby/Andrews (not found).
+- **#467 (7)**: Gillespie (*Groovin' High*, 2:32; same 2:3x take on several albums), Dameron/Navarro (3:00 / master take 2:59), Miles/Forrest (7:23), Evans (4:44), Garland (6:21), Cannonball live (6:53), Dameron 1962 (2:51).
+- **#468 (4)**: Rainey (Document *Vol. 2*, 3:13, labeled Take 1), Wee Bea Booze (Document, 2:36, snippet date), Jimmy Smith (6:36), Lateef live (5:23). Left out: Prysock/Grimes, Gene Harris (not found), Armstrong 1957 (compilation only), Ray Charles (no date).
+- **#469 (5)**: Kahn (*Clap Yo' Hands* compilation, 3:13), Berigan (3:05), Coltrane (5:33), Ella (1:54), Bennett/Gillespie (2:10, `dateIsRelease`, 1987). Left out: Goodman 1938 (budget compilation, 2:22), Lombardo (no page).
+- **#470 (4)**: Bennett (2:14), Betty Carter (2:37; `1962` year-level), Mobley (5:08), Ellington (3:16, Reprise set). Left out: Distel (see above), Horn and DeRose (snippets with no page).
+- **#471 (6)**: Crosby (*Gold*, 3:07), Peggy Lee (3:38), Getz live Copenhagen (4:16), Mathis (3:53), Henderson/Peterson (3:43), Krall (4:19). Left out: Hartman (year only, no page).
+- **#472 (3)**: Brice (RCA *Nipper's Greatest Hits*, 3:31), Peggy Lee (2:13), Streisand (2:56). Left out: Billie Holiday 1937 (only 2:37 and later-version compilation tracks, no safe match), Ross (live set title differs), Etta James (session range 2000-11 to 2001-02 unresolved).
+- **#473 (4)**: Isham Jones/Ray Miller (2:55), Django 1939 (2:33; MusicBrainz crowd-edited sole source), O'Day (2:49), Krall (3:53, `2016`). Left out: Crosby 1947 (not found), Sportiello/Lhotzky (snippet only).
+- **#474 (7)**: Noble/Bowlly (compilation, 3:34, year only), Farmer (4:54), Webster/Peterson (6:20), Timmons (4:16), Evans Montreux (4:45), Bennett/Evans (3:56), Evans *Alone (Again)* (7:03). Left out: Crosby 1936 (not found twice).
+- **#475 (7)**: Monk 1951 trio (3:16), Lacy (4:53), Monk quintet 1959 (10:46), Pee Wee Russell (2:28), Monk solo 1965 (4:37), Flanagan (4:14), Barron (5:31).
+- **#476 (2)**: Brubeck (4:53), Mark Shane (3:40). Left out: Haydn Quartet 1905 (Spotify only has "Silent Night, Hallowed Night" 2:10 tracks on cylinder and Christmas compilations; could be the Edison rather than the Victor B-2784 version), Crosby 1935 (only 1940s Trotter versions), Chet Baker and Severinsen (no page).
+- **#477 (4)**: Coltrane 1962 (5:24), Waldron solo (6:53), Getz/Barron live March 4, 1991 (7:47), Art Farmer live (9:48, AllMusic snippet date). Left out: the 1957 Prestige first recording (the 17:31 *Interplay* track is not on Spotify), Rubin, Lee, Springs (year only).
+- **#478 (4)**: Fisk Quartet 1909 (2:37), Crosby 1938 (compilation, 2:59), Armstrong *Good Book* (3:09), Clapton (3:32). Left out: Robeson 1926 (several 2:09 to 2:49 versions, none tied to Victor 20068), Goodman 1936 and Dorsey 1941 (compilations, lengths not fitting the sources), Ayler (not found), Apollo Quartette (not found).
+- **#479 (8)**: Pery Ribeiro (2:14), Getz/Gilberto (2:54 single edit), Jobim (2:42), Guaraldi/Sete (5:20), Peterson (3:51), Shepp (8:33), Sinatra/Jobim (3:17), Krall (4:52, `dateIsRelease`). Left out: Ella *Abraca Jobim* (sessions in 1980 and 1981, track not dated).
+- **#480 (5)**: Duchin (compilation, 3:07), Hanshaw (compilation, 2:50), Getz/Mulligan (6:30), Armstrong/Peterson (3:16, `1957`), Sinatra (2:11). Left out: George Hall (not found), Hodges (date inferred only), Ella (range spans 1960-61).
+
+Not first recordings but flagged: #461 Ellington, #469 Kahn, #468 Booze, #463 Dorsey, #477 Farmer use snippets or single pages for the date; #473 Django rests on MusicBrainz alone.
