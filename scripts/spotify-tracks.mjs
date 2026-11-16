@@ -56,6 +56,7 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'lady-bird--dexter-gordon-1969': 'Spotify dates More Power! to 1949; Prestige PR 7680 was recorded 1969-04-02/04.',
   'travelin-light--paul-whiteman-billie-holiday-1942': 'Spotify spells it "Trav\'lin\' Light"; the 1942 side is only on the later Lady Love compilation.',
   'so-what--miles-davis-hague-1960': 'Live 1960-04-09 bonus track on the Kind of Blue Legacy Edition, which keeps the 1959 album date.',
   'white-christmas--bing-crosby-1947': 'Spotify shows a placeholder album date (1945-01-01); the track is titled "1947 Version".',
