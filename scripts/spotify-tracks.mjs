@@ -56,6 +56,9 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'waltz-for-debby--monica-zetterlund-bill-evans-1964': 'Sung in Swedish as "Monicas vals".',
+  'at-the-jazz-band-ball--original-dixieland-jazz-band-1917': 'The 1917 record spells it "At the Jass Band Ball".',
+  'the-peanut-vendor--rita-montaner-1928': 'Spanish title "El Manisero"; the track title adds "- 1928".',
   'anthropology--charlie-parker-1945': 'First issued on Savoy 903 as "Thriving on a Riff"; Spotify has "Thriving From A Riff".',
   'old-folks-at-home--bunny-berigan-1937': 'Berigan\'s record is titled "Swanee River".',
   'pannonica--carmen-mcrae-1988': 'Jon Hendricks lyric version, titled "Little Butterfly".',

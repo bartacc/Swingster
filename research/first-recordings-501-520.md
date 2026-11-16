@@ -2,7 +2,7 @@
 
 LIGHT tier. Data file: [`src/data/songs-501-520.ts`](../src/data/songs-501-520.ts). Written November 2026.
 
-**Status:** no Spotify track has been matched (Spotify matching pending; Spotify was not called). Every song has `recordings: []` marked `// TODO pending Spotify match`; the candidates are in the last section.
+**Status:** Spotify matching done on 2026-11-16 (see "Spotify matching" at the end): 103 recordings across the 20 tunes.
 
 ## Method
 
@@ -354,3 +354,40 @@ Dated candidates: 3 (fewer than 8: this is an obscure Basie/Durham tune; about 8
 - #511: Jack Montrose arrangement date conflict (1954-07-12 vs 08-12); if July 12 is right, it precedes the Brown-Roach quintet.
 - #504: djangopedia separates 1940-10-01 and 1940-12-13 sessions; it calls its own dates unverified.
 - #511 and #512 and #508 and #502 rows marked "album range" give the whole album's dates, not the track's.
+
+
+## Spotify matching
+
+Done 2026-11-16: 126 throttled `tracks:search` queries plus 11 re-searches (no DAILY CAP or RATE LIMITED; every query line was run). Nothing is left to run. Length in brackets is the Spotify length.
+
+### First-recording decisions
+- **#509 All Through the Night:** confirmed. DAHR matrix BS-84773 (Paul Whiteman, Bob Lawrence vocal), recorded 1934-10-26, take 1A, issued on Victor 24770 (release 1934-11-21 per DAHR), https://adp.library.ucsb.edu/index.php/matrix/refer/200018000 and the Victor 24770 page. Data unchanged.
+- **#510 Move:** changed to the **Fats Navarro Quintet, 1948-11-29** (jazzdisco.org: WOR Studios, New York; take D1166-B issued on Dial 1033 in 1949, D1166-A on a 1952 Dial LP). The Royal Roost versions (1948-09-04, 09-18) were first issued on the 1998 reissue, so they do not count. Dial 1033 is listed by jazzdisco without a stated format (probably a 78), and it did exist in 1949. Tune `year` changed to 1948.
+- **#511 Joy Spring:** changed to the **Clifford Brown Ensemble (Montrose arrangement), 1954-07-12**. jazzdisco.org and Jazz Leadsheets give July 12, and Wikipedia's *Arranged by Montrose* page lists 07-12 too; only Wikipedia's *Joy Spring* page says August 12 (an apparent conflation with the August quintet session). First issued by Pacific Jazz in 1955 (EP4-27, LP PJ-19); the quintet's EmArcy MG-36036 followed in 1955 as well. Doubt: the date rests on discographies, not on a label source.
+- **#518 There's No You:** unchanged (Sinatra, Columbia, 1944-11-14). The V-Disc is USA 377 / matrix VP 941, issued February 1945, i.e. after the Columbia record; its 1944-10-11 date comes from MusicBrainz-style data and a 45worlds page that names a CBS dress rehearsal (a broadcast-type recording), and the two sources disagree about the venue. Not citable as a first recording.
+- **#516 Carioca:** changed to the **Edgewater Beach Hotel Orchestra (Harry Sosnik), Victor BS-77169, 1933-12-02**, issued on Victor 24488 (DAHR: https://adp.library.ucsb.edu/index.php/matrix/refer/800042219). The Max Steiner/RKO soundtrack record has only the year 1933 and is not shown to have been issued at the time (Victor's dubbed film side BS-78949 is 1934-01-04). Not on Spotify.
+- Other existing firstRecordings checked as issued at the time: #501 Columbia 701-D, #502 Victor 20-1556 (1944), #503 Decca 2703, #505 Victor 20013, #507 Okeh 8181, #509 Victor 24770, #515 Victor, #520 Decca 1880. Unchanged. #504 (1940), #514 (Gene Greene 1912) and #519 (Montaner 1928) are year-only and were not re-examined.
+
+### Per tune (recordings; first recording on Spotify?)
+- **501 (5; first yes):** Reisman (Jazz Age Chronicles Vol. 6, 1926 compilation [3:17]; medium confidence), Whiteman (Victor 20138 [3:23]; DAHR date 08-11, one 45worlds page says 08-12), Wilson (Music for Quiet Lovers [2:52]), Peterson (A Jazz Portrait of Frank Sinatra [2:35]), Ray Charles (Complete ABC Recordings [5:12]). Left out: Goodman, Kid Ory (no date).
+- **502 (5; first yes):** Ellington (Never No Lament, 1999 remaster [2:48]), Nelson/Newman (Main Stem [6:48]), Hodges (Everybody Knows [3:27], year only), Travis AFB 1958 [3:26], Juan-les-Pins 1966 (Soul Call expanded [4:21]). Left out: Jimmy Smith *Fourmost* (Spotify 6:41; date only from a search snippet with no page to cite), Peterson (no date).
+- **503 (8; first yes):** Crosby (a 1935-39 compilation [3:05]; medium confidence), Silver (Horace Silver Trio with Art Blakey & Sabu [3:01]), Sinatra 1953 (unissued until 2002, Point of No Return expanded [3:19]), Holiday [6:49], Sinatra/May [3:25], Ella Juan-les-Pins 29 July [2:47], Ella/Mercer [2:48], Krall [3:59]. Left out: Shaw/Forrest (no day).
+- **504 (4; first not marked):** Django 1940 (Djangologie Vol. 11 [3:17]; not matched to the October or December session, so not marked first), Django Rome 1949 (Indispensable 1949-50 [4:05]; djangopedia dates "unverified"), Desmond (Pure Desmond [4:25]; WP lists 5:13), Manhattan Transfer "Clouds" (date = release year). Left out: 1946 London, 1953 Paris (no confident track), Peggy Lee, Carter.
+- **505 (4; first yes):** Robeson ("Original Recordings" reissue [2:47]; medium confidence), Armstrong (Louis and the Good Book [3:29]), Odetta (Live from Carnegie Hall [3:09]; medium), Green [9:01]. Left out: Haden/Jones, Lewis, Scott, Jackson (no date).
+- **506 (5; first yes):** Sinatra [2:59], Bennett [3:26], Evans 1967 [4:52], Desmond [4:47], Evans/Getz Antwerp [5:40]. Left out: Evans 1980 Keystone (the Last Waltz track not on Spotify), Lage (no date).
+- **507 (7; first yes):** Williams Blue Five (Armstrong anthology [2:32]), Boswell [2:24], Waller [2:51] (date from a DAHR snippet), Hoosier Hot Shots [2:41], Firehouse Five Plus Two [2:56], Armstrong 1957 [3:37], Dinah Washington [2:38].
+- **508 (3; first yes):** Streisand (album version [3:42]), Ella [3:46], Montgomery [4:20]. Left out: Burrell (the Spotify "People" is on *Soulero*, not *The Tender Gender* session), Burrell Ulm, Ella Carnegie 1973 (not on Spotify), Ellington.
+- **509 (3; first yes):** Whiteman (A to Z compilation [2:44]; medium), Ella [3:17], London [4:33]. Left out: Dorsey Brothers and Rosenthal (not found), Desmond, Haden.
+- **510 (5; first yes):** Navarro (The Navarro Story [2:34]; may be the alternate take D1166-A), Davis Nonet [2:34], Getz Storyville [6:00], Brown/Roach jam session [14:42], Taylor [5:49]. Left out: Royal Roost versions (not found), Getz Hi-Hat and Haig (no sourced date).
+- **511 (7; first yes):** Brown Ensemble (budget West Coast compilation [3:15]; medium), Brown-Roach [6:50], Peterson Opera House [5:33], Burton [3:40], Hubbard 1981 [6:47], Coryell/Remler [5:50], Tyner [4:22]. Left out: Hubbard North Sea (a "Joy Springs" compilation track, not matched), Getz The Dolphin (not on Spotify).
+- **512 (5; first yes):** Evans solo [1:18], Adderley/Evans [5:12], Vanguard take 2 [6:58], Zetterlund [2:47], Bennett/Evans [4:04]. Left out: Evans 1980 (not found).
+- **513 (7; first yes):** ODJB 1917 [2:47], 1918 [2:42] and London 1919 [2:45] (compilations; the 1918 pick is not certain to be the Victor side), Bix [2:49], Spanier (1939-44 set [2:51], DAHR snippet date), Freeman [2:54], Crosby/Armstrong [3:02]. Left out: Hackett (snippet date only).
+- **514 (3; first no):** Berigan [2:50], Armstrong [4:00], Benton (release date). Left out: Gene Greene (not on Spotify), Cooke (the studio take is not on Spotify under a matching title), O'Day.
+- **515 (6; first yes):** Waller (RCA LP issue [3:12]; length differs between Spotify issues, doubt), Boswell [2:56], Sinatra/Riddle [2:25], Crosby/Scobey [3:06], Williams [2:07], Sinatra/Basie [2:34].
+- **516 (4; first no):** O'Farrill [3:07], Astaire [4:47], Hawes [2:24], Gillespie Newport [3:41]. Left out: Edgewater (not on Spotify), Shaw (the track lengths do not fit the Bluebird side), Peterson (same length as the Astaire track, doubtful).
+- **517 (9; first yes):** Mathis [2:41], Cole [2:46], Christy [2:59], Heath [6:29], Lee/Blake [4:52], Vaughan [3:51], Tyner [4:42], Criss [5:38], Gordon [6:08].
+- **518 (8; first yes):** Sinatra (Columbia complete recordings [3:25]), Stafford [3:16], Davis [8:04], Christy (release year only) [2:11], Sinatra 1957 [3:48], Armstrong/Peterson [2:16], Hawkins [3:26], Mathis [3:56]. Left out: Ray Charles, Betty Carter (no date).
+- **519 (4; first yes):** Montaner ("El Manisero - 1928" [2:54]), Azpiazu [3:32], Armstrong [3:26], Kenton [2:44]. Left out: O'Day, Terry (not found on Spotify).
+- **520 (1; first yes):** Basie [2:45]. Left out: Rogers, Roach (not found on Spotify).
+
+Total 103 recordings; 17 first recordings on Spotify (not on Spotify or not identifiable: #504, #514, #516).
