@@ -56,6 +56,9 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'anthropology--charlie-parker-1945': 'First issued on Savoy 903 as "Thriving on a Riff"; Spotify has "Thriving From A Riff".',
+  'old-folks-at-home--bunny-berigan-1937': 'Berigan\'s record is titled "Swanee River".',
+  'pannonica--carmen-mcrae-1988': 'Jon Hendricks lyric version, titled "Little Butterfly".',
   'just-a-sittin-and-a-rockin--duke-ellington-1941': 'Spotify and the Victor label spell it "Just A-Settin\' and A-Rockin\'".',
   'ask-me-now--thelonious-monk-1965': 'The 1965-02-23 take is on the Solo Monk expanded edition, which Spotify dates 1964.',
   'silent-night-holy-night--dave-brubeck-1996': 'Spotify title is "Silent Night".',

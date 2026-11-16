@@ -2,8 +2,7 @@
 
 Data file: [`src/data/songs-481-500.ts`](../src/data/songs-481-500.ts). LIGHT tier. Written November 2026.
 
-**Status:** Spotify matching pending. Every song has `recordings: []` marked
-`// TODO pending Spotify match`; the candidates are in the tables below.
+**Status:** Spotify matching done on 2026-11-16 (see "Spotify matching" at the end). The candidates are in the tables below.
 
 ## Method
 
@@ -414,3 +413,42 @@ Dated candidates: 7 (fewer than 8: about fourteen versions were checked; several
 - #488: Stitt Plays Bird is dated Jan 29, 1963 by Wikipedia but Jan 30 on one liner sheet.
 - #500: DAHR snippet 1942-07-28 for “Sentimental Lady” versus a related take listed on July 27.
 - jazzdisco rows summarised through a fetch tool (Anthropology Gillespie 1946-02-22, Evidence Blackhawk 1960-04-29, Frankie Laine “Shine” 1947) should be re-checked on the page before being copied into the catalog.
+
+## Spotify matching
+
+Done on 2026-11-16: 135 query lines in one throttled `tracks:search` run (no DAILY CAP, RATE LIMITED or QUOTA_EXCEEDED), saved in the scratch folder as search.txt. Candidates without a sourced date were not queried (date-not-found rows, album-year-only rows). 95 recordings were written; every tune has at least 2. Spotify release dates were never used as `recorded`. `tracks:verify -- 481-500`: 95 tracks, 3 title flags (see the end).
+
+Per tune (Spotify album and length in brackets). "Left out" lists candidates that were queried but not matched, or not queried.
+
+- **#481 My Man's Gone Now (7)**: Jepson, FIRST (Highlights from Porgy and Bess, 4:04); Anne Brown (An Original Cast Album, 4:01); Ella Fitzgerald and Louis Armstrong (Porgy & Bess, 4:04; year only, album sessions); Miles Davis (Porgy and Bess, 6:14); Bill Evans Trio (Sunday At The Village Vanguard, 6:21); Nina Simone (Sings The Blues, 4:15; sessions straddle 1966-67, so the album release year is used with `dateIsRelease`); Mulgrew Miller (Work!, on the Chapters 1 & 2 reissue, 6:00). Left out: Miles Davis 1981 (Spotify's track is a Kix Club, Boston, June 1981 recording, which does not match the Avery Fisher Hall date in the notes).
+- **#482 Runnin' Wild (6)**: Original Memphis Five, FIRST (Collection Vol. 1, 2:56; label not named by the compilation); Nora Bayes (vaudeville compilation, 2:45); Ellington Jungle Band (Creole Rhapsody, 2:40); Lunceford (Essential Masters, 3:13); Goodman Quartet (Essential Benny Goodman, 2:37); Ella Fitzgerald (Rhythm Is My Business, 2:43). Left out: Patricola, Ted Weems (not on Spotify under these names), Teddy Wilson 1945 (only unrelated 1950s versions found).
+- **#483 Anthropology (2)**: Parker, FIRST, as "Thriving From A Riff" (Savoy compilation, 2:58; take not identified); Gillespie 1946 (Essential Dizzy Gillespie, Take 1, 2:38). Left out: the Parker live versions (1949 Roost, 1950 Birdland, St Nick's, Sweden) and the 1951 Birdland concert, since the Spotify hits could not be tied to those dates, and Claude Thornhill and others with no dated source.
+- **#484 Misterioso (7)**: Monk, FIRST (Genius Of Modern Music Vol. 1, 3:20); Rollins (Volume Two, 9:24); Monk Five Spot 1958 (10:53); Monk at the It Club (Complete, 8:22; Oct 31 or Nov 1, year only); Lovano (Hometown Sessions, 5:48); Motian (Misterioso, 6:55); Frisell/Carter/Motian (6:36). Left out: Monk at the Jazz Workshop (search returned only the It Club track).
+- **#485 When the Sun Comes Out (6)**: Dorsey/O'Connell, FIRST (The Very Best Of, 3:24; year only); Tormé (Dek-Tette remaster, 3:18); Christy (Gone For The Day, 3:08); Streisand 1963 (Second Album, 3:21); Turrentine (The Spoiler, 6:00); Pepper (Winter Moon, 5:49). Left out: Helen Merrill and Ella Fitzgerald (found on Spotify, but the album sessions span two years and the notes do not say which session holds the track), Goodman/Forrest (not queried).
+- **#486 Am I Blue (5)**: Ethel Waters, FIRST (Complete Jazz Series 1926-1929, track titled "Am I Blue (05-14-29)", 3:16); Noone (Jimmie Noone 1929, 3:31); Holiday (Complete on Columbia, 2:50); Ray Charles (The Genius of Ray Charles, 3:39; album sessions May and June 1959, so year only); Grant Green (Am I Blue, 6:56). Left out: Hanshaw (three Hanshaw versions on Spotify, none tied to the Columbia take).
+- **#487 I've Got a Crush on You (9)**: Lee Wiley 1939, FIRST (Sweet And Lowdown, 3:15, compilation); Fitzgerald/Larkins (Ella Sings Gershwin, 3:16); Wiley 1950 (Night in Manhattan, 3:26); Dinah Washington (In the Land of Hi-Fi, 3:03); Thad Jones (Magnificent Thad Jones Vol. 3, 7:36); Fitzgerald 1959 (Gershwin Song Book, 3:30); Lockjaw Davis (Jawbreakers, 5:54); Zoot Sims (and the Gershwin Brothers, 3:01); Stacey Kent (Dreamsville, 4:43). Left out: Vaughan 1946 and Sinatra 1947 (Spotify has only later versions), Peterson 1952 (only a Bill Henderson album), Chris Connor and Dorothy Dandridge (not queried).
+- **#488 Parker's Mood (5)**: Parker, FIRST (Savoy 10-inch LP Collection, 3:04; take not identified); King Pleasure (King Pleasure Sings, 2:58); Stitt (Stitt Plays Bird, 4:18); Hargrove/McBride/Scott (Parker's Mood, 4:19); Parlan (In Copenhagen, 5:29). Left out: Parker 1950 New Brunswick (the Stash album is not on Spotify), Eddie Jefferson (date only a range).
+- **#489 Manhattan (3)**: Wiley (Night in Manhattan, 3:25); Fitzgerald (Rodgers and Hart Song Book, 2:53); Bennett (3:16). Left out: Ben Selvin 1925 (FIRST; two Spotify hits, neither tied to Columbia 422-D) and Paul Whiteman 1925 (no session date).
+- **#490 Manteca (4)**: Gillespie 1947, FIRST (Essential Dizzy Gillespie, 3:06); Newport 1957 (7:11); Carnegie Hall 1961 (6:26); Montreux 1980 (9:26). Left out: Pasadena 1948 and Paris 1973 (no distinct Spotify track), "Manteca Theme" on Afro (Spotify dates the album 1954-01-26, before the 1954-05-24 session in the notes, so the session date looks wrong).
+- **#491 If Dreams Come True (3)**: Chick Webb, FIRST (Introducing Chick Webb, 3:23, matches the DAHR length); Goodman (King of Swing, 3:08); Teddy Wilson/Holiday (Complete on Columbia, take 1, 3:03). Left out: Goodman's Carnegie Hall concert (not found).
+- **#492 Old Folks at Home (2)**: Berigan, as "Swanee River" (Bunny, 2:25); Armstrong and the Mills Brothers (Decca Singles Vol. 2, 2:18). Left out: Weaver 1895 (FIRST; not on Spotify), Brubeck 1959 (only a 101 Strings album returned).
+- **#493 Panama (5)**: NORK/Friars, FIRST (Complete Recordings 1922-1925, 2:39); Luis Russell (The Luis Russell Story, 3:15); Bunk Johnson (Superior Jazz Band, 2:56); Armstrong All Stars (New Orleans Nights, 5:04); Boilermaker (Panama, 6:57). Left out: Big Chief Jazz Band 1955 and Chris Barber 1991 (not found).
+- **#494 Pannonica (7)**: Monk, FIRST (Brilliant Corners, 8:49); Monk solo SF (Remastered 2026, 3:52); Monk Tokyo (7:45); Corea (3:00); Flanagan (Thelonica, 7:02); Motian (3:51); McRae as "Little Butterfly" (5:14). Left out: Monk 1964 (only a re-take, 9:02), Rosenwinkel (the date is disputed, 1995 or 1996).
+- **#495 In Walked Bud (4)**: Monk, FIRST (Genius Of Modern Music Vol. 1, 2:54); Blakey/Monk (Deluxe Edition); Monk Five Spot (11:22); Palmieri (5:59). Left out: Underground and the McRae live track (dates are album-wide ranges).
+- **#496 My Buddy (4)**: Harry James/Sinatra (2:53); Crosby (3:08); Chet Baker (Chet Baker Sings, 3:19); Getz/Tjader (5:15). Left out: Henry Burr 1922 (FIRST; the Spotify tracks are not tied to the 1922 Victor).
+- **#497 Evidence (5)**: Monk/Jackson, FIRST (Milt Jackson And The Thelonious Monk Quintet, 2:34); Blakey/Monk (6:42); Monk Five Spot (OJC, 10:17); Monk Tokyo (7:51); Jaki Byard (The Jaki Byard Experience, 4:24). Left out: Carnegie Hall 1957, Blackhawk 1960, It Club and Jazz Workshop 1964 (no matching Spotify track), Marsalis (album sessions in 1993 and 1994).
+- **#498 Shine (3)**: Armstrong 1931, FIRST (budget compilation Saga Jazz, 3:24; less certain); Crosby/Mills Brothers (Chronological Vol. 1, 3:24); Laine (Mercury Years, 2:53; date from a snippet). Left out: Ella Fitzgerald 1936 (two Spotify compilations, neither tied to Decca 1062), Hodes and Nicholas (not found).
+- **#499 Bye Bye Blues (3)**: Fred Hamm, FIRST (Bye Bye Blues, 3:18; year only); Peggy Lee (Miss Peggy Lee, 2:50); Crosby/Armstrong (Bing & Satchmo, 3:48). Left out: Julie London (album sessions 1956-57), Bert Lown (no date).
+- **#500 I Didn't Know About You (5)**: Ellington/Hodges "Sentimental Lady", FIRST (BD Music Presents Johnny Hodges, 3:05, budget compilation); Christy (Misty Miss Christy, 2:51; sessions span 1955-56, so the 1956 release year is used with `dateIsRelease`); Abbey Lincoln (2:47); Fitzgerald/Ellington (4:10; year only); Burrell (5:09). Left out: Ellington/Sherrill 1944 (only an undated 2026 compilation), Jo Stafford 1960 (no session date).
+
+### First-recording decisions
+
+- **#486 Am I Blue**: refined from "1929" to 1929-05-14. DAHR (matrix W148532, Columbia 1837-D, New York) states the date; a second listing repeats it. Still `earliest-known`.
+- **#492 Old Folks at Home**: unchanged (A. C. Weaver, 1895-03-30). Wikipedia names Len Spencer in 1892, but a search found no page giving the issue or a session, only a year in a notable-recordings list, so it is not counted.
+- **#500 I Didn't Know About You**: now the instrumental "Sentimental Lady" (Ellington, Johnny Hodges feature), Victor matrix BS-074782, 1942-07-28 in Chicago (DAHR), issued on Victor 20-1528 in 1943. The 1944 Joya Sherrill recording is the first with lyrics and is described in the note. The tune's `year` stays 1944 (the song).
+- **#491 If Dreams Come True**: checked: Chick Webb's Columbia W152686 (1934-01-15) was issued on Columbia 2883-D, as "When Dreams Come True"; unchanged.
+- Other existing first recordings (#481 Victor 11881, #483 Savoy 903, #484 Blue Note 560, #488 Savoy 936, #490 Victor 20-3023, #494 Riverside, #495 Blue Note 548, #497 Blue Note 549, #498 OKeh 41486, #499 Victor 19662) were all issued at the time. #482, #485, #489, #493 and #496 were year-only 78 issues.
+
+### Checks
+
+`tracks:verify` title flags, justified: `anthropology--charlie-parker-1945` (first issued as "Thriving on a Riff", Spotify "Thriving From A Riff"); `old-folks-at-home--bunny-berigan-1937` (Berigan's record is titled "Swanee River"); `pannonica--carmen-mcrae-1988` (Jon Hendricks's lyric version, "Little Butterfly").
