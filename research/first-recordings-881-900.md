@@ -81,7 +81,7 @@ Dated candidates: 6 (fewer than 8: searched the Gillespie/Parker live and Savoy 
 | Ben Bernie Orchestra | | date not found (not counted) | | | *Dinah* | | Dance band |
 | Dick Hyman | | date not found (not counted) | | | *Stompin' at the Savoy* | | Jazz organ |
 Dated candidates: 8
-- **Extended research:** DAHR pages return 403 to direct fetches, so the two DAHR rows (Savitt, Phillips) rest on search-result snippets that showed the date; the Phillips URL is the one returned by the search (host adpprod2). Wikipedia's song article lists no earlier recording; the 1935 "Now I Lay Me Down to Weep" version was never recorded.
+- **Extended research:** DAHR pages return 403 to direct fetches, so the two DAHR rows (Savitt, Phillips) rest on search-result snippets that showed the date; the Phillips URL came from a search result on an alternate DAHR host and is cited on the main host. Wikipedia's song article lists no earlier recording; the 1935 "Now I Lay Me Down to Weep" version was never recorded.
 
 ### 883. Goin’ Out of My Head
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
