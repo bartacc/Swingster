@@ -1,6 +1,6 @@
 # Research notes: first recordings and recording dates (#521–#540, LIGHT tier)
 
-Data file: [`src/data/songs-521-540.ts`](../src/data/songs-521-540.ts). Written November 2026. Spotify matching pending; every song has `recordings: []` with a TODO.
+Data file: [`src/data/songs-521-540.ts`](../src/data/songs-521-540.ts). Written November 2026. Spotify matching done 2026-11-17 (see the last section).
 
 ## Method
 
@@ -247,3 +247,33 @@ Dated candidates: 7 (fewer than 8: Mel Tormé & Frances Faye (Bethlehem), Harry 
 | Les Paul & Mary Ford | | 1951 | Wikipedia | Capitol | | | pop-jazz |
 | Benny Carter & Oscar Peterson | Carter as, Peterson p, Joe Pass g, Dave Young b, Martin Drew d | 1986-11-14 | Wikipedia (same page) | Pablo 2310-926 | Benny Carter Meets Oscar Peterson | | mainstream |
 Dated candidates: 11. No first-recording change.
+
+## Spotify matching
+
+Done 2026-11-17: 138 throttled `tracks:search` queries (one network timeout, retried by the script), no re-searches, no daily-cap or rate-limit stop. `tracks:verify -- 521-540` reports 0 recordings needing attention. 100 recordings written: #521 5, #522 5, #523 7, #524 3, #525 3, #526 7, #527 4, #528 6, #529 4, #530 4, #531 7, #532 5, #533 4, #534 5, #535 3, #536 5, #537 8, #538 2, #539 5, #540 8. Dates always come from the cited session source, never from Spotify's release date. Queries that returned nothing: 521 Harry James, 523 Chet Baker/Lee Konitz and Dolo Coker, 525 Niesen/Lombardo/Gibbons, 527 Hargrove, 528 Calloway, 529 Gordon, 530 Lamour/Kyser/T. Dorsey/J. Dorsey/Boswell, 532 J.J. Johnson, 534 Crosby, 535 Oliver Nelson, 538 Tuskegee/Seagle, 540 Ray Miller.
+
+First-recording decisions: #526 Tibbett: Wikipedia says 1935-10-09, DAHR (Victor CS-95370, issued on Victor 11877 in 1936) says 10-10, so only 1935-10 is given; it was issued, so it stays. #535 Basie/Rushing: SecondHandSongs (snippet) 1941-04-10 plus honkingduck's Okeh 6244 matrix WC3681 give the day; the unconfirmed 1939-02-13 listing is left aside. #539 Tibbett/Jepson: DAHR matrix CS-95388, 1935-10-14, issued Victor 11879 (12/1935), confirming Castalbums. #532: Wikipedia's Lewis/Distel dates (1956-12-04/07) are used; the 1957-02-21 library date stays unconfirmed. First recordings on Spotify: #521, #522, #523, #526, #528, #529 (budget compilation), #530, #531, #534, #535, #536, #537, #539. Not on Spotify (or not safely matched): #524 Nat King Cole (only the 1961 re-recording seems present), #525 Niesen, #527 Crosby, #532 J.J. Johnson, #533 João Gilberto (only "Ultimate Mix" or compilation copies), #538 Tuskegee, #540 Ray Miller.
+
+Matched (album, length) and left out:
+- #521: Bailey (Complete Jazz Series 1939-1940, 3:11; title carries 01-25-40), Shaw/Horne (The Essential Artie Shaw, 3:05), Coltrane (Standard Coltrane, 9:14), Sinatra (Come Swing with Me!, 1:59), Quebec (Blue and Sentimental, 7:04). Not found: Harry James.
+- #522: Newman (All I Wanna Do Is Swing, 2:41; that it is the same tune as Basie's rests on the freddiegreen.org listing), Basie (April in Paris, 5:15), Vaughan/Basie (Count Basie/Sarah Vaughan expanded, 3:10; date 1961-01 from a Minn snippet), Ellington/Basie (First Time!, 4:52), Harry James (The King James Version, 4:11). Left out: Manhattan Transfer (undated).
+- #523: Parker (Bird: The Complete Charlie Parker on Verve, 2:42), Mobley (Messages, 1976 Prestige set, 7:32), Smith (House Party, 15:09), Adderley (Poll-Winners, 3:54), Jordan (Spellbound, 8:30), Moody (Moody and the Brass Figures, 3:51), Marsalis (Live at Blues Alley, 14:36). Not found: Baker/Konitz, Coker.
+- #524: Bennett (The Movie Song Album, 3:37, 1965-12-27), Davis Jr. (Nat Cole Song Book, 2:40), Jackson (HIStory, 4:56). Left out: Nat King Cole (Spotify lengths 2:51-2:53 on 1961-era compilations; the 1961 Cole Story is a re-recording), Bennett 1959 single (conflicting snippet).
+- #525: Webster (Music for Loving, 3:07), Golson (Benny Golson's New York Scene, 4:20), Vaughan (You're Mine You, 3:58). Left out: Niesen, Lombardo, Gibbons (not found).
+- #526: Tibbett (Naxos Tibbett: De Glory Road, 4:08), Sinatra (In the Wee Small Hours, 3:17), McRae (Torchy!, 2:37, DAHR matrix 89095, 1955-12-29), Farmer (2:59), Jordan (6:28), Tjader (3:08), Jarrett (Tokyo '96, 9:55 medley). Left out: Sarah Vaughan (Close to You, year-only Presto snippet with no URL).
+- #527: Sinatra (Close to You and More, 3:34), Holiday (Lady in Satin, 4:03), Coltrane (Ballads, 2:45, 1961-12-21 session with Reggie Workman), Jarrett (Deer Head Inn, 7:47). Left out: Crosby (no certain 1935 Decca copy), Hargrove (not found).
+- #528: Merman (Naxos It's De-Lovely, 3:30), Armstrong (Best of the Complete RCA Victor Recordings, 3:01), Wiley (Stormy Weather: Music of Harold Arlen 1933-1945), Teagarden/Goodman (Father of Jazz Trombone, 3:15), Holiday (Complete Commodore, 2:51), Tjader (3:41). Left out: Calloway (not found), Tatum 1955 (only a Solo Masterpieces copy, track date unverified).
+- #529: Powell 1946 (budget compilation, 3:02; credit names Sonny Stitt), Mobley (Messages, 6:59), Blakey/Powell (Paris Jam Session, 11:38), Powell Trio (Bouncing with Bud, 6:00). Left out: Powell 1949 Blue Note (only unlabelled trio copies of 3:03), Gordon (not found).
+- #530: Bailey (Complete Jazz Series 1939, 3:11; title carries 04-24-39), Miller (Glenn Miller 1939, 2:31), Baker (Expanded Edition, 2:33), Hartman (2:44). Left out: Lamour, Kyser, T. Dorsey, J. Dorsey, Boswell (not found).
+- #531: Bernie (Top 75 Classics, 2:44), Ipana (2:50), Holiday/Wilson (Complete Jazz Series 1936-1937, 3:09), James/Haymes (Complete Columbia Recordings, 2:41), Clark (3:21), Coltrane (8:09), Hawkins (At Ease RVG, 6:38).
+- #532: Newborn (Here Is Phineas, 6:45), Lewis/Distel (Afternoon in Paris, 9:17), Golson (6:53), Lewis/Dolphy (Wonderful World of Jazz, 9:58), Rollins (Now's the Time, 2:43). Not found: J.J. Johnson.
+- #533: Getz/Byrd (Jazz Samba, 6:13), Gillespie (New Wave!, 5:14), Jones (Big Band Bossa Nova, 2:04), Fitzgerald/Pass (5:03). Left out: Gilberto (only a remix or compilations), MJQ/Almeida (original Collaboration album not on Spotify; compilation copies 5:08).
+- #534: Stone/Bowlly (Al Bowlly Collection, 2:42), Holiday (Complete Jazz Series 1935-1936, 3:01), Lee (Jump for Joy, 2:43), Carter (2:03), O'Day (2:28). Left out: Crosby (not found), Holiday 1954 (not found).
+- #535: Basie/Rushing (Coming Out Party 1940-1942, 3:25), Turner/Slack (Mr. Five by Five singles, 2:59), Basie/Williams/LH&R (Sing Along with Basie, 4:14). Left out: Oliver Nelson (not found), Joe Williams 1973 live (no citable page).
+- #536: Reisman (Leo Reisman Hits Collection, 3:03), Rollins (3:06), Manne/Freeman (The Three & The Two, 3:48; lower confidence), Fitzgerald (2:46), Clark (7:55). Left out: Como 1948 (copies look like the film version).
+- #537: Davis 1954 (Blue Haze, 4:01), Getz (7:36), Davis 1956 (Workin', 7:13), Ammons (13:00), Garland (5:15), O'Day (2:52), Davis 1964 ("Four" & More, 6:20), Rollins (7:19). Left out: Plugged Nickel and Café Bohemia sets (not found).
+- #538: Armstrong/Decca Mixed Chorus 1938 (expanded Louis and the Good Book, 3:12; DAHR snippet), Armstrong/Sy Oliver 1958 (3:02; day disputed, month only). Left out: Tuskegee, Seagle (not found), Shaw 1941 (undated), Horne (no certain copy), Deep River Boys (Oslo live, not matched).
+- #539: Tibbett/Jepson (Porgy and Bess: Original Broadway Recordings, 4:54), Duncan/Brown (same album, 4:26), Fitzgerald/Armstrong (5:28), Davis/Evans (5:10), Peterson (3:31). Left out: Belafonte/Horne, Peterson/Pass (not found).
+- #540: Whiteman (compilation, 3:18, of uncertain provenance), Comedian Harmonists (3:11), Goodman Quartet (3:23), T. Dorsey/Sinatra (3:00), Belafonte (2:17), Davis sextet (Miles Davis and Horns, 3:02), Les Paul/Mary Ford (2:00), Carter/Peterson (4:52). Left out: Ray Miller (not found), Oscar Peterson/Roberts (CBC transcription, not on Spotify).
+
+Doubtful: #522 Newman (same tune?), #522 Vaughan and James (snippet dates), #529 Powell 1946 (budget compilation), #536 Manne/Freeman, #540 Whiteman, #524 Davis Jr. (year-only). No KNOWN_OK entries were needed. The song fact in #539 that Fitzgerald and Armstrong recorded it "in 1959" follows Wikipedia's song article; the album article says 1957.
