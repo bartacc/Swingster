@@ -56,6 +56,7 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'you-must-believe-in-spring--jacques-revaux-1967': 'French original, titled "Chanson de Maxence".',
   'how-insensitive--stan-getz-luiz-bonfa-1963': 'Track uses the Portuguese title "Insensatez".',
   'how-insensitive--jobim-1963': 'Spotify title is "Insensatez - Instrumental".',
   'upper-manhattan-medical-group--duke-ellington-dizzy-gillespie-1959': 'Spotify title is "U.M.M.G. (feat. Dizzy Gillespie)".',

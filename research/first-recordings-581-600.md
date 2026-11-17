@@ -1,7 +1,7 @@
 # Research notes: first recordings and recording dates (#581–#600, LIGHT tier)
 
 Data file: [`src/data/songs-581-600.ts`](../src/data/songs-581-600.ts). Written November 2026.
-**Status:** Spotify matching pending; every `recordings` list is empty, marked `// TODO pending Spotify match`.
+**Status:** Spotify matching done for #581-#599 on 2026-11-17 (see the last section); #600 is pending (quota), marked `// TODO pending Spotify match`.
 
 ## Method
 - Credits: JazzStandards.com stub pages (local page text). None of these 20 tunes has a ClassicJazzStandards.com page.
@@ -278,3 +278,38 @@ Blank cells = not found in a source read. "First?" marks the `firstRecording` en
 - 590: Dated candidates: 6 (fewer than 8: about 15 versions tried, including Wes Montgomery, Dinah Washington, Marian McPartland, Sammy Davis Jr., Bill Doggett, Ray Charles, Johnny Hodges, Bing Crosby; none gave a sourced per-track session date)
 - 596: Dated candidates: 3 (fewer than 8: the 1967 film recording has no session date, Streisand's 2009 track and other covers had no per-track dates, and jazzdisco.org lists only the two Bill Evans sessions; the song is a 1967 relyricization with few early recordings)
 - 599: Dated candidates: 5 (fewer than 8: about 12 versions tried, including Kai Winding, Claude Bolling, Eddie Jefferson, Silver's own live albums (not on Newport '58 or June 1977); no sourced dates for the rest)
+
+## Spotify matching
+Done 2026-11-17 with 146 throttled `tracks:search` queries (no re-searches). Spotify's daily quota ran out (`RATE LIMITED (QUOTA_EXCEEDED)`, retry after 2026-11-18 13:08) during query 147, so the last 11 lines are unrun and saved in order in the scratchpad file `match/581-600/remaining.txt`: Babs Gonzales, Kenny Burrell and Oscar Peterson (Tokyo) for #599, and all eight #600 lines (Jack Jackson, Bowlly/Noble, Little Ramblers, Red Allen, Three Sounds, Lombardo, Crosby, Ammons). #600 keeps `// TODO pending Spotify match`. Total matched: 97 recordings.
+
+First recordings
+- #582: kept Chester Gaylord (1929-08, earliest-known). Ben Selvin (Columbia W148870, 1929-08-13) is the earliest exactly dated version, but Gaylord and Haring are month-only and could be earlier. None is on Spotify (Selvin only on a junk 2026 album, Haring on a budget album).
+- #585: changed to Herman Waldman Orchestra / Gene Harvey, Victor BVE-82792, 1934-04-03, issued on Bluebird B-5437 on 1934-04-18 (DAHR via search results). Not on Spotify. Ellington's own side was not matched: Spotify has only the "Ellington In Order" take 1 and take 2 tracks and the issued take could not be told.
+- #588: kept Garcia Swing Band, 1936-02-28 (Bluebird B-6303, issued 1936-03-11 per DAHR). Roy Eldridge's Decca side of 1936-02-05 was rejected and unissued, so it does not count; Fletcher Henderson (1936-03-27) is later than Garcia.
+- #593: changed from Florence Millett (1918) to Ted Weems, Victor, 1923-11-20. The grainger.de page shows Millett only on the 1918 sheet-music cover and no record was found, so there is no sign she was issued.
+- #600: changed to Jack Jackson Orchestra, Gramophone 0EA1953, 1935-08-14, issued on Victor 25152 (DAHR). Not yet searched (quota).
+- Others: first recordings on Spotify for #581 (Waller), #584 (Clinton), #587 (Parker), #588 (Garcia), #589 (Harmony Eight), #590 (Dorsey/Sinatra), #591 (Kert), #593 (Weems), #594 (Bailey), #595 (Miller), #596 (Revaux, soundtrack), #597 (Basie), #598 (Jack Smith), #599 (Silver). Not found on Spotify: #582, #583 (Dajos Béla; the Spotify hit is a different recording with Alfred Strauss), #585, #592, #600 (not run).
+
+Per tune (matched / left out)
+- 581 (7): Waller (1934-1935 chronological set, 2:40), Monk 1964 (It's Monk's Time, 9:55), Tormé/Paich (Dek-Tette remaster, 3:05), Jimmy Smith (5:14), Peterson solo (2:05; 2014 My Favorite Instrument Vol. IV, labelled live, moderate confidence), Manone (1994 Collection Vol. 4, 2:47), Mills Brothers (Chronological Vol. 4, 3:01). Left out: Monk solo 1956 and Art Tatum broadcast (no Spotify track).
+- 582 (3): Holiday/Commodore 1944-03-25 (2:47), Miles Davis 1955 (4:41), Shirley Horn (3:23). Left out: Gaylord, Selvin, Arden-Ohman, Ballew, Haring (not on Spotify or only on junk albums).
+- 583 (8): Reisman (2:58), Armstrong (3:16), Crosby/Arnheim (3:23), Prima (medley, 4:44), Monk 1954 (2:58), Monk 1962 (2:27), Monk Olympia 1961 (Monk in France, 1:42), Vaughan (4:15). Left out: Dajos Béla (see above).
+- 584 (8): Clinton/Wain (2:33), Ella/Webb (3:01), Basie/Humes (2:56), Peggy Lee 1953 (2:08), Mulligan/Baker (4:14), Gillespie (6:01), O'Day (2:54), Peterson (3:55, unissued until 1997).
+- 585 (2): Tatum solo 1934-08 (2:47), Tommy Dorsey 1938-10-31 (3:07). Left out: Ellington (take unclear), Carter/Peterson strings 1952 (two near-identical Verve tracks, one an alternate), Benny Carter 1940 (only budget/uncertain albums), Dizzy Paris 1952 (Spotify tracks look like the studio Blue Star session), Waldman, Warnow (not found).
+- 586 (4): Goodman 1938 (3:36 on Centennial Collection, a little long for a 78; moderate), Peggy Lee 1958-05 (2:16), Les Brown 1953 (3:18), Brubeck COP 1953 (7:22 on a 1949-1953 set). Left out: Herman and Barnet 1938 (ambiguous compilations), Cain/Ventura (only a live 1949 Pasadena track), Granz Jam Session and both Parker items (only different live tracks).
+- 587 (2): Parker 1951-03-12 (3:03), Art Farmer/Jim Hall (5:01). Left out: Parker live items (no matching Spotify track), Farmer Half Note (no hit).
+- 588 (6): Garcia (2:49), Waller (2:50), Teddy Wilson 1936-03-17 (2:46), Fletcher Henderson (3:00), Andy Kirk 1936-03-07 (2:43), Ellington 1962 (3:06). Left out: Goodman (lengths 3:32-3:37 across Spotify items and a Septet label on one; session identity unclear), Haymes (not found).
+- 589 (6): Harmony Eight (3:04), Armstrong 1930 (3:16, moderate), Goodman 1935 (2:20), Robeson 1939 (2:53), Armstrong 1957 (3:54), Hirt 1962 (2:57). Left out: Whiteman (ambiguous), Ellington 1933 (take/credit unclear), Bechet (hit was a 1931-37 recording).
+- 590 (6): Dorsey/Sinatra (3:43), Rollins (2:24, date inferred), Sinatra 1955 (3:33), Basie 1963 (3:07), Morgan 1989 (6:36), Freddy Cole 2005 (6:56).
+- 591 (7): Kert cast album (2:37), Mathis (3:47), Brubeck (3:15, CD edition of the Bernstein album), Kenton (4:24), Hawkins/Webster (6:31), Cal Tjader (2:49), Peterson (4:53). Left out: Previn (no hit).
+- 592 (4): Bill Evans 1961 (take 2 album version, 5:04) and Town Hall 1966 (6:52), Anita O'Day 1955 (2:40), Petrucciani 1986 (7:36). Left out: Fisher (no hit), Lewis James (only budget albums), Crosby 1944 (no hit), Evans 1968/1979 (the search returned only the 1961 remasters).
+- 593 (6): Weems (3:02), Waller (3:30), Goodman (3:27), Henderson 1924 (3:01, compilation, moderate), Bix (2:58), Moten (3:04). Left out: Millett (no record), Ted Lewis (1930/1931 conflict).
+- 594 (6): Bailey (3:08), Bert Lown (3:06), Lee Sims (3:08, compilation, moderate), Henderson (3:23), Flanagan/Burrell (7:15), Lee Wiley (3:03). Left out: Noble/Bowlly (lengths 3:12 and 3:21 conflict), Blake (no hit).
+- 595 (8): Miller (2:49), Dinah Shore (2:39), Alvino Rey (3:14), June Christy (1:36, dated by 1956 release), Turrentine (7:13), Montgomery (Boss Guitar, 4:51), Rollins (2:59), Konitz (10:55). Left out: Herman (no hit), Astaire (film version unclear).
+- 596 (4): Revaux soundtrack (3:54, release year), Bennett/Evans (5:46), Evans trio (5:43), Morgan (6:37).
+- 597 (3): Basie (3:07), Peterson (3:39), Jim Hall (5:45). Left out: Calloway, Miller, Tatum, James (compilation tracks whose session could not be tied), Herman (no hit).
+- 598 (5): Jack Smith (3:35), Irving Kaufman (2:59), Ruth Etting (3:21), Eldridge (3:32), Ella Fitzgerald (2:30). Left out: Farrell, Regent Club (not found).
+- 599 (2): Silver (4:18), Jimmy Smith live (11:45). Unrun: Gonzales, Burrell, Peterson Tokyo.
+- 600 (0): not run.
+
+Verify exception needed: `you-must-believe-in-spring--jacques-revaux-1967` (the song was recorded as "Chanson de Maxence", its French original).
