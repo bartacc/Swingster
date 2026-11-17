@@ -327,7 +327,7 @@ Dated candidates: 9 (4 from search snippets: Fargo, Olympia, Jazz à Juan, Thiel
 | Noble Sissle Sizzling Syncopators | | Jan 1921 (day unconfirmed) | search snippet (earlier) | Pathé 20493 | | | Early jazz |
 | Fats Waller | | 1927-01-14 (snippet) | DAHR Victor matrix BVE-37359 https://adp.library.ucsb.edu/index.php/matrix/refer/800011613 | Victor 23260 | (Fats Waller early recordings compilations) | | Stride/early jazz |
 | Seger Ellis | | 1931-02-17 (New York; snippet) | DAHR Brunswick matrix E36085 https://adp.library.ucsb.edu/index.php/matrix/refer/2000233253 | Brunswick 6050 | | | Vocal/piano |
-| Little Ramblers (Fred McElmurry) | | 1935-07-31 (New York; snippet) | DAHR Victor matrix BS-92797 https://adpprod1.library.ucsb.edu/index.php/matrix/refer/200020711 | Victor/Bluebird | | | Swing |
+| Little Ramblers (Fred McElmurry) | | 1935-07-31 (New York; snippet) | DAHR Victor matrix BS-92797 https://adp.library.ucsb.edu/index.php/matrix/refer/200020711 | Victor/Bluebird | | | Swing |
 | Billie Holiday with Benny Carter All Star Orchestra | Billie Holiday voc, Benny Carter as/cl, Bill Coleman tp, Georgie Auld ts, Sonny White p, Ulysses Livingston g, Wilson Myers b, Yank Porter d | 1940-10-15 (take 1 listed; Columbia matrix 28875) | musicfactsdb https://musicfactsdb.com/Recording/Index/16504200 | Okeh/Columbia (take 1 first issued 1972) | The Quintessential Billie Holiday, Vol. 9 (1940-1942) | 3:16 (take 1) | Vocal jazz |
 | Harry James | | | | | I’ve Heard That Song Before (last.fm lists Loveless Love 2:25) / Bandstand Memories | | Swing (date not found) |
 | Casa Loma Orchestra | | | | | Essence of Swing | | Swing (no version confirmed) |

@@ -574,7 +574,7 @@ export const songs: Song[] = [
         genre: 'Mainstream jazz',
         style: 'Organ pop-jazz',
         note: 'Decca matrix L 12456; the date comes from a DAHR search snippet.',
-        sources: ['https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000342897'],
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000342897'],
       },
       {
         id: 'deep-purple--carol-sloane-1961',
@@ -618,7 +618,7 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-2/allgodschillungotrhythm.htm' },
       wiki('All_God%27s_Chillun_Got_Rhythm'),
       { label: 'UCSB DAHR: Master matrix M520 (Ivie Anderson)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000668042' },
-      { label: 'UCSB DAHR: Decca matrix DLA 728 (Jimmy Dorsey), search snippet', url: 'https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000267151' },
+      { label: 'UCSB DAHR: Decca matrix DLA 728 (Jimmy Dorsey), search snippet', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000267151' },
     ],
     recordings: [
       {
@@ -632,7 +632,7 @@ export const songs: Song[] = [
         style: 'Big band',
         isFirstRecording: true,
         note: 'Decca matrix DLA 728, take A; the date rests on one DAHR search snippet, and the Spotify track is a mono compilation cut (2:53) that fits a 78.',
-        sources: ['https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000267151'],
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000267151'],
       },
       {
         id: 'all-gods-chillun-got-rhythm--ivie-anderson-1937',

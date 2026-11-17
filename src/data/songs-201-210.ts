@@ -616,7 +616,7 @@ export const songs: Song[] = [
         genre: 'Early jazz',
         style: 'Classic blues',
         note: 'The song’s first hit, from Bessie Smith’s first year of recording.',
-        sources: ['https://adpprod2.library.ucsb.edu/index.php/matrix/refer/2000028719'],
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000028719'],
       },
       {
         id: 'baby-wont-you-please-come-home--mckinneys-cotton-pickers-1930',

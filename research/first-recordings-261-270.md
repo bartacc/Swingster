@@ -196,7 +196,7 @@ Dated candidates: 9 (Herbert and Martin rows are snippet-only).
 ### 268. Margie
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
-| Rega Dance Orchestra **FIRST (earliest-known)** | | 1920-10 | [DAHR](https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000199900) (OKeh S-7615); Wikipedia agrees | OKeh 4211 | | ~3:00 | dance band |
+| Rega Dance Orchestra **FIRST (earliest-known)** | | 1920-10 | [DAHR](https://adp.library.ucsb.edu/index.php/matrix/refer/2000199900) (OKeh S-7615); Wikipedia agrees | OKeh 4211 | | ~3:00 | dance band |
 | Original Dixieland Jazz Band | J. Russel Robinson | 1920-12-01 | [DAHR](https://adp.library.ucsb.edu/index.php/matrix/refer/700009797); Wikipedia agrees | Victor 18717-A | | ~3:00 | early jazz |
 | Billy Banks and His Orchestra (The Rhythmakers) | Henry Allen trumpet, Pee Wee Russell clarinet/tenor, Joe Sullivan piano, Eddie Condon banjo, Jack Bland guitar, Al Morgan bass, Zutty Singleton drums, Billy Banks vocal (personnel from a search-result snippet of a Harlem Fuss-type discography) | 1932-04-18 (snippet; single source, not confirmed; JazzStandards.com says only 1932) | search-result snippet | Banner 32462, OKeh 2487, Perfect 15620 | The Rhythmakers 1932 | | Chicago jazz |
 | Cab Calloway | Al Morgan bass (per JazzStandards.com) | CONFLICT: JazzStandards.com says 1933; a DAHR snippet shows Victor BS-81094 first take 1934-01-23 ("Cab Calloway and the Cotton Club Orchestra"). No shared date. | search-result snippet | Victor | Early Years 1930-34 | | swing |

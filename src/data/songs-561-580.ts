@@ -522,7 +522,7 @@ export const songs: Song[] = [
     sources: [
       jsPage('https://www.jazzstandards.com/compositions-5/yourascalyou.htm'),
       wp('You_Rascal_You'),
-      { label: 'UCSB DAHR: OKeh matrix W404219', url: 'https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000213166' },
+      { label: 'UCSB DAHR: OKeh matrix W404219', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000213166' },
     ],
     recordings: [
       {
@@ -534,7 +534,7 @@ export const songs: Song[] = [
         style: 'Hot dance band',
         isFirstRecording: true,
         note: 'OKeh matrix W404219. DOUBTFUL: the track (3:38, on the compilation Mixing the Blues) is longer than a usual 10-inch side; the same 3:38 version appears on several Williams compilations, which suggests one recording, but I could not tie it to the session.',
-        sources: ['https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000213166'],
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000213166'],
       },
       {
         id: 'you-rascal-you--red-nichols-1931',
@@ -544,7 +544,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Hot jazz',
         note: 'Brunswick matrix E36831, dated May 26, 1931 in a DAHR search snippet; on Red Nichols 1927-1932 (2:54).',
-        sources: ['https://adpprod2.library.ucsb.edu/index.php/matrix/refer/2000233964'],
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000233964'],
       },
       {
         id: 'you-rascal-you--mound-city-blue-blowers-1931',
@@ -645,7 +645,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Vocal group with big band',
         note: 'Decca matrix 83096, dated July 18, 1952 in a DAHR search snippet (2:39).',
-        sources: ['https://adpprod2.library.ucsb.edu/index.php/matrix/refer/2000311313'],
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000311313'],
       },
       {
         id: 'no-moon-at-all--anita-oday-1955',

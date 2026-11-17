@@ -48,7 +48,7 @@ Blank cells = not found in a source I read. "Release" = release/chart date only 
 |---|---|---|---|---|---|---|---|
 | Nat King Cole (undated; Wikipedia says first recorded by him) | | (date unconfirmed) | https://en.wikipedia.org/wiki/%27Tis_Autumn | | | | Vocal/trio |
 | Jan Savitt and His Top Hatters (**first dated**) | Allan DeWitt vocal | 1941-09-25 | DAHR Victor BS-067930 (snippet): https://adp.library.ucsb.edu/index.php/matrix/refer/200052205 | Victor 27643 | Savitt compilations | | Dance band |
-| Woody Herman Orch. | | 1941-11-13 | DAHR Decca 93767 (snippet): https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000285118 | Decca | Herman compilations | | Swing |
+| Woody Herman Orch. | | 1941-11-13 | DAHR Decca 93767 (snippet): https://adp.library.ucsb.edu/index.php/matrix/refer/2000285118 | Decca | Herman compilations | | Swing |
 | Stan Getz | Jimmy Raney guitar, Duke Jordan piano, Bill Crow bass, Frank Isola drums | 1952-12-12 | Wikipedia, Stan Getz Plays: https://en.wikipedia.org/wiki/Stan_Getz_Plays | *Stan Getz Plays* (Clef MGC 137) | same | 3:11 | Cool |
 | Red Garland | Paul Chambers bass, Art Taylor drums | 1958-11-27 | Wikipedia, All Kinds of Weather: https://en.wikipedia.org/wiki/All_Kinds_of_Weather | *All Kinds of Weather* (Prestige) | same | 9:08 | Hard bop piano trio |
 | Chet Baker | Herbie Mann alto flute, Pepper Adams baritone sax, Bill Evans piano, Paul Chambers bass, Philly Joe Jones drums | 1959-01-19 | Wikipedia, Chet (Chet Baker album): https://en.wikipedia.org/wiki/Chet_(Chet_Baker_album) | *Chet* (Riverside) | same | 5:12 | Cool |
@@ -260,7 +260,7 @@ Dated candidates: 5 (fewer than 8: Wikipedia names Broadbent, Cedar Walton, Evan
 |---|---|---|---|---|---|---|---|
 | Lee Morse (**first**, conflict) | Blue Grass Boys | 1931-06-03 (snippet) | SecondHandSongs search snippet (not opened) | | | | Early jazz vocal |
 | Henry Busse Orch. (Wikipedia's "first") | Richard Barry vocal | 1931 (no day) | Wikipedia: https://en.wikipedia.org/wiki/I%27m_Thru_with_Love | | | | Dance band |
-| Bing Crosby | | 1931-06-12, Los Angeles (snippet) | DAHR Brunswick LA1024 (snippet): https://adpprod2.library.ucsb.edu/index.php/matrix/refer/2000245419 | Brunswick | Crosby compilations | | Vocal |
+| Bing Crosby | | 1931-06-12, Los Angeles (snippet) | DAHR Brunswick LA1024 (snippet): https://adp.library.ucsb.edu/index.php/matrix/refer/2000245419 | Brunswick | Crosby compilations | | Vocal |
 | Ziggy Elman Orch. | | 1939-12-26 (snippet) | DAHR Victor BS-046030 (snippet): https://adp.library.ucsb.edu/index.php/matrix/refer/200041823 | Bluebird B-10663 | Elman compilations | | Swing |
 | Sarah Vaughan | George Treadwell Orch. | 1947-07 | Wikipedia (above) | Musicraft | *The Complete Sarah Vaughan on Musicraft* (check) | | Vocal |
 | Chet Baker Quintet with Strings | | 1953-12-31, Los Angeles (snippet) | jazzdisco.org, Chet Baker catalog (search snippet): https://www.jazzdisco.org/chet-baker/catalog/ | *Chet Baker & Strings* (Columbia CL 549) | same | | Cool/West Coast |

@@ -1394,7 +1394,7 @@ export const songs: Song[] = [
     sources: [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-3/fineanddandy.htm' },
       { label: 'Wikipedia: Fine and Dandy (song)', url: 'https://en.wikipedia.org/wiki/Fine_and_Dandy_(song)' },
-      { label: 'UCSB DAHR: Victor matrix BVE-64304', url: 'https://adpprod2.library.ucsb.edu/index.php/matrix/refer/800033431' },
+      { label: 'UCSB DAHR: Victor matrix BVE-64304', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/800033431' },
     ],
     recordings: [
       {
@@ -1407,7 +1407,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Dance band with vocal',
         isFirstRecording: true,
-        sources: ['https://adpprod2.library.ucsb.edu/index.php/matrix/refer/800033431'],
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/800033431'],
       },
       {
         id: 'fine-and-dandy--dorsey-brothers-1930',

@@ -198,7 +198,7 @@ export const songs: Song[] = [
     sources: [
       JSU('bealestreetblues'),
       wiki('Beale_Street_Blues'),
-      { label: 'UCSB DAHR: Columbia matrix 77075 (Prince’s Band)', url: 'https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000024857' },
+      { label: 'UCSB DAHR: Columbia matrix 77075 (Prince’s Band)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000024857' },
     ],
     recordings: [
       {
@@ -210,7 +210,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Big band',
         note: 'Classics chronological series; the track title carries the date 05-26-37. The date comes from a DAHR search-result snippet.',
-        sources: ['https://adpprod1.library.ucsb.edu/index.php/matrix/refer/200027833'],
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200027833'],
       },
       {
         id: 'beale-street-blues--louis-armstrong-all-stars-1954',

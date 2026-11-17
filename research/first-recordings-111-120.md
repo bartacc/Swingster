@@ -93,10 +93,10 @@ they agree on; stage/film premieres don't count. A pre-1950 78-rpm side runs abo
 
 ### 120. Speak Low — `earliest-known`
 - **Earliest:** Guy Lombardo and His Royal Canadians (Billy Leach), **1943-10-15**, New York, Decca
-  71449 / 18573 ([DAHR](https://adpprod2.library.ucsb.edu/index.php/matrix/refer/2000299666)). The
+  71449 / 18573 ([DAHR](https://adp.library.ucsb.edu/index.php/matrix/refer/2000299666)). The
   1944 hit (Wikipedia, JazzStandards.com).
 - Original cast: Mary Martin & Kenny Baker, **1943-11-07**, Decca 71493 (plus "Finaletto" 71494)
-  ([DAHR](https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000299710)).
+  ([DAHR](https://adp.library.ucsb.edu/index.php/matrix/refer/2000299710)).
 - JazzStandards.com mentions a 1952 Carmen McRae version; the only McRae session found is Decca 89013,
   1955-12-16 (*Torchy*). No CJS page.
 

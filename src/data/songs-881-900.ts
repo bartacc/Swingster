@@ -303,7 +303,7 @@ export const songs: Song[] = [
     ],
     sources: [
       jsrc('serenata'),
-      { label: 'UCSB DAHR: Decca matrix 76809', url: 'https://adpprod2.library.ucsb.edu/index.php/matrix/refer/2000305026' },
+      { label: 'UCSB DAHR: Decca matrix 76809', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000305026' },
     ],
     // TODO pending Spotify match
     recordings: [],

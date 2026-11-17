@@ -540,7 +540,7 @@ export const songs: Song[] = [
         genre: 'Early jazz',
         style: 'Chicago-style jazz',
         note: 'Date from a DAHR search snippet (Brunswick matrix C3845). On Spotify it is Jimmie Noone 1929, 3:31.',
-        sources: ['https://adpprod2.library.ucsb.edu/index.php/date/browse/1929-07-11'],
+        sources: ['https://adp.library.ucsb.edu/index.php/date/browse/1929-07-11'],
       },
       {
         id: 'am-i-blue--billie-holiday-1941',
@@ -991,7 +991,7 @@ export const songs: Song[] = [
         style: 'Swing big band',
         isFirstRecording: true,
         note: 'The first recording, issued as "When Dreams Come True"; Columbia matrix W152686. On Spotify it is If Dreams Come True on Introducing Chick Webb, 3:23.',
-        sources: ['https://adpprod2.library.ucsb.edu/index.php/objects/refer/198652'],
+        sources: ['https://adp.library.ucsb.edu/index.php/objects/refer/198652'],
       },
       {
         id: 'if-dreams-come-true--benny-goodman-1937',
@@ -1687,7 +1687,7 @@ export const songs: Song[] = [
         style: 'Alto feature, same melody as the later song',
         isFirstRecording: true,
         note: 'The first recording of the melody, issued as the instrumental "Sentimental Lady" (Victor matrix BS-074782, released in 1943). Another catalogue lists a related take on 1942-07-27. On Spotify it is on BD Music Presents Johnny Hodges, 3:05, a budget compilation; matched by artist, title and 78-era length.',
-        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200055331', 'https://adpprod1.library.ucsb.edu/index.php/objects/refer/15961'],
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200055331', 'https://adp.library.ucsb.edu/index.php/objects/refer/15961'],
       },
       {
         id: 'i-didnt-know-about-you--june-christy-1956',

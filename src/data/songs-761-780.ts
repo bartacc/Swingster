@@ -383,7 +383,7 @@ export const songs: Song[] = [
     sources: [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-7/evrythingilove.htm' },
       { label: 'Wikipedia: Let’s Face It!', url: 'https://en.wikipedia.org/wiki/Let%27s_Face_It!' },
-      { label: 'UCSB DAHR: Victor matrix BS-068632 (Dinah Shore)', url: 'https://adpprod1.library.ucsb.edu/index.php/matrix/refer/200052846' },
+      { label: 'UCSB DAHR: Victor matrix BS-068632 (Dinah Shore)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/200052846' },
     ],
     // TODO pending Spotify match
     recordings: [],
@@ -502,7 +502,7 @@ export const songs: Song[] = [
     sources: [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-7/smiles.htm' },
       { label: 'UCSB DAHR: Victor 18473', url: 'https://adp.library.ucsb.edu/index.php/objects/refer/13381' },
-      { label: 'UCSB DAHR: Victor matrix B-22228 (Lambert Murphy)', url: 'https://adpprod1.library.ucsb.edu/index.php/matrix/refer/700007352' },
+      { label: 'UCSB DAHR: Victor matrix B-22228 (Lambert Murphy)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/700007352' },
     ],
     // TODO pending Spotify match
     recordings: [],
@@ -557,7 +557,7 @@ export const songs: Song[] = [
     ],
     sources: [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-7/thehourofparting.htm' },
-      { label: 'UCSB DAHR: Columbia matrix W151605 (Fred Rich)', url: 'https://adpprod2.library.ucsb.edu/index.php/matrix/refer/2000041102' },
+      { label: 'UCSB DAHR: Columbia matrix W151605 (Fred Rich)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000041102' },
     ],
     // TODO pending Spotify match
     recordings: [],

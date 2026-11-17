@@ -283,9 +283,9 @@ Note: Lunceford 1939-01-03 remains earliest, issued at the time. DAHR and Wikipe
 #### 836
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
-| **Rudy Vallee, Connecticut Yankees** | | 1929-02-06 (snippet; matrix BVE-49925 is the best candidate, not confirmed to be the "Weary River" B-side) | DAHR name page https://adpprod1.library.ucsb.edu/names/103912 (snippet); https://en.wikipedia.org/wiki/Deep_Night (year 1929) | Victor, B-side of "Weary River" (issued) | | | dance band |
-| Nathaniel Shilkret and the Victor Salon Orchestra | | 1929-03-27 (snippet) | DAHR name page https://adpprod1.library.ucsb.edu/names/103912 (snippet; matrix BVE-49796, Vallee credited as lyricist only) | Victor | | | dance band |
-| Ruth Etting | | 1929-04-08 (New York) | DAHR matrix W148193 https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000037754 (snippet) | Columbia 1801-D | | | vocal |
+| **Rudy Vallee, Connecticut Yankees** | | 1929-02-06 (snippet; matrix BVE-49925 is the best candidate, not confirmed to be the "Weary River" B-side) | DAHR name page https://adp.library.ucsb.edu/names/103912 (snippet); https://en.wikipedia.org/wiki/Deep_Night (year 1929) | Victor, B-side of "Weary River" (issued) | | | dance band |
+| Nathaniel Shilkret and the Victor Salon Orchestra | | 1929-03-27 (snippet) | DAHR name page https://adp.library.ucsb.edu/names/103912 (snippet; matrix BVE-49796, Vallee credited as lyricist only) | Victor | | | dance band |
+| Ruth Etting | | 1929-04-08 (New York) | DAHR matrix W148193 https://adp.library.ucsb.edu/index.php/matrix/refer/2000037754 (snippet) | Columbia 1801-D | | | vocal |
 | Tony Martin | | 1949 (year only) | https://en.wikipedia.org/wiki/Deep_Night | You, and the Night, and the Music ... | | | vocal |
 | Frank Sinatra / Harry James | | 1951 (year) | https://en.wikipedia.org/wiki/Deep_Night | Columbia 39527 | | | vocal |
 | Sonny Clark | Art Farmer trumpet, Jackie McLean alto sax, Paul Chambers bass, Philly Joe Jones drums (album-wide) | 1958-01-05 (Van Gelder Studio, Hackensack) | https://en.wikipedia.org/wiki/Cool_Struttin%27 | Cool Struttin' (Blue Note BLP 1588, Aug 1958) | Cool Struttin' | 10:19 | hard bop |
@@ -295,7 +295,7 @@ Note: Lunceford 1939-01-03 remains earliest, issued at the time. DAHR and Wikipe
 | Bud Powell; Art Tatum; Betty Carter | | not found (Powell 1955 per a SecondHandSongs snippet; Tatum/DeFranco 1956-02-06 only on a MusicBrainz mirror, not cited) | JS samples | | Bud Powell '57 | | |
 
 Dated candidates: 9 (Martin, Sinatra, Richards and Damone are year-only or unverified album years).
-Note: Vallee 1929 is the earliest found, issued. Unresolved: DAHR shows other 1929 sides (Sam Lanin's Ipana Troubadours, Columbia W147990, https://adpprod2.library.ucsb.edu/index.php/matrix/refer/2000037552) whose date was not in any snippet; its matrix number is lower than Etting's (8 April) so it could be earlier than the Vallee record and should be checked in DAHR.
+Note: Vallee 1929 is the earliest found, issued. Unresolved: DAHR shows other 1929 sides (Sam Lanin's Ipana Troubadours, Columbia W147990, https://adp.library.ucsb.edu/index.php/matrix/refer/2000037552) whose date was not in any snippet; its matrix number is lower than Etting's (8 April) so it could be earlier than the Vallee record and should be checked in DAHR.
 
 #### 837
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
@@ -331,8 +331,8 @@ Note: Troubadours 1928-10-18 is the earliest dated record found; no earlier vers
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
 | Guy Lombardo and His Royal Canadians, vocal Carmen Lombardo (EARLIER: challenge) | | 1936-11-24 (New York; snippet) | DAHR matrix BS-03274 https://adp.library.ucsb.edu/index.php/matrix/refer/200025792 (snippet; also dated 1936-11-24 on an FAU entry https://rsa.fau.edu/album/10101) | Victor 25477 | | | dance band |
-| **James Melton** (current first, weak) | | 1936-12 (NYPL catalogue snippet; DAHR Decca matrix 61486 shows no date) | https://www.nypl.org/research/research-catalog/bib/b16012889 ; https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000289599 | Decca (film "Sing Me a Love Song"), 78 rpm | | | film |
-| Abe Lyman Orch. | | 1936-12-23 (snippet) | DAHR matrix 61498 https://adpprod2.library.ucsb.edu/index.php/matrix/refer/2000289611 (snippet) | Decca | | | dance band |
+| **James Melton** (current first, weak) | | 1936-12 (NYPL catalogue snippet; DAHR Decca matrix 61486 shows no date) | https://www.nypl.org/research/research-catalog/bib/b16012889 ; https://adp.library.ucsb.edu/index.php/matrix/refer/2000289599 | Decca (film "Sing Me a Love Song"), 78 rpm | | | film |
+| Abe Lyman Orch. | | 1936-12-23 (snippet) | DAHR matrix 61498 https://adp.library.ucsb.edu/index.php/matrix/refer/2000289611 (snippet) | Decca | | | dance band |
 | Charles Owens Sextet | Charles Owens tenor/soprano sax, James Newton flute, George Cables piano, Ray Brown bass, Red Callender tuba, Roy McCurdy drums | 1980-02-15 (Los Angeles) | https://www.radioswissjazz.ch/en/music-database/title/16147f0c4deff20a5b170f9e00e30dc65a229 | Music of Harry Warren (Discovery, 1987) | Music of Harry Warren | | post-bop |
 | Miles Davis Quintet | George Coleman tenor sax, Victor Feldman piano, Ron Carter bass, Frank Butler drums | 1963-04-17 (CBS Columbia Square, Hollywood) | https://en.wikipedia.org/wiki/Quiet_Nights_(Miles_Davis_album) | Quiet Nights (Columbia, 1963-12-16) | Quiet Nights | 6:04 | cool |
 | Joe Pass | John Pisano guitar, Jim Hughart bass, Colin Bailey drums | 1989-12 (Hollywood) | https://www.radioswissjazz.ch/en/music-database/title/15207ffee6202cbc79cc42713a1785f03365e | Summer Nights (Pablo, 1990) | Summer Nights | | guitar quartet |

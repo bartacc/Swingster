@@ -145,7 +145,7 @@ These are the candidates the matching started from (matched results are in "Spot
 | Performer | Personnel | Session | Source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
 | Charleston Chasers (**first**) | Eva Taylor, vocal | 1929-06-28 | [DAHR W148762](https://adp.library.ucsb.edu/index.php/matrix/refer/2000038320) | Columbia 1891-D | unlikely on Spotify | 2:50–3:20 | Dance band |
-| Leo Reisman and His Orchestra | vocal Lew Conrad or Larry Levin | 1929-07-09 | [DAHR BVE-53498](https://adpprod2.library.ucsb.edu/index.php/matrix/refer/800025349) | Victor 22047 | Reisman compilations | 2:50–3:20 | Dance band |
+| Leo Reisman and His Orchestra | vocal Lew Conrad or Larry Levin | 1929-07-09 | [DAHR BVE-53498](https://adp.library.ucsb.edu/index.php/matrix/refer/800025349) | Victor 22047 | Reisman compilations | 2:50–3:20 | Dance band |
 | Louis Armstrong and His Orchestra | Carroll Dickerson band | 1929-07-19 | CJS | OKeh 8714 | Louis in New York / Hot Fives compilations | 3:10–3:30 | Early jazz |
 | Fats Waller | solo piano | 1929-08-02 | CJS | Victor 22092 | Piano Masterworks Vol. 1 | 2:50–3:20 | Stride piano |
 | Teddy Wilson Quartet | Harry James, Red Norvo, John Simmons | 1937-08-29 | CJS | Brunswick 78 | Teddy Wilson compilations | 2:40–3:20 | Swing (small group) |

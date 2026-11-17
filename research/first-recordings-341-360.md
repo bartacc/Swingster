@@ -76,7 +76,7 @@ Note: the 1950-04-26 session day (jazzdisco lists "Gravy (as Walkin')", Gene Amm
 |---|---|---|---|---|---|---|---|
 | **FIRST** Louis Armstrong Hot Five | Louis Armstrong cornet, Johnny Dodds cl, Kid Ory tb, Lil Hardin p, Johnny St. Cyr banjo | 1926-02-26 | Wikipedia https://en.wikipedia.org/wiki/Muskrat_Ramble | Okeh 8300 | Hot Five/Seven compilations | ~3 min | early jazz |
 | Lu Watters' Yerba Buena Jazz Band | Lu Watters cornet, Bob Scobey tp, Turk Murphy tb, Ellis Horne cl, Wally Rose p (full list in source) | 1941-12-19 / 12-20 | Wikipedia https://en.wikipedia.org/wiki/Muskrat_Ramble | Jazz Man 3 | | | revival |
-| Kid Ory and his Creole Band | Kid Ory tb, Mutt Carey tp, Joe Darensbourg cl, Buster Wilson p, Bud Scott banjo, Ed Garland b, Minor Hall d | 1945-03-21 (snippet) | UCSB DAHR Decca matrix L 3755 (search summary) https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000270178 | Decca | Kid Ory compilations (title not confirmed) | | New Orleans |
+| Kid Ory and his Creole Band | Kid Ory tb, Mutt Carey tp, Joe Darensbourg cl, Buster Wilson p, Bud Scott banjo, Ed Garland b, Minor Hall d | 1945-03-21 (snippet) | UCSB DAHR Decca matrix L 3755 (search summary) https://adp.library.ucsb.edu/index.php/matrix/refer/2000270178 | Decca | Kid Ory compilations (title not confirmed) | | New Orleans |
 | Louis Armstrong and his band (Town Hall concert) | band not read; Bobby Hackett assembled it (snippet) | 1947-05-17 | Mosaic page (search summary) https://www.mosaicrecords.com/louis-armstrong-live-recordings-with-the-all-stars-mosaic-records/ | | The Complete Town Hall Concert 1947 | | Dixieland |
 | Phil Harris and his Dixieland Syncopators | Phil Harris vocal | 1950-02-24 | Wikipedia https://en.wikipedia.org/wiki/Muskrat_Ramble | RCA Victor 20-3273 | | | Dixieland/novelty vocal |
 | Big Chief Jazzband (Oslo) | | 1954-01-08 | Wikipedia https://en.wikipedia.org/wiki/Muskrat_Ramble | HMV A.L. 3371 | | | Dixieland |
@@ -303,7 +303,7 @@ Dated candidates: 7 (fewer than 8: five of the seven dates are search-summary li
 ### 358. Fine and Dandy
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
-| **FIRST** Victor Arden–Phil Ohman, Frank Luther | | 1930-10-08 | DAHR BVE-64304 https://adpprod2.library.ucsb.edu/index.php/matrix/refer/800033431 | Victor | | ~3 min | dance band |
+| **FIRST** Victor Arden–Phil Ohman, Frank Luther | | 1930-10-08 | DAHR BVE-64304 https://adp.library.ucsb.edu/index.php/matrix/refer/800033431 | Victor | | ~3 min | dance band |
 | Dorsey Brothers (Scrappy Lambert) | | 1930-11-07 | DAHR W404544 | OKeh 41471 | | | dance band |
 | Louis Armstrong All Stars | | 1950-04-26 | Wikipedia https://en.wikipedia.org/wiki/Fine_and_Dandy_(song) | Decca 27189 | | | Dixieland |
 | Wynton Kelly Trio | Wynton Kelly p, Fred Skeete b, Lee Abrams d | 1951-07-28 | Radio Swiss Jazz music database https://radioswissjazz.ch/en/music-database/title/10250c889a7f2c3a8f932f9f5721ee9235506 | Blue Note | Complete Blue Note Sessions (Jazz Factory compilation) | | bop piano |

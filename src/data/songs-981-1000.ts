@@ -187,7 +187,7 @@ export const songs: Song[] = [
     sources: [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-9/allbymyself.htm' },
       wiki('All_by_Myself_(Irving_Berlin_song)', 'Wikipedia: All by Myself (Irving Berlin song)'),
-      { label: 'UCSB DAHR: Columbia matrix 79807 (Frank Crumit)', url: 'https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000027580' },
+      { label: 'UCSB DAHR: Columbia matrix 79807 (Frank Crumit)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000027580' },
     ],
     // TODO pending Spotify match
     recordings: [],
@@ -541,7 +541,7 @@ export const songs: Song[] = [
     ],
     sources: [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-9/dogginaround.htm' },
-      { label: 'UCSB DAHR: Decca matrix 63920 (Count Basie)', url: 'https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000292033' },
+      { label: 'UCSB DAHR: Decca matrix 63920 (Count Basie)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000292033' },
       { label: 'Mosaic Records: Basie and Lester Young studio sessions discography', url: 'https://www.mosaicrecords.com/the-lester-young-count-basie-sessions-1936-1947/' },
       { label: 'Denton Record-Chronicle: Herschel Evans', url: 'https://dentonrc.com/news/jazz-phenom-herschel-evans-born-in-denton-burned-bright-before-early-death/article_0d318636-2072-52c1-b57e-8974cba06b16.html' },
     ],

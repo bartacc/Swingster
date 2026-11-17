@@ -1203,7 +1203,7 @@ export const songs: Song[] = [
         originalRelease: 'Brunswick (78)',
         genre: 'Early jazz',
         style: 'Chicago hot dance band',
-        sources: ['https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000238636'],
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000238636'],
       },
       {
         id: 'black-and-blue--edith-wilson-1929',

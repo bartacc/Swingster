@@ -1018,7 +1018,7 @@ export const songs: Song[] = [
     sources: [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-1/iloveyou.htm' },
       wiki('I_Love_You_(Cole_Porter_song)'),
-      { label: 'UCSB DAHR: Decca 18595 (Bing Crosby)', url: 'https://adpprod2.library.ucsb.edu/index.php/objects/refer/317752' },
+      { label: 'UCSB DAHR: Decca 18595 (Bing Crosby)', url: 'https://adp.library.ucsb.edu/index.php/objects/refer/317752' },
     ],
     recordings: [
       {
@@ -1087,8 +1087,8 @@ export const songs: Song[] = [
     sources: [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-1/speaklow.htm' },
       wiki('Speak_Low'),
-      { label: 'UCSB DAHR: Decca matrix 71449 (Guy Lombardo)', url: 'https://adpprod2.library.ucsb.edu/index.php/matrix/refer/2000299666' },
-      { label: 'UCSB DAHR: Decca matrix 71493 (Mary Martin, Kenny Baker)', url: 'https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000299710' },
+      { label: 'UCSB DAHR: Decca matrix 71449 (Guy Lombardo)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000299666' },
+      { label: 'UCSB DAHR: Decca matrix 71493 (Mary Martin, Kenny Baker)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000299710' },
     ],
     recordings: [
       {

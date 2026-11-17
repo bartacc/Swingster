@@ -86,12 +86,12 @@ Dated candidates: 6 (fewer than 8: Wikipedia's Warne Marsh (1958) album does not
 ### 463. Beale Street Blues
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
-| Prince's Band (**first**) | | 1917-05-24 | DAHR https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000024857 (existing note; search snippet shows the date) | Columbia A2327 | 1910s compilations | ~3:00 | Early dance band |
-| Ted Lewis Jazz Band | | 1923-04-19 (snippet) | DAHR Columbia matrix 80979, search-result snippet https://adpprod2.library.ucsb.edu/index.php/matrix/refer/2000028746 | Columbia | Ted Lewis compilations | | Early jazz |
+| Prince's Band (**first**) | | 1917-05-24 | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/2000024857 (existing note; search snippet shows the date) | Columbia A2327 | 1910s compilations | ~3:00 | Early dance band |
+| Ted Lewis Jazz Band | | 1923-04-19 (snippet) | DAHR Columbia matrix 80979, search-result snippet https://adp.library.ucsb.edu/index.php/matrix/refer/2000028746 | Columbia | Ted Lewis compilations | | Early jazz |
 | Jelly Roll Morton's Red Hot Peppers | | 1926-09-21 | Wikipedia https://en.wikipedia.org/wiki/Beale_Street_Blues (a DAHR snippet for Victor BVE-38661 gives 1927-06-10: a different matrix, possibly a later remake; not resolved) | Victor 20415 | *Complete Jelly Roll Morton* | ~3:00 | Early jazz |
 | All Star Orchestra with Eddie Lang and Joe Venuti | Eddie Lang g, Joe Venuti vn | 1931-10-22 (snippet) | DAHR Brunswick matrix E37269, search-result snippet https://adp.library.ucsb.edu/index.php/matrix/refer/2000234584 | Brunswick | Venuti/Lang compilations | | Hot jazz |
-| Tommy Dorsey Orch. | | 1937-05-26 (snippet) | DAHR Victor matrix CS-010345, search-result snippet https://adpprod1.library.ucsb.edu/index.php/matrix/refer/200027833 | Victor 25767 | *Stop, Look & Listen* / Dorsey compilations | | Swing |
-| Miff Mole | | 1944-02-09 (snippet) | DAHR Decca matrix N 1660, search-result snippet https://adpprod2.library.ucsb.edu/index.php/matrix/refer/2000359590 | Decca | | | Dixieland |
+| Tommy Dorsey Orch. | | 1937-05-26 (snippet) | DAHR Victor matrix CS-010345, search-result snippet https://adp.library.ucsb.edu/index.php/matrix/refer/200027833 | Victor 25767 | *Stop, Look & Listen* / Dorsey compilations | | Swing |
+| Miff Mole | | 1944-02-09 (snippet) | DAHR Decca matrix N 1660, search-result snippet https://adp.library.ucsb.edu/index.php/matrix/refer/2000359590 | Decca | | | Dixieland |
 | Duke Ellington Orch. | | 1946-08-26 | MacEwan Fitt Collection record for RCA Victor 20-2326 https://fittcollection.macewan.ca/node/16157 and musicfactsdb (DAHR matrix D6VB-2117, Hollywood) | RCA Victor 20-2326 | Ellington Victor compilations | | Big band |
 | Louis Armstrong All-Stars | Trummy Young tb, Barney Bigard cl, Billy Kyle p, Arvell Shaw b, Barrett Deems d, Velma Middleton voc | 1954-07-12 / 07-14 | Wikipedia https://en.wikipedia.org/wiki/Louis_Armstrong_Plays_W._C._Handy (album-wide) | *Louis Armstrong Plays W.C. Handy* (Columbia) | same | 4:56 | Trad / swing |
 | Marion Harris | | 1921 (chart Dec 1921; session date not found) | Wikipedia | | | | Vocal |
@@ -159,7 +159,7 @@ Dated candidates: 7 (6 solid, 1 snippet; the Miles/Forrest row is "circa"). Fewe
 | Ma Rainey and Her Georgia Jazz Band (**first**) | Louis Armstrong cnt (per Wikipedia) | 1924-10-16 | Wikipedia https://en.wikipedia.org/wiki/C._C._Rider | Paramount 12252 (1925) | Rainey compilations | ~3:00 | Classic blues |
 | Wee Bea Booze | probably Sam Price p | 1942-03-26 (snippet; the 1943 hit year in the old row is the chart year) | DAHR Decca matrix 70570, search-result snippet https://adp.library.ucsb.edu/index.php/matrix/refer/2000298683 | Decca 48055 | | | Jump blues |
 | Red Prysock / Tiny Grimes Quintet | | 1948-08-01 (snippet) | DAHR Atlantic matrix 138, search-result snippet https://adp.library.ucsb.edu/index.php/matrix/refer/2000494285 | Atlantic | | | R&B / jump |
-| Louis Armstrong | | 1957-01-28 (snippet) | DAHR Decca matrix 101495, search-result snippet https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000319797 | Brunswick 45 | | | Trad / swing |
+| Louis Armstrong | | 1957-01-28 (snippet) | DAHR Decca matrix 101495, search-result snippet https://adp.library.ucsb.edu/index.php/matrix/refer/2000319797 | Brunswick 45 | | | Trad / swing |
 | Jimmy Smith | Kenny Burrell g, Percy France ts, Donald Bailey d | 1959-06-16 | Wikipedia https://en.wikipedia.org/wiki/Home_Cookin%27_(album) (via search result) and a Blue Note blog (BLP 4050) | *Home Cookin'* (Blue Note) | same | 6:35 | Soul jazz |
 | Yusef Lateef (live, Pep's, Philadelphia) | Richard Williams tp, Mike Nock p, Ernie Farrow b, James Black d | 1964-06-29 | Wikipedia https://en.wikipedia.org/wiki/Live_at_Pep%27s | *Live at Pep's* (Impulse!) | same | 5:21 | Hard bop |
 | Gene Harris Quartet | Ron Escheté g, Luther Hughes b, Harold Jones d | 1991-06-29 | Radio Swiss Jazz https://www.radioswissjazz.ch/en/music-database/title/49986369ce3b128c788b4b0474af0ffc7e93 | *Black and Blue* (Concord) | same | | Soul jazz piano |
@@ -176,7 +176,7 @@ Dated candidates: 8 (5 resting on snippets: Booze, Prysock/Grimes, Armstrong, Ch
 | Fredric Fradkin / Lew White | | 1927-06-03 | DAHR (existing note) https://adp.library.ucsb.edu/index.php/matrix/refer/2000224141 | Brunswick | likely not on Spotify | | Dance |
 | Bunny Berigan Orch. | Bunny Berigan tp, Steve Lipkins tp, Georgie Auld ts, Joe Lippman p, George Wettling d (full band on source), Dick Rose arr. | 1937-12-23 | Mr. Trumpet blog https://bunnyberiganmrtrumpet.com/2019/10/30/russian-lullaby-1937/ and DAHR snippet (BS-017768) | Victor | *Let's Do It!* / Berigan compilations | | Swing |
 | Guy Lombardo Orch. | | 1938-02-23 (snippet) | DAHR search-result snippet | | | | Sweet dance band |
-| Benny Goodman Orch. | | 1938-09-14 | DAHR Victor matrix BS-025478 (Chicago), search-result snippet https://adpprod1.library.ucsb.edu/index.php/matrix/refer/200033267; MusicFactsDB agrees | Victor 26060 (per snippet list) | *Sing, Sing, Sing*-era Goodman compilations (check) | | Swing |
+| Benny Goodman Orch. | | 1938-09-14 | DAHR Victor matrix BS-025478 (Chicago), search-result snippet https://adp.library.ucsb.edu/index.php/matrix/refer/200033267; MusicFactsDB agrees | Victor 26060 (per snippet list) | *Sing, Sing, Sing*-era Goodman compilations (check) | | Swing |
 | John Coltrane | Red Garland p, Paul Chambers b, Art Taylor d | 1958-02-07 | Wikipedia https://en.wikipedia.org/wiki/Soultrane (Van Gelder Studio) | *Soultrane* (Prestige) | same | 5:33 | Hard bop |
 | Ella Fitzgerald | Paul Weston arr. | 1958-03-13 / 03-19 | Wikipedia https://en.wikipedia.org/wiki/Ella_Fitzgerald_Sings_the_Irving_Berlin_Song_Book (album-wide) | *Ella Fitzgerald Sings the Irving Berlin Song Book* (Verve) | same | 1:55 | Vocal jazz |
 | Cab Calloway Orch. | | date not found | JS sample | | *Boog It* | | Swing |
@@ -217,7 +217,7 @@ Dated candidates: 6 (fewer than 8: of some 18 versions checked (Wikipedia and mu
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
 | Fanny Brice (**first English**) | | 1921-11 (Nov 8 / Nov 15) | DAHR (existing note) https://adp.library.ucsb.edu/index.php/matrix/refer/700011014 | Victor 45263 | Brice compilations | ~3:00 | Vaudeville |
-| Billie Holiday with Teddy Wilson Orch. | Teddy Wilson p | 1937-11-01 | DAHR Brunswick matrix B21984, search-result snippet https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000472240 (billieholiday.be agrees; page would not load) | Brunswick 8008 | *Anthology Deluxe Edition* (JS) / Holiday-Wilson compilations | | Vocal jazz / swing |
+| Billie Holiday with Teddy Wilson Orch. | Teddy Wilson p | 1937-11-01 | DAHR Brunswick matrix B21984, search-result snippet https://adp.library.ucsb.edu/index.php/matrix/refer/2000472240 (billieholiday.be agrees; page would not load) | Brunswick 8008 | *Anthology Deluxe Edition* (JS) / Holiday-Wilson compilations | | Vocal jazz / swing |
 | Peggy Lee | Jack Marshall arr. | 1959-05 | Wikipedia https://en.wikipedia.org/wiki/I_Like_Men! | *I Like Men!* (Capitol) | same | 2:13 | Vocal |
 | Barbra Streisand | | 1965-02-01 / 04-26 / 04-30 | Wikipedia https://en.wikipedia.org/wiki/My_Name_Is_Barbra (album-wide; Columbia Studio A) | *My Name Is Barbra* (Columbia) | same | 2:57 | Vocal pop |
 | Diana Ross (live, Frontier Hotel, Las Vegas) | | 1970-01-14 | Wikipedia https://en.wikipedia.org/wiki/My_Man_(song) | *Farewell* (Motown, 1970) | same | | Vocal pop, live |

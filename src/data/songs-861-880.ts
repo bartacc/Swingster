@@ -37,7 +37,7 @@ export const songs: Song[] = [
     sources: [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-8/wildmanblues.htm' },
       wiki('Wild_Man_Blues'),
-      { label: 'UCSB DAHR: Victor matrix BVE-38629', url: 'https://adpprod2.library.ucsb.edu/index.php/matrix/refer/800012889' },
+      { label: 'UCSB DAHR: Victor matrix BVE-38629', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/800012889' },
       { label: 'Dippermouth blog: 85 Years of the Hot Seven', url: 'https://dippermouth.blogspot.com/2012/06/85-years-of-hot-seven-wild-man-blues.html' },
     ],
     // TODO pending Spotify match
@@ -328,7 +328,7 @@ export const songs: Song[] = [
     sources: [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-8/yoursismyheartalone.htm' },
       wiki('Yours_Is_My_Heart_Alone'),
-      { label: 'UCSB DAHR: Decca matrix BE8597', url: 'https://adpprod2.library.ucsb.edu/index.php/matrix/refer/2000355304' },
+      { label: 'UCSB DAHR: Decca matrix BE8597', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000355304' },
     ],
     // TODO pending Spotify match
     recordings: [],
@@ -384,8 +384,8 @@ export const songs: Song[] = [
     ],
     sources: [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-8/myhoneyslovinarms.htm' },
-      { label: 'UCSB DAHR: Herman Ruby', url: 'https://adpprod2.library.ucsb.edu/names/108740' },
-      { label: 'UCSB DAHR: Victor 18881', url: 'https://adpprod1.library.ucsb.edu/index.php/objects/refer/13826' },
+      { label: 'UCSB DAHR: Herman Ruby', url: 'https://adp.library.ucsb.edu/names/108740' },
+      { label: 'UCSB DAHR: Victor 18881', url: 'https://adp.library.ucsb.edu/index.php/objects/refer/13826' },
     ],
     // TODO pending Spotify match
     recordings: [],

@@ -187,7 +187,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Swing / dance band',
         isFirstRecording: true,
-        sources: [CJS('all-the-things-you-are'), 'https://adpprod2.library.ucsb.edu/index.php/date/browse/1939-10-20'],
+        sources: [CJS('all-the-things-you-are'), 'https://adp.library.ucsb.edu/index.php/date/browse/1939-10-20'],
       },
       {
         id: 'at-gillespie-1945',

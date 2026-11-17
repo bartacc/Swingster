@@ -544,7 +544,7 @@ export const songs: Song[] = [
     sources: [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-6/sayitisntso.htm' },
       wiki('Say_It_Isn%27t_So_(Irving_Berlin_song)'),
-      { label: 'UCSB DAHR: Columbia matrix W152295', url: 'https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000041791' },
+      { label: 'UCSB DAHR: Columbia matrix W152295', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000041791' },
     ],
     // TODO pending Spotify match
     recordings: [],

@@ -46,7 +46,7 @@ facts, sources and `firstRecording`, but every `recordings` list is empty and ma
 
 ### 53. You Don't Know What Love Is — `earliest-known`
 - **Earliest:** Ella Fitzgerald, **1941-10-28**, New York, Decca 4082 (matrix 69876).
-- DAHR ([matrix 69876](https://adpprod2.library.ucsb.edu/index.php/matrix/refer/2000297989)) and
+- DAHR ([matrix 69876](https://adp.library.ucsb.edu/index.php/matrix/refer/2000297989)) and
   the NYPL catalog (citing Ruppli's Decca discography) agree on the date. originals.be calls it
   the oldest record version and puts Harry James's "a day later" (not otherwise confirmed).
 - Earl Hines Orchestra with Billy Eckstine: **1941-11-17**, Bluebird B-11394 (DAHR matrix BS-068403,

@@ -52,7 +52,7 @@ Edgar Hayes 1938, documented by Wikipedia as first of Garland's version; the rif
 Joseph C. Smith's Orchestra 1918-06-03 (Victor B-21881). A 1917 Rector Novelty Orchestra Columbia listing conflicts and is unverified.
 ### 778. It's a Wonderful World
 Jan Savitt 1939; a listing says 1939-11-05 (source unidentified, so year only).
-- **Extended research (Nov 2026):** DAHR (search snippet) lists Decca matrix 66821-A, "It's a wonderful world", Jan Savitt Orchestra, **1939-11-05**, New York (Decca 2836). This confirms the listing. https://adpprod2.library.ucsb.edu/index.php/matrix/refer/2000294934
+- **Extended research (Nov 2026):** DAHR (search snippet) lists Decca matrix 66821-A, "It's a wonderful world", Jan Savitt Orchestra, **1939-11-05**, New York (Decca 2836). This confirms the listing. https://adp.library.ucsb.edu/index.php/matrix/refer/2000294934
 ### 779. The Hour of Parting
 Victor Young, Brunswick, 1931-04-22. Dietrich 1931-03-12 unconfirmed same song. A 1915 DAHR entry is probably a different piece. A library record puts publication in 1928.
 ### 780. Ray's Idea
@@ -365,10 +365,10 @@ Earlier related recordings of the riff (not the same composition): Wingy Manone,
 ### 777. Smiles
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Length | Style |
 |---|---|---|---|---|---|---|---|
-| Joseph C. Smith's Orchestra (FIRST, partly confirmed) | Harry Macdonough vocal, Frank E. Barry arr. | 1918-06-03 (Victor matrix B-21881) | DAHR https://adpprod1.library.ucsb.edu/index.php/matrix/refer/700007003 (snippet) and DAHR date list https://adp.library.ucsb.edu/index.php/date/browse/1918-06-03 (snippet) | Victor | | | Dance band |
-| Henry Burr & Albert Campbell | | 1918-07-26 (Columbia matrix 77971, take 3) | DAHR https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000025752 (snippet) | Columbia A2616 | | | Vocal duet |
+| Joseph C. Smith's Orchestra (FIRST, partly confirmed) | Harry Macdonough vocal, Frank E. Barry arr. | 1918-06-03 (Victor matrix B-21881) | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/700007003 (snippet) and DAHR date list https://adp.library.ucsb.edu/index.php/date/browse/1918-06-03 (snippet) | Victor | | | Dance band |
+| Henry Burr & Albert Campbell | | 1918-07-26 (Columbia matrix 77971, take 3) | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/2000025752 (snippet) | Columbia A2616 | | | Vocal duet |
 | Lambert Murphy | | 1918-09-09 | DAHR B-22228 (sweep; snippet) | Victor | | | Vocal |
-| Wheeler Wadsworth | | 1918-09 (approx., "ca. Sept. 1918", NYC; OKeh matrix 359) | DAHR https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000198726 (snippet) | OKeh | | | Dance band |
+| Wheeler Wadsworth | | 1918-09 (approx., "ca. Sept. 1918", NYC; OKeh matrix 359) | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/2000198726 (snippet) | OKeh | | | Dance band |
 | Benny Goodman Quartet | Goodman clarinet, Lionel Hampton vibes (Teddy Wilson, Gene Krupa not confirmed for this matrix) | 1937-08-02 (Hollywood, Victor matrix PBS-09633-2) | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/200027608 (snippet) | Victor 25660 (b/w "Liza") | Runnin' Wild / The Complete RCA Victor Small Group Recordings | 2:59 | Swing |
 | Peggy Lee | | released 1955 (session date not found) | Wikipedia https://en.wikipedia.org/wiki/Songs_from_Pete_Kelly%27s_Blues | Songs from Pete Kelly's Blues, Decca 1955 | same | 2:14 | Vocal jazz |
 | Teddy Wilson | Wilson piano, Gene Ramey bass, Jo Jones drums | 1956-03-05 (Universal Recording, Chicago) | Wikipedia https://en.wikipedia.org/wiki/I_Got_Rhythm_(album) | I Got Rhythm, Verve MGV 2073, 1956 | same | 3:27 | Swing piano |
@@ -380,7 +380,7 @@ Notes: four of the 1918 rows are known only from DAHR search snippets (DAHR answ
 ### 778. It's a Wonderful World
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Length | Style |
 |---|---|---|---|---|---|---|---|
-| Jan Savitt (FIRST) | Bon Bon vocal (per SecondHandSongs snippet; DAHR names only the orchestra) | 1939-11-05 (NYC, Decca matrix 66821-A) | DAHR https://adpprod2.library.ucsb.edu/index.php/matrix/refer/2000294934 (snippet) | Decca 2836 (b/w "Honestly") | The Top Hatters | | Swing |
+| Jan Savitt (FIRST) | Bon Bon vocal (per SecondHandSongs snippet; DAHR names only the orchestra) | 1939-11-05 (NYC, Decca matrix 66821-A) | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/2000294934 (snippet) | Decca 2836 (b/w "Honestly") | The Top Hatters | | Swing |
 | Mary Ann McCall | | 1940 (year only) | web search | Victor | | | Swing vocal |
 | Al Cohn Quintet with Zoot Sims | Cohn, Sims tenors, Mose Allison piano, Teddy Kotick bass, Nick Stabulas drums | 1957-03-27 (NYC) | Wikipedia https://en.wikipedia.org/wiki/Al_and_Zoot | Al and Zoot, Coral CRL 57171, 1957 | Al and Zoot | 6:32 | Mainstream |
 | Peggy Lee | | 1958-05-19 / 05-30 (album sessions) | Wikipedia https://en.wikipedia.org/wiki/Things_Are_Swingin%27 | Things Are Swingin', Capitol 1959 | same | 2:14 | Vocal jazz |
@@ -400,9 +400,9 @@ Also on Wikipedia (not added): Peggy Lee, Big $pender (1965-10-27 / 1966-02-01);
 ### 779. The Hour of Parting
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Length | Style |
 |---|---|---|---|---|---|---|---|
-| Victor Young (FIRST, partly confirmed) | | 1931-04-22 | DAHR date list https://adpprod2.library.ucsb.edu/index.php/date/browse/1931-04-22 (snippet) | Brunswick | | | Dance band |
-| Fred Rich | | 1931-06-15 (Columbia matrix W151605) | DAHR https://adpprod2.library.ucsb.edu/index.php/matrix/refer/2000041102 (date from sweep; snippet) | Columbia | | | Dance band |
-| Bert Lown Hotel Biltmore Orchestra | Elmer Feldkamp vocal | 1931-06-16 (Victor matrix BRC-69942-2) | DAHR https://adpprod1.library.ucsb.edu/index.php/matrix/refer/800036327 (snippet) | Victor 22738 | | | Dance band |
+| Victor Young (FIRST, partly confirmed) | | 1931-04-22 | DAHR date list https://adp.library.ucsb.edu/index.php/date/browse/1931-04-22 (snippet) | Brunswick | | | Dance band |
+| Fred Rich | | 1931-06-15 (Columbia matrix W151605) | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/2000041102 (date from sweep; snippet) | Columbia | | | Dance band |
+| Bert Lown Hotel Biltmore Orchestra | Elmer Feldkamp vocal | 1931-06-16 (Victor matrix BRC-69942-2) | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/800036327 (snippet) | Victor 22738 | | | Dance band |
 | Benny Goodman Orchestra | Eddie Sauter arr. | 1940-04 (sources disagree on the day: 10 April vs 16 April 1940) | FAU Recorded Sound Archives https://rsa.fau.edu/album/6141 (snippet, 10 Apr); musicfactsdb (16 Apr; not counted as a source) | Columbia 78 | | | Swing |
 | Maurice Rocco | | 1946-09 | Wikipedia https://en.wikipedia.org/wiki/Maurice_Rocco (discography table, cites 78discography.com) | Musicraft 451 | | | Boogie-woogie piano |
 | Sun Ra and his Arkestra | Sun Ra piano, Hobart Dotson trumpet, John Gilmore tenor, Pat Patrick baritone, Ronnie Boykins bass, Hattie Randolph vocal | 1959-03-06 (Chicago) | Wikipedia https://en.wikipedia.org/wiki/Sound_Sun_Pleasure!! | Sound Sun Pleasure!!, Saturn 1970 | Sound Sun Pleasure!! | 4:53 | Big band / vocal |

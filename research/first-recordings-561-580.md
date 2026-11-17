@@ -142,7 +142,7 @@ Dated candidates: 4 (fewer than 8: tried Basie, Peterson, Burrell (no dates read
 | Clarence Williams (**earliest**) | | 1930-06-18 | DAHR W404219 | OKeh | Williams compilations | | Early jazz |
 | Louis Armstrong & His Orchestra | | 1931-04 (20th or 28th; partial) | DAHR W404871 | OKeh 41504 | The Big Band Sides 1930–1932 | ~3:00 | Swing/early |
 | Louis Armstrong | | 1941-11-16 | DAHR (Decca 4140) | Decca | | | Swing |
-| Red Nichols & His Five Pennies | | 1931-05-26 (snippet) | UCSB DAHR Brunswick E36831 https://adpprod2.library.ucsb.edu/index.php/matrix/refer/2000233964 (search snippet; direct DAHR fetches return 403) | Brunswick | Red Nichols compilations | | Hot jazz |
+| Red Nichols & His Five Pennies | | 1931-05-26 (snippet) | UCSB DAHR Brunswick E36831 https://adp.library.ucsb.edu/index.php/matrix/refer/2000233964 (search snippet; direct DAHR fetches return 403) | Brunswick | Red Nichols compilations | | Hot jazz |
 | Mound City Blue Blowers | | 1931-06-30 (snippet) | UCSB DAHR Columbia W365050 https://adp.library.ucsb.edu/index.php/matrix/refer/2000214094 (snippet) | Columbia | Mound City Blue Blowers compilations | | Hot jazz |
 | Henry "Red" Allen / Luis Russell Orchestra | Henry Allen tp, voc | 1931-08-28 (snippet) | UCSB DAHR Victor BRC-70195 https://adp.library.ucsb.edu/index.php/matrix/refer/800036522 (snippet) | Victor | Henry "Red" Allen / Luis Russell compilations | | Swing/hot jazz |
 | Cab Calloway & His Orchestra | | 1931-09-23 (snippet) | UCSB DAHR Brunswick E37221 https://adp.library.ucsb.edu/index.php/matrix/refer/2000234484 (snippet) | Brunswick 6196 | Cab Calloway 1931–1932 compilations | | Swing/novelty |
@@ -157,8 +157,8 @@ Dated candidates: 9 (Williams, Armstrong 1931, Armstrong 1941, plus six 1931 ver
 |---|---|---|---|---|---|---|---|
 | Nat King Cole Trio (**earliest found**; see Sweep below) | | 1947-11-03 | Österreichische Mediathek catalogue of the Mosaic/Capitol Complete set (see sweep note) | Capitol 15358 | The Complete Capitol Recordings of the Nat King Cole Trio | | Vocal/piano trio |
 | Page Cavanaugh Trio | | 1949-01-18 (snippet) | UCSB DAHR Victor D9VB-0104 https://adp.library.ucsb.edu/index.php/matrix/refer/300012658 (search snippet) | Victor | Page Cavanaugh compilations | | Piano trio vocal |
-| Ames Brothers w/ Les Brown & His Band of Renown | | 1952-07-18 (snippet) | UCSB DAHR Decca 83096 https://adpprod2.library.ucsb.edu/index.php/matrix/refer/2000311313 (search snippet) | Decca/Coral | Ames Brothers / Les Brown compilations | | Vocal pop |
-| Jerry Gray Orchestra (Jo Ann Greer, voc) | | 1952-11-28 (snippet) | UCSB DAHR Decca L 6948 https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000273371 (search snippet) | Decca | Jerry Gray compilations | | Dance band |
+| Ames Brothers w/ Les Brown & His Band of Renown | | 1952-07-18 (snippet) | UCSB DAHR Decca 83096 https://adp.library.ucsb.edu/index.php/matrix/refer/2000311313 (search snippet) | Decca/Coral | Ames Brothers / Les Brown compilations | | Vocal pop |
+| Jerry Gray Orchestra (Jo Ann Greer, voc) | | 1952-11-28 (snippet) | UCSB DAHR Decca L 6948 https://adp.library.ucsb.edu/index.php/matrix/refer/2000273371 (search snippet) | Decca | Jerry Gray compilations | | Dance band |
 | Anita O'Day | Anita O'Day voc, Buddy Bregman arr/cond, Barney Kessel g, Paul Smith p, Joe Mondragon b, Alvin Stoller d | 1955-12-06 / 12-08 (three sessions; one discography snippet gives 12-08 for this track) | Wikipedia This Is Anita https://en.wikipedia.org/wiki/This_Is_Anita | Verve (1956) | Anita | 2:25 (1963 reissue) | Vocal jazz |
 | Ella Fitzgerald | Ella Fitzgerald voc, Bill Doggett org/arr, Hank Jones p, Mundell Lowe g, George Duvivier b, Gus Johnson d (plus brass and reeds) | 1962-01-30 / 01-31 | Wikipedia Rhythm Is My Business https://en.wikipedia.org/wiki/Rhythm_Is_My_Business | Verve (1962) | Rhythm Is My Business | 2:36 | Vocal jazz |
 | Milt Jackson | Milt Jackson vib, Jimmy Heath ts/fl, McCoy Tyner p, Bob Cranshaw b, Connie Kay d | 1964-12-09 / 12-28 (sessions Dec 9, 14, 28; track not assigned to a day) | Wikipedia In a New Setting https://en.wikipedia.org/wiki/In_a_New_Setting (search snippet) | Limelight (1965) | In a New Setting | | Vibes, hard bop |
@@ -318,7 +318,7 @@ Dated candidates: 6 (fewer than 8: Sarah Vaughan (AllMusic gives only a 1945–4
 |---|---|---|---|---|---|---|---|
 | Tom Gerun & His Orchestra (Scrappy Lambert, voc; **earliest dated**) | | 1931-12-08 (snippet) | UCSB DAHR Brunswick E37451 https://adp.library.ucsb.edu/index.php/matrix/refer/2000234734 (snippet) | Brunswick 6236 | Tom Gerun compilations | | Dance band |
 | Ben Selvin's Orchestra | | 1932-01-12 (snippet) | UCSB DAHR OKeh W351153 (snippet; matrix page not opened) | OKeh | Ben Selvin compilations | | Dance band |
-| Arden-Ohman Orchestra (Frank Munn, voc) | | 1932-01-14 (snippet) | UCSB DAHR Victor BRC-71228 https://adpprod2.library.ucsb.edu/index.php/matrix/refer/800037181 (snippet) | Victor | | | Dance band |
+| Arden-Ohman Orchestra (Frank Munn, voc) | | 1932-01-14 (snippet) | UCSB DAHR Victor BRC-71228 https://adp.library.ucsb.edu/index.php/matrix/refer/800037181 (snippet) | Victor | | | Dance band |
 | Sylvia Froos | | 1932-01-26 (snippet) | UCSB DAHR Victor BRC-71278 https://adp.library.ucsb.edu/index.php/matrix/refer/800037241 (snippet) | Victor | | | Vocal |
 | Shirley Ross & Bob Hope | | 1939-06-16 (snippet) | UCSB DAHR Decca DLA 1780 https://adp.library.ucsb.edu/index.php/matrix/refer/2000268203 (snippet) | Decca | Shirley Ross / Bob Hope compilations | | Film vocal duet |
 | Leo Reisman Orchestra | | 1941-07-21 (snippet) | UCSB DAHR Victor BS-066878 https://adp.library.ucsb.edu/index.php/matrix/refer/200051567 (snippet) | Victor 27629 | | | Society dance band |
