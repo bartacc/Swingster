@@ -2,8 +2,8 @@
 
 Data file: [`src/data/songs-541-560.ts`](../src/data/songs-541-560.ts). Written November 2026.
 
-**Status:** Spotify matching pending; every `recordings` list is empty with a
-`// TODO pending Spotify match` comment. Candidates are in [Pending Spotify match](#pending-spotify-match).
+**Status:** Spotify matching done on 2026-11-17 (see [Spotify matching](#spotify-matching)); 83 recordings in the data file.
+Candidates are in [Pending Spotify match](#pending-spotify-match).
 
 ## Method
 
@@ -301,3 +301,41 @@ Dated candidates: 5 (fewer than 8: three dates are snippets)
 | After I Say I'm Sorry | Jo Stafford; Peggy Lee; Benny Goodman 1954 | | not found | Wikipedia | Columbia; Decca | Jo + Jazz; Songs from Pete Kelly's Blues | 3:08; 3:44 | vocal |
 
 Dated candidates: 8
+
+## Spotify matching
+
+Done 2026-11-17: 119 `tracks:search` queries plus 8 re-searches; no DAILY CAP or rate limit hit; nothing left unrun. Lengths are Spotify's. Dates in the data file are session dates (year-only or month where sources disagree), except #555 Jeri Southern (original album year, `dateIsRelease`).
+
+### First-recording decisions
+- #546 Warm Valley: Fitt Collection (https://fittcollection.macewan.ca/node/81340) holds, so `firstRecording` is now 1940-10-17 (Victor 053430, issued Victor 26796). Matched to the 1999 remaster of take 3 (Never No Lament).
+- #552 How Insensitive: `firstRecording` changed to Getz/Bonfa/Jobim/Toledo, Jazz Samba Encore!, **1963-02** (sessions Feb 8, 9, 27; album released April 1963, both from Wikipedia), earlier than Jobim's May 9-10 session. Month only because the page does not say which day held the track. Both are on Spotify.
+- #543 Blues in the Closet: dates conflict (Fresh Sound May 14; Flatfive May 31; Lyreka, SecondHandSongs and a Czech thesis June 1953), so year only; the June 27 radio recording is not used. The Spotify track "Blues In The Closet (06-?-53)" (Classics 1951-1954, 3:16) is the studio cello session, but the Imperial/Bethlehem issue year could not be confirmed. Doubtful.
+- #553 I Love Paris: Crosby 1953-12-31 kept; Baxter and Tony Martin remain undated, no change.
+- #541, #542, #544, #545, #547-#551, #554-#560: unchanged.
+
+### Matched (Spotify album, length)
+- **541 Chicago:** Synco Jazz Band (single "Chicago", 2:51; first); Georgians (The Georgians 1922-1923, 2:48); Django (Djangologie Vol3 / 1937, 3:25); Judy Garland (Judy at Carnegie Hall, 4:51); Oscar Peterson Trio (The Trio Live From Chicago, 8:54). Left out: Sinatra (CD bonus track; Wikipedia gives no date for it), Anita O'Day (no date).
+- **542 Monk's Mood:** Monk 1947 (Genius of Modern Music Vol. 1 expanded, 3:10; first); Monk/Coltrane/Ware (Thelonious Himself, 7:48); Town Hall Orchestra (10:25). Left out: Carnegie Hall 1957 (not found, also in re-search), Marsalis (not queried: sessions 1993 and 1994 with no per-track date).
+- **543 Blues in the Closet:** Pettiford/Babasin (Classics 1951-1954, 3:16; first); Tal Farlow (The Tal Farlow Album, 2:51); Bud Powell (Blues in the Closet, 3:00); Red Garland (Bright and Breezy, 4:22). Left out: Flanagan 1983 (not on Spotify).
+- **544 Sister Sadie:** Silver (6:19; first); Crawford (More Soul, 4:36); Gil Evans (Out of the Cool, CD bonus track, 6:59, year only); Shirley Scott (7:21); Les McCann (Soul Hits, 2019 edition, 4:15; the 1963-05-04 Spotify date of the other copy precedes the October 1963 session, so the 2019 copy was used); Buddy Rich (3:15); Maceo Parker (5:30); Dee Dee Bridgewater (4:37). Left out: James Moody (Spotify "At the Jazz Workshop" 2:46 vs Cookin' the Blues 2:42; album identity unconfirmed).
+- **545 Alfie:** Cilla Black (35th Anniversary Collection, 2:39; first); Jerry Butler (2:43); Dionne Warwick (2:47); Bill Evans (Top of the Gate, 5:07). Left out: Dee Dee Warwick (not found), Carmen McRae (per-track date unknown), Rollins (no "Alfie" song track).
+- **546 Warm Valley:** Ellington 1940 (Never No Lament, take 3, 3:21; first); Money Jungle (3:32); Art Farmer (ARTistry compilation, 7:52). Left out: Fargo 1940 live (not found).
+- **547 Darktown Strutters Ball:** ODJB (Ragtime to Jazz 1, 2:53); Skillet Lickers (2:59); Boswell Sisters (3:06); Fats Waller (2:41). Left out: Six Brown Brothers, Collins and Harlan, Brown and Terry, Castle Jazz Band (not on Spotify); Chick Webb (Spotify title dates it 12-20-33 but Wikipedia says 1934-01-15, conflict); Phil Harris (1937 or later remake unclear); Brubeck (compilations only, date from one snippet); Alberta Hunter (Spotify album date 1978 predates the 1980 release).
+- **548 Blue 'N' Boogie:** Gillespie sextet (Groovin' High, 2:58; first); Miles (Walkin', 8:18); Wes (Full House, 2026 remaster, 9:31); Gillespie/Double Six (3:08); Rollins (Complete RCA Victor, 5:29); Ammons/Stitt (16:36). Left out: Birdland 1951 (not found), Giants of Jazz (Spotify has Paris 1972, not London 1971).
+- **549 Cabin in the Sky:** Ethel Waters/Max Meth (Original Recordings 1938-1940 compilation, 3:22; first; match on artist, year and length only, doubtful); Ella (11-08-40, 2:43); Thornhill (1947 album, 2:07); Curtis Fuller (4:00). Left out: Dinah Washington 1961 (no citable page); Waters/Rochester/Hall Johnson Choir (film soundtrack).
+- **550 Pick Yourself Up:** O'Day (3:06); Cole/Shearing (3:11); Sinatra (2:32); Ella (2:10). Left out: Astaire 1936 (Spotify cannot tell the Brunswick studio record, 7717, from the film recording), Krall (no date).
+- **551 Then I'll Be Tired of You:** Freddy Martin (2:54, year only; first, unconfirmed); Waller (Complete Recorded Works Vol. 2, 3:14; other Waller copies are on a solo-piano album); Turrentine (Comin' Your Way CD, 6:09; the single take of this session was first issued on Jubilee Shouts 1978); Herb Geller (5:26). Left out: Mayfield (not found), Coltrane (date unverified).
+- **552 How Insensitive:** Getz/Bonfa (3:21; first); Jobim (The Composer of Desafinado, Plays, "Insensatez - Instrumental", 2:55); Peggy Lee (2:51); Sinatra/Jobim (3:18); Pat Martino (6:13, as Footprints); Roy Hargrove (5:33). Left out: Wes Montgomery (not found, two searches).
+- **553 I Love Paris:** Ella (4:58); Tjader (Latin Kick, 5:53); Kenton (2:27); Terrasson (7:31). Left out: Crosby (Spotify has only recent compilations, no Decca provenance), Baxter, Tony Martin (undated).
+- **554 Let It Snow:** Vaughn Monroe (The Main Event, 3:07; first); Dean Martin (1:57); Ella (2:42); Lena Horne (2:26); Diana Krall (4:01). Left out: Woody Herman 1945-12-10 and Sinatra 1950-11-05 (dates only in MusicBrainz snippets with no page given in the notes).
+- **555 You Better Go Now:** Billie Holiday (Decca Singles Vol. 1, 2:36); Jeri Southern (3:02, release year). Left out: Fairchild and Carroll (not on Spotify), Holiday Carnegie, Percy Faith.
+- **556 Struttin' with Some Barbecue:** Hot Five (Hot Fives & Sevens Vol. 2, 3:06; first). Left out: Armstrong 1938, 1947 Carnegie Hall, 1954, 1955 (no dated Spotify copy found; the Gary Crosby 1955 copy has no citable date page).
+- **557 Blue Bossa:** Joe Henderson (Page One, 8:02; first); Lou Donaldson (Birdseed, 5:45). Left out: Lighthouse 1970 (Spotify 9:47 vs 9:15 for the Milestone album), New York Unit, Tyner (not found).
+- **558 UMMG:** Ellington 1956 (Historically Speaking, 3:06; first); Ellington/Gillespie (Jazz Party, 4:27); Flanagan (4:47); Art Farmer (5:41); Joe Henderson (5:00). Left out: Burrell (not found).
+- **559 How Long, How Long Blues:** Carr/Blackwell (3:08; first); Basie trio (Count Basie at the Piano, 2:57); Ray Charles/Milt Jackson (9:16). Left out: Witherspoon (album not identified), Chaix (not found).
+- **560 After I Say I'm Sorry:** Goldkette (3:17); Ella (2:48); Hackett (2:32); Jenney (3:22); Tommy Dorsey (3:16); Oscar Peterson (2:42). Left out: Sam Lanin (first recording, not on Spotify), Carmen McRae (Spotify copy is a different, 4:10 performance).
+
+### Verify exceptions needed (KNOWN_OK, scripts not edited)
+- `how-insensitive--stan-getz-luiz-bonfa-1963`: recorded as "Insensatez", the Portuguese original title.
+- `how-insensitive--jobim-1963`: Spotify title "Insensatez - Instrumental".
+- `upper-manhattan-medical-group--duke-ellington-dizzy-gillespie-1959`: Spotify title "U.M.M.G. (feat. Dizzy Gillespie)" (abbreviated title).

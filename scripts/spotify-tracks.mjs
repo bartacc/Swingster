@@ -56,6 +56,9 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'how-insensitive--stan-getz-luiz-bonfa-1963': 'Track uses the Portuguese title "Insensatez".',
+  'how-insensitive--jobim-1963': 'Spotify title is "Insensatez - Instrumental".',
+  'upper-manhattan-medical-group--duke-ellington-dizzy-gillespie-1959': 'Spotify title is "U.M.M.G. (feat. Dizzy Gillespie)".',
   'waltz-for-debby--monica-zetterlund-bill-evans-1964': 'Sung in Swedish as "Monicas vals".',
   'at-the-jazz-band-ball--original-dixieland-jazz-band-1917': 'The 1917 record spells it "At the Jass Band Ball".',
   'the-peanut-vendor--rita-montaner-1928': 'Spanish title "El Manisero"; the track title adds "- 1928".',
