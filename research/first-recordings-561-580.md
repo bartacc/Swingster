@@ -2,8 +2,7 @@
 
 Notes for [`src/data/songs-561-580.ts`](../src/data/songs-561-580.ts). Written in November 2026.
 
-**Status:** Spotify matching pending, so **no Spotify track has been matched yet**. Every song has
-`recordings: []` marked `// TODO pending Spotify match`; candidates are in
+**Status:** Spotify matching done on 2026-11-17 (88 recordings; see [Spotify matching](#spotify-matching)). The candidate tables are in
 [Pending Spotify match](#pending-spotify-match). Blank cells mean no source I read gave the value.
 
 ## Method
@@ -332,3 +331,30 @@ Dated candidates: 6 (fewer than 8: Sarah Vaughan (AllMusic gives only a 1945–4
 - **Sweep:** DAHR snippets: Gerun Brunswick E37451, 1931-12-08 (Brunswick 6236); Selvin OKeh W351153 1932-01-12; Arden-Ohman BRC-71228 1932-01-14; Selvin Columbia W152069 1932-01-15; Froos 1932-01-26; Etting 1932-03-07.
 
 Dated candidates: 10 (mostly 1931–49 DAHR snippets; jazz versions by Garner, Vaughan, Konitz have no session dates read; the Nat King Cole row is a year range only).
+
+## Spotify matching
+
+Done 2026-11-17: 125 throttled `tracks:search` queries in one run (no DAILY CAP, RATE LIMITED or QUOTA_EXCEEDED), no re-search, no unrun lines. 88 recordings written. Candidates were queried only if a citable page stating the date was in these notes (rows with no URL, such as bare "DAHR" or "Wikipedia" without a page, were not used). Lengths are Spotify lengths.
+
+- **561 Young and Foolish (4):** cast album (Plain And Fancy, 2:40, first recording); Evans trio, Everybody Digs Bill Evans (5:54); Groove Holmes, Night Glider 2024 remaster (4:19, year only); Bennett/Evans (3:54, month only). Left out: Jo Stafford, Oscar Peterson, Gloria Lynne (no dates).
+- **562 Seven Come Eleven (3):** Goodman Sextet, Genius of the Electric Guitar (2:44, first recording, year only); Ellis/Pass live 1973 (5:09); Ellis/Pass Two for the Road (4:30, year only). Left out: Hampton (Ring Dem Vibes track is 2:15 and the album looks like 1950s Paris material, so the 1976 snippet date is doubtful); Burton (no day assignable; not found).
+- **563 Canadian Sunset (5):** Heywood/Winterhalter single version (2:53, first recording; no session date, so dateIsRelease 1956); Ammons Boss Tenor (5:26); Etta Jones Something Nice (2:37); Wes Montgomery Boss Guitar (5:07); Cedar Walton Beyond Mobius (5:23, dateIsRelease 1976). Left out: Earl Klugh (found, but no album page to cite for the 2008 release).
+- **564 I Must Have That Man (5):** Adelaide Hall (3:11, Art Deco Series compilation, DOUBTFUL; first recording); Lillie Delk Christian (3:11); Holiday/Wilson 1937 (2:54); Goodman Trio 1938 (3:23); Abbey Lincoln (3:57). Lee Morse not found. The unissued Victor test of 1928-06-21 does not count. The Spotify tracks that credit Ellington with Adelaide Hall (1932) are a different session and were not used.
+- **565 Moanin' (3):** Blakey (9:30, first); Lambert, Hendricks & Ross (2:34; date from one library record only); Wes Montgomery Portrait of Wes (5:49). The Blakey live versions (Olympia, Holland, Zurich) were not found on Spotify; the search returned only the studio track.
+- **566 Drop Me Off in Harlem (2):** Ellington take A (2:59; first; which take Brunswick 6527 used is unconfirmed); Armstrong/Ellington Great Summit (3:49, April 1961). Left out: Ella (the sessions range is unreliable and no citable page), Kamuca (not found), Shearing (year only, no page).
+- **567 Love You Madly (1):** Carol Sloane (3:32, Wikipedia album page: recorded October 1988). Ellington 1950 was not matched (the search returned only later Ellington versions); Ella (date from a snippet I could not tie to this track), Burton (not found). Whether the Ellington 1950 record was issued at the time is not confirmed.
+- **568 You Rascal You (6):** Clarence Williams (3:38, DOUBTFUL: long for a 10-inch side; first); Nichols (2:54); Mound City Blue Blowers (3:00); Red Allen/Luis Russell (3:03); Calloway (3:16); Mills Brothers (2:26). Left out: Armstrong 1931 and 1941 and Teagarden (no citable URL or no confident match).
+- **569 No Moon at All (7):** Cole trio (2:59, first); Cavanaugh (2:37); Ames Brothers/Les Brown (2:39); Anita O'Day (2:28); Ella (2:39); Milt Jackson (3:28); Mehldau (5:47). Jerry Gray not found.
+- **570 All the Way (7):** Sinatra (2:52, first; session date now 1957-08-13); Nichols (4:42); Lee Morgan Candy (7:20); Holiday (3:25); King Curtis (5:31); Etta Jones (4:39); Lovano (5:34).
+- **571 That's a Plenty (3):** NORK 1923 (2:31, take I; year only); Crosby/Boswell 1952 (2:23); Davison 1943 (4:16). First recording (Prince's Band 1914) not on Spotify. Left out: Condon, Ory, Teagarden live, Big Four (no citable URL), Nicholas (not found).
+- **572 Detour Ahead (3):** Woody Herman 1949 (3:11, first; year only, issue unconfirmed); Holiday/Grimes 1951 (3:06); Bill Evans Vanguard take 2 (7:36). Thornton not used (no citable URL).
+- **573 Dedicated to You (3):** Kirk (3:25, first); Coltrane/Hartman (5:32); Hubbard (3:22). Vaughan/Eckstine left out (no URL).
+- **574 Lonesome Road (4):** Austin (3:43, first); Boswell Sisters (3:05, take uncertain); Lunceford (2:35); Sinatra (3:54). Left out: Tharpe (two Spotify variants, cannot tell which is the 1938 side), Dorsey, Davis (no URL), Crosby (not found).
+- **575 A-Tisket, A-Tasket (2):** Webb/Fitzgerald (2:39, first); Shirley Scott (3:55). Powell not found; Dorsey (no URL).
+- **576 Moment's Notice (7):** Coltrane (9:10, first); Tyner 1977 (5:50); Tyner live 1978 (9:20); Gordon (8:25); Jarrett (6:41); Connick (3:38); Turner (6:08). Braxton not found.
+- **577 Walkin' My Baby Back Home (4):** Stafford (2:44); Richman (2:55); Cole (2:38); Ray (2:22). Chevalier (first recording) not matched: Spotify tracks are 2:06-2:12 and I could not tie them to the 1931 session. Pizzarelli (no URL).
+- **578 Alexander's Ragtime Band (9):** Collins & Harlan (2:57, first); Bessie Smith (3:00); Goodman (2:09); Armstrong (2:33); Crosby/Boswell (2:39); Andrews Sisters (3:00); Ella (2:44); Ray Charles (2:54); King Curtis (2:33).
+- **579 Everything I Have Is Yours (4):** Eckstine (3:15); Holiday 1952 (3:45); Holiday 1955 (4:32); Benny Carter (3:35; radioswissjazz snippet, title page uncertain). Olsen not matched (3:38 on a 2023 compilation, too long); Bowlly (several lookalike versions, cannot tell which is the January 1934 one).
+- **580 Penthouse Serenade (6):** Froos (3:07); Hope/Ross (2:38); Reisman (see track); Three Suns (2:50); Nat King Cole trio (3:07, dateIsRelease 1952); Bennett (6:15). First recording (Gerun) and Selvin, Arden-Ohman were not found.
+
+First-recording decisions: #564 kept Blackbirds Orchestra/Adelaide Hall 1928-08-14 (issued Brunswick; the Victor test is unissued); #570 date refined to 1957-08-13 with Wikipedia source; #567 and #572 notes now say the issue at the time is unconfirmed; all others kept (issued records with sourced dates).
