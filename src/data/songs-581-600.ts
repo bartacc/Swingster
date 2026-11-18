@@ -6,7 +6,7 @@
 //   Each spotifyId was matched to a documented session by album, credited artists and track length, and
 //   cited to a page that states the session date (or, where marked dateIsRelease, the original release).
 //   Spotify's own release dates are reissue dates and are never used. The daily Spotify quota ran out
-//   before #600 (and part of #599) could be searched, so #600 keeps `// TODO pending Spotify match`.
+//   before #600 (and part of #599) could be searched; those 11 lines were run on 2026-11-18.
 //   See "Spotify matching" in research/first-recordings-581-600.md.
 // - firstRecording was changed for #585 (Waldman, 1934-04-03), #593 (Ted Weems, 1923-11-20) and #600 (Jack Jackson,
 //   1935-08-14); the notes of #582 and #588 explain why they were kept.
@@ -1698,6 +1698,30 @@ export const songs: Song[] = [
         note: 'Live at Club Baby Grand, Wilmington, Delaware (11:45).',
         sources: ['https://en.wikipedia.org/wiki/At_Club_%22Baby_Grand%22_Wilmington,_Delaware'],
       },
+      {
+        id: 'the-preacher--kenny-burrell-1967',
+        spotifyId: '62A9AazCLASC6DNnJlskm6',
+        performer: 'Kenny Burrell',
+        recorded: '1967-12-15',
+        location: 'New York',
+        originalRelease: 'Verve (Blues: The Common Ground, 1968)',
+        genre: 'Hard bop',
+        style: 'Guitar jazz',
+        note: 'From Blues: The Common Ground (3:00), recorded at A&R Recording Studio; the date comes from a single MusicFactsDB listing (crowd-built, sole source), and the album itself is a 1968 release.',
+        sources: ['https://musicfactsdb.com/Recording/Index/9690837'],
+      },
+      {
+        id: 'the-preacher--oscar-peterson-1972',
+        spotifyId: '6R8W6X007upA4s92u5iA6E',
+        performer: 'Oscar Peterson Trio',
+        personnel: 'Oscar Peterson, piano; Michel Donato, bass; Louis Hayes, drums',
+        recorded: '1972-05-27',
+        location: 'Tokyo (Golden Room, Palace Hotel)',
+        genre: 'Mainstream jazz',
+        style: 'Piano trio, live',
+        note: 'Live in Tokyo (4:26) on The Oscar Peterson Trio in Tokyo; the concert date is from the jazzdisco.org Peterson discography.',
+        sources: ['https://www.jazzdisco.org/oscar-peterson/discography'],
+      },
     ],
   },
 
@@ -1726,8 +1750,53 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-5/redsailsinthesunset.htm' },
       { label: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/Red_Sails_in_the_Sunset_(song)' },
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'red-sails-in-the-sunset--henry-red-allen-1935',
+        spotifyId: '5GUrQDG3jWLPwIhUZtvQmx',
+        performer: 'Henry “Red” Allen and His Orchestra',
+        recorded: '1935-11-08',
+        originalRelease: 'Vocalion 3097 (78)',
+        genre: 'Swing',
+        style: 'Small-band swing with vocal',
+        note: 'Heard on The Henry Allen Collection Vol. 3, 1935-1936 (3:04), a chronological set; the session date is the one Wikipedia gives for the Vocalion side.',
+        sources: ['https://en.wikipedia.org/wiki/Red_Sails_in_the_Sunset_(song)'],
+      },
+      {
+        id: 'red-sails-in-the-sunset--guy-lombardo-1935',
+        spotifyId: '6yYBB4sd9nvTs1UTUNSkTo',
+        performer: 'Guy Lombardo and His Royal Canadians',
+        recorded: '1935-10-11',
+        originalRelease: 'Decca 585 (78)',
+        genre: 'Swing',
+        style: 'Sweet dance band',
+        note: 'Heard on the MCA hits set Enjoy Yourself (3:14); the session date is from Wikipedia. Lombardo also has later remakes, so the match is moderately confident.',
+        sources: ['https://en.wikipedia.org/wiki/Red_Sails_in_the_Sunset_(song)'],
+      },
+      {
+        id: 'red-sails-in-the-sunset--bing-crosby-1935',
+        spotifyId: '6bESlc9hgnBVe7p1qSQJ3u',
+        performer: 'Bing Crosby (with Victor Young and His Orchestra)',
+        recorded: '1935-11-12',
+        originalRelease: 'Decca 616 (78)',
+        genre: 'Vocal jazz',
+        style: 'Crooner with dance band',
+        note: 'The hit single version, on A Centennial Anthology of His Decca Recordings (3:11).',
+        sources: ['https://en.wikipedia.org/wiki/Red_Sails_in_the_Sunset_(song)'],
+      },
+      {
+        id: 'red-sails-in-the-sunset--albert-ammons-1946',
+        spotifyId: '2pzVggB13l62caiqr8YrGn',
+        performer: 'Albert Ammons',
+        personnel: 'Albert Ammons, piano; Ike Perkins, guitar; Israel Crosby, bass; Jack Cooley, drums',
+        recorded: '1946-07-02',
+        originalRelease: 'Mercury (first issued 1950)',
+        genre: 'Swing',
+        style: 'Boogie-woogie piano with rhythm section',
+        note: 'Mercury matrix 433, on Complete Jazz Series 1939-1946 (2:31; the track title carries the date 07-02-46).',
+        sources: ['https://musicfactsdb.com/Recording/Index/34378463', 'https://ragpiano.com/comps/aammons.shtml'],
+      },
+    ],
   },
 
 ];

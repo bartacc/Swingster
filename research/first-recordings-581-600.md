@@ -1,7 +1,7 @@
 # Research notes: first recordings and recording dates (#581–#600, LIGHT tier)
 
 Data file: [`src/data/songs-581-600.ts`](../src/data/songs-581-600.ts). Written November 2026.
-**Status:** Spotify matching done for #581-#599 on 2026-11-17 (see the last section); #600 is pending (quota), marked `// TODO pending Spotify match`.
+**Status:** Spotify matching done for #581-#600 (#581-#598 and part of #599 on 2026-11-17, the rest on 2026-11-18; see the last section).
 
 ## Method
 - Credits: JazzStandards.com stub pages (local page text). None of these 20 tunes has a ClassicJazzStandards.com page.
@@ -280,15 +280,15 @@ Blank cells = not found in a source read. "First?" marks the `firstRecording` en
 - 599: Dated candidates: 5 (fewer than 8: about 12 versions tried, including Kai Winding, Claude Bolling, Eddie Jefferson, Silver's own live albums (not on Newport '58 or June 1977); no sourced dates for the rest)
 
 ## Spotify matching
-Done 2026-11-17 with 146 throttled `tracks:search` queries (no re-searches). Spotify's daily quota ran out (`RATE LIMITED (QUOTA_EXCEEDED)`, retry after 2026-11-18 13:08) during query 147, so the last 11 lines are unrun and saved in order in the scratchpad file `match/581-600/remaining.txt`: Babs Gonzales, Kenny Burrell and Oscar Peterson (Tokyo) for #599, and all eight #600 lines (Jack Jackson, Bowlly/Noble, Little Ramblers, Red Allen, Three Sounds, Lombardo, Crosby, Ammons). #600 keeps `// TODO pending Spotify match`. Total matched: 97 recordings.
+Done 2026-11-17 with 146 throttled `tracks:search` queries (no re-searches). Spotify's daily quota ran out (`RATE LIMITED (QUOTA_EXCEEDED)`, retry after 2026-11-18 13:08) during query 147, so the last 11 lines (Babs Gonzales, Kenny Burrell and Oscar Peterson (Tokyo) for #599, and eight for #600) were run on 2026-11-18 together with the #601-#620 queries, with no re-searches. Total matched: 103 recordings.
 
 First recordings
 - #582: kept Chester Gaylord (1929-08, earliest-known). Ben Selvin (Columbia W148870, 1929-08-13) is the earliest exactly dated version, but Gaylord and Haring are month-only and could be earlier. None is on Spotify (Selvin only on a junk 2026 album, Haring on a budget album).
 - #585: changed to Herman Waldman Orchestra / Gene Harvey, Victor BVE-82792, 1934-04-03, issued on Bluebird B-5437 on 1934-04-18 (DAHR via search results). Not on Spotify. Ellington's own side was not matched: Spotify has only the "Ellington In Order" take 1 and take 2 tracks and the issued take could not be told.
 - #588: kept Garcia Swing Band, 1936-02-28 (Bluebird B-6303, issued 1936-03-11 per DAHR). Roy Eldridge's Decca side of 1936-02-05 was rejected and unissued, so it does not count; Fletcher Henderson (1936-03-27) is later than Garcia.
 - #593: changed from Florence Millett (1918) to Ted Weems, Victor, 1923-11-20. The grainger.de page shows Millett only on the 1918 sheet-music cover and no record was found, so there is no sign she was issued.
-- #600: changed to Jack Jackson Orchestra, Gramophone 0EA1953, 1935-08-14, issued on Victor 25152 (DAHR). Not yet searched (quota).
-- Others: first recordings on Spotify for #581 (Waller), #584 (Clinton), #587 (Parker), #588 (Garcia), #589 (Harmony Eight), #590 (Dorsey/Sinatra), #591 (Kert), #593 (Weems), #594 (Bailey), #595 (Miller), #596 (Revaux, soundtrack), #597 (Basie), #598 (Jack Smith), #599 (Silver). Not found on Spotify: #582, #583 (Dajos Béla; the Spotify hit is a different recording with Alfred Strauss), #585, #592, #600 (not run).
+- #600: changed to Jack Jackson Orchestra, Gramophone 0EA1953, 1935-08-14, issued on Victor 25152 (DAHR). Searched on 2026-11-18: not on Spotify (the only Jackson hit is a live Dorchester Hotel recording from a later broadcast, so it was not used).
+- Others: first recordings on Spotify for #581 (Waller), #584 (Clinton), #587 (Parker), #588 (Garcia), #589 (Harmony Eight), #590 (Dorsey/Sinatra), #591 (Kert), #593 (Weems), #594 (Bailey), #595 (Miller), #596 (Revaux, soundtrack), #597 (Basie), #598 (Jack Smith), #599 (Silver). Not found on Spotify: #582, #583 (Dajos Béla; the Spotify hit is a different recording with Alfred Strauss), #585, #592, #600 (Jack Jackson not on Spotify).
 
 Per tune (matched / left out)
 - 581 (7): Waller (1934-1935 chronological set, 2:40), Monk 1964 (It's Monk's Time, 9:55), Tormé/Paich (Dek-Tette remaster, 3:05), Jimmy Smith (5:14), Peterson solo (2:05; 2014 My Favorite Instrument Vol. IV, labelled live, moderate confidence), Manone (1994 Collection Vol. 4, 2:47), Mills Brothers (Chronological Vol. 4, 3:01). Left out: Monk solo 1956 and Art Tatum broadcast (no Spotify track).
@@ -309,7 +309,7 @@ Per tune (matched / left out)
 - 596 (4): Revaux soundtrack (3:54, release year), Bennett/Evans (5:46), Evans trio (5:43), Morgan (6:37).
 - 597 (3): Basie (3:07), Peterson (3:39), Jim Hall (5:45). Left out: Calloway, Miller, Tatum, James (compilation tracks whose session could not be tied), Herman (no hit).
 - 598 (5): Jack Smith (3:35), Irving Kaufman (2:59), Ruth Etting (3:21), Eldridge (3:32), Ella Fitzgerald (2:30). Left out: Farrell, Regent Club (not found).
-- 599 (2): Silver (4:18), Jimmy Smith live (11:45). Unrun: Gonzales, Burrell, Peterson Tokyo.
-- 600 (0): not run.
+- 599 (4): Silver (4:18), Jimmy Smith live (11:45), Kenny Burrell 1967-12-15 (Blues - The Common Ground, 3:00; date from one MusicFactsDB snippet), Oscar Peterson Trio live in Tokyo 1972-05-27 (4:26). Left out: Babs Gonzales (no Spotify result).
+- 600 (4): Henry Red Allen 1935-11-08 (Henry Allen Collection Vol. 3, 3:04), Guy Lombardo 1935-10-11 (Enjoy Yourself, MCA hits set, 3:14; moderate), Bing Crosby 1935-11-12 (Centennial Anthology single version, 3:11), Albert Ammons 1946-07-02 (Complete Jazz Series 1939-1946, 2:31; the track title carries the date). Left out: Jack Jackson (only a later live recording), Bowlly/Noble and Little Ramblers (no hit), Three Sounds (two different recordings on Blue Genes 3:40 and Standards 4:38, and the sources disagree on the session, so the right one cannot be told).
 
 Verify exception needed: `you-must-believe-in-spring--jacques-revaux-1967` (the song was recorded as "Chanson de Maxence", its French original).
