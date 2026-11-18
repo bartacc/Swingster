@@ -38,7 +38,7 @@ Extended research (November 2026): sources were Wikipedia song and album article
 - **996 Wives and Lovers** (`earliest-known`): Jack Jones, Kapp, 1963 (released September 1963); session date not found. Dated candidates: 3.
 - **997 This Is All I Ask** (`earliest-known`): Nat King Cole, 1958, The Very Thought of You (release date 1958-11-01 per Wikipedia); session date not found. Dated candidates: 11.
 - **998 Doggin' Around** (`earliest-known`): Count Basie, Decca 63920, 1938-06-06 (DAHR; Mosaic discography). The Jones-Smith Inc. session (1936-11-09) is a different session and did not include this tune as far as the sources show. Dated candidates: 2.
-- **999 I Won't Dance** (`earliest-known`): Eddy Duchin/Lew Sherwood, Victor BVE-83975, 1935-02-15 (DAHR). George Hall 1935-03-05 (Victor BS-88773); Guy Lombardo 1935-03-15 (Decca DLA 143). The 1934 London version and Astaire's film soundtrack have no known recording date. Dated candidates: 11.
+- **999 I Won't Dance** (`earliest-known`): Eddy Duchin/Lew Sherwood, Victor BVE-83975, 1935-02-15 (DAHR). George Hall 1935-03-05 (Victor BS-88773); Guy Lombardo 1935-03-15 (Decca DLA 143). The 1934 London version and Astaire's film soundtrack have no known recording date. Dated candidates: 12.
 - **1000 To Each His Own** (`earliest-known`): Eddy Howard, Majestic 7188, 1946-04-16 (Wikipedia; released June 1946). Dated candidates: 10.
 
 Extended-research note (November 2026): 983 has an issued-record doubt and two possibly earlier dated records (see its table). Counts: documented 1, earliest-known 18, null 1.
