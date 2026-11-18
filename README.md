@@ -178,7 +178,7 @@ explain both, so the pace matters as well as the total. All catalog scripts ther
 request through `scripts/spotify-throttle.mjs`, shared by all running scripts:
 
 - at least `SPOTIFY_GAP_MS` (default 30 s, so at most 120 requests an hour) between any two requests;
-- at most `SPOTIFY_DAILY_CAP` (default 850) requests in any 24 hours. At the cap a script stops and
+- at most `SPOTIFY_DAILY_CAP` (default 800) requests in any 24 hours. At the cap a script stops and
   prints when the next request is allowed;
 - a long rate-limit response stops every script instead of retrying;
 - access tokens are renewed when they expire (they last an hour);
