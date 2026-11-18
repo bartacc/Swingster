@@ -2,8 +2,7 @@
 
 Data file: [`src/data/songs-641-660.ts`](../src/data/songs-641-660.ts). Written November 2026.
 
-**Status:** Spotify matching pending, so every song has `recordings: []` marked
-`// TODO pending Spotify match`. Candidates are listed under [Pending Spotify match](#pending-spotify-match).
+**Status:** Spotify matching was done on 2026-11-18 (all 124 query lines run, none left); see [Spotify matching](#spotify-matching) at the end. The candidate tables under [Pending Spotify match](#pending-spotify-match) are kept as the research record.
 
 ## Method
 
@@ -390,3 +389,38 @@ Dated candidates: 6 (fewer than 8: McRae, Southern, Alexandria and the later Lin
 | Not dated: Louis Armstrong (1957 per one site; on Verve albums, per-track date not found), Billie Holiday (no recording found), Stan Kenton (live, undated), Tony Coe and Warren Vaché | | not found | | | | | |
 
 Dated candidates: 4 firm plus the Vaughan/Basie range (fewer than 8: Armstrong, Holiday, Kenton, Coe/Vaché versions had no readable session date; Wikipedia's article lists only three recordings).
+
+
+## Spotify matching
+
+Matched on 2026-11-18 with one `tracks:search` query per dated candidate (124 lines, one call, no rate limit hit; one network timeout was retried by the script). Each track was matched by credited artist, album and length. No spotifyId was typed by hand.
+
+### First-recording decisions
+- #644 Shoe Shine Boy: changed to Louis Armstrong and His Orchestra, Decca matrix 60250-A, issued on Decca 672, 1935-12 (earliest-known). DAHR (https://adp.library.ucsb.edu/index.php/matrix/refer/2000288363 and its date page 1935-12-19) gives December 19, 1935; Mosaic and the dippermouth text say December 18, so only the month is stored. The earlier note “Decca 572” is a typo: the DAHR matrix page, the Mosaic discography and a library record all give Decca 672 (the dippermouth blog printed 572). The record was issued at the time. It predates Ellington/Anderson (Brunswick 7710, July 1936) and Jones-Smith (1936). The tune’s `year` was changed from 1936 to 1935. On Spotify (The Decca Singles 1935-1946, 3:16).
+- #653 'Tain't Nobody's Business: kept Anna Meyers with the Original Memphis Five, 1922-10-19 (Pathé Actuelle; Wikipedia). Both Alberta Hunter (Wikipedia’s February 1923 is a release date; her session date is not known) and Bessie Smith are later than 1922-10-19 (Sara Martin’s OKeh 8043 is also dated December 1922). Bessie Smith’s issued take of matrix 80862 is dated 1923-04-26 on DAHR’s Columbia A3898 record page, while DAHR’s artist page lists 1923-02-15, and the ny1920.com page says all four takes of February 15 were rejected; 1923-04-26 is therefore stored as her session date and she is an ordinary recording, not the first. The Meyers side is not on Spotify (no hit).
+- #655 Peg O' My Heart: kept Charles W. Harrison, Victor 17412 (matrix B-13628), 1913-07-24. The “Trinity Choir, July 17” side is not confirmed: DAHR’s July 17, 1913 list shows Trinity Choir matrices B-13599 to B-13601 (Calvary, The precious name, Happy day), none of them “Peg o' My Heart”. Not on Spotify (no hit).
+- Other first recordings unchanged. On Spotify: #641 Whiteman (7:29, compilation), #642 Miranda (2:55, moderate), #643 Ballard cast album, #644 Armstrong, #645 not found, #646 not found, #647 Monk Trio 1952, #648 King Oliver, #650 not found (Austin is the catalogue’s first; Lou Gold not on Spotify), #652 Miles Davis 1953, #656 Brubeck, #657 Clayton, #659 Holiday, #660 Goodman. #649 Schumann-Heink, #651 Seagle, #654 Duke Jordan (“Minor Escamp”), #658 (Fields/ONOJB order unresolved; ONOJB is on Spotify as an ordinary version) not matched.
+
+### Per tune (matched / left out)
+- 641 (7): Whiteman 1932 (King of Jazz Vol. 13, 7:29), Kelly (It’s All Right!, 4:29), Heath (On the Trail, 5:07), Scott (Girl Talk, 3:44), Peterson 1971 (Great Connection remaster, 5:48), Peterson in Russia (5:10), Terry (The Hymn, 7:27). Left out: Anita O’Day (no session date).
+- 642 (3): Miranda (Recordings 1935-1941 compilation, 2:55, moderate), Thornhill 1948 (2:05), Getz/Byrd (Jazz Samba, “Bahia”, 6:38). Left out: Barroso 1939 (no source URL), Jamal (undated).
+- 643 (4): Ballard cast album (3:37, 1954 release year used with dateIsRelease), Green (7:44), Streisand (3:49), Horn (4:54). Left out: Ernestine Anderson, Hank Jones (undated).
+- 644 (5): Armstrong (3:16), Ellington/Anderson (Raisin’ the Rent, 3:13), Jones-Smith 78 version (Columbia/Okeh/Vocalion set, 2:59), Basie KC7 (4:04), Braff/Sutton (R&r, 3:39). Left out: Jo Jones 1955 (the only hit, The Essential, runs 5:55 against the album’s 5:53 and 5:18, so unverified), Armstrong live 1949 (no hit).
+- 645 (6): Tatum/Carter/Bellson (6:13), Webster (Music for Loving, 3:17 take), Fitzgerald/Armstrong (4:18), Hawkins 1961 (4:36), O’Day/Tjader (2:25), Ammons (5:17). Left out: Casa Loma 1933 (six compilations of 2:56 to 3:15 cannot be told apart), Hawkins 1944 (unconfirmed).
+- 646 (4): Jamal live (4:13; Spotify’s title says 1961, the Wikipedia album article says 1962), Horn (3:14), Vaughan (3:43), Ellington 1964 (Reprise Studio Recordings, 3:43, moderate). Left out: Crosby (two different 3:11 and 2:51 tracks on rarities albums, unclear), Sinatra (1960, 1961 and 1963 versions cannot be told apart), Bennett (date from an uncited blog), Evans 1976 (no hit).
+- 647 (2): Monk Trio (RVG remaster, 2:47), Monk/Coltrane (6:39). Left out: Schlippenbach (two sessions, 2003 and 2004, no per-track date).
+- 648 (5): King Oliver 1928 (Dixie Syncopators chronology, 3:04, moderate), Armstrong Hot Five (Complete Vol. 3, 3:18), Morton 1939 (New Orleans Jazzmen, 3:05), Armstrong live Chicago 1956 (4:17), Severinsen (6:53; date from one database entry). Left out: Waters (provenance of the compilations unclear), King Oliver 1929 (two takes of 3:36 and 3:32), Armstrong 1939 (only 1928 tracks), Barnet (1934 and 1944 versions cannot be told apart), Milan 1955 (no hit).
+- 649 (4): Crosby 1941 (single version on When Irish Eyes Are Smiling, 3:14, moderate), Hibbler (3:10), Webster (3:37), Ferguson (3:52). Left out: Schumann-Heink (credited with another accompanist, unclear), Glenn Miller (only “Members of the Glenn Miller Orchestra” tracks), Krall (the Spotify track credits the Chieftains and a gospel choir, not Krall), Garland (year only).
+- 650 (4): Austin (2:34), Sy Oliver (title shows 05-15-50, 3:13), Carter (3:38), Smith (3:33). Left out: Lou Gold and Pettis (no hit), Bernie (several 2:34 to 2:40 tracks, plus a 1928 remake), Beatles (not jazz).
+- 651 (1): Lloyd (6:25). Left out: Seagle (no hit), Anderson, Robeson, Dorsey and Deep River Boys (the compilations cannot be tied to the cited sessions).
+- 652 (7): Davis 1953 (Blue Haze, 3:53), Davis Quintet (Cookin’, 13:02), Rollins (5:44), McLean (5:33), Roach (5:21), Stitt (4:05), Montgomery (4:28). Left out: Grant Green (the session date has no citable source URL).
+- 653 (2): Bessie Smith (3:26, the issued take; moderate because the albums are budget compilations), Holiday 1949 (Decca Singles Vol. 2, 3:20). Left out: Meyers (no hit), Martin (budget “Original Mix” track), Waller (only “Fats Jazz Band”), Witherspoon (hits are 1960s Wilbur de Paris tracks), Barber (the 3:19 tracks are from the 1962 At the Jazz Band Ball, while the 1959 date belongs to Back in the Old Days), Rushing (compilation).
+- 654 (6): Brown/Roach (expanded edition, 7:50), Hawes (7:06), Poll Winners (3:27), Gillespie (Birks Works, 4:13; April 7 and 8, 1957), Getz (8:27), Winchester/Lewis (3:27). Left out: Duke Jordan 1954 (Minor Escamp; only later Jordan versions found).
+- 655 (4): Miller (2:33), Berigan (title shows 11-28-39, 2:56), Young/Cole/Rich (4:07), Hines (7:23). Left out: Harrison, Burr (compilations of 3:31 to 3:34 with no clear session).
+- 656 (2): Brubeck (Time Out, 5:24), Benson (5:37). Left out: McRae (only 2:14 to 2:17 single versions, not the live set), Carnegie Hall 1963 (no matching track).
+- 657 (6): Clayton (3:57), Dorham (5:41), Getz (4:11), Evans 1977 (5:04), Evans 1978 (4:35), Mehldau (7:36). Left out: Evans 1976 Quintessence (the only hit is a 7:29 quintet credit, not the trio bonus track), Vaughan (undated).
+- 658 (4): ONOJB (3:02, moderate), Ladnier/Bechet (2:53), McPartland (3:06), Ray Brown (4:27). Left out: Fields Edison and Victor (compilations of 2:43 and 2:48 cannot be assigned), Bunk Johnson (unconfirmed).
+- 659 (6): Holiday (Decca Singles Vol. 1, 2:48), Washington (Dinah Jams live, 3:22 against 3:17 in the notes, moderate), Lincoln (3:16), Christy (3:02), Burrell (1:51), Kral (3:12). Left out: none besides undated candidates.
+- 660 (2): Goodman/Ward (The Birth of Swing, 2:51, moderate), Wilson (title shows 08-24-36, 2:55). Left out: Hackett (no citable source URL), Goodman 1955 (Martha Tilton track, no source URL for the date), Vaughan/Basie (the date is either 1960 or 1961).
+
+Verify exceptions needed: `baia--miranda-1938` (Portuguese title “Na Baixa do Sapateiro”), `baia--getz-byrd-1962` (Spotify title “Bahia”), `aint-she-sweet--carter-1958` (Spotify’s album date 1957-06-11 is the first Jazz Giant session; the album came out in 1958), `taint-nobodys-business-if-i-do--bessie-smith-1923` (spelled “T'ain't”), and the four Ja-Da recordings (`ja-da--onoj-1918`, `ja-da--ladnier-bechet-1938`, `ja-da--mcpartland-1954`, `ja-da--brown-trio-1991`: the two-letter words of “Ja-Da” are not compared by verify).

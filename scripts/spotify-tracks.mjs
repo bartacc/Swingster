@@ -56,6 +56,14 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'baia--miranda-1938': 'Portuguese title "Na Baixa do Sapateiro".',
+  'baia--getz-byrd-1962': 'Spotify title "Bahia".',
+  'aint-she-sweet--carter-1958': 'Spotify album date is the first Jazz Giant session (1957); the album came out in 1958.',
+  'taint-nobodys-business-if-i-do--bessie-smith-1923': 'Spelled "T\'ain\'t".',
+  'ja-da--onoj-1918': 'Two-letter title words are not compared.',
+  'ja-da--ladnier-bechet-1938': 'Two-letter title words are not compared.',
+  'ja-da--mcpartland-1954': 'Two-letter title words are not compared.',
+  'ja-da--brown-trio-1991': 'Two-letter title words are not compared.',
   'im-thru-with-love--elman-1939': 'Spotify spells the title "Through".',
   'im-thru-with-love--vaughan-1947': 'Spotify spells the title "Through".',
   'im-thru-with-love--jarrett-1998': 'Spotify spells the title "Through".',
