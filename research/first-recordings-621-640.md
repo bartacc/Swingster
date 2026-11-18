@@ -2,8 +2,7 @@
 
 Data file: [`src/data/songs-621-640.ts`](../src/data/songs-621-640.ts). Written November 2026.
 
-**Status:** Spotify matching pending, so no track is matched; every song has `recordings: []` marked
-`// TODO pending Spotify match`. Candidates are under [Pending Spotify match](#pending-spotify-match).
+**Status:** Spotify matching done on 2026-11-18 (see [Spotify matching](#spotify-matching)); the table below is the original candidate list.
 
 ## Method
 
@@ -328,3 +327,39 @@ Dated candidates: 8 (Vallée is a DAHR snippet; the two Holiday albums are named
 | Sarah Vaughan | Oscar Peterson piano, Joe Pass guitar, Ray Brown bass, Louie Bellson drums | 1978-04-25 | Wikipedia, How Long Has This Been Going On?: https://en.wikipedia.org/wiki/How_Long_Has_This_Been_Going_On%3F_(Sarah_Vaughan_album) | *How Long Has This Been Going On?* (Pablo) | same | 5:10 | Vocal jazz |
 Dated candidates: 8 (Duchin and Bullock are DAHR snippets; Hale and Hylton remain year-only, so a first recording earlier than 1932-07-01 is probable but unproven).
 
+
+## Spotify matching
+
+Done on 2026-11-18: 163 throttled `tracks:search` queries (one file, one run), then 18 re-searches for candidates that found nothing (second run). No DAILY CAP, RATE LIMITED or QUOTA_EXCEEDED. Every spotifyId was taken from the search output by script and matched by album, credited artists and track length. Result: **119 recordings** (the per-tune counts below add up to the data file). Spotify release dates were never used as `recorded`.
+
+First-recording decisions (rules: sourced date, issued at the time, same melody):
+- #621: Savitt (Victor 27643, issued 1941-10-24) kept; not on Spotify. Red Garland corrected to 1958-11-27 (matched, All Kinds of Weather); the tune fact now says so.
+- #623: Moody 1948-10-25 kept and now confirmed: Apex Studios, matrix BN347, issued on Blue Note 555 (jazzdisco.org Moody catalog). On Spotify (1952 LP issue).
+- #627: Parker 1948-09-18 kept and upgraded to `documented` (Wikipedia: "Parker first recorded it on September 18, 1948"); issued at the time on Savoy 936 (jazzdisco.org). The late-1945 jazzdisco "Barbados" (Philology 214 W 18, Bird's Eyes Vol. 4, 1990) was not issued at the time, so it does not count; not on Spotify.
+- #640: Duchin 1932-07-01 kept as `earliest-known`; the note says that an earlier record by Hale or Hylton (1932, day unknown) is likely.
+- #634: the two Billie Holiday broadcasts (1956-02-10 TV, 1956-08-29 radio) are never the first recording (first issued decades later) and were not matched on Spotify (the Spotify tracks could not be tied to the broadcasts).
+- Issue at the time not independently confirmed (kept, flagged in the notes where relevant): #622 Sinatra (Columbia 1944), #636 Lee Morse (SecondHandSongs snippet), #626 High Hatters, #630 Kyser, #639 Vallee, #635 Damone (Wikipedia only).
+
+Per tune (matched / left out):
+- 621 'Tis Autumn (9): Herman (The Woody Herman Story, 3:13), Getz (Stan Getz Plays, 3:14), Garland (All Kinds of Weather, 9:07), Baker (Chet mono, 5:21), Paris (The Song Is Paris, 3:43), Fitzgerald/Pass (5:06), Pass/Rowles (Checkmate, 4:51), Kent (The Boy Next Door, remastered, 4:30), Pass (Simplicity, 3:28; release year 1967, dateIsRelease). Left out: Savitt (not on Spotify), Cole (undated), Les Brown (release only).
+- 622 Nancy (6): Sinatra (Columbia Years complete recordings, 3:18, first; exact take not confirmed), Adderley (Know What I Mean?, 4:05), Coltrane (Ballads, 3:10), Desmond (Take Ten, 6:01), Sanders (Welcome to Love, 6:54), Elling (live, 4:56). Left out: Ray Charles (not on Spotify under that title), Sinatra Reprise remake (undated).
+- 623 Tin Tin Deo (5): Moody (2:47, first), Gillespie (Dizzy in Greece, 4:15, 1956 year only), Double Six (4:15, 1963), Tjader (Soul Bird, 2:38), Schifrin (2009 Fresh Sound reissue, 3:43, moderately confident). Left out: Giants of Jazz and Kenny Burrell 1977 (not found), Dee Gee 1951 (Spotify tracks of The Champ / On Savoy cannot be tied to the session), Turrentine (undated).
+- 624 Sing, Sing, Sing (2): Henderson (2:32), Goodman 1937 (8:40). Left out: Prima 1936 first recording (not on Spotify, two searches), Goodman Carnegie 1938 and the Krupa versions (not found).
+- 625 I Mean You (6): Hawkins (Bean and the Boys, 3:03, first; match moderately confident), Monk 1948 (2:45), Blakey/Monk (7:59), Mulligan/Monk (take 4, mono mix, 6:49), Monk/Coltrane Five Spot (13:39), Monk tentet Lincoln Center (12:51). Left out: Monterey 1963 and Mainz 1967 (not found), Hersch (undated).
+- 626 I May Be Wrong (2): High Hatters (3:03, first), Fitzgerald/Pass (5:05). Left out: Nichols, Krupa and Ray Charles (not found, two searches); Parker live 1951 (13:11; date only from an unopened snippet).
+- 627 Barbados (6): Parker (Savoy master takes, 2:28, first), Parker Royal Roost 1949-02-12 (The Bird Returns, 3:53), Newborn (4:01), Montgomery Brothers (2:32), Flanagan Montreux 1977 (jazzdisco), Flanagan/Burrell (6:11). Left out: Royal Roost 1949-02-05 and Waldorf 1949-03-05 (not found).
+- 628 Killer Joe (6): Jazztet (Meet the Jazztet, 4:58, first), Quincy Jones (5:11), Earland (live, 14:31), Golson 1977 (The New Killer Joe, 5:40, dateIsRelease), Golson 1996 (7:54), Golson 2004 (6:53). Left out: Blakey/Kawaguchi 1981, Voices All 1982, McDuff 1993 (not found).
+- 629 Azure (7): Ellington 1937 (3:11, not marked first: two 1937 sessions), Taylor (7:29), Fitzgerald Song Book (2:24), Ella at Duke's Place (6:49), 70th Birthday Concert (4:57), Pass (7:17), Bennett (3:56). Left out: Earl Grant (date unconfirmed), Cote d'Azur 1966 (not found).
+- 630 On a Slow Boat to China (7): Kyser (3:16, first), Martin (3:04), Goodman (3:06), Rollins (2:39), Pell (3:23), Clooney/Crosby (2:40), Peterson/Terry (4:21). Left out: Hibbler (not found), Charlap (no citable source for the date), Parker Birdland (not on Spotify).
+- 631 Some Other Spring (5): Holiday 1939 (Ken Burns Jazz, 3:00, first; matched by length, the Verve remakes run 3:35), Carter (3:50), Raney (5:05), Krog/Gordon (5:05), Bennett (4:37). Left out: Wilson/Holiday 1939-09-12 (no source page found that states the date and Holiday's vocal), Kamuca (not found).
+- 632 Can't We Be Friends (8): Nichols (3:02, first), Crosby (3:02), Ventura (2:40), Georgians (3:12), Sinatra (2:48), Ammons (12:51), Ella and Louis (3:47), Pass/Rowles (4:19). Left out: Ballew, Bowlly (not found), Tatum and O'Day (undated).
+- 633 Nardis (6): Adderley take 5 (5:30, first), Evans Explorations (5:49), Russell (4:40), Evans Montreux 1968 (8:23), Evans Hilversum 1968 (8:45), Terrasson (5:45). Left out: Copenhagen 1969, Ljubljana 1972, Paris 1979, Vanguard 1980, Keystone 1980 (not found in two searches), Hank Jones (undated).
+- 634 Please Don't Talk About Me (5): Waters (3:16, first), Dean Martin (2:24), Allison (1:31), Sinatra (2:57), Stitt (4:31). Left out: the Billie Holiday broadcasts, Fitzgerald/Basie 1979 (no page stating the date).
+- 635 Wonder Why (4): Gillespie (3:51), Garland/Davis (4:27), Jazztet (5:54), Vaughan (4:21). Left out: Damone 1951 (not on Spotify), Hamilton 2004 (no citable source), Evans (undated).
+- 636 I'm Thru with Love (8): Crosby (3:07), Elman (3:20), Vaughan 1947 (2:52), Baker (2:36), McRae (4:10), Ella (3:46), Bennett (3:17), Jarrett (2:57). Left out: Morse (first, not found in two searches) and Busse (not found).
+- 637 Ruby (4): Hawkins (2:24), Charles (3:54, compilation), Farmer (4:37), Wonder (6:47, dateIsRelease). Left out: Young (the Spotify tracks are film-score compilations, not tied to the Decca single), Hayman, Baxter, James (no session dates).
+- 638 Night Train (5): Forrest (2:59, first), Brown at the Apollo (3:26), Peterson (4:50), Ferguson (9:07), McBride (3:38). Left out: Brown's 1961 studio version (dates conflict).
+- 639 Say It Isn't So (9): Vallee (3:39, first, compilation), Olsen (3:09), Holiday 1955 (Stay with Me, 3:03), Holiday 1957 (All or Nothing at All, 3:18), London (2:02), Washington (2:40), Kenton (2:36), Franklin (3:11), Kent (4:41). Left out: Nelson (date unverified).
+- 640 You're Blase (9): Hale (3:11), Hylton, Duchin (3:10, first; compilation Sometimes, moderately confident), Lee (2:48), Getz (4:13), Armstrong (5:00), Ella/DeVol (3:58), Ella/Pass (3:23), Vaughan (5:05). Left out: Bullock (not found).
+
+Verify flags needing KNOWN_OK (spelling "Through" for "Thru"): im-thru-with-love--elman-1939, --vaughan-1947, --jarrett-1998.

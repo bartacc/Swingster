@@ -56,6 +56,9 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'im-thru-with-love--elman-1939': 'Spotify spells the title "Through".',
+  'im-thru-with-love--vaughan-1947': 'Spotify spells the title "Through".',
+  'im-thru-with-love--jarrett-1998': 'Spotify spells the title "Through".',
   'goodbye-pork-pie-hat--mingus-lester-1963': 'recorded under its earlier title "Theme for Lester Young"',
   'you-must-believe-in-spring--jacques-revaux-1967': 'French original, titled "Chanson de Maxence".',
   'how-insensitive--stan-getz-luiz-bonfa-1963': 'Track uses the Portuguese title "Insensatez".',
