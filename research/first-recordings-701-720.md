@@ -2,7 +2,7 @@
 
 Data file: [`src/data/songs-701-720.ts`](../src/data/songs-701-720.ts). Written November 2026.
 
-**Status:** No Spotify call was made (Spotify matching pending); every song has `recordings: []` with a
+**Status:** Spotify matching was done on 2026-11-19 (see "Spotify matching" at the end); the earlier note said
 `// TODO pending Spotify match`. Candidates below are for the later matching.
 
 ## Method
@@ -410,4 +410,174 @@ Dated candidates: 8
 | Eliane Elias with Toots Thielemans | Toots Thielemans harmonica, Oscar Castro-Neves g, Marc Johnson b, Paulo Braga d, Rob Mathes arr. | 2008 (release; session dates not given; Avatar NYC/Abbey Road) | Wikipedia https://en.wikipedia.org/wiki/Bossa_Nova_Stories | Blue Note, 2008-06-24 | Bossa Nova Stories | 5:20 | Bossa/vocal (not counted) |
 
 Dated candidates: 9 (Twobones, von Wattenwyl, Campbell, Horn, Baker from snippets/performance month)
+
+
+## Spotify matching
+
+Done on 2026-11-19 with one throttled `tracks:search` call over 134 query lines (one per dated candidate). Each spotifyId was matched to the documented session by album, credited artists and track length; Spotify release dates (reissues) were never used as `recorded`. Rows with only a year or release year are marked in the data (`dateIsRelease` where the release year is used).
+
+First-recording checks: #707 stays the original cast album (recorded 1973-03-18 per Sondheim Guide and AllMusic, Ovrtur says 03-04; issued April 1973), earlier than Sinatra (sessions June to August 1973, issued October 1973). #715 stays Ernest Hare 1921-01-04: Noble Sissle's Pathe 020493 (matrix 69062) is dated only "Jan. 1921" by the Harlem Fuss discography (https://harlem-fuss.com/pdf/bands/harlem_fuss_bands_sissle_noble_and_his_bands.pdf), so no sourced earlier date.
+
+### 701. A Sleepin’ Bee
+- Matched: House of Flowers original Broadway cast (1955-01-09) [first recording]: House of Flowers (Original Broadway Cast Recording), 5:19.
+- Matched: Carmen McRae (1959-11): Something To Swing About, 2:27.
+- Matched: Mel Tormé (1960): Mel Torme: Swings Shubert Alley, 3:34.
+- Matched: Nancy Wilson and Cannonball Adderley (1961-06): Nancy Wilson/Cannonball Adderley, 2:34.
+- Matched: Barbra Streisand (1963-01): The Barbra Streisand Album: Arranged and Conducted by Peter Matz, 4:21.
+- Matched: Bill Evans Trio (1963-12-18): Trio 64, 5:28.
+- Matched: Art Farmer (1974-01): A Sleeping Bee, 8:35.
+- Left out: Hartman (I Just Dropped by to Say Hello) and Getz (Reflections): no Spotify result. Ernestine Anderson and Christy: tracks undated.
+
+### 702. I’ve Got a Feeling I’m Falling
+- Matched: Miff Mole and his Little Molers (1929-04-19): 1928-1930, 2:58.
+- Matched: Fats Waller (1929-08-02): The Complete Recorded Works, Vol. 2: A Handful Of Keys, CD A, 2:53.
+- Matched: Earl Hines Trio (1944-02-26): Complete Jazz Series 1942 - 1945, 2:43.
+- Matched: James P. Johnson (1944-06-08): Complete Jazz Series 1944, 3:00.
+- Matched: Louis Armstrong and His All-Stars (1955): Satch Plays Fats (Mono Version), 3:13.
+- Matched: Dinah Washington (1957): Dinah Washington Sings Fats Waller, 2:26.
+- Left out: Smith Ballew 1929-04-03: only hit is credited to Ted Wallace and His Campus Boys, so not confirmed as the OKeh 41238 side. Ella Fitzgerald 1947: no result. Goodman: undated.
+
+### 703. Chinatown My Chinatown
+- Matched: Red Nichols and His Five Pennies (1929-08-29): 1928 - 1929, Vol. 4, 3:15.
+- Matched: Fletcher Henderson and His Orchestra (1930-10-03): The Quintessence Fletcher Henderson 1924-1936: New York Chicago, 3:02.
+- Matched: Louis Armstrong and His Orchestra (1931-11-03): Ken Burns Jazz-Louis Armstrong, 3:15.
+- Matched: The Mills Brothers (1932-04-14): The 1930's Recordings - Chronological Volume 1, 2:41.
+- Matched: Kid Ory (1949): Live At The Beverly Cavern - The 1949 Radio Transcription Series (Digitally Remastered), 3:13.
+- Matched: Bing Crosby with Buddy Cole Trio (1956-08-22): New Tricks (Deluxe Edition), 1:38.
+- Left out: Billy Murray 1914: no Spotify result. Slim and Slam 1938-02-17: snippet date, track not tied to the session. Teagarden: undated.
+
+### 704. The Party’s Over
+- Matched: Judy Holliday, Bells Are Ringing original Broadway cast (1956-12-02) [first recording]: Bells Are Ringing (Original Broadway Cast), 2:42.
+- Matched: Nat King Cole (1957): Just One Of Those Things, 2:44.
+- Matched: Stan Kenton (1958-09-22): The Stage Door Swings, 2:58.
+- Matched: Blossom Dearie (1959-04): Sings Comden and Green, 4:22.
+- Matched: Judy Holliday and Gerry Mulligan (1961-04): Their Only Recordings Together, 2:31.
+- Matched: Gene Ammons (1962): Late Hour Special, 5:43.
+- Matched: Anita O'Day and Cal Tjader (1962-02): Time For 2, 2:23.
+- Matched: Bobby Darin (1962): Oh! Look At Me Now, 2:26.
+- Left out: None left out; Julie London undated.
+
+### 705. Witchcraft
+- Matched: Frank Sinatra (1957-05-20) [first recording]: Frank Sinatra: The Complete Capitol Singles Collection, 2:53.
+- Matched: Donald Byrd (1959-05-31): Byrd In Hand, 8:29.
+- Matched: Bill Evans Trio (1959-12-28): Portrait In Jazz, 4:32.
+- Matched: Ella Fitzgerald (1961-02-11): Ella Returns To Berlin, 2:55.
+- Matched: Sarah Vaughan (1962): You're Mine You, 2:55.
+- Matched: Shorty Rogers and His Giants (1962-12): Jazz Waltz, 2:57.
+- Matched: Frank Sinatra (1963-04-30): Sinatra's Sinatra, 2:37.
+- Left out: Marvin Gaye 1961 (not jazz, year only) and Chris Connor (undated) not queried or not used.
+
+### 706. Reflections
+- Matched: Thelonious Monk Trio (1952-12-18) [first recording]: Thelonious Monk Trio [RVG Remaster], 2:44.
+- Matched: Steve Lacy (1958-10-17): Reflections: Steve Lacy Plays Thelonious Monk, 4:07.
+- Matched: Thelonious Monk (1959-10): The Complete Riverside Recordings, 5:07.
+- Matched: Tommy Flanagan Trio (1982): Thelonica, 7:35.
+- Matched: Frank Morgan Allstars (1988-01): Reflections, 7:16.
+- Matched: Wynton Marsalis (1993): Marsalis Plays Monk - Standard Time Vol. 4, 6:15.
+- Left out: Rollins (only on Rollins compilations, not tied to the Blue Note LP track) and the Hersch medley "Crepuscule with Nellie / Reflections" left out.
+
+### 707. Send in the Clowns
+- Matched: Glynis Johns, original Broadway cast (1973-03-18) [first recording]: A Little Night Music (Original Broadway Cast Recording), 3:27.
+- Matched: Frank Sinatra (1973): Ol' Blue Eyes Is Back, 4:10.
+- Matched: Sarah Vaughan (1974): Send In The Clowns, 3:33.
+- Matched: Stan Kenton and His Orchestra (1975-12): Kenton '76, 5:18.
+- Matched: Sarah Vaughan with the Count Basie Orchestra (1981): Send In The Clowns, 6:20.
+- Left out: Barbara Carroll 1976 (not verified), McRae and Zoot Sims (undated) not queried.
+
+### 708. A Felicidade
+- Matched: Bob Brookmeyer (1962): Trombone Jazz Samba, 3:14.
+- Matched: Charlie Byrd (1964): Byrd Song, 2:38.
+- Matched: Ramsey Lewis Trio (1965-05): The 'In' Crowd, 3:29.
+- Matched: Kenny Drew Trio (1974-05): Dark Beauty, 6:00.
+- Matched: Ella Fitzgerald (1980): Ella Abraca Jobim: Ella Fitzgerald Sings The Antonio Carlos Jobim Songbook, 2:18.
+- Left out: Gilberto 1959 Odeon 78: only compilations of uncertain provenance, so the first recording is not on Spotify. Bola Sete (only a different 1967 live track), Henderson (no result), Eckstine (undated).
+
+### 709. Strollin’
+- Matched: Horace Silver Quintet (1960-07-08) [first recording]: Horace - Scope, 4:59.
+- Matched: Blue Mitchell (1960-12-27): Smooth As The Wind (Remastered 1996), 3:18.
+- Matched: George Shearing Quintet (1994-02): That Shearing Sound, 4:11.
+- Left out: Chet Baker live Munster 1985 (9:10): Spotify has only Crystal Bells and Mister B (7:26, 7:24), not the Enja album, so left out.
+
+### 710. Robbin’s Nest
+- Matched: Illinois Jacquet (1947-05-21) [first recording]: Complete Jazz Series 1946 - 1947, 2:56.
+- Matched: Tommy Flanagan and Hank Jones (1978-01-28): Our Delights (Remastered 1992), 7:19.
+- Matched: Joe Pass Trio (1982): Eximious, 4:09.
+- Matched: Sir Charles Thompson (2000-08): Robbins' Nest, 4:23.
+- Left out: Thornhill (date from a blog only), Basie 1947-12-12 (no matching track), Clayton Basel 1961 (album and length uncertain), Ella and Basie outtake (3:23 take versus 3:40 expected) left out.
+
+### 711. Squatty Roo
+- Matched: Johnny Hodges and His Orchestra (1941-07-03) [first recording]: Things Ain't What They Used To Be, 2:28.
+- Matched: Ahmad Jamal Trio (1958-09-06): Ahmad's Blues, 2:18.
+- Matched: Ella Fitzgerald (1957): Ella Fitzgerald Sings The Duke Ellington Song Book, 3:43.
+- Left out: Clare Fischer: album range only, track not confirmed. Ray Brown/Jackson/Peterson: unsupported.
+
+### 712. Jumpin’ with Symphony Sid
+- Matched: Lester Young Sextet (1946-10) [first recording]: The Complete Aladdin Recordings Of Lester Young, 3:10.
+- Matched: Dizzy Gillespie and His Orchestra (1949-07-06): Dizzier & Dizzier, 3:06.
+- Left out: King Pleasure (date unresolved, Dec 1952 or 1953), Parker Hi-Hat (fragment not found), Poncho Sanchez and Shearing (undated).
+
+### 713. Desafinado
+- Matched: João Gilberto (1958-11-10) [first recording]: Chega de saudade by João Gilberto, 1:58.
+- Matched: Stan Getz and Charlie Byrd (1962-02-13): Jazz Samba, 5:49.
+- Matched: Dizzy Gillespie (1962): Dizzy On The French Riviera, 3:27.
+- Matched: Coleman Hawkins (1962-09-17): Desafinado, 5:49.
+- Matched: Ella Fitzgerald (1962-10): Jukebox Ella: The Complete Verve Singles, Vol. 1, 2:09.
+- Matched: Stan Getz and João Gilberto (1963-03): Getz/Gilberto, 4:15.
+- Matched: Antônio Carlos Jobim (1963-05): The Composer Of Desafinado, Plays, 2:45.
+- Matched: Ella Fitzgerald (1980): Ella Abraca Jobim: Ella Fitzgerald Sings The Antonio Carlos Jobim Songbook, 3:39.
+- Left out: None left out.
+
+### 714. The Mooche
+- Matched: Duke Ellington Orchestra (1952-07-01): Ellington Uptown (Expanded Edition), 6:36.
+- Matched: Louis Armstrong and Duke Ellington (1961-04): The Great Summit - The Master Tapes, 3:38.
+- Matched: Toots Thielemans (1980-07-13): Live In The Netherlands, 5:08.
+- Left out: Ellington OKeh 1928-10-01 and Victor 1928-10-30: Spotify hits (Ken Burns Jazz 3:14, others) not tied to a specific version. Fargo 1940, L'Olympia 1963 and Jazz a Juan 1966 not found. Ellington Uptown is flagged by verify because Spotify gives the Expanded Edition a 1948 date (the session was 1952-07-01; KNOWN_OK).
+
+### 715. Loveless Love
+- Matched: Fats Waller (1927-01-14): The Compete Recorded Works Vol. 1, CD B, 3:15.
+- Matched: Seger Ellis (1931-02-17): Top 100 Classics - The Very Best of Seger Ellis, 2:58.
+- Matched: Billie Holiday with Benny Carter and His All Star Orchestra (1940-10-15): Lady Day: The Complete Billie Holiday On Columbia - Vol. 6, 3:14.
+- Left out: Hare 1921-01-04 (first recording) and Noble Sissle Jan 1921: not found on Spotify (Sissle "The Sound of Harlem" 3:18 not tied to the Pathe session). Little Ramblers 1935: no result. Pathe 20493 stays undated, so the first recording remains Hare.
+
+### 716. Candy
+- Matched: Johnny Mercer, the Pied Pipers and Jo Stafford (1944-12-06) [first recording]: Capitol Collectors Series, 3:12.
+- Matched: Nat King Cole Trio (1956): After Midnight: The Complete Session, 3:55.
+- Matched: Big Maybelle (1956-05-14): Blues, Candy & Big Maybelle, 2:42.
+- Matched: Lee Morgan (1958-02-02): Candy, 7:00.
+- Matched: Chet Baker Trio (1985-06): Candy, 5:05.
+- Left out: Dinah Shore and the Ellington Treasury Show: not matched or conflicting.
+
+### 717. What Are You Doing the Rest of Your Life
+- Matched: Bill Evans (1970): From Left To Right (Expanded Edition), 4:05.
+- Matched: Frank Sinatra (1974): Some Nice Things I've Missed, 4:01.
+- Matched: Mel Tormé (1974-09): Live At The Maisonette, 3:47.
+- Matched: Chris Botti featuring Sting (2005): To Love Again, 5:05.
+- Left out: Michael Dees film version 1969 (first recording): Spotify has only 2:03 and shorter score cues, not the 3:34 version. Sarah Vaughan with Legrand 1972: only a 1975 live track found.
+
+### 718. Isfahan
+- Matched: Duke Ellington and His Orchestra (1963-07-18) [first recording]: The Private Collection, Vol. 4: Studio Sessions New York 1963, 3:19.
+- Matched: Duke Ellington and His Orchestra (1966-12): Far East Suite, 4:04.
+- Matched: Gary Burton Quartet (1980-06): Easy As Pie, 8:09.
+- Matched: Arnett Cobb (1980-01-22): Funky Butt, 6:10.
+- Matched: Art Farmer (1987-01): Something To Live For - The Music Of Billy Strayhorn, 7:23.
+- Matched: Joe Henderson (1991-09): Lush Life: The Music of Billy Strayhorn, 5:58.
+- Left out: None left out.
+
+### 719. Somewhere
+- Matched: Dave Brubeck Quartet with the New York Philharmonic (1960): Love Classics, 4:13.
+- Matched: Cal Tjader (1960-10-18): West Side Story, 6:41.
+- Matched: Stan Kenton and His Orchestra (1961): Kenton's West Side Story, 3:08.
+- Matched: Oscar Peterson Trio (1962-01): West Side Story, 5:32.
+- Matched: Bill Charlap Trio (2003-10): Somewhere: The Songs Of Leonard Bernstein, 2:58.
+- Matched: Bobby Sanabria Multiverse Big Band (2017-11-19): West Side Story Reimagined, 3:55.
+- Left out: West Side Story original cast 1957-09-29 (first recording): Spotify has the album, but I found no source naming this date beyond a Wikipedia mirror, so it is not added. Streisand (not jazz) not queried.
+
+### 720. Estate
+- Matched: João Gilberto (1976): Amoroso, 6:27.
+- Matched: Michel Petrucciani Trio (1982): Estate, 5:48.
+- Matched: Chet Baker (1985-11-24): Estate (Live At The Moonlight November 24,1985), 17:38.
+- Matched: Shirley Horn (1991-09): Here's To Life, 7:38.
+- Matched: Grover Washington Jr. (1994-02): All My Tomorrows, 8:56.
+- Matched: Eliane Elias with Toots Thielemans (2008): Bossa Nova Stories, 5:18.
+- Left out: Bruno Martino 1960 (first recording): only later compilation takes (3:08, 3:51), so not matched. Twobones, von Wattenwyl, Royce Campbell: not queried.
 
