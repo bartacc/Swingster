@@ -56,6 +56,9 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'once-i-loved--mann-1962': 'Portuguese title "Amor Em Paz".',
+  'once-i-loved--henderson-1967': 'Spotify title "O Amor En Paz".',
+  'meditation--gordon-1969': 'Spotify album year 1949 is a metadata error; More Power! was recorded in 1969.',
   'baia--miranda-1938': 'Portuguese title "Na Baixa do Sapateiro".',
   'baia--getz-byrd-1962': 'Spotify title "Bahia".',
   'aint-she-sweet--carter-1958': 'Spotify album date is the first Jazz Giant session (1957); the album came out in 1958.',

@@ -2,7 +2,7 @@
 
 These notes record how each tune in [`src/data/songs-681-700.ts`](../src/data/songs-681-700.ts) got its first recording and candidate versions. Written in November 2026.
 
-**Status:** Spotify matching pending (not called by this research). Every song has `recordings: []` with a `// TODO pending Spotify match` comment; the tables below are the input for later matching.
+**Status:** Spotify matching done on 2026-11-19 (see "Spotify matching" at the end). The tables below are the input that was used.
 
 ## Method
 
@@ -408,3 +408,40 @@ Dated candidates: 5 with a sourced date (Parker 1946-03-28, 1947-03-06, 1952-09-
 | Coleman Hawkins (later) |  | not found | JazzStandards.com list (album only) |  | Body and Soul |  | Mainstream |
 
 Dated candidates: 1 solid (Hawkins 1946-02-27) plus Gibbs 1957-09 as a snippet (fewer than 8: the tune is rarely recorded as “Allen’s Alley”; most later versions use the title “Wee” and were not dated in the sources found; DAHR and discography pages gave no further session dates).
+
+
+## Spotify matching
+
+Matched on 2026-11-19 with 115 `tracks:search` queries in one call plus a second call of 2 re-searches (Ammons "Once I Loved" and Bridgewater "Miss New Orleans", both found nothing). No DAILY CAP, RATE LIMITED or QUOTA_EXCEEDED message; no lines left unrun. Every spotifyId was taken from the search output by script. Candidates with year-only dates were not queried (except first recordings), and several dated candidates were left out because the date had no citable page or the track could not be tied to the session.
+
+### First-recording decisions
+- #686: changed to Ted Lewis and His Band, Columbia matrix W151396, 1931-03-05 (DAHR, https://adp.library.ucsb.edu/index.php/matrix/refer/2000040941, seen as a snippet), four days before Cab Calloway (ARC matrix 10484, 1931-03-09, DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/2000493546). Not matched on Spotify (six Ted Lewis compilation tracks of 3:00 to 3:15 cannot be told apart).
+- #687: changed from the Armstrong/Holiday film takes (Hal Roach Studios, 1946-09) to Armstrong's Dixieland Seven, Victor 20-2087, recorded 1946-10-17 (dippermouth blog; the 78 was issued in December 1946, 45worlds listing with a Billboard of 28 December 1946). The film takes appear only on later soundtrack LPs (billieholiday.be lists Giants of Jazz LP-1025 and similar), not on a record of the time. On Spotify: The Complete RCA Victor Recordings (3:00).
+- #698: changed to Stan Getz, 1966-12-02 (Wikipedia song article calls it the first recording; album article gives the date), issued on the Verve album in 1968. On Spotify (2:39).
+- #684 Moon River: kept Mancini 1960-12-08 (Breakfast at Tiffany's album, 2:43). No earlier issued recording is sourced; Hepburn's film vocal has no session date and was first issued in 1993.
+- #699 Moose the Mooche: kept Parker's Dial session of 1946-03-28 (3:03). Broadcasts do not count and no earlier issued record was found.
+- Other first recordings unchanged. On Spotify: #682 Carmichael, #684, #687, #690 Harris, #691 Davis/Rollins, #692 Hawkins, #694 Telles, #696 Hawkins, #697 Bailey, #698, #699, #700 Hawkins. Not on Spotify or not matched: #681 (Holiday 1939: only 1950s remakes and compilations of unclear provenance), #683 dos Santos (six compilations of 2:51 to 2:53), #685 Maysa (bonus-track and compilation tracks), #686, #688 Lenya, #689 Doris Day, #693, #695 Sinatra 1945 (the 1945-08-22 date comes only from secondary pages with no citable URL).
+
+### Per tune (matched / left out)
+- 681 (3): Simone (Pastel Blues, 3:28), Ammons (Got My Own remaster, 3:35; date range from an All About Jazz snippet), Bridgewater (In Montreux, 5:28 against 5:12 in the notes, moderate). Left out: Holiday 1939 and 1944, Wilson 1995 (year only).
+- 682 (2): Carmichael (compilation 1927-1938, 3:16, moderate), Armstrong 1931 (Classics vol. 7, 3:03). Left out: Prima 1936 (the hit credits Manone), Scobey (no citable URL), Armstrong 1956 (no hit).
+- 683 (5): Mann (Do the Bossa Nova, 2:38), Martino (El Hombre, 5:42), Henderson (The Kicker, 5:33), Sinatra/Jobim (2:40, year only because the album has two session dates), Tyner (Trident, 7:53). Left out: dos Santos, Cannonball (the only hit is a 7:47 track on a 1999 album "Bossa Nova"), Montgomery (the hits are 1966 live tracks, not the Verve session), Ammons (no hit), Jobim and Elvin Jones (year only).
+- 684 (5): Mancini (2:43), Blakey (5:11), Sonny Red (6:17), Green (5:37), Quincy Jones (2:35). Left out: Guaraldi (sessions in two different years, no per-track date), Vaughan (date conflict).
+- 685 (4): Tjader (Jazz Masters Collection remaster, 3:32, moderate), Sinatra/Jobim (2:53), Gordon (More Power!, 8:28), Pass (5:24). Left out: Maysa, Gilberto (year only), Byrd (two sessions, no per-track date), Hartman (no hit).
+- 686 (3): Calloway (The Early Years 1930-1934, 2:35, moderate), Armstrong (Satch Plays Fats mono, 4:29; April-May 1955), Braff/Sutton (R&r, 4:25). Left out: Lewis (first, see above), Waller 1931 and 1936, Selvin, Ashby (no hit), Casa Loma (no citable URL for the date).
+- 687 (4): Armstrong 1946 (first, 3:00), Jonah Jones (2:28; January-April 1958), Connick (5:17), Marsalis (6:26). Left out: Armstrong/Holiday film takes (no hit), Bridgewater (no hit even after a re-search), Domino (year only).
+- 688 (2): Duncan cast album (3:35, Decca, 1949-11), Lincoln (Abbey Is Blue, 4:10). Left out: Lenya (six compilations 3:03 to 4:04, no way to tell which is the 1943 Bost record), Haymes (no hit), Shank/Levy (Spotify's album date 1990-08-21 is before the stated 1990-12-16 session), Peplowski (the only track is a medley with "When You Wish Upon a Star"), Basso (no hit), Vaughan (year only).
+- 689 (4): Martin (3:01), Lincoln (4:03), Washington (2:41, 1959 only), Dolphy (Far Cry, 5:39). Left out: Doris Day (the original Columbia 38188 cannot be told from later versions), Haymes (DAHR date without a citable URL), Smith and Day/Faith (date conflict, year only).
+- 690 (3): Harris (first; Spotify's title says "Recorded March 1924", 3:09), McCoy (Vol. 2 1924-1926, 3:01, moderate), Henderson (1:43). Left out: Kirk (a 3:16 and a 2:02 track, unclear which is the RCA 78), Crumit (unissued trial).
+- 691 (4): Davis/Rollins (first, 4:53), Nelson (6:56), Rollins/Cherry (Our Man in Jazz, 15:17), Marsalis (7:57). Left out: Rollins at Music Inn (no hit; the 7:58 track is from The Big Brass), Gibbs and Brown (no dates).
+- 692 (2): Hawkins (first, Hollywood Stampede, 3:03), Smith (Straight Life, 5:09). Left out: Plas Johnson/Holloway (no citable URL for the date; Spotify's album date is before the session), Ammons (undated).
+- 693 (6): Miller (Essential Glenn Miller, 3:25, moderate), Eckstine (title shows 04-21-47, 2:53), Getz (Cool Sounds compilation, 3:53), Mingus (6:02), Sinatra (2:58), Gordon (5:02). Left out: Garner (no hit), Peterson (year only).
+- 694 (5): Telles (first, 2:34), Gilberto (2:43), Sinatra/Jobim (3:31), Shorter (9:35), Horn (6:13). Left out: Purim (Spotify 3:34 against 5:50 in the notes), Pass/Baker and Vaughan (year only).
+- 695 (3): Vaughan (3:08), Sinatra 1961 (2:39), McRae (2:28). Left out: Sinatra 1945 (no citable URL for the date), Gilberto (album sessions across 1964 and 1965), Day and Horn (year only).
+- 696 (4): Hawkins (first, 3:17, compilation, moderate), Miller (3:26), Andrews Sisters (3:10, compilation), Fitzgerald (3:18). Left out: Butterfield (no hit), Hawkins 1942 and Dorsey (airchecks), Smith and Manhattan Transfer (year only).
+- 697 (5): Bailey (first, 2:32), Fitzgerald (3:34), Scott (2:54), Vaughan (3:13), Sinatra/Basie (2:41). Left out: Sullivan (several 3:10 to 3:14 compilations, unclear), Goodman (three different lengths), Reinhardt (credits are composers or the track is undated), Tatum (year only).
+- 698 (4): Getz (first, 2:39), Springfield (3:36 on Spotify), Turrentine (4:27), Krall (4:42, year only). Left out: Mendes (year only).
+- 699 (4): Parker Dial (first, 3:03), Parker at Storyville 1953 (5:15 against 5:10 in the notes, moderate), Dirty Dozen (3:23, month from one database), Redman (3:32, year only). Left out: Parker 1947 Hi-De-Ho and 1952 Rockland Palace (no hit).
+- 700 (2): Hawkins (first, An Ace Face, 3:02), Gibbs (A Jazz Band Ball Second Set, 6:47; month from a snippet). Left out: Parker, Davis/Dameron (undated).
+
+Verify exceptions needed: `once-i-loved--mann-1962` (Spotify title "Amor Em Paz (Love in Peace)", the Portuguese title), `once-i-loved--henderson-1967` (Spotify title "O Amor En Paz", Portuguese title), `meditation--gordon-1969` (Spotify gives the album year as 1949, a metadata error; More Power! is a 1969 album).
