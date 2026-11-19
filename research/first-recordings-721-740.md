@@ -2,8 +2,7 @@
 
 Data file: [`src/data/songs-721-740.ts`](../src/data/songs-721-740.ts). Written November 2026.
 
-**Status:** Spotify matching pending (no track matched yet). Every song has
-`recordings: []` marked `// TODO pending Spotify match`.
+**Status:** Spotify matching done on 2026-11-19 (see "Spotify matching" at the end).
 
 ## Method
 
@@ -342,3 +341,47 @@ Dated candidates: 7 (fewer than 8: about 12 versions tried; Charlie Mariano (Enj
 
 - **First-recording check:** Songfacts (read) says Bob Crosby first, October 1938, Shaw/Kay Kyser/Cab Calloway in November. A blog (standardoftheday) and elsiecarlisle.com claim or imply Connee Boswell; her session is 1939-01-10 (snippet), later than Crosby, so no change to `firstRecording`.
 
+## Spotify matching
+
+Matched on 2026-11-19 with one throttled `tracks:search` call of 141 query lines (no block-level re-search, no
+rate limit or cap hit; a few network timeouts were retried by the script). Each track was matched by album, credited
+artist and length; Spotify's release dates (reissues) were never used as `recorded`. Lines marked "(snippet)" in the
+notes keep that flag in the recording note. 99 recordings in all; every one passes `tracks:verify`.
+
+### First-recording decisions
+- #734 You Do Something to Me: changed to Leo Reisman, Victor BVE-57587, 1929-12-09, issued on Victor 22244 (DAHR matrix
+  page https://adp.library.ucsb.edu/index.php/matrix/refer/800028470; a web search returned the matrix page with take 1 as master and the Victor 22244 pairing).
+  It predates Lloyd Keating (Columbia W149715, 1929-12-12) and Clicquot Club Eskimos (1929-12-17). Certainty
+  `earliest-known`. On Spotify via a Reisman compilation (2:45, vocal credited to Frank Luther there).
+- #735 I'll Walk Alone: changed to Louis Prima, Hit 7083, February 1944 (SecondHandSongs snippet "first recording, February 1944"; page 403).
+  Independent check: 45worlds dates Hit 7083 to March 1944, before Dinah Shore's session of 1944-04-11 (DAHR D4VB-0091, Victor 20-1586),
+  so Prima's record was issued first whatever its exact session day. The Lily Ann Carol vocal credit rests on SecondHandSongs only; 45worlds names Prima alone. On Spotify via the compilation Say Si, Si! (2:59), a doubtful match (see below). Dinah Shore stays as an ordinary recording.
+- #740 Deep in a Dream: Bob Crosby's date refined from 1938-10 to 1938-10-21 (DAHR Decca matrix 91549, Decca 2151, snippet; Songfacts agrees on October 1938). Still first.
+- #721 Happiness Is a Thing Called Joe: the first recording (Ethel Waters, Cabin in the Sky soundtrack, 1943) holds. No dated, issued version earlier than 1943 turned up; Woody Herman's Columbia 36789 (1945-02-26) and Ruth Brown (1949) are later. On Spotify (Cabin in the Sky O.S.T., 3:02; year is the film year).
+- `year` (composition year) needed no change: Reisman's 1929 and Prima's 1944 are not earlier than the tunes' years.
+
+### Per tune (matched / left out)
+- 721 (6): Waters (O.S.T., 3:02, first), Herman (Blowin' Up a Storm, 3:26), Brown (Classics 1949-1950, 2:49), Lincoln (That's Him!, 5:57), Bennett (2:20), Wilson (But Beautiful, 2:54). Left out: Fitzgerald (album sessions 1960 or 1961, conflicting), Peggy Lee (undated).
+- 722 (6): Cole (Unforgettable 1954, 3:11, first), Peterson (With Respect to Nat, 2:40), Adams (6:22), King (All the King's Songs, 3:01), Franklin (3:45), N. Cole (3:30). Left out: Washington (1959 or 1961 for the album), Pastel Moods and Hartman (undated).
+- 723 (4): Clines (1929-1930 compilation, 3:05, first), Casa Loma (1933, 2:30), Shearing (September in the Rain, 3:06), Carter (2:19). Left out: Glen Gray 1937 (compilation tracks cannot be tied to Decca 1412), Stafford 1941 (only the 1960 remake), Garner, Como, Clooney (1:55 album track dated 1960), Regent Club (undated).
+- 724 (6): Lanza (Legends compilation, 3:30, first), Dorham (3:32), Woods (Woodlore, 5:36), Harris (Complete Jazz Sessions 1961-1962, 2:16), Jarrett (5:34), Freeman (8:22). Left out: Anthony (Spotify credits differ from the Capitol side), Marsh (undated).
+- 725 (5): Victor Military Band (Kings of Ragtime, 3:02, first), Swift Jewel Cowboys (2:40), James (Hits Collection 1938-53, 3:04), Armstrong (2:59), Sutton/Davern (4:43). Left out: Prince's Band (3:50 and 3:54 are too long for the 1914 side), Harvey and Harry Roy (no hit), Nichols, Dutch Swing College, Acker Bilk (undated).
+- 726 (6): Berigan (1936 album, ~3:0x), Hawkins (title 07-20-36, 3:07), Lunceford (title 10-14-36, 3:01), Carter (title 05-21-44, 3:23), Gordon (Dexter Rides Again, 3:17), McRae (After Glow, 3:31). Left out: Duchin (3:31 compilation, first recording, not tied to Victor 25347), Crosby (Decca film-song compilation, not tied to the session), Shaw (Gramercy Five tracks, session unclear), Garner, Bunk Johnson (1945 V-Disc versus 1946 conflict).
+- 727 (1): Morgan (RVG Edition, ~10:2x, first). Left out: Winding, Ray Charles (no hit), Gene Harris and Paich/Pepper (undated).
+- 728 (8): Dorsey/Sinatra (The Song Is You, 3:07, first, year only because of two takes), Sinatra 1953 (3:04), Hipp (6:10), Coltrane (6:15), Holiday (3:26), Baker (3:16), Monterose (2:47), Adderley (3:48).
+- 729 (4): Smith trio (6:11) and big band (4:19) versions, Peterson (3:25), Shearing (5:42). Left out: Royal Military Band and Edison Carol Singers (no hit), Crosby 1942 (2:17 to 2:22 versions cannot be told apart), McPartland (the Spotify tracks are on a 1994 album, so the 2003 date is wrong for them).
+- 730 (9): London (About the Blues, 2:58, first, original LP year), Davis 1957 (2:48), Davis live 1961 (Complete Concert medley with Lament, 4:34), Murphy (2:50), Kral (3:13), McRae (2:49), Jarrett (9:23), Brecker (6:01), Horn (7:54).
+- 731 (4): Collins (4:08), Franklin live (10:48), Laws (7:18), Shepp/Parlan (4:22). Left out: Sacred Harp Choir and Carson (no hit), Mahalia Jackson (year only, not queried).
+- 732 (4): Ellington (Ivie and Duke Vol 2, 2:59), Savitt (Big Band Classics 1938-1942, 3:04), MJQ/Milt Jackson (MJQ HD Remastered, 3:12), Bechet (4:14). Left out: Gorman (first recording) and Lopez (no hit), Ellington 1939 live (no hit for the date).
+- 733 (1): Rich/Roach (Rich Versus Roach, 4:53). Left out: Parker Dial (not found), Parker live 1948 (the 4:34 to 4:45 tracks cannot be tied to the broadcast), Powell (no hit), Blakey (4:40; the session date conflicts between 1988 and 1985).
+- 734 (4): Reisman (2:45, first), Fitzgerald (2:22), Sinatra (1:33), Rollins (6:49). Left out: Keating and Clicquot (no hit), Horne and Julie London (year only or snippet).
+- 735 (4): Prima (2:59, first), Shore (2:42), Vinnegar (3:31), Wilson (3:33). Left out: Ammons (Spotify title says 04-24-52, jazzdisco says 03-24), Armstrong (Spotify has the Gordon Jenkins session, not the 1952 Denver one), Bellson (no hit), Harry James broadcast.
+- 736 (6): Lunceford (For Dancers Only, 2:38, first), Fitzgerald (title 11-18-36, 2:54), Ambrose (3:02), McDuff (2:59), Smith (2:14), Fitzgerald/Basie (6:01). Left out: Milt Jackson live (no hit).
+- 737 (7): Tucker (3:07), Sinatra/Dorsey (3:30), Fitzgerald (title 01-08-41, 3:04), Miller (3:24), Day (3:21), London (2:05), Desmond (5:38). Left out: Isham Jones (first recording; 2:46 and 3:14 compilations cannot be tied to Brunswick 2555), Jolson (2:45 compilation, not tied), Crosby 1946 (compilation, not tied).
+- 738 (2): Hodges (Masters of Jazz Vol. 10, 2:53, first), De Arango (2:57).
+- 739 (5): Holiday (5:40), Sinatra 1958 (Ultimate Sinatra, 4:24), Fitzgerald (4:20), Montgomery (7:44), Sinatra at the Sands (4:40). Left out: Astaire (the hits are later London sessions), Mercer, Sinatra 1947 (no matching Columbia track).
+- 740 (6): Crosby/Mann (The American Fox-Trot, 2:51, first), Shaw (3:15), Boswell/Herman (2:55), Sinatra (2:49), Baker (4:30), Clark (6:42). Left out: Carlisle (no hit).
+
+First recordings on Spotify: #721, #722, #723, #724, #725, #727, #728, #730, #734, #735, #736, #738, #740. Not on Spotify or not matched: #726 Duchin, #729, #731, #732 Gorman, #733 Parker, #737 Jones, #739 Astaire.
+
+Doubtful but kept: #735 Prima (compilation), #734 Reisman (compilation, vocalist as credited there), #736 Lunceford (2:38 on the Decca LP versus 2:41), #725 Victor Military Band, Swift Jewel Cowboys, James, #724 Woods (Woodlore taken to be the album issue of the 1955-11-25 session) and Harris, #738 Hodges and De Arango, #740 Crosby, #732 Savitt and MJQ, #737 Tucker.
