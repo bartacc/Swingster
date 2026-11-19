@@ -2,8 +2,8 @@
 
 Notes for [`src/data/songs-661-680.ts`](../src/data/songs-661-680.ts). Written in November 2026.
 
-**Status:** Spotify was not used for this batch (Spotify matching pending). Every song has `recordings: []`
-marked `// TODO pending Spotify match`; the candidates are in [Pending Spotify match](#pending-spotify-match).
+**Status:** Spotify matching was done on 2026-11-19 (see [Spotify matching](#spotify-matching)). The candidates
+that were not matched stay listed under [Pending Spotify match](#pending-spotify-match).
 
 ## Method
 
@@ -458,4 +458,43 @@ Dated candidates: 8 (several rest on search-result summaries of Wikipedia/AllMus
 | George Shearing; Tommy Dorsey; Stacey Kent; Frank Sinatra; Buddy Rich |  | (release year only or unknown) | JazzStandards.com samples; dates not found |  | Grand Classics (Shearing) |  |  |
 
 Dated candidates: 6 (fewer than 8: DAHR direct reads blocked; no dates found for the Basie Octet, Shearing, Dorsey, Kent, Sinatra and Rich versions; Eartha Kitt 1963 and 1930 pop versions without dates are not jazz or undated).
+
+
+## Spotify matching
+
+Matched on 2026-11-19 with one `tracks:search` query per dated candidate (129 lines, one call, no cap or rate limit). Each track was matched by credited artist, album and length; no spotifyId was typed by hand. `tracks:verify` reported 0 recordings needing attention.
+
+### First-recording decisions
+- #666 Linger Awhile: changed to Vincent Lopez and His Hotel Pennsylvania Orchestra, OKeh matrix S-71992 (take B, master), issued on OKeh 4979 and Parlophone E 5157. DAHR (https://adp.library.ucsb.edu/index.php/matrix/refer/2000204142) dates the session to October 1923, a Syncopated Times discography to 1923-11-01; both are earlier than Bailey's Lucky Seven (Gennett 5300, 1923-11-10), Gene Rodemich (1923-11-19) and Whiteman (1923-11-22). Stored as `1923-10`, earliest-known. Not on Spotify (no hit); Bailey's Lucky Seven and Whiteman hits could not be tied to the sessions.
+- #669 Wolverine Blues: changed to the New Orleans Rhythm Kings, Gennett 5102-A, Richmond, Indiana, 1923-03-13 (Syncopated Times discography; 45worlds gives the same date and a May 1923 issue; the flip side was cut 1923-03-12). It was issued at the time and precedes Morton's solo session (1923-07-18, Wikipedia). The Gene Rodemich version stays unconfirmed. On Spotify: Complete Recordings 1922-1925 (3:01); Morton is kept as an ordinary version.
+- #672 I'll Take Romance: kept Rudy Vallée and His Connecticut Yankees, Victor BS-017480, 1937-12-08 (DAHR snippet). Grace Moore's own recording has no date in any source I could reach (the DAHR artist page lists her records only by title), so it cannot be ranked; note added to the firstRecording text. On Spotify (Anthology: The Deluxe Collection, 3:11).
+- #676 It's a Blue World: Glenn Miller, Victor BS-043975, 1939-12-06, issued on Bluebird B-10536 (DAHR; release 1939-12-22 from the Victor card), predates Tony Martin (1939-12-19) and Kenny Baker (1939-12-22). It was already the catalogue's first recording; confirmed. On Spotify (Complete Bluebird RCA Victor Recordings Vol. 4, 3:18).
+- #664 Sonny Boy: Al Jolson's session date refined to 1928-08-20 (DAHR snippet, Brunswick LAE250, Brunswick 4033). Not on Spotify with a certain match (see below).
+- #667 In a Little Spanish Town: Whiteman's session corrected to 1926-09-03 (DAHR snippet BVE-36067). Not on Spotify with a certain match.
+- #675 When a Woman Loves a Man: changed to Richard Himber, Victor BS-81957, 1934-03-19 (DAHR snippet); song year changed from 1938 to 1934. On Spotify (Volume 1: Isn't It Fair 1932-1934, 3:12).
+- Other first recordings on Spotify: #661 Barnet, #665 Krupa, #670 Columbo, #673 Harris, #678 Dorsey, #679 Basie, #680 Waring, #672 Vallée. Not found or not matched: #662 Ash, #663 Noble, #668 Elman/Kreisler, #671 Hylton, #674 Kalmár.
+
+### Per tune (matched / left out)
+- 661 (8): Barnet (Complete Jazz Series 1937-1939, 2:57), Norvo (Nuances by Norvo Vol. 5, 2:59), Baker (Chet Baker Sings, 2:59), Sinatra (3:42), Davis (Mood to Be Wooed, 3:28), Holiday (Lady in Satin, 3:00), Christy (3:08), Krall (3:44). Left out: Clinton (compilation tracks of 3:18 and 3:20 cannot be tied to Victor 26151), Todd (3:00 to 3:02 compilations), Shore (2:32 to 2:54, three unlinked compilations).
+- 662 (3): Lunceford (For Dancers Only, 2:41), Eldridge (Complete Verve Studio Sessions, 2:50), Vaughan/Eckstine (3:15). Left out: Crosby (four different tracks of 2:11 to 2:55), Waring (no matching track), Ash, Reisman and James (year-only, not queried).
+- 663 (4): Crosby (1931-1933 chronological set, 3:10), Davis (4:10), Sinatra (3:22), Franklin (3:14). Left out: Noble (the hits run 3:54 and 4:30, too long for the 78), Zabach and World Saxophone Quartet (no hit), Redding (year only).
+- 664 (3): Tormé (Great Entertainers 1946-1954, 2:47; date from one discography snippet), Baker/Pepper (The Route, 3:58; date from a CD blurb), Tjader (3:30). Left out: Jolson (all hits are 3:06 to 3:12 compilations, and the 1946 remakes cannot be told apart), Bernie, Wolverines (no hit).
+- 665 (6): Krupa (2:45), Hope/Ross (2:35), Guaraldi (3:56), Ross/Mulligan (2:25), Tormé (2:59), Vaughan (2:15). Left out: Goodman (the 3:09 track credits Martha Tilton and the session cannot be confirmed).
+- 666 (3): Henderson (Jazz & Blues on Edison Vol. 2, 4:00), Vaughan 1957 (Swingin' Easy, 1:00), Hines (In New Orleans, 6:15). Left out: Lopez and Rodemich (no hit), Bailey (only a 1927-dated compilation), Whiteman (2:41 to 2:48 versions, no way to tell the 1923 session), Vaughan 1953 (the 2:02 tracks cannot be assigned).
+- 667 (2): Revelers (3:25), Carter (2:45). Left out: Whiteman (3:04 to 3:13 compilations), Berigan (the Spotify title says 11-23-37 while the Berigan site gives 1937-12-23, so unresolved), Crawford (no hit).
+- 668 (2): Smith (title shows 11-17-43, 2:32), Peterson (2:50). Left out: Tatum (the hits are 1950s Pablo solos), Malneck (no hit), Elman/Kreisler (classical).
+- 669 (3): NORK (3:01, first), Morton 1923 (Classics 1923/24, 3:22), Armstrong (Decca Singles, 3:13). Left out: Morton 1927 (only a Take 1 on Birth of the Hot, issued take unclear), Hodes (no matching Blue Note track), Armstrong/Dukes (the Spotify album date 1960-04-30 is earlier than the cited session 1960-05-24).
+- 670 (8): Columbo (3:35), Bailey (2:49), Wilson/Horne (title shows 09-16-41, 3:23), Eckstine (2:55), Como (3:29), Ink Spots (3:00), Carter (3:49), Hawkins/Webster (4:12). Left out: James Brown (not jazz).
+- 671 (4): Sinatra (2:57), Fitzgerald (4:08), Baker (3:09), Peterson 1970 (5:05). Left out: Hylton, Matthews (no hit).
+- 672 (3): Vallée (3:11, first), Renaud (4:32), Roach (4:31). Left out: Moore (undated), Christy (mono and stereo remakes of 2:19 to 2:21 cannot be assigned to the 1954 session), Varro (album date unknown).
+- 673 (6): Harris (title shows Recorded December 1920, 3:00, first), Peterson (2:29), Baker (2:39), Desmond (4:45), Jones (2:25), Franklin (3:02). Left out: Stitt (no hit).
+- 674 (3): Holiday (Take 1, 3:10), Tormé (5:11), Vaughan (3:26). Left out: Kalmár, Whiteman (no hit).
+- 675 (6): Himber (3:12, first), Duchin (3:28), Holiday (2:23), Lincoln (4:26), Fitzgerald (3:51), Lee (4:10). Left out: Tatum (takes A and B, issued take unknown), Dardanelle (no hit).
+- 676 (4): Miller (3:18, first), Hampton (78 rpm take, 2:59), Garland (5:34), Sinatra (2:49). Left out: Martin (2:40 to 2:44 compilations), Baker (no hit).
+- 677 (1): Chicago Footwarmers (2:49). Left out: Prince's Band (Spotify album date 1914-04-07 is earlier than the 1914-07-31 session), Morton (2:11 to 2:59, several versions), Mole, Ory (compilations not tied to the session), Victor Military Band (no hit).
+- 678 (3): Dorsey (title shows 04-15-38, 2:52, first), Cole (live, 2:31), Cook (12:09). Left out: Norvo 1938 (the DAHR citation has no page URL in the notes), Grier (no hit).
+- 679 (6): Basie (The Real Kansas City, 2:35, first), McPartland 1954 (2:57), Griffin/Davis (5:27), Konitz/Kamuca (2:55), Jacquet (7:12), McPartland 1998 (5:11). Left out: Lester Young 1941 (broadcast, not tied to a track).
+- 680 (5): Waring (feat. Clare Hanlon, 3:00, first), Webb (2:53), Shore (2:23), Peterson (3:06), Norvo (3:47). Left out: Haymes (2:35 and 3:13 versions cannot be told apart).
+
+Verify exceptions needed: none (all 83 recordings passed). Doubtful but kept: #661 Norvo (compilation), #662 Lunceford (several 2:41 compilations), #663 Crosby, #664 Tormé and Baker/Pepper (single-source dates), #666 Henderson and Vaughan 1957 (1:00), #667 Revelers (3:25), #670 Bailey, #673 Harris, #680 Waring.
 
