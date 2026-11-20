@@ -430,3 +430,46 @@ Notes: the Goodman row is dated only to the month. Searches for Teddy Wilson and
 
 Note: a search summary mentioned a 1946-05-15 Gillespie sextet session in connection with this title; jazzdisco.org's listing shows "Ray's Idea" only at the 1946-07-09 big-band session, so the first recording is unchanged.
 
+
+## Spotify matching
+
+Matched on 2026-11-20 with one throttled `tracks:search` call of 199 query lines (shared throttle with the #741-760
+batch; no cap or rate limit hit, two network timeouts were retried by the script). Each track was matched by album,
+credited artist and length; Spotify's release dates (reissues) were never used as `recorded`. Where only an album
+session range is documented, `recorded` holds the year or month and the note says so. 152 recordings in all
+(10, 11, 5, 5, 11, 7, 8, 10, 9, 6, 8, 11, 12, 8, 3, 4, 5, 12, 3, 4 for #761 to #780); every one passes `tracks:verify`.
+
+### First-recording decisions
+- #762 Thanks for the Memory: Shep Fields' session is dated 1937-11-29 (DAHR matrix BS-017433, Bluebird B-7318, released 1937-12-15; search snippet, DAHR answers 403 to direct requests). It is earlier than Benny Goodman (1937-12-02) and Mildred Bailey (1938-01-10), so Fields stays first and now has a day. On Spotify only via a Fields compilation (3:27).
+- #764 Young at Heart: no issued recording of Johnny Richards's instrumental "Moonbeam" with a sourced date earlier than Sinatra's December 1953 session was found (two searches; only the origin story is documented). Sinatra stays; the note says so. On Spotify via the Complete Capitol Singles Collection (2:51).
+- #773 Ev'rything I Love: changed to Glenn Miller / Ray Eberle, Victor BS-068067-1, Bluebird B-11365, 1941-11-03 (Dennis Spragg's session history, fetched and read; DAHR search result gives 11/3/1941, released 11/21/1941). Predates Goodman/Peggy Lee (1941-11-27). Certainty `earliest-known`. On Spotify via The Complete Glenn Miller and His Orchestra (2:53). The 1941 Walsh, Hildegarde, Dorsey, Kaye and Shore versions remain undated.
+- #775 In the Mood: Edgar Hayes stays first; the date is refined to 1938-02-17 (DAHR Decca matrix 63297). Manone's "Tar Paper Stomp" and Henderson's "Hot and Anxious" share the riff but are different compositions and are not counted. On Spotify as "In The Mood (02-17-38)" on Complete Jazz Series 1938-1948 (3:18).
+- #771 Impressions: the first recording is the Village Vanguard take issued on the 1963 album Impressions, dated 1961-11-03 by Wikipedia's track-by-track list (earlier 11-01 and 11-02 performances stayed unissued until 1997).
+- #765, #768, #772, #774: first-recording dates refined to the day found in jazzdisco.org or DAHR (1954-08-06, 1960-01-26, 1959-04-20, 1934-09-09); #772 performer is now "Cal Tjader Sextet with Mongo Santamaría" (the Concert by the Sea set of 1959-04-20).
+- `year` (composition year) needed no change: no new first recording predates its tune's year.
+
+### Per tune (matched / left out)
+- 761 (10): Jones (Body Heat, 6:01, first), Paul (5:18), Milt Jackson Montreux (6:21), Crawford (4:52), Benson (8:06), Peggy Lee London (4:07), Waldron (5:15), Walton/Williams/Higgins (5:36), Horn (4:59), Martin (5:18). Left out: Lytle, King (no hit), Newman (only other albums), Christy (Japanese-titled compilation), McRae (2024 remaster of a compilation, 8:57 against 9:10).
+- 762 (11): Fields (compilation, 3:27, first), Goodman (3:09), Bailey (Mrs Swing, 2:36), Crosby (3:02), Hall (5:19), Vaughan (6:58), O'Day/Tjader (2:49), Fitzgerald/Paich (4:05), Weather Report (3:33), Sinatra (4:26), Kent (4:12).
+- 763 (5): Wonder (6:34, first), Jackson/Alexander (4:57), Rollins (6:40), Lagrène/Luc (4:02), Parker (5:34). Left out: Cellier (no hit); Ritenour, Feldman, Herman not queried (no session date).
+- 764 (5): Sinatra (single, 2:51, first), Moody (4:14), Williams (5:48), Mehldau (6:22), Bublé (3:42). Left out: Como (only compilation tracks), "Moonbeam" (no hit), Ray Conniff (release only).
+- 765 (11): Brown/Roach (4:05, first), Newborn 1956 (3:34) and 1961 (4:41), Bryant (4:01), Peterson live 1957 (6:57) and 1961 (5:52), Moody (5:59), Peterson big band (2:57), Holmes (5:38), Trumpet Summit (8:32), Jamal (live, month only because Spotify and Wikipedia disagree on the days). Left out: Garland (no hit).
+- 766 (7): Holiday 1937 (2:36), Astaire/Peterson (4:35), Holiday 1957 (3:22), Fitzgerald/Armstrong (4:11), Cooke (2:23), Fitzgerald/Riddle (4:29), Peterson (2:19). Left out: Astaire 1937 (first; only a 4:24 1957 compilation and others of unknown provenance), Fitzgerald/Previn and Wilson (no hit).
+- 767 (8): Basie 1939 (Complete Decca, 2:51, first), Basie 1952 (3:09), Peterson (4:11), Shank (4:30), Quinichette (9:45), Edison (2:52), Newman (5:36), Sims (5:16). Left out: Rogers (only a compilation of 5:38), Jo Jones (4:07 against 3:43), Mulligan (6:31 on a compilation against 6:24), Kansas City 5 (no hit).
+- 768 (10): Montgomery (7:28, first), Land (6:02), Adderley (4:04), Mitchell (5:40), Wilson (2:01), Montgomery 1964 (3:12), Davis (4:04), Flanagan (6:43), Parlan (4:48), Martino (7:19). Left out: Brooks (only another album), Ritenour (no hit).
+- 769 (9): Winding (2:02), Byrd (2:54), Gillespie (2:47), Ellington (2:55), Sinatra/Basie (3:03), Darin (2:25), Clarke-Boland (4:04), Turrentine (6:13), Connick (4:11). Left out: McFarland and Person (no hit). First recording (Ranieri) not found.
+- 770 (6): Lombardo/Crosby (compilation, 2:41, first), Rich/Edison (5:10), Manne (3:13), Sinatra (2:19), London (2:32), Lee (2:42). Left out: Carter (the only hit is a 2:32 compilation track against 3:30 in the notes).
+- 771 (8): Coltrane Vanguard (15:05, first), Coltrane 1963 take 1 (4:06), Montgomery (5:03), Turrentine (14:11), Martino (4:37), Tyner (5:01), Grossman (10:15), Morgan (8:17). Left out: Tyner/Brecker (Spotify credits the trio only), Coltrane 1962 studio (date not read).
+- 772 (11): Tjader (6:28, first), Santamaría (3:58), Lincoln (3:16), Coltrane Birdland (10:49), Tjader 1964 (4:30), Tyner 1973 (9:57), Bridgewater 1974 (8:26), McLaughlin (6:54), Tyner 1997 (12:13), Wright (5:51), Bridgewater 2006 (5:11). Left out: Tjader 1960 (no hit), Coltrane Tokyo (Spotify says 1966-07-11, notes 07-22), Flack (not queried).
+- 773 (12): Miller (2:53, first), Goodman/Lee (3:03), Evans (4:16), Jarrett (4:33), Drew (3:25), Desmond (3:42), Peterson/Pass (5:03), Raney (7:17), Shearing/Tuckwell (2:54), Hersch (5:36), Elias (5:21), Person (4:58). Left out: Flanagan (only a "Take 2" on a 1990 issue).
+- 774 (8): Vallée (compilation, 3:30, first), Stitt 1951 (3:00), Holiday (3:34), Sinatra (4:21), Morgan (4:21), Cobb (5:09), Tormé (2:46), Stitt 1968 (5:39). Left out: Gray (no hit), Mulligan (2024 restoration only), Shearing/Thompson (no hit).
+- 775 (3): Hayes (3:18, first), Miller (3:36), Miller Carnegie (3:29). Left out: King Sisters, Ellington (no hit), Atkins (compilation tracks cannot be tied to the 1956 album).
+- 776 (4): McPartland (3:17), Armstrong/Peterson (4:33), Kenton (3:07), Kirk (4:22). Left out: Hanshaw (first), Langford (no hit), Kate Smith (date not re-checked), Herman (only a compilation), Tormé and Sinatra (the song is not on the Spotify albums).
+- 777 (5): Smith (compilation, 3:15, first), Burr/Campbell (compilation, 3:06), Goodman Quartet (2:59), Wilson (3:24), Getz (4:48). Left out: Murphy (snippet date, no URL).
+- 778 (12): Cohn/Sims (6:30), Lee (2:14), Richards/Kenton (3:57), Jamal (2:52), Sinatra (2:24, on the album's alternative title Swing Along with Me), McDuff (5:25), Williams (2:00), Kral (2:36), Pass (3:20), Basie/Peterson (3:19), Peterson live (5:33), Carter/Peterson (6:30). Left out: Savitt (first; the only hits run 4:11 to 4:15, too long for a 1939 78).
+- 779 (3): Rich (compilation, 3:25), Sun Ra (4:52), Getz/Rowles (3:32). Left out: Young (first, no hit), Lown (compilation of mixed labels), Carter (no hit).
+- 780 (4): Davis (3:43), Hawes (4:42), Newborn (5:19), Lightsey/Baker (4:50, titled "Ray's Ideas"). Left out: Gillespie (first; Spotify's Savoy Groovin' High track is 2:24 against 3:09 in the notes), Blakey (Paris Sessions, 5:05, not tied to the Champs-Elysees concert), Stitt (other albums), Timmons (no hit).
+
+First recordings on Spotify: #761, #762, #763, #764, #765, #767, #768, #770, #771, #772, #773, #774, #775, #777. Not on Spotify or not matched: #766 Astaire, #769 Ranieri, #776 Hanshaw, #778 Savitt, #779 Young, #780 Gillespie.
+
+Doubtful but kept: #762 Fields and Bailey (compilations), #770 Lombardo (Crosby compilation), #774 Vallée (compilation) and Stitt 1968 (Prestige compilation), #777 Smith and Burr/Campbell (compilations), #779 Rich (compilation), #780 Davis (album "Volume 1"), #771 Martino (2009 reissue, 4:37 against 4:33), #773 Raney (7:17 against 7:04), #765 Peterson 1957 (live album date range).
