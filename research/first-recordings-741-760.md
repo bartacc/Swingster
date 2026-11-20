@@ -2,8 +2,7 @@
 
 Data file: [`src/data/songs-741-760.ts`](../src/data/songs-741-760.ts). Written November 2026.
 
-**Status:** Spotify matching pending; every song has `recordings: []` marked
-`// TODO pending Spotify match`.
+**Status:** Spotify matching done on 2026-11-20 (see "Spotify matching" at the end).
 
 ## Method
 
@@ -376,3 +375,41 @@ Dated candidates: 9.
 | Ella Fitzgerald | Frank DeVol arr/cond, Zoot Sims ts | 1964-03-03 / 03-04 (New York) | Wikipedia https://en.wikipedia.org/wiki/Hello,_Dolly!_(Ella_Fitzgerald_album) | Hello, Dolly! (Verve, 1964) | Hello, Dolly! | 3:23 | vocal |
 
 Dated candidates: 7 (fewer than 8: Chet Baker Pretty/Groovy 1958, Sarah Vaughan (page summary unreliable), Nina Simone 1970 were listed by Wikipedia with year only; DAHR date for Vallee read as search snippet). **First-recording update:** DAHR's date page for 1931-08-08 lists "The thrill is gone" by Vallee, so firstRecording can be given as 1931-08-08 (snippet).
+
+## Spotify matching
+
+Done 2026-11-20: 150 query lines run in one throttled `tracks:search` call, no rate limit hit, none left over. Each
+Spotify track was matched by credited artist, album and length; dates are session dates (DAHR dates come from search
+snippets because DAHR pages answered 403). 111 recordings, 14 of them first recordings.
+
+**First-recording decisions**
+- #744: Lee Morse, Columbia W149774 / Columbia 2101-D (coupled with "Until Love Comes Along"), 1930-01-16 (DAHR via search summary; issue confirmed), applied; it precedes Armstrong's 1930-02-01 OKeh 41375.
+- #746: Roger Wolfe Kahn, Columbia W152181 / 2653-D, 1932-05-04 (DAHR summary), applied. Shilkret's instrumental "Jazz Nocturne" (Victor BRC-72590, Victor 24028, 1932-05-17 per DAHR summary; one Jazz Music Archives page says it is the same Dana Suesse melody that became "My Silent Love") is two weeks later than Kahn, so it is not the first recording; it is listed as an ordinary recording.
+- #749: Nick Lucas, Brunswick E25515-E25516 / Brunswick 3749, 1927-12-10 (DAHR summary), applied; tune `year` lowered from 1928 to 1927. Cliff Edwards (1928-01-03), Fred Waring (1928-01-19) and Whiteman (1928-01-21) are later.
+- #745: kept Utrera 1930-06-03. Search found only a Cubanet article naming María Cervantes in Havana in 1929 (no source, date or issue) and an undated Decca Menéndez record; nothing sourced enough to change.
+- #742: kept 1965-03-17 (the 1965-03-11 attempt was unissued).
+- #756: date refined to 1937-10-14 (DAHR BS-014680; 10-27 is the release date). #760: date refined to 1931-08-08 (DAHR date-browse page).
+
+**Matched (Spotify album, length)**
+- 741: Noone 1928 (Classic Jazz Gold Collection 1928, 3:16); McKinney's 1928 (The Band Don Redman Built, 2:51); Chocolate Dandies (Six or Seven Times, 3:14); Monarch Quartet (Black Secular Vocal Groups, 3:06); Lunceford 1935 (Rhythm Business, 3:08); Noone 1937 (Complete Jazz Series, 3:08); Hampton (Complete Victor Sessions Vol. 2, 2:49); Herman 1942 (Get Your Boots Laced Papa!, 3:10). Left out: Western Wanderers (not found), Marsala 1944 (only an alternate "Take 2" found).
+- 742: Hancock 1965 (Maiden Voyage RVG, 9:16); Jamal (The Awakening, 5:09); Hancock 1974 (Dedication, 11:17); Washington (A Secret Place, 8:51); Evans (I Will Say Goodbye, 6:00); Hancock Trio (10:19).
+- 743: Goodman/Fitzgerald (The Birth of Swing, 3:10); Vaughan (Billie, Ella, Lena, Sarah!, 3:31); Martin (Sleep Warm, 3:03); Mathis (Johnny's Mood, 3:45). Left out: Mal Hallett (not found), Shep Fields (no citable date page), Ella medley (not found).
+- 744: Morse (Lee Morse: A Musical Portrait, 3:20); Armstrong 1930 (JSP Hot Fives & Sevens Vol. 4, 3:31); Holiday (Aladdin Records Story, 2:01); Armstrong 1955 (Satch Plays Fats, 4:58); Starr (Sentimental Journey, 3:20). Left out: Ben Bernie (not found); Waller 1937 (Spotify lengths 4:10-4:28 do not fit a Victor 78).
+- 745: Dorsey (Dorsey Stomp, 3:15); Krupa (Platinum Memories, 2:38). Left out: Utrera, Arvizu, Poindexter (not found), Brandwynne (only a medley).
+- 746: Kahn (Vintage Rare, 3:27); Shilkret (Skyscrapers Symphonic Jazz, 3:22); Washboard Rhythm Kings (Collection Vol. 2, 3:00); Billy May (Studio Recordings 1951-1953, 3:13). Left out: Graham/Newman (not found); Shearing (no citable date page).
+- 747: Fain (We Call It Jazz! Vol. 14, 3:06); Sinatra (Songs for Swingin' Lovers!, 2:48); Fitzgerald (Ella Swings Lightly, 2:21); Les Paul/Atkins (Chester & Lester, 2:47). Left out: Whiteman/Crosby, Bernie, Ballew (not found); Jonah Jones 1945 (no citable date page).
+- 748: Parker (Complete Savoy & Dial Master Takes, 3:01); Powell (Blues for Bouffemont, 4:23); Pass (Joy Spring, 10:40); Henderson (9:23); Haden (3:57). Left out: Powell 1958 and 1962 (not found).
+- 749: Lucas (1920's Jazz Vocals & Guitar, 2:41); Whiteman (King of Jazz Vol 3, 4:14); Johnson (We Call It Jazz! Vol. 44, 3:04); Francis (Together, 2:55). Left out: Edwards (lengths 3:24 or 2:00 do not fit one 78), Waring (not found).
+- 750: Tatum (Classic Early Solos, 2:37); Goodman (Sing, Sing, Sing, 2:48); Carlisle (Complete Jazz Series, 2:56); Page (Complete Jazz Series, 2:51); Braff/Sutton (R&R, 3:08). Left out: Hopkins 1932 (Spotify lengths 3:35-4:30 and 1:22 re-recordings, no clear match); Braff/Sutton 1968 (match to the Storyville session not confirmed).
+- 751: Whiteman 1924 (Paul Whiteman Vol. 1, 2:48); London (Lonely Girl, 1:55); Mathis (Warm, 2:56); Horne (2:00 area, 1:58); Sinatra (All Alone, 3:15); Baker (She Was Too Good to Me, 3:54); Ronstadt (What's New, 4:08).
+- 752: Thornhill (Classic Years, 3:25); Fitzgerald (Complete Jazz Series, 3:15); Peterson (In a Romantic Mood, 2:32); Washington (What a Diff'rence, 2:36); James (At Last!, 3:16). Left out: Prima (not found).
+- 753: Vallee (Old Man Harlem 1931-1933, 3:20); Lombardo (Hits Collection, 2:50); Young (Jazz Giants '56, 9:29); Sinatra (A Swingin' Affair!, 2:24); London (1:52); Bennett/Basie (1990 remix, 1:45); Darin (Love Swings, 2:10). Left out: Webb (undated).
+- 754: Porter (A Centennial Celebration, 3:04); Sinatra (2:43); Fitzgerald 1956 (3:22); Getz/Mulligan (3:37); Bennett/Basie (2:21); Brubeck (5:39); Peterson (5:20). Left out: Whiteman 1934 (only the 12-inch "selection" found, not the single); Fitzgerald 1972 (not found).
+- 755: Winters (Winter's Here + Love in a Midnight Mood remaster, 3:52); Murphy (Rah, 3:49); Fitzgerald (Clap Hands, 6:17); Sims (Zoot Sims in Paris, 3:13); Timmons (3:39); Getz (3:57); Turrentine (6:17); Carter (7:21); Wilson (4:57).
+- 756: Dorsey (Bluebird chronological Vol. 12, 3:06); Herman (76 Greatest Jazz Hits, 3:02); Smith (Hello Everybody!, 3:08). Left out: Bestor, Kardos, Owens (not found); Les Brown (compilation provenance unclear); Cheatham and Varro (no citable date page).
+- 757: Beiderbecke (Riverboat Shuffle 1924-1929, 2:48); Red and Miff's Stompers (Slippin' Around Again, 3:08); Charleston Chasers (Vol. 1, 3:12); Miff Mole's Molers (1927, 3:10); Lytell (1926-1928, 2:50); Dorsey (Bluebird 1938, 3:16); Berigan (Complete Jazz Series 1938, 3:19); Evans (Great Jazz Standards, 4:27).
+- 758: Armstrong (Hello, Dolly! remastered, 2:27); Fitzgerald (2:52); Sinatra/Basie (2:45); Connick (4:25). Left out: Channing cast (date from an unlinked library record), Armstrong live 1965 (not found).
+- 759: Etting (Easy Come, Easy Go, 3:20); Martin (Mercury Years, 3:15); Whiting (3:13); Desmond (Singles Collection, 3:06); Holiday (Complete Decca, 3:14); Fitzgerald/Heywood (Complete Decca Singles Vol. 3, 3:13); Burrell/Hawkins (Bluesy Burrell RVG, 4:15). Left out: Bowlly/Fox (Spotify has a Ray Noble record, a different session); Tormé/Mel-Tones (Spotify credits Artie Shaw's orchestra, session unclear).
+- 760: Vallee (Old Man Harlem, 3:26); Baker (Chet Baker Sings, 2:51); Connor (This Is Chris, 2:47); Kenton (Standards in Silhouette, 4:55); London (Julie...At Home, 3:24; session 1960-03-04 per Wikipedia); Getz (Cool Velvet, 5:03); Fitzgerald (Hello, Dolly!, 3:21).
+
+**Doubtful matches** (compilation provenance, kept): #741 Lunceford 1935, #751 Whiteman 1924 (first recording, 2:48 on a compilation), #756 Herman, #747 Fain, #744 Morse (first recording on a modern compilation), #748 Pass (10:40, album first issued 1981).
