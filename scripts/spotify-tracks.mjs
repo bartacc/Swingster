@@ -56,6 +56,10 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'un-poco-loco--toshiko-akiyoshi-1990': 'Spotify credits the artist in Japanese (秋吉敏子 = Toshiko Akiyoshi).',
+  'portrait-of-jennie--oscar-peterson-nelson-riddle-1963': 'Spotify title "Portrait Of Jenny".',
+  'portrait-of-jennie--wynton-kelly-1964': 'Spotify title "Portrait Of Jenny".',
+  'salt-peanuts--the-quintet-massey-hall-1953': 'Album credits "The Quintet" (Gillespie, Parker, Powell, Mingus, Roach).',
   'the-mooche--ellington-1952': 'Spotify dates the Ellington Uptown expanded edition 1948; the track is the 1952 session.',
   'once-i-loved--mann-1962': 'Portuguese title "Amor Em Paz".',
   'once-i-loved--henderson-1967': 'Spotify title "O Amor En Paz".',

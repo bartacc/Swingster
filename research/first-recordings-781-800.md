@@ -2,7 +2,7 @@
 
 How the first recordings in [`src/data/songs-781-800.ts`](../src/data/songs-781-800.ts) were chosen. Written in November 2026.
 
-**Status:** Spotify matching pending. Every song has `recordings: []` marked `// TODO pending Spotify match`; the candidates are in the tables at the end.
+**Status:** Spotify matching done on 2026-11-20 (see "Spotify matching" at the end); five query lines were not run because of a rate limit.
 
 ## Method
 
@@ -484,3 +484,71 @@ Notes: the old Jackie McLean personnel (from the Wikipedia album page) differ fr
 | Carmen McRae (live) | Dizzy Gillespie trumpet (some tracks), Marshall Otwell keyboards, Ed Bennett bass, Joey Baron drums | 1976-06-15 / 06-17 (Great American Music Hall, San Francisco) | jazzdisco.org https://www.jazzdisco.org/blue-note-records/discography-1975-1976/#760615 | At the Great American Music Hall (Blue Note BN-LA709-H2, 1977) | same | | Vocal jazz |
 
 Notes: Wikipedia calls Goulet's single the first recording "to reach the record charts" but gives no session date, so it could be earlier than Mathis's 1965-08-27 session; the original Broadway cast album (1965) is also undated here. The old Bill Evans row ("Alone, 1970") is the 1968 Webster Hall recording above. Also on jazzdisco: Carmen McRae, Century Plaza, 1968-12-27/28; Richard "Groove" Holmes 1968-08-26; Johnny Smith 1967-03-30; Bud Shank 1966-12; Eddie Lockjaw Davis 1976-05-03; Red Garland 1978-08-04/05.
+
+## Spotify matching
+
+Done 2026-11-20 with `tracks:search` (159 query lines in the first call, saved to `.matching/match/781-800/search.txt`, plus 13 re-search lines of which 8 ran, in `search2.txt`) and `tracks:verify` (output in `verify.txt`). The second call stopped with RATE LIMITED (QUOTA_EXCEEDED, wait about 18 h, until 2026-11-21 13:16); nothing was retried. Candidates were matched by album, credited artists and track length; Spotify release dates were never used as recording dates. 118 recordings were added; every tune has at least 3.
+
+**Query lines not run (left for the next day):** `799-raney2` (Jimmy Raney, Here's That Raney Day, 1980), `783-dorsey2` (Tommy Dorsey/Jack Leonard, 1939, the first recording), `783-shearing2` (Mel Tormé & George Shearing, An Elegant Evening, 1985), `798-sphere2` (Sphere, Four in One, 1982), `781-tharpe2` (Sister Rosetta Tharpe, 1941). Queries run that found nothing usable: Brown (Clifford Brown with Strings), Garland (Manteca), Harris (Live in Tokyo), Rodney (Bird Lives!), Shearing, Raney (first call), Celestin 1925, Fred Rich 1930, Bing Crosby 1950 (twice).
+
+**First recordings on Spotify (14 of 20):** #781 Selah Jubilee Singers, #782 cast album, #785 Sinatra, #786 Ziggy Elman, #788 Harry James, #790 Edison, #791 Leona Williams, #792 Doris Day/Les Brown, #793 Bud Powell, #795 Nat King Cole, #797 Aaronson, #798 Monk Trio, #799 Parker, #800 Mathis. Not found: #783 Dorsey (search returned unrelated tracks; re-search not run), #784 Wayne King (the only hit is a 3:12 compilation track against a 2:09 side in the notes, so left out), #787 Celestin 1925, #789 Crosby 1950, #794 Fred Rich 1930, #796 Auld-Hawkins-Webster 1944.
+
+### 781. Just a Closer Walk with Thee (6)
+Matched: Selah Jubilee Singers (Selah Jubilee Singers Vol. 2 (1941-1944/45), 3:22; FIRST), George Lewis (1954 church session, Jazz at Vespers, 6:18), Young Tuxedo Brass Band (Jazz Begins, 3:58), Hampton Hawes (The Sermon, 5:00), Patti Page (Just a Closer Walk with Thee, 3:24), Grant Green (Feelin' the Spirit, 7:24). Left out: Tharpe/Millinder (only a compilation with other songs; re-search not run), Barbarin 1951 (Spotify hits were other sessions), Lewis 1953 (the hits were the 1954 church album), Turk Murphy, Kid Ory, Red Allen, Hines and Jimmy Smith (not queried, budget).
+
+### 782. Namely You (8)
+Matched: cast album (Li'l Abner original cast, 3:00; FIRST), Shelly Manne & His Friends (Li'l Abner, 5:51), Rollins (Newk's Time, 3:18), Golson (The Modern Touch, 4:46), Roach (The Complete Mercury Sessions, 2:54, no Moon Faced and Starry Eyed track found), Ammons (Jug, 4:46), Burrell (Night Song, 4:26), Farmer (On the Road, 6:51). Not queried: Curtis Fuller, Stu Williamson, Timmons.
+
+### 783. Oh You Crazy Moon (6)
+Matched: Connor (He Loves Me, He Loves Me Not, 3:40), Tormé (Swingin' on the Moon, 3:16), Kenton (The Romantic Approach, 2:26), Bennett (When Lights Are Low, 2:23), Sinatra (Moonlight Sinatra, 3:12), Chet Baker (The Best Thing for You, 3:33). Not found: Dorsey/Leonard 1939 (FIRST), Tormé/Shearing 1985; both re-searches were not run. Not queried: Red Mitchell, Wes Montgomery (two), Sarah Vaughan and Peggy Lee (year-only).
+
+### 784. Trust in Me (4)
+Matched: Connee Boswell (Selected Favorites Vol. 4, 2:58; compilation, provenance not confirmed), Chris Connor (I Miss You So, 2:16), Dakota Staton (The Late, Late Show, 2:42), Clark Terry/Monk (In Orbit, 4:29). Left out: Wayne King (length 3:12 vs 2:09), Louis Jordan and Houston Person (no hit), Coleman Hawkins (the hits were another album and a compilation, not Stasch).
+
+### 785. Things We Did Last Summer (6)
+Matched: Sinatra (Columbia Years Complete Vol. 4, 3:15; FIRST), Herbie Mann (Herbie Mann Plays, 4:14), Davis/McRae (Boy Meets Girl), Helen Merrill (Merrill at Midnight, 3:06), Dean Martin (A Winter Romance, 3:39), Groove Holmes (Soul Message, 6:03). Left out: Crosby (no hit), Lou Donaldson (the 2016 single-session release could not be tied to the 1952 session with certainty).
+
+### 786. And the Angels Sing (8)
+Matched: Ziggy Elman and His Orchestra, "Fralich in Swing (And the Angels Sing)" on Selected Hits (3:17) or its twin on Ziggity Zagg! (3:18); the Selected Hits entry is "Original" but there is no way to confirm it is the Bluebird take, so treat as probable. Goodman/Tilton (Showdown - Battle of the Bands, 3:10), Miller (Complete Glenn Miller, 2:49), Red Garland (Moodsville Volume 6, 6:51), Etta Jones (Hollar!, 2:37), Terry Gibbs (Plays Jewish Melodies in Jazztime, 2:43), Ella (Ella in Hamburg, 4:00), McDuff (Tobacco Road, 4:10). First recording changed to Elman (see the decision above): `firstRecording` is now Ziggy Elman and His Orchestra, 1938-12-28, Bluebird B-10103 (DAHR snippet), and `year` was lowered from 1939 to 1938.
+
+### 787. Careless Love (4)
+Matched: State Street Ramblers (State Street Ramblers Vol. 2, 3:18), Dinah Washington (Dinah Sings Bessie Smith, 3:36), Lonnie Johnson/Snowden (Blues, Ballads and Jumpin' Jazz Vol. 2, 3:57), Jimmy Smith (Bucket, 3:53). Left out: Celestin 1925 (FIRST; not found, re-search returned nothing), Bunk Johnson, Joe Turner, Bechet 1949 (compilation tracks I could not tie to the dated sessions). Kept the catalog's first recording (Original Tuxedo Jazz Orchestra 1925-01-23) as decided.
+
+### 788. If I Loved You (5)
+Matched: Harry James (The Hits Collection 1938-53, 3:15; FIRST), Garner (Standards 1945-1949, 2:49), Auld (In the Land of Hi-Fi, 2:49), Bud Powell (The Return of Bud Powell, 4:36), McPherson (Bebop Revisited!, 6:18). Left out: the cast album (no source URL for its date beyond a DAHR search snippet), Sinatra 1945-05-01 (only a Cast Albums snippet), Como (compilations only).
+
+### 789. Best Thing for You (7)
+Matched: Getz (Complete Roost Recordings, 2:43), Barbara Lea (A Woman in Love, 2:47), June Christy (Fair and Warmer, 2:17), Art Farmer (Art, "The Best Thing for You Is Me", 4:18), Bud Powell 1962 (Bouncing with Bud, 6:02) and 1964 (The Return of Bud Powell, 4:56), Chet Baker (The Best Thing for You, 4:14). Left out: Crosby 1950 (FIRST; two searches found nothing), Red Norvo (hits were Fantasy/Discovery compilations of uncertain provenance).
+
+### 790. Centerpiece (5)
+Matched: Harry Edison (Sweetenings, 3:29; FIRST), Milt Jackson/Coltrane (Bags & Trane, 7:07), Lambert, Hendricks & Ross (The Hottest New Group in Jazz, 2:27; year only, `dateIsRelease` because the day is not sourced), Roseanna Vitro (Listen Here, 4:59), Van Morrison (How Long Has This Been Going On, 4:07). Left out: Milt Jackson 1976 live and Edison 1982 live (no hit). Cy Touff "Keester Parade" not treated as the first recording, as decided.
+
+### 791. Sugar Blues (6)
+Matched: Leona Williams and Her Dixie Band (Sugar Blues, The Complete Recorded Works 1922-1927, 3:00; FIRST), Clyde McCoy (Clyde McCoy At His Best, 2:53; compilation labelled 1931), Kid Ory (The Legendary Kid, 4:56), Kessel (Some Like It Hot, 3:30), Rugolo (Ten Trumpets & Two Guitars, 2:24), Cootie Williams (The Solid Trumpet, 2:47). Left out: Buck Clayton 1949, George Lewis 1956 (hits could not be tied to those sessions).
+
+### 792. Sentimental Journey (6)
+Matched: Doris Day/Les Brown (Golden Girl, Columbia Recordings 1944-1966, 3:10; FIRST), Ella (The War Years 1941-1947, 3:15), Jackie McLean (4, 5 and 6, 9:53), Sinatra (Come Swing with Me!, 3:26), Three Sounds (Some Like It Modern, 3:27), Booker T. & the M.G.'s (And Now!, 3:13). Left out: Tommy Dorsey 1953 (compilation tracks of 2:34-2:39 not tied to the Decca session), Rahsaan Kirk (only a medley).
+
+### 793. Un Poco Loco (7)
+Matched: Bud Powell (The Amazing Bud Powell Vol. 1, RVG edition, master take, 4:46; FIRST), Shelly Manne (Swinging Sounds, 9:00), Mastersounds (Jazz Showcase, 3:52), Shorty Rogers (Afro-Cuban Influence, 3:37), Chet Baker (You Can't Go Home Again, 9:25), Toshiko Akiyoshi (Remembering Bud, 6:11), Jim McNeely (Maybeck Recital Series Vol. 20). Barry Harris (Live in Tokyo) found nothing.
+
+### 794. I'm Yours (3)
+Matched: Billie Holiday (Complete Commodore/Decca Masters, 3:16), Red Norvo Trio (Midnight on Cloud 69, 4:11), Dean Martin (Dean Martin Sings, 3:15). Left out: Fred Rich 1930 (FIRST; not found twice), Ruth Etting (the research gives no URL for its date), Ben Bernie and Russ Morgan (no confident hit), Coleman Hawkins (the Gilded Hawk session dates span two months with no per-track day).
+
+### 795. Portrait of Jennie (6)
+Matched: Nat King Cole Trio (Unforgettable, 3:07; FIRST, kept as decided), Donald Byrd (At the Half Note Cafe, 7:03), Oscar Peterson/Nelson Riddle (Oscar Peterson & Nelson Riddle, 4:25, Spotify spells "Jenny"), Wynton Kelly (It's All Right!, 4:35, "Jenny"), Wes Montgomery/Wynton Kelly (Smokin' at the Half Note, 3:27), Joe Lovano (From the Soul, 8:03). Left out: Clifford Brown with Strings and Red Garland (no hit), J. J. Johnson (the hits were different sessions).
+
+### 796. Salt Peanuts (6)
+Matched: Gillespie/Parker Town Hall 1945 (concert; unissued at the time, so not a first recording), Massey Hall (Jazz at Massey Hall, 7:42), Bud Powell (Complete Bud Powell on Verve, 2:21), Miles Davis Quintet (Steamin', 6:06), Philly Joe Jones (Philly Joe's Beat, 6:14), Phineas Newborn (Look Out: Phineas Is Back!, 5:42). Left out: Auld-Hawkins-Webster Saxtet 1944 (FIRST; no hit), Gillespie All Stars 1945-05-11 (the hit, 3:16, does not match the 2:20 in the notes), Gillespie 1961 live (hits were other albums).
+
+### 797. Let's Do It (8)
+Matched: Aaronson (Wob-a-Ly Walk 1928-1932, 3:25; FIRST), The Georgians (Static Strut, 2:4x), Lee Morse (We Call It Jazz! Vol. 12, 2:45), Dorsey Brothers/Bing Crosby (The Essential Bing Crosby), Oscar Peterson (Plays Cole Porter, 2:55), Ella (Cole Porter Song Book, 3:34), Dinah Washington (In the Land of Hi-Fi, 2:35), Charlie Byrd (Byrd at the Gate, 4:26). The Aaronson, Georgians, Morse and Dorsey dates are DAHR snippets.
+
+### 798. Monk's Dream (5)
+Matched: Monk Trio (Thelonious Monk Trio RVG Remaster, 3:04; FIRST), Monk Quartet (Monk's Dream, take 8, 6:25), Larry Young (Unity, 5:47), Johnny Griffin (Return of the Griffin, 6:20), Sonny Fortune (Four in One, 7:42). Left out: McCoy Tyner Warsaw (6:10 vs 3:39 in the notes), Lacy/Rudd (the hit was School Days, a different album), Sphere (hit not found; re-search not run), Carmen McRae (different title/lyric).
+
+### 799. Chasin' the Bird (5)
+Matched: Parker (Complete Savoy & Dial Master Takes, 2:46; FIRST), Herbie Mann/Bobby Jaspar (Flute Soufflé, "Chasing the Bird", 8:13), Paul Chambers (Bass on Top, 6:15), Jackie McLean (Makin' the Changes, 6:35), Barry Harris (Chasin' the Bird, 5:35). Left out: Bird on 52nd St. (hits were other compilations), Red Rodney and Jimmy Raney (no hit; the Raney re-search was not run).
+
+### 800. On a Clear Day (7)
+Matched: Mathis (The Shadow of Your Smile, 2:45; FIRST, kept; no dated earlier session found), Shirley Scott (On a Clear Day, 4:46), Hank Crawford (Mr. Blues, 3:07), Turrentine (Let It Go, 6:56), Sinatra (Strangers in the Night, 3:20), Cal Tjader/Eddie Palmieri (El Sonido Nuevo, 1:55, unusually short: doubtful), Bill Evans (Alone, 4:48; year only). Left out: Oscar Peterson (the hits were live versions, not the studio Girl Talk).
