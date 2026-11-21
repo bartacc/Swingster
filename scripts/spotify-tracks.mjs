@@ -56,6 +56,7 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'the-flat-foot-floogie--wingy-manone-1938': 'Spotify title "The Flat Foot Floogee (05-23-38)" (spelling plus session date).',
   'fidgety-feet--kid-ory-1957': 'Spotify credits "Kid Ory"; the session is Kid Ory\'s Creole Jazz Band.',
   'cottage-for-sale--jackie-mclean-1996': 'Spotify title in Japanese script (コテージ・フォー・セイル).',
   'un-poco-loco--toshiko-akiyoshi-1990': 'Spotify credits the artist in Japanese (秋吉敏子 = Toshiko Akiyoshi).',

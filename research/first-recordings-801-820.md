@@ -448,3 +448,50 @@ Columns: Performer | Key personnel | Session date | Date source | Original relea
 | Keith Jarrett Trio ("Standards", live) | Keith Jarrett piano, Gary Peacock bass, Jack DeJohnette drums (trio name only on jazzdisco) | 1994-06-03 (Blue Note, NYC, 1st set) | jazzdisco.org https://www.jazzdisco.org/ecm-records/discography-1993-1994/#940603 (composer not confirmed in a source read) | At the Blue Note: The Complete Recordings (ECM 1575-80, 1995) | At the Blue Note (check before matching) | | Piano trio |
 | Kenny Burrell (live) | | 2006-07-31 / 08-01 (Yoshi's, Oakland / Kuumbwa, Santa Cruz) | jazzdisco.org https://www.jazzdisco.org/blue-note-records/discography-2005-2006/#20060801 | 75th Birthday Bash Live! (Blue Note, 2007) | 75th Birthday Bash Live! | | Guitar |
 | Slide Hampton | | | | | Everyday I Have the Blues | | |
+
+## Spotify matching
+Done 2026-11-21: 171 queries (`.matching/match/801-820/queries.txt`, output `search.txt`); all lines were run, none left. `tracks:verify 801-820` saved in `.matching/match/801-820/verify.txt` (132 recordings; one CHECK: Wingy Manone's Spotify title is spelled "Floogee" and ends with the date "(05-23-38)", a justified exception). Spotify release dates were never used as recording dates; compilations were accepted only when title, artist and track length fit the 78 and no original album was found.
+
+**First-recording changes (applied):** #804 now Elsie Carlisle, London, 1940-04-11, Rex 9816 (matrix R-4799-1); sole source is the elsiecarlisle.com fan site, flagged in the data; Glenn Miller 1940-10-11 stays as an ordinary row. #806 now Frank Sinatra with the Bobby Tucker Singers, 1943-08-05, Columbia 36682 (1943 listing; 45worlds snippet only, page not opened; MusicBrainz agrees); Crosby 1943-08-23 stays as an ordinary row. #808 now the studio recording of August 1967 (RCA, 1968): the Paris concert (1967-03-10, issued 1997) and the Carnegie Hall concert (1967-03-26, issued 1975) were not issued at the time, so both are ordinary or unused. #802 stays Shaw 1939-06-12.
+**Tune `year` lowered to the first recording:** #807 1943 to 1940, #810 1953 to 1950, #813 1926 to 1923, #814 1938 to 1937, #819 1937 to 1936.
+
+### 801 Jersey Bounce (8)
+Matched: Benny Goodman Story soundtrack 1955 (Decca soundtrack album), Shep Fields 1942 and Jimmy Dorsey 1942 (hits compilations), Ventura 1952 (Blue Saxophones), Williamson 1956 (Complete 1956 Studio Sessions), Kessel 1957 (Let's Cook), Ella 1961 (Clap Hands expanded) and 1989 (All That Jazz). Left out: Goodman 1942 first recording (only compilations of uncertain provenance), McDuff 1966 (only a 2016 "Pink Panther" compilation hit), Les Hite, Dankworth.
+### 802 Comes Love (7)
+Matched: Shaw (Begin the Beguine, Bluebird, 3:17), Syms, West Coast Wailers, Merrill, Holiday (Body and Soul, master take 4), Ella (Ella and Louis Again, Ella alone per jazzdisco), Ella/Pass. Left out: Jimmy Dorsey (only a long medley), Zoot Sims (no hit).
+### 803 Five O'Clock Whistle (7)
+Matched: Hawkins (The Original Tuxedo Junction), Ellington/Ivie (Ivie and Duke Vol. 2), Miller (Glenn Miller 1940), Ella (title carries 09-25-40), Garland (Spotify album is Rediscovered Masters Vol. 1, 5:11; doubtful as the same album as Can't See for Lookin'), Ammons (Up Tight!), Scott (Great Scott!!). Left out: Peterson (no hit).
+### 804 A Nightingale Sang in Berkeley Square (12)
+Matched: Carlisle (Wartime Favourites, 3:02), Ambrose/Shelton, Miller (Essential Glenn Miller), Crosby (Gold), Powell, McPartland (On Savoy), O'Day, Grappelli, Tormé live, Getz/Brookmeyer, Sinatra, Gordon (Columbia compilation The Jazz Years: The Eighties; doubtful, not the Gotham City album). Left out: Rollins 2000 (no hit), Lombardo and Carol Bruce (not searched).
+### 805 Is You Is or Is You Ain't My Baby? (7)
+Matched: Jordan (Anthology 1938-1953), Cootie Williams, Garner (Finest Hour), Dinah Washington, Vinson, Barry Harris, Jimmy Smith. Left out: Crosby/Andrews (only a budget compilation).
+### 806 People Will Say We're in Love (10)
+Matched: Sinatra (Columbia Years complete, 3:19), Crosby/Erwin (compilation Duets, credited "Trudy Irwin"; doubtful provenance), Mulligan live 1954, Merrill, Konitz, Mulligan/Baker, Cannonball (9:39), Ellis/Giuffre, Lockjaw Davis, Donaldson (CD bonus track).
+### 807 Harlem Nocturne (7)
+Matched: Noble 1940 (year only; Ray Noble compilation), Otis (Saga Jazz compilation), Willis Jackson (title carries 07-09-51), King Curtis, Tormé (Songs of New York compilation), Quincy Jones, Ervin. Left out: Dickenson, McCoy (no hit).
+### 808 Blood Count (10)
+Matched: Ellington studio (first), Ellington Carnegie Hall (not first; issued 1975), Getz 1982, Getz Stockholm 1983, Getz Copenhagen 1987 (Definitive Stan Getz), Farmer, Watson, Henderson, Lloyd, Iyer. Left out: Paris 1967-03-10 (per instruction), Rowles/Mitchell (no hit).
+### 809 The Flat Foot Floogie (7)
+Matched: Slim and Slam (first, chronological collection), Manone, Goodman (Naxos Bumblebee Stomp; credits list the writers and Slim and Slam), Herman, Armstrong/Mills, Waller London, Quintette du Hot Club de France (year only). Left out: Berigan (date unclear), Gaillard/Parker 1945 (probably a different title).
+### 810 Bloomdido (5)
+Matched: Parker/Gillespie (master take, 3:25), Hank Jones, Land, Puente, McPherson. Left out: Bartz (no hit), Woods, Lovano (medley fragment).
+### 811 Everything but You (7)
+Matched: Ellington/Sherrill (budget compilation All Duke; doubtful), Ellington 1956 (Spotify album Duke Ellington Presents, Bethlehem session of Feb 1956), Ella, Hamilton/Dolphy 1958, Hamilton 1959, Sarah Vaughan, Clark Terry. Left out: Duke's Big 4 (no hit), Domnérus, Robbins.
+### 812 At Sundown (5)
+Matched: Etting, Mildred Bailey, Bud Freeman, Betty Carter, Griffin/Gee. Left out: Olsen first recording (only a Clint Eastwood tribute compilation), Machito, George Lewis (no hit), Peterson (issue not shown).
+### 813 Sugar Foot Stomp (2)
+Matched: Henderson 1925 (Essence of Armstrong), Goodman 1937. Left out: Oliver "Dippermouth Blues" 1923 (Spotify tracks cannot be told apart as Gennett April or OKeh June), Henderson 1931 versions (cannot tell the 1931-03-19, Connie's Inn and Crown sessions apart), Hodes, Ory, Condon, Murphy (not the documented albums), Mann (no hit).
+### 814 Roll 'Em (3)
+Matched: Mary Lou Williams 1944 (year only), Stacy 1954, Shirley Scott 1966. Left out: Goodman 1937 first recording (compilation lengths 3:11 to 4:15 and provenance unclear), Hawkins (no hit), Goodman Story (not searched for this tune).
+### 815 Heart and Soul (7)
+Matched: Clinton/Wain (first), Brubeck, Milt Jackson Quartet, Powell, Fuller, Cleftones (1959, year only; doo-wop, genre Other), Edwards. Left out: Hank Jones, Del Vikings (no secure album match).
+### 816 Sent for You Yesterday (4)
+Matched: Basie/Rushing 1938 (Naxos One O'Clock Jump 1936-1939; first), Basie 1952, Prestige Blues-Swingers, Scott/Turrentine (Spotify album Let It Go). Left out: Newport 1957 and Rushing 1968 (Spotify albums do not match the documented ones), Garland (no hit).
+### 817 Two Sleepy People (8)
+Matched: Sammy Kaye (first), Bob Crosby, Hope/Ross, Peterson duo, Cannonball, Hoagy Carmichael, Brubeck, Charlap/Hall. Left out: Kay Kyser and Fats Waller (the dates rest on snippets without a page URL).
+### 818 The Best Things in Life Are Free (7)
+Matched: Olsen (first; Prohibition-era compilation, doubtful), Donaldson, McGhee, Cleveland, Hanna, Mobley, Three Sounds. Left out: Marsh (no hit).
+### 819 What Will I Tell My Heart (5)
+Matched: Ella 1957, Crawford, Prysock/Basie, Donaldson (issued 1980, not at the time), Ella 1978 (Lady Time, 1:58). Left out: Kirk first recording and Dinah Washington (no hit), Willis Jackson (Spotify album After Hours, not Loose).
+### 820 Lament (4)
+Matched: Jay & Kai (first), Jazztet, J. J. Johnson/Adderley Yokohama, Jackson/Johnson/Brown. Left out: Miles Ahead (Spotify has only a rehearsal and a live version), Baker 1983 (composer not confirmed, 13:25), Frank Morgan (no hit).
