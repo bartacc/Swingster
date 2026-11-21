@@ -2,7 +2,7 @@
 
 Data file: [`src/data/songs-821-840.ts`](../src/data/songs-821-840.ts). Written November 2026.
 
-**Status:** Spotify matching pending (Spotify was not used in this research). Every song has `recordings: []` with a `// TODO pending Spotify match`.
+**Status:** Spotify matching done 2026-11-21 (106 queries); see "Spotify matching" at the end.
 None of these 20 tunes has a ClassicJazzStandards.com page. JazzStandards.com pages are stubs (credits + audio samples).
 
 ## Method
@@ -357,3 +357,33 @@ CHALLENGE (first recording): the current first recording is James Melton, 1936-1
 
 Dated candidates: 9 (Eckstine is year-only).
 Note: The Revelers' January 1930 release is the earliest found (Wikipedia says the first ones released were by The Revelers in January 1930, then Cummins in March 1930); no earlier version seen. Wikipedia also lists Coleman Hawkins (1957), Nat King Cole (1957), Dinah Washington (1956), Howard McGhee (1961) and others with album years only.
+
+
+## Spotify matching
+
+Run 2026-11-21: 106 query lines, all run (no DAILY CAP or RATE LIMITED; two transient ETIMEDOUT retries). Search output: `.matching/match/821-840/search.txt`; verify output: `.matching/match/821-840/verify.txt`. Dates are as in the tables above; DAHR dates are search snippets.
+
+First-recording changes (decided by the project owner after the challenges section): #830 Sammy Kaye / Jimmy Brown 1939-10-10 (DAHR BS-041750, snippet; Victor 26405); #832 Redd Evans and The Satisfiers 1954, year only (45worlds snippet, flagged); #839 Guy Lombardo / Carmen Lombardo 1936-11-24 (DAHR BS-03274 snippet plus FAU entry; Victor 25477). Kept: #836 Vallee 1929-02-06 (the undated Lanin side does not count); #829 and #826 doubtful entries unchanged; #835 Chick Webb 1939-02-17 was unissued until 1990 so it is not a first-recording candidate (the Spotify track is listed only as an ordinary recording, flagged). No tune `year` needed lowering. None of the three new first recordings is on Spotify (searches for Kaye, Redd Evans and Lombardo found nothing).
+
+- **#821:** matched Dorsey Brothers (We Call It Jazz! Vol. 13, 2:44), Crosby (Bing: His Legendary Years, single version 3:04), Sinatra (Swingin' Brass, 2:27), Four Freshmen (4 Freshmen and 5 Trombones, 2:00; release date only). Left out: Cliff Edwards (first recording; only compilations, release-only date, no way to tie them to the Perfect/Banner side), Jo Jones, Christy, Eckstine (no dates).
+- **#822:** matched Harris (Exodus to Jazz 6:43), Green (Sunday Mornin' 7:01), Albam (Jazz Goes to the Movies 5:20; year only because the page's dates disagree). Left out: Ernest Gold (soundtrack album, not the RCA single; length 2:29 vs expected 2:45), Ferrante & Teicher (compilations).
+- **#823:** matched ODJB (first; Classics 1917-1918, 2:43), Wolverines (2:26), Henderson (2:53), Bechet (3:02), Ory (6:02, month only; credit on Spotify is "Kid Ory").
+- **#824:** matched Holiday (first; Verve remaster of the Decca master, 2:56), Farmer (4:17). Left out: Ellmerer (Spotify credit is "Sophisticated Lady").
+- **#825:** matched Wain (first, year only, 3:01), Horne, Merrill, Sinatra, Fitzgerald (Zardi's), Holiday, Connor, Dolphy, Desmond. Left out: Wiley (several candidate takes), Fischer and Mamas & Papas (not found or not searched).
+- **#826:** matched McKinney's Cotton Pickers (2:36), Little Molers (3:02, compilation matched by title and length only). Veo (first) not on Spotify.
+- **#827:** matched Farmer (7:00), Mathis (4:12), Scott (5:57), Fitzgerald/Pass (3:31). Left out: Mercer (compilation, album year only), Bennett (date from a blog snippet), McRae (only compilations).
+- **#828:** matched Hawkins (first; The Original Tuxedo Junction, 3:22), McShann (4:56). Left out: Ray Bryant (Spotify 4:00 vs 3:28 in the notes).
+- **#829:** matched Ellington (first, 4:00, Expanded Edition). Cohen not found.
+- **#830:** matched Shaw (2:37), Holiday (2:43), Armstrong (3:17), Clifford Brown (master take 1, 2:46). Not on Spotify: Kaye (new first recording). Left out: Dorsey (date not sourced to a page).
+- **#831:** matched Farmer (first, 6:22, year only), Terry/Brookmeyer (4:44), Kral (Wonderful Life, release-year only), Evans (4:33), Murphy (5:22), Niemack (5:21). Brookmeyer/Getz not found; Kral Space not found.
+- **#832:** matched Etta Jones (3:49), Ammons (6:23). Not on Spotify: Redd Evans (new first recording). Left out: Orioles (compilations, no source page).
+- **#833:** matched Brubeck live (first, 2:46), Brubeck solo (2:52), Miles Davis (3:34, month only). Left out: Phil Woods (snippet source only).
+- **#834:** matched Cecil Taylor (7:13), Henderson (6:29). Left out: Ellington 1942 (first; only radio and later remakes found), Strayhorn trio (unclear compilations).
+- **#835:** matched Lunceford (first; Lunceford Special, 3:03), Chick Webb (2:58, flagged as unissued until 1990). Left out: Waller (date conflict), Fun Boy Three (pop).
+- **#836:** matched Vallee (first, 3:21; matrix not confirmed), Etting (3:21), Clark (9:30; notes said 10:19), Ervin (5:00 master). Shilkret not found.
+- **#837:** matched Washingtonians OKeh session 1927-11-03 (3:23), "The New Black and Tan Fantasy" 1938-01-13 (2:43), Monk (3:24), Armstrong/Ellington (3:59). Not matched: the Brunswick first recording of 1927-04-07 and the Victor 1927-10-26 (no track could be tied to that session), 1930 and 1932 versions.
+- **#838:** matched Baur (2:53). Troubadours (first), Wick, House not found; Dorsey 1937 left out because the date is unresolved.
+- **#839:** matched Miles Davis (6:06), Joe Pass (4:21). Not on Spotify: Lombardo (new first). Left out: Melton (weak NYPL date), Lyman (dubious compilation), Owens (not found).
+- **#840:** matched Revelers (first; track title says "Recorded 1930", 3:29, date from a snippet), Sinatra (3:16), Teagarden (3:45 vs 3:34 expected), McLean (7:43; Japanese-script title). Left out: Cummins (not found), Lombardo 1930 (later remakes on the same compilations), Etting 1930 (no page cited), Robison.
+
+Unrun query lines: none.

@@ -56,6 +56,8 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'fidgety-feet--kid-ory-1957': 'Spotify credits "Kid Ory"; the session is Kid Ory\'s Creole Jazz Band.',
+  'cottage-for-sale--jackie-mclean-1996': 'Spotify title in Japanese script (コテージ・フォー・セイル).',
   'un-poco-loco--toshiko-akiyoshi-1990': 'Spotify credits the artist in Japanese (秋吉敏子 = Toshiko Akiyoshi).',
   'portrait-of-jennie--oscar-peterson-nelson-riddle-1963': 'Spotify title "Portrait Of Jenny".',
   'portrait-of-jennie--wynton-kelly-1964': 'Spotify title "Portrait Of Jenny".',
