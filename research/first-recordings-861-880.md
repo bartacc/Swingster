@@ -1,8 +1,8 @@
 # Research notes: first recordings and recording dates (#861–#880, LIGHT tier)
 
 Data file: [`src/data/songs-861-880.ts`](../src/data/songs-861-880.ts). Written November 2026.
-**No Spotify track is matched**; every `recordings` list is empty (`// TODO pending Spotify match`).
-**Status: Spotify matching pending.**
+Spotify matching done 2026-11-21 for #861-#879; #880 is pending (rate limit).
+**Status: matched except #880; see "Spotify matching" at the end.**
 
 ## Method
 
@@ -340,3 +340,28 @@ Dated candidates: 9 (Jobim is a session range from Wikipedia’s Wave article; t
 Dated candidates: 5 (fewer than 8: after about six searches no other readable dates; Stafford and Fleming are release rows; the Evans Portrait in Jazz/Explorations session information in the box set reviews is contradictory and not used; a Marc Copland Trio 2001 version was found only on a Discogs mirror, which is not cited, so it is not counted). First-recording check: Como 1947-12-09 stands (Victor 20-2713 issued at the time).
 - **Sweep:** was null. DAHR (search snippets): Perry Como with Russ Case Orchestra, Victor matrix D7VB-2631, 1947-12-09, issued Victor 20-2713. Jo Stafford (Capitol 15023) is a January 1948 release; 78discography.com (read) gives no matrix or date for it. Set to Como, `earliest-known`. Sources: https://adp.library.ucsb.edu/index.php/matrix/detail/300010377/D7VB-2631-Haunted_heart , https://78discography.com/Capitol15000.htm
 
+
+## Spotify matching
+
+Done 2026-11-21 with `tracks:search` (112 of 122 query lines ran; Spotify then answered RATE LIMITED / QUOTA_EXCEEDED, wait about 18 h). **Not run:** `879-peterson`, `879-elis`, `879-sarah`, `879-ella`, `879-henderson`, `880-como`, `880-stafford`, `880-evans`, `880-haden`, `880-fleming` (files: `.matching/match/861-880/queries.txt`). #880 keeps `// TODO pending Spotify match`. First-recording changes applied: #869 Miller/Eberle 1942-05-20 (Wikipedia At_Last_(song); the 1941 Fox outtake was unissued), #874 Edward Allen 1921-07-05 (Hackett unissued), #876 Monk 1947-10-24 (Powell issued only in 1949). Kept: #866 Gillespie 1946 (issue at the time unconfirmed), #875 Clarke (Pettiford date unsettled), #862 Miller 1938-09-27 (DAHR matrix page; Wikipedia's 09-07 not used).
+
+- **861**: matched Dodds (FIRST; Louis Armstrong Of New Orleans comp., 3:02; doubtful provenance), Hot Seven (Complete Hot Five & Hot Seven, 3:08), Morton (Vol. I comp., 3:08). Left out: Bechet 1940 (only alternate-take or budget comps found).
+- **862**: Clinton (FIRST, Great Band Era Vol. 6, 3:19), Miller 1938-09-27, Bennett (Cloud 7, 2:15, year only), Rollins (Tenor Madness 6:05), Ella 1961 (release year). Left out: Crosby (only a radio recording), Bailey (date unverified), Vaughan 1963 (not found).
+- **863**: Ella/Delta Rhythm Boys (3:08, DAHR snippet date), Cole (release 1946), Martin (1962), Gaye/Wells (1964). Left out: Watson, Cooke, Lynn (not found or not the original).
+- **864**: Jenkins (FIRST, The Classic Years comp., 3:16, doubtful), Christy (release date), Sinatra 1957, Hightower, Jones, Krall (release years). Left out: Starr (only other albums found).
+- **865**: Mitchell (5:53), Cannonball (3:42). Left out: Squires (cannot tie any Spotify track to the 1945 record), Desmond (compilation, unverifiable), Dinah Washington (no page URL for the date), Vaughan, Francis (no results).
+- **866**: Gillespie 1962 (2:44), Baker 1979 (8:08), Lovano 2002-06 (9:28). Left out: Gillespie 1946 first recording (Odyssey 1945-1952 comp., 3:02, not verifiable), Paris 1952, Motian (not found).
+- **867**: Carmichael/Logan, King, Carmichael 1956, Hirt, Marsalis. Left out: Moten (FIRST; notes give no DAHR page URL for BS-74850).
+- **868**: Miles 1951, Powell 1955 and 1953 (live), Evans. Left out: Shearing 1949 (only unverifiable comps), the rest.
+- **869**: Miller/Eberle (FIRST, Essential Glenn Miller, 3:09), Anthony (release 1952), Etta James. Left out: Cole (source not named), Callaway (undated).
+- **870**: Shore (FIRST, 2:53), Dorsey, Holiday (Gloomy Sunday comp., master take assumed), Ella, Vaughan, Peterson.
+- **871**: Casa Loma (doubtful comp.), Goodman, Sinatra/Dorsey, Miller, Peterson. Left out: Tauber (Spotify hit credited to composers), Hank Jones (year from album title only).
+- **872**: Bennett/Evans, Haden. Left out: Faith (FIRST; the Spotify tracks run 6:37-7:04, far from a 1953 single), Raksin, Young.
+- **873**: Goodman, Manone. Left out: Virginians, Venuti/Sims (no results), Isham Jones (notes give no DAHR page URL), Crumit.
+- **874**: Isham Jones, Les Paul/Ford, Django/Grappelli (MusicBrainz sole source, year only). Left out: Allen, Steel (not on Spotify), Peterson (recorded or released unclear).
+- **875**: Clarke (FIRST, 6:10), Sims (blog snippet date), Cannonball live. Left out: Pettiford (date conflict).
+- **876**: Monk (FIRST), Powell 1947 (Roost), Monk 1957, Powell 1961, Blakey/Hubbard, Jackson.
+- **877**: Sinatra 1943, Darin, Hirt. Left out: Haymes (FIRST; notes cite no URL), Day (not found).
+- **878**: Bennett (FIRST, on the 1962 album), Sinatra/Basie, Vaughan, Lee, Wilson, Dearie, Ella, Kent.
+- **879**: Jobim (FIRST, Wave, 2:09), Sinatra/Jobim 1969. Left out: Mendes (only a different album found).
+- **880**: not run.
