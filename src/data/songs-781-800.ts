@@ -64,6 +64,17 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Just_a_Closer_Walk_with_Thee'],
       },
       {
+        id: 'just-a-closer-walk-with-thee--sister-rosetta-tharpe-1941',
+        spotifyId: '2zDt4I7hPYLVPUzq3TyEyk',
+        performer: 'Sister Rosetta Tharpe with Lucky Millinder and His Orchestra',
+        recorded: '1941-12',
+        originalRelease: 'Decca 8594 (78)',
+        genre: 'Swing',
+        style: 'Gospel with swing band',
+        note: 'Cut about two months after the Selah Jubilee Singers; sources give 1 or 2 December 1941, so only the month is shown. The Spotify album is a Tharpe chronological compilation (Gospel 1938-1943).',
+        sources: ['https://en.wikipedia.org/wiki/Just_a_Closer_Walk_with_Thee'],
+      },
+      {
         id: 'just-a-closer-walk-with-thee--george-lewis-ragtime-band',
         spotifyId: '40s6wmX2yycl1wBCrZqWcD',
         performer: 'George Lewis and His Ragtime Band',
@@ -288,6 +299,20 @@ export const songs: Song[] = [
       { label: 'UCSB DAHR: Victor matrix BS-037649', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/200037858' },
     ],
     recordings: [
+      {
+        id: 'oh-you-crazy-moon--tommy-dorsey-jack-leonard-1939',
+        spotifyId: '0JC8CRfzlApEFQwK4DSSqx',
+        performer: 'Tommy Dorsey and His Orchestra',
+        personnel: 'Jack Leonard, vocal',
+        recorded: '1939-06-15',
+        location: 'New York',
+        originalRelease: 'Victor 26287 (78)',
+        genre: 'Swing',
+        style: 'Swing big band (vocal)',
+        isFirstRecording: true,
+        note: 'Matrix BS-037649; the Spotify track title carries the session date (06-15-39).',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200037858', 'https://en.wikipedia.org/wiki/Oh,_You_Crazy_Moon'],
+      },
       {
         id: 'oh-you-crazy-moon--chris-connor-1956',
         spotifyId: '1HyVapZztDi79OjofhWiR2',
