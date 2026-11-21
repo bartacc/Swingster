@@ -17,20 +17,20 @@ Written November 2026. Spotify matching pending (Spotify was not used in this re
 - **844 I'll String Along with You — null.** Film Twenty Million Sweethearts (1934). No dated record found (DAHR searches for Powell, Mills Brothers, Kemp, Dorsey did not surface it).
 - **845 My Monday Date — earliest-known.** Armstrong Hot Five "A Monday Date" 1928-06-27 (DAHR W400962); Hines solo 1928-12-09 (DAHR W402211; a QRS version 12-08).
 - **846 Shine on Harvest Moon — earliest-known (year only).** Macdonough & Stevenson, Victor 16259, "1909" per Wikipedia (may be release year). Boswell Sisters 1931-08-27; Hawkins/Webster 1957-10-16.
-- **847 Close Enough for Love — documented.** Peggy Lee, 1979-05-30/31; Wikipedia: "first recorded by Peggy Lee".
+- **847 Close Enough for Love — documented.** Peggy Lee, 1979-05-30/31; Wikipedia: "first recorded by Peggy Lee". Kept; Patti Brooks's undated Agatha film vocal is a possible earlier version, not shown as issued.
 - **848 You Make Me Feel So Young — null.** Film Three Little Girls in Blue (1946); earliest dated recording found is Sinatra, January 1956 (Jan 9 or 12 per sources).
 - **849 South — earliest-known.** Moten, Victor 24893, 1928-09-07 (DAHR). Wikipedia implies an earlier (1924) recording; not found.
 - **850 Taboo — earliest-known.** Cuarteto Machín "Tabú", 1934-03-20 (SecondHandSongs snippet). Kenton Decca DLA 2751 date not found.
 - **851 Sippin' at Bells — earliest-known.** Miles Davis All Stars, Savoy, 1947-08-14. (JazzStandards.com's Parker/Slim Gaillard sample is a different, undated item.)
-- **852 It's Wonderful — null.** No dated recording found. Year 1938 (JS) vs 1937 (Wikipedia Stuff Smith).
-- **853 Stolen Moments — earliest-known.** Oliver Nelson, 1961-02-23.
+- **852 It's Wonderful — earliest-known.** Benny Goodman Orch. (Martha Tilton), Victor 25727, 1937-12-02 (DAHR matrix BS-017452, snippet); before Shep Fields 12-09 and Dorsey 1938-02-03. `year` lowered to 1937.
+- **853 Stolen Moments — earliest-known.** Eddie "Lockjaw" Davis Big Band, issued as "The Stolen Moment", 1960-09-20, Prestige PR 7206 (Wikipedia); before Nelson's own 1961-02-23. `year` lowered to 1960.
 - **854 Walk on By — earliest-known.** Dionne Warwick, Nov–Dec 1963 (year only), released 1964-04-26. JS year 1961 conflicts with sources (written 1963).
-- **855 Red Top — earliest-known.** Gene Ammons, Savoy, 1947-10-04 (library-record snippet, single source). Hampton Decca 1947-11-03 (DAHR L 4529). Kynard (not "Ken") said he wrote it 1946.
+- **855 Red Top — earliest-known.** Gene Ammons & His Sextet, Mercury 8048, matrix 849-1, Chicago, 1947-06-19 (jazzdisco.org Mercury 1947); before Ammons's Savoy 1947-10-04 and Hampton's Decca 1947-11-03 (DAHR L 4529). Kynard (not "Ken") said he wrote it 1946.
 - **856 Fever — earliest-known.** Little Willie John, King, 1956-03-01.
 - **857 Blame It on My Youth — earliest-known.** Freddy Martin, 1934-10-25 (SecondHandSongs snippet).
 - **858 Ow! — earliest-known.** Gillespie Orchestra, Victor D7VB-1542, 1947-08-22.
 - **859 Dexterity — earliest-known.** Parker Quintet, Dial, WOR Studios, 1947-10-28.
-- **860 The Man That Got Away — earliest-known.** Judy Garland, 1953-09-04 (Warner Bros., Burbank).
+- **860 The Man That Got Away — earliest-known.** Judy Garland film pre-recording, 1953-09-04 (Warner Bros., Burbank), issued as a Columbia single in June 1954 (Wikipedia song article), so it counts; no earlier version found.
 
 ## Pending Spotify match
 Blank cells = not found in a source I read.
@@ -327,3 +327,31 @@ Dated candidates: 7 (fewer than 8: Wikipedia's Dexterity article and JazzStandar
 | Coleman Hawkins | | | | | *On Broadway* | | Mainstream (date not found; not counted) |
 Dated candidates: 8 (counting 4 release-year rows: Bassey, London, Cher, Wainwright)
 - **Doubtful first recording (film pre-recording):** Garland's 1953-09-04 take was a pre-recording for the film *A Star Is Born*; Wikipedia says the Columbia single came out June 1954 (nine months later, with the film's release, as the issued soundtrack version). Under the rule that film pre-recordings issued only later do not count, check whether this should still count as "issued at the time" (it was issued with the film, not as an earlier separate record). No other earlier version found. Frank Sinatra's Capitol single "The Gal That Got Away" is undated in the sources read.
+
+## Spotify matching
+Done 2026-11-21 with `tracks:search` (104 queries in `.matching/match/841-860/queries.txt`, 7 more in `queries2.txt`; no rate limit; two ETIMEDOUT retries) and `tracks:verify`. Total 76 recordings. First recordings on Spotify: 15 of 20 (not on Spotify or not found: #843, #844, #849, #855, #857).
+
+**Applied research challenges.** #852 first recording is now Benny Goodman (Martha Tilton), 1937-12-02, Victor 25727 (DAHR matrix BS-017452, snippet), `year` 1937. #853 is now Eddie "Lockjaw" Davis Big Band, issued as "The Stolen Moment", 1960-09-20, Prestige PR 7206 (Wikipedia), `year` 1960. #855 is now Gene Ammons & His Sextet, Mercury 8048, matrix 849-1, 1947-06-19 (jazzdisco.org). #860 Garland's 1953-09-04 film pre-recording was issued as a Columbia single in June 1954 and stays the first. #847 stays Peggy Lee 1979; Patti Brooks's undated *Agatha* film vocal is noted as a possible earlier version. #844 (undated Fio Rito) and #857 (unverified Martin snippet) unchanged.
+
+- **841** (5): cast album (Spotify My Fair Lady, 3:29, first); Sinatra *Come Dance with Me!* (2:40; day from an RSJ snippet); Baker *Lerner & Loewe* (3:42); Ella *Sings Broadway* (2:27); Manne *My Fair Lady* (3:00). Left out: Billy Taylor, Peggy Lee, L'Etienne (release-year or snippet only).
+- **842** (4): Ella *Rodgers & Hart* (3:23, first); Dearie (compilation *My Funny Valentine: The Rodgers and Hart Songbook*, 2:27, length matches; doubtful); Pace *Introduces Johnny Pace* (2:41); Konitz *You and Lee* (4:50). Left out: Woody Herman (only a "Jazz for Lovers" compilation), Chico Hamilton (not found), later release-year rows.
+- **843** (3): Murray/Stanley (compilation, 3:00, DAHR snippet date); Roy Fox/Bowlly (compilation, 2:54); Red Nichols 1928 (Brunswick 3854 per title; year only). First (Isham Jones 1924) not matched: only later or undated compilations. Left out: Whiteman (A to Z Collection, take issue unclear), Boswell, Starr (1963 album), Armstrong (medley only).
+- **844** (3): Dave Harman (compilation, 3:30); Brown/Roach (4:14; Wikipedia credits the track to Powell, Morrow and Roach, Spotify credits the quintet; doubtful); Armstrong *Louis and the Angels* (3:05). First (Coakley) and Mayhew not found.
+- **845** (2): Hot Five (*Complete Hot Five and Hot Seven* Vol. 3, 3:11, first); Pasadena (6:35). Left out: Hines 1928 solos (two takes on the same compilation, OKeh vs QRS not distinguishable), Hines 1961 and 1970 remakes (not found).
+- **846** (6): Macdonough/Stevenson (single, 2:18, first; Spotify date 1908-01-15 is wrong; doubtful which take); Waters (title carries 08-10-31); Boswell (Classics-style series, 3:15); Jerry Gray (1949-1951 series, 3:02); Hawkins/Webster (4:48); Brubeck/Rushing (2:09). Gillham not found.
+- **847** (4): Lee (2002 reissue of the album, 3:55, first); Williams (3:47); Horn (5:20 vs 4:44 on Wikipedia; doubtful); Bennett (4:25).
+- **848** (6): Haymes (compilation *You'll Never Know*, 2:45, first; doubtful); Sinatra (2:57); Peterson (2:36); Ella (2:22); Sinatra/Basie (3:21; show unidentified); Pizzarelli (3:59).
+- **849** (2): Moten 1928 remake (*Moten Blues 1928-1929*, 2:32; doubtful); Basie 1947 (*Basie's Basement*, 2:49; doubtful). The 1924 OKeh first recording could not be told apart from the 1928 one among the Moten hits; not matched.
+- **850** (3): Machín "Tabú" (compilation, 2:37, first; SecondHandSongs snippet); Kenton (*Chronological Classics 1940-1944*, 3:03); Lateef *Other Sounds* (9:12). Left out: Cugat (several remakes, no way to tell 1935), Arnaz (not found).
+- **851** (3): Miles Davis All Stars (*On Savoy*, 2:24, first; take not identifiable); Clark *Cool Struttin'* (8:16); Lovano (5:11). Russell not found.
+- **852** (4): Goodman (compilation, 3:11, first); Shep Fields (3:06); Bailey/Norvo (2:47); Dorsey (Bluebird chronological, 3:11). Left out: Sullivan and Armstrong (no source page with the date in the notes).
+- **853** (6): Davis "The Stolen Moment" (7:54, first); Nelson (8:45); J.J. Johnson (5:51); Mann (9:35); Ervin (5:01; Wikipedia 4:59, 1966-12-16); Jamal (6:32). Burrell not found.
+- **854** (3): Warwick (2:58, first); Turrentine (5:57); Benson (3:26). Left out: Getz (date only from an unlinked MusicBrainz snippet), Isaac Hayes (not jazz).
+- **855** (4): Ammons Savoy (3:06; sole-source date, doubtful); Hampton (*Legendary Decca Recordings*, 3:05); King Pleasure (3:15; date from a blog); Smith/Turrentine (7:36). The new first recording (Ammons, Mercury, 1947-06-19) was searched twice and not found on Spotify.
+- **856** (4): Little Willie John (2:43, first); Peggy Lee (3:19); Elvis (3:35); James Brown (3:04, year only). Left out: Butera (only a medley and a 1959 film version), Ray Charles/Natalie Cole (range of sessions).
+- **857** (4): Cole (4:12, year only); Sinatra (2:58, year only); Jarrett (8:16); Mehldau (6:17). First (Martin) not found; Garber and Dorsey Brothers not matched (Garber only on a 1923-51 compilation).
+- **858** (2): Gillespie (*Complete RCA Victor Recordings*, 2:56, first); Sonny Clark Trio live (6:03; album title differs from the 1995 release; doubtful). Clark Terry not found.
+- **859** (5): Parker (*Master Takes*, 2:58, first); Chambers (6:46); AEC (4:01); Barron (3:57); Hargrove (5:00). Barry Harris left out (no source URL).
+- **860** (3): Garland (soundtrack album, 4:20, first); Peterson (2:39, year only); Tjader (4:01). Ella (date range spans two years) left out.
+
+**KNOWN_OK entries needed (title or artist words differ):** `nobodys-sweetheart-now--roy-fox-al-bowlly-1931` (Spotify title lacks "Now"); `nobodys-sweetheart-now--red-nichols-1928` (garbled compilation title); `taboo--cuarteto-machin-1934` (Spanish title "Tabu"); `stolen-moments--eddie-lockjaw-davis-1960` (issued as "The Stolen Moment"); `ow--dizzy-gillespie-1947` and `ow--sonny-clark-trio-1955` (punctuation: "Ow!"/"Ow").

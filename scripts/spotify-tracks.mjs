@@ -56,6 +56,12 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'nobodys-sweetheart-now--roy-fox-al-bowlly-1931': 'Spotify title omits "Now".',
+  'nobodys-sweetheart-now--red-nichols-1928': 'Compilation title garbled with the Brunswick 3854 label text.',
+  'taboo--cuarteto-machin-1934': 'Spanish title "Tabu".',
+  'stolen-moments--eddie-lockjaw-davis-1960': 'Issued as "The Stolen Moment".',
+  'ow--dizzy-gillespie-1947': 'Title punctuation "Ow!".',
+  'ow--sonny-clark-trio-1955': 'Title punctuation "Ow".',
   'the-flat-foot-floogie--wingy-manone-1938': 'Spotify title "The Flat Foot Floogee (05-23-38)" (spelling plus session date).',
   'fidgety-feet--kid-ory-1957': 'Spotify credits "Kid Ory"; the session is Kid Ory\'s Creole Jazz Band.',
   'cottage-for-sale--jackie-mclean-1996': 'Spotify title in Japanese script (コテージ・フォー・セイル).',
