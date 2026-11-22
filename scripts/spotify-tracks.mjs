@@ -56,6 +56,7 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'moonlight-serenade--ella-fitzgerald-1959': 'Spotify album date 1958-01-01 is a placeholder; sessions 1958-11-24 and 1959-07-11, track session unknown, album released 1959.',
   'nobodys-sweetheart-now--roy-fox-al-bowlly-1931': 'Spotify title omits "Now".',
   'nobodys-sweetheart-now--red-nichols-1928': 'Compilation title garbled with the Brunswick 3854 label text.',
   'taboo--cuarteto-machin-1934': 'Spanish title "Tabu".',
