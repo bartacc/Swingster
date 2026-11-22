@@ -3,7 +3,7 @@
 LIGHT-tier batch. Written November 2026. Spotify was not used: every song's `recordings` list in
 [`src/data/songs-921-940.ts`](../src/data/songs-921-940.ts) is empty and marked `// TODO pending Spotify match`.
 
-**Status:** Spotify matching pending.
+**Status:** Spotify matching done 2026-11-22 (see the last section).
 
 ## Method
 
@@ -367,3 +367,31 @@ Dated candidates: 6 (fewer than 8: few jazz versions; Jan Garber (Brunswick 7969
 | Marcus Roberts Trio |  | session date not found |  |  | Cole After Midnight (JS sample) |  | Contemporary |
 
 Dated candidates: 4 (fewer than 8: few documented jazz versions; Gaxton and Merman’s Brunswick record (1934) was seen without a date; the Taft School Dance Orchestra DAHR entry (BS-83984) is dated 1935-03-15 in a snippet and was not counted)
+
+## Spotify matching
+
+Done 2026-11-22 with one batch of 106 throttled searches (no query hit RATE LIMITED, DAILY CAP or QUOTA; no lines left unrun). 62 recordings were written. Lengths are Spotify's.
+
+**First-recording changes applied in the data file:** #924 Tommy Tucker (Amy Arnell), 1937-03-03, Melotone 7-05-22 (DAHR search snippet); #937 OKeh Melodians (Lanin's Famous Players), 1927-02-02, OKeh 40761 (DAHR release-listing snippet); #939 Sammy Kaye (Tommy Ryan), 1937-09-07, Vocalion 3700 (DAHR search snippet). Whispering Jack Smith's 1927-01-14 (#937) rests only on SecondHandSongs and is not used. Date refinements: #929 1952-08-12 (Wikipedia song article), #934 1941-05-08 (Gold-Mor discography and 45worlds). #940: the Porter own-record date conflicts (DAHR search summary 1934-10-26 vs Wikipedia 1934-11-26); no Porter track was matched on Spotify, so no recording carries it, and the first recording stays Whiteman 1934-10-26. Matrix numbering (Porter BVE-84901 after Whiteman BS-84772 and before George Hall BS-86477, 1934-12-19) favours the Wikipedia date, but this is inference only.
+
+**Matched (Spotify album, length):**
+- 921: Shaw/Holiday (first; *Begin The Beguine*, 3:13); Shaw/Forrest 1939 (*Sweeter As the Years Go By*, 3:12; date is a DAHR snippet); Ella Fitzgerald 1982 (*The Best Is Yet To Come*, 4:21); Carmen McRae 1986 (*Any Old Time*, 3:01). Left out: McRae/Katz 1958 (*Carmen for Cool Ones* 3:10 found, but the date is a SecondHandSongs snippet with no day).
+- 922: Weems (first; modern compilation, 2:41); Nat King Cole Trio 1949 (2:46); Nina Simone (*Little Girl Blue*, 3:35); Isham Jones 1930-08 (*Isham Jones 1929-1934*, 2:34). Not found: Keating, Edwards, Ballew, Carpenter.
+- 923: Silver 1959 (first; *Blowin' the Blues Away*, 6:02); Silver 1970 (3:25); Flanagan 1978 (6:13); Baker 1982 (4:07).
+- 924: Etting (*Easy Come, Easy Go*, 2:41); Ellington/Anderson (*Ivie And Duke Vol 2*, 3:03); O'Day (3:18); Ella and Oscar (4:58). Not found: Tucker (first), Gray, B. Fields, Thompson, S. Fields, Wilson.
+- 925: Eckstine/Basie (*Basie/Eckstine Inc*, 3:14). Hines (first) not found.
+- 926: Astaire/Noble (first; modern single release, 3:04, doubtful provenance); Dorsey (*Dixieland Master*, "1938 Version", 3:05); Clinton (3:00); Sinatra/Jobim (2:41); Connick (*Come By Me*, 5:42; year is the album release year). Not found: Nelson.
+- 927: Astaire 1952 (*The Astaire Story*, 2:55); Vaughan (2:28); Ella (3:05); Kent (4:30). Not found: Astaire/Green 1937 (first).
+- 928: Sinatra 1951 (first; Columbia Years Vol. 12, 3:32); Como (*Essential Perry Como*, 2:48, less certain); Mobley (8:03); Nancy Wilson (2:05); Sinatra 1965 (3:44). Left out: Wes Montgomery (ambiguous date). Not found: Crosby.
+- 929: Littlefield (first; *Sax Star*, 2:46, listed as "Kansas City"); Harrison (2:21); Basie 1966 (4:00). Left out: McShann (a different "Kansas City (Revisited)").
+- 930: Johnson/Turner (first; *Juke Joint Jump*, 2:47); Basie/Williams (3:10); Turner 1956 (3:44, date is a snippet); Rawls (1:52, release-dated 1963). Left out: Hawkins, Rushing (undated).
+- 931: Basie 1952 (*Basie Jazz / Basie Rides Again!*, 2:50). Left out: Basie 1938 and 1960. The only 1938-length hits (3:16, 3:21) and the 3:11 "Best of Basie" cannot be tied to Decca 1938 or Roulette 1960 with confidence.
+- 932: Ellington 1930 (first; *Early Ellington 1927-1934*, 2:49); Hampton (Naxos *In The Mood For Swing 1937-1940*, 3:29); Kirk (*1930-1941*, 2:48). Left out: Mary Lou Williams (undated).
+- 933: Ellington/Anderson (first; 3:06); Ella 1957 (4:01); Vaughan 1979 (5:19). Left out: Red Garland (date unconfirmed), Roché (1960/1961 conflict).
+- 934: Krupa 1941 (first; Naxos *Let Me Off Uptown 1939-1945*, 3:02); Krupa 1956 (*Drummer Man*, 3:24); Staton (2:28).
+- 935: Ellington 1941 (first; *All Duke - 50 Tunes*, 2:53, budget compilation); Cannonball (3:23); Peggy Lee (2:05; release-dated 1958 because sessions span Dec 1957 and Jan 1958). Left out: Sarah Vaughan, Joe Williams (undated).
+- 936: Tony Martin (Mercury compilation, 2:59). Not found: Whiteman (first), Hawkins. Left out: Jo Stafford (unclear whether 1950 is a session or release year), De Franco (no date).
+- 937: Bernie (2:51); Etting (3:00); Christian (3:11); Condon (*Dr. Jazz, Vol. 8*, 3:39; broadcast series, link to the 1952 date unconfirmed). Not found: OKeh Melodians (first). Left out: Whiteman (several candidate tracks, none tied to Victor 1927-03-09), Lester Young, Stitt (undated).
+- 938: Basie 1956 (*April In Paris*, 3:23); Shearing live 1958 (3:15 vs 3:09 expected). Machito and Puente (undated) not used.
+- 939: Kaye (first; 2:54); Osborne (2:39); Garner 1949 (*The Original Misty*, 2:37, year only). Left out: Shaw/Pastor (transcription, not tied to a Spotify track), Frankie Carle (medley). Not found: Reisman.
+- 940: Ella 1956 (3:35). Left out: Porter (no confident track), Armstrong and Marcus Roberts (no sourced date). Not found: Whiteman (first), George Hall.
