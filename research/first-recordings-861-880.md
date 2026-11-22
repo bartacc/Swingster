@@ -1,8 +1,8 @@
 # Research notes: first recordings and recording dates (#861–#880, LIGHT tier)
 
 Data file: [`src/data/songs-861-880.ts`](../src/data/songs-861-880.ts). Written November 2026.
-Spotify matching done 2026-11-21 for #861-#879; #880 is pending (rate limit).
-**Status: matched except #880; see "Spotify matching" at the end.**
+Spotify matching done 2026-11-21, finished 2026-11-22 (the first run stopped at a rate limit).
+**Status: matched; see "Spotify matching" at the end.**
 
 ## Method
 
@@ -343,7 +343,7 @@ Dated candidates: 5 (fewer than 8: after about six searches no other readable da
 
 ## Spotify matching
 
-Done 2026-11-21 with `tracks:search` (112 of 122 query lines ran; Spotify then answered RATE LIMITED / QUOTA_EXCEEDED, wait about 18 h). **Not run:** `879-peterson`, `879-elis`, `879-sarah`, `879-ella`, `879-henderson`, `880-como`, `880-stafford`, `880-evans`, `880-haden`, `880-fleming` (files: `.matching/match/861-880/queries.txt`). #880 keeps `// TODO pending Spotify match`. First-recording changes applied: #869 Miller/Eberle 1942-05-20 (Wikipedia At_Last_(song); the 1941 Fox outtake was unissued), #874 Edward Allen 1921-07-05 (Hackett unissued), #876 Monk 1947-10-24 (Powell issued only in 1949). Kept: #866 Gillespie 1946 (issue at the time unconfirmed), #875 Clarke (Pettiford date unsettled), #862 Miller 1938-09-27 (DAHR matrix page; Wikipedia's 09-07 not used).
+Done 2026-11-21 with `tracks:search` (112 of 122 query lines ran the first day; Spotify then answered RATE LIMITED / QUOTA_EXCEEDED). The 10 unrun lines (879-peterson ... 880-fleming) were run on 2026-11-22 (`queries2.txt`, `search2.txt`); all 122 lines are now done. First-recording changes applied: #869 Miller/Eberle 1942-05-20 (Wikipedia At_Last_(song); the 1941 Fox outtake was unissued), #874 Edward Allen 1921-07-05 (Hackett unissued), #876 Monk 1947-10-24 (Powell issued only in 1949). Kept: #866 Gillespie 1946 (issue at the time unconfirmed), #875 Clarke (Pettiford date unsettled), #862 Miller 1938-09-27 (DAHR matrix page; Wikipedia's 09-07 not used).
 
 - **861**: matched Dodds (FIRST; Louis Armstrong Of New Orleans comp., 3:02; doubtful provenance), Hot Seven (Complete Hot Five & Hot Seven, 3:08), Morton (Vol. I comp., 3:08). Left out: Bechet 1940 (only alternate-take or budget comps found).
 - **862**: Clinton (FIRST, Great Band Era Vol. 6, 3:19), Miller 1938-09-27, Bennett (Cloud 7, 2:15, year only), Rollins (Tenor Madness 6:05), Ella 1961 (release year). Left out: Crosby (only a radio recording), Bailey (date unverified), Vaughan 1963 (not found).
@@ -363,5 +363,5 @@ Done 2026-11-21 with `tracks:search` (112 of 122 query lines ran; Spotify then a
 - **876**: Monk (FIRST), Powell 1947 (Roost), Monk 1957, Powell 1961, Blakey/Hubbard, Jackson.
 - **877**: Sinatra 1943, Darin, Hirt. Left out: Haymes (FIRST; notes cite no URL), Day (not found).
 - **878**: Bennett (FIRST, on the 1962 album), Sinatra/Basie, Vaughan, Lee, Wilson, Dearie, Ella, Kent.
-- **879**: Jobim (FIRST, Wave, 2:09), Sinatra/Jobim 1969. Left out: Mendes (only a different album found).
-- **880**: not run.
+- **879**: Jobim (FIRST, Wave, 2:09), Sinatra/Jobim 1969, and (second run) Peterson Tristeza on Piano (5:21), Elis & Tom (2:42), Vaughan I Love Brazil! (2:54), Ella Abraca Jobim (4:04), Henderson Double Rainbow (5:27), all with release-year dates. Left out: Mendes (only a different album found).
+- **880** (second run): Stafford (Capitol compilation, 2:43, release 1948; the 78discography page gives no date or matrix, so weakest), Evans Explorations 1961-02-02 (3:25), Haden 1991-10 (9:13, credit also names Jo Stafford). Left out: Como (FIRST; no Spotify hit), Fleming (no results).
