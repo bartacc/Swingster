@@ -371,3 +371,53 @@ Dated candidates: 10 (Pine Ridge, Davis/Mitchell, Rice Brothers, Atcher, Autry, 
 | Kitty Wells | | released 1958 (session date not found) | Wikipedia: https://en.wikipedia.org/wiki/I_Can%27t_Stop_Loving_You | Kitty Wells' Golden Favorites | | | country |
 | Roy Orbison | | released 1961 (session date not found) | Wikipedia: https://en.wikipedia.org/wiki/I_Can%27t_Stop_Loving_You | Sings Lonely and Blue | | | pop/country |
 Dated candidates: 10 (Gibson, Charles, Basie, Green, Sinatra/Basie, Ellington, Anthony, Randolph, Wells, Orbison; Basie, Anthony, Randolph, Wells and Orbison are year-level only; the Ella 1972 row has no URL and Ammons no date, so they are not counted). Nothing earlier than Gibson (1957-12-03) found. Grant Green's session (1962-11-30) was not issued until 1969.
+
+## Spotify matching
+
+Done 2026-11-22 with `npm run tracks:search` (160 queries plus 6 follow-up queries; no rate limit). Results are in
+`.matching/match/901-920/`. Dates are those of the notes above; "release" rows use the original release year with
+`dateIsRelease`. Doubtful matches carry a "Doubtful" note in the data file.
+
+First-recording changes applied in `src/` (the challenges above): **906** Louis Katzman and His Castilians, Decca 109 /
+matrix 38359, 1934-08-21 (DAHR snippet); **910** Tony Pastor Orchestra (Johnny McAfee), Victor BS-067529 / Bluebird
+B-11267, 1941-08-05 (single DAHR snippet, flagged); **915** Ray Miller Orchestra, Columbia matrix 80245, 1922-03-16
+(DAHR snippet; issued at the time on Columbia U.K. 3127, August 1922; a US issue is unconfirmed). None of the three is on
+Spotify. The tunes' `year` values (1934, 1941, 1922) needed no change.
+
+- **901** matched: King Oliver 1927 (compilation, doubtful album), Ted Lewis 1923 (Runnin' Wild, 2:55), Eddie Condon 1947
+  (Complete Jazz Series 1947-1950, 3:18). Left out: Brymn first recording (Spotify has a vocal-groups compilation of
+  1923-1929 only, so it is probably not the 1921 session), Westphal and Chester (not found), Ted Lewis 1930 and Tatum 1949
+  (several compilation tracks, session not identifiable), Isham Jones (approximate date, not queried).
+- **902** matched 8: Bailey (first, Vol. II compilation), Sinatra, Mobley, Brubeck, Hartman, Davis, Coltrane, McRae.
+  Cole and Day not queried (release years only).
+- **903** matched 5: Coltrane (first), Wilson (Eternal Equinox), Laws, Scott, Coryell. Left out: Sanders (only a 1992 live
+  track found), Daniels (only a 1994 compilation), Scott-Heron (not found), Valentin (not queried).
+- **904** matched 7: Noble (first, doubtful compilation), Norvo/Bailey, Holiday 1937, Ella 1958, Tatum, Holiday 1955,
+  Ella and Louis. Left out: Les Brown (unclear which recording), Gray and Fields (not queried).
+- **905** matched 7: Eckstine (first), Coltrane 1963 and 1958, Murray, Sanders, Grappelli/Tyner, Montoliu.
+- **906** matched 3: Reisman (doubtful, 45worlds month), Sinatra, James/Clooney. First recording (Katzman) and Ferdinando not
+  on Spotify; Dearie skipped (compilation of 1955 recordings); Coburn, Smith, Ambrose not queried.
+- **907** matched 6: Crosby (first), James, Miller, Baker, Ella, Sinatra. Hackett (original album missing), Farlow (no date).
+- **908** matched 5: Sinatra, Shearing/Wilson, Elling, Abercrombie, Hartman. The first recording (Sammy Davis Jr.) was
+  searched twice and is not on Spotify.
+- **909** matched 8: Clinton (first), Taylor, Green, Gray, Nelson, Langford, Sinatra, Wilson. Kyser undated.
+- **910** matched 4: Ella, Bennett/Evans (CD bonus track), Knepper, McKenna. Not on Spotify: Pastor (first), Astaire, Tormé
+  and Shearing (searched twice).
+- **911** matched 3: Dorsey, Sinatra, Coasters. Alves first recording left out (Spotify's "Brasil" could not be tied to
+  the Odeon side), Cugat, Caldas, Django (no dated recording found), Anka (not found), Atkins and Paul (release year
+  conflict 1976/1978).
+- **912** matched 6: Fields (first), Holiday/Wilson, Christy, Simone, Ella, Kemp. Goodman and Lester Young not found.
+- **913** matched 6: Dorsey (first), Eckstine, Rollins, Jones, Sinatra, Hibbler. Basie/Vaughan only as a remix; Jamal not
+  found (searched twice).
+- **914** matched 4: Miller (first), Calloway, Haley, Cramer. Long, Savitt not found; Andrews Sisters ambiguous; Thornhill
+  and Benson undated.
+- **915** matched 8: Whiteman, Garland, Vaughan, Horn, Krall, Christy, London, Wilson. Ray Miller (first) not on Spotify.
+- **916** matched 7: original cast (first, the Act I duet), Mathis, Tjader, Peterson, Kenton, McPartland, Wilson. Brubeck
+  (Spotify album is a 1987 reissue with unclear release), Eckstine (only a compilation).
+- **917** matched 2: Ella 1967, Dennis Day 1950. Trapp (first), Coté, Foley not on Spotify; Crosby only a medley; Burrell
+  and Lynn lack a sourced date or an unaltered track.
+- **918** matched 7: Lyman (first, compilation), Jolson, Monk, London, King, Sinatra, Vaughan. Left out: McCormack, Boswell
+  (unclear year), Lateef and Shirley Scott (no date).
+- **919** matched 6: Pine Ridge Boys (first), Crosby, Charles, Garner, Autry, Day/Yankovic. Davis and Mitchell, King, Rice
+  not matched confidently.
+- **920** matched 6: Gibson (first), Charles, Green, Sinatra/Basie, Ellington, Anthony. Basie and Ammons (no date).

@@ -56,6 +56,8 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'i-want-to-talk-about-you--tete-montoliu-1980': 'Recorded and issued as "I Wanna Talk About You".',
+  'dream-dancing--ella-fitzgerald-1978': 'Spotify dates the album 1972 (the Ella Loves Cole sessions it expands); this title track is from the 1978-02 session.',
   'moonlight-serenade--ella-fitzgerald-1959': 'Spotify album date 1958-01-01 is a placeholder; sessions 1958-11-24 and 1959-07-11, track session unknown, album released 1959.',
   'nobodys-sweetheart-now--roy-fox-al-bowlly-1931': 'Spotify title omits "Now".',
   'nobodys-sweetheart-now--red-nichols-1928': 'Compilation title garbled with the Brunswick 3854 label text.',
