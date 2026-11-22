@@ -56,6 +56,7 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'opus-one--tommy-dorsey-1944': 'Issued as "Opus No. 1".',
   'i-want-to-talk-about-you--tete-montoliu-1980': 'Recorded and issued as "I Wanna Talk About You".',
   'dream-dancing--ella-fitzgerald-1978': 'Spotify dates the album 1972 (the Ella Loves Cole sessions it expands); this title track is from the 1978-02 session.',
   'moonlight-serenade--ella-fitzgerald-1959': 'Spotify album date 1958-01-01 is a placeholder; sessions 1958-11-24 and 1959-07-11, track session unknown, album released 1959.',

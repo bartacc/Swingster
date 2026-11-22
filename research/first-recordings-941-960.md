@@ -2,7 +2,7 @@
 
 Data file: [`src/data/songs-941-960.ts`](../src/data/songs-941-960.ts). Written November 2026.
 
-**Status:** Spotify matching pending. Every song has `recordings: []` marked
+**Status:** Spotify matching partly done on 2026-11-22 (75 of 93 query lines ran before the account was rate-limited; see "Spotify matching" at the end).
 `// TODO pending Spotify match`; candidates are in the last section. Extended research (November 2026) done: dated-candidate counts are given per tune.
 
 ## Method
@@ -338,3 +338,32 @@ Dated candidates: 6 (fewer than 8: jazz versions by Scott, Anderson, Cunliffe un
 | Stan Kenton (live); Jerry Gray (live); Dick Hyman; Barney Kessel; Floyd Cramer | | dates not found | | | At the Las Vegas Tropicana; Live from the Hollywood Palladium; Stompin' at the Savoy | | NOT counted |
 
 Dated candidates: 3 (fewer than 8: Wikipedia lists many covers without dates)
+
+## Spotify matching
+
+Done 2026-11-22 from `.matching/match/941-960/` (queries.txt, search.txt, search.err, verify.txt). First-recording lines ran first. Spotify then answered RATE LIMITED (QUOTA_EXCEEDED, wait about 14.6 h) after 75 of 93 lines. No retry was made.
+
+**Query lines not run (rerun tomorrow from the same folder):** 955-04 (Lou Donaldson, The Time Is Right), 956-02 (Armstrong 1930), 956-03 (Lillie Delk Christian/Armstrong 1928), 956-04 (Lew White), 957-02 (Artie Shaw), 957-03 (Eckstine), 957-04 (Grofe), 957-05 (Lanza), 957-06 (Everly Brothers), 958-02 (Lombardo 1947), 958-03 (Ellington), 959-02 (Ella Irving Berlin), 959-03 (Crosby Bregman), 959-04 (Lee Wiley), 959-05 (Margaret Whiting), 959-06 (Casa Loma/Bailey), 960-02 (Goodman V-Disc), 960-03 (Connee Boswell). Line 955-03 (Lombardo) ran but is not used (no URL for its date).
+
+**941 Fine and Mellow (4).** Matched: Holiday, The Sound of Jazz (1957-12-05, 6:18); Nina Simone At Town Hall (1959-09-12, 3:26 vs 3:32 in notes); Ella Fitzgerald, Fine and Mellow (1974-01-08, 6:05); Dee Dee Bridgewater (2009-06, 4:55). Left out: the 1939 Commodore first recording (the one hit, "Billie Holiday (1957)" 3:16, has no provenance), Chico Hamilton 1956 (no hit). `year` lowered to 1939.
+**942 Four Brothers (3).** Matched: Woody Herman 1947-12-27 first recording (Blowin' Up a Storm: The Columbia Years, 3:15); Giuffre The Four Brothers Sound (1958, 3:24); Anita O'Day Sings the Winners (1958, 2:27). Left out: Cohn/Sims/Steward/Chaloff 1957 (no hit), Manhattan Transfer Live 1978 (only the studio Pastiche was found), Giuffre 1955 (undated hit). `year` lowered to 1947.
+**943 Christmas Time Is Here (5).** Matched: Guaraldi Trio 1965 vocal (2012 remaster, 2:46, first recording, year only); Krall 2005, Bennett 2008, Washington 1997, Clooney 1996 (all release years, dateIsRelease). Left out: Benoit 1983, Austin 1989 (not found), Escheté, McLachlan. `year` lowered to 1965. The instrumental take of the same session is on Spotify but was not added.
+**944 Time Out (2).** Basie 1937-08-09 first recording (Complete Decca, 3:03); Basie 1960-07-13 (Count Basie Story, 2:46).
+**945 What a Wonderful World (3).** Armstrong 1967-08-16 first (2:19); Bennett/k.d. lang 2002-03 (3:19); Stacey Kent 2007 (Bonus Edition, release year). Left out as not jazz: Willie Nelson, Rod Stewart.
+**946 So Rare (3).** Jimmy Dorsey 1956-11-11 (So Rare / June Night, 2:41, provenance undocumented); Mose Allison 1962-11-09 (5:02); Pass/Rowles 1981-01-12 (4:26; Spotify date 1981-01-01 predates the session). Ravell first recording, Jimmy Ray, Edgar Hayes: not on Spotify. DOUBT: Edgar Hayes date conflict (DAHR 1937-09-07 vs Wikipedia 1942); Carl Ravell 1937-06-04 is from Wikipedia only.
+**947 You Made Me Love You (4).** Jolson 1913-06-04 first (Prince Orchestra compilation, 3:09, genre Early jazz is the nearest fit); Garland 1937-09-24 (Decca "Dear Mr. Gable" collection, 3:09, moderately sure); Harry James 1941 (year only; snippets conflict 05-20 vs 06-10); Nilsson 1973 (release year). Left out: Jolson 1946 (genre not jazz), Crosby/Merry Macs (not found).
+**948 Opus One (1).** Tommy Dorsey, "Opus No. 1", 1944-11-14 first (2:55-3:20 hits; picked the 3:02 track on "Tommy Dorsey & His Orchestra (2000)", provenance undocumented). Left out: The Stereo Sound (1950s remake), Krupa/O'Day 1945 (date has no URL), Krupa 1956.
+**949 Easy Does It (1).** Sonny Stitt/Oscar Peterson 1959-05-18 (5:21). The Peggy Lee song is a different song and was not matched. First recording (Dorsey 1939-10-25) not matched: four Dorsey hits at 3:17 to 3:38, none tied to the Victor 26429 side. Bob Chester: not found. Basie 1940: no URL. `year` lowered to 1939.
+**950 All My Life (0).** Not matched. Regan 1936-02-20 is unverified; the only hits were Teddy Wilson tracks (date had no URL) and "All of My Life" by Waller (title differs). Keeps the TODO.
+**951 Straighten Up and Fly Right (2).** King Cole Trio 1943-11-30 first (Complete Capitol Recordings, 2:26); Oscar Peterson, With Respect to Nat (1965, 2:29 vs 2:25). Lateef 1966 and McRae 1975 not on Spotify as those albums. Date conflict: JazzStandards lists 1944 (release); session date 1943-11-30 used; `year` lowered to 1943.
+**952 Maiden Voyage (5).** Hancock 1965-03-17 first (RVG remaster); Hutcherson 1966-02-08 (5:49); Ramsey Lewis 1968-04 (4:44); Grant Green 1970-08-15 (live, CD bonus track); Hancock Dedication 1974-07-29 (7:43).
+**953 The Creole Love Call (2).** Ellington/Adelaide Hall 1927-10-26 first (single credited Ellington and Hall, 3:14, album provenance undocumented); Rahsaan Roland Kirk 1967-11 (3:53). Left out: Herbie Mann Today! (Spotify 5:00 vs 3:46 in notes). Date conflict: Camden NJ (DAHR) vs New York (Fitt); date 1927-10-26 used. `year` lowered to 1927.
+**954 Singin' in the Rain (4).** Hanshaw 1929 (year only, from the album title); Valaida Snow 1935-04-26; Cullum 2003 and Bradford 2004 (release years). Left out: The Rounders first recording (a Spotify hit exists, 2:44, but its date has no URL and Spotify lists 1929-04-11, earlier than the claimed 04-26 session), Cliff Edwards (no URL), Sonny Stitt and Joe Williams (no hit).
+**955 Idaho (1).** Alvino Rey/Yvonne King 1941-09-19 first (Collection 1940-50, 2:47). Goodman/Haymes 1942 (hit exists, date has no URL) left out. `year` lowered to 1941.
+**956 Sweethearts on Parade (1).** Lombardo 1928-11-10 first, tentatively: the 3:09 track on the budget compilation "Top 100 Hits - 1920 Vol.5" fits but provenance is uncertain (doubtful).
+**957 Temptation (1).** Crosby 1933-10-22 first (The Essential Bing Crosby: The Columbia Years, 3:06).
+**958 Auld Lang Syne (0).** Diamond Four 1897 not on Spotify; other lines not run. Keeps the TODO.
+**959 Heat Wave (1).** Ethel Waters 1933 first (Complete Jazz Series 1931-1934, 3:01); year only because no citable DAHR page is held for the day (track title says 10-10-33).
+**960 A String of Pearls (1).** Glenn Miller 1941-11-03 first (The Essential Glenn Miller, 3:13). `firstRecording.recorded` changed from 1941-11-08 to 1941-11-03 (DAHR matrix BS-068068; Colorado Glenn Miller Archive; Wikipedia gives both dates).
+
+Verify (verify.txt): 44 recordings, 43 ok. One CHECK: opus-one--tommy-dorsey-1944, title "Opus No. 1" (the tune was issued under that title; KNOWN_OK entry needed). tsc passed.
