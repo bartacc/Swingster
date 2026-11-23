@@ -338,7 +338,7 @@ Note on 1000: the Eddy Howard album in the JazzStandards.com list is a Mercury-y
 
 ## Spotify matching
 
-Done 2026-11-23. The search stopped at the shared daily cap ("DAILY CAP: 800 Spotify requests in the last 24 h", next request allowed 5:50 PM) after 35 of 127 query lines, so most non-first candidates were never searched. Work folder: `.matching/match/981-1000/` (queries.txt, search.txt, unrun.txt = the 92 lines not run). `tracks:verify` reports 0 flags for the 23 matched recordings.
+Done 2026-11-23 in two runs: the first stopped at the shared daily cap after 35 of 127 query lines, the other 92 lines were run later (search2.txt) and are applied below. Work folder: `.matching/match/981-1000/` (queries.txt, search.txt, unrun.txt = search2.txt = second run). `tracks:verify` flags 4 of 75 recordings; all are justified exceptions (French title of the Trenet and Boyer records, Jimmie's Joys credit, Spotify's placeholder album date for Merrill).
 
 **Change of first recording, 983 Maybe.** George Gershwin's piano solo (Columbia W142932, 1926-11-12) replaces Franklyn Baur (Victor BVE-37119, 1926-12-10) as the first recording. A DAHR search result lists W142932 as issued on Columbia 812-D (coupled with "Someone to watch over me"). The DAHR page itself returned 403 and was not read, so this rests on a search snippet. The Baur/Victor side may be unissued (unverified), and Baur/Rea Brunswick E20842 (1926-11-30) is later than Gershwin and its issue is unconfirmed. Tune `year` (1926) is unchanged.
 
@@ -356,4 +356,17 @@ Done 2026-11-23. The search stopped at the shared daily cap ("DAILY CAP: 800 Spo
 
 **Doubtful, kept and flagged:** 993 Newley 1961-07-28 (UK release) vs 1962 (Wikipedia); 984 Keely Smith 1956 vs 1957; 986 Stanley 1921-04-21 or 05-16 vs Crumit; 982 Lonnie Johnson 1927 has no readable date source (DAHR OKeh 8466 listing seen only as search snippet) and was not used.
 
-**Not run:** the 92 query lines in `.matching/match/981-1000/unrun.txt`, starting at `983-lawrence`; the 35 lines run were the 21 first-recording lines, the nine 981 lines and five 982 lines.
+**Second run (search2.txt, the 92 remaining lines)** was applied the same day; nothing is left unrun. Added, with the Spotify album and length:
+- 984: Trenet (The Extraordinary Garden, 3:12) and Boyer (Lucienne Boyer 1930-1948, 3:20), both shown as release dates (Wikipedia's months may be release months); Andy Williams (Under Paris Skies, 3:45). Left out: Keely Smith (3:49 album track vs 2:36 single, date 1956/57 unsettled), Cole (live 1960 only), Gloria Lynne, Dearie 1964 (date only from MusicBrainz, no URL), Kitt (only a 2002 compilation).
+- 985: Trumbauer (Complete Jazz Series 1927-1928, 3:09), Benson (Chicago Hot Bands, 2:42), Jimmie Joy (Jimmie's Joys, 3:13), Rollini (1934-1938, 2:49), Casa Loma (2:08 to 3:08 candidates; 3:08 single taken), Spanier (1939-1944, 2:44). Left out: Nichols (reissue unclear), Bechet (only a 1954 live version).
+- 986: Stanley (1921, year only because DAHR conflicts), Bob Crosby (Vol. 3: 1940, 2:56), Bing Crosby (Blue Skies, 3:19), Ella (Irving Berlin Song Book, 2:29), Kay Starr (Jazz Singer, 2:59). Left out: Ted Lewis (no URL for the DAHR date), De Leath and Krueger (not found).
+- 987: Ethel Waters (Jazz Archives 1938-1939, 2:30; DAHR snippet) and Artie Shaw/Forrest (2:49 compilation, less certain). Left out: Wilson/Holiday (no DAHR URL in the notes), Bailey (several candidate lengths), Geraldo (3:24 foxtrot compilations too long for the 78).
+- 988: Whiteman (Original Recordings 1921-1927, 2:42) and Tennessee Tooters (Complete 1924-6 Sessions, 2:50); both dates are DAHR snippets. Left out: Golden Gate Orchestra (4:09, too long).
+- 989: Sinatra (A Jolly Christmas, 2:48; sessions July 10-17, 1957). Left out: Owen Bradley and the Victor 1914-15 records (not on Spotify).
+- 991 to 993: Wonder stays the only 991 entry (Beck, Bogert and Appice is rock and was not added). 992: Andrews Sisters (budget compilation), Dorsey Brothers/Bob Crosby, Hal Kemp/Bob Allen, Doris Day 1950-12-08, Bennett, Dianne Reeves. Left out: Ella (Spotify album date 1958 vs Wikipedia 1959), Day/James (version unclear), Francis, Bullock, Valente. 993: Davis, Williams, Gore, Como, Guaraldi, Brown, Evans (1975-12). Left out: Newley (three candidates), Bassey, Terrasson/Harrell (not found).
+- 994: Basie "Harvard Blues" added with year 1941 only (Harvard Magazine); the day 1941-11-17 is not on a readable page.
+- 995: Helen Merrill/Gil Evans (Dream of You, 2:55; release year 1957). 996: Sinatra/Basie 1964 and Grant Green 1964-06-12 (Matador CD bonus track, 9:01).
+- 997: Sinatra, Como, Mathis, Nilsson, Benson (all year only). Left out: Bennett (album/single date conflict), Ives (1962 vs Spotify 1963), Goulet (1963 TV vs 1964 album), Jenkins, Timmons (not found).
+- 999: O'Day, Sinatra 1957, Dearie, Whiting, Ella 1961, Sinatra/Basie, Peggy Lee (all year only). Left out: Hall and Lombardo (DAHR dates without URLs), Cavallaro.
+- 1000: Tony Martin, Modernaires, Ink Spots (1946, year only, compilation tracks, less certain), Hartman 1959. Left out: Freddy Martin (undated), Platters, Robbins (not jazz), Rayburn (not found).
+- Tunes with no match from either run: none. 989 and 984 have only French/Christmas versions.

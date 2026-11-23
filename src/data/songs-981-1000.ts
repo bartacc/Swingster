@@ -7,9 +7,9 @@
 // - Recording dates are ORIGINAL session dates, never reissue dates. They come from Wikipedia song/album
 //   articles and the UCSB Discography of American Historical Recordings (DAHR). Where only a year is known,
 //   `recorded` is the year and the note says so.
-// - Spotify matching was done on 2026-11-23 with `npm run tracks:search`; it stopped at the daily request cap after
-//   35 of 127 queries, so tunes with `// TODO pending Spotify match` still wait for the remaining queries. The
-//   candidate versions are listed under "Pending Spotify match" in research/first-recordings-981-1000.md.
+// - Spotify matching was done on 2026-11-23 with `npm run tracks:search` (127 queries in two runs). Only tracks
+//   whose artist, session or year agree with a sourced candidate were added; the rest are listed under "Spotify
+//   matching" in research/first-recordings-981-1000.md. Year-only dates are marked in each recording's note.
 
 import type { Song } from '../catalog.ts';
 import { wiki } from './helpers.ts';
@@ -272,8 +272,49 @@ export const songs: Song[] = [
       wiki('Que_reste-t-il_de_nos_amours%3F', 'Wikipedia: Que reste-t-il de nos amours ?'),
       { label: 'MusicBrainz work: I Wish You Love', url: 'https://musicbrainz.org/work/5cdcf678-1106-3a14-8723-a56def484a4d' },
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'i-wish-you-love--charles-trenet-1943',
+        spotifyId: '1GOoODYvncQff5w6xf11wA',
+        performer: 'Charles Trenet (as “Que reste-t-il de nos amours ?”)',
+        recorded: '1943-07',
+        dateIsRelease: true,
+        originalRelease: 'Columbia DF 3116 (78)',
+        genre: 'Vocal jazz',
+        style: 'French chanson',
+        note: 'The French original of the song; Wikipedia gives July 1943, which may be the release month, so it is shown as a release date. Spotify track is from a Trenet best-of (3:12).',
+        sources: [
+          'https://en.wikipedia.org/wiki/Que_reste-t-il_de_nos_amours_%3F',
+        ],
+      },
+      {
+        id: 'i-wish-you-love--lucienne-boyer-1944',
+        spotifyId: '1rrHAfl8esvm6imc5LMtbb',
+        performer: 'Lucienne Boyer (as “Que reste-t-il de nos amours ?”)',
+        recorded: '1944-03',
+        dateIsRelease: true,
+        originalRelease: 'Columbia BF 68 (78)',
+        genre: 'Vocal jazz',
+        style: 'French chanson',
+        note: 'French original; March 1944 may be the release month. Spotify track is from a chronological 1930–1948 compilation (3:20).',
+        sources: [
+          'https://en.wikipedia.org/wiki/Que_reste-t-il_de_nos_amours_%3F',
+        ],
+      },
+      {
+        id: 'i-wish-you-love--andy-williams-1960',
+        spotifyId: '71Xq78MDRmKlK5Uk3B8EiJ',
+        performer: 'Andy Williams',
+        recorded: '1960',
+        originalRelease: 'Under Paris Skies (Columbia, 1960)',
+        genre: 'Vocal jazz',
+        style: 'Vocal pop',
+        note: 'Album year only; Spotify track is from the bonus-track edition (3:45).',
+        sources: [
+          'https://en.wikipedia.org/wiki/Que_reste-t-il_de_nos_amours_%3F',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 985. Riverboat Shuffle ─────────────────────────────
@@ -312,6 +353,83 @@ export const songs: Song[] = [
         style: 'Early jazz',
         isFirstRecording: true,
         note: 'Spotify shows several transfers of the Gennett side; this one is on an album titled 1924 (2:34).',
+        sources: [
+          'https://en.wikipedia.org/wiki/Riverboat_Shuffle',
+        ],
+      },
+      {
+        id: 'riverboat-shuffle--frank-trumbauer-1927',
+        spotifyId: '5gQAr6r2g7cMIoG6YEpIVi',
+        performer: 'Frankie Trumbauer and His Orchestra',
+        recorded: '1927',
+        originalRelease: 'Okeh 40822 (78)',
+        genre: 'Early jazz',
+        style: 'Early jazz, with Bix Beiderbecke',
+        note: 'Wikipedia gives only the year; the Spotify title on a chronological series shows 05-09-27.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Riverboat_Shuffle',
+        ],
+      },
+      {
+        id: 'riverboat-shuffle--benson-orchestra-1925',
+        spotifyId: '082jtgfEdGQua5El5ghya7',
+        performer: 'The Benson Orchestra of Chicago',
+        recorded: '1925',
+        originalRelease: 'Victor 19688B (78)',
+        genre: 'Early jazz',
+        style: 'Dance band',
+        note: 'Year only; from a Chicago hot bands 1924–1928 compilation.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Riverboat_Shuffle',
+        ],
+      },
+      {
+        id: 'riverboat-shuffle--jimmy-joy-1925',
+        spotifyId: '1ZW2hqPAo15XZqYHhR7cbY',
+        performer: 'Jimmy Joy’s St. Anthony’s Hotel Orchestra',
+        recorded: '1925',
+        originalRelease: 'OKeh 40388 (78)',
+        genre: 'Early jazz',
+        style: 'Dance band',
+        note: 'Year only; credited on Spotify as Jimmie’s Joys.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Riverboat_Shuffle',
+        ],
+      },
+      {
+        id: 'riverboat-shuffle--adrian-rollini-1934',
+        spotifyId: '7CSrvsNCykRt1hBBC7S0u2',
+        performer: 'Adrian Rollini and His Orchestra',
+        recorded: '1934',
+        originalRelease: 'Decca 265B (78)',
+        genre: 'Swing',
+        style: 'Swing',
+        note: 'Year only; from a chronological 1934–1938 volume.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Riverboat_Shuffle',
+        ],
+      },
+      {
+        id: 'riverboat-shuffle--casa-loma-orchestra-1939',
+        spotifyId: '1p9ehKj18qPCiobouPdXmG',
+        performer: 'Glen Gray and the Casa Loma Orchestra',
+        recorded: '1939',
+        originalRelease: 'Decca 2398B (78)',
+        genre: 'Swing',
+        style: 'Swing big band',
+        note: 'Year only.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Riverboat_Shuffle',
+        ],
+      },
+      {
+        id: 'riverboat-shuffle--muggsy-spanier-1939',
+        spotifyId: '7GhFKEodxeHzKSInBDYW10',
+        performer: 'Muggsy Spanier’s Ragtime Band',
+        recorded: '1939',
+        genre: 'Swing',
+        style: 'Dixieland',
+        note: 'Year only; from a 1939–1944 chronological album.',
         sources: [
           'https://en.wikipedia.org/wiki/Riverboat_Shuffle',
         ],
@@ -360,6 +478,71 @@ export const songs: Song[] = [
           'https://adp.library.ucsb.edu/index.php/matrix/refer/2000027580',
         ],
       },
+      {
+        id: 'all-by-myself--aileen-stanley-1921',
+        spotifyId: '3G1HM4xDHo9y2BLzmS79z9',
+        performer: 'Aileen Stanley',
+        recorded: '1921',
+        originalRelease: 'Victor B-25174 (78)',
+        genre: 'Vocal jazz',
+        style: 'Pop vocal',
+        note: 'DAHR sources disagree on the day (April 21 or May 16, 1921), so only the year is given.',
+        sources: [
+          'https://en.wikipedia.org/wiki/All_by_Myself_(Irving_Berlin_song)',
+        ],
+      },
+      {
+        id: 'all-by-myself--bob-crosby-bobcats-1940',
+        spotifyId: '5v64EUx0lEydGySs5DGBwy',
+        performer: 'Bob Crosby and His Bob Cats',
+        personnel: 'Marion Mann, vocal',
+        recorded: '1940-02-06',
+        genre: 'Swing',
+        style: 'Dixieland swing',
+        note: 'From a chronological 1940 volume (2:56).',
+        sources: [
+          'https://en.wikipedia.org/wiki/All_by_Myself_(Irving_Berlin_song)',
+        ],
+      },
+      {
+        id: 'all-by-myself--bing-crosby-1946',
+        spotifyId: '7ysqhHLeYEYexIV3BXxSIx',
+        performer: 'Bing Crosby',
+        personnel: 'John Scott Trotter, orchestra',
+        recorded: '1946-07-18',
+        originalRelease: 'Blue Skies (Decca)',
+        genre: 'Vocal jazz',
+        style: 'Pop vocal',
+        sources: [
+          'https://en.wikipedia.org/wiki/All_by_Myself_(Irving_Berlin_song)',
+        ],
+      },
+      {
+        id: 'all-by-myself--ella-fitzgerald-1958',
+        spotifyId: '18HytBeOyFwGibrghjtrPN',
+        performer: 'Ella Fitzgerald (with Paul Weston and His Orchestra)',
+        recorded: '1958',
+        originalRelease: 'Ella Fitzgerald Sings the Irving Berlin Song Book (Verve, 1958)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz',
+        note: 'Year only.',
+        sources: [
+          'https://en.wikipedia.org/wiki/All_by_Myself_(Irving_Berlin_song)',
+        ],
+      },
+      {
+        id: 'all-by-myself--kay-starr-1960',
+        spotifyId: '3eSoioNbJaGbWxzwIDvJom',
+        performer: 'Kay Starr',
+        recorded: '1960',
+        originalRelease: 'Jazz Singer (Capitol, 1960)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz',
+        note: 'Year only (album year).',
+        sources: [
+          'https://en.wikipedia.org/wiki/All_by_Myself_(Irving_Berlin_song)',
+        ],
+      },
     ],
   },
 
@@ -389,8 +572,33 @@ export const songs: Song[] = [
       { label: 'UCSB DAHR: Victor matrix BS-027918 (Sammy Kaye)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/200034234' },
       { label: 'UCSB DAHR: Victor matrix BS-030733 (Artie Shaw)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/200035159' },
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'they-say--ethel-waters-1938',
+        spotifyId: '0bRmOgyc0iOJs0dI2YPLU6',
+        performer: 'Ethel Waters (with Eddie Mallory and His Orchestra)',
+        recorded: '1938-11-09',
+        genre: 'Swing',
+        style: 'Swing vocal',
+        note: 'Date from a DAHR search snippet (Victor); the page was not read. Spotify track is from a 1938–1939 Jazz Archives volume.',
+        sources: [
+          'https://adp.library.ucsb.edu/index.php/matrix/refer/200034435',
+        ],
+      },
+      {
+        id: 'they-say--artie-shaw-1938',
+        spotifyId: '0JIh10BlG3XPEq1cnNCLrF',
+        performer: 'Artie Shaw and His Orchestra (Helen Forrest, vocal)',
+        recorded: '1938-12-19',
+        originalRelease: 'Bluebird B-10075 (78)',
+        genre: 'Swing',
+        style: 'Swing big band',
+        note: 'Date from a DAHR search snippet. Match is on title, artists and length (2:49) from a Helen Forrest compilation; less certain than most.',
+        sources: [
+          'https://adp.library.ucsb.edu/index.php/matrix/refer/200035159',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 988. Charleston ─────────────────────────────
@@ -419,8 +627,35 @@ export const songs: Song[] = [
       wiki('Charleston_(1923_song)', 'Wikipedia: Charleston (1923 song)'),
       { label: 'UCSB DAHR: Victor matrix B-28729 (Arthur Gibbs)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/800002770' },
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'charleston--paul-whiteman-1925',
+        spotifyId: '6b6sqkbnGmGWUyZzXWNc8X',
+        performer: 'Paul Whiteman and His Orchestra',
+        recorded: '1925-05-07',
+        originalRelease: 'Victor (78)',
+        genre: 'Early jazz',
+        style: 'Dance band',
+        note: 'Date from a DAHR search snippet (Victor BVE-32576). Compilation track (2:42); matched on title, artist and length.',
+        sources: [
+          'https://adp.library.ucsb.edu/index.php/matrix/refer/800006837',
+        ],
+      },
+      {
+        id: 'charleston--tennessee-tooters-1925',
+        spotifyId: '6ZF70LA1AaGxgJxKcjKveg',
+        performer: 'The Tennessee Tooters',
+        recorded: '1925-08-12',
+        location: 'New York',
+        originalRelease: 'Brunswick (78)',
+        genre: 'Early jazz',
+        style: 'Early jazz',
+        note: 'Date from a DAHR search snippet (Brunswick 1130W). Taken from a Complete 1924–6 Sessions album (2:50).',
+        sources: [
+          'https://adp.library.ucsb.edu/index.php/matrix/refer/2000219940',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 989. It Came Upon a Midnight Clear ─────────────────────────────
@@ -450,8 +685,21 @@ export const songs: Song[] = [
       { label: 'UCSB DAHR: Victor matrix C-15262', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/700000254' },
       { label: 'UCSB DAHR: Edison matrix 4133', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000151647' },
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'it-came-upon-a-midnight-clear--frank-sinatra-1957',
+        spotifyId: '1FcxOJucFpQRIV0yVwYq4D',
+        performer: 'Frank Sinatra (Gordon Jenkins, arranger and conductor)',
+        recorded: '1957-07',
+        originalRelease: 'A Jolly Christmas from Frank Sinatra (Capitol, 1957)',
+        genre: 'Vocal jazz',
+        style: 'Vocal pop, Christmas',
+        note: 'The album was recorded July 10–17, 1957; the track’s exact day is not given.',
+        sources: [
+          'https://en.wikipedia.org/wiki/A_Jolly_Christmas_from_Frank_Sinatra',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 990. Let's Dance ─────────────────────────────
@@ -597,6 +845,82 @@ export const songs: Song[] = [
           'https://en.wikipedia.org/wiki/Lullaby_of_Broadway_(song)',
         ],
       },
+      {
+        id: 'lullaby-of-broadway--andrews-sisters-1944',
+        spotifyId: '5lcpdo9GizULRGxDsDQdxt',
+        performer: 'The Andrews Sisters (Vic Schoen and His Orchestra)',
+        recorded: '1944-08-24',
+        originalRelease: 'Decca (78)',
+        genre: 'Vocal jazz',
+        style: 'Vocal swing',
+        note: 'From a budget compilation (2:47); matched on title, artists and length.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Lullaby_of_Broadway_(song)',
+        ],
+      },
+      {
+        id: 'lullaby-of-broadway--dorsey-brothers-1935',
+        spotifyId: '5Eeq9Xa6mAtINEDM5886uY',
+        performer: 'The Dorsey Brothers Orchestra (Bob Crosby, vocal)',
+        recorded: '1935',
+        genre: 'Swing',
+        style: 'Dance band',
+        note: 'Year only.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Lullaby_of_Broadway_(song)',
+        ],
+      },
+      {
+        id: 'lullaby-of-broadway--hal-kemp-1935',
+        spotifyId: '7jnKV1C7ax7oi2gmOOF66V',
+        performer: 'Hal Kemp and His Orchestra (Bob Allen, vocal)',
+        recorded: '1935',
+        genre: 'Swing',
+        style: 'Dance band',
+        note: 'Year only.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Lullaby_of_Broadway_(song)',
+        ],
+      },
+      {
+        id: 'lullaby-of-broadway--doris-day-1950',
+        spotifyId: '7t9asD15TyZcNXyUtKpCyL',
+        performer: 'Doris Day (Norman Luboff Choir, Buddy Cole Quartet)',
+        recorded: '1950-12-08',
+        originalRelease: 'Lullaby of Broadway (Columbia, 1951)',
+        genre: 'Vocal jazz',
+        style: 'Vocal pop',
+        note: 'Spotify offers this as “Version 1” of the take.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Lullaby_of_Broadway_(song)',
+        ],
+      },
+      {
+        id: 'lullaby-of-broadway--tony-bennett-1957',
+        spotifyId: '30qOK3FuCjIgiexijj3DXx',
+        performer: 'Tony Bennett',
+        recorded: '1957',
+        originalRelease: 'The Beat of My Heart (Columbia, 1957)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz',
+        note: 'Album year only.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Lullaby_of_Broadway_(song)',
+        ],
+      },
+      {
+        id: 'lullaby-of-broadway--dianne-reeves-2003',
+        spotifyId: '3bv98dOdu3OQBs3yzq4ftY',
+        performer: 'Dianne Reeves',
+        recorded: '2003',
+        originalRelease: 'A Little Moonlight (Blue Note, 2003)',
+        genre: 'Contemporary jazz',
+        style: 'Contemporary vocal jazz',
+        note: 'Year only.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Lullaby_of_Broadway_(song)',
+        ],
+      },
     ],
   },
 
@@ -625,8 +949,99 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-9/whatkindoffoolami.htm' },
       wiki('What_Kind_of_Fool_Am_I%3F', 'Wikipedia: What Kind of Fool Am I?'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'what-kind-of-fool-am-i--sammy-davis-jr-1962',
+        spotifyId: '2ChoPgCQ88DGEDFBwFgZlo',
+        performer: 'Sammy Davis Jr.',
+        recorded: '1962',
+        originalRelease: 'What Kind of Fool Am I and Other Show-Stoppers (Reprise, 1962)',
+        genre: 'Vocal jazz',
+        style: 'Vocal pop',
+        note: 'Year only.',
+        sources: [
+          'https://en.wikipedia.org/wiki/What_Kind_of_Fool_Am_I%3F',
+        ],
+      },
+      {
+        id: 'what-kind-of-fool-am-i--andy-williams-1963',
+        spotifyId: '1mfSDXmtDtXfMFO7vbu2br',
+        performer: 'Andy Williams',
+        recorded: '1963',
+        originalRelease: 'Days of Wine and Roses and Other TV Requests (Columbia, 1963)',
+        genre: 'Vocal jazz',
+        style: 'Vocal pop',
+        note: 'Album year only.',
+        sources: [
+          'https://en.wikipedia.org/wiki/What_Kind_of_Fool_Am_I%3F',
+        ],
+      },
+      {
+        id: 'what-kind-of-fool-am-i--lesley-gore-1963',
+        spotifyId: '4TshS8seImdgxhvNYmRDv6',
+        performer: 'Lesley Gore',
+        recorded: '1963',
+        originalRelease: 'I’ll Cry If I Want To (Mercury, 1963)',
+        genre: 'Other',
+        style: 'Pop',
+        note: 'Album year only.',
+        sources: [
+          'https://en.wikipedia.org/wiki/What_Kind_of_Fool_Am_I%3F',
+        ],
+      },
+      {
+        id: 'what-kind-of-fool-am-i--perry-como-1963',
+        spotifyId: '0HU7uF2K3hvdu0isue66Ap',
+        performer: 'Perry Como (Mitchell Ayres and His Orchestra)',
+        recorded: '1963',
+        originalRelease: 'The Songs I Love (RCA Victor, 1963)',
+        genre: 'Vocal jazz',
+        style: 'Vocal pop',
+        note: 'Album year only.',
+        sources: [
+          'https://en.wikipedia.org/wiki/What_Kind_of_Fool_Am_I%3F',
+        ],
+      },
+      {
+        id: 'what-kind-of-fool-am-i--vince-guaraldi-1964',
+        spotifyId: '13oNDM5ef66RDhnEFuCQ01',
+        performer: 'Vince Guaraldi',
+        recorded: '1964',
+        originalRelease: 'The Latin Side of Vince Guaraldi (Fantasy, 1964)',
+        genre: 'Latin jazz',
+        style: 'Latin jazz',
+        note: 'Year only.',
+        sources: [
+          'https://en.wikipedia.org/wiki/What_Kind_of_Fool_Am_I%3F',
+        ],
+      },
+      {
+        id: 'what-kind-of-fool-am-i--james-brown-1970',
+        spotifyId: '0ITbH6TIZhYuO4xPi5kmCn',
+        performer: 'James Brown',
+        recorded: '1970',
+        originalRelease: 'Soul on Top (King, 1970)',
+        genre: 'Soul jazz',
+        style: 'Soul with big band',
+        note: 'Album year only.',
+        sources: [
+          'https://en.wikipedia.org/wiki/What_Kind_of_Fool_Am_I%3F',
+        ],
+      },
+      {
+        id: 'what-kind-of-fool-am-i--bill-evans-1975',
+        spotifyId: '2PYat1z9ifdCQDCCVpU7yl',
+        performer: 'Bill Evans',
+        personnel: 'Bill Evans, piano',
+        recorded: '1975-12',
+        originalRelease: 'Alone (Again) (Fantasy, 1977)',
+        genre: 'Modal & post-bop',
+        style: 'Solo piano',
+        sources: [
+          'https://en.wikipedia.org/wiki/What_Kind_of_Fool_Am_I%3F',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 994. Harvard Blues ─────────────────────────────
@@ -655,8 +1070,23 @@ export const songs: Song[] = [
       { label: 'Harvard Magazine: Jimmy Rushing sings the Harvard Blues', url: 'https://www.harvardmagazine.com/2002/09/i-love-my-vincent-baby-html' },
       wiki('Jimmy_Rushing', 'Wikipedia: Jimmy Rushing'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'harvard-blues--count-basie-1941',
+        spotifyId: '7ukuPDv9BL0DIXkGZDgLyG',
+        performer: 'Count Basie and His Orchestra (Jimmy Rushing, vocal)',
+        recorded: '1941',
+        location: 'New York',
+        originalRelease: 'Okeh 6564 (78)',
+        genre: 'Swing',
+        style: 'Swing big band, blues',
+        isFirstRecording: true,
+        note: 'Harvard Magazine dates the first recording to late 1941; the exact date 1941-11-17 appears only in discography search snippets, so only the year is given here. Spotify track is the 2000 remaster on Swinging the Blues (3:17).',
+        sources: [
+          'https://www.harvardmagazine.com/2002/09/i-love-my-vincent-baby-html',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 995. Dream of You ─────────────────────────────
@@ -698,6 +1128,20 @@ export const songs: Song[] = [
         note: 'From a Decca-era compilation (3:14); matched on title, artist and length.',
         sources: [
           'https://adp.library.ucsb.edu/index.php/matrix/refer/2000287028',
+        ],
+      },
+      {
+        id: 'dream-of-you--helen-merrill-1957',
+        spotifyId: '105MBa2YSVuamnvAAVmr2d',
+        performer: 'Helen Merrill (with Gil Evans)',
+        recorded: '1957',
+        dateIsRelease: true,
+        originalRelease: 'Dream of You (EmArcy, 1957)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz',
+        note: 'The album was recorded between 1956-07-26 and 1957-02-27, so the 1957 release year is given.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Dream_of_You_(Helen_Merrill_album)',
         ],
       },
     ],
@@ -746,6 +1190,33 @@ export const songs: Song[] = [
           'https://en.wikipedia.org/wiki/Wives_and_Lovers',
         ],
       },
+      {
+        id: 'wives-and-lovers--frank-sinatra-count-basie-1964',
+        spotifyId: '1oYJntIKCMn0q4QpfuoTb6',
+        performer: 'Frank Sinatra and Count Basie and His Orchestra',
+        recorded: '1964',
+        originalRelease: 'It Might as Well Be Swing (Reprise, 1964)',
+        genre: 'Swing',
+        style: 'Big band vocal',
+        note: 'Year only.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Wives_and_Lovers',
+        ],
+      },
+      {
+        id: 'wives-and-lovers--grant-green-1964',
+        spotifyId: '6gbJpfFr4MHXvHiEI4uVCn',
+        performer: 'Grant Green',
+        personnel: 'Grant Green, guitar; McCoy Tyner, piano; Bob Cranshaw, bass; Elvin Jones, drums',
+        recorded: '1964-06-12',
+        location: 'Van Gelder Studio, Englewood Cliffs',
+        genre: 'Soul jazz',
+        style: 'Soul jazz, post-bop',
+        note: 'Issued as a bonus track on the CD of Matador, not on the original LP.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Matador_(Grant_Green_album)',
+        ],
+      },
     ],
   },
 
@@ -788,6 +1259,71 @@ export const songs: Song[] = [
         note: 'The album was recorded on May 2, 6 and 8, 1958; the sources do not say which day. Spotify’s track is from the expanded edition (4:29; original album 4:34).',
         sources: [
           'https://en.wikipedia.org/wiki/The_Very_Thought_of_You_(Nat_King_Cole_album)',
+        ],
+      },
+      {
+        id: 'this-is-all-i-ask--frank-sinatra-1965',
+        spotifyId: '79FOg9sCoV5stYW84mEbG0',
+        performer: 'Frank Sinatra (Gordon Jenkins, arranger)',
+        recorded: '1965',
+        originalRelease: 'September of My Years (Reprise, 1965)',
+        genre: 'Vocal jazz',
+        style: 'Vocal pop',
+        note: 'Year only.',
+        sources: [
+          'https://en.wikipedia.org/wiki/This_Is_All_I_Ask',
+        ],
+      },
+      {
+        id: 'this-is-all-i-ask--perry-como-1963',
+        spotifyId: '6qpTvvBHP5NszfqS7Oftn4',
+        performer: 'Perry Como',
+        recorded: '1963',
+        originalRelease: 'The Songs I Love (RCA Victor, 1963)',
+        genre: 'Vocal jazz',
+        style: 'Vocal pop',
+        note: 'Album year only.',
+        sources: [
+          'https://en.wikipedia.org/wiki/This_Is_All_I_Ask',
+        ],
+      },
+      {
+        id: 'this-is-all-i-ask--johnny-mathis-1965',
+        spotifyId: '633bwYm75G58o4yJvBHvcQ',
+        performer: 'Johnny Mathis',
+        recorded: '1965',
+        originalRelease: 'Love Is Everything (Columbia, 1965)',
+        genre: 'Vocal jazz',
+        style: 'Vocal pop',
+        note: 'Album year only.',
+        sources: [
+          'https://en.wikipedia.org/wiki/This_Is_All_I_Ask',
+        ],
+      },
+      {
+        id: 'this-is-all-i-ask--harry-nilsson-1973',
+        spotifyId: '7hX4LWLjSgfYLXN7uM3AbF',
+        performer: 'Harry Nilsson',
+        recorded: '1973',
+        originalRelease: 'A Little Touch of Schmilsson in the Night (RCA, 1973)',
+        genre: 'Vocal jazz',
+        style: 'Vocal pop',
+        note: 'Album year only.',
+        sources: [
+          'https://en.wikipedia.org/wiki/This_Is_All_I_Ask',
+        ],
+      },
+      {
+        id: 'this-is-all-i-ask--george-benson-1989',
+        spotifyId: '2jlZauoAuPoywxIpf8mUr3',
+        performer: 'George Benson',
+        recorded: '1989',
+        originalRelease: 'Tenderly (Warner Bros., 1989)',
+        genre: 'Contemporary jazz',
+        style: 'Contemporary jazz',
+        note: 'Year only.',
+        sources: [
+          'https://en.wikipedia.org/wiki/This_Is_All_I_Ask',
         ],
       },
     ],
@@ -895,6 +1431,97 @@ export const songs: Song[] = [
           'https://adp.library.ucsb.edu/index.php/matrix/refer/200017644',
         ],
       },
+      {
+        id: 'i-wont-dance--anita-oday-1956',
+        spotifyId: '01pBgA0jqaCHnbX6HGYt5A',
+        performer: 'Anita O’Day (Buddy Bregman and His Orchestra)',
+        recorded: '1956',
+        originalRelease: 'Pick Yourself Up with Anita O’Day (Verve, 1956)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz',
+        note: 'Year only.',
+        sources: [
+          'https://en.wikipedia.org/wiki/I_Won%27t_Dance',
+        ],
+      },
+      {
+        id: 'i-wont-dance--frank-sinatra-1957',
+        spotifyId: '09xhU22OFNhBqsDXt0ZVt6',
+        performer: 'Frank Sinatra (Nelson Riddle, arranger)',
+        recorded: '1957',
+        originalRelease: 'A Swingin’ Affair! (Capitol, 1957)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz, swing',
+        note: 'Year only; from the expanded edition.',
+        sources: [
+          'https://en.wikipedia.org/wiki/I_Won%27t_Dance',
+        ],
+      },
+      {
+        id: 'i-wont-dance--blossom-dearie-1957',
+        spotifyId: '5WhWW5j7sYCLYaJOZGLvkj',
+        performer: 'Blossom Dearie',
+        recorded: '1957',
+        originalRelease: 'Blossom Dearie (Verve, 1957)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz',
+        note: 'Album year only.',
+        sources: [
+          'https://en.wikipedia.org/wiki/I_Won%27t_Dance',
+        ],
+      },
+      {
+        id: 'i-wont-dance--margaret-whiting-1960',
+        spotifyId: '6N8b8aR0X0d4lLZgWwYcfD',
+        performer: 'Margaret Whiting',
+        recorded: '1960',
+        originalRelease: 'Margaret Whiting Sings the Jerome Kern Songbook (Verve, 1960)',
+        genre: 'Vocal jazz',
+        style: 'Vocal pop',
+        note: 'Album year only.',
+        sources: [
+          'https://en.wikipedia.org/wiki/I_Won%27t_Dance',
+        ],
+      },
+      {
+        id: 'i-wont-dance--ella-fitzgerald-1961',
+        spotifyId: '3KPTP3Cj85YdKM2FH2Mc2c',
+        performer: 'Ella Fitzgerald (Nelson Riddle and His Orchestra)',
+        recorded: '1961',
+        originalRelease: 'Ella Swings Brightly with Nelson (Verve)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz',
+        note: 'Album year per Wikipedia; Spotify lists the album with a 1962 date.',
+        sources: [
+          'https://en.wikipedia.org/wiki/I_Won%27t_Dance',
+        ],
+      },
+      {
+        id: 'i-wont-dance--frank-sinatra-count-basie-1962',
+        spotifyId: '5kBkyCbSgRhNkrEd9rOsmo',
+        performer: 'Frank Sinatra and Count Basie and His Orchestra',
+        recorded: '1962',
+        originalRelease: 'Sinatra-Basie (Reprise, 1962)',
+        genre: 'Swing',
+        style: 'Big band vocal',
+        note: 'Album year only.',
+        sources: [
+          'https://en.wikipedia.org/wiki/I_Won%27t_Dance',
+        ],
+      },
+      {
+        id: 'i-wont-dance--peggy-lee-1963',
+        spotifyId: '085SUROKZ1UCNahPaJyFtM',
+        performer: 'Peggy Lee',
+        recorded: '1963',
+        originalRelease: 'Mink Jazz (Capitol, 1963)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz',
+        note: 'Album year only.',
+        sources: [
+          'https://en.wikipedia.org/wiki/I_Won%27t_Dance',
+        ],
+      },
     ],
   },
 
@@ -934,6 +1561,58 @@ export const songs: Song[] = [
         style: 'Dance band',
         isFirstRecording: true,
         note: 'Spotify track dated 1946 (3:01), not the later Mercury remake; the match to the Majestic record is likely but not proven.',
+        sources: [
+          'https://en.wikipedia.org/wiki/To_Each_His_Own_(Jay_Livingston_and_Ray_Evans_song)',
+        ],
+      },
+      {
+        id: 'to-each-his-own--tony-martin-1946',
+        spotifyId: '04WFpAODvh9f8QCxbPgoUX',
+        performer: 'Tony Martin',
+        recorded: '1946',
+        originalRelease: 'Mercury (78)',
+        genre: 'Vocal jazz',
+        style: 'Vocal pop',
+        note: 'Year only. Compilation track (3:09); less certain than most.',
+        sources: [
+          'https://en.wikipedia.org/wiki/To_Each_His_Own_(Jay_Livingston_and_Ray_Evans_song)',
+        ],
+      },
+      {
+        id: 'to-each-his-own--modernaires-1946',
+        spotifyId: '30wZqX2WbdyfiyVtsv6Rau',
+        performer: 'The Modernaires with Paula Kelly',
+        recorded: '1946',
+        originalRelease: 'Columbia (78)',
+        genre: 'Vocal jazz',
+        style: 'Vocal group',
+        note: 'Year only. Selected Favorites compilation (3:04); less certain than most.',
+        sources: [
+          'https://en.wikipedia.org/wiki/To_Each_His_Own_(Jay_Livingston_and_Ray_Evans_song)',
+        ],
+      },
+      {
+        id: 'to-each-his-own--ink-spots-1946',
+        spotifyId: '1xaWXoK9hKH3Op9VDCgqZT',
+        performer: 'The Ink Spots',
+        recorded: '1946',
+        originalRelease: 'Decca (78)',
+        genre: 'Vocal jazz',
+        style: 'Vocal group',
+        note: 'Year only. Anthology compilation (3:10); less certain than most.',
+        sources: [
+          'https://en.wikipedia.org/wiki/To_Each_His_Own_(Jay_Livingston_and_Ray_Evans_song)',
+        ],
+      },
+      {
+        id: 'to-each-his-own--johnny-hartman-1959',
+        spotifyId: '5dv3svYvVuhT9RGpoBXZdG',
+        performer: 'Johnny Hartman',
+        recorded: '1959',
+        originalRelease: 'And I Thought About You (Roost, 1959)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz',
+        note: 'Album year only.',
         sources: [
           'https://en.wikipedia.org/wiki/To_Each_His_Own_(Jay_Livingston_and_Ray_Evans_song)',
         ],

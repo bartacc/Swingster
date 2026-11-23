@@ -56,6 +56,10 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'i-wish-you-love--charles-trenet-1943': 'French original title "Que reste-t-il de nos amours ?".',
+  'i-wish-you-love--lucienne-boyer-1944': 'French original title "Que reste-t-il de nos amours ?".',
+  'riverboat-shuffle--jimmy-joy-1925': 'Spotify credits "James \'Jimmie\' Joy, Jimmie\'s Joys" for Jimmy Joy\'s band.',
+  'dream-of-you--helen-merrill-1957': 'Spotify\'s 1956-01-01 album date is a placeholder; recorded 1956-07 to 1957-02, released 1957.',
   'echoes-of-harlem--cootie-williams-1938': 'Compilation credits "Duke Ellington In Small Bands"; the side is Cootie Williams and His Rug Cutters, OKeh 3960.',
   'opus-one--tommy-dorsey-1944': 'Issued as "Opus No. 1".',
   'i-want-to-talk-about-you--tete-montoliu-1980': 'Recorded and issued as "I Wanna Talk About You".',
