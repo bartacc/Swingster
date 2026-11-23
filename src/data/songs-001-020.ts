@@ -11,6 +11,8 @@
 //   dates and are never used as recording dates.
 // - research/first-recordings-001-020.md records the evidence and conflicts behind every firstRecording
 //   and date decision below.
+// - Top-up pass (Nov 2026): #3 Summertime's first recording is now Helen Jepson's Victor record of 1935-10-23 (the
+//   Mitchell rehearsal was never issued at the time); #4 Monk 1957 cites its album article; Jepson was added.
 
 import type { Song } from '../catalog.ts';
 import { CJS, JS, WIKI, cjs, js, wiki } from './helpers.ts';
@@ -302,10 +304,10 @@ export const songs: Song[] = [
     origin: 'Folk opera Porgy and Bess (opened on Broadway October 10, 1935).',
     jazzStandardsUrl: JS('summertime'),
     firstRecording: {
-      performer: 'Abbie Mitchell, with George Gershwin',
-      recorded: '1935-07-19',
-      certainty: 'documented',
-      note: 'A rehearsal recording with Gershwin at the piano and conducting, issued decades later. The first commercial record was Billie Holiday’s, made on July 10, 1936.',
+      performer: 'Helen Jepson, with Alexander Smallens conducting the Porgy and Bess orchestra and chorus',
+      recorded: '1935-10-23',
+      certainty: 'earliest-known',
+      note: 'Recorded for Victor in New York two weeks after the opera opened, with Gershwin supervising, and issued that December on Victor 11881 (Highlights from Porgy and Bess, album C-25). Abbie Mitchell’s rehearsal take with Gershwin at the piano (1935-07-19) is earlier but was not issued until decades later, so it does not count. Billie Holiday’s Vocalion record of 1936-07-10 was the first jazz version, not the first record. The Jepson date and issue rest on DAHR search-result snippets and a MusicBrainz release (crowd-edited), because the DAHR page could not be read.',
     },
     facts: [
       'It was the first number Gershwin completed for Porgy and Bess, in early 1934.',
@@ -313,7 +315,7 @@ export const songs: Song[] = [
       'Victor would not let Sidney Bechet record it, so he made it for the tiny new Blue Note label in 1939; the record helped put Blue Note on the map.',
       'Billie Holiday’s 1936 version was the first to reach the pop charts, at No. 12.',
     ],
-    sources: [js('summertime'), cjs('summertime'), wiki('Summertime_(George_Gershwin_song)')],
+    sources: [js('summertime'), cjs('summertime'), wiki('Summertime_(George_Gershwin_song)'), { label: 'DAHR (Victor matrix CS-95465, Helen Jepson, 1935-10-23)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/200021950' }, { label: 'DAHR (Victor 11881, Highlights from Porgy and Bess)', url: 'https://adp.library.ucsb.edu/index.php/objects/refer/171563' }],
     recordings: [
       {
         id: 'su-mitchell-1935',
@@ -325,8 +327,7 @@ export const songs: Song[] = [
         originalRelease: 'Rehearsal recording, first issued decades later',
         genre: 'Other',
         style: 'Opera / art song',
-        isFirstRecording: true,
-        note: 'You’re hearing the composer himself at the piano, three months before the opera opened.',
+        note: 'You’re hearing the composer himself at the piano, three months before the opera opened. It is the earliest recording of the song, but it was a rehearsal and stayed unissued for decades.',
         sources: [WIKI('Summertime_(George_Gershwin_song)')],
       },
       {
@@ -339,7 +340,7 @@ export const songs: Song[] = [
         originalRelease: 'Vocalion 78',
         genre: 'Swing',
         style: 'Swing (vocal)',
-        note: 'The first commercial recording, and the first to reach the pop charts.',
+        note: 'The first jazz recording of the song, and the first version to reach the pop charts.',
         sources: [CJS('summertime'), WIKI('Summertime_(George_Gershwin_song)')],
       },
       {
@@ -435,6 +436,20 @@ export const songs: Song[] = [
         style: 'Contemporary jazz',
         sources: [CJS('summertime'), JS('summertime')],
       },
+      {
+        id: 'su-jepson-1935',
+        spotifyId: '16bghNDShHjR6ACbuyCNgq',
+        performer: 'Helen Jepson',
+        personnel: 'Alexander Smallens, conductor',
+        recorded: '1935-10-23',
+        location: 'New York',
+        originalRelease: 'Victor 11881 (12-inch 78, Highlights from Porgy and Bess, album C-25)',
+        genre: 'Other',
+        style: 'Opera / art song',
+        isFirstRecording: true,
+        note: 'The first record of the song that was issued at the time, made two weeks after the opera opened with Gershwin supervising; the date and issue rest on DAHR search snippets and MusicBrainz, because the DAHR page could not be read.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200021950', 'https://adp.library.ucsb.edu/index.php/objects/refer/171563'],
+      },
     ],
   },
 
@@ -521,7 +536,7 @@ export const songs: Song[] = [
         originalRelease: 'Thelonious Himself (Riverside)',
         genre: 'Bebop',
         style: 'Solo piano',
-        sources: [WIKI('%27Round_Midnight_(song)')],
+        sources: [WIKI('Thelonious_Himself')],
       },
       {
         id: 'rm-pepper-1959',

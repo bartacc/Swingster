@@ -331,3 +331,15 @@ Tatum, O'Day, Powell, Quintette du Hot Club, Dorsey cha-cha.
 (*The Sound of Sonny*, 3:43); Chet Baker (*Sings It Could Happen to You*, 2:5x); Dinah Washington (2:21 bonus
 track); Horn (*Close Enough for Love*, 2:57). Left out: Crosby (no hit), Garner (3:45 does not fit 78 era),
 Sinatra (no clear match), Corea (night unknown).
+
+## Top-up pass (Nov 2026)
+- #52: Peggy Lee 1957-04 (*The Man I Love*, 3:37; Wikipedia album article gives a recording span, CJS April 4). Left out:
+  Chambers, Betty Carter, Chet Baker, Ammons/Stitt (one version was enough).
+- #53 (no CJS page): Miles Davis 1954-04-03 (*Walkin'*, 4:24; Wikipedia); Dinah Washington 1955-03 (*For Those in Love*,
+  4:05); Chet Baker 1955-03-07 (*Chet Baker Sings and Plays*, 4:50; Wikipedia tracklist places track 8 on March 7). Left
+  out: Ahmad Jamal (the Spotify track is 3:28 against 4:21 on the article), Coltrane *Ballads* (no per-track date).
+- #55: Sinatra 1961-03-20 (*Come Swing with Me!*, 2:42). Left out: Bechet, Goodman, Armstrong.
+- #58: Oscar Pettiford 1956-06 (*Orchestra in Hi-Fi*, 4:05; recorded June 11, 12 and 19). Left out: Vaughan/Basie, Garner, McRae.
+- #59: Blossom Dearie 1958-09 (*Once Upon a Summertime*, 3:24). Left out: Bud Powell (the Spotify track is take 10, unissued
+  at the time), Tatum, Waller, Django (not tied to a session). The tune stays at 7.
+- Citation: see the note under #4 in the 001-020 file (that tune's Monk citation).

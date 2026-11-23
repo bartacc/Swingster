@@ -225,3 +225,24 @@ documented session with confidence:
 - Yves Montand and Cora Vaucaire, "Les feuilles mortes": several recordings each, on undated
   compilations.
 - Linda Ronstadt, "What's New?" (1983): no exact session date was found.
+
+## Top-up pass (Nov 2026)
+
+### 3. Summertime — first recording changed
+- The first recording is now Helen Jepson with Alexander Smallens conducting, Victor matrix CS-95465,
+  recorded **1935-10-23** in New York with Gershwin as session supervisor (DAHR), issued on Victor 11881
+  (*Highlights from Porgy and Bess*, album C-25; DAHR release date 1935-12-18). It is the earliest recording
+  issued at the time. Abbie Mitchell's rehearsal take (1935-07-19) was first issued decades later, so it no
+  longer carries `isFirstRecording`; it stays as an ordinary recording. Billie Holiday's Vocalion record
+  (1936-07-10, DAHR master 19537) was the first jazz version, not the first record.
+- DAHR pages could not be fetched (403); the Jepson date and issue were read from search-result snippets.
+
+### 4. 'Round Midnight — citation
+- `rm-monk-1957` (*Thelonious Himself*) now cites the album's Wikipedia article (recorded April 5 and 16, 1957)
+  instead of the song article.
+
+### Phase 2 (Spotify)
+- #3 Summertime: added Helen Jepson (Victor 1935-10-23; Spotify "Lullaby: Summertime / Livin's Easy", credited Jepson and
+  Smallens, 2:31, on *Gershwin: Porgy and Bess (Original Cast Recordings) (1935-1942)*; a compilation, but artist,
+  conductor and length fit the Victor side) and flagged it `isFirstRecording`. Its date and issue rest on DAHR search
+  snippets plus MusicBrainz, flagged in the data note.

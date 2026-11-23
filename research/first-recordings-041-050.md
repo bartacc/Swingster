@@ -330,3 +330,25 @@ Matched = Spotify album and length in parentheses.
 ### 50. I Cover the Waterfront
 - Matched: Eddy Duchin 1933-05-19 (*Eddy Duchin Hits Collection 1932-42*, 3:20; first recording); Connee Boswell 1933-06-10 (*Selected Favorites Vol. 1*, 2:58); Holiday 1941-08-07 (*The Essential Billie Holiday*, 2:55); Garner 1949-03-29 (*Complete Savoy Master Takes*, 3:02); Tatum 1949-07-25 (*Complete Capitol Recordings*, 2:32); Shelly Manne 1956-02-11 (6:07); McLean 1957-02-15 (6:26); Sarah Vaughan 1957-08-06 (*At Mister Kelly's*, 4:07, live).
 - Left out: Lester Young–Buddy Rich (the 1946 session date could not be confirmed); Django Reinhardt (Spotify credits the Hot Club quintet, CJS lists a different 1953 band); Blanchard (search returned the wrong artist).
+
+## Top-up pass (Nov 2026)
+
+### Why #41 Indiana had one version
+The tune has no CJS page, so the first pass found no dated candidates. Dated sources now: DAHR (Condon quartet), the
+Wikipedia articles for the Bud Powell Roost session, *Satchmo at Pasadena*, *Chasin' the Bird* and *Still on the Road*.
+- Added: Eddie Condon's Quartet 1928-07-28 (*Eddie Condon 1928-1931*, 3:01; DAHR OKeh W401035); Bud Powell Trio 1947-01-10
+  (*Essential Classics, Vol. 595*, 2:45, a budget compilation but title, artist and the 2:45 of the session listing fit; no
+  better release found); Armstrong All Stars 1951-01-30 (*Satchmo at Pasadena*, 5:30); Barry Harris 1962 (*Chasin' the
+  Bird*, 2:59; album recorded May 31 and Aug 23, year only); Rosemary Clooney 1993-11 (*Still on the Road*, 2:05).
+- Left out: Chu Berry 1937 (the DAHR date could only be read from a snippet and the Spotify takes are unclear), Lester Young
+  and Nat Cole 1942 (Indiana not confirmed for that session), Garner, Byas and Slam Stewart, Brubeck (no dated track).
+- Count 1 -> 6.
+
+### Other tunes
+- #43: Paul Bley 1954-08-26 (*Paul Bley* on Wing, 5:48; CJS, Wikipedia album article); Blue Mitchell 1958-07 (*Big 6*, 5:04).
+  Left out: Cole 1955, Keely Smith, Stitt, Previn (no dated track).
+- #45: Hawkins/Eldridge/Hodges 1962-08 (*Alive! At the Village Gate!*, 11:15). Left out: Garland (the hits are 1959 *At the
+  Prelude* live sets, not CJS's session), Hodges, Nancy Wilson, Pass.
+- #47: Benny Carter 1960-02-05 (*Sax ala Carter!*, 4:00). Monk's 1957 track re-dated from 1957-04-12 to 1957-04: the
+  *Thelonious Himself* article says April 5 and 16 and the album article is now cited. Left out: Monk 1948, Gordon, Mobley, Lewis.
+- #48: Art Tatum and His Band 1941-01-21 (3:17, "Original"). Left out: Peterson (11-minute hits), O'Day, Zoot Sims.

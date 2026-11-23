@@ -331,3 +331,15 @@ Left out: Arden-Ohman 1928 (earliest; only compilations of unclear provenance); 
 ### 70. Darn That Dream
 Matched: Goodman/Mildred Bailey 1939 (*The Complete Columbia Recording Sessions, Vol. 3*, 2:56; earliest recording); Miles Davis nonet 1950 (*The Complete Birth of the Cool*, 3:23, not the 1948 Royal Roost broadcast); Mulligan/Baker 1953 (*The Original Quartet with Chet Baker*, 3:50, not the alternate take); Monk 1956 (*The Unique Thelonious Monk*, 6:28); Billie Holiday 1957 (*Body and Soul*, 6:15; the same length on three compilations); Shearing/Montgomery Brothers 1961 (4:21); Bill Evans/Jim Hall 1962 (*Undercurrent*, 5:09); Dexter Gordon 1964 (*One Flight Up*, 7:29).
 Left out: Count Basie 1940 (only a live version found); Dorsey, Dorham, Dianne Reeves (not queried).
+
+## Top-up pass (Nov 2026)
+- #65: Sinatra 1947-08-11 (*The Columbia Years*, 3:06). Left out: Norvo, Konitz, Green, Peterson/Grappelli (not tied to a session).
+- #66: Benny Carter 1960-02-05 (*Sax ala Carter!*, 2:50). Left out: Lester Young, McRae/Shearing, Lateef (one version was enough).
+- #67 (no CJS page): Kenny Burrell 1968 (*Blues - The Common Ground*, 4:03 against 4:59 on the article, doubtful length;
+  release year, `dateIsRelease`, because the album was made in Dec 1967 and Feb 1968); J.J. Johnson 1956-07 (*J Is for
+  Jazz*, 3:36). Left out: Bud Shank/Bill Perkins (the Dec 11, 1956 session is a Perkins quintet date, not a Shank one),
+  Brubeck (no hit), Ella 1952 (no dated source). The MJQ 1956 track keeps its year-only date: *Fontessa* was recorded
+  Jan 22 and Feb 14, 1956 and no per-track date exists, so no 1956-01-22 was set.
+- #68: Charlie Parker with Strings 1950-07-05 (3:06). Left out: Farlow, Waldron (no hit), Django 1939.
+- #69: Stan Getz 1952-12-12 (*Stan Getz Plays*, 2:56); Gillespie/Stitt/Getz 1956-10-16 (*For Musicians Only*, 9:31); Donald
+  Byrd 1958-12-21 (*Off to the Races*, 6:50). Left out: Jimmy Smith (not tied to the session), Chris Connor.
