@@ -353,3 +353,13 @@ of a recording, it is named below. Genres follow the README rules; no new genre 
 ### 110. Mack the Knife (6)
 - Matched: Armstrong (*I Like Jazz*, 3:21), Rollins "Moritat" (*Saxophone Colossus*, 10:01), Darin (*That's All*, 3:04), Giuffre 3 (*The Easy Way*, 4:53), Ella in Berlin (*Mack the Knife: Ella in Berlin*, 5:13), Peterson/Terry (*Oscar Peterson Trio + One*, 5:20).
 - Left out: Paulsen and Gerron (only 1928 *Dreigroschenoper* ensemble compilations, not the Homocord single; the first recording is not on Spotify), Wayne Shorter (6:29 on the album vs 4:27 in Wikipedia), Ella at Juan-les-Pins (no hit).
+
+## Top-up pass (Nov 2026)
+
+First recordings #101-110 checked: all were issued at the time, none replaced.
+Citation fixes: #109 Sonny Stitt now cites the *Personal Appearance* article; #110 Darin, Giuffre, Ella in Berlin and Peterson/Terry cite their album articles (Armstrong's 1955 single and Rollins keep their sources).
+
+- **#104 Don't Get Around Much Anymore (5 -> 8):** added Oscar Peterson Trio (*Plays the Duke Ellington Song Book*, 2:33; CJS 1959-07, Wikipedia July 14-Aug 9), Nat Adderley (*Branching Out*, 4:34; CJS 1958-09; cites the Wikipedia page titled "Branching Out", which I could not open), Nat King Cole/Billy May (*Just One of Those Things*, 3:12; CJS 1957-07-10, sessions July 10/19/31, Aug 7). Left out: Brubeck/Konitz (hit credits Brubeck alone, 2:47), Hibbler 1947 (only a general Ellington compilation), Tormé (1962 album, not a 1960 session).
+- **#106 Stormy Weather (4 -> 7):** added Etta James (*At Last!*, 3:07; CJS 1960-10, Wikipedia Jan-Oct 1960), Betty Carter (*The Modern Sound of Betty Carter*, 3:21; 1960-08-30, sessions Aug 18-30), Woody Shaw (*Imagination*, 8:00; CJS 1987-06-24). Left out: Eckstine 1959 (album unclear), Garner 1949 (hits are 1960s), Dinah Washington 1952 (hits are from 1961).
+- **#109 Avalon (5 -> 8):** added Benny Goodman Quartet (*Complete RCA Victor Small Group Recordings*, take 1, 2:50; 1937-06-29 per Wikipedia song page; take 1 is not known to be the issued one), Anita O'Day (*Incomparable!*, 2:11; stored 1960-08: album article lists sessions Aug 16, 18, 23 and no per-track day), Harry James (*Complete Jazz Series 1939*, track dated 07-13-39, 2:51). Left out: Venuti and Lunceford (radio or undated compilations), Casa Loma (hits are "Avalon Town").
+- **#110 Mack the Knife (6 -> 7):** added Lou Donaldson (*The Time Is Right*, 5:18; 1959-10-31, Wikipedia; personnel omitted because sources disagree). Left out: Ella at Juan-les-Pins (no hit), DeFrancesco (only a database date, no citable source).

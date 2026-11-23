@@ -317,3 +317,11 @@ are the ones from the "Pending Spotify match" tables; Spotify release dates were
 - Left out: Cliff Edwards first recording (only budget compilations, so unclear if the 1929 Columbia take);
   Lester Young/Peterson (7:41 on Spotify vs the expected short side); Al Cohn–Zoot Sims (hits are the 1957
   *Al & Zoot* session, not *You 'n' Me*); Benny Green and Joe Pass were not searched.
+
+## Top-up pass (Nov 2026)
+
+No first-recording or citation change in #81-90.
+
+- **#86 They Can't Take That Away from Me (6 -> 8):** added Ella Fitzgerald (*Gershwin Song Book*, 3:11; CJS 1959-01-05, Wikipedia says only Jan/Mar/Jul 1959) and Duke Jordan Trio (*Trio and Quintet*, 4:34; 1955-10-10, track 4 of the October 10 session; personnel left out, sources conflict). Left out: Holiday 1957 (album-to-session unclear), Peggy Lee (compilation of unclear provenance), Peterson 1952 (no hit).
+- **#89 Alone Together (7 -> 8):** added Pepper Adams Quintet (*Conjuration: Fat Tuesday's Session*, 8:19; live 1983-08-19, Wikipedia says August 19-20; original *Live at Fat Tuesdays*, Uptown 1984). Left out: Ray Charles/Betty Carter (only duet compilations), Konitz (hits are other albums), Barber (no hit), Joe Williams (Spotify 1:52 vs Wikipedia 2:30).
+- **#90 Just You, Just Me (7 -> 10):** added Benny Green (*Green's Blues*, 3:07; CJS 2001-01-22), Louis Armstrong All Stars (*Satchmo at Pasadena*, 6:21; 1951-01-30), Eddie Heywood (*Complete Jazz Series 1944-1946*, track titled 11-14-44, 3:13; the other hit is dated 03-11-44). Left out: Eldridge/Hawkins (only a 1959 club recording on another album).

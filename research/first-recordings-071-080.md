@@ -385,3 +385,12 @@ track title is the same session as the master. The sessions not queried were ski
 
 ### Other
 - No source URLs: the Mills Brothers link is the DAHR date-browse page for the session date, not a fetched page.
+
+## Top-up pass (Nov 2026)
+
+Searches were run once (see `.matching/topup/070-110/search.txt`); no first-recording or citation change in #71-80.
+
+- **#76 September Song (5 -> 8):** added Ella Fitzgerald/Paul Smith (*Let No Man Write My Epitaph* soundtrack album, 3:43; CJS 1960-04-19, Wikipedia gives April 14-19), Stan Kenton (*Retrospective - The Capitol Years*, 3:21; date from CJS only, compilation), Nat King Cole/George Shearing (*Nat King Cole Sings/George Shearing Plays*, 2:59; CJS 1961-12-20, Wikipedia December 19-22). Left out: Sinatra 1946 (only the 1965 remake), Pepper 1979 (no hit), Garner (only the 1940s Savoy master takes, not a 1961 session).
+- **#77 Someone to Watch Over Me (7 -> 9):** added Blossom Dearie (*My Gentleman Friend*, 5:57; 1959-05-22, Wikipedia May 21-22) and Keith Jarrett (*The Melody at Night, with You*, 5:00; year 1998, Wikipedia). Left out: Garner and Grappelli (only undated compilations).
+- **#78 I've Found a New Baby (6 -> 7):** added Herb Ellis/Joe Pass (*Two for the Road*, 3:58; Wikipedia: sessions Jan 30-Feb 20, 1974, stored as 1974). Left out: Ted Lewis 1926 (no URL for the DAHR date, compilations only), Goodman Sextet 1941 (cannot pin the take), Crosby/Heywood 1945 (no hit).
+- **#80 Easy Living (7 -> 9):** added George Benson/Jack McDuff (*The New Boss Guitar of George Benson*, 6:36; 1964-05-01) and June Christy (*June's Got Rhythm*, 4:17; CJS 1958-07, month only). Left out: Lee Morgan (*Expoobident*; Wikipedia says October 14, 1960, CJS October 13), Hartman (album-to-session link unconfirmed).
