@@ -316,3 +316,31 @@ Dated candidates: 4 (fewer than 8: few recordings of this tune; later jazz versi
 Original pass (earlier November 2026): Wikipedia song articles, UCSB DAHR and jazzdisco.org through search snippets, JazzStandards.com stub pages.
 
 Extended research (November 2026): web search plus Wikipedia fetches for song and album articles (Smooth Sailing albums, Tampico/Beauty and the Beat checks, I Believe in You, I'm Just Wild About Harry, Pine Top's Boogie Woogie, An Affair to Remember, Bei Mir Bist Du Schön, Stranger in Paradise, Now It Can Be Told, I Left My Heart in San Francisco, What Are You Doing New Year's Eve?, Bill Bailey, Everyday I Have the Blues, Nobody Knows You), the Phil Woods discography page, and DAHR, SecondHandSongs, castalbums, 45worlds, musicfactsdb and jazzdisco content seen only through search snippets (marked "snippet"). DAHR (adp.library.ucsb.edu) and the Library of Congress jukebox page answered 403 to fetches and were not retried or reached by other hosts; DAHR matrices are cited as adp.library.ucsb.edu from snippets only. MusicBrainz and its mirrors were not fetched or cited (one date from a mirror snippet is mentioned in a cell but not relied on). No page contained instructions aimed at the researcher. No Spotify calls, no edits outside this file.
+
+## Spotify matching
+
+Done 2026-11-23 with `tracks:search` (141 query lines, first-recording lines first). The shared daily cap (800) stopped the search after 28 lines; the rest were not run. Output: `.matching/match/961-980/search.txt`; verify: `verify.txt`.
+
+**First-recording changes.** #964: now Eubie Blake and the Shuffle Along Orchestra, "Bandana Days" (a medley that includes the tune), Victor 18791, 1921-07-15, issued October 1921 (DAHR snippet, flagged), earlier than Vincent Lopez (1922-05-17); the tune's year (1921) needed no change. #970: now Tommy Dorsey/Jack Leonard, Victor 25856, 1938-05-12 (DAHR snippet), before Crosby's 1938-05-23. #963: date set to 1961-10-22 (AllMusic gives 10-14). #971: Ceil Clayton (Norman, 1960) has no catalog number or date and is unverified, so it was not made the first recording; mentioned in the note.
+
+**Matched (Spotify album, length)**
+- 961: Ella Fitzgerald 1951-06-26 (Lullabies of Birdland, 3:06); Arnett Cobb 1959-02-27 (Smooth Sailing, 5:01); Teddy Edwards 2001-12-19 (Smooth Sailing, 5:39). Cobb 1950 first recording: no Spotify hit. Bubba Brooks 1995: no hit.
+- 962: Crosby/Les Paul 1945-07-12 (The Songs of Jule Styne, 2:58, first); Harry James/Kallen 1945-07-24 (The Kitty Kallen Story, 3:26); Spivak/Daye 1945-08-13 (Trumpet Magic, 2:44; credited to Spivak only, budget album, doubtful); Kenton/Christy, release year 1945 (Vine Street Divas, 2:44); Keely Smith 1959 (Spotlight on Keely Smith, 2:05; year only, album unverified, doubtful).
+- 963: original cast 1961-10-22 (1990 RCA reissue of the cast album, 4:00, first). Date conflict 10-22 vs 10-14 flagged.
+- 964: Blake 1921 first recording not on Spotify (only the 1950 revival cast).
+- 965: Pinetop Smith 1928-12-29 (Pinetop's Boogie Woogie (Remaster), 3:24, first; several transfers exist, which take is unknown). Louis Jordan not searched (date conflict remains).
+- 966: Vic Damone, release date 1957-06-03 (16 Most Requested Songs, 2:46, first).
+- 967: Andrews Sisters 1937-11-24 (BD Music Presents The Andrews Sisters, 3:10, first).
+- 968: Bennett 1953-10-13 (60 Years, 3:03, first).
+- 969: Ellington/Cootie Williams 1936-02-27 (Echoes of Harlem 1936-1938, 3:03, first); Cootie Williams Rug Cutters 1938-01-19 (Big Man in a Small Band, 3:17, artist credit differs, verify CHECK).
+- 970: Dorsey/Leonard 1938-05-12 (Blue Bird Recordings in chronological order, 2:43, first; compilation provenance).
+- 971: Bennett 1962-01-23 (I Left My Heart in San Francisco, 2:57, first).
+- 972: Nat King Cole 1955-12-20 (This Is Nat King Cole, 2:55, first).
+- 973: Milde 1925 first recording: no Spotify hit.
+- 974: Margaret Whiting 1947-05-22 (Merry Christmas, Baby, 3:08, first).
+- 975: Arthur Collins 1902 (Top 100 Classics, 2:32, first; doubtful: Collins vs Quinn order unresolved, issue not identifiable).
+- 976, 977, 980: first-recording line found no Spotify track (Sparks 1935, Carol Singers 1915, Miller 1939).
+- 978: Tiny Grimes Quintet/Parker 1944-09-15 (Bird on the Side 1941-1947, 3:09, first); 09-14 vs 09-15 conflict flagged, the discography date used.
+- 979: Bobby Leecan as Blind Bobby Baker c. 1927 (Guitar Maestro Suitcase Breakdown, 2:50, first; doubtful).
+
+**Not run (daily cap):** 962-satch 962-lee 962-christy 963-mcfarland 963-peggy 963-oday 963-evans 964-lopez 964-harris 964-whiteman 964-nichols 964-sissle 964-garland 964-sarah 964-stewart 965-dorsey 965-hampton 965-jordan 965-mctell 965-crosby 965-lewis 965-slim 966-cole 966-morgan 966-mantovani 966-mathis 966-london 966-dinah 967-bmg 967-ella 967-rollini 967-lewis 967-carter 968-martin 968-aces 968-wes 968-brooks 968-allison 968-smith 968-mazurek 969-rug 969-eldridge 969-terry 969-turre 970-crosby 970-fields 970-wilson 970-bailey 970-sarah 970-ella 971-clayton 971-brenda 971-wilson 971-mcrae 971-byrd 971-womack 972-coltrane 972-elling 972-blanchard 973-whiteman 973-crawford 973-lanin 973-edwards 973-hawkins 973-cohn 973-cole 974-orioles 974-ella 974-lewis 974-wilson 974-horne 974-rawls 974-krall 975-quinn 975-lewis 975-satch 975-darin 975-condon 975-bechet 975-ella 976-basie 976-bbking 976-bbking2 976-fulson 976-williams 976-newport 976-stewart 976-burrell 977-stafford 977-sinatra 977-cole 977-mahalia 977-ella 977-botti 977-marsalis 977-wilkins 978-byas 978-chaloff 978-hargrove 979-pinetop 979-bessie 979-simone 979-basie 979-derek 979-clapton 979-condon 979-harris 980-lunceford 980-kirk 980-bailey 980-wilson 980-hodges 980-gibbs

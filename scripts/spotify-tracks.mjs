@@ -56,6 +56,7 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'echoes-of-harlem--cootie-williams-1938': 'Compilation credits "Duke Ellington In Small Bands"; the side is Cootie Williams and His Rug Cutters, OKeh 3960.',
   'opus-one--tommy-dorsey-1944': 'Issued as "Opus No. 1".',
   'i-want-to-talk-about-you--tete-montoliu-1980': 'Recorded and issued as "I Wanna Talk About You".',
   'dream-dancing--ella-fitzgerald-1978': 'Spotify dates the album 1972 (the Ella Loves Cole sessions it expands); this title track is from the 1978-02 session.',
