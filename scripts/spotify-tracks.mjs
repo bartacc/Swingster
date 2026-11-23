@@ -56,6 +56,7 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'goodbye--frank-sinatra-1958': 'Spelled "Good-Bye" on the album (1958 mono mix of the original master).',
   'i-wish-you-love--charles-trenet-1943': 'French original title "Que reste-t-il de nos amours ?".',
   'i-wish-you-love--lucienne-boyer-1944': 'French original title "Que reste-t-il de nos amours ?".',
   'riverboat-shuffle--jimmy-joy-1925': 'Spotify credits "James \'Jimmie\' Joy, Jimmie\'s Joys" for Jimmy Joy\'s band.',

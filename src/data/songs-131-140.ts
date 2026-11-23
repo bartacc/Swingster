@@ -622,7 +622,7 @@ export const songs: Song[] = [
         genre: 'Bebop',
         style: 'Solo piano (take 1)',
         note: 'This is take 1; Monk’s solo piano reading leans on his stride roots.',
-        sources: [CJS('dinah'), WIKI('Dinah_(song)')],
+        sources: [CJS('dinah'), WIKI('Solo_Monk'), WIKI('Dinah_(song)')],
       },
       {
         id: 'dinah--doc-cheatham-nicholas-payton-1996',
@@ -894,7 +894,7 @@ export const songs: Song[] = [
         originalRelease: 'Steamin’ (Prestige)',
         genre: 'Hard bop',
         style: 'Hard bop ballad (quartet)',
-        sources: [CJS('when-i-fall-in-love'), WIKI('When_I_Fall_in_Love')],
+        sources: [CJS('when-i-fall-in-love'), WIKI('Steamin%27_with_the_Miles_Davis_Quintet')],
       },
       {
         id: 'when-i-fall-in-love--jackie-mclean-1956',
@@ -915,7 +915,7 @@ export const songs: Song[] = [
         originalRelease: 'Love Is the Thing (Capitol)',
         genre: 'Vocal jazz',
         style: 'Vocal with orchestra',
-        sources: [CJS('when-i-fall-in-love'), WIKI('When_I_Fall_in_Love')],
+        sources: [CJS('when-i-fall-in-love'), WIKI('Love_Is_the_Thing')],
       },
       {
         id: 'when-i-fall-in-love--ben-webster-1958',

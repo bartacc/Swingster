@@ -367,3 +367,8 @@ Left out: Reisman and Merman 1934 (found, but more 1934 dance-band and Broadway 
 Matched: Ellington 1940 (*Never No Lament*, 3:15; first recording); Erroll Garner (*Contrasts*, 4:19); Ben Webster & Associates (20:28); Mulligan–Webster (*Complete Gerry Mulligan Meets Ben Webster Sessions*, 7:03, recorded 1959 only because November 3 and December 2 are both given); Armstrong–Ellington (*The Great Summit: The Master Tapes*, 3:48); Jimmy Smith (*Bashin'*, 4:27). The first search used the title "In a Mellotone", which Spotify mostly spells "In a Mellow Tone", so a re-search with that spelling was needed.
 Not queried: Ella Fitzgerald (no session day), the other undated candidates.
 
+
+## Top-up pass (Nov 2026)
+
+Citations changed: #137 Miles Davis -> *Steamin' with the Miles Davis Quintet*, #137 Nat Cole -> *Love Is the Thing*, #134 Monk *Dinah* also cites *Solo Monk*. First recordings checked, none replaced.
+Pending: query lines 135-04, 138-01..04, 140-01..05 are not yet run (Spotify block); #135, #138 and #140 are unchanged until then. Candidate notes: `.matching/topup/111-150/candidates.md`.

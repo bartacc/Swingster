@@ -327,3 +327,7 @@ Left out: Basie 1944 (V-Disc not identifiable), Holiday 1946 JATP (not found), G
 
 ### Query lines not run
 None; the search finished without DAILY CAP.
+
+## Top-up pass (Nov 2026)
+
+First recordings checked, none replaced. Pending (query lines not yet run, Spotify block): 142-01..04, 144-01..04, 147-01..04, 148-01..05. #142, #144, #147 and #148 are unchanged until then. Candidate notes: `.matching/topup/111-150/candidates.md`.

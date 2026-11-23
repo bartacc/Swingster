@@ -353,3 +353,21 @@ rests on title, artist and length only.
   6:17); Grant Green (*I Want To Hold Your Hand*, 7:13).
 - Left out: Guy Lombardo (first recording; no result); Carmen McRae *Torchy!* (found, 3:08, but the session
   date came from a DAHR snippet without a usable URL); Holiday and Almeida/Shank (partly confirmed, not searched).
+
+## Top-up pass (Nov 2026)
+
+First recordings: checked #111-#120, none replaced (all issued 78s/singles). Citations: nothing to change in this batch.
+
+- **#112 Billie's Bounce (+2, now 7):** Oscar Peterson Trio, *Encore at the Blue Note* (live, 1990-03-16..18, 9:15; Wikipedia album article);
+  Clare Fischer, *Surging Ahead* (6:13; no session day, so the 1963 release year with `dateIsRelease`). Left out: Dexter Gordon (only the
+  17:08 *Billie's Bounce* 1990-issue album came up; its date/personnel (Montoliu, NHOP = 1975-type line-up) do not fit the 1964 Montmartre session, so unmatched).
+- **#115 Nature Boy (+3, now 10):** Cole 1947 (Spotify: *Complete Capitol Recordings of the Nat King Cole Trio*, 2:39, Capitol 15054 session; credited
+  "Nat King Cole Trio" there, so doubtful but the length rules out the 1956 remake) set as isFirstRecording; George Benson, *In Flight* (4:20 on Spotify vs 5:58 in the
+  Wikipedia track list, date 1976); Django/Grappelli *Django in Rome* (3:34, 1949-01, CJS month). Hartman *For Trane*: no Spotify track found
+  (Wikipedia says 1972-11-25, CJS 1972-12-01).
+- **#116 I Remember You (+1, now 8):** Harry James 1942-01-29 (*Complete Jazz Series 1941-1942*, 3:29, title carries the date). Burrell and Getz *Serenity*: no result.
+- **#117 Goodbye (+4, now 8):** Gene Ammons (4:32), Milt Jackson *Goodbye* (9:21, Dec 1973), Sinatra *Only the Lonely* (1958 mono mix, 5:41, year only),
+  Erroll Garner 1949-03-29 (jazzdisco: Savoy 782, matrix B4411; *Complete Savoy Master Takes* 2:55). Left out: Chet Baker *Fifty Italian Strings* (Spotify 5:00 vs 2:30 in the album article).
+- **#119 I Love You (+4, now 7):** Bill Evans (3:53), Art Farmer *Modern Art* (7:01), Anita O'Day (1:59), Art Pepper *Intensity* (5:24); dates are months from the album articles.
+  Ella's Cole Porter hit was "Do I Love You?" (a different song).
+- **#120 Speak Low (+1, now 7):** Carmen McRae *Torchy!* 1955-12-16 (3:08; DAHR matrix 89013). Left out: Holiday *All or Nothing at All* (sessions Aug 1956 or Jan 1957, release 1958 vs 1959 conflict), Lombardo first recording (no result), Almeida/Shank (track undated).

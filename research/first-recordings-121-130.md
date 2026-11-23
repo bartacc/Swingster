@@ -359,3 +359,17 @@ Thad Jones*, 6:39); Ella & Louis (*Ella and Louis*, 6:33).
 Left out: Henry King first recording (nothing found); Freddy Martin (only 1940s-looking 2:58 albums); Coleman
 Hawkins 1945 and 1947 (compilations, the credit with Manny Albam points to a later 1950s session). Not queried:
 Sarah Vaughan/Brown, Monk solo, Elling (dates only partly confirmed).
+
+## Top-up pass (Nov 2026)
+
+First recordings: checked #121-#130, none replaced. Citations: nothing to change in this batch.
+
+- **#123 This Can't Be Love (+3, now 10):** Red Norvo Trio 1951-04-13 (take 3 master, 2:27; CJS plus FlatFive jazz database, JazzStandards.com's 1950 disagrees), Diana Krall *Stepping Out*
+  (1992-10-18/19, 4:30), Ella *Rodgers and Hart Song Book* (Aug 21-31, 1956, 2:57). Holloway *Brother Red*: only *Cookin' Together* found.
+- **#124 Little Girl Blue (+4, now 8):** Sinatra *Songs for Young Lovers* (1953-11, 2:51), Sarah Vaughan (1958, 3:51), Anita O'Day (1960-06, 3:00), Johnny Hartman *And I Thought About You* (release March 1959 with `dateIsRelease`, 3:03).
+- **#125 East of the Sun (0 added, stays 7):** Krall *When I Look in Your Eyes* matched (4:56) but no recording date or release month was found on a page, so left out; Casa Loma: no result; Coakley: only a compilation medley.
+- **#126 Bye Bye Blackbird (+2, now 9):** Keith Jarrett Trio 1991-10-12 (11:11), Jacky Terrasson (1994, June-Aug, 5:21). Left out: Lanin (Encore compilation, cannot tie to the Plaza side), Miles Blackhawk (not found).
+- **#127 If You Could See Me Now (+3, now 6):** Tadd Dameron *Magic Touch* (1962, 3:18, vocal version assumed), Bill Evans *Moon Beams* (1962, 4:29), Wes Montgomery/Wynton Kelly (1965-06, 8:23). Gil Evans & Ten: no result.
+- **#128 Moonglow (0 added, stays 7):** Green/Malone matched (4:48) but no date source; Tatum hit was a 1953 solo album; Goodman Quartet hit was take 1 (alternate); Goodman 1934: no result.
+- **#129 Blue Skies (0 added, stays 5):** only compilations of unclear provenance (Goodman 3:43 comp., Ella bonus track on a Milestones compilation, Wilson Japanese comp.); Fields/Selvin: no result.
+- **#130 April in Paris (+3, now 9):** Sarah Vaughan with Clifford Brown (1954-12, 6:18), Monk *Thelonious Himself* (1957-04, 3:53), Freddy Martin (1933-12-01, 2:52, hits collection; doubtful). Hawkins hits did not fit; King: no result.
