@@ -2,7 +2,7 @@
 
 Data file: [`src/data/songs-941-960.ts`](../src/data/songs-941-960.ts). Written November 2026.
 
-**Status:** Spotify matching partly done on 2026-11-22 (75 of 93 query lines ran before the account was rate-limited; see "Spotify matching" at the end).
+**Status:** Spotify matching done on 2026-11-22/23 (all 93 query lines ran; see "Spotify matching" at the end).
 `// TODO pending Spotify match`; candidates are in the last section. Extended research (November 2026) done: dated-candidate counts are given per tune.
 
 ## Method
@@ -354,7 +354,7 @@ Done 2026-11-22 from `.matching/match/941-960/` (queries.txt, search.txt, search
 **947 You Made Me Love You (4).** Jolson 1913-06-04 first (Prince Orchestra compilation, 3:09, genre Early jazz is the nearest fit); Garland 1937-09-24 (Decca "Dear Mr. Gable" collection, 3:09, moderately sure); Harry James 1941 (year only; snippets conflict 05-20 vs 06-10); Nilsson 1973 (release year). Left out: Jolson 1946 (genre not jazz), Crosby/Merry Macs (not found).
 **948 Opus One (1).** Tommy Dorsey, "Opus No. 1", 1944-11-14 first (2:55-3:20 hits; picked the 3:02 track on "Tommy Dorsey & His Orchestra (2000)", provenance undocumented). Left out: The Stereo Sound (1950s remake), Krupa/O'Day 1945 (date has no URL), Krupa 1956.
 **949 Easy Does It (1).** Sonny Stitt/Oscar Peterson 1959-05-18 (5:21). The Peggy Lee song is a different song and was not matched. First recording (Dorsey 1939-10-25) not matched: four Dorsey hits at 3:17 to 3:38, none tied to the Victor 26429 side. Bob Chester: not found. Basie 1940: no URL. `year` lowered to 1939.
-**950 All My Life (0).** Not matched. Regan 1936-02-20 is unverified; the only hits were Teddy Wilson tracks (date had no URL) and "All of My Life" by Waller (title differs). Keeps the TODO.
+**950 All My Life (now 1, see the update below).** Originally not matched. Regan 1936-02-20 is unverified; the only hits were Teddy Wilson tracks (date had no URL) and "All of My Life" by Waller (title differs). Keeps the TODO.
 **951 Straighten Up and Fly Right (2).** King Cole Trio 1943-11-30 first (Complete Capitol Recordings, 2:26); Oscar Peterson, With Respect to Nat (1965, 2:29 vs 2:25). Lateef 1966 and McRae 1975 not on Spotify as those albums. Date conflict: JazzStandards lists 1944 (release); session date 1943-11-30 used; `year` lowered to 1943.
 **952 Maiden Voyage (5).** Hancock 1965-03-17 first (RVG remaster); Hutcherson 1966-02-08 (5:49); Ramsey Lewis 1968-04 (4:44); Grant Green 1970-08-15 (live, CD bonus track); Hancock Dedication 1974-07-29 (7:43).
 **953 The Creole Love Call (2).** Ellington/Adelaide Hall 1927-10-26 first (single credited Ellington and Hall, 3:14, album provenance undocumented); Rahsaan Roland Kirk 1967-11 (3:53). Left out: Herbie Mann Today! (Spotify 5:00 vs 3:46 in notes). Date conflict: Camden NJ (DAHR) vs New York (Fitt); date 1927-10-26 used. `year` lowered to 1927.
@@ -367,3 +367,17 @@ Done 2026-11-22 from `.matching/match/941-960/` (queries.txt, search.txt, search
 **960 A String of Pearls (1).** Glenn Miller 1941-11-03 first (The Essential Glenn Miller, 3:13). `firstRecording.recorded` changed from 1941-11-08 to 1941-11-03 (DAHR matrix BS-068068; Colorado Glenn Miller Archive; Wikipedia gives both dates).
 
 Verify (verify.txt): 44 recordings, 43 ok. One CHECK: opus-one--tommy-dorsey-1944, title "Opus No. 1" (the tune was issued under that title; KNOWN_OK entry needed). tsc passed.
+
+### Second and third runs (2026-11-23): the 18 formerly unrun lines (queries2.txt, queries3.txt) all ran. No lines remain unrun.
+
+**955 Idaho (now 2).** Added Lou Donaldson, The Time Is Right (1959-10-31, 5:11; date from a single musicfactsdb snippet, flagged).
+**956 Sweethearts on Parade (still 1).** Armstrong 1930-12-23: only compilation tracks (3:15 and 3:16, undocumented provenance) found, so left out; Lillie Delk Christian and Lew White not on Spotify.
+**957 Temptation (now 3).** Added Artie Shaw 1940-09-07 (The Essential Artie Shaw, 3:00) and Billy Eckstine 1947-12-30 (MGM best-of, 2:57). Left out: Grofe (not found), Lanza and Everly Brothers (not jazz).
+**958 Auld Lang Syne (0).** Lombardo 1947 hits (2:30 to 2:33 on undated compilations) have no documented provenance; Ellington's date is unknown. Comment changed to "No Spotify match".
+**959 Heat Wave (now 5).** Added Ella Fitzgerald 1958-03 (2:25), Bing Crosby 1956 (album release year, 2:59), Lee Wiley 1952 (year per Wikipedia, 2:22), Casa Loma/Mildred Bailey 1933 (year only, Complete Columbia Recording Sessions Vol. 1, 2:44, original issue not checked). Left out: Margaret Whiting (hits are 1945-52 compilations, not the 1955 version).
+**960 A String of Pearls (still 1).** Benny Goodman V-Disc 1945 and Connee Boswell 1942 not found with a session date or hit.
+
+Total now 51 recordings. tsc passes; verify (verify2.txt) reports 0 needing attention.
+
+### #950 update (2026-11-23)
+Added Teddy Wilson and His Orchestra with Ella Fitzgerald, Brunswick B18832-1, 1936-03-17 (DAHR lists the matrix with that date; jazzdisco.org Teddy Wilson catalog agrees and is cited; SecondHandSongs says only April 1936). Spotify: "All My Life" on "He Ain't Got Rhythm, Vol. 1", 3:15 (3wZHzbWLCDUwTWAuy98PU7); album provenance undocumented. Note: this is not Billie Holiday. Not added: Fats Waller and His Rhythm, "All My Life", Victor 25296, BS-101189, 1936-04-08 (DAHR https://adp.library.ucsb.edu/index.php/objects/refer/23553, 45worlds and a discography agree). The Spotify hit is titled "All of My Life" (Milestones of a Jazz Legend Vol. 5, 2:48) and I could not confirm it is this recording, so it is left out. Regan 1936-02-20 stays unverified and unmatched. Total now 52 recordings.

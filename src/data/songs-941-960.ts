@@ -5,10 +5,9 @@
 //   Wikipedia song/album articles (ClassicJazzStandards.com has no page for any tune in this batch).
 // - Recording dates are ORIGINAL session dates, never reissue dates, from Wikipedia and UCSB DAHR
 //   matrix dates seen in search snippets (direct DAHR fetches return 403).
-// - Spotify matching was done on 2026-11-22 with one batch of throttled searches (75 of 93 query lines
-//   ran before Spotify rate-limited the account); each spotifyId was matched to the session by album,
+// - Spotify matching was done on 2026-11-22 with one batch of throttled searches (93 query lines in three runs); each spotifyId was matched to the session by album,
 //   credited artists and track length. Spotify's own release dates are reissue dates and are never used
-//   as recording dates. Tunes #950 and #958 (and any candidate in the unrun lines) were left pending; see
+//   as recording dates. #958 has no match; see
 //   "Spotify matching" in research/first-recordings-941-960.md.
 
 import type { Song } from '../catalog.ts';
@@ -576,8 +575,21 @@ export const songs: Song[] = [
     },
     facts: [],
     sources: [{ label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-9/allmylife.htm' }],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'all-my-life--teddy-wilson-ella-fitzgerald-1936',
+        spotifyId: '3wZHzbWLCDUwTWAuy98PU7',
+        performer: 'Teddy Wilson and His Orchestra',
+        personnel: 'Cozy Cole, drums; Ella Fitzgerald, vocal',
+        recorded: '1936-03-17',
+        location: 'New York',
+        originalRelease: 'Brunswick 7640 (78)',
+        genre: 'Swing',
+        style: 'Small-band swing with vocal',
+        note: 'Brunswick matrix B18832-1, one of Ella Fitzgerald’s earliest records. SecondHandSongs gives only “April 1936”; the two discographies agree on 17 March. Spotify track is on a Teddy Wilson compilation (3:15), album provenance not documented.',
+        sources: ['https://jazzdisco.org/teddy-wilson/catalog'],
+      },
+    ],
   },
 
   // ───────────────────────────── 951. Straighten Up and Fly Right ─────────────────────────────
@@ -879,6 +891,17 @@ export const songs: Song[] = [
         note: 'Spotify track is on the compilation Collection 1940-50 (2:47); title, artist and vocalist fit, no better release found.',
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200052170'],
       },
+      {
+        id: 'idaho--lou-donaldson-1959',
+        spotifyId: '6vvRzasKWNyLUZQP6LH4Np',
+        performer: 'Lou Donaldson',
+        recorded: '1959-10-31',
+        originalRelease: 'The Time Is Right (Blue Note, 1960)',
+        genre: 'Hard bop',
+        style: 'Hard bop',
+        note: 'Date rests on a single search-snippet source (musicfactsdb); the Spotify release date 1960-04-01 is after it.',
+        sources: ['https://musicfactsdb.com/Recording/Index/9170727'],
+      },
     ],
   },
 
@@ -950,6 +973,28 @@ export const songs: Song[] = [
         note: 'Spotify track is on The Essential Bing Crosby (The Columbia Years) (3:06).',
         sources: ['https://en.wikipedia.org/wiki/Temptation_(1933_song)'],
       },
+      {
+        id: 'temptation--artie-shaw-1940',
+        spotifyId: '4gLK3DLDzOEnlwBmz9HwZk',
+        performer: 'Artie Shaw and His Orchestra',
+        recorded: '1940-09-07',
+        originalRelease: 'Victor (78)',
+        genre: 'Swing',
+        style: 'Big band',
+        note: 'Spotify track is on The Essential Artie Shaw (3:00).',
+        sources: ['https://en.wikipedia.org/wiki/Temptation_(1933_song)'],
+      },
+      {
+        id: 'temptation--billy-eckstine-1947',
+        spotifyId: '27OGc7SWsk4X6oUDcBCX9U',
+        performer: 'Billy Eckstine',
+        recorded: '1947-12-30',
+        originalRelease: 'MGM (78)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz',
+        note: 'Spotify track is on Everything I Have Is Yours: The Best of the MGM Years (2:57).',
+        sources: ['https://en.wikipedia.org/wiki/Temptation_(1933_song)'],
+      },
     ],
   },
 
@@ -979,7 +1024,7 @@ export const songs: Song[] = [
       { label: 'UCSB DAHR: Berliner matrix 899', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000148272' },
       { label: 'Tinfoil.com: Cylinder of the Month (Edison 2202)', url: 'https://tinfoil.com/cm-1212.htm' },
     ],
-    // TODO pending Spotify match
+    // No Spotify match: Diamond Four (1897) is not on Spotify; Lombardo 1947 and Ellington hits have no documented provenance or date.
     recordings: [],
   },
 
@@ -1015,6 +1060,54 @@ export const songs: Song[] = [
         style: 'Show tune with dance band',
         isFirstRecording: true,
         note: 'Year only: the Spotify track title carries 10-10-33, matching a DAHR snippet seen earlier (matrix W152521), but no citable DAHR page is held.',
+        sources: ['https://en.wikipedia.org/wiki/Heat_Wave_(Irving_Berlin_song)'],
+      },
+      {
+        id: 'heat-wave--ella-fitzgerald-1958',
+        spotifyId: '17hL64gCYBcpQ0RnPURlmF',
+        performer: 'Ella Fitzgerald',
+        personnel: 'Paul Weston, arranger',
+        recorded: '1958-03',
+        originalRelease: 'Ella Fitzgerald Sings the Irving Berlin Song Book (Verve, 1958)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz with orchestra',
+        note: 'Album sessions ran 13 to 19 March 1958.',
+        sources: ['https://en.wikipedia.org/wiki/Ella_Fitzgerald_Sings_the_Irving_Berlin_Song_Book'],
+      },
+      {
+        id: 'heat-wave--bing-crosby-1956',
+        spotifyId: '1cHRMKb9abNXOKyTj2h6gT',
+        performer: 'Bing Crosby',
+        recorded: '1956',
+        dateIsRelease: true,
+        originalRelease: 'Bing Sings Whilst Bregman Swings (Verve, 1956)',
+        genre: 'Swing',
+        style: 'Vocal with Buddy Bregman big band',
+        note: 'No session date found; the year is the album’s release year (Wikipedia song article).',
+        sources: ['https://en.wikipedia.org/wiki/Heat_Wave_(Irving_Berlin_song)'],
+      },
+      {
+        id: 'heat-wave--lee-wiley-1952',
+        spotifyId: '2KsIbW2SwQwvfAd1SjDBuY',
+        performer: 'Lee Wiley',
+        personnel: 'Stan Freeman; Cy Walter',
+        recorded: '1952',
+        dateIsRelease: true,
+        originalRelease: 'Lee Wiley Sings Irving Berlin (1952)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz with piano duo',
+        note: 'Year per Wikipedia; recording versus release date is not stated.',
+        sources: ['https://en.wikipedia.org/wiki/Heat_Wave_(Irving_Berlin_song)'],
+      },
+      {
+        id: 'heat-wave--casa-loma-orchestra-mildred-bailey-1933',
+        spotifyId: '1iNvS1vZcTRj5Tvp5Q9fNz',
+        performer: 'Casa Loma Orchestra with Mildred Bailey',
+        personnel: 'Glen Gray; Mildred Bailey, vocal',
+        recorded: '1933',
+        genre: 'Swing',
+        style: 'Dance band with vocal',
+        note: 'Year only (day not found). Spotify track is on The Complete Columbia Recording Sessions, Vol. 1 (2:44); original issue not checked.',
         sources: ['https://en.wikipedia.org/wiki/Heat_Wave_(Irving_Berlin_song)'],
       },
     ],
