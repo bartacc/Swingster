@@ -415,10 +415,10 @@ export const songs: Song[] = [
     origin: 'Published 1919 by the two (unrelated) New Orleans songwriters; named for Chicago’s Royal Garden dance hall, where King Oliver’s band played.',
     jazzStandardsUrl: 'https://www.jazzstandards.com/compositions-2/royalgardenblues.htm',
     firstRecording: {
-      performer: 'George Morrison Jazz Orchestra',
-      recorded: '1920-04-02',
-      certainty: 'documented',
-      note: 'JazzStandards.com: first recorded in 1920 by this Denver band. The session was in New York for Columbia on April 2, 1920 (DAHR matrix 79097, seen as a search snippet; the Syncopated Times discography and KUVO’s “Stories of Standards” agree), and its three takes were never issued. DAHR also lists a Columbia test by the tenor Al B. White dated January 9, 1920 (matrix 78919), but no issue is shown and no other source mentions it, so Morrison is kept. The first issued versions are Mary Stafford (Columbia, January 1921) and Mamie Smith’s Jazz Hounds (OKeh, January 1921).',
+      performer: 'Mary Stafford and Her Jazz Band',
+      recorded: '1921-01-05',
+      certainty: 'earliest-known',
+      note: 'Mary Stafford’s Columbia session in New York on January 5, 1921 (DAHR matrix 79628; issued as Columbia A3365) is the earliest issued record with a full date. Mamie Smith’s Jazz Hounds recorded it for OKeh the same month (day not given in DAHR; OKeh 4254), so the order of the two is not certain. JazzStandards.com names the George Morrison Jazz Orchestra, 1920, as the first recording, but that session (Columbia, New York, April 2, 1920; DAHR matrix 79097) was never issued; an earlier Columbia test by the tenor Al B. White (January 9, 1920, matrix 78919) shows no issue either.',
     },
     facts: [
       'It was written in 1919 but only caught on in 1921, when the Original Dixieland Jazz Band (with Al Bernard singing) reached No. 3 and Mamie Smith’s Jazz Hounds reached No. 13.',
@@ -485,9 +485,10 @@ export const songs: Song[] = [
         recorded: '1921-01-05',
         location: 'New York',
         originalRelease: 'Columbia A3365 (78)',
+        isFirstRecording: true,
         genre: 'Early jazz',
         style: 'Classic blues / early jazz',
-        note: 'One of the two first issued records of the tune, made the same month as Mamie Smith’s.',
+        note: 'One of the two first issued records of the tune; Mamie Smith’s Jazz Hounds recorded it the same month.',
         sources: [DAHR('2000027403')],
       },
       {
@@ -781,7 +782,7 @@ export const songs: Song[] = [
         originalRelease: 'Verve (LP, 1959)',
         genre: 'Mainstream jazz',
         style: 'Small-group swing',
-        sources: [wiki('Love_Me_or_Leave_Me_(Donaldson_and_Kahn_song)').url],
+        sources: ['https://en.wikipedia.org/wiki/Pres_and_Teddy'],
       },
       {
         id: 'love-me-or-leave-me--anita-oday-1957',
@@ -791,7 +792,7 @@ export const songs: Song[] = [
         originalRelease: 'Verve (LP)',
         genre: 'Vocal jazz',
         style: 'Jazz vocal with piano quartet',
-        sources: [wiki('Love_Me_or_Leave_Me_(Donaldson_and_Kahn_song)').url],
+        sources: ['https://en.wikipedia.org/wiki/Anita_Sings_the_Most'],
       },
       {
         id: 'love-me-or-leave-me--basies-bad-boys-1939',

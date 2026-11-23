@@ -244,7 +244,7 @@ export const songs: Song[] = [
         originalRelease: 'Relaxin’ (Prestige, 1958 LP)',
         genre: 'Hard bop',
         style: 'Hard bop',
-        sources: ['https://www.jazzdisco.org/miles-davis/discography/', 'https://en.wikipedia.org/wiki/Woody_%27n%27_You'],
+        sources: ['https://www.jazzdisco.org/miles-davis/discography/', 'https://en.wikipedia.org/wiki/Relaxin%27_with_the_Miles_Davis_Quintet'],
       },
       {
         id: 'woody-n-you--max-roach-1956',
@@ -406,7 +406,7 @@ export const songs: Song[] = [
         originalRelease: 'Count Basie at Newport (Verve LP)',
         genre: 'Swing',
         style: 'Swing / festival jam (live)',
-        sources: ['https://en.wikipedia.org/wiki/One_O%27Clock_Jump', 'https://www.jazzstandards.com/compositions-1/oneoclockjump.htm'],
+        sources: ['https://en.wikipedia.org/wiki/Count_Basie_at_Newport', 'https://www.jazzstandards.com/compositions-1/oneoclockjump.htm'],
       },
       {
         id: 'one-o-clock-jump--jimmy-smith-1960',
@@ -508,7 +508,7 @@ export const songs: Song[] = [
         originalRelease: 'Mingus Plays Piano (Impulse! LP)',
         genre: 'Mainstream jazz',
         style: 'Solo piano',
-        sources: ['https://www.classicjazzstandards.com/songs/i-m-getting-sentimental-over-you/', 'https://en.wikipedia.org/wiki/I%27m_Getting_Sentimental_over_You'],
+        sources: ['https://www.classicjazzstandards.com/songs/i-m-getting-sentimental-over-you/', 'https://en.wikipedia.org/wiki/Mingus_Plays_Piano'],
       },
       {
         id: 'im-getting-sentimental-over-you--shirley-scott-1964',
@@ -595,7 +595,7 @@ export const songs: Song[] = [
         originalRelease: 'The Poll Winners (Contemporary LP)',
         genre: 'Cool jazz',
         style: 'West Coast guitar trio',
-        sources: ['https://en.wikipedia.org/wiki/Don%27t_Worry_%27bout_Me', 'https://www.jazzstandards.com/compositions-1/dontworryboutme.htm'],
+        sources: ['https://en.wikipedia.org/wiki/The_Poll_Winners', 'https://www.jazzstandards.com/compositions-1/dontworryboutme.htm'],
       },
       {
         id: 'dont-worry-bout-me--billie-holiday-1959',
@@ -605,7 +605,7 @@ export const songs: Song[] = [
         originalRelease: 'Last Recording (MGM LP, 1959)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz',
-        sources: ['https://en.wikipedia.org/wiki/Don%27t_Worry_%27bout_Me', 'https://www.jazzstandards.com/compositions-1/dontworryboutme.htm'],
+        sources: ['https://en.wikipedia.org/wiki/Last_Recording', 'https://www.jazzstandards.com/compositions-1/dontworryboutme.htm'],
       },
       {
         id: 'dont-worry-bout-me--lou-donaldson-1963',
@@ -788,7 +788,7 @@ export const songs: Song[] = [
         originalRelease: 'Soul Station (Blue Note LP)',
         genre: 'Hard bop',
         style: 'Hard bop',
-        sources: ['https://www.jazzdisco.org/hank-mobley/discography/', 'https://en.wikipedia.org/wiki/If_I_Should_Lose_You'],
+        sources: ['https://www.jazzdisco.org/hank-mobley/discography/', 'https://en.wikipedia.org/wiki/Soul_Station'],
       },
       {
         id: 'if-i-should-lose-you--roy-haynes-1962',
@@ -810,7 +810,7 @@ export const songs: Song[] = [
         originalRelease: 'Two for the Road (Concord)',
         genre: 'Vocal jazz',
         style: 'Vocal duo',
-        sources: ['https://en.wikipedia.org/wiki/If_I_Should_Lose_You', 'https://www.jazzstandards.com/compositions-1/ifishouldloseyou.htm'],
+        sources: ['https://en.wikipedia.org/wiki/Two_for_the_Road_(Carmen_McRae_and_George_Shearing_album)', 'https://www.jazzstandards.com/compositions-1/ifishouldloseyou.htm'],
       },
     ],
   },
@@ -929,7 +929,7 @@ export const songs: Song[] = [
         originalRelease: 'Blue & Sentimental (Blue Note LP)',
         genre: 'Soul jazz',
         style: 'Soul jazz / hard bop ballad',
-        sources: ['https://www.classicjazzstandards.com/songs/that-old-black-magic/', 'https://en.wikipedia.org/wiki/That_Old_Black_Magic'],
+        sources: ['https://www.classicjazzstandards.com/songs/that-old-black-magic/', 'https://en.wikipedia.org/wiki/Blue_%26_Sentimental'],
       },
       {
         id: 'that-old-black-magic--johnny-hartman-1966',

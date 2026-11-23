@@ -26,10 +26,10 @@ export const songs: Song[] = [
     origin: 'Part of the first movement (“Black”) of Ellington’s suite Black, Brown and Beige, premiered at Carnegie Hall on January 23, 1943.',
     jazzStandardsUrl: 'https://www.jazzstandards.com/compositions-1/comesunday.htm',
     firstRecording: {
-      performer: 'Duke Ellington and His Orchestra (live at Carnegie Hall, Johnny Hodges featured)',
-      recorded: '1943-01-23',
+      performer: 'Duke Ellington and His Orchestra (Victor studio session, Johnny Hodges featured)',
+      recorded: '1944-12-11',
       certainty: 'earliest-known',
-      note: 'The premiere concert of Black, Brown and Beige was recorded and first issued on LP in the 1970s (Wikipedia: The Carnegie Hall Concerts: January 1943, 1977). No source calls it the first recording. The first studio recording is Ellington’s Victor session of December 11, 1944 (matrix D4VC-561), which JazzStandards.com calls the first to present the theme on its own; the vocal version with Mahalia Jackson dates from February 1958.',
+      note: 'Ellington’s Victor session in New York on December 11, 1944 (matrix D4VC-561-2) was issued at the time on a 12-inch 78, Victor 28-0401, as part two of Black, Brown and Beige. Earlier, the premiere at Carnegie Hall on January 23, 1943 was recorded, but that recording was not issued at the time (first LP in 1977, per Wikipedia), so it does not count. JazzStandards.com calls the Victor record the first to present the theme on its own; no source says outright that it was the first recording. The vocal version with Mahalia Jackson dates from February 1958.',
     },
     facts: [
       'Ellington wrote it as a 32-bar AABA theme for Johnny Hodges’ alto saxophone inside the roughly twelve-minute “Black” section of Black, Brown and Beige, a “tone parallel” to African-American history.',
@@ -52,7 +52,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Gospel / big band',
         note: 'Mahalia Jackson sang the piece at the Columbia sessions for the 1958 Black, Brown and Beige album; the sessions ran February 4–5 and 11–12, and the track is not tied to one day.',
-        sources: [WIKI('Come_Sunday')],
+        sources: ['https://en.wikipedia.org/wiki/Black,_Brown_and_Beige_(1958_album)'],
       },
       {
         id: 'come-sunday--abbey-lincoln-1959',
@@ -1043,7 +1043,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal / swing',
         note: 'Nelson Riddle arranged and conducted; Milt Bernhart plays the trombone solo.',
-        sources: [CJS('i-ve-got-you-under-my-skin'), WIKI('I%27ve_Got_You_Under_My_Skin')],
+        sources: [CJS('i-ve-got-you-under-my-skin'), 'https://en.wikipedia.org/wiki/Songs_for_Swingin%27_Lovers!'],
       },
       {
         id: 'ive-got-you-under-my-skin--sonny-rollins-1957',

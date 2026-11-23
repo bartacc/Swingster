@@ -832,7 +832,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocalese',
         note: 'Decca matrix 88148 per the UCSB DAHR.',
-        sources: ['https://www.jazzstandards.com/compositions-1/yardbirdsuite.htm', WIKI('Yardbird_Suite')],
+        sources: ['https://www.jazzstandards.com/compositions-1/yardbirdsuite.htm', 'https://en.wikipedia.org/wiki/By_Special_Request_(Carmen_McRae_album)'],
       },
       {
         id: 'yardbird-suite--hampton-hawes-1958',
@@ -1001,7 +1001,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal jazz',
         note: 'A later remake; the sources give the session as June 6 or 7, 1956.',
-        sources: [WIKI('God_Bless_the_Child_(Billie_Holiday_song)')],
+        sources: ['https://en.wikipedia.org/wiki/Lady_Sings_the_Blues_(Billie_Holiday_album)'],
       },
       {
         id: 'god-bless-the-child--sonny-rollins-1962',

@@ -312,3 +312,8 @@ Ted Wallace (first; unlikely), Mehldau (no day).
 7:29), Turrentine (3:56), Blood, Sweat & Tears (5:54), Jarrett (15:32). Left out: the 1941 first recording: the
 only candidate (3:11 on a 1985 compilation, 3:09 on Decca-era compilations) could not be tied to the Okeh
 session rather than Holiday's 1950 Decca remake. Andy Bey (undated).
+
+## Top-up pass (Nov 2026)
+
+### Phase 1 (first recordings and citations)
+- **Citations:** the song's Wikipedia page was replaced by the album's article for these recordings (the date is the album's session date): `yardbird-suite--carmen-mcrae-1955` -> By Special Request (Carmen McRae album); `god-bless-the-child--billie-holiday-1956` -> Lady Sings the Blues (Billie Holiday album).

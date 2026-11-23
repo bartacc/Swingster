@@ -373,3 +373,8 @@ doubt. Spotify release dates are reissue dates and were not used.
 ### Verify
 `tracks:verify 191-200`: all ok except `shes-funny-that-way--billie-holiday-1937`, flagged only because the
 Columbia title is "(I Got a Man, Crazy for Me) He's Funny That Way" (the tune's alternative title).
+
+## Top-up pass (Nov 2026)
+
+### Phase 1 (first recordings and citations)
+- **Citations:** the song's Wikipedia page was replaced by the album's article for these recordings (the date is the album's session date): `i-only-have-eyes-for-you--etta-jones-1960` -> Something Nice; `i-only-have-eyes-for-you--ella-fitzgerald-1961` -> Ella Swings Brightly with Nelson; `i-only-have-eyes-for-you--harry-connick-jr-2003` -> Only You (Harry Connick Jr. album); `shes-funny-that-way--count-basie-oscar-peterson-1977` -> Satch and Josh...Again; `sweet-sue-just-you--hampton-hawes-1958` -> Four!; `donna-lee--lee-konitz-warne-marsh-1955` -> Lee Konitz with Warne Marsh; `donna-lee--clark-terry-1957` -> Serenade to a Bus Seat; `donna-lee--jaco-pastorius-1975` -> Jaco Pastorius (album); `im-in-the-mood-for-love--james-moody-eddie-jefferson-1956` -> Moody's Mood for Love; `poor-butterfly--sonny-rollins-1957` -> Sonny Rollins, Vol. 2; `poor-butterfly--cannonball-adderley-1959` -> Cannonball Takes Charge; `since-i-fell-for-you--red-garland-trio-1958` -> It's a Blue World (Red Garland album); `rose-room--cannonball-adderley-1955` -> Julian %22Cannonball%22 Adderley (album); `jitterbug-waltz--junior-mance-1962` -> Happy Time (Junior Mance album); `jitterbug-waltz--eric-dolphy-1963` -> Conversations (Eric Dolphy album).

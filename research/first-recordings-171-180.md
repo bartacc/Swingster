@@ -294,3 +294,8 @@ not queried. 51 recordings written; 5 first recordings are on Spotify (Bailey, H
 - **180 That Old Black Magic (9):** Miller (*Complete Glenn Miller*); Garland (Decca, on a 2022 tribute compilation); Slack/Whiting; Gillespie/Hartman (*Complete RCA Victor*); Garner (*Mambo Moves Garner*); Prima/Keely Smith (*Pennies from Heaven*, accepted as the 1958 session by CJS date); Ella (*Harold Arlen Song Book*); Ike Quebec (*Blue & Sentimental*); Hartman (*Unforgettable*). Left out: Jenkins 1942 (first recording, not on Spotify); Bud Powell 1954 (master take unclear: 2:14/2:20 vs expected 3:00+); Shirley Horn (Spotify release date earlier than the claimed session); Herbie Hancock and Mel Powell not queried.
 
 Personnel instruments are given only where a source states them; other names stand alone.
+
+## Top-up pass (Nov 2026)
+
+### Phase 1 (first recordings and citations)
+- **Citations:** the song's Wikipedia page was replaced by the album's article for these recordings (the date is the album's session date): `woody-n-you--miles-davis-1956` -> Relaxin' with the Miles Davis Quintet; `one-o-clock-jump--count-basie-1957` -> Count Basie at Newport; `im-getting-sentimental-over-you--charles-mingus-1963` -> Mingus Plays Piano; `dont-worry-bout-me--poll-winners-1957` -> The Poll Winners; `dont-worry-bout-me--billie-holiday-1959` -> Last Recording; `if-i-should-lose-you--hank-mobley-1960` -> Soul Station; `if-i-should-lose-you--carmen-mcrae-george-shearing-1980` -> Two for the Road (Carmen McRae and George Shearing album); `that-old-black-magic--ike-quebec-1961` -> Blue %26 Sentimental.
