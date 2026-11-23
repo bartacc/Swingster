@@ -7,9 +7,9 @@
 // - Recording dates are ORIGINAL session dates, never reissue dates. They come from Wikipedia song/album
 //   articles and the UCSB Discography of American Historical Recordings (DAHR). Where only a year is known,
 //   `recorded` is the year and the note says so.
-// - No Spotify track has been matched: the account's Spotify API access is banned, so every song's recordings
-//   list is empty and marked `// TODO pending Spotify match`. The researched candidate versions are listed under
-//   "Pending Spotify match" in research/first-recordings-981-1000.md.
+// - Spotify matching was done on 2026-11-23 with `npm run tracks:search`; it stopped at the daily request cap after
+//   35 of 127 queries, so tunes with `// TODO pending Spotify match` still wait for the remaining queries. The
+//   candidate versions are listed under "Pending Spotify match" in research/first-recordings-981-1000.md.
 
 import type { Song } from '../catalog.ts';
 import { wiki } from './helpers.ts';
@@ -41,8 +41,75 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-9/rudolphtherednosedreindeer.htm' },
       wiki('Rudolph_the_Red-Nosed_Reindeer_(song)', 'Wikipedia: Rudolph the Red-Nosed Reindeer (song)'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'rudolph-the-red-nosed-reindeer--gene-autry-1949',
+        spotifyId: '34MC0a5RRdXsfOEPAKiEd9',
+        performer: 'Gene Autry (with The Pinafores)',
+        recorded: '1949-06-27',
+        originalRelease: 'Columbia 38610 (78), September 1949',
+        genre: 'Other',
+        style: 'Country pop novelty',
+        isFirstRecording: true,
+        note: 'The record that made the song famous; the Spotify track is the Pinafores version from a Gene Autry Christmas compilation (3:06, matching the 78).',
+        sources: [
+          'https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer_(song)',
+        ],
+      },
+      {
+        id: 'rudolph-the-red-nosed-reindeer--bing-crosby-1950',
+        spotifyId: '619Rv18TxTRnYfGs7CP7df',
+        performer: 'Bing Crosby',
+        recorded: '1950-06-22',
+        genre: 'Vocal jazz',
+        style: 'Pop vocal',
+        note: 'Decca session with John Scott Trotter. The date comes from a DAHR search snippet (Decca L 5695); the page itself was not read.',
+        sources: [
+          'https://adp.library.ucsb.edu/index.php/matrix/refer/2000272118',
+          'https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer_(song)',
+        ],
+      },
+      {
+        id: 'rudolph-the-red-nosed-reindeer--dean-martin-1959',
+        spotifyId: '2L9QLAhrvtP4EYg1lY0Tnw',
+        performer: 'Dean Martin',
+        recorded: '1959',
+        originalRelease: 'A Winter Romance (Capitol, 1959)',
+        genre: 'Vocal jazz',
+        style: 'Vocal pop, swing',
+        note: 'Year only; from the album A Winter Romance.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer_(song)',
+          'https://www.originals.be/en/originals/5261',
+        ],
+      },
+      {
+        id: 'rudolph-the-red-nosed-reindeer--ella-fitzgerald-1960',
+        spotifyId: '6UpuOy5AFhLa1W3V7gl6J2',
+        performer: 'Ella Fitzgerald',
+        recorded: '1960',
+        originalRelease: 'Ella Wishes You a Swinging Christmas (Verve, 1960)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz, Christmas',
+        note: 'Album recorded July 15–16 and August 5, 1960 in New York; the sources do not say which session has this track, so only the year is given.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Ella_Wishes_You_a_Swinging_Christmas',
+        ],
+      },
+      {
+        id: 'rudolph-the-red-nosed-reindeer--gene-autry-1957',
+        spotifyId: '29dzQKn6AUNUCu1dE4KfqZ',
+        performer: 'Gene Autry',
+        recorded: '1957',
+        originalRelease: 'Challenge, 1957',
+        genre: 'Other',
+        style: 'Country pop novelty',
+        note: 'Autry re-recorded the song for Challenge in the fall of 1957 (year only in the source).',
+        sources: [
+          'https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer_(song)',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 982. Back Water Blues ─────────────────────────────
@@ -71,8 +138,66 @@ export const songs: Song[] = [
       wiki('Backwater_Blues', 'Wikipedia: Backwater Blues'),
       { label: 'UCSB DAHR: Columbia matrix W143491', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000033238' },
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'back-water-blues--bessie-smith-1927',
+        spotifyId: '1ussncfCecXJcEVnfA1nY0',
+        performer: 'Bessie Smith (with James P. Johnson)',
+        personnel: 'James P. Johnson, piano',
+        recorded: '1927-02-17',
+        location: 'New York',
+        originalRelease: 'Columbia (78), 1927',
+        genre: 'Early jazz',
+        style: 'Classic blues',
+        isFirstRecording: true,
+        note: 'Match rests on title, credit and length (3:15) of a reissue compilation; no better release turned up in the search.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Backwater_Blues',
+          'https://adp.library.ucsb.edu/index.php/matrix/refer/2000033238',
+        ],
+      },
+      {
+        id: 'back-water-blues--dinah-washington-1958',
+        spotifyId: '5whmM0FA7kJxBbxJ4baUap',
+        performer: 'Dinah Washington',
+        recorded: '1958',
+        dateIsRelease: true,
+        originalRelease: 'Dinah Sings Bessie Smith (EmArcy, 1958)',
+        genre: 'Vocal jazz',
+        style: 'Vocal blues with big band',
+        note: 'Recorded December 30, 1957 and January 20, 1958 (album article does not say which session), so the album’s release year is used. Spotify’s track is on a later compilation (4:55; album article gives 5:00).',
+        sources: [
+          'https://en.wikipedia.org/wiki/Dinah_Sings_Bessie_Smith',
+        ],
+      },
+      {
+        id: 'back-water-blues--archie-shepp-horace-parlan-1980',
+        spotifyId: '5NAapZSSWKMiAhDc4zrVY5',
+        performer: 'Archie Shepp and Horace Parlan',
+        personnel: 'Archie Shepp, tenor saxophone; Horace Parlan, piano',
+        recorded: '1980-02-06',
+        location: 'Copenhagen',
+        originalRelease: 'Trouble in Mind (SteepleChase)',
+        genre: 'Modal & post-bop',
+        style: 'Post-bop duo',
+        sources: [
+          'https://www.radioswissjazz.ch/en/music-database/title/1280f7f14483f6402eff65ae5a1e63c92638',
+        ],
+      },
+      {
+        id: 'back-water-blues--sonny-terry-brownie-mcghee-1961',
+        spotifyId: '1AgLZFUPdHx4dkCgQ7JYw7',
+        performer: 'Sonny Terry and Brownie McGhee',
+        recorded: '1961-12-29',
+        location: 'Sugar Hill, San Francisco',
+        genre: 'Other',
+        style: 'Folk blues (live)',
+        note: 'Date from an AllMusic search snippet; the page itself was not read.',
+        sources: [
+          'https://www.allmusic.com/album/backwater-blues-mw0000243849',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 983. Maybe ─────────────────────────────
@@ -86,22 +211,39 @@ export const songs: Song[] = [
     origin: 'Broadway musical Oh, Kay! (opened November 8, 1926, at the Imperial Theatre), where it is a duet for Jimmy and Kay.',
     jazzStandardsUrl: 'https://www.jazzstandards.com/compositions-9/maybe.htm',
     firstRecording: {
-      performer: 'Franklyn Baur (with two pianos)',
-      recorded: '1926-12-10',
+      performer: 'George Gershwin (piano solo)',
+      recorded: '1926-11-12',
       certainty: 'earliest-known',
-      note: 'Victor BVE-37119, dated December 10, 1926 in the DAHR-based listing on the Ira Gershwin DAHR page. Gertrude Lawrence’s London recording is dated only 1927, and a Victor Arden/Phil Ohman version was not found in DAHR, so an earlier version cannot be ruled out.',
+      note: 'Columbia matrix W142932, issued on Columbia 812-D according to a DAHR search result (the DAHR page itself gave 403 and was not read). Franklyn Baur’s Victor BVE-37119 (1926-12-10) may be unissued, and Baur and Virginia Rea’s Brunswick E20842 (1926-11-30) is later and not confirmed as issued. Gertrude Lawrence’s London recording is dated only 1927.',
     },
     facts: [
       'In the Oh, Kay! synopsis, “Maybe” is sung by Jimmy and Kay in Act I, when Kay has to stay the night in Jimmy’s room.',
-      'The earliest dated record found, by Franklyn Baur for Victor, was made about a month after the show opened.',
+      'The earliest dated record found, a Gershwin piano solo for Columbia, was made on November 12, 1926, four days after the show opened.',
     ],
     sources: [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-9/maybe.htm' },
       wiki('Oh,_Kay!', 'Wikipedia: Oh, Kay!'),
+      { label: 'UCSB DAHR: Columbia matrix W142932 (George Gershwin, search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000032690' },
       { label: 'UCSB DAHR: Ira Gershwin', url: 'https://adp.library.ucsb.edu/index.php/mastertalent/detail/102148/Gershwin_Ira' },
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'maybe--george-gershwin-1926',
+        spotifyId: '4cy49hhIpAHsQrwjdUwd3w',
+        performer: 'George Gershwin',
+        personnel: 'George Gershwin, piano',
+        recorded: '1926-11-12',
+        location: 'New York',
+        originalRelease: 'Columbia 812-D (78)',
+        genre: 'Early jazz',
+        style: 'Piano solo',
+        isFirstRecording: true,
+        note: 'Columbia matrix W142932, issued on Columbia 812-D according to a DAHR search result (the DAHR page itself returned 403 and was not read). The Spotify track is from a Naxos Gershwin Plays Gershwin compilation (3:17); its match to this session is likely but not proven.',
+        sources: [
+          'https://adp.library.ucsb.edu/index.php/matrix/refer/2000032690',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 984. I Wish You Love ─────────────────────────────
@@ -159,8 +301,22 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-9/riverboatshuffle.htm' },
       wiki('Riverboat_Shuffle', 'Wikipedia: Riverboat Shuffle'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'riverboat-shuffle--bix-beiderbecke-wolverines-1924',
+        spotifyId: '4cJVY2NpP9X1aeX8TqHA7e',
+        performer: 'Bix Beiderbecke and the Wolverines',
+        recorded: '1924-05-06',
+        originalRelease: 'Gennett 5454-A (78)',
+        genre: 'Early jazz',
+        style: 'Early jazz',
+        isFirstRecording: true,
+        note: 'Spotify shows several transfers of the Gennett side; this one is on an album titled 1924 (2:34).',
+        sources: [
+          'https://en.wikipedia.org/wiki/Riverboat_Shuffle',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 986. All By Myself ─────────────────────────────
@@ -189,8 +345,22 @@ export const songs: Song[] = [
       wiki('All_by_Myself_(Irving_Berlin_song)', 'Wikipedia: All by Myself (Irving Berlin song)'),
       { label: 'UCSB DAHR: Columbia matrix 79807 (Frank Crumit)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000027580' },
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'all-by-myself--frank-crumit-1921',
+        spotifyId: '2Q8ceaGpNe60lJMfPSA9Fg',
+        performer: 'Frank Crumit',
+        recorded: '1921-04-21',
+        originalRelease: 'Columbia A3415 (78)',
+        genre: 'Vocal jazz',
+        style: 'Pop vocal',
+        isFirstRecording: true,
+        note: 'Columbia matrix 79807; the track is labelled recorded 1921 on a compilation. Aileen Stanley’s Victor record has a conflicting 1921-04-21 or 05-16 date, so a tie is possible.',
+        sources: [
+          'https://adp.library.ucsb.edu/index.php/matrix/refer/2000027580',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 987. They Say ─────────────────────────────
@@ -309,8 +479,35 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-9/letsdance.htm' },
       wiki('Let%27s_Dance_(Benny_Goodman_song)', 'Wikipedia: Let’s Dance (Benny Goodman song)'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'lets-dance--benny-goodman-1939',
+        spotifyId: '6DjOS2PYRPQ8amyhSpdErX',
+        performer: 'Benny Goodman and His Orchestra',
+        recorded: '1939-10-24',
+        originalRelease: 'Columbia 35301 (78)',
+        genre: 'Swing',
+        style: 'Swing big band',
+        isFirstRecording: true,
+        note: 'Match from title and length (2:32) on a Sony compilation; not confirmed against a Columbia discography.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Let%27s_Dance_(Benny_Goodman_song)',
+        ],
+      },
+      {
+        id: 'lets-dance--benny-goodman-1954',
+        spotifyId: '4PbjWIrulxIRX8HOUusvjQ',
+        performer: 'Benny Goodman',
+        recorded: '1954',
+        originalRelease: 'B.G. in Hi-Fi (Capitol)',
+        genre: 'Swing',
+        style: 'Swing, hi-fi remake',
+        note: 'Capitol hi-fi remake; year only (Wikipedia, via search snippet).',
+        sources: [
+          'https://en.wikipedia.org/wiki/Let%27s_Dance_(Benny_Goodman_song)',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 991. Superstition ─────────────────────────────
@@ -339,8 +536,24 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-9/superstition.htm' },
       wiki('Superstition_(Stevie_Wonder_song)', 'Wikipedia: Superstition (Stevie Wonder song)'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'superstition--stevie-wonder-1972',
+        spotifyId: '4N0TP4Rmj6QQezWV88ARNJ',
+        performer: 'Stevie Wonder',
+        personnel: 'Stevie Wonder, vocal; Steve Madaio, trumpet; Trevor Lawrence, tenor saxophone',
+        recorded: '1972',
+        location: 'Electric Lady Studios, New York',
+        originalRelease: 'Talking Book (Tamla, 1972)',
+        genre: 'Other',
+        style: 'Funk, soul',
+        isFirstRecording: true,
+        note: 'Recorded in summer 1972; the source gives no exact day.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Superstition_(Stevie_Wonder_song)',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 992. Lullaby of Broadway ─────────────────────────────
@@ -368,8 +581,23 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-9/lullabyofbroadway.htm' },
       wiki('Lullaby_of_Broadway_(song)', 'Wikipedia: Lullaby of Broadway (song)'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'lullaby-of-broadway--richard-himber-1935',
+        spotifyId: '36bZysWwaMLTLfo3U3s714',
+        performer: 'Richard Himber and His Ritz-Carlton Orchestra',
+        personnel: 'Joey Nash, vocal',
+        recorded: '1935-02-11',
+        originalRelease: 'RCA Victor 24868-A (78)',
+        genre: 'Swing',
+        style: 'Dance band',
+        isFirstRecording: true,
+        note: 'From a chronological volume of Himber’s 1934–1935 recordings (2:30).',
+        sources: [
+          'https://en.wikipedia.org/wiki/Lullaby_of_Broadway_(song)',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 993. What Kind of Fool Am I? ─────────────────────────────
@@ -456,8 +684,23 @@ export const songs: Song[] = [
       wiki('Dream_of_You', 'Wikipedia: Dream of You (disambiguation)'),
       { label: 'UCSB DAHR: Decca matrix 38915 (Jimmie Lunceford)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000287028' },
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'dream-of-you--jimmie-lunceford-1934',
+        spotifyId: '0eZErKhEcWk4UteSpVSxxY',
+        performer: 'Jimmie Lunceford and His Orchestra',
+        personnel: 'Sy Oliver, trumpet and vocal',
+        recorded: '1934-10-29',
+        originalRelease: 'Decca (78)',
+        genre: 'Swing',
+        style: 'Swing big band',
+        isFirstRecording: true,
+        note: 'From a Decca-era compilation (3:14); matched on title, artist and length.',
+        sources: [
+          'https://adp.library.ucsb.edu/index.php/matrix/refer/2000287028',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 996. Wives and Lovers (Hey Little Girl) ─────────────────────────────
@@ -485,8 +728,25 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-9/wivesandlovers.htm' },
       wiki('Wives_and_Lovers', 'Wikipedia: Wives and Lovers'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'wives-and-lovers--jack-jones-1963',
+        spotifyId: '33yeTx321qQCaLyh2nE6BY',
+        performer: 'Jack Jones',
+        personnel: 'Pete King, conductor',
+        recorded: '1963',
+        dateIsRelease: true,
+        location: 'Columbia 30th Street Studio, New York',
+        originalRelease: 'Kapp, September 1963',
+        genre: 'Vocal jazz',
+        style: 'Vocal pop',
+        isFirstRecording: true,
+        note: 'Recorded in 1963 and released in September 1963; no exact session date found, so the year is the release year.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Wives_and_Lovers',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 997. This Is All I Ask ─────────────────────────────
@@ -501,7 +761,7 @@ export const songs: Song[] = [
     jazzStandardsUrl: 'https://www.jazzstandards.com/compositions-9/thisisalliask.htm',
     firstRecording: {
       performer: 'Nat King Cole',
-      recorded: '1958',
+      recorded: '1958-05',
       certainty: 'earliest-known',
       note: 'Wikipedia gives Cole’s version on The Very Thought of You (release date November 1, 1958) as the earliest recording; the session date was not found.',
     },
@@ -514,8 +774,23 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-9/thisisalliask.htm' },
       wiki('This_Is_All_I_Ask', 'Wikipedia: This Is All I Ask'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'this-is-all-i-ask--nat-king-cole-1958',
+        spotifyId: '4KWToe3uSb14hhrqwUgzcp',
+        performer: 'Nat King Cole',
+        recorded: '1958-05',
+        location: 'Capitol Studio, New York',
+        originalRelease: 'The Very Thought of You (Capitol, November 1958)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz ballad',
+        isFirstRecording: true,
+        note: 'The album was recorded on May 2, 6 and 8, 1958; the sources do not say which day. Spotify’s track is from the expanded edition (4:29; original album 4:34).',
+        sources: [
+          'https://en.wikipedia.org/wiki/The_Very_Thought_of_You_(Nat_King_Cole_album)',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 998. Doggin' Around ─────────────────────────────
@@ -545,8 +820,37 @@ export const songs: Song[] = [
       { label: 'Mosaic Records: Basie and Lester Young studio sessions discography', url: 'https://www.mosaicrecords.com/the-lester-young-count-basie-sessions-1936-1947/' },
       { label: 'Denton Record-Chronicle: Herschel Evans', url: 'https://dentonrc.com/news/jazz-phenom-herschel-evans-born-in-denton-burned-bright-before-early-death/article_0d318636-2072-52c1-b57e-8974cba06b16.html' },
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'doggin-around--count-basie-1938',
+        spotifyId: '13VjhfBNlRV7IfvBMhxfue',
+        performer: 'Count Basie and His Orchestra',
+        recorded: '1938-06-06',
+        location: 'New York',
+        originalRelease: 'Decca (78)',
+        genre: 'Swing',
+        style: 'Swing big band',
+        isFirstRecording: true,
+        note: 'From The Complete Decca Recordings (3:04).',
+        sources: [
+          'https://adp.library.ucsb.edu/index.php/matrix/refer/2000292033',
+        ],
+      },
+      {
+        id: 'doggin-around--basie-jam-2-1976',
+        spotifyId: '4uuJKZhplAFivTFMoUy3hT',
+        performer: 'Count Basie (Basie Jam 2)',
+        personnel: 'Benny Carter, alto saxophone; Eddie Lockjaw Davis, tenor saxophone; Al Grey, trombone; Clark Terry, trumpet; Joe Pass, guitar; Louie Bellson, drums',
+        recorded: '1976',
+        originalRelease: 'Basie Jam 2 (Pablo, 1976)',
+        genre: 'Mainstream jazz',
+        style: 'Jam session, Pablo',
+        note: 'Year only in the source; about 11 minutes long.',
+        sources: [
+          'https://en.wikipedia.org/wiki/Basie_Jam_2',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 999. I Won't Dance ─────────────────────────────
@@ -575,8 +879,23 @@ export const songs: Song[] = [
       wiki('I_Won%27t_Dance', 'Wikipedia: I Won’t Dance'),
       { label: 'UCSB DAHR: Victor matrix BVE-83975 (Eddy Duchin)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/200017644' },
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'i-wont-dance--eddy-duchin-1935',
+        spotifyId: '73HAncM6TxmbfxSI0VZIue',
+        performer: 'Eddy Duchin and His Orchestra',
+        personnel: 'Lew Sherwood, vocal',
+        recorded: '1935-02-15',
+        originalRelease: 'Victor 24871 (78)',
+        genre: 'Swing',
+        style: 'Dance band',
+        isFirstRecording: true,
+        note: 'Spotify track is on a budget compilation (3:01) and credits Lew Sherwood; matched on title, artist and length.',
+        sources: [
+          'https://adp.library.ucsb.edu/index.php/matrix/refer/200017644',
+        ],
+      },
+    ],
   },
 
   // ───────────────────────────── 1000. To Each His Own ─────────────────────────────
@@ -604,7 +923,21 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-9/toeachhisown.htm' },
       wiki('To_Each_His_Own_(Jay_Livingston_and_Ray_Evans_song)', 'Wikipedia: To Each His Own (Jay Livingston and Ray Evans song)'),
     ],
-    // TODO pending Spotify match
-    recordings: [],
+    recordings: [
+      {
+        id: 'to-each-his-own--eddy-howard-1946',
+        spotifyId: '3ptGqzjotKGNEnfzpFnjiz',
+        performer: 'Eddy Howard and His Orchestra',
+        recorded: '1946-04-16',
+        originalRelease: 'Majestic 7188 (78), June 1946',
+        genre: 'Swing',
+        style: 'Dance band',
+        isFirstRecording: true,
+        note: 'Spotify track dated 1946 (3:01), not the later Mercury remake; the match to the Majestic record is likely but not proven.',
+        sources: [
+          'https://en.wikipedia.org/wiki/To_Each_His_Own_(Jay_Livingston_and_Ray_Evans_song)',
+        ],
+      },
+    ],
   },
 ];

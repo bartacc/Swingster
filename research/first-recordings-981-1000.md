@@ -335,3 +335,25 @@ Dated candidates: 12 (Duchin, Hall, Lombardo, plus the rows above and Anita O'Da
 Dated candidates: 10 (Howard, Freddy Martin, Tony Martin, Modernaires, Ink Spots, Rayburn, Hartman, Platters, Robbins, Cooke; 1946 rows are year-only)
 
 Note on 1000: the Eddy Howard album in the JazzStandards.com list is a Mercury-years compilation, so the Spotify track may be a later re-recording, not the 1946 Majestic record. Check before accepting.
+
+## Spotify matching
+
+Done 2026-11-23. The search stopped at the shared daily cap ("DAILY CAP: 800 Spotify requests in the last 24 h", next request allowed 5:50 PM) after 35 of 127 query lines, so most non-first candidates were never searched. Work folder: `.matching/match/981-1000/` (queries.txt, search.txt, unrun.txt = the 92 lines not run). `tracks:verify` reports 0 flags for the 23 matched recordings.
+
+**Change of first recording, 983 Maybe.** George Gershwin's piano solo (Columbia W142932, 1926-11-12) replaces Franklyn Baur (Victor BVE-37119, 1926-12-10) as the first recording. A DAHR search result lists W142932 as issued on Columbia 812-D (coupled with "Someone to watch over me"). The DAHR page itself returned 403 and was not read, so this rests on a search snippet. The Baur/Victor side may be unissued (unverified), and Baur/Rea Brunswick E20842 (1926-11-30) is later than Gershwin and its issue is unconfirmed. Tune `year` (1926) is unchanged.
+
+**Matched** (Spotify album, length):
+- 981: Autry 1949 (A Gene Autry Christmas, 3:06, with the Pinafores); Crosby 1950 (That Christmas Feeling, 2:14; date from a DAHR snippet); Dean Martin 1959 (A Winter Romance, 2:15); Ella Fitzgerald 1960 (Ella Wishes You a Swinging Christmas, 2:51; year only, album sessions July 15–16 and Aug 5, 1960); Autry 1957 (The Original, 2:58). Left out: Spike Jones 1950 (3:26 vs 1:22 versions, unclear), Red Foley (album date conflicts), Cadillacs (not jazz), Chipmunks (1960 vs 1962 album), Burl Ives (1964 vs 1965 re-recording unclear).
+- 982: Bessie Smith (Classic Sessions Vol. 1, 3:15); Dinah Washington (Ultimate Dinah Washington, 4:55; date is the album's 1958 release year since the article gives two sessions); Shepp/Parlan (Trouble in Mind, 2:42); Terry/McGhee (Backwater Blues live at Sugar Hill, 4:27; AllMusic snippet). Left out: Lonnie Johnson (only 1960 remakes found, 5:07; the 1927 OKeh 8466 date had no readable source), Chris Barber (partly confirmed).
+- 983: Gershwin (Gershwin Plays Gershwin 1919–1931, 3:17). Baur and Baur/Rea not on Spotify.
+- 984: Gerbeau's song is on Spotify only in French compilations (3:30); nothing shows these are the 1943 record, so none matched.
+- 985: Bix and the Wolverines (Bix Beiderbecke and the Wolverines 1924, 2:34).
+- 986: Crumit (1920's Popular & Comic Vocals [Recorded 1920-1924], 2:55). 987 Kaye and 988 Gibbs: not found.
+- 990: Goodman 1939 (The Essential Benny Goodman, 2:32); Goodman 1954 (B.G. in Hi-Fi, 2:15; year only).
+- 991: Wonder (Talking Book, 4:26). 992: Himber (Volume 3, 1934–1935, 2:30). 993 Newley: three candidates (Stop the World cast album, Tony, An Idol on Parade; 2:06–2:08), none certain, so none matched.
+- 994: Basie "Harvard Blues" is on Spotify (Swinging the Blues, 3:17) but no readable page states the 1941-11-17 date (discography snippets only), so it was not added.
+- 995: Lunceford (Rhythm Is Our Business, 3:14). 996: Jack Jones (Wives and Lovers, 2:29; date is the 1963 release year). 997: Cole (The Very Thought of You, Expanded Edition, 4:29; album recorded May 2, 6 and 8, 1958, so `recorded` is 1958-05; the first-recording date was refined the same way). 998: Basie 1938 (The Complete Decca Recordings, 3:04) and Basie Jam 2 (1976; 10:58). 999: Duchin (Big Band Swing From The '20s & '30s, 3:01, with Lew Sherwood). 1000: Eddy Howard (To Each His Own, 1946, 3:01; the Mercury Years compilation was avoided).
+
+**Doubtful, kept and flagged:** 993 Newley 1961-07-28 (UK release) vs 1962 (Wikipedia); 984 Keely Smith 1956 vs 1957; 986 Stanley 1921-04-21 or 05-16 vs Crumit; 982 Lonnie Johnson 1927 has no readable date source (DAHR OKeh 8466 listing seen only as search snippet) and was not used.
+
+**Not run:** the 92 query lines in `.matching/match/981-1000/unrun.txt`, starting at `983-lawrence`; the 35 lines run were the 21 first-recording lines, the nine 981 lines and five 982 lines.
