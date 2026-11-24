@@ -135,6 +135,18 @@ export const songs: Song[] = [
         sources: [CJS('time-after-time')],
       },
       {
+        id: 'time-after-time--big-joe-turner-1959',
+        spotifyId: '5kYFgnuRLnIvTBwq5YdsNb',
+        performer: 'Big Joe Turner',
+        personnel: 'Ernie Royal, trumpet; Vic Dickenson, trombone; Jerome Richardson, alto sax; Coleman Hawkins, tenor sax; Jimmy Jones, piano; Jim Hall, guitar; Doug Watkins, bass; Charlie Persip, drums; Ernie Wilkins, arranger',
+        recorded: '1959-09-10',
+        location: 'New York',
+        originalRelease: 'Atlantic LP 1332, 1960',
+        genre: 'Mainstream jazz',
+        style: 'Blues shouter with Ernie Wilkins-arranged jazz septet, ballad',
+        sources: ['https://www.jazzdisco.org/atlantic-records/discography-1959/'],
+      },
+      {
         id: 'time-after-time--sonny-stitt-1962',
         spotifyId: '256x9YeAKVtVhn2wXW3qXR',
         performer: 'Sonny Stitt and Jack McDuff',

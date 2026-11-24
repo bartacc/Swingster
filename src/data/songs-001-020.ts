@@ -2918,6 +2918,18 @@ export const songs: Song[] = [
         sources: [CJS('st-louis-blues'), JS('stlouisblues')],
       },
       {
+        id: 'st-louis-blues--big-joe-turner-1956',
+        spotifyId: '3lEw8ehBj6BZ4VhjHPT1er',
+        performer: 'Big Joe Turner',
+        personnel: 'Jimmy Nottingham, trumpet; Lawrence Brown, trombone; Pete Brown, alto sax; Seldon Powell, tenor sax; Pete Johnson, piano; Freddie Green, guitar; Walter Page, bass; Cliff Leeman, drums',
+        recorded: '1956-03-07',
+        location: 'New York',
+        originalRelease: 'Atlantic LP 1234, 1956',
+        genre: 'Mainstream jazz',
+        style: 'Blues shouter with Kansas City-style jazz band',
+        sources: ['https://www.jazzdisco.org/atlantic-records/discography-1956/', 'https://en.wikipedia.org/wiki/The_Boss_of_the_Blues'],
+      },
+      {
         id: 'sl-smith-1958',
         spotifyId: '4GUenJ4fbcMCv6Ra4mYFaF',
         performer: 'Jimmy Smith',

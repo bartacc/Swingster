@@ -669,6 +669,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/verve-records/discography-1968/#680129-2-'],
       },
       {
+        id: 'is-you-is-or-is-you-aint-my-baby--bb-king-1999',
+        spotifyId: '1EsMTWwfWPL9f97iG9gtx6',
+        performer: 'B.B. King',
+        recorded: '1999-10-05',
+        dateIsRelease: true,
+        originalRelease: 'MCA, Let the Good Times Roll: The Music of Louis Jordan (1999)',
+        genre: 'Jump blues',
+        style: 'Modern jump-blues revival, Louis Jordan tribute with a horn section',
+        note: 'No session date found, so the release date is given.',
+        sources: ['https://musicbrainz.org/release/e737e132-cfda-411f-8900-09c2474af399'],
+      },
+      {
         id: 'is-you-is-or-is-you-aint-my-baby--naomi-2014',
         spotifyId: '6dURIHYUgkYSA1mpVQKauj',
         performer: 'Naomi & Her Handsome Devils',

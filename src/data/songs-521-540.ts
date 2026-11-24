@@ -1274,6 +1274,18 @@ export const songs: Song[] = [
         note: 'The album was recorded in May, September and October 1958; the track date is not assigned (4:14).',
         sources: ['https://en.wikipedia.org/wiki/Sing_Along_with_Basie'],
       },
+      {
+        id: 'goin-to-chicago-blues--bb-king-1965',
+        spotifyId: '2zaKOD6AV0Leu5D2PlsF0j',
+        performer: 'B.B. King',
+        recorded: '1965',
+        dateIsRelease: true,
+        originalRelease: 'ABC-Paramount, Confessin’ the Blues (1965)',
+        genre: 'Rhythm and blues',
+        style: 'Blues vocal with ABC-Paramount R&B band',
+        note: 'No session date found: the 1960s ABC-Paramount sides were recorded ’various 1960s dates’ (Jazz Journal on the Mr. Blues / Confessin’ the Blues CD), so the 1965 release year is given. Spotify dates the album 1965-01-01; one Wikipedia-derived listing gives 1966, so the year is uncertain by one.',
+        sources: ['https://jazzjournal.co.uk/?p=38099', 'https://musicbrainz.org/release/b8143515-5e59-4b5f-9d27-b106a1af310d'],
+      },
     ],
   },
   {

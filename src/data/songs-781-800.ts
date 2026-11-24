@@ -729,6 +729,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/riverside-records/discography-1931-1950/#310317'],
       },
       {
+        id: 'careless-love--joe-turner-willie-smith-1940',
+        spotifyId: '0rNAie3ofypBfloM4nE126',
+        performer: 'Joe Turner with Willie "The Lion" Smith',
+        personnel: 'Willie "The Lion" Smith, piano (other accompanists not listed)',
+        recorded: '1940-11-26',
+        originalRelease: 'Decca 7827, 1941',
+        genre: 'Swing',
+        style: 'Blues shouter with Harlem stride piano',
+        note: 'Decca matrix 68395, Decca 7827 (issued Feb 1941). The same compilation also has a 2:54 take, which is the later National version with Pete Johnson. Location not read in any source. DAHR was read only through a search-result summary (the site blocks direct fetches).',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000296508', 'https://adp.library.ucsb.edu/index.php/objects/refer/315352', 'https://mail.45worlds.com/78rpm/record/7827'],
+      },
+      {
         id: 'careless-love--dinah-washington-1957',
         spotifyId: '3G2ZKiqQ4lv62998cLjk2c',
         performer: 'Dinah Washington with Eddie Chamblee and His Orchestra',

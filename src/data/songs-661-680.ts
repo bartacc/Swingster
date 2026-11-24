@@ -247,6 +247,18 @@ export const songs: Song[] = [
         note: 'Recorded for The Tender, the Moving, the Swinging Aretha Franklin at sessions in April and May 1962; the per-track date is not given.',
         sources: ['https://en.wikipedia.org/wiki/The_Tender,_the_Moving,_the_Swinging_Aretha_Franklin'],
       },
+      {
+        id: 'try-a-little-tenderness--diane-schuur-bb-king-1994',
+        spotifyId: '6mzJsnbJcrFvx9kbbqEMzJ',
+        performer: 'Diane Schuur and B.B. King',
+        recorded: '1994',
+        dateIsRelease: true,
+        originalRelease: 'GRP, Heart to Heart (1994)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz and blues duet',
+        note: 'No session date was found, so the release year is given (same treatment as the catalog’s existing Diane Schuur and B.B. King entry).',
+        sources: ['https://en.wikipedia.org/wiki/Heart_to_Heart_(Diane_Schuur_and_B._B._King_album)', 'https://en.wikipedia.org/wiki/Diane_Schuur'],
+      },
     ],
   },
 

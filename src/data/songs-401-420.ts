@@ -853,6 +853,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Trouble_in_Mind_(song)'],
       },
       {
+        id: 'trouble-in-mind--big-joe-turner-1957',
+        spotifyId: '1f19tEqSogj6aALDZcbYo3',
+        performer: 'Joe Turner with Choker Campbell’s Orchestra',
+        personnel: 'Phil Guilbeau, trumpet; Mel Wanzo, trombone; Choker Campbell, tenor sax; unknown piano, guitar, bass; drums possibly David "Chick" Booth',
+        recorded: '1957-05-13',
+        location: 'New York',
+        originalRelease: 'Atlantic 1155 (b/w I Need a Girl), 1957',
+        genre: 'Rhythm and blues',
+        style: 'Blues shouter with a rock-and-roll era R&B band',
+        sources: ['https://www.jazzdisco.org/atlantic-records/discography-1957/'],
+      },
+      {
         id: 'trouble-in-mind--mose-allison-1957',
         spotifyId: '2nSDiM8HENajXH2Lm7IiJh',
         performer: 'Mose Allison',

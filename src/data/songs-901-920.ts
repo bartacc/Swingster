@@ -1892,6 +1892,18 @@ export const songs: Song[] = [
         note: 'No session date was found, so the original release year is given.',
         sources: ['https://en.wikipedia.org/wiki/I_Can%27t_Stop_Loving_You'],
       },
+      {
+        id: 'i-cant-stop-loving-you--diane-schuur-bb-king-1994',
+        spotifyId: '6VpncbIdM3aokDaqqFr4IY',
+        performer: 'Diane Schuur and B.B. King',
+        recorded: '1994',
+        dateIsRelease: true,
+        originalRelease: 'GRP, Heart to Heart (1994)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz and blues duet',
+        note: 'No session date was found, so the release year is given (same treatment as the catalog’s existing Diane Schuur and B.B. King entry).',
+        sources: ['https://en.wikipedia.org/wiki/Heart_to_Heart_(Diane_Schuur_and_B._B._King_album)', 'https://en.wikipedia.org/wiki/Diane_Schuur'],
+      },
     ],
   },
 

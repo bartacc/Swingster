@@ -529,6 +529,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Hip_Soul'],
       },
       {
+        id: 'by-myself--bb-king-1963',
+        spotifyId: '1PPwCyKauiiOqR2z4nY8j6',
+        performer: 'B.B. King',
+        recorded: '1963-08',
+        dateIsRelease: true,
+        originalRelease: 'ABC-Paramount ABC-456, 1963',
+        genre: 'Rhythm and blues',
+        style: 'Blues singer with strings and horns, ballad (arr. Belford Hendricks)',
+        note: 'Mr. Blues was recorded in three sessions in Los Angeles and New York, described as 1962 (Jazz Journal) or 1962 to 1963 (another listing), so the exact session year is uncertain and the August 1963 release is given. Composer credit of this track was not checked against Schwartz and Dietz; the arrangement is a pop standard.',
+        sources: ['https://jazzjournal.co.uk/?p=38099', 'https://mail.45worlds.com/vinyl/album/abc456'],
+      },
+      {
         id: 'by-myself--ella-fitzgerald-joe-pass-1986',
         spotifyId: '5UVtMEU9S0cAXuf4pGSg3e',
         performer: 'Ella Fitzgerald and Joe Pass',

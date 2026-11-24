@@ -1600,6 +1600,18 @@ export const songs: Song[] = [
         note: 'No session date was found, so the release year is given.',
         sources: ['https://en.wikipedia.org/wiki/The_Glory_of_Love_(Benny_Goodman_song)'],
       },
+      {
+        id: 'the-glory-of-love--diane-schuur-bb-king-1994',
+        spotifyId: '1G5atoqpR1cAfYZUwxvYtG',
+        performer: 'Diane Schuur and B.B. King',
+        recorded: '1994',
+        dateIsRelease: true,
+        originalRelease: 'GRP, Heart to Heart (1994)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz and blues duet',
+        note: 'No session date was found, so the release year is given (same treatment as the catalog’s existing Diane Schuur and B.B. King entry).',
+        sources: ['https://en.wikipedia.org/wiki/Heart_to_Heart_(Diane_Schuur_and_B._B._King_album)', 'https://en.wikipedia.org/wiki/Diane_Schuur'],
+      },
     ],
   },
 

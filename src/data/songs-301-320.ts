@@ -1525,6 +1525,18 @@ export const songs: Song[] = [
         ],
       },
       {
+        id: 'until-the-real-thing-comes-along--big-joe-turner-1959',
+        spotifyId: '32LK1VwvM4cj91BMdCF3Mo',
+        performer: 'Big Joe Turner',
+        personnel: 'Fip Ricard, trumpet; Vic Dickenson, trombone; Jerome Richardson, alto sax; Coleman Hawkins, tenor sax; Jimmy Jones, piano; Jim Hall, guitar; Doug Watkins, bass; Charlie Persip, drums; Ernie Wilkins, arranger',
+        recorded: '1959-09-09',
+        location: 'New York',
+        originalRelease: 'Atlantic LP 1332, 1960',
+        genre: 'Mainstream jazz',
+        style: 'Blues shouter with Ernie Wilkins-arranged jazz septet',
+        sources: ['https://www.jazzdisco.org/atlantic-records/discography-1959/'],
+      },
+      {
         id: 'until-the-real-thing-comes-along--dexter-gordon-1962',
         spotifyId: '37MsN9jkHraBoRU0rbl64A',
         performer: 'Dexter Gordon',

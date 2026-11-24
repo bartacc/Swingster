@@ -924,6 +924,19 @@ export const songs: Song[] = [
     ],
     recordings: [
       {
+        id: 'rocks-in-my-bed--joe-turner-slack-1941',
+        spotifyId: '7wPDkiRGhAwMkqmHhLDWsG',
+        performer: 'Joe Turner with the Freddie Slack Trio',
+        personnel: 'Freddie Slack, piano; Al Hendrickson, guitar; Jud De Naut, bass',
+        recorded: '1941-09-08',
+        location: 'Los Angeles',
+        originalRelease: 'Decca 4093, 1941',
+        genre: 'Swing',
+        style: 'Blues shouter with piano trio (same session as the catalog’s Goin’ to Chicago Blues)',
+        note: 'Decca matrix DLA 2738. Spotify has two Rocks in My Bed tracks on this compilation: this 3:14 one is the Decca side (MusicBrainz lengths 3:13-3:16); the 2:42 one is the 1945 National remake. DAHR was read only through a search-result summary (the site blocks direct fetches); location by analogy with the same-day Goin’ to Chicago Blues.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000269161', 'https://adp.library.ucsb.edu/index.php/objects/detail/313043/Decca_4093', 'https://musicbrainz.org/release/de9d02e4-e3ff-4021-9212-647258a967c6'],
+      },
+      {
         id: 'rocks-in-my-bed--duke-ellington-ivie-anderson-1941',
         spotifyId: '7LlDrzEKaqzy7q7OwdjQOF',
         performer: 'Duke Ellington and His Famous Orchestra',

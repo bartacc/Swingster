@@ -911,6 +911,18 @@ export const songs: Song[] = [
         note: 'Gershwin Song Book version, recorded with Nelson Riddle three years after her duet with Louis Armstrong.',
         sources: [CJS('they-can-t-take-that-away-from-me'), WIKI('Ella_Fitzgerald_Sings_the_George_and_Ira_Gershwin_Song_Book')],
       },
+      {
+        id: 'they-cant-take-that-away-from-me--diane-schuur-bb-king-1994',
+        spotifyId: '5SfvEQWLjqoPhF3iBdClIr',
+        performer: 'Diane Schuur and B.B. King',
+        recorded: '1994',
+        dateIsRelease: true,
+        originalRelease: 'GRP, Heart to Heart (1994)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz and blues duet',
+        note: 'No session date was found, so the release year is given (same treatment as the catalog’s existing Diane Schuur and B.B. King entry).',
+        sources: ['https://en.wikipedia.org/wiki/Heart_to_Heart_(Diane_Schuur_and_B._B._King_album)', 'https://en.wikipedia.org/wiki/Diane_Schuur'],
+      },
     ],
   },
 

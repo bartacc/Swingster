@@ -151,6 +151,18 @@ export const songs: Song[] = [
         note: 'The trio instrumental from the film soundtrack, not the big-band vocal take.',
         sources: [cjs('it-had-to-be-you').url],
       },
+      {
+        id: 'it-had-to-be-you--diane-schuur-bb-king-1994',
+        spotifyId: '3s0ZaBGpBFholD906Zgqqy',
+        performer: 'Diane Schuur and B.B. King',
+        recorded: '1994',
+        dateIsRelease: true,
+        originalRelease: 'GRP, Heart to Heart (1994)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz and blues duet',
+        note: 'No session date was found, so the release year is given (same treatment as the catalog’s existing Diane Schuur and B.B. King entry).',
+        sources: ['https://en.wikipedia.org/wiki/Heart_to_Heart_(Diane_Schuur_and_B._B._King_album)', 'https://en.wikipedia.org/wiki/Diane_Schuur'],
+      },
     ],
   },
 
