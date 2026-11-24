@@ -13,6 +13,168 @@ Recordings of catalog tunes by today’s swing-dance bands, all with genre `Swin
   where nothing else dates the band’s own release (said in the recording’s note).
 - Each Spotify track was matched by album, credited artist, title and length, and checked as playable in PL.
 
+## Hot Swing Sextet
+
+- MusicBrainz: https://musicbrainz.org/artist/e08c1337-e045-47b2-9e3b-dbf5778c76f6
+- Notes: Bordeaux-based sextet (two horns, two guitars, bass, drums; Syncopated Times review of What's Your Jive?, label Melodinote Productions). Albums on MB: Hot Swing Sextet (2015-09-17), Black Market Stuff (2018-08-21), What's Your Jive? (2020-12-04), Groove Juice (2025-09-05). No session dates found anywhere, so release dates used. The 2020 album has "Wham" (not confirmed to be the Lunceford tune; skipped). Personnel taken from the Mélodinote Bandcamp pages for 2015 and 2018. Spotify artist listing shows only Groove Juice, What's Your Jive?, Black Market Stuff and the single Loose Wig (duplicate of a Black Market Stuff track); the 2015 album is on Spotify under a separate release. Black Market Stuff Bandcamp date 2018-09-21 supersedes MB.
+- Added: 10 recordings
+
+| Tune | Track | Release | Date | Spotify | Source |
+|---|---|---|---|---|---|
+| ‘Deed I Do | Deed I Do | Hot Swing Sextet | 2015-09-17 (release) | `3jnXvX6v4tVmTofb8CglVg` | [1](https://melodinoteproduction.bandcamp.com/album/hot-swing-sextet) [2](https://musicbrainz.org/release/d4b3aeb0-a785-48d7-a383-3d8f163ee3b8) [3](https://musicbrainz.org/artist/e08c1337-e045-47b2-9e3b-dbf5778c76f6) |
+| 9:20 Special | 9:20 Special | Black Market Stuff | 2018-09-21 (release) | `6Xx90FXmbo5gFkfbJAngy1` | [1](https://melodinoteproduction.bandcamp.com/album/black-market-stuff) [2](https://musicbrainz.org/release/0a23b18a-df1b-48d1-a9f5-165306b1ee55) [3](https://musicbrainz.org/artist/e08c1337-e045-47b2-9e3b-dbf5778c76f6) |
+| Ain’t She Sweet | Ain’t She Sweet | Hot Swing Sextet | 2015-09-17 (release) | `19WsQGBHrreToBeTfgcLGD` | [1](https://melodinoteproduction.bandcamp.com/album/hot-swing-sextet) [2](https://musicbrainz.org/release/d4b3aeb0-a785-48d7-a383-3d8f163ee3b8) [3](https://musicbrainz.org/artist/e08c1337-e045-47b2-9e3b-dbf5778c76f6) |
+| I Can’t Give You Anything but Love | I Can’t Give You Anything but Love | Hot Swing Sextet | 2015-09-17 (release) | `1HlaoYsPgaqKDJ3i4nLtUH` | [1](https://melodinoteproduction.bandcamp.com/album/hot-swing-sextet) [2](https://musicbrainz.org/release/d4b3aeb0-a785-48d7-a383-3d8f163ee3b8) [3](https://musicbrainz.org/artist/e08c1337-e045-47b2-9e3b-dbf5778c76f6) |
+| I May Be Wrong | I May Be Wrong | Black Market Stuff | 2018-09-21 (release) | `3ryRig93FJFfjIANiBuVRW` | [1](https://melodinoteproduction.bandcamp.com/album/black-market-stuff) [2](https://musicbrainz.org/release/0a23b18a-df1b-48d1-a9f5-165306b1ee55) [3](https://musicbrainz.org/artist/e08c1337-e045-47b2-9e3b-dbf5778c76f6) |
+| Rose Room | Rose Room | Black Market Stuff | 2018-09-21 (release) | `68elSVIsmxPvkVtWcFR5ZI` | [1](https://melodinoteproduction.bandcamp.com/album/black-market-stuff) [2](https://musicbrainz.org/release/0a23b18a-df1b-48d1-a9f5-165306b1ee55) [3](https://musicbrainz.org/artist/e08c1337-e045-47b2-9e3b-dbf5778c76f6) |
+| St. James Infirmary | Saint James Infirmary | Hot Swing Sextet | 2015-09-17 (release) | `5NswWPyuIQW1ndZicJ24si` | [1](https://melodinoteproduction.bandcamp.com/album/hot-swing-sextet) [2](https://musicbrainz.org/release/d4b3aeb0-a785-48d7-a383-3d8f163ee3b8) [3](https://musicbrainz.org/artist/e08c1337-e045-47b2-9e3b-dbf5778c76f6) |
+| St. Louis Blues | St. Louis Blues | Black Market Stuff | 2018-09-21 (release) | `4I7cDePZKix7jL6CkpTlhg` | [1](https://melodinoteproduction.bandcamp.com/album/black-market-stuff) [2](https://musicbrainz.org/release/0a23b18a-df1b-48d1-a9f5-165306b1ee55) [3](https://musicbrainz.org/artist/e08c1337-e045-47b2-9e3b-dbf5778c76f6) |
+| The Flat Foot Floogie | Flat Foot Floogie | Hot Swing Sextet | 2015-09-17 (release) | `3x5pFVl2HAbpj5PBigddI6` | [1](https://melodinoteproduction.bandcamp.com/album/hot-swing-sextet) [2](https://musicbrainz.org/release/d4b3aeb0-a785-48d7-a383-3d8f163ee3b8) [3](https://musicbrainz.org/artist/e08c1337-e045-47b2-9e3b-dbf5778c76f6) |
+| Who’s Sorry Now? | Who’s Sorry Now | Hot Swing Sextet | 2015-09-17 (release) | `3nUxbCEj1iQIN4l8PkH8EJ` | [1](https://melodinoteproduction.bandcamp.com/album/hot-swing-sextet) [2](https://musicbrainz.org/release/d4b3aeb0-a785-48d7-a383-3d8f163ee3b8) [3](https://musicbrainz.org/artist/e08c1337-e045-47b2-9e3b-dbf5778c76f6) |
+
+Left out:
+
+- Wham (What’s Your Jive?): unconfirmed it is the catalog tune (Wham Re-Bop-Boom-Bam); band covers Sammy Price/Hot Lips Page era repertoire
+- Down by the Riverside (Hot Swing Sextet): not in catalog
+- Petite Fleur (Hot Swing Sextet): not in catalog
+- I'm Gonna Lock My Heart (Hot Swing Sextet): not in catalog
+- Benny's Bugle / Lagwood Walk / etc. (Black Market Stuff): not in catalog
+- all What's Your Jive? / Groove Juice tracks except Wham (various): not in catalog / originals
+
+## Jazz Dreamers
+
+- MusicBrainz: https://musicbrainz.org/artist/97a65f39-15cb-4f0c-96f9-126561937482
+- Notes: MB: one release, Happy Feet (2024-01-25). Spotify artist 2YFUDec5ltiCZCko4owS23 also has Back in Town (2025-11-19, 19 tracks, not on MB). Wrocław, Poland 7-9 piece band; personnel from Bandcamp pages.
+- Added: 6 recordings
+
+| Tune | Track | Release | Date | Spotify | Source |
+|---|---|---|---|---|---|
+| Lulu’s Back in Town | Lulu's Back in Town | Back in Town | 2025-11-19 (release) | `6uN1bCRBBSubEDWyVRXkFe` | [1](https://jazzdreamers.bandcamp.com/album/back-in-town) [2](https://open.spotify.com/album/4QC4Elkg3OQVGC6SGBxEGh) |
+| Moten Swing | Moten Swing | Back in Town | 2025-11-19 (release) | `37uBZMNQ9DNV6rMJsqBiBQ` | [1](https://jazzdreamers.bandcamp.com/album/back-in-town) [2](https://open.spotify.com/album/4QC4Elkg3OQVGC6SGBxEGh) |
+| My Baby Just Cares for Me | My Baby Just Cares for Me | Back in Town | 2025-11-19 (release) | `5Coog36htpUmjYFlCD2LZo` | [1](https://jazzdreamers.bandcamp.com/album/back-in-town) [2](https://open.spotify.com/album/4QC4Elkg3OQVGC6SGBxEGh) |
+| No Moon at All | No Moon at All | Happy Feet | 2024-01-25 (release) | `3RJfrbx7ZzgLiSGSburASu` | [1](https://jazzdreamers.bandcamp.com/album/happy-feet) [2](https://musicbrainz.org/release/2d35969a-8746-43a0-b123-be16922fba9d) |
+| Undecided | Undecided (Slower) | Back in Town | 2025-11-19 (release) | `2FLITLzur9U5A6abAz1KxX` | [1](https://jazzdreamers.bandcamp.com/album/back-in-town) [2](https://open.spotify.com/album/4QC4Elkg3OQVGC6SGBxEGh) |
+| Undecided | Undecided (Faster) | Back in Town | 2025-11-19 (release) | `1Z9yrUlTtULitfhyjcSRsw` | [1](https://jazzdreamers.bandcamp.com/album/back-in-town) [2](https://open.spotify.com/album/4QC4Elkg3OQVGC6SGBxEGh) |
+
+Left out:
+
+- Sztul's Blues (Happy Feet): not in catalog / original
+- Happy Feet (Happy Feet): not in catalog / original
+- Bechet's Fantasy (Happy Feet): not in catalog / original
+- Dickie's Dream (Happy Feet): not in catalog / original
+- Windy (Happy Feet): not in catalog / original
+- El Salon de Gutbucket (Happy Feet): not in catalog / original
+- Big Shoe (Happy Feet): not in catalog / original
+- Jammin' the Blues (Happy Feet): not in catalog / original
+- Alfie's Theme (Back in Town): Sonny Rollins tune, not catalog "Alfie"
+- Jersey Jump Off (Back in Town): not "Jersey Bounce"; original/other tune
+- Diga Diga Doo (Back in Town): not in catalog
+- other Back in Town tracks (Back in Town): originals / not in catalog
+
+## Reverent Juke
+
+- MusicBrainz: https://musicbrainz.org/artist/77959ef6-38c6-4e8a-ad3f-45d5f2ef5aba
+- Notes: Belgian (Ghent/Brussels) swing band formed 2015. MB has We Are the Juke (2019) and A Night With the Jukes (2020, 2021 re-release). Dates for We Are the Juke from jazzinbelgium.be. Gap pass: Spotify also has Jukin' around (2024), The Great Juke Session EP (2022), single I'm Fallin' in Love; none on MB. A Night With the Jukes: band site says 2021, MB 2020 (re-release 2021-09-01).
+- Added: 10 recordings
+
+| Tune | Track | Release | Date | Spotify | Source |
+|---|---|---|---|---|---|
+| Black Coffee | Black Coffee | A Night With the Jukes | 2020 (release) | `2VxUWEQLAvpJPheozf39bO` | [1](https://musicbrainz.org/release/75733efa-1009-4867-bd7a-b81ad647d597) [2](https://musicbrainz.org/release/0fa79f99-aa94-4ba4-ae62-f25f42a11af7) |
+| Coquette | Coquette | Jukin' around | 2024-12-01 (release) | `2mz5DZZk2MqYLEldqhhFAq` | [1](https://open.spotify.com/album/3shA0rbGVAob0zksNs3c4D) [2](https://music.apple.com/us/album/jukin-around/1780533172) [3](https://www.deezer.com/en/album/672400891) [4](https://reverentjuke.be/the-band) |
+| I May Be Wrong | I May Be Wrong | Jukin' around | 2024-12-01 (release) | `73p2L4wzTfkps9Y26FfuIa` | [1](https://open.spotify.com/album/3shA0rbGVAob0zksNs3c4D) [2](https://music.apple.com/us/album/jukin-around/1780533172) [3](https://www.deezer.com/en/album/672400891) [4](https://reverentjuke.be/the-band) |
+| I Want a Little Girl | I Want a Little Girl | A Night With the Jukes | 2020 (release) | `5pN1x8HhasJ6wH6Ywu8oFG` | [1](https://musicbrainz.org/release/75733efa-1009-4867-bd7a-b81ad647d597) [2](https://musicbrainz.org/release/0fa79f99-aa94-4ba4-ae62-f25f42a11af7) |
+| Jeep Is Jumpin’ | The Jeep Is Jumpin' | The Great Juke Session | 2022-12-24 (release) | `4oFruInpSo7XYYI4PQsYMu` | [1](https://open.spotify.com/album/3WAxftcj1oMDE5JWKyfdUM) [2](https://music.apple.com/gb/song/what-did-she-do/1659510836) [3](https://www.deezer.com/en/album/386038707) |
+| Jive at Five | Jive at Five | We Are the Juke | 2018 | `5ntxjo7y5lu2dVr3vau7ev` | [1](https://musicbrainz.org/release/f1c657f3-8167-4d5c-86ac-b0020e49de11) [2](https://jazzinbelgium.be/en/albums/1694/we-are-the-juke) |
+| Just You, Just Me | Just You Just Me | Jukin' around | 2024-12-01 (release) | `3W5aYpXL3Ti4yzU55j6cT5` | [1](https://open.spotify.com/album/3shA0rbGVAob0zksNs3c4D) [2](https://music.apple.com/us/album/jukin-around/1780533172) [3](https://www.deezer.com/en/album/672400891) [4](https://reverentjuke.be/the-band) |
+| Pennies from Heaven | Pennies From Heaven | A Night With the Jukes | 2020 (release) | `052RJVOGu9CJCVkqXkmgQE` | [1](https://musicbrainz.org/release/75733efa-1009-4867-bd7a-b81ad647d597) [2](https://musicbrainz.org/release/0fa79f99-aa94-4ba4-ae62-f25f42a11af7) |
+| Sweet Lorraine | Sweet Lorraine | A Night With the Jukes | 2020 (release) | `5moDPXPIFt6pY7qL1NUyFw` | [1](https://musicbrainz.org/release/75733efa-1009-4867-bd7a-b81ad647d597) [2](https://musicbrainz.org/release/0fa79f99-aa94-4ba4-ae62-f25f42a11af7) |
+| The Creole Love Call | Creole Love Call | We Are the Juke | 2018 | `5lOvEMsW9WelhagpUsV2j3` | [1](https://musicbrainz.org/release/f1c657f3-8167-4d5c-86ac-b0020e49de11) [2](https://jazzinbelgium.be/en/albums/1694/we-are-the-juke) |
+
+Left out:
+
+- Bugle Blues (We Are the Juke): not in catalog / original
+- East St. Louis Toodle-Oo (We Are the Juke): not in catalog / original
+- Diga Diga Doo (We Are the Juke): not in catalog / original
+- Jammin' the Blues (We Are the Juke): not in catalog / original
+- Minnie the Moocher (A Night With the Jukes): not in catalog / original
+- Limbo Jazz (A Night With the Jukes): not in catalog / original
+- Climax Rag (A Night With the Jukes): not in catalog / original
+- I'm Fallin' in Love (Jukin' around (also single)): not in catalog (not "I've Got a Feeling I'm Falling")
+- Rock-a-Bye Basie (Jukin' around): not in catalog
+- Rehearsin' for a Nervous Breakdown (Jukin' around): not in catalog
+- What Did She Do ?; Don't Say You Don't; Jeep's Blues (The Great Juke Session): not in catalog / originals
+
+## Brooks Prumo Orchestra
+
+- MusicBrainz: https://musicbrainz.org/artist/043ae1f8-b9c7-438e-adc8-5091b916763b
+- Notes: Austin, TX swing-era dance orchestra. Session dates and personnel from the band's Bandcamp album pages. Separate MB artist "Brooks Prumo" (08a09279...) has no releases. "Twelve O'Clock Jump" (Good Bait) is not "One O'Clock Jump"; skipped. "The Theme" skipped (not in catalog).
+- Added: 13 recordings
+
+| Tune | Track | Release | Date | Spotify | Source |
+|---|---|---|---|---|---|
+| Broadway | Broadway | This Year's Kisses | 2020-02-09 | `28pjPS8qOY3gfZKft8HvU2` | [1](https://musicbrainz.org/release/89aebf12-d231-4793-bad4-1e269a28ec25) [2](https://brooksprumoorchestra.bandcamp.com/album/this-years-kisses) |
+| Dinah | Dinah | Pass the Bounce | 2017-06-18 | `7CQ7JtcvkDW53HlOiMD7zj` | [1](https://musicbrainz.org/release/8b186d6c-2093-4321-bb02-8984e60279cc) [2](https://brooksprumoorchestra.bandcamp.com/album/pass-the-bounce) |
+| Don’t Be That Way | Don't Be That Way | This Year's Kisses | 2020-02-09 | `24PqIbX6vC9yyyAC85QlMC` | [1](https://musicbrainz.org/release/89aebf12-d231-4793-bad4-1e269a28ec25) [2](https://brooksprumoorchestra.bandcamp.com/album/this-years-kisses) |
+| Good Bait | Good Bait | Good Bait | 2025-10-14 | `13g9mSriothnq6qBrc4rRn` | [1](https://musicbrainz.org/release/ab57cf70-9048-4ffd-b8bc-8eb005282cbd) [2](https://brooksprumoorchestra.bandcamp.com/album/good-bait) |
+| I Can’t Believe That You’re in Love with Me | I Can't Believe That You're in Love With Me | Pass the Bounce | 2017-06-18 | `0p9qvmkJm9urIHd3xO3t2A` | [1](https://musicbrainz.org/release/8b186d6c-2093-4321-bb02-8984e60279cc) [2](https://brooksprumoorchestra.bandcamp.com/album/pass-the-bounce) |
+| I’m Thru with Love | I'm Thru With Love | This Year's Kisses | 2020-02-09 | `3XeSE1aBQSu1hyeRNUGiG0` | [1](https://musicbrainz.org/release/89aebf12-d231-4793-bad4-1e269a28ec25) [2](https://brooksprumoorchestra.bandcamp.com/album/this-years-kisses) |
+| Jumpin’ with Symphony Sid | Jumpin' with Symphony Sid | Pass the Bounce | 2017-06-18 | `1zByfpIEbECoLI41RsMY5r` | [1](https://musicbrainz.org/release/8b186d6c-2093-4321-bb02-8984e60279cc) [2](https://brooksprumoorchestra.bandcamp.com/album/pass-the-bounce) |
+| My Blue Heaven | My Blue Heaven | Good Bait | 2025-10-14 | `6bbsRAZ0wby8l2AlqsJfr6` | [1](https://musicbrainz.org/release/ab57cf70-9048-4ffd-b8bc-8eb005282cbd) [2](https://brooksprumoorchestra.bandcamp.com/album/good-bait) |
+| Out of Nowhere | Out of Nowhere | This Year's Kisses | 2020-02-09 | `7CLiFz3IhLi8YaqaHxrmxU` | [1](https://musicbrainz.org/release/89aebf12-d231-4793-bad4-1e269a28ec25) [2](https://brooksprumoorchestra.bandcamp.com/album/this-years-kisses) |
+| Somebody Loves Me | Somebody Loves Me | This Year's Kisses | 2020-02-09 | `1b9d87upQWy5qboWAzucoo` | [1](https://musicbrainz.org/release/89aebf12-d231-4793-bad4-1e269a28ec25) [2](https://brooksprumoorchestra.bandcamp.com/album/this-years-kisses) |
+| Star Dust | Stardust | Pass the Bounce | 2017-06-18 | `4XC1G0rj2n0SzKhOwCQ7ny` | [1](https://musicbrainz.org/release/8b186d6c-2093-4321-bb02-8984e60279cc) [2](https://brooksprumoorchestra.bandcamp.com/album/pass-the-bounce) |
+| This Year’s Kisses | This Year's Kisses | This Year's Kisses | 2020-02-09 | `1gbnl708RHYy0YJ5S2oxo8` | [1](https://musicbrainz.org/release/89aebf12-d231-4793-bad4-1e269a28ec25) [2](https://brooksprumoorchestra.bandcamp.com/album/this-years-kisses) |
+| You’re Driving Me Crazy (What Did I Do?) | You're Driving Me Crazy | Good Bait | 2025-10-14 | `2wEsoemNL4H71cVkA6YCbx` | [1](https://musicbrainz.org/release/ab57cf70-9048-4ffd-b8bc-8eb005282cbd) [2](https://brooksprumoorchestra.bandcamp.com/album/good-bait) |
+
+Left out:
+
+- Twelve O'Clock Jump (Good Bait): different tune from One O'Clock Jump
+- other tracks (Bolero at the Savoy, Benny's Bugle, Swing Brother Swing, Esquire Bounce, originals, etc.) (various): not in catalog / original
+
+## Le Dancing Pepa Swing Band
+
+- MusicBrainz: https://musicbrainz.org/artist/d53d8206-943e-4cd9-9187-0a6b40fa7529
+- Notes: Valencian band active since 2014; MB has only Hat'n dace and Black Coffee - White Pepper. Gap pass (Bandcamp + Spotify): Dancin' in Storyville (2020), Balboa Lovers (2021), Fast Feet Society (2026), singles. Bandcamp dates supersede MB/Spotify conflicts (Hat'n dace 2018-04-09; Black Coffee 2016-04-26).
+- Added: 26 recordings
+
+| Tune | Track | Release | Date | Spotify | Source |
+|---|---|---|---|---|---|
+| ’Tis Autumn | 'Tis Autumn | Fast Feet Society | 2026-08-25 (release) | `2OysvCoy9SLDi5kXxD1A4o` | [1](https://ledancingpepaswingband.bandcamp.com/album/fast-feet-society) [2](https://open.spotify.com/album/0viZEBUFXAfXuvtSVp5SRO) |
+| Between the Devil and the Deep Blue Sea | Between the Devil and the Deep Blue Sea | Fast Feet Society | 2026-08-25 (release) | `5Gdr66IrxWhQZrWQdVwKj3` | [1](https://ledancingpepaswingband.bandcamp.com/album/fast-feet-society) [2](https://open.spotify.com/album/0viZEBUFXAfXuvtSVp5SRO) |
+| Black Coffee | Black Coffee | Black Coffee - White Pepper | 2016-04-26 (release) | `4ypGZinD34LM5J13MFy7Mj` | [1](https://ledancingpepaswingband.bandcamp.com/album/black-coffee-white-pepper) [2](https://musicbrainz.org/release/60a3f7c3-4497-48e9-b76e-8335bee2c6b0) [3](https://musicbrainz.org/artist/d53d8206-943e-4cd9-9187-0a6b40fa7529) |
+| Blue Lou | Blue Lou | Fast Feet Society | 2026-08-25 (release) | `73W4IKj1RVc1hEqRoSJ2wb` | [1](https://ledancingpepaswingband.bandcamp.com/album/fast-feet-society) [2](https://open.spotify.com/album/0viZEBUFXAfXuvtSVp5SRO) |
+| Do You Know What It Means to Miss New Orleans | Do You Know What It Means to Miss New Orleans | Dancin' in Storyville | 2020-02-21 (release) | `4J7gB0YIAMgpojinPA1TYL` | [1](https://ledancingpepaswingband.bandcamp.com/album/dancin-in-storyville) [2](https://syncopatedtimes.com/le-dancing-pepa-dancin-in-storyville/) [3](https://open.spotify.com/album/1cCTlGRow16R0dKlUtoeie) |
+| Easy Does It | Easy Does It | Dancin' in Storyville | 2020-02-21 (release) | `2CDNesLBgTisjCiZZvmIxm` | [1](https://ledancingpepaswingband.bandcamp.com/album/dancin-in-storyville) [2](https://syncopatedtimes.com/le-dancing-pepa-dancin-in-storyville/) [3](https://open.spotify.com/album/1cCTlGRow16R0dKlUtoeie) |
+| Flying Home | Flying Home | Hat'n dace | 2018-04-09 (release) | `0sDMiN3ekRyRPJoj8uqxgD` | [1](https://ledancingpepaswingband.bandcamp.com/album/hatn-dace) [2](https://musicbrainz.org/release/2382bed2-063a-4243-b6c2-383f851413f6) [3](https://musicbrainz.org/artist/d53d8206-943e-4cd9-9187-0a6b40fa7529) |
+| I Can’t Believe That You’re in Love with Me | I Can't Believe That You're in Love with Me | Dancin' in Storyville | 2020-02-21 (release) | `6ZUyQmuIWQ8E8YH2ApudCr` | [1](https://ledancingpepaswingband.bandcamp.com/album/dancin-in-storyville) [2](https://syncopatedtimes.com/le-dancing-pepa-dancin-in-storyville/) [3](https://open.spotify.com/album/1cCTlGRow16R0dKlUtoeie) |
+| I’m Gonna Sit Right Down and Write Myself a Letter | I'm Gonna Sit Right Down and Write Myself a Letter | Black Coffee - White Pepper | 2016-04-26 (release) | `3cA9ms2N68nDJKn2EBKphP` | [1](https://ledancingpepaswingband.bandcamp.com/album/black-coffee-white-pepper) [2](https://musicbrainz.org/release/60a3f7c3-4497-48e9-b76e-8335bee2c6b0) [3](https://musicbrainz.org/artist/d53d8206-943e-4cd9-9187-0a6b40fa7529) |
+| Indiana (Back Home Again in Indiana) | Back Home Again in Indiana | Hat'n dace | 2018-04-09 (release) | `4yWUSLKULTlD83DpdLbhSS` | [1](https://ledancingpepaswingband.bandcamp.com/album/hatn-dace) [2](https://musicbrainz.org/release/2382bed2-063a-4243-b6c2-383f851413f6) [3](https://musicbrainz.org/artist/d53d8206-943e-4cd9-9187-0a6b40fa7529) |
+| Isn’t It Romantic | Isn't It Romantic | Hat'n dace | 2018-04-09 (release) | `7kM6auUeHdQkB37xGpm99g` | [1](https://ledancingpepaswingband.bandcamp.com/album/hatn-dace) [2](https://musicbrainz.org/release/2382bed2-063a-4243-b6c2-383f851413f6) [3](https://musicbrainz.org/artist/d53d8206-943e-4cd9-9187-0a6b40fa7529) |
+| It Don’t Mean a Thing (If It Ain’t Got That Swing) | It Don't Mean a Thing | Black Coffee - White Pepper | 2016-04-26 (release) | `3SLMXoTTNnqvLCwL92Exet` | [1](https://ledancingpepaswingband.bandcamp.com/album/black-coffee-white-pepper) [2](https://musicbrainz.org/release/60a3f7c3-4497-48e9-b76e-8335bee2c6b0) [3](https://musicbrainz.org/artist/d53d8206-943e-4cd9-9187-0a6b40fa7529) |
+| Jive at Five | Jive at Five | Fast Feet Society | 2026-08-25 (release) | `48eDFVi7OWP9MzPwqplHk1` | [1](https://ledancingpepaswingband.bandcamp.com/album/fast-feet-society) [2](https://open.spotify.com/album/0viZEBUFXAfXuvtSVp5SRO) |
+| Jumpin’ At the Woodside | Jumpin' at the Woodside | Dancin' in Storyville | 2020-02-21 (release) | `2RHBwRmjBNSgNZs6rLN1Jm` | [1](https://ledancingpepaswingband.bandcamp.com/album/dancin-in-storyville) [2](https://syncopatedtimes.com/le-dancing-pepa-dancin-in-storyville/) [3](https://open.spotify.com/album/1cCTlGRow16R0dKlUtoeie) |
+| Love for Sale | Love for Sale | Fast Feet Society | 2026-08-25 (release) | `0xBOpQHXxkiDsLaCJsHpCM` | [1](https://ledancingpepaswingband.bandcamp.com/album/fast-feet-society) [2](https://open.spotify.com/album/0viZEBUFXAfXuvtSVp5SRO) |
+| Love You Madly | Love You Madly | Hat'n dace | 2018-04-09 (release) | `4vWsnfu6B96Uo0zowAHLwg` | [1](https://ledancingpepaswingband.bandcamp.com/album/hatn-dace) [2](https://musicbrainz.org/release/2382bed2-063a-4243-b6c2-383f851413f6) [3](https://musicbrainz.org/artist/d53d8206-943e-4cd9-9187-0a6b40fa7529) |
+| Mack the Knife | Mack the Knife | Hat'n dace | 2018-04-09 (release) | `28AtVbH1Vor1gl6hJVcmjn` | [1](https://ledancingpepaswingband.bandcamp.com/album/hatn-dace) [2](https://musicbrainz.org/release/2382bed2-063a-4243-b6c2-383f851413f6) [3](https://musicbrainz.org/artist/d53d8206-943e-4cd9-9187-0a6b40fa7529) |
+| On the Sunny Side of the Street | On the Sunny Side of the Street | Dancin' in Storyville | 2020-02-21 (release) | `2bEcu21txIEugq5APeozXz` | [1](https://ledancingpepaswingband.bandcamp.com/album/dancin-in-storyville) [2](https://syncopatedtimes.com/le-dancing-pepa-dancin-in-storyville/) [3](https://open.spotify.com/album/1cCTlGRow16R0dKlUtoeie) |
+| Softly As in a Morning Sunrise | Softly as in a Morning Sunrise | Balboa Lovers | 2021-05-31 (release) | `3BECZiqVCZGh9aREDT7h2B` | [1](https://ledancingpepaswingband.bandcamp.com/album/balboa-lovers) [2](https://open.spotify.com/album/0JUmWjimbE9syLsvFPbieC) |
+| Solitude | Solitude | Hat'n dace | 2018-04-09 (release) | `6IgXWPl3g4NAL1y4BfqknO` | [1](https://ledancingpepaswingband.bandcamp.com/album/hatn-dace) [2](https://musicbrainz.org/release/2382bed2-063a-4243-b6c2-383f851413f6) [3](https://musicbrainz.org/artist/d53d8206-943e-4cd9-9187-0a6b40fa7529) |
+| Stars Fell on Alabama | Stars Fell on Alabama | Fast Feet Society | 2026-08-25 (release) | `2a06bXNyaTk0Gi3cdWGo5s` | [1](https://ledancingpepaswingband.bandcamp.com/album/fast-feet-society) [2](https://open.spotify.com/album/0viZEBUFXAfXuvtSVp5SRO) |
+| Stuffy | Stuffy | Fast Feet Society | 2026-08-25 (release) | `3lfG9dkbFdlTySXB0qlISj` | [1](https://ledancingpepaswingband.bandcamp.com/album/fast-feet-society) [2](https://open.spotify.com/album/0viZEBUFXAfXuvtSVp5SRO) |
+| Take the "A" Train | Take the "A" Train | Black Coffee - White Pepper | 2016-04-26 (release) | `6wRS3kcKEdzWgxb09cB6La` | [1](https://ledancingpepaswingband.bandcamp.com/album/black-coffee-white-pepper) [2](https://musicbrainz.org/release/60a3f7c3-4497-48e9-b76e-8335bee2c6b0) [3](https://musicbrainz.org/artist/d53d8206-943e-4cd9-9187-0a6b40fa7529) |
+| The Mooche | The Mooche | Black Coffee - White Pepper | 2016-04-26 (release) | `184K3fQdaJa49vy7o7R5bG` | [1](https://ledancingpepaswingband.bandcamp.com/album/black-coffee-white-pepper) [2](https://musicbrainz.org/release/60a3f7c3-4497-48e9-b76e-8335bee2c6b0) [3](https://musicbrainz.org/artist/d53d8206-943e-4cd9-9187-0a6b40fa7529) |
+| Things Ain’t What They Used to Be | Things Ain't What They Used to Be | Hat'n dace | 2018-04-09 (release) | `3zkfsH7af88dmHaRXr9fAS` | [1](https://ledancingpepaswingband.bandcamp.com/album/hatn-dace) [2](https://musicbrainz.org/release/2382bed2-063a-4243-b6c2-383f851413f6) [3](https://musicbrainz.org/artist/d53d8206-943e-4cd9-9187-0a6b40fa7529) |
+| Undecided | Undecided | Fast Feet Society | 2026-08-25 (release) | `4uXZFXql9bXrzWDliqASRh` | [1](https://ledancingpepaswingband.bandcamp.com/album/fast-feet-society) [2](https://open.spotify.com/album/0viZEBUFXAfXuvtSVp5SRO) |
+
+Left out:
+
+- Kinda Dukish Rockin' in Rhythm (Hat'n dace): Ellington-style medley/composite title, unconfirmed it is Rockin' in Rhythm
+- other tracks (Digga Digga Doo, Splanky, Dippermouth Blues, Down by the Riverside, Bourbon Street Parade, originals) (various): not in catalog / original
+- Rock-a-Bye Basie; Better Go; Big John's Special; Bean Soup; Achtung; Dickie's Dream; Illinois Goes to Chicago; Jacquet in the Box (Fast Feet Society): not in catalog / originals
+- Who Walks in When I Walk Out; Blues in Hoss' Flat; A Smooth One; Jammin' in Swingville; Duke's in Bed; You Got to Pay; That Warm Feeling; Castle Rock (Dancin' in Storyville): not in catalog / originals
+- Balboa Rhapsody; Bouncing Bubble; Ducks Rhythm; Train from Chattanooga (Balboa Lovers): not in catalog (Train from Chattanooga is not Chattanooga Choo Choo)
+- Falling for You Like Snow (single): not in catalog
+
 ## Swing Shouters
 
 - MusicBrainz: https://musicbrainz.org/artist/15108849-d5b0-4941-b304-129687f97aad

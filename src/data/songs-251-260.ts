@@ -671,6 +671,18 @@ export const songs: Song[] = [
         sources: ['https://musicbrainz.org/release/a5168279-7ee5-4d8a-808c-95eb20d48ede'],
       },
       {
+        id: 'flying-home--le-dancing-pepa-swing-2018',
+        spotifyId: '0sDMiN3ekRyRPJoj8uqxgD',
+        performer: 'Le Dancing Pepa Swing Band',
+        recorded: '2018-04-09',
+        dateIsRelease: true,
+        originalRelease: 'Hat’n dace, 2018',
+        genre: 'Swing (modern)',
+        style: 'Lindy-hop / balboa dance band (Valencia), Ellington/Basie repertoire',
+        note: 'No session date found; original album release 2018-04-09 per Bandcamp (Spotify shows 2017-05-15). Personnel not verified for this album; 2:58.',
+        sources: ['https://ledancingpepaswingband.bandcamp.com/album/hatn-dace', 'https://musicbrainz.org/release/2382bed2-063a-4243-b6c2-383f851413f6', 'https://musicbrainz.org/artist/d53d8206-943e-4cd9-9187-0a6b40fa7529'],
+      },
+      {
         id: 'flying-home--schwings-2018',
         spotifyId: '1hyqOJBEHcy64MI9BEwy8N',
         performer: 'The Schwings Band',

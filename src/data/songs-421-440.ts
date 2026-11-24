@@ -1693,6 +1693,18 @@ export const songs: Song[] = [
         note: 'Bandcamp gives a June 2011 recording at Ivry-sur-Seine but a January 2011 release date (inconsistent), so only the year is used; Spotify lists 2012-02-18; 2:48.',
         sources: ['https://hotsugarband.bandcamp.com/album/swing-for-dancers', 'https://musicbrainz.org/release/e249c3a6-828f-4b11-8b79-1faa34ff6e92'],
       },
+      {
+        id: 'jumpin-at-the-woodside--le-dancing-pepa-swing-2020',
+        spotifyId: '2RHBwRmjBNSgNZs6rLN1Jm',
+        performer: 'Le Dancing Pepa Swing Band',
+        recorded: '2020-02-21',
+        dateIsRelease: true,
+        originalRelease: 'Dancin’ in Storyville, 2020',
+        genre: 'Swing (modern)',
+        style: 'Lindy-hop / balboa dance band (Valencia), Ellington/Basie repertoire',
+        note: 'No session date found; original album release 2020-02-21 per Bandcamp. Personnel not stated; 2:52.',
+        sources: ['https://ledancingpepaswingband.bandcamp.com/album/dancin-in-storyville', 'https://syncopatedtimes.com/le-dancing-pepa-dancin-in-storyville/', 'https://open.spotify.com/album/1cCTlGRow16R0dKlUtoeie'],
+      },
     ],
   },
 

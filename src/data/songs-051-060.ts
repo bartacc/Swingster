@@ -704,6 +704,18 @@ export const songs: Song[] = [
         note: '4:31.',
         sources: ['https://musicbrainz.org/release/6ae4ee2c-9b50-4436-9f3a-1f8fbd26cf87'],
       },
+      {
+        id: 'on-the-sunny-side-of-the-street--le-dancing-pepa-swing-2020',
+        spotifyId: '2bEcu21txIEugq5APeozXz',
+        performer: 'Le Dancing Pepa Swing Band',
+        recorded: '2020-02-21',
+        dateIsRelease: true,
+        originalRelease: 'Dancin’ in Storyville, 2020',
+        genre: 'Swing (modern)',
+        style: 'Lindy-hop / balboa dance band (Valencia), Ellington/Basie repertoire',
+        note: 'No session date found; original album release 2020-02-21 per Bandcamp. Personnel not stated; 3:31.',
+        sources: ['https://ledancingpepaswingband.bandcamp.com/album/dancin-in-storyville', 'https://syncopatedtimes.com/le-dancing-pepa-dancin-in-storyville/', 'https://open.spotify.com/album/1cCTlGRow16R0dKlUtoeie'],
+      },
     ],
   },
 
