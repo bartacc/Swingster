@@ -23,6 +23,18 @@
 import { mkdirSync, readFileSync, rmSync, statSync, writeFileSync, appendFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { spawnSync } from 'node:child_process';
+
+// Node's built-in fetch ignores HTTPS_PROXY unless NODE_USE_ENV_PROXY=1 is set at startup (Node 22.21+).
+// Where a proxy is configured (for example a sandbox that adds the Spotify credentials to proxied requests),
+// run the script again with it set, so every request goes through the proxy. Without a proxy nothing changes.
+if ((process.env.HTTPS_PROXY || process.env.https_proxy) && !process.env.NODE_USE_ENV_PROXY) {
+  const r = spawnSync(process.execPath, [...process.execArgv, ...process.argv.slice(1)], {
+    stdio: 'inherit',
+    env: { ...process.env, NODE_USE_ENV_PROXY: '1' },
+  });
+  process.exit(r.status ?? 1);
+}
 
 const DIR = join(tmpdir(), 'swingster-spotify');
 const LOCK = join(DIR, 'lock');

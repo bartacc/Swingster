@@ -17,7 +17,8 @@ Then press **Next tune**. Within a browser session, the same recording never pla
 ## Running it
 
 Requirements: Node 20+ and a **Spotify Premium** account. The Web Playback SDK only streams for
-Premium users.
+Premium users. The catalog scripts (`npm run tracks:*`) need Node 22.21+. They read `.env` when it exists,
+otherwise the credentials already set in the environment.
 
 1. Create an app at <https://developer.spotify.com/dashboard>, enable **Web Playback SDK** and
    **Web API**, and add the redirect URI `http://127.0.0.1:5173/callback`. Spotify no longer accepts
@@ -142,6 +143,9 @@ Every recording has a `genre`, which must be one of the `GENRES` listed in `src/
   is Swing, Chet Baker singing is Cool jazz. Recordings described as vocal jazz, vocal pop, crooner or
   vocalese are Vocal jazz.
 - Dance and sweet bands recorded before 1930 are Early jazz; from 1930 on they are Swing.
+- Today's swing-dance bands, which play 1920s–1940s style for Lindy hop and balboa dancers (Gordon Webster,
+  Jonathan Stout and his Campus Five, Naomi & Her Handsome Devils and others), are Swing (modern), unless an
+  arrangement is clearly in another genre, such as a Latin-rhythm one.
 - Afro-Cuban, mambo, bossa nova and other Latin-rhythm jazz is Latin jazz; bossa nova sung by a singer
   is Vocal jazz.
 - When a style names two genres ("Bebop / hard bop"), the first one wins.
@@ -191,6 +195,8 @@ request through `scripts/spotify-throttle.mjs`, shared by all running scripts:
 - a long rate-limit response stops every script instead of retrying;
 - access tokens are renewed when they expire (they last an hour);
 - a dropped connection is retried after a minute instead of ending the run;
+- when `HTTPS_PROXY` is set, a script restarts itself with `NODE_USE_ENV_PROXY=1` so Node's `fetch` uses
+  the proxy (Node 22.21+; otherwise `fetch` ignores it);
 - every track a request returns is cached, so `tracks:verify` asks Spotify only about tracks that no
   search has returned. Set `SPOTIFY_NO_CACHE=1` to check everything live.
 
