@@ -8,6 +8,7 @@ import { songs as rawSongs } from './data/songs.ts';
 export const GENRES = [
   'Early jazz',
   'Swing',
+  'Swing (modern)',
   'Bebop',
   'Latin jazz',
   'Cool jazz',
