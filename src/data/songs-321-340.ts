@@ -566,6 +566,18 @@ export const songs: Song[] = [
         note: 'Cut in December 1961 (16th for the title track, per the album’s session list).',
         sources: ['https://en.wikipedia.org/wiki/Blue_%26_Sentimental'],
       },
+      {
+        id: 'blue-and-sentimental--heart-of-dixie-2026',
+        spotifyId: '27E4t6W8xr4Tnd5w9YV868',
+        performer: 'Heart of Dixie',
+        recorded: '2026-09-11',
+        dateIsRelease: true,
+        originalRelease: 'Get on Board with Heart of Dixie, 2026',
+        genre: 'Swing (modern)',
+        style: 'Brno swing-dance orchestra, Count Basie-style repertoire (vocal/instrumental)',
+        note: 'Not on MusicBrainz. No session date or other-source date found; 2026-09-11 is Spotify’s release date for the band’s own original album (the tune also appeared as a single in some cases); 3:23.',
+        sources: ['https://open.spotify.com/album/6fFhuNcwBJaCWr6CgG7VMZ'],
+      },
     ],
   },
 

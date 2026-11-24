@@ -911,6 +911,18 @@ export const songs: Song[] = [
         note: '3:12.',
         sources: ['https://musicbrainz.org/release/7d0a6238-3075-4f21-b2b1-15f56090983d'],
       },
+      {
+        id: 'jive-at-five--heart-of-dixie-2020',
+        spotifyId: '5SSc9JjUALRTHiZUqiB59r',
+        performer: 'Heart of Dixie',
+        recorded: '2020-11-11',
+        dateIsRelease: true,
+        originalRelease: 'In Love with Basie, 2020',
+        genre: 'Swing (modern)',
+        style: 'Brno swing-dance orchestra, Count Basie-style repertoire (vocal/instrumental)',
+        note: 'Not on MusicBrainz. No session date or other-source date found; 2020-11-11 is Spotify’s release date for the band’s own original album. Bonus track; 4:01.',
+        sources: ['https://open.spotify.com/album/78E8wS64Ln0GleIUgEAOP3', 'https://musicbrainz.org/artist/89b15809-8e2a-4d75-af53-bf8364477f4b'],
+      },
     ],
   },
 

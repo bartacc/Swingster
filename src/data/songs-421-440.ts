@@ -1681,6 +1681,18 @@ export const songs: Song[] = [
         note: '3:30.',
         sources: ['https://musicbrainz.org/release/8ccd6510-c4c5-4056-b695-8aea61e01b32'],
       },
+      {
+        id: 'jumpin-at-the-woodside--hot-sugar-2011',
+        spotifyId: '4ujBbdvX0EU71IOLxWLHZS',
+        performer: 'Hot Sugar Band',
+        recorded: '2011',
+        location: 'Ivry-sur-Seine, France',
+        originalRelease: 'Swing for Dancers, 2011',
+        genre: 'Swing (modern)',
+        style: 'Paris lindy-hop dance band, small-group swing (1920s-40s repertoire)',
+        note: 'Bandcamp gives a June 2011 recording at Ivry-sur-Seine but a January 2011 release date (inconsistent), so only the year is used; Spotify lists 2012-02-18; 2:48.',
+        sources: ['https://hotsugarband.bandcamp.com/album/swing-for-dancers', 'https://musicbrainz.org/release/e249c3a6-828f-4b11-8b79-1faa34ff6e92'],
+      },
     ],
   },
 

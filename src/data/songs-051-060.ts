@@ -1090,6 +1090,18 @@ export const songs: Song[] = [
         note: '4:10.',
         sources: ['https://musicbrainz.org/release/bec01336-a23e-4473-a0e7-938b272f7bb7'],
       },
+      {
+        id: 'perdido--heart-of-dixie-2026',
+        spotifyId: '4U48fCKnYDOpV0tsGMA2nP',
+        performer: 'Heart of Dixie',
+        recorded: '2026-09-11',
+        dateIsRelease: true,
+        originalRelease: 'Get on Board with Heart of Dixie, 2026',
+        genre: 'Swing (modern)',
+        style: 'Brno swing-dance orchestra, Count Basie-style repertoire (vocal/instrumental)',
+        note: 'Not on MusicBrainz. No session date or other-source date found; 2026-09-11 is Spotify’s release date for the band’s own original album (the tune also appeared as a single in some cases). Bonus track; 3:42.',
+        sources: ['https://open.spotify.com/album/6fFhuNcwBJaCWr6CgG7VMZ'],
+      },
     ],
   },
 

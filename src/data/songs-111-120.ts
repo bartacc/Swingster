@@ -972,6 +972,18 @@ export const songs: Song[] = [
         note: 'Only the year is given because the album was made on May 29, June 24 and June 26, 1958 and the article does not assign this track to one of them.',
         sources: [WIKI('Frank_Sinatra_Sings_for_Only_the_Lonely')],
       },
+      {
+        id: 'goodbye--heart-of-dixie-2026',
+        spotifyId: '6T2tWDQorn13yDtAJrJAOk',
+        performer: 'Heart of Dixie',
+        recorded: '2026-09-11',
+        dateIsRelease: true,
+        originalRelease: 'Get on Board with Heart of Dixie, 2026',
+        genre: 'Swing (modern)',
+        style: 'Brno swing-dance orchestra, Count Basie-style repertoire (vocal/instrumental)',
+        note: 'Not on MusicBrainz. No session date or other-source date found; 2026-09-11 is Spotify’s release date for the band’s own original album (the tune also appeared as a single in some cases). Assumed to be the Gordon Jenkins "Goodbye" (Benny Goodman/Basie closing theme); 3:22.',
+        sources: ['https://open.spotify.com/album/6fFhuNcwBJaCWr6CgG7VMZ'],
+      },
     ],
   },
 

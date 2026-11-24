@@ -1115,6 +1115,18 @@ export const songs: Song[] = [
         style: 'Hard bop piano trio',
         sources: [CJS('blue-skies')],
       },
+      {
+        id: 'blue-skies--miss-mikey-may-2020',
+        spotifyId: '40TY1QS0SIAe8NfS9Dtggz',
+        performer: 'Miss Mikey May & The Organ Grinders',
+        recorded: '2020-04-18',
+        dateIsRelease: true,
+        originalRelease: 'Play On, 2020',
+        genre: 'Swing (modern)',
+        style: 'Prague organ-led swing/blues band with female vocalist (vocal)',
+        note: 'Album not on MusicBrainz. No session or other-source date found; 2020-04-18 is Spotify’s release date for the band’s own original album; 4:30.',
+        sources: ['https://open.spotify.com/album/4nndiG3hUzzAQkHfU2jVnU'],
+      },
     ],
   },
 

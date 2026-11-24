@@ -705,6 +705,18 @@ export const songs: Song[] = [
           'https://dippermouth.blogspot.com/2014/01/75-years-of-jeepers-creepers.html',
         ],
       },
+      {
+        id: 'jeepers-creepers--heart-of-dixie-2020',
+        spotifyId: '233gHlnvr1J0e1h0b9oCgD',
+        performer: 'Heart of Dixie',
+        recorded: '2020-11-11',
+        dateIsRelease: true,
+        originalRelease: 'In Love with Basie, 2020',
+        genre: 'Swing (modern)',
+        style: 'Brno swing-dance orchestra, Count Basie-style repertoire (vocal/instrumental)',
+        note: 'Not on MusicBrainz. No session date or other-source date found; 2020-11-11 is Spotify’s release date for the band’s own original album; 3:13.',
+        sources: ['https://open.spotify.com/album/78E8wS64Ln0GleIUgEAOP3', 'https://musicbrainz.org/artist/89b15809-8e2a-4d75-af53-bf8364477f4b'],
+      },
     ],
   },
 

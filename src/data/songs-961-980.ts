@@ -1590,6 +1590,18 @@ export const songs: Song[] = [
         sources: ['https://jazzdisco.org/teddy-wilson/catalog'],
       },
       {
+        id: 'wham--hot-sugar-2014',
+        spotifyId: '7dZiEh7YG66VRsIga6DlHo',
+        performer: 'Hot Sugar Band',
+        recorded: '2014',
+        dateIsRelease: true,
+        originalRelease: 'Are You in Shape?, 2014',
+        genre: 'Swing (modern)',
+        style: 'Paris lindy-hop dance band, small-group swing (1920s-40s repertoire)',
+        note: 'No session date found. Bandcamp lists 2014-01-03; Spotify 2014-12-19 (reissue-style date), MusicBrainz 2014: only the year agrees. Assumed to be the Lunceford tune "Wham"; 3:16.',
+        sources: ['https://hotsugarband.bandcamp.com/album/are-you-in-shape-2', 'https://musicbrainz.org/release/66651151-155c-40d9-b331-758856d5a08b'],
+      },
+      {
         id: 'wham--naomi-2014',
         spotifyId: '56xrH8Hbioe85DVxAYn0a5',
         performer: 'Naomi & Her Handsome Devils',
