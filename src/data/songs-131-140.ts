@@ -12,6 +12,8 @@
 //   credited artist, album (original release or a label/chronological compilation) and track length fit the
 //   documented session. Spotify release dates are never used as the recording date. The matching results
 //   are listed under "Spotify matching" in research/first-recordings-131-140.md.
+// - Top-up pass (Nov 2026): more versions added for the thin tunes from a second Spotify search; see "Top-up pass" in research/first-recordings-131-140.md.
+
 
 import type { Song } from '../catalog.ts';
 import { CJS, WIKI, cjs, wiki } from './helpers.ts';
@@ -722,6 +724,30 @@ export const songs: Song[] = [
         style: 'Vocal–piano duo',
         sources: [WIKI('The_Tony_Bennett/Bill_Evans_Album')],
       },
+      {
+        id: 'days-of-wine-and-roses--andy-williams-1963',
+        spotifyId: '4OHrsuYc7zxQqnGcZz4mig',
+        performer: 'Andy Williams',
+        recorded: '1963-03',
+        dateIsRelease: true,
+        originalRelease: 'Columbia 42674 (single)',
+        genre: 'Vocal jazz',
+        style: 'Pop vocal hit',
+        note: 'The articles give no session date, so the March 1963 single release is used; the album followed in April 1963.',
+        sources: [WIKI('Days_of_Wine_and_Roses_(song)'), WIKI('Days_of_Wine_and_Roses_and_Other_TV_Requests')],
+      },
+      {
+        id: 'days-of-wine-and-roses--vince-guaraldi-bola-sete-1963',
+        spotifyId: '5h98c4dmfZcpHx7bXmm8DP',
+        performer: 'Vince Guaraldi and Bola Sete',
+        recorded: '1963-08',
+        location: 'San Francisco',
+        originalRelease: 'Vince Guaraldi, Bola Sete and Friends (Fantasy)',
+        genre: 'Latin jazz',
+        style: 'Piano and guitar duo',
+        note: 'Recorded at Fantasy’s studio in August 1963; it came out as a single too.',
+        sources: [WIKI('Vince_Guaraldi,_Bola_Sete_and_Friends')],
+      },
     ],
   },
 
@@ -1118,6 +1144,42 @@ export const songs: Song[] = [
         style: 'Latin jazz',
         sources: [WIKI('Uno_Dos_Tres_1%E2%80%A22%E2%80%A23')],
       },
+      {
+        id: 'i-remember-clifford--kenny-dorham-1958',
+        spotifyId: '7FMl0yC7LikopnyHlbUkPE',
+        performer: 'Kenny Dorham',
+        recorded: '1958',
+        dateIsRelease: true,
+        originalRelease: 'This Is the Moment! (Riverside)',
+        genre: 'Hard bop',
+        style: 'Hard bop ballad',
+        note: 'The album article gives July 7 and August 15, 1958 in one place and May 27, 1957 for three tracks in another, so the 1958 release year is used.',
+        sources: [WIKI('This_Is_the_Moment!'), WIKI('I_Remember_Clifford_(song)')],
+      },
+      {
+        id: 'i-remember-clifford--milt-jackson-1958',
+        spotifyId: '40yoLUqdipX0CfCJ3OX4zq',
+        performer: 'Milt Jackson',
+        recorded: '1958-12',
+        location: 'New York',
+        originalRelease: 'Bags’ Opus (United Artists)',
+        genre: 'Hard bop',
+        style: 'Hard bop with Benny Golson and Art Farmer',
+        note: 'Recorded at Nola’s Penthouse on December 28 and 29, 1958.',
+        sources: [WIKI('Bags%27_Opus')],
+      },
+      {
+        id: 'i-remember-clifford--art-blakey-1958',
+        spotifyId: '5H5B31eSz9Z1ebuSIccj9O',
+        performer: 'Art Blakey and the Jazz Messengers',
+        recorded: '1958',
+        location: 'Paris',
+        originalRelease: '1958 – Paris Olympia (Fontana)',
+        genre: 'Hard bop',
+        style: 'Live Jazz Messengers with Lee Morgan',
+        note: 'Recorded live at the Olympia; the article lists November 22 and December 17, 1958, and a radio database puts this track on November 22, so only the year is given.',
+        sources: [WIKI('1958_%E2%80%93_Paris_Olympia')],
+      },
     ],
   },
 
@@ -1377,6 +1439,18 @@ export const songs: Song[] = [
         genre: 'Soul jazz',
         style: 'Organ with big band',
         sources: [WIKI('Bashin\'')],
+      },
+      {
+        id: 'in-a-mellotone--oscar-peterson-1968',
+        spotifyId: '28ChOs4YqLYx9qcl92OsIX',
+        performer: 'Oscar Peterson Trio',
+        recorded: '1968-04',
+        location: 'Villingen',
+        originalRelease: 'Mellow Mood (MPS, 1969)',
+        genre: 'Mainstream jazz',
+        style: 'Piano trio',
+        note: 'From the April 1968 Villingen sessions; Spotify carries this take on the later Exclusively for My Friends series.',
+        sources: [WIKI('Mellow_Mood')],
       },
     ],
   },

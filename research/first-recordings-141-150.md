@@ -331,3 +331,9 @@ None; the search finished without DAILY CAP.
 ## Top-up pass (Nov 2026)
 
 First recordings checked, none replaced. Pending (query lines not yet run, Spotify block): 142-01..04, 144-01..04, 147-01..04, 148-01..05. #142, #144, #147 and #148 are unchanged until then. Candidate notes: `.matching/topup/111-150/candidates.md`.
+
+Update (query lines now run): the "Pending" note above is resolved.
+- **#142 Sweet and Lovely (+2, now 8):** Mulligan Meets Monk 1957-08 (7:17), Lou Donaldson *Lush Life* 1967-01-20 (5:58 CD bonus track, first issued 1980). Left out: Mulligan Sextet 1955-10-22 (Spotify 5:05, but the album article lists 2:40 and no longer edition, so a different take or release; removed on recheck); Ella *Sweet Songs for Swingers* (sessions 1958-11-24 / 1959-07-11, no track date or release date read).
+- **#144 Old Folks (+4, now 10):** Max Roach 1958-11-04 (4:22), Jarrett *The Cure* 1990-04-21 (11:18), Pat Metheny 1989-12-21 (6:36), Ernestine Anderson 1980-08 (7:13; some listings say 1981, ECU catalog and AllMusic say Aug 1980).
+- **#147 Like Someone in Love (+4, now 9):** Ella 1957-10 (3:10), Art Farmer 1958-09 (5:57), Dolphy/Little 1961-07-16 (19:56; album article lists 19:58 for the original Vol. 2 LP, recorded 16 July 1961, so it matches), Björk *Debut* (4:33, release 1993-07-05 with `dateIsRelease`).
+- **#148 C Jam Blues (+2, now 6):** Mingus Carnegie Hall 1974-01-19 (24:39), Clark Terry *Duke with a Difference* 1957 (3:04). Left out: Ellington 1942 (only later remakes), Doggett (no album match), Miller/NHOP (2020 album, no date).
