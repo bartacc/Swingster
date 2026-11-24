@@ -297,3 +297,63 @@ Living* (1963–65 sessions), Ella Fitzgerald (JS: 1965), Charles McPherson *Liv
 - Billie Holiday with the Esquire All-Stars, "Do Nothin'" (1944-01-18): a concert recording; not
   pursued.
 - The Marcels, "Blue Moon": CJS gives only "1960.??.??" for the session.
+
+## Spotify matching
+
+Done on 2026-11-10/11 in two search batches (72 query lines; the first stopped on a rate limit after
+line 41, the second ran the 30 remaining lines). Tracks were accepted only when title, credited artist,
+album and length fit the documented session. Spotify release dates (reissues) were never used as
+`recorded`.
+
+### 91. My Romance (7 matched)
+- Matched: Braff/Larkins, *Two by Two* (3:29); Red Garland Trio, *A Garland of Red* (6:48); Ella Fitzgerald, Rodgers and Hart Song Book (3:45); Gene Ammons, *Boss Tenor* (4:16); Bill Evans Trio, *Waltz for Debby* take 1 (7:11); Webster/Edison, *Ben and Sweets* (4:14); Hampton Hawes Trio, *The Seance* (live; the Spotify title says April 30 and May 1, 1966, CJS says 04-30).
+- Left out: Whiteman/Novis/Grafton 1936 (only a 2:23 Whiteman track with no vocalists credited, shorter than a Victor side of this kind; doubtful).
+
+### 92. Things Ain't What They Used to Be (4 matched)
+- Matched: Hodges 1941 (*The Great Ellington Units*, 3:41, first recording); Mingus, *Mingus Dynasty* (7:35); Cecil Taylor, *Jumpin' Punkins* (8:56); Ellington/Ray Brown, *This One's for Blanton* (3:56).
+- Left out: Oscar Peterson Jam, Montreux '77 (only a 13:02 track on a different Peterson album, not the *Montreux '77* album).
+
+### 93. Do Nothin' Till You Hear from Me (5 matched)
+- Matched: Ellington "Concerto for Cootie" 1940 (*Never No Lament*, 3:18, first); Woody Herman 1943 (*The Turning Point*, 3:29; compilation, moderately confident); Oscar Peterson Trio (*Plays Duke Ellington*, 2:48); Ella Fitzgerald (*Ellington Song Book*, 7:42, longer than the expected 3:30-5:00 but the album is the documented source); Mingus (*Pre-Bird*, 3:39).
+- Left out: Ellington/Hibbler 1947 (only an unclear compilation, *Best of the Vocal*); Kenton, Cole Trio, Kelly, Armstrong/Ellington (not queried).
+
+### 94. Blue Moon (6 matched)
+- Matched: Casa Loma (*The Big Broadcast, Vol. 6*, 3:12); Trumbauer (*Complete Jazz Series 1932-1936*, track titled 11-20-34, 3:12); Goodman (*Benny Goodman 1931-1935*, 3:09); Roy and Diz (9:05); Clifford Brown with Strings (3:13); Art Blakey, *Three Blind Mice* (6:01).
+- Left out: Ted Fio Rito (the first recording; no Spotify hit); Hawkins/Warlop, Tormé, Holiday, Presley, McRae, Barron (not queried).
+
+### 95. I Surrender Dear (4 matched)
+- Matched: Red Norvo (*Complete Jazz Series 1933-1936*, titled 09-26-34, 3:13); Tristano (Keynote collection, 3:10); Monk (*Brilliant Corners*, 5:26); Gonsalves (*Gettin' Together!*, 4:21).
+- Left out: Arnheim/Crosby (only a Crosby-credited compilation track, 3:40); Armstrong 1931 (only 1949-58 Decca versions, 6:38); Goodman Sextet 1940 (only a budget BD Music track); Chocolate Dandies, Django, Davis (not queried).
+
+### 96. You Stepped Out of a Dream (8 matched)
+- Matched: Kyser (*Legend of Kay Kyser*, 2:52, first); Miller (*RCA Original Masters*, 2:59); Getz (*Stan Getz Quartets*, 2:51); Rollins (*Volume Two*, 6:24); Roach (*Deeds, Not Words*, 7:47); Vaughan (*The Divine One*, 2:20); Gordon (*A Swingin' Affair*, 6:34); Tyner (*Fly with the Wind*, 6:55).
+
+### 97. My One and Only Love (5 matched)
+- Matched: Sinatra 1953 (Capitol Singles Collection, 3:12); Silver (*Stylings of Silver*, 6:59); Grant Green/Ike Quebec (*Born to Be Blue*, 5:50); Coltrane/Hartman (4:55); Carmen McRae (*By Special Request*, 3:08).
+- Left out: Vic Damone (no hit; the first recording); Rollins 1964 (only *The Standard Sonny Rollins* repackaging, session not confirmed); Corea, Armstrong, Wilson, Elling (not queried).
+
+### 98. 'S Wonderful! (7 matched)
+- Matched: Crumit 1927 (*1920's Popular & Comic Vocals*, 3:28, earliest); Goodman Quartet (*Complete RCA Victor Small Group*, take 1, 3:23); Lee Wiley (3:17); Getz (*Complete Roost*, 2:55); Helen Merrill (*Helen Merrill*, 3:12); Ella Fitzgerald (Gershwin Song Book, 3:31); Diana Krall (*The Look of Love*, 4:28).
+- Left out: Jimmy Smith 1957 (only a 5:00 track on a Blue Note compilation, far shorter than expected); others not queried.
+
+### 99. Smoke Gets in Your Eyes (6 matched)
+- Matched: Tommy Dorsey (*Indispensable, Vol. 3 & 4*, 3:05); Shaw's Gramercy Five (*Complete Gramercy Five Sessions*, 3:15); Monk (*Monk*, 4:29); Clifford Brown with Strings (3:12); Sarah Vaughan (*No Count Sarah*, 4:00); Keith Jarrett Trio (*Tribute*, live, 8:26).
+- Left out: Gertrude Niesen (the first recording; no hit); Whiteman 1933 (only budget compilations of unclear provenance); Dinah Washington (album-to-session link unconfirmed); others not queried.
+
+### 100. Here's That Rainy Day (6 matched)
+- Matched: Sinatra (*No One Cares*, 3:34, earliest); Carmen McRae (*Bittersweet*, 2:44, shorter than the 3:00-5:00 guessed); Elvin Jones/Richard Davis (*Heavy Sounds*, 7:02); Burton/Grappelli (*Paris Encounter*, 5:28); Joe Pass (*Virtuoso*, 3:36); Petrucciani (*Pianism*, 8:22, shorter than the 9:45-10:00 guessed, but it is the only version on the album).
+- Left out: Bill Evans *Alone* (not queried; track undated).
+
+## Top-up pass (Nov 2026)
+
+No first-recording or citation change in #91-100.
+
+- **#91 My Romance (7 -> 9):** added Milt Jackson Quartet (*Soul Route*, 4:16; CJS 1983-12-01, sessions Nov 30-Dec 1) and Kevin Mahogany (*My Romance*, 4:22; CJS 1998-05-11, AllMusic May 11-13). Left out: McRae 1958 (only a 1993 compilation), Jarrett (no hit).
+- **#92 Things Ain't What They Used to Be (4 -> 8):** added Ellington solo (*The Duke Plays Ellington*, 2:56; 1953-04-14, Wikipedia *Piano Reflections*), Brubeck (*Newport 1958*, 7:02; 1958-07-03), Charlie Barnet (*Hop On the Skyliner!!*, 2:41; DAHR matrix 71100, Decca 18507, 1942-07-17; **date seen only in a DAHR search snippet, the page returns 403; compilation, moderately confident**), Jim Hall Trio (*Jazz Guitar*, 5:49 full-length master; Wikipedia: Jan 10 and 24, 1957, stored 1957-01). Left out: Ellington 1945 (only 1950s versions found).
+- **#93 Do Nothin' Till You Hear from Me (5 -> 8):** added Wynton Kelly Trio (*Kelly Blue*, 4:23; CJS 1959-03-10; Wikipedia lists it as a bonus track and gives sessions Feb 19 and Mar 10), Armstrong/Ellington (*The Complete Louis Armstrong - Duke Ellington Sessions*, 2:39; 1961-04-03), Stan Kenton (*The Chronological Classics 1940-1944*, 3:10; CJS date only, compilation). Left out: Cole Trio (broadcast transcription only), Holiday 1956 (hits are 1955 versions), Ellington/Hibbler 1947 (no match).
+- **#94 Blue Moon (6 -> 9):** added Carmen McRae (*Blue Moon*, 2:33; CJS 1956-03-28), Billie Holiday (*Solitude*, 3:27; CJS 1952-03-26), Coleman Hawkins/Warlop (*Coleman Hawkins in Europe*, 3:16; CJS 1935-03-02, compilation). Left out: Elvis (hit is not the 1954 Sun take), Tormé (only the 1960 remake), Barron (no hit).
+- **#95 I Surrender Dear (4 -> 7):** added Louis Armstrong 1931 (*All that Jazz, Vol. 5*, 3:08; CJS only, compilation), The Chocolate Dandies (*Tenor Giants*, 4:37; CJS 1940-05-25, compilation; same length as a Hawkins track on another compilation, so some doubt), Eddie "Lockjaw" Davis (*Cookbook Vol. 2*, 5:26; 1958-12-05, Wikipedia). Left out: Goodman Sextet (budget track), Hawkins 1949 (can't tell it from the 1940 session), Eckstine (title carries "1947?").
+- **#97 My One and Only Love (5 -> 8):** added Chick Corea Trio (*Now He Sings, Now He Sobs*, expanded CD, 3:34; bonus track of the March 14/19/27, 1968 sessions), Louis Armstrong (*Louis Armstrong and His Friends*, 3:19; 1970-05-26), Kurt Elling (live, *Dedicated to You*, 3:26; 2009-01-21). Left out: Cassandra Wilson (no hit), Rollins 1964 (only repackagings).
+- **#98 'S Wonderful (7 -> 10):** added Red Garland (*Manteca*, 6:43; 1958-04-11), Eddie Harris (*The In Sound*, 4:42; CJS 1965-08-30, Wikipedia Aug 9 and 30), Coleman Hawkins (*Keynote Collection 6*, 2:41; 1944-01-31). Left out: Shaw 1945 and Ipana Troubadors (no match).
+- **#99 Smoke Gets in Your Eyes (6 -> 9):** added The Platters (1958-09-24, CJS; Mercury single, 2:37), King Cole Trio (*Complete Capitol Recordings*, 2:56; 1946-10-30), Leo Reisman/Tamara (*Hits Collection 1921-40*, 2:52; 1933-11-28, compilation). Left out: Dinah Washington (*Dinah!* link to the 1955-11-10 session unconfirmed).
+- **#100 Here's That Rainy Day (6 -> 9):** added Paul Desmond (*Easy Living*, 5:42; 1965-06-01, Wikipedia), Wes Montgomery (*Bumpin'*, 4:59; year only, sessions March and May 1965), Bill Evans (*Alone*, 5:21; year only, six sessions Sept-Oct 1968).

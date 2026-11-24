@@ -4,10 +4,9 @@ These notes record how Swingster decides, for each tune in this batch, which rec
 **first**, and how the recording dates in [`src/data/songs-131-140.ts`](../src/data/songs-131-140.ts)
 were chosen. Written in November 2026.
 
-**Status:** Spotify access is banned for this app, so **no Spotify track has been matched**. Every
-song is fully written in the data file, but its `recordings` list is empty and marked
-`// TODO pending Spotify match`. The researched candidates are listed under
-[Pending Spotify match](#pending-spotify-match) below.
+**Status:** Spotify matching was done on 2026-11-11 (see [Spotify matching](#spotify-matching) at the end).
+Every tune has verified `recordings` entries; the researched candidates are still listed under
+[Pending Spotify match](#pending-spotify-match) below for reference.
 
 ## Method
 
@@ -320,3 +319,65 @@ Not usable yet (no session date found): Bill Harris *and Friends* (1957), Lamber
 (on the *Sing Ellington* sessions, CD bonus of *The Hottest New Group in Jazz*, 3:31), Mills Brothers
 1955 (first vocal version), Milt Jackson *Soul Route* (1983), Tony Bennett *Hot & Cool* (1999),
 Howard Alden & Bucky Pizzarelli.
+
+## Spotify matching
+
+Done on 2026-11-11 with `tracks:search` (one query per candidate with a sourced session date; four searches had
+to be restarted after network timeouts, plus one re-search for tunes that found nothing) and checked with
+`tracks:verify`. Candidates marked year-only or "session not found" were not queried. Lengths are the Spotify
+track lengths. All 95 entries pass `tracks:verify`, except five "In a Mellotone" tracks flagged only because
+Spotify spells the title "In a Mellow Tone" (same tune).
+
+### 131. Time After Time (12 matched, 1 first recording)
+Matched: Sinatra 1946 (*Sinatra Sings His Greatest Hits*, 3:09; first recording, matched on artist, album named by JS and length, no session date on the album, so moderately certain); Sarah Vaughan with Teddy Wilson (*Sassy, The Divine One*, 3:07); Chet Baker vocal (*Chet Baker Sings*, 2:46); J.J. Johnson (*The Eminent J.J. Johnson Vol. 2*, 4:13); Getz (*Award Winner*, 6:45, longer than the guessed range); Mobley (*Hank*, 6:45); Coltrane (*Stardust*, 7:41); Ben Webster (*Ben Webster and Associates*, 4:37); Stitt–McDuff (4:34); June Christy (2:22); Ella (*Whisper Not*, 3:31); Jane Ira Bloom (*The Red Quartets*, 4:40).
+Left out: Sinatra "78 rpm Version" on the Columbia Years box (credited with Four Hits and a Miss, which does not match the documented session).
+
+### 132. Softly As in a Morning Sunrise (12 matched, 0 first)
+Matched: Artie Shaw 1938 (*The Essential Artie Shaw*, 3:12; the 1945 and 1949 Shaw versions are on other albums, so this one is the Bluebird version but only moderately certain); Milt Jackson Quartet 1952 (*Classics of Modern Jazz*, 3:27; the same take is on several Dee Gee compilations); June Christy (*Something Cool*, mono 1955 version, 2:14; the 1960 stereo version is a remake and was not used); MJQ *Concorde* (7:54); Sonny Clark Trio (6:33); Rollins at the Village Vanguard (evening take on the original LP, 6:39); Abbey Lincoln (*Abbey Is Blue*, 2:46); Art Pepper (*Gettin' Together!*, 6:57); Coltrane Vanguard (*Live at the Village Vanguard*, 6:39); Larry Young (*Unity*, 6:24); Jim Hall–Ron Carter (*Alone Together*, 2:53, shorter than guessed); Jay Clayton–Don Lanphere (*The Jazz Alley Tapes*, 8:23).
+Left out: Nat Shilkret 1928 (first recording; nothing on Spotify).
+
+### 133. But Beautiful (9 matched, 1 first)
+Matched: Eddie "Lockjaw" Davis (*Complete Jazz Series 1946–1947*, 3:08; first recording); Sinatra (Columbia Years box, "78 rpm Version", 3:11); Dorham (*Jazz Contrasts*, 2:41); Holiday (*Lady in Satin*, 4:31); Hubbard (*Open Sesame*, 6:26); Ray Brown (*Jazz Cello*, 3:59); Getz–Evans (4:40); Bennett–Evans (3:36); Shirley Horn (4:41).
+Left out: Crosby and Whiting (pop vocal records in the same year as Sinatra, not needed); Clark Terry–Max Roach 2002 (no hit).
+
+### 134. Dinah (12 matched, 1 first)
+Matched: Revelers (*1920's Male Quartets*, "Recorded 1925", 3:17; first recording, labelled with the year but no day, moderately certain); Ethel Waters (Classics *Complete Jazz Series 1925–1926*, track titled 10-20-25, 3:16; DAHR and CJS say October 20, Wikipedia October 10); Clarence Williams' Stompers (Classics, 01-04-26, 2:38); Fletcher Henderson (Classics, 01-06-26, 3:08); Armstrong 1930 (*Vol. 6 St. Louis Blues*, 3:17, compilation without session data); Crosby–Mills Brothers (*The Essential Bing Crosby*, 2:51); Fats Waller (*Milestones of a Jazz Legend Vol. 3*, 3:05; several compilations carry a 3:05–3:09 track, so this is not certain); Benny Goodman Quartet (*Best of Benny Goodman Trio, Quartet*, 2:45); Mulligan Quartet (*The Original Quartet with Chet Baker*, 2:58); Jimmy Rushing (*Oh Love*, 5:46); Monk (*Solo Monk* expanded edition, take 1, 2:22); Cheatham–Payton (2:24).
+Left out: Quintette du Hot Club de France 1934 (several 2:34–2:37 tracks on Django compilations but none on the named album, and the Gypsy-jazz genre does not exist here); Pee Wee Russell's Rhythmakers 1938 (only solo-credited Russell tracks, lengths do not fit a 1938 12-inch side).
+
+### 135. Days of Wine and Roses (5 matched, 0 first)
+Matched: Perry Como (*The Songs I Love*, 2:46; session date 1963-03-19 from Wikipedia); Wes Montgomery (*Boss Guitar*, 3:48); Oscar Peterson Trio (*We Get Requests*, 2:40); Sonny Criss (*This Is Criss!*, 3:16); Tony Bennett–Bill Evans (2:23).
+Not queried (no session date): Mancini (first recording), Andy Williams.
+
+### 136. Solitude (9 matched, 1 first)
+Matched: Ellington 1934-01-10 (*Ken Burns Jazz: Duke Ellington*, "78rpm Version", 3:11; first recording); Mills Blue Rhythm Band (Classics *1934–35*, 3:03); Ellington with Ivie Anderson 1940 (*The Ivie Anderson Collection 1932–46*, 2:56); Monk (*Plays Duke Ellington*, 3:41); Ella (*Duke Ellington Song Book*, 2:08, short for the guessed range); Rollins (*Way Out West*, 7:51); Helen Humes (*Swingin' with Humes*, 4:00); Armstrong–Ellington (*The Great Reunion*, 4:57); Ellington–Mingus–Roach (*Money Jungle*, 5:33 master).
+Left out: Ellington's 1934-09 Brunswick remake and the 1957 *Indigos* version (no match); Billie Holiday 1941 with Eddie Heywood (only later Verve/Decca versions found); Johnny Hodges 1951 (lengths vary 2:51–2:57 across compilations, no named album); Johnny Lytle (JazzStandards.com says 1965, CJS 1963, year in doubt).
+
+### 137. When I Fall in Love (11 matched, 0 first)
+Matched: Miles Davis (*Steamin'*, 4:24); Jackie McLean (*4, 5 and 6*, 5:30); Nat King Cole (*Love Is the Thing*, 3:10); Ben Webster (*The Soul of Ben Webster*, 4:59); Carmen McRae (*Sings Great American Songwriters*, 3:48); Bill Evans Trio (*Portrait in Jazz*, 4:52); Betty Roché (*Singin' & Swingin'*, 3:22); Blue Mitchell (*Blue's Moods*, 5:40); Oscar Peterson–Milt Jackson (*Reunion Blues*, 5:13); Chucho Valdés (*Solo Piano*, 9:07, Latin jazz); Scott Hamilton (*Live in London*, 6:18).
+Left out: Jeri Southern 1952 (first recording; only later albums found) and Doris Day 1952 (compilation tracks credited to Percy Faith or Paul Weston, orchestra unclear).
+
+### 138. I Remember Clifford (7 matched, 1 first)
+Matched: Byrd–Gryce (*Jazz Lab*, 4:54; first recording, recorded year only because sources disagree); Lee Morgan (*Lee Morgan Vol. 3*, 7:09); Dizzy Gillespie at Newport (4:47); Jazztet (*Meet the Jazztet*, 3:13); MJQ (*European Concert*, 5:15); Sonny Rollins (*Now's the Time*, 2:34); Willie Bobo (*Uno Dos Tres 1•2•3*, 2:06, Latin jazz).
+
+### 139. I Get a Kick Out of You (12 matched, 1 first)
+Matched: Paul Whiteman 1934 (*King of Jazz: The Complete A to Z Collection Vol. 15*, 3:15; first recording; chronological compilation, moderately certain); Erroll Garner (*Historical First Recording 1944*, 2:57); Sarah Vaughan (*Complete Masters 1944–1952*, 2:50); Charlie Parker (*The Cole Porter Songbook*, 3:35); Brown–Roach (7:37); Dinah Washington (*For Those in Love*, 6:21); Ahmad Jamal (*Chamber Music of the New Jazz*, 4:50); Ella (*Cole Porter Song Book*, 4:01); Armstrong–Peterson (4:17); Ernie Henry (*Seven Standards and a Blues*, 4:39); Tony Bennett (*The Beat of My Heart*, 3:05); Earl Hines (*Plays Cole Porter*, 4:11).
+Left out: Reisman and Merman 1934 (found, but more 1934 dance-band and Broadway vocals were not needed); Artie Shaw 1950 (the Thesaurus tracks are dated 1949 on Spotify, the day in doubt).
+
+### 140. In a Mellotone (6 matched, 1 first)
+Matched: Ellington 1940 (*Never No Lament*, 3:15; first recording); Erroll Garner (*Contrasts*, 4:19); Ben Webster & Associates (20:28); Mulligan–Webster (*Complete Gerry Mulligan Meets Ben Webster Sessions*, 7:03, recorded 1959 only because November 3 and December 2 are both given); Armstrong–Ellington (*The Great Summit: The Master Tapes*, 3:48); Jimmy Smith (*Bashin'*, 4:27). The first search used the title "In a Mellotone", which Spotify mostly spells "In a Mellow Tone", so a re-search with that spelling was needed.
+Not queried: Ella Fitzgerald (no session day), the other undated candidates.
+
+
+## Top-up pass (Nov 2026)
+
+Citations changed: #137 Miles Davis -> *Steamin' with the Miles Davis Quintet*, #137 Nat Cole -> *Love Is the Thing*, #134 Monk *Dinah* also cites *Solo Monk*. First recordings checked, none replaced.
+Pending: query lines 135-04, 138-01..04, 140-01..05 are not yet run (Spotify block); #135, #138 and #140 are unchanged until then. Candidate notes: `.matching/topup/111-150/candidates.md`.
+
+Update (query lines now run): the "Pending" note above is resolved.
+- **#135 Days of Wine and Roses (+2, now 7):** Andy Williams (2:45; no session date, March 1963 single release with `dateIsRelease`); Guaraldi/Bola Sete (5:22, Aug 1963, Wikipedia album article). Left out: Joe Pass *Catch Me!* (only Capitol Vaults/compilation hits, length not documented), Mancini (*Our Man in Hollywood* 2:10 cannot be tied to the 1962 single).
+- **#138 I Remember Clifford (+3, now 10):** Kenny Dorham *This Is the Moment!* (2:56; dates conflict, so 1958 release year), Milt Jackson *Bags' Opus* (5:56, 1958-12), Art Blakey *1958 – Paris Olympia* (5:35, year only: Nov 22 and Dec 17, 1958). Left out: Golson *Stockholm Sojourn* (no result).
+- **#140 In a Mellotone (+1, now 7):** Oscar Peterson Villingen April 1968 (6:01 on *Exclusively for My Friends: Mellow Mood*, vs 6:07 on the Wikipedia album article; doubtful). No result for Hawkins/Davis, Pepper/Cables, Ella; Basie only a Berlin broadcast.
+
+## Doubts pass (Nov 2026)
+
+- **MusicBrainz audit, #131 Time After Time:** MusicBrainz metadata and CJS give 1946-10-24 for Sinatra, JazzStandards.com 10-26; only the month is stored, so nothing rests on MusicBrainz alone.

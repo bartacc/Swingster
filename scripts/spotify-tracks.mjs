@@ -8,7 +8,7 @@
 // used as a sanity check: a track can't have been released before it was recorded.
 
 import { writeFile } from 'node:fs/promises';
-import { spotifyGet } from './spotify-throttle.mjs';
+import { cachedTrack, clientCredentials, spotifyGet } from './spotify-throttle.mjs';
 import { songs } from '../src/data/songs.ts';
 
 const { SPOTIFY_CLIENT_ID: id, SPOTIFY_CLIENT_SECRET: secret } = process.env;
@@ -18,20 +18,8 @@ if (!id || !secret) {
   process.exit(1);
 }
 
-async function token() {
-  const res = await fetch('https://accounts.spotify.com/api/token', {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/x-www-form-urlencoded',
-      Authorization: 'Basic ' + Buffer.from(`${id}:${secret}`).toString('base64'),
-    },
-    body: 'grant_type=client_credentials',
-  });
-  if (!res.ok) throw new Error(`token: ${res.status} ${await res.text()}`);
-  return (await res.json()).access_token;
-}
-
-const access = await token();
+const access = clientCredentials(id, secret);
+await access(); // fail early on bad credentials
 
 // Every request goes through the shared cross-process throttle (see spotify-throttle.mjs).
 async function api(path) {
@@ -68,10 +56,105 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'goodbye--frank-sinatra-1958': 'Spelled "Good-Bye" on the album (1958 mono mix of the original master).',
+  'i-wish-you-love--charles-trenet-1943': 'French original title "Que reste-t-il de nos amours ?".',
+  'i-wish-you-love--lucienne-boyer-1944': 'French original title "Que reste-t-il de nos amours ?".',
+  'riverboat-shuffle--jimmy-joy-1925': 'Spotify credits "James \'Jimmie\' Joy, Jimmie\'s Joys" for Jimmy Joy\'s band.',
+  'dream-of-you--helen-merrill-1957': 'Spotify\'s 1956-01-01 album date is a placeholder; recorded 1956-07 to 1957-02, released 1957.',
+  'echoes-of-harlem--cootie-williams-1938': 'Compilation credits "Duke Ellington In Small Bands"; the side is Cootie Williams and His Rug Cutters, OKeh 3960.',
+  'opus-one--tommy-dorsey-1944': 'Issued as "Opus No. 1".',
+  'i-want-to-talk-about-you--tete-montoliu-1980': 'Recorded and issued as "I Wanna Talk About You".',
+  'dream-dancing--ella-fitzgerald-1978': 'Spotify dates the album 1972 (the Ella Loves Cole sessions it expands); this title track is from the 1978-02 session.',
+  'moonlight-serenade--ella-fitzgerald-1959': 'Spotify album date 1958-01-01 is a placeholder; sessions 1958-11-24 and 1959-07-11, track session unknown, album released 1959.',
+  'nobodys-sweetheart-now--roy-fox-al-bowlly-1931': 'Spotify title omits "Now".',
+  'nobodys-sweetheart-now--red-nichols-1928': 'Compilation title garbled with the Brunswick 3854 label text.',
+  'taboo--cuarteto-machin-1934': 'Spanish title "Tabu".',
+  'stolen-moments--eddie-lockjaw-davis-1960': 'Issued as "The Stolen Moment".',
+  'ow--dizzy-gillespie-1947': 'Title punctuation "Ow!".',
+  'ow--sonny-clark-trio-1955': 'Title punctuation "Ow".',
+  'the-flat-foot-floogie--wingy-manone-1938': 'Spotify title "The Flat Foot Floogee (05-23-38)" (spelling plus session date).',
+  'fidgety-feet--kid-ory-1957': 'Spotify credits "Kid Ory"; the session is Kid Ory\'s Creole Jazz Band.',
+  'cottage-for-sale--jackie-mclean-1996': 'Spotify title in Japanese script (コテージ・フォー・セイル).',
+  'un-poco-loco--toshiko-akiyoshi-1990': 'Spotify credits the artist in Japanese (秋吉敏子 = Toshiko Akiyoshi).',
+  'portrait-of-jennie--oscar-peterson-nelson-riddle-1963': 'Spotify title "Portrait Of Jenny".',
+  'portrait-of-jennie--wynton-kelly-1964': 'Spotify title "Portrait Of Jenny".',
+  'salt-peanuts--the-quintet-massey-hall-1953': 'Album credits "The Quintet" (Gillespie, Parker, Powell, Mingus, Roach).',
+  'the-mooche--ellington-1952': 'Spotify dates the Ellington Uptown expanded edition 1948; the track is the 1952 session.',
+  'once-i-loved--mann-1962': 'Portuguese title "Amor Em Paz".',
+  'once-i-loved--henderson-1967': 'Spotify title "O Amor En Paz".',
+  'meditation--gordon-1969': 'Spotify album year 1949 is a metadata error; More Power! was recorded in 1969.',
+  'baia--miranda-1938': 'Portuguese title "Na Baixa do Sapateiro".',
+  'baia--getz-byrd-1962': 'Spotify title "Bahia".',
+  'aint-she-sweet--carter-1958': 'Spotify album date is the first Jazz Giant session (1957); the album came out in 1958.',
+  'taint-nobodys-business-if-i-do--bessie-smith-1923': 'Spelled "T\'ain\'t".',
+  'ja-da--onoj-1918': 'Two-letter title words are not compared.',
+  'ja-da--ladnier-bechet-1938': 'Two-letter title words are not compared.',
+  'ja-da--mcpartland-1954': 'Two-letter title words are not compared.',
+  'ja-da--brown-trio-1991': 'Two-letter title words are not compared.',
+  'im-thru-with-love--elman-1939': 'Spotify spells the title "Through".',
+  'im-thru-with-love--vaughan-1947': 'Spotify spells the title "Through".',
+  'im-thru-with-love--jarrett-1998': 'Spotify spells the title "Through".',
+  'goodbye-pork-pie-hat--mingus-lester-1963': 'recorded under its earlier title "Theme for Lester Young"',
+  'you-must-believe-in-spring--jacques-revaux-1967': 'French original, titled "Chanson de Maxence".',
+  'how-insensitive--stan-getz-luiz-bonfa-1963': 'Track uses the Portuguese title "Insensatez".',
+  'how-insensitive--jobim-1963': 'Spotify title is "Insensatez - Instrumental".',
+  'upper-manhattan-medical-group--duke-ellington-dizzy-gillespie-1959': 'Spotify title is "U.M.M.G. (feat. Dizzy Gillespie)".',
+  'waltz-for-debby--monica-zetterlund-bill-evans-1964': 'Sung in Swedish as "Monicas vals".',
+  'at-the-jazz-band-ball--original-dixieland-jazz-band-1917': 'The 1917 record spells it "At the Jass Band Ball".',
+  'the-peanut-vendor--rita-montaner-1928': 'Spanish title "El Manisero"; the track title adds "- 1928".',
+  'anthropology--charlie-parker-1945': 'First issued on Savoy 903 as "Thriving on a Riff"; Spotify has "Thriving From A Riff".',
+  'old-folks-at-home--bunny-berigan-1937': 'Berigan\'s record is titled "Swanee River".',
+  'pannonica--carmen-mcrae-1988': 'Jon Hendricks lyric version, titled "Little Butterfly".',
+  'just-a-sittin-and-a-rockin--duke-ellington-1941': 'Spotify and the Victor label spell it "Just A-Settin\' and A-Rockin\'".',
+  'ask-me-now--thelonious-monk-1965': 'The 1965-02-23 take is on the Solo Monk expanded edition, which Spotify dates 1964.',
+  'silent-night-holy-night--dave-brubeck-1996': 'Spotify title is "Silent Night".',
+  'silent-night-holy-night--mark-shane-1998': 'Spotify title is "Silent Night".',
+  'the-girl-from-ipanema--pery-ribeiro-1962': 'Sung in Portuguese as "Garota de Ipanema".',
+  'the-girl-from-ipanema--diana-krall-2009': 'Krall sings it as "The Boy from Ipanema".',
+  'lady-bird--dexter-gordon-1969': 'Spotify dates More Power! to 1949; Prestige PR 7680 was recorded 1969-04-02/04.',
+  'travelin-light--paul-whiteman-billie-holiday-1942': 'Spotify spells it "Trav\'lin\' Light"; the 1942 side is only on the later Lady Love compilation.',
+  'so-what--miles-davis-hague-1960': 'Live 1960-04-09 bonus track on the Kind of Blue Legacy Edition, which keeps the 1959 album date.',
+  'white-christmas--bing-crosby-1947': 'Spotify shows a placeholder album date (1945-01-01); the track is titled "1947 Version".',
+  'raincheck--art-farmer-1962': 'Spotify spells the title "Rain Check".',
+  'santa-claus-is-coming-to-town--frank-sinatra-1947': 'Spotify spells the title with "Comin\'".',
+  'watch-what-happens--georges-blanes-legrand-1964': 'The film\'s cue is titled "Récit de Cassard"; the melody later became "Watch What Happens".',
+  'early-autumn--sun-ra-1960': 'Credited to "Sun Ra and His Arkestra", which Spotify lists as Sun Ra alone.',
+  'what-a-difference-a-day-made--dinah-washington-1959': 'Spotify spells the title "What A Diff\'rence A Day Made".',
+  'st-thomas--randy-weston-1955': 'Recorded under the title "Fire Down There".',
+  'bags-groove--j-j-johnson-kai-winding-1954': 'Spotify spells the tune "Bag\'s Groove".',
+  '12th-street-rag--louis-armstrong-hot-seven-1927': 'Spotify and the original OKeh issue spell it "Twelfth Street Rag".',
+  'lil-darlin--mel-torme-dont-dream-1959': 'Sung as "Don\'t Dream of Anybody But Me", Bart Howard\'s lyric to the tune.',
+  'lil-darlin--bobby-darin-dont-dream-1960': 'Sung as "Don\'t Dream of Anybody But Me", Bart Howard\'s lyric to the tune.',
+  'thats-all--mel-torme-1965': 'Spotify dates the album 1964; the track uses its 1965-07-19 original release date.',
+  'i-loves-you-porgy--ella-louis-1957': 'Titled "I Wants to Stay Here", the song\'s opening words; Wikipedia\'s album article links it to this song.',
+  'crazy-rhythm--dave-brubeck-1953': 'Spotify dates Jazz at the College of the Pacific, Vol. 2 to 1952-11-30, before the 1953-12-14 concert named in the track title.',
+  'im-confessin-that-i-love-you--lester-young-1952': 'Titled with the short form "I\'m Confessin\'" on the original album.',
+  'im-confessin-that-i-love-you--thelonious-monk-1965': 'Spotify dates Solo Monk 1964, when its sessions began; the track uses the 1965 original release date.',
+  'youre-driving-me-crazy--louis-armstrong-1930': 'Spotify spells the title "You\'re Drivin\' Me Crazy".',
+  'someday-my-prince-will-come--adriana-caselotti-1937': 'The soundtrack spells the title "Some Day My Prince Will Come".',
+  'my-favorite-things--tony-bennett-1967': 'Spotify uses the British spelling "My Favourite Things".',
+  'when-its-sleepy-time-down-south--al-hirt-1963': 'Spotify\'s album date (1962-10-21) precedes the 1963 original release given by Wikipedia and Billboard.',
   'at-massey-1953': 'Spotify credits the five musicians individually instead of "The Quintet".',
   'wn-crosby-1938': 'The first recording was issued under the tune\'s original title, "I\'m Free".',
+  'night-in-tunisia--the-quintet-1953': 'Massey Hall: Spotify credits the five musicians individually instead of "The Quintet".',
+  'perdido--the-quintet-1953': 'Massey Hall: the band name "The Quintet" is made only of words the artist check ignores.',
+  'it-dont-mean-a-thing--stephane-grappelli-hot-four-1935': 'Django Reinhardt\'s chronological Djangology 1934-1935; Spotify credits Django, the Hot Club Quintet and the composer instead of Grappelli\'s Hot Four.',
+  'dont-get-around-much-anymore--duke-ellington-never-no-lament-1940': 'Recorded as the instrumental "Never No Lament", the tune\'s first form.',
+  'mack-the-knife--sonny-rollins-moritat-1956': 'Saxophone Colossus titles it "Moritat", the song\'s German name.',
+  'c-jam-blues--barney-bigard-1941': 'The first recording was issued as "C" Blues.',
+  'c-jam-blues--duke-ellington-louis-armstrong-1961': '"Duke\'s Place" is C Jam Blues with lyrics.',
+  'do-nothin-till-you-hear-from-me--duke-ellington-1940': 'Recorded as the instrumental "Concerto for Cootie", the tune\'s first form.',
+  'straight-no-chaser--carmen-mcrae-1988': 'Sung as "Get It Straight", the lyric version of the tune.',
+  'ill-never-be-the-same--joe-venuti-blue-four-1931': 'Recorded as the instrumental "Little Buttercup", before Gus Kahn\'s lyric.',
+  'shes-funny-that-way--billie-holiday-1937': 'Holiday sang it as "He\'s Funny That Way".',
+  'confirmation--charlie-parker-1953': 'Spotify misdates the 1956 LP Now\'s the Time to 1952; title, artist and length fit the 1953 session.',
   'pennies-from-heaven--jj-johnson-1955':
     'Spotify dates the album to the 1954 10-inch LP; this 1955 track was added on the 12-inch edition.',
+};
+// Other spellings Spotify uses for a whole tune's title (song id → title), checked like the catalog title.
+const TITLE_ALIASES = {
+  'in-a-mellotone': 'In a Mellow Tone',
+  cottontail: 'Cotton Tail',
 };
 const mode = process.argv[2];
 const filter = process.argv[3];
@@ -103,22 +186,12 @@ if (mode === 'find') {
   const ids = new Set();
   const [lo, hi] = (filter ?? '1-1000').split('-').map(Number);
   const inRange = catalog.songs.filter((x) => x.rank >= lo && x.rank <= hi);
-  // Fetch tracks 50 at a time (one request per 50 recordings) to keep the request count low.
-  const fetched = new Map();
-  const allIds = [...new Set(inRange.flatMap((x) => x.recordings.map((r) => r.spotifyId)).filter(Boolean))];
-  for (let i = 0; i < allIds.length; i += 50) {
-    const chunk = allIds.slice(i, i + 50);
-    const j = await spotifyGet(`/tracks?ids=${chunk.join(',')}&${marketQ.slice(1)}`, access);
-    if (j.err) {
-      console.error(`Batch lookup failed (${j.err.slice(0, 60)}); falling back to one request per track.`);
-      break;
-    }
-    chunk.forEach((tid, k) => j.tracks[k] && fetched.set(tid, j.tracks[k]));
-  }
+  // One request per track: Spotify answers the multi-track lookup (/tracks?ids=…) with 403 for this app.
   for (const song of inRange) {
     // Words of the title (or of the alternate title in parentheses) that must appear in the track name.
     const titleWords = norm(song.title.replace(/\(.*\)/, '')).split(' ').filter((w) => w.length > 2 && w !== 'the');
     const altWords = norm((song.title.match(/\((.*)\)/) ?? ['', ''])[1]).split(' ').filter((w) => w.length > 2);
+    const aliasWords = norm(TITLE_ALIASES[song.id] ?? '').split(' ').filter((w) => w.length > 2);
     for (const r of song.recordings) {
       if (ids.has(r.id)) issues0.push(`duplicate recording id ${r.id}`);
       ids.add(r.id);
@@ -127,15 +200,19 @@ if (mode === 'find') {
         problems++;
         continue;
       }
-      const t = fetched.get(r.spotifyId) ?? (await api(`/tracks/${r.spotifyId}?${marketQ.slice(1)}`));
+      // Tracks found by tracks:search are cached, so most checks need no request.
+      const t = cachedTrack(r.spotifyId) ?? (await api(`/tracks/${r.spotifyId}?${marketQ.slice(1)}`));
       if (seen.has(r.spotifyId)) issues0.push(`duplicate of ${seen.get(r.spotifyId)}`);
       seen.set(r.spotifyId, r.id);
       const d = describe(t);
       const issues = issues0.splice(0);
       const name = norm(t.name);
-      const titleOk = [titleWords, altWords].some((ws) => ws.length && ws.every((w) => name.includes(w)));
+      const titleOk = [titleWords, altWords, aliasWords].some((ws) => ws.length && ws.every((w) => name.includes(w)));
       if (!titleOk && !(r.originalRelease ?? '').includes(t.name)) issues.push(`title "${t.name}"`);
-      const performerWords = norm(r.performer).split(' ').filter((w) => w.length > 3 && !['orchestra', 'quartet', 'quintet', 'trio', 'sextet', 'with', 'and', 'his', 'band'].includes(w));
+      const allWords = norm(r.performer).split(' ').filter((w) => !['orchestra', 'quartet', 'quintet', 'trio', 'sextet', 'with', 'and', 'his', 'band', 'the'].includes(w));
+      // Ignore short words, unless the name has only short words ("Sun Ra").
+      const longWords = allWords.filter((w) => w.length > 3);
+      const performerWords = longWords.length ? longWords : allWords;
       const artistText = norm(d.artists + ' ' + d.album);
       if (!performerWords.some((w) => artistText.includes(w))) issues.push(`artist "${d.artists}"`);
       const relYear = Number(d.released.slice(0, 4));

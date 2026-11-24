@@ -239,3 +239,93 @@ appears. "Length" is the expected track length.
 | Bill Evans (overdubbed solo) | — | 1963-02-09 | *Conversations with Myself* (Verve) | same | 2:20–3:00 |
 | Jaki Byard Trio | Richard Davis, Alan Dawson | 1966-01-11 | *Freedom Together!* (Prestige) | same | 3–6 min |
 | Benny Green (solo) | — | 2001-01-22 | *Green's Blues* (Telarc) | same | 3–6 min |
+
+## Spotify matching
+
+Done 2026-11-10/11 with `tracks:search` (query files and raw output kept in the work folder). Session dates
+are the ones from the "Pending Spotify match" tables; Spotify release dates were never used as `recorded`.
+
+### 81. Pennies from Heaven
+- Matched: Bing Crosby 1936-07-24 (DAHR, Decca 947), `4ulvVyXcYHeIO2JlMiksuu`, "Pennies from Heaven - 2024
+  Remastered", *Exclusive (2024 Remastered)*, 3:08 (equals the single's length given by Wikipedia). The 4:18/4:25
+  hits are the Medley with Langford and Armstrong; the 3:31 one is the *So Rare* radio take; both rejected.
+  Moderate confidence: the album is a remaster compilation, but title, artist and length all fit.
+
+### 83. Memories of You
+- Matched: Benny Goodman Sextet 1939-11-22 (*The Definitive Benny Goodman*, 3:12); Zoot Sims Quartet 1950-09-16
+  (*Zoot Sims Quartets*, 3:07); Art Tatum–Buddy DeFranco 1956-02-06 (*Tatum Group Masterpieces Vol. 7*, 7:06;
+  longer than the guessed 4-6 min but on the right album, credited to Tatum only); Monk solo 1956-03-17
+  (*The Unique Thelonious Monk*, 4:14); Ray Brown 1960-08-31 (*Jazz Cello*, 4:51); Jaki Byard & Roland Kirk
+  1968-09-17 (*The Jaki Byard Experience*, 7:14); Shirley Horn 1988-11-16 (*Close Enough for Love*, 7:35).
+- Left out: Ink Spots (two differing lengths; remakes), Mingus (day of the session unverified).
+
+### 84. It Don't Mean a Thing
+- Matched: Ellington/Anderson first recording (*Ken Burns Jazz: Duke Ellington*, 3:09); Mills Brothers
+  (*The 1930's Recordings - Chronological Volume 2*, 2:25; moderate, three compilations agree on 2:18-2:29);
+  Boswell Sisters (*Vol. 3 1932-33*, 3:19); Grappelli/Reinhardt (*Djangology 1934-1935*, 3:04); Gillespie–Getz
+  (*Diz and Getz*, 6:40); Monk (*Plays Duke Ellington*, 4:37); MJQ (*Pyramid*, 5:02); Ellington–Armstrong
+  (*The Great Summit - The Master Tapes*, 3:58); Joe Williams (*Presenting Joe Williams & Thad Jones / Mel
+  Lewis Orchestra*, 3:04).
+- Left out: Annie Ross/Mulligan (Spotify lengths 1:38 and 2:09 conflict, session day 11 or 17 December);
+  Clark Terry & Red Mitchell (second search found no match).
+
+### 85. Just Friends
+- Matched: Red McKenzie (first recording; *Time On My Hands*, 2:56, named for the 2556-D coupling; moderate:
+  later compilation); Russ Columbo with Leonard Joy (*Timeless Russ Columbo*, 3:14); Parker with Strings
+  (*Complete Master Takes*, 3:30); Chet Baker (*Sings and Plays*, 2:43); Coltrane/Taylor (*Coltrane Time*, 6:17,
+  Spotify credits Coltrane only); Rollins/Hawkins (*Sonny Meets Hawk!*, 4:40); Martino (*El Hombre*, 5:49);
+  Konitz (*Satori*, 7:01).
+
+### 86. They Can't Take That Away from Me
+- Matched: Astaire 1937-03-14 (*The Essential Fred Astaire*, 3:06); Parker with Strings 1950-07-05 (*Complete
+  Master Takes*, 3:16); Sinatra (*Songs for Young Lovers*, 1:56); Sarah Vaughan (*Swingin' Easy*, 2:44);
+  Garner (*Concert by the Sea*, 4:14); Ella & Louis (*Ella and Louis*, 4:39).
+- Left out: Ozzie Nelson earliest version (Spotify lengths 3:39, 3:44 and 2:38 on different albums, so the
+  issued master could not be told apart); Billie Holiday 1937 (only 1950s Verve versions found); Joe Pass
+  (no album identified).
+
+### 87. Star Eyes
+- Matched: Jimmy Dorsey first recording (*The Jimmy Dorsey Hits Collection 1935-57*, 3:07); Parker 1951-01-17
+  (*Swedish Schnapps*, 3:34); Pepper (*Meets the Rhythm Section*, 5:15); Barry Harris (*At the Jazz Workshop*,
+  4:45, date given as May 1960 because the album gives May 15 and 16); Milt Jackson (*Big Bags*, 3:22; the
+  Spotify title says "Track 4"/"Take 5" for the same length); Dexter Gordon (*The Jumpin' Blues*, 6:49);
+  Cal Tjader (*La Onda Va Bien*, 4:32); Hargrove/McBride/Scott (*Parker's Mood*, 5:41).
+- Left out: Anita O'Day (Spotify only has the live *Mister Kelly's* version, not the 1958-04-27 *Sings the
+  Winners* session).
+
+### 88. A Foggy Day
+- Matched: Astaire first recording (*The Essential Fred Astaire*, 2:52); Bob Crosby with Kay Weber (*Bob
+  Crosby's Finest Hour Part 2*, 3:10); Jamal (*Chamber Music of the New Jazz*, 4:23); Mingus (*Pithecanthropus
+  Erectus*, 7:50); Ella & Louis (4:32); Garland (*A Garland of Red*, 4:47); Donaldson (*Here 'Tis*, 6:38);
+  Lagrène (*Blue Eyes*, 3:32).
+- Left out: Artie Shaw 1945 (only "Rerecorded" versions); Marsalis (no hit in two searches); 
+
+
+### 89. Alone Together
+- Matched: Reisman/Luther first recording (*The Leo Reisman Hits Collection 1921-40*, 3:12); Miles Davis
+  (*Blue Moods*, 7:16); Jazz Messengers (*At the Café Bohemia, Vol. 1*, 4:15); Steve Lacy (*Soprano Sax*, 6:45);
+  Chet Baker (*Chet*, 6:52); Turrentine & Three Sounds (*The Complete Blue Hour Sessions*, 4:43); Jim Hall–Ron
+  Carter (*Alone Together*, 5:51).
+- Left out: Artie Shaw 1939 (only budget compilations without provenance); Gillespie/Richards 1950 (4:44 is
+  too long for a 1950 single side).
+
+### 90. Just You, Just Me
+- Matched: Artie Shaw 1937 (*101 - The Essential Artie Shaw - The Early Years*, 3:00); Lester Young Keynote
+  1943 (*Verve Jazz Masters 30*, 3:11); Monk 1956-04-03 (*The Complete Riverside Recordings*, 7:59; the
+  original album track was not returned); Nat King Cole (*After Midnight*, 3:02); Ella (*Ella Swings Lightly*,
+  2:22); Bill Evans (*Conversations with Myself*, 2:35); Jaki Byard (*Freedom Together!*, 5:16).
+- Left out: Cliff Edwards first recording (only budget compilations, so unclear if the 1929 Columbia take);
+  Lester Young/Peterson (7:41 on Spotify vs the expected short side); Al Cohn–Zoot Sims (hits are the 1957
+  *Al & Zoot* session, not *You 'n' Me*); Benny Green and Joe Pass were not searched.
+
+## Top-up pass (Nov 2026)
+
+No first-recording or citation change in #81-90.
+
+- **#86 They Can't Take That Away from Me (6 -> 8):** added Ella Fitzgerald (*Gershwin Song Book*, 3:11; CJS 1959-01-05, Wikipedia says only Jan/Mar/Jul 1959) and Duke Jordan Trio (*Trio and Quintet*, 4:34; 1955-10-10, track 4 of the October 10 session; personnel left out, sources conflict). Left out: Holiday 1957 (album-to-session unclear), Peggy Lee (compilation of unclear provenance), Peterson 1952 (no hit).
+- **#89 Alone Together (7 -> 8):** added Pepper Adams Quintet (*Conjuration: Fat Tuesday's Session*, 8:19; live 1983-08-19, Wikipedia says August 19-20; original *Live at Fat Tuesdays*, Uptown 1984). Left out: Ray Charles/Betty Carter (only duet compilations), Konitz (hits are other albums), Barber (no hit), Joe Williams (Spotify 1:52 vs Wikipedia 2:30).
+- **#90 Just You, Just Me (7 -> 10):** added Benny Green (*Green's Blues*, 3:07; CJS 2001-01-22), Louis Armstrong All Stars (*Satchmo at Pasadena*, 6:21; 1951-01-30), Eddie Heywood (*Complete Jazz Series 1944-1946*, track titled 11-14-44, 3:13; the other hit is dated 03-11-44). Left out: Eldridge/Hawkins (only a 1959 club recording on another album).
+
+## Doubts pass (Nov 2026)
+
+- **MusicBrainz audit, #88 A Foggy Day:** the Astaire/Ray Noble date 1937-10-17 (matrix LA 1465) is given by ClassicJazzStandards.com as well as MusicBrainz, so it is not sole-sourced; kept.

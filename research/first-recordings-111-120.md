@@ -4,10 +4,9 @@ These notes record how Swingster decides, for each tune in this batch, which rec
 **first**, and how the recording dates in [`src/data/songs-111-120.ts`](../src/data/songs-111-120.ts)
 were chosen. Written in November 2026.
 
-**Status:** Spotify API access is banned for this account, so **no Spotify track has been matched**
-and no Spotify endpoint was called. Every song is fully written in the data file, but its
-`recordings` list is empty and marked `// TODO pending Spotify match`. The researched candidates are
-listed under [Pending Spotify match](#pending-spotify-match) below.
+**Status:** Spotify tracks were matched on 2026-11-11 with one batch of searches through the throttled
+tools (see [Spotify matching](#spotify-matching) at the end). The researched candidates are listed under
+[Pending Spotify match](#pending-spotify-match) below (kept as the original worklist).
 
 ## Method
 
@@ -94,10 +93,10 @@ they agree on; stage/film premieres don't count. A pre-1950 78-rpm side runs abo
 
 ### 120. Speak Low — `earliest-known`
 - **Earliest:** Guy Lombardo and His Royal Canadians (Billy Leach), **1943-10-15**, New York, Decca
-  71449 / 18573 ([DAHR](https://adpprod2.library.ucsb.edu/index.php/matrix/refer/2000299666)). The
+  71449 / 18573 ([DAHR](https://adp.library.ucsb.edu/index.php/matrix/refer/2000299666)). The
   1944 hit (Wikipedia, JazzStandards.com).
 - Original cast: Mary Martin & Kenny Baker, **1943-11-07**, Decca 71493 (plus "Finaletto" 71494)
-  ([DAHR](https://adpprod1.library.ucsb.edu/index.php/matrix/refer/2000299710)).
+  ([DAHR](https://adp.library.ucsb.edu/index.php/matrix/refer/2000299710)).
 - JazzStandards.com mentions a 1952 Carmen McRae version; the only McRae session found is Decca 89013,
   1955-12-16 (*Torchy*). No CJS page.
 
@@ -258,3 +257,117 @@ Jay Clayton & Fred Hersch (*Beautiful Love*, 1995 release).
 
 JazzStandards.com dates the Kenton version 1959 in its history notes and 1957 in its discography
 line; Wikipedia's 1958-01-21 is used.
+
+## Spotify matching
+
+Done on 2026-11-11: 87 query lines in one search call (`match/111-120/out.txt`), then one re-search of
+8 candidates that found nothing or the wrong tracks (`out2.txt`; only Frank Sinatra and Bing Crosby
+turned up). No RATE LIMITED / DAILY CAP. Candidates marked year-only, month-only or *partly confirmed*
+were not searched (every tune ended with at least 3 matches). Spotify `release_date` is never used as the
+session date; session dates and sources are those above. Compilation albums are named where the match
+rests on title, artist and length only.
+
+### 111. For All We Know (10)
+- Matched: Hal Kemp (*Hits Collection 1930-41*, 3:15, first recording; compilation, length fits the 78);
+  Isham Jones (*Classic Years of Isham Jones*, 2:56); Nat King Cole Trio (*The King Cole Trio, Vol. 4*, 3:03);
+  Brubeck (*Plays For Lovers*, track titled "Live At The College Of The Pacific / 1953", 5:56); Getz–Tjader
+  (*Stan Getz-Cal Tjader Sextet*, 5:45); Holiday (*Lady in Satin*, 2:55); Benny Carter (*Sax a La Carter!*,
+  3:02); Grant Green (*Am I Blue?*, 13:59, much longer than the guessed 6:00–8:00 but the only version on the
+  album; flagged as a doubtful length); Wes Montgomery (*Guitar On The Go*, 4:30); Marsalis (*Hot House
+  Flowers*, 6:20).
+- Left out: Cedar Walton *First Set* (found, 8:02): JazzStandards.com says 1974, CJS 1977, so no agreed date.
+
+### 112. Billie's Bounce (5)
+- Matched: Parker master take 5 (*The Savoy 10-inch LP Collection*, 3:11, first recording; the Spotify
+  *Charlie Parker Story* offers only the unused takes 1–4); Konitz (*Very Cool*, 6:11); Getz & J.J. Johnson,
+  Los Angeles 1957-10-07 (*At The Opera House* expanded edition, 7:57, matches the LA length; the Chicago
+  take is 9:45, not the 10:15 in the notes, so it was left out); Wes Montgomery (*Fingerpickin'*, 4:42);
+  Ella (*Montreux '77*, 5:24).
+- Left out: Dexter Gordon (found only a 17:08 track on a 1990 album, not *Bouncin' with Dex*); George
+  Benson (not searched, track not assigned to a date).
+
+### 113. Exactly Like You (9)
+- Matched: Ruth Etting (*The Legend of Ruth Etting*, 3:07, first recording; remastered compilation);
+  Harry Richman (*Harry Richman*, 3:12); Armstrong (*Vol. 6 St. Louis Blues*, 3:29); Goodman Quartet (*After
+  You've Gone*, 3:18); Basie (*The Complete Decca Recordings*, 2:43); Quintette du Hot Club de France
+  (*Djangologie Vol.2 / 1936–1937*, 2:31); Diz & Getz (*Diz And Getz*, 5:01); Mark Murphy (*Crazy Rhythm*,
+  4:11, longer than the guessed length but the album is the one JazzStandards.com names); Ray Brown Trio
+  (*Soular Energy*, 5:45; Spotify credits Phil Edwards, CJS Gerryck King, so personnel is limited to Gene Harris).
+- Left out: Yusef Lateef (no result), Dianne Reeves (year only, not searched).
+
+### 114. It Might As Well Be Spring (11)
+- Matched: Dick Haymes (*Best Of Dick Haymes*, 3:11, first recording; the Capitol collection was avoided,
+  as Haymes's Capitol remakes are later); Sarah Vaughan with John Kirby (*The Early Years 1944-48*, 2:59);
+  Vaughan 1950 (*The Divine Sarah Vaughan: The Columbia Years 1949-1953*, 3:10); Bill Harris (*Bill Harris
+  And Friends*, 6:21); Kenny Dorham (*Blue Spring*, 7:38); Ella (*Ella in Hollywood*, 3:08); Ike Quebec
+  (*It Might As Well Be Spring*, 6:18); Bill Evans (*Moon Beams*, 6:05); Getz–Astrud Gilberto (*Getz Au Go
+  Go*, 4:29); Tormé–Shearing (*An Evening With George Shearing and Mel Tormé*, 4:42); Mehldau (*Introducing
+  Brad Mehldau*, 7:45).
+- Left out: Margaret Whiting (the Capitol compilations include a 1956 remake of similar length, so the 1945
+  record could not be told apart).
+
+### 115. Nature Boy (7)
+- Matched: Sarah Vaughan (*Complete Sarah Vaughan Masters 1944-1952*, 2:54); Sinatra (*The Columbia Years
+  (1943-1952): The Complete Recordings*, 3:18); Miles Davis (*Blue Moods*, 6:14); Ike Quebec (*Heavy Soul*,
+  2:44); Coltrane (*The John Coltrane Quartet Plays*, 8:04); Sun Ra (*Some Blues But Not the Kind That's
+  Blue*, 8:50); Kurt Elling (*The Messenger*, 6:09).
+- Left out: Nat King Cole's 1947 first recording: every hit is a compilation (2:37–2:54) and Cole re-recorded
+  the song later, so the 1947 Capitol take could not be identified. Johnny Hartman (no result), Django/Grappelli
+  and George Benson (month only, not searched).
+
+### 116. I Remember You (7)
+- Matched: Jimmy Dorsey/Bob Eberly (*Bob Eberly's Finest Hour*, 3:02, first recording; compilation); Parker
+  (*Bird: The Complete Charlie Parker On Verve*, 3:03); Horace Silver Trio (*Horace Silver Trio*, 3:52); Chet
+  Baker (*Chet Baker Sings and Plays*, 3:15); Tal Farlow (*The Interpretations of Tal Farlow*, 4:13); Ella
+  (*Johnny Mercer Song Book*, 3:38); Diana Krall (*The Look of Love*, 3:55).
+- Left out: Harry James (only Hits Collection compilations, 3:23, over the 78 range); Brubeck (9:11 on a
+  Desmond compilation, no title evidence of the 1953 concert); Kenny Burrell and Stan Getz *Serenity* (no
+  result).
+
+### 117. Goodbye (4)
+- Matched: Goodman (*Sing, Sing, Sing*, 3:24, first recording; Bluebird compilation, several other Goodman
+  compilations run 3:18–3:27, so this is the best-fitting Victor transfer rather than certain); Andy Kirk
+  (*Selected Favorites Volume 3*, 3:07, "Original"); Cannonball Adderley (*Know What I Mean?*, 6:17);
+  McCoy Tyner (*Reaching Fourth*, 5:46).
+- Left out: Garner, Sinatra and Gene Ammons (partly confirmed dates, not searched).
+
+### 118. Lover (10)
+- Matched: Gene Krupa (*Drummin' Man*, 2:53); Armstrong All Stars (*Satchmo at Symphony Hall*, 2:22);
+  Garner (*Long Ago and Far Away*, 3:10); Peggy Lee (*The Millennium Collection*, 3:20); Tatum (*The Complete
+  Capitol Recordings*, 3:10); Ella (*Rodgers and Hart Song Book*, 3:17); Max Roach (*Jazz in 3/4 Time*, 5:35);
+  Sonny Clark (*Cool Struttin'*, 7:03); Anita O'Day (*Swings Rodgers and Hart*, 2:01); Tommy Flanagan (*Solo
+  Piano*, 2:43).
+- Left out: Greta Keller (first recording; no result), Paul Whiteman (3:39, over the 78 range, vocalist not
+  credited), Coltrane (the hits are "Lover" 7:58 on 2019/2024 compilations, no evidence it is the 1958-01-10
+  Prestige session).
+
+### 119. I Love You (3)
+- Matched: Bing Crosby (*Bing: His Legendary Years 1931-1957*, track titled "1944 Single Version", 2:37,
+  first recording; shorter than the guessed range, flagged as the least certain); Coltrane (*Lush Life*,
+  5:30); Keith Jarrett (*The Out-of-Towners*, 10:00).
+- Left out: the partly confirmed rows (Evans, Farmer, O'Day, Pepper) were not searched.
+
+### 120. Speak Low (6)
+- Matched: Mary Martin & Kenny Baker (original cast, *One Touch of Venus*, 3:22); Sonny Clark (*Sonny's
+  Crib*, 6:50); Kenton (*Back To Balboa*, 3:28); Mobley (*Peckin' Time*, 7:12); McCoy Tyner (*Inception*,
+  6:17); Grant Green (*I Want To Hold Your Hand*, 7:13).
+- Left out: Guy Lombardo (first recording; no result); Carmen McRae *Torchy!* (found, 3:08, but the session
+  date came from a DAHR snippet without a usable URL); Holiday and Almeida/Shank (partly confirmed, not searched).
+
+## Top-up pass (Nov 2026)
+
+First recordings: checked #111-#120, none replaced (all issued 78s/singles). Citations: nothing to change in this batch.
+
+- **#112 Billie's Bounce (+2, now 7):** Oscar Peterson Trio, *Encore at the Blue Note* (live, 1990-03-16..18, 9:15; Wikipedia album article);
+  Clare Fischer, *Surging Ahead* (6:13; no session day, so the 1963 release year with `dateIsRelease`). Left out: Dexter Gordon (only the
+  17:08 *Billie's Bounce* 1990-issue album came up; its date/personnel (Montoliu, NHOP = 1975-type line-up) do not fit the 1964 Montmartre session, so unmatched).
+- **#115 Nature Boy (+3, now 10):** Cole 1947 (Spotify: *Complete Capitol Recordings of the Nat King Cole Trio*, 2:39, Capitol 15054 session; credited
+  "Nat King Cole Trio" there, so doubtful but the length rules out the 1956 remake) set as isFirstRecording; George Benson, *In Flight* (4:20 on Spotify vs 5:58 in the
+  Wikipedia track list, date 1976); Django/Grappelli *Django in Rome* (3:34, 1949-01, CJS month). Hartman *For Trane*: no Spotify track found
+  (Wikipedia says 1972-11-25, CJS 1972-12-01).
+- **#116 I Remember You (+1, now 8):** Harry James 1942-01-29 (*Complete Jazz Series 1941-1942*, 3:29, title carries the date). Burrell and Getz *Serenity*: no result.
+- **#117 Goodbye (+4, now 8):** Gene Ammons (4:32), Milt Jackson *Goodbye* (9:21, Dec 1973), Sinatra *Only the Lonely* (1958 mono mix, 5:41, year only),
+  Erroll Garner 1949-03-29 (jazzdisco: Savoy 782, matrix B4411; *Complete Savoy Master Takes* 2:55). Left out: Chet Baker *Fifty Italian Strings* (Spotify 5:00 vs 2:30 in the album article).
+- **#119 I Love You (+4, now 7):** Bill Evans (3:53), Art Farmer *Modern Art* (7:01), Anita O'Day (1:59), Art Pepper *Intensity* (5:24); dates are months from the album articles.
+  Ella's Cole Porter hit was "Do I Love You?" (a different song).
+- **#120 Speak Low (+1, now 7):** Carmen McRae *Torchy!* 1955-12-16 (3:08; DAHR matrix 89013). Left out: Holiday *All or Nothing at All* (sessions Aug 1956 or Jan 1957, release 1958 vs 1959 conflict), Lombardo first recording (no result), Almeida/Shank (track undated).

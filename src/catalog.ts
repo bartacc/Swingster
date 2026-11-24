@@ -9,6 +9,7 @@ export const GENRES = [
   'Early jazz',
   'Swing',
   'Bebop',
+  'Latin jazz',
   'Cool jazz',
   'Hard bop',
   'Soul jazz',
@@ -31,6 +32,11 @@ export interface Recording {
   personnel?: string;
   /** Original recording date: "YYYY-MM-DD", "YYYY-MM" or "YYYY", as precisely as it's documented. */
   recorded: string;
+  /**
+   * True when no session date is known and `recorded` holds the date the recording was first released
+   * (its original issue, never a reissue). Shown as "Released" instead of "Recorded".
+   */
+  dateIsRelease?: boolean;
   location?: string;
   /** Record or album the recording was first issued on (not a later reissue). */
   originalRelease?: string;

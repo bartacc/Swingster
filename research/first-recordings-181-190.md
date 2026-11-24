@@ -4,10 +4,8 @@ These notes record how Swingster decides, for each tune in this batch, which rec
 **first**, and how the recording dates in [`src/data/songs-181-190.ts`](../src/data/songs-181-190.ts)
 were chosen. Written in November 2026.
 
-**Status:** Spotify access is banned for this account, so **no Spotify track has been matched**.
-Every song is fully written in the data file, but its `recordings` list is empty and marked
-`// TODO pending Spotify match`. The researched candidates are listed under
-[Pending Spotify match](#pending-spotify-match) below.
+**Status:** Spotify matching was done on 2026-11-12 (see [Spotify matching](#spotify-matching) at the end).
+The "Pending Spotify match" tables below are the original candidate lists, kept for reference.
 
 ## Method
 
@@ -251,3 +249,92 @@ or year-only dates.
 | Bill Evans | Freddie Hubbard, Jim Hall, Percy Heath, Philly Joe Jones | 1962-07 (16 or 17), New York | Wikipedia | *Interplay* (Riverside) | same | 6:20–6:30 | Post-bop |
 | Tony Bennett | Ralph Sharon Trio, George Siravo (arr) | released 1964, session date not found | Wikipedia; JS | *Who Can I Turn To* (Columbia) | same | | Vocal |
 | Keith Jarrett Trio (live) | Gary Peacock, Jack DeJohnette | 1999-07-05, Paris | Wikipedia | *Whisper Not* (ECM) | same | 5:45–5:50 | Contemporary piano trio |
+
+## Spotify matching
+
+Done on 2026-11-12: one batch of 71 query lines (only candidates with a sourced session date), no
+DAILY CAP or RATE LIMITED. `tracks:verify 181-190` reports 0 flags. Lengths are Spotify's.
+
+### 181. It Never Entered My Mind (5)
+- Matched: Shirley Ross (*Composers on Broadway: Rodgers & Hart*, Ray Sinatra credited, 3:13); Miles Davis 1954
+  (*Volume 2*, Blue Note, 4:03); Miles Davis Quintet 1956 (*Workin'*, 5:23); Hawkins/Webster (*Encounters Ben
+  Webster*, 5:46); Johnny Hartman (*The Voice That Is!*, 3:39).
+- Left out: Larry Clinton (first recording; not on Spotify); Goodman/Forrest (not queried, date only partly
+  confirmed); Sinatra 1947 (only his 1955 Capitol remake found, *Frankly Sentimental* not found).
+
+### 182. Basin Street Blues (7)
+- Matched: Louisiana Rhythm Kings (*Complete Jazz Series 1929-1930*, title has date, 3:19); Crosby/Boswell
+  (*Singin' the Blues*, 2:58); Esquire All Stars (*First Esquire Concert 1944*, 4:44); Bechet Blue Note Jazzmen
+  (3:20); Ellington/Hodges (*Back to Back*, 8:01; CJS names *Side by Side* but this is the album carrying the
+  tune, doubtful); Miles Davis (*Seven Steps to Heaven*, 10:27); Shirley Horn (*I Remember Miles*, 5:30).
+- Left out: Armstrong 1928 first recording (only later 1950s/1960s versions or unlabelled compilations); Charleston
+  Chasers (only budget compilations with several lengths); Teddy Charles (CJS says 1951, JS 1953, date unresolved);
+  Brubeck (Spotify track is labelled "Live" on a studio album).
+
+### 183. Don't Be That Way (4)
+- Matched: Chick Webb (first, *Spinnin' the Webb*, 2:32); Hampton 1938 (*Complete Victor Hampton Sessions Vol. 1*, 2:36);
+  Goodman Carnegie Hall (*Live at Carnegie Hall 1938 Complete*, 4:12); Goodman studio (*Essential Benny Goodman*, 3:21).
+- Left out: Hampton 1954, Ella and Louis 1957, Gene Harris (partly confirmed or no session date; not queried).
+
+### 184. I've Got the World on a String (7)
+- Matched: Calloway (first, *Chronological Calloway Vol 1*, 3:13; date partly confirmed); Crosby/Dorsey Brothers
+  (*16 Most Requested Songs*, 3:07); Armstrong (*Complete RCA Victor Recordings*, 3:17); Ellington/Ivie Anderson
+  (*Ellington in Order Vol. 5*, 3:21); Ella 1950 (*The First Lady of Song*, Decca compilation, 3:14; no album
+  named in sources); Sinatra 1953 (*Classic Sinatra*, 2:10); Anita O'Day (*Anita Sings the Most*, 4:01).
+- Left out: Diana Krall (no session date).
+
+### 185. Blue Monk (4)
+- Matched: Monk Trio 1954 (first, *Thelonious Monk*, Prestige, 7:36); Blakey with Monk (*Art Blakey's Jazz
+  Messengers with Thelonious Monk*, 7:48); Monk solo (*Alone in San Francisco*, 3:47; only month 1959-10 sourced);
+  Abbey Lincoln (*Straight Ahead*, 6:38).
+- Left out: Monk/Coltrane Carnegie Hall (not found; only a Monk Meets Messengers track), McRae and Hersch/Frisell (no session date).
+
+### 186. Groovin' High (3)
+- Matched: Gillespie/Parker Town Hall (*Legendary Town Hall Concert June 22nd 1945*, 7:16); Lou Donaldson
+  (*Complete Blue Note Lou Donaldson Sessions 1957-60*, 6:25); Adderley/Jackson (*Things Are Getting Better*, 5:19).
+- Left out: the Feb 9 (Dexter Gordon) and Feb 28 (Parker) 1945 Guild sessions: Savoy compilations of about 2:43
+  credit only "Dizzy Gillespie" and cannot be assigned to one session, so the first recording is not matched;
+  Pepper, Ervin, Jarreau, 1947 Carnegie Hall (no exact date or not queried).
+
+### 187. Cheek to Cheek (7)
+- Matched: Astaire/Reisman (first, *Leo Reisman Hits Collection 1921-40*, 3:18); Red Norvo Trio (*Savoy Sessions*, 2:40);
+  Billie Holiday (*All or Nothing at All*, 3:37); Ella and Louis (5:53); Gene Ammons (*The Big Sound*, 14:11);
+  Teddy Edwards (*Out of This World*, 6:08); Jane Monheit (*Live at the Rainbow Room*, 5:15).
+- Left out: Boswell Sisters and Basie 1949 (only recent budget reissues with differing lengths); Astaire 1952
+  (the 5:38 track on a 1962 album is not clearly *The Astaire Story*); Sarah Vaughan 1958 (the hits are other sessions).
+
+### 188. You'd Be So Nice to Come Home To (7)
+- Matched: Dinah Shore (first, album *Dinah Shore* dated 1942, 2:56); Helen Merrill (*Helen Merrill*, 4:19);
+  Cecil Taylor (*Jazz Advance*, 9:17; Wikipedia lists a trio of Taylor, Neidlinger and Charles for the album,
+  not solo piano as the candidate table said); Art Pepper (*Meets the Rhythm Section*, 5:24); Hawkins/Webster
+  (4:15); Sarah Vaughan London House (4:00); Lee Konitz (*Motion*, 10:45).
+- Left out: Ella at Juan-les-Pins (year only).
+
+### 189. Liza (7 queried, 5 matched)
+- Matched: Jolson (first, *Say It With Songs*, 2:51, compilation, month only); Ipana Troubadours (title says
+  "Recorded 1929", 2:57); Fletcher Henderson (*Fletcher Henderson 1934*, 2:39); Benny Goodman Quartet (*Complete RCA
+  Victor Small Group Recordings*, 3:23); Quintette du Hot Club de France (*in London*, 2:57; doubtful, assumed to be
+  the January 1946 Decca London session).
+- Left out: Leo Reisman 1929 (only budget compilations), Art Tatum (Wikipedia credits "Swingsters", JS a solo, Spotify
+  holds solo takes), Chick Webb 1938 (lengths 2:30-2:54, cannot tell which), Monk 1964 (partly confirmed).
+
+### 190. Wrap Your Troubles in Dreams (6)
+- Matched: Crosby/Arnheim (first, *Nippers 30's Vol. 1*, 3:22, RCA Victor imprint; doubtful, no album names the
+  Arnheim orchestra); Mildred Bailey (*Complete Jazz Series 1929-1932*, title has date, 3:07); Erskine Hawkins
+  (*Dream Your Troubles Away*, 3:19); Hampton Hawes (*For Real!*, 9:20); Bill Evans (*Interplay*, 6:19);
+  Keith Jarrett Trio (*Whisper Not*, 5:46).
+- Left out: Armstrong 1931 (only 3:40 compilations, length too long for the OKeh side); Tony Bennett (no session date).
+
+## Top-up pass (Nov 2026)
+
+### Phase 1 (first recordings and citations)
+- **Citations:** the song's Wikipedia page was replaced by the album's article for these recordings (the date is the album's session date): `it-never-entered-my-mind--coleman-hawkins-ben-webster-1957` -> Coleman Hawkins Encounters Ben Webster; `it-never-entered-my-mind--johnny-hartman-1964` -> The Voice That Is!; `basin-street-blues--miles-davis-1963` -> Seven Steps to Heaven; `ive-got-the-world-on-a-string--anita-oday-1957` -> Anita Sings the Most; `groovin-high--lou-donaldson-1957` -> Lou Takes Off; `groovin-high--cannonball-adderley-milt-jackson-1958` -> Things Are Getting Better; `cheek-to-cheek--ella-fitzgerald-louis-armstrong-1956` -> Ella and Louis; `youd-be-so-nice-to-come-home-to--helen-merrill-1954` -> Helen Merrill (album); `youd-be-so-nice-to-come-home-to--cecil-taylor-1956` -> Jazz Advance; `youd-be-so-nice-to-come-home-to--art-pepper-1957` -> Art Pepper Meets the Rhythm Section; `youd-be-so-nice-to-come-home-to--coleman-hawkins-ben-webster-1957` -> Coleman Hawkins Encounters Ben Webster; `youd-be-so-nice-to-come-home-to--sarah-vaughan-london-house-1958` -> After Hours at the London House; `youd-be-so-nice-to-come-home-to--lee-konitz-1961` -> Motion (Lee Konitz album); `wrap-your-troubles-in-dreams--hampton-hawes-1958` -> For Real! (Hampton Hawes album); `wrap-your-troubles-in-dreams--bill-evans-1962` -> Interplay (Bill Evans album); `wrap-your-troubles-in-dreams--keith-jarrett-trio-1999` -> Whisper Not (Keith Jarrett album).
+
+### Phase 2 (searches of Nov 23)
+- **#183 Don't Be That Way (4 -> 6):** Ella Fitzgerald and Louis Armstrong 1957-08-13 (Ella and Louis Again, 4:59); Lionel Hampton Quintet 1954-04-13 (Complete Hampton Quartets and Quintets with Peterson, 9:25, Clef matrix 1563-3). Left out: Ozzie Nelson 1938 (3:29 on a compilation, too long for the 78).
+- **#185 Blue Monk (4 -> 7):** Bill Evans 1963-05-20 (Conversations with Myself, 4:32); Kai Winding and J. J. Johnson 1960-11-02 (The Great Kai & J.J., 4:28); Thelonious Monk Quartet, live in Tokyo 1963-05-21 (Monk in Tokyo, 13:18). Left out: Monk Orchestra at Town Hall (no hit).
+- **#186 Groovin' High (3 -> 7):** Dizzy Gillespie Big Band 1957-04-08 (Birks' Works, 3:53); Gillespie and the Double Six of Paris 1963-07-08 (2:27); Tommy Flanagan Trio 1978-01-30 (Something Borrowed, Something Blue, 6:16); Hampton Hawes Quartet 1956-11-12 (All Night Session! Vol. 1, 5:45). Left out: Gil Fuller / Monterey Jazz Festival Orchestra 1965 (a hit exists; left out to keep the spread of styles).
+
+## Doubts pass (Nov 2026)
+
+- **MusicBrainz audit, #184 I've Got the World on a String:** Cab Calloway 1932-11-09, matrix 12543-A: a 45worlds listing of the UK Brunswick 78 (01542) says both sides were recorded in New York on November 9, 1932, and MusicFactsDB agrees, so the date does not rest on MusicBrainz alone. Not found in DAHR. A Dippermouth blog mentions a Calloway Victor session on November 2, which is a different session. Data note updated.

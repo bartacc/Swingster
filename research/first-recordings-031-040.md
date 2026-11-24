@@ -145,7 +145,7 @@ These are the candidates the matching started from (matched results are in "Spot
 | Performer | Personnel | Session | Source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
 | Charleston Chasers (**first**) | Eva Taylor, vocal | 1929-06-28 | [DAHR W148762](https://adp.library.ucsb.edu/index.php/matrix/refer/2000038320) | Columbia 1891-D | unlikely on Spotify | 2:50–3:20 | Dance band |
-| Leo Reisman and His Orchestra | vocal Lew Conrad or Larry Levin | 1929-07-09 | [DAHR BVE-53498](https://adpprod2.library.ucsb.edu/index.php/matrix/refer/800025349) | Victor 22047 | Reisman compilations | 2:50–3:20 | Dance band |
+| Leo Reisman and His Orchestra | vocal Lew Conrad or Larry Levin | 1929-07-09 | [DAHR BVE-53498](https://adp.library.ucsb.edu/index.php/matrix/refer/800025349) | Victor 22047 | Reisman compilations | 2:50–3:20 | Dance band |
 | Louis Armstrong and His Orchestra | Carroll Dickerson band | 1929-07-19 | CJS | OKeh 8714 | Louis in New York / Hot Fives compilations | 3:10–3:30 | Early jazz |
 | Fats Waller | solo piano | 1929-08-02 | CJS | Victor 22092 | Piano Masterworks Vol. 1 | 2:50–3:20 | Stride piano |
 | Teddy Wilson Quartet | Harry James, Red Norvo, John Simmons | 1937-08-29 | CJS | Brunswick 78 | Teddy Wilson compilations | 2:40–3:20 | Swing (small group) |
@@ -335,3 +335,33 @@ at the start), so it is still to do. Lengths below are Spotify's.
 ### 40. Night in Tunisia
 - Matched: Sarah Vaughan "Interlude" 1944-12-31 (**first**, *Interlude 1944-1947*, 2:33); Parker Septet 1946-03-28 (*Complete Savoy & Dial Master Takes*, 3:03); Bud Powell 1951-05-01 (*The Amazing Bud Powell*, 4:15); Massey Hall 1953-05-15 (7:34); Sonny Rollins 1957-11-03 (evening set, 8:53); Art Blakey 1960-08 (11:16); Ella Fitzgerald 1961-06 (4:10); Dexter Gordon 1963-05-23 (*Our Man in Paris*, 8:15).
 - Left out: Gillespie 1946 (only later recordings found); Lambert, Hendricks and Ross (the track is a disc-two rarity with no dates); Art Pepper (Spotify labels the track July 28, 1977 and 5:57, Wikipedia says July 29 and 5:45).
+
+## Top-up pass (Nov 2026)
+
+### 36. Lush Life — first recording changed
+- The first recording is now Nat King Cole (Capitol, WMGM Studios, New York, 1949-03-29, matrix 3751-3;
+  first 78 issue Capitol 606, 1950; source patsyclinediscography.com, Wikipedia says 1949). Ellington's
+  Carnegie Hall performance of 1948-11-13 was first issued in 1991 and so does not count; it is an ordinary
+  candidate (not on Spotify in the first pass).
+
+### Phase 2 (Spotify)
+Added tracks (Spotify album, length, date source):
+- #31: Billy Eckstine 1947-04-21 (*Complete Jazz Series 1947*, 2:55, title carries 04-21-47; CJS). Left out: Ella
+  Fitzgerald (the Song Book article gives only 1957 album dates, nothing ties the track to CJS's 1956-09-04); Mingus
+  (Cornell/Bremen/Paris tracks are other concerts, not CJS's 1964-04-28); Garner 1951 and Boswell Sisters 1933 (no
+  dated track).
+- #33: Art Tatum/Ben Webster 1956-09-11 (*The Tatum Group Masterpieces, Vol. 8*, 5:26; Wikipedia album article, CJS).
+  Left out: Peterson, Norvo, Sims, Hawkins (only one version needed).
+- #34: Armstrong 1929-11-26 (*Vol. V: Louis in New York*, vocal, 3:21; doubtful, the album also has a non-vocal take);
+  Venuti-Lang 1931-10-22 (*Complete Jazz Series 1930-1933*, 2:58, date in title); Stuff Smith 1936-03-13 (*Complete Jazz
+  Series 1936-1939*, 3:12, date in title). Left out: Hampton 1937 (CJS lists a chart date), Dodds, JATP 1946.
+- #36: Phineas Newborn 1961 (*A World of Piano!*, 6:42; album recorded Oct 16 and Nov 21, 1961, year only). Left out:
+  Ellington Carnegie 1948 (only unrelated 3:41 and 7:23 tracks), Chris Connor 1953 (several versions of the song, none
+  tied to a date). The tune stays at 7.
+- #37: Bechet-Spanier Big Four 1940-03-28 (*Spreadin' Joy*, 4:19; the date is in an Early Jazz Society article and CJS);
+  Wardell Gray 1949-11-11 (*Memorial, Vol. 1*, 4:05; Wikipedia album article); Kenny Barron 1991-01-17 (*Lemuria-Seascape*,
+  7:19). Left out: Red Allen 1957 and Jo Jones 1958 (not tied to the session), Goodman Trio 1938 (undated).
+- #38: J.J. Johnson 1949-05-11 (*Complete Jazz Series 1946-1949*, 2:49, date in title). Left out: Jamal 1955 (the *Chamber
+  Music of the New Jazz* article does not list the tune), Cole 1944 (a discography dates it 1945-05-19, not CJS's 1944-11-21),
+  Jacquet 1946 (only later compilations), Ben Webster 1943, Tristano 1947 (no hit). The tune stays at 6.
+- #39: Earl Bostic 1952-12-17 (*Classics 1952-1953*, 3:02, date in title). Left out: Byas, Griffin (not tied to a session).

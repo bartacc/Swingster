@@ -99,7 +99,15 @@ the game. Traditional tunes ("Trad." on JazzStandards.com) have `year: null`.
 **Two research tiers.** JazzStandards.com has full pages (history, analysis, recommended recordings) for
 tunes #1–#300, so those were researched in depth: 3–5 facts each and 5–12 candidate versions. For
 #301–#1000 the site has only a short page (writers, year, a few audio samples), so those tunes have 2–3
-facts from Wikipedia or ClassicJazzStandards.com (sometimes none) and 3–5 candidate versions.
+facts from Wikipedia or ClassicJazzStandards.com (sometimes none). Their candidate versions came from a
+second research pass: only versions whose session or original-release date was found in a source that
+was actually read (Wikipedia album articles, label discographies, jazzdisco.org, DAHR).
+
+In all, the 1000 tunes have 5,772 matched recordings: a median of 8 per tune for #1–#300 and 5 for
+#301–#1000. Every tune has at least one. 669 tunes have their first recording on Spotify. A later
+top-up pass went back over #1–#210, which were matched first, under the same rules: it added versions to
+the thinnest tunes and replaced first recordings that were not issued at the time (such as rehearsals
+and concert tapes released decades later).
 
 ### How dates and versions were checked
 
@@ -107,6 +115,9 @@ facts from Wikipedia or ClassicJazzStandards.com (sometimes none) and 3–5 cand
   [ClassicJazzStandards.com](https://www.classicjazzstandards.com/) (which covers 150 of the tunes),
   Wikipedia song and album articles, and the [UCSB Discography of American Historical Recordings](https://adp.library.ucsb.edu/).
   Spotify's `release_date` is the date of the (re)issue on Spotify, so it is never used as a recording date.
+- When no source gives a session date, a recording may instead carry the date it was first released (its
+  original issue, never a reissue or compilation). It is marked `dateIsRelease: true` and the reveal card
+  says "Released" instead of "Recorded".
 - When sources disagree, the date is shown only as precisely as they agree, for example "1962"
   for *Undercurrent*, which was recorded on two dates, and a note explains the disagreement.
 - **Spotify track IDs** were found with the Web API and matched to the session by album, credited
@@ -131,6 +142,8 @@ Every recording has a `genre`, which must be one of the `GENRES` listed in `src/
   is Swing, Chet Baker singing is Cool jazz. Recordings described as vocal jazz, vocal pop, crooner or
   vocalese are Vocal jazz.
 - Dance and sweet bands recorded before 1930 are Early jazz; from 1930 on they are Swing.
+- Afro-Cuban, mambo, bossa nova and other Latin-rhythm jazz is Latin jazz; bossa nova sung by a singer
+  is Vocal jazz.
 - When a style names two genres ("Bebop / hard bop"), the first one wins.
 
 Before starting, players choose which genres to play; the picker shows how many tunes each genre has.
@@ -164,10 +177,30 @@ This checks every `spotifyId` against the Spotify API for the market in `SPOTIFY
 tracks that can't be played in that market. `npm run tracks:verify -- 101-200` checks only those ranks.
 `npm run tracks:find -- <recording-id>` and `npm run tracks:search < queries.txt` list candidate tracks.
 
-Spotify bans an account for about a day when it sees bursts of API requests. All catalog scripts
-therefore send every request through `scripts/spotify-throttle.mjs`: a lock shared by all running
-scripts keeps at least `SPOTIFY_GAP_MS` (default 12 s, so at most 300 requests an hour) between any two requests, and a long
-rate-limit response stops every script instead of retrying.
+Spotify apps in Development Mode have a quota shared by every app on the developer account; Spotify
+publishes no figures for it, and the only way to raise it (extended quota mode) is open only to
+companies with at least 250k monthly users. Exceeding it got the account banned for about a day:
+after 773 requests in 28 minutes, and after 1,059 requests in 3.5 hours. A later day stopped with Spotify's
+`QUOTA_EXCEEDED` after 706 requests in about 6.5 hours, while the day before had passed 984. A fixed daily count can't
+explain both, so the pace matters as well as the total. All catalog scripts therefore send every
+request through `scripts/spotify-throttle.mjs`, shared by all running scripts:
+
+- at least `SPOTIFY_GAP_MS` (default 30 s, so at most 120 requests an hour) between any two requests;
+- at most `SPOTIFY_DAILY_CAP` (default 800) requests in any 24 hours. At the cap a script stops and
+  prints when the next request is allowed;
+- a long rate-limit response stops every script instead of retrying;
+- access tokens are renewed when they expire (they last an hour);
+- a dropped connection is retried after a minute instead of ending the run;
+- every track a request returns is cached, so `tracks:verify` asks Spotify only about tracks that no
+  search has returned. Set `SPOTIFY_NO_CACHE=1` to check everything live.
+
+Each batch was verified when it was matched (November 2026). The cache doesn't survive a reboot, so a
+later full re-check costs one request per recording: about 5,800 requests, or 8 days or more at the daily cap.
+
+The request log, the cache and the shared state live in `swingster-spotify/` in the OS temp directory.
+`responses.log` there records every response; for a refused request it also records Spotify's stated
+reason (for example `QUOTA_EXCEEDED`, the Development Mode daily quota, versus a plain rate limit), the
+`Retry-After` header and the start of the response body.
 
 ## Project layout
 

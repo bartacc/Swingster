@@ -285,3 +285,104 @@ Heath 1953, Bobby Hackett 1951, Abbey Lincoln & Hank Jones (*When There Is Love*
 - Bud Freeman & Jess Stacy (Commodore, 1939), Erroll Garner (Savoy, 1949), Hines/Venuti (1975), Doc
   Cheatham/Nicholas Payton (1997), Bob Brookmeyer/Metropole: no session date found.
 - Flamingos and Lenny Welch are included only as non-jazz options.
+
+## Spotify matching
+
+Done on 2026-11-12: one search call with 71 query lines (one per dated candidate), no DAILY CAP or
+RATE LIMITED. Output saved in the work folder as search.txt. Candidates marked partial or year-only in
+the table above were not searched. "Source" for album-level Wikipedia dates uses the song's Wikipedia
+page, because the notes record no separate album URLs; check those dates against the album articles if in
+doubt. Spotify release dates are reissue dates and were not used.
+
+### 191. I Only Have Eyes for You (10 matched)
+- Matched: Eddy Duchin (*Eddy Duchin & His Orchestra*, 3:21; compilation, no original-release album found),
+  Ben Selvin (*Cafe Society* soundtrack, 3:27, credit names Howard Phillips), Erroll Garner (*The Complete Savoy
+  Master Takes*, 2:59), Billie Holiday (*Solitude*, 2:53), Bechet–Solal (*When a Soprano Meets a Piano*, 3:00),
+  Joe Williams (*Music for Lovers*, 2:59), Etta Jones (*Something Nice*, 3:13), Ella Fitzgerald (*Ella Swings
+  Brightly with Nelson*, 2:39), René Marie (*Vertigo*, 6:38), Harry Connick Jr. (*Only You*, 4:12).
+- Left out: Totem Lodge Orchestra (the earliest known; no Spotify hit), Hawkins with the Ramblers 1935 (only an
+  album of unissued studio recordings, so it may be another take), Hawkins Quintet 1944 (Spotify albums are
+  Keynote/other compilations; the notes say Signature, not confirmed), Oscar Peterson Trio 1954 (hits were
+  other sessions or unclear), Flamingos (non-jazz).
+
+### 192. She's Funny That Way (4 matched)
+- Matched: Gene Austin (*The Best of Gene Austin*, 3:13; first recording, compilation), Dorsey Brothers
+  (*The Dorsey Brothers Vol. 1 - 1928*, 3:07), Billie Holiday 1937 (*Retrospective 1935-1952*, 2:41, titled
+  "(I Got a Man, Crazy for Me) He's Funny That Way"), Basie & Peterson (*Satch and Josh...Again*, 5:39).
+- Left out: Lester Young 1946, Billie Holiday 1952 and Ella Fitzgerald (partial dates), Kurt Elling (only a
+  month range for the sessions, no day).
+
+### 193. Sweet Sue, Just You (12 matched)
+- Matched: Pollack (*Ben Pollack Vol. 1, Chicago 1926-1929*, 3:41), Noone (*At The Apex Club*, 3:16), Whiteman
+  (*A Pops Concert 1927-1929*, 4:29; 12-inch length, credit names Jack Fulton), Venuti (*Jazz Figures / Venuti &
+  Lang*, 2:50), Mills Brothers (*1930's Recordings Vol. 1*, 3:03), Waller (*The Best of Fats Waller*, 2:56; the
+  *Essential* release carries take 1, so not used), Goodman Quartet (*Complete RCA Victor Small Group*, take 1,
+  3:16), Dicky Wells (*Django Reinhardt and His American Friends*, 3:08), Lunceford (*Essential Masters*, 2:51),
+  Bechet–Spanier (*Up A Lazy River*, 4:01), Miles Davis (*'Round About Midnight*, 3:40), Hampton Hawes (*Twelve
+  Classic Albums*, 5:39; matched by the length in the notes, not by an album named Four!).
+- Left out: Charlie Straight (first, no Spotify hit), Charlie Byrd (no day).
+
+### 194. Donna Lee (4 matched)
+- Matched: Parker All Stars (*Complete Savoy & Dial Master Takes*, 2:34, first recording), Konitz–Marsh
+  (*Lee Konitz with Warne Marsh*, 6:17), Clark Terry (*Serenade to a Bus Seat*, 4:04), Jaco Pastorius (*Jaco
+  Pastorius*, 2:27; session month only, genre set to Contemporary jazz).
+- Left out: Thornhill 1947 (label unresolved, not searched), Clifford Brown (date disputed), Art Pepper and
+  Karrin Allyson (tracks not assigned to a date).
+
+### 195. I'm in the Mood for Love (10 matched)
+- Matched: Leo Reisman (*Leo Reisman Hits Collection 1921-40*, 3:16, earliest known), Little Jack Little (*Top 20
+  Classics*, 3:10), Louis Armstrong (*Highlights from His Decca Years*, 3:10), Moody Swedish Crowns 1949
+  (*Original Moody's Mood for Love*, 2:52), Charlie Parker with strings (*Complete Master Takes*, 3:33), Art
+  Tatum (*Solo Masterpieces Vol. 1*, 4:26), Lester Young (*Complete Studio Sessions on Verve*, 3:32), Elmo Hope
+  (*Meditations*, 4:28), Moody–Jefferson (*Moody's Mood for Love*, 3:08), Shirley Horn (*Love & Horns*, 2:50,
+  the 1963 horn album under a later title).
+- Left out: Frances Langford (lengths 2:49 to 3:00 across albums, film or record unclear), Nat King Cole Trio
+  (a track labelled "1945 Version" is 2:58 while the Capitol set has 3:13, so the 1945-05-19 session cannot be
+  told apart), Hawkins 1944 (same doubt as on #191).
+
+### 196. Poor Butterfly (4 matched)
+- Matched: Victor Military Band (*Poor Butterfly*, 3:45; Spotify's 1916-09-13 date is not a real release date,
+  the session was 1916-11-29), Red Nichols (*...1927-28, Vol. 2*, 4:00), Sonny Rollins (*Volume Two*, 6:06),
+  Cannonball Adderley (*Cannonball Takes Charge*, 5:10).
+- Left out: Edna Brown (no hit); Goodman, Ray Brown (partial dates).
+
+### 197. Since I Fell for You (2 matched)
+- Matched: Buddy Johnson (*Walk 'em Rhythm Band 1940-1950*, 3:17, first recording), Red Garland Trio (*It's a
+  Blue World*, 12:43).
+- Left out: Jimmy Smith and Coleman Hawkins (found on Spotify, but their dates came from web discography
+  pages with no URL recorded, so no source could be cited), Lenny Welch (pop), Dinah Washington and others
+  (partial dates).
+
+### 198. Blue Lou (2 matched)
+- Matched: Benny Carter 1933 (*Quintessence Teddy Wilson New York-Chicago 1933-1950*, 3:10, first recording;
+  credit names Teddy Wilson, who played in the band), Chick Webb (*Spinnin' the Webb*, 2:59).
+- Left out: Fletcher Henderson and Lockjaw Davis (partial dates).
+
+### 199. Rose Room (6 matched)
+- Matched: Joseph C. Smith (*Old Classics*, 2:43, first recording), Art Hickman (*Collection*, 3:20), Ellington
+  (*Ellington in Order Vol. 4*, 3:00), Lunceford (*Jazz Figures / Lunceford 1930-1934*, 2:49), Goodman Sextet
+  (*Ken Burns Jazz*, 2:47), Cannonball Adderley (*Julian "Cannonball" Adderley*, 5:46).
+- Left out: Quintette du Hot Club (MusicBrainz-only date).
+
+### 200. Jitterbug Waltz (4 matched)
+- Matched: Fats Waller (*The Very Best of Fats Waller*, 3:23, first recording), Michel Legrand (*Legrand Jazz*,
+  5:20), Junior Mance (*Happy Time*, 5:18), Eric Dolphy (*Musical Prophet: The Expanded 1963 N.Y. Studio
+  Sessions*, 7:16, master take of *Conversations*).
+- Left out: Dinah Washington and Dizzy Gillespie (partial dates).
+
+### Verify
+`tracks:verify 191-200`: all ok except `shes-funny-that-way--billie-holiday-1937`, flagged only because the
+Columbia title is "(I Got a Man, Crazy for Me) He's Funny That Way" (the tune's alternative title).
+
+## Top-up pass (Nov 2026)
+
+### Phase 1 (first recordings and citations)
+- **Citations:** the song's Wikipedia page was replaced by the album's article for these recordings (the date is the album's session date): `i-only-have-eyes-for-you--etta-jones-1960` -> Something Nice; `i-only-have-eyes-for-you--ella-fitzgerald-1961` -> Ella Swings Brightly with Nelson; `i-only-have-eyes-for-you--harry-connick-jr-2003` -> Only You (Harry Connick Jr. album); `shes-funny-that-way--count-basie-oscar-peterson-1977` -> Satch and Josh...Again; `sweet-sue-just-you--hampton-hawes-1958` -> Four!; `donna-lee--lee-konitz-warne-marsh-1955` -> Lee Konitz with Warne Marsh; `donna-lee--clark-terry-1957` -> Serenade to a Bus Seat; `donna-lee--jaco-pastorius-1975` -> Jaco Pastorius (album); `im-in-the-mood-for-love--james-moody-eddie-jefferson-1956` -> Moody's Mood for Love; `poor-butterfly--sonny-rollins-1957` -> Sonny Rollins, Vol. 2; `poor-butterfly--cannonball-adderley-1959` -> Cannonball Takes Charge; `since-i-fell-for-you--red-garland-trio-1958` -> It's a Blue World (Red Garland album); `rose-room--cannonball-adderley-1955` -> Julian %22Cannonball%22 Adderley (album); `jitterbug-waltz--junior-mance-1962` -> Happy Time (Junior Mance album); `jitterbug-waltz--eric-dolphy-1963` -> Conversations (Eric Dolphy album).
+
+### Phase 2 (searches of Nov 23)
+- **#192 She's Funny That Way (4 -> 7):** Lester Young and Harry Edison 1955-11-01 (Pres and Sweets, 8:27); Chico Hamilton Octet 1959-02-25 (The Three Faces of Chico, 2:49); Zoot Sims Quintet 1979-12 (The Swinger, 4:27). The Basie/Peterson recording is now dated 1977-09: the Wikipedia album article says September 22, jazzdisco September 20.
+- **#194 Donna Lee (4 -> 6):** Art Pepper + Eleven 1959-03-28 (Modern Jazz Classics, original take 3:20; jazzdisco gives March 28, Wikipedia only March to May 1959); Art Pepper Quartet 1979-05 (Artworks, 5:59). Left out: Benny Golson (the April 1962 session is Golson's orchestra and the track is a stereo demo "Indiana / Donna Lee", not the Just Jazz! track).
+- **#196 Poor Butterfly (4 -> 7):** Coleman Hawkins Quartet 1960-01-29 (At Ease with Coleman Hawkins, 6:05); Booker Ervin Sextet 1960-04-06 (The Book Cooks, 3:47); Don Wilkerson Quintet 1962-05-03 (Elder Don, 5:39). Left out: Paul Desmond, Take Ten (no hit).
+- **#197 Since I Fell for You (2 -> 5):** Lenny Welch 1963-08-13 (Since I Fell for You, 2:53; Wikipedia; other releases of his hit run 2:44 to 2:58); Stanley Turrentine with The Three Sounds 1960-12-16 (Blue Hour, 8:49); Coleman Hawkins 1959-02-05 (Bean and the Boys, 6:56). Left out: Annie Laurie 1947 (only a compilation hit; no session or release date found).
+- **#198 Blue Lou (2 -> 5):** Johnny Griffin and Eddie "Lockjaw" Davis 1962-02-05 (Tough Tenor Favorites, 4:46); Eddie "Lockjaw" Davis with Shirley Scott 1958-09-12 (Cookin' with Jaws and the Queen, 3:42, matrix 1589); Arnett Cobb 1960-02-16 (More Party Time, 3:44). Left out: Norman Granz Jam Session 1953 (compilation hits of 13:18 and 6:08 that cannot be tied to the session).
+- **#200 Jitterbug Waltz (4 -> 7):** Herb Geller Sextet 1957-03-14 (Fire in the West, 5:51); Dizzy Gillespie's Big 4 1974-09 (6:55); Shirley Scott Trio 1962-12-05 (Happy Talk, 5:28). Left out: Zoot Sims (only live albums found).

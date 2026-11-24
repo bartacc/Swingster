@@ -286,3 +286,60 @@ Vol. 3* — album match unverified); Sun Ra (*Sound Sun Pleasure*, no session da
 | Bill Evans & Jim Hall | — | 1962-05-14, Sound Makers, NYC | CJS(darn-that-dream), [Wikipedia](https://en.wikipedia.org/wiki/Undercurrent_(Bill_Evans_and_Jim_Hall_album)) | *Undercurrent* (United Artists) | same | 4:30–6:00 |
 | Dexter Gordon Quartet | Kenny Drew, N.-H. Ørsted Pedersen, Art Taylor | 1964-06-02, Paris | CJS(darn-that-dream) | *One Flight Up* (Blue Note) | same | 8:00–9:00 |
 | Dianne Reeves | Romero Lubambo, g | 2002-12-07 | CJS(darn-that-dream) | *A Little Moonlight* (Blue Note) | same | 4:00–6:00 |
+
+## Spotify matching
+
+Done 2026-11-10 with `tracks:search` (one query per candidate with a sourced session date) and a single
+`tracks:verify` run. Lengths are Spotify's. Spotify release dates were never used as `recorded`.
+
+### 61. I Got It Bad
+Matched: Ellington 1941 (*Greatest Hits*, RCA, 3:17; the *Never No Lament* copy is labelled "Take 1", so the unlabelled master copy was chosen; first recording); Goodman/Peggy Lee 1941 (*Benny Goodman Featuring Peggy Lee*, 3:14); Monk 1955 (*Plays Duke Ellington*, 5:52); Ella 1957 (*Duke Ellington Song Book*, 6:14); Etta Jones 1960 (*Hollar!!*, 4:11); McCoy Tyner 1964 (*Plays Ellington*, 5:57); Shirley Horn (*I Thought About You (Live at Vine St.)*, 4:58); Keith Jarrett 1998 (*The Melody at Night, with You*, 7:06).
+Left out: Goodman Quartet 1963 (not queried, enough versions).
+
+### 62. Skylark
+Matched: Krupa/O'Day 1941 (*Uptown*, Columbia, 3:08; first recording); Miller 1942 (*The Essential Glenn Miller*, 3:31); Hoagy Carmichael 1956 (*Hoagy Sings Carmichael*, 4:03); Carmen McRae 1958 (*Birds of a Feather*, 3:00); Blakey 1962 (*Caravan*, 4:48); Sonny Rollins 1972 (*Milestone Profiles*, 10:21: the Milestone label compilation, since *Next Album* itself did not turn up; length fits); Paul Desmond 1973 (*Skylark*, CTI, 5:18, album take not "alt. take"); Cassandra Wilson 1995 (*New Moon Daughter*, 4:08).
+Left out (not queried to save requests): Harry James 1942, Dinah Shore 1942, Stan Getz/Jimmy Rowles 1975.
+
+### 63. Over the Rainbow
+Matched: Judy Garland film take (*The Wizard of Oz* soundtrack, 2:45; first recording; not the Decca single); Glenn Miller 1939 (*The Essential Glenn Miller*, 2:31); Bud Powell 1951 (*The Amazing Bud Powell*, 3:00); Aretha Franklin 1960 (Spotify lists the 1961 Columbia LP under the title *Aretha In Person with the Ray Bryant Combo (Expanded Edition)*, 2:41, released 1961-02-27); Ella 1961 (*Harold Arlen Song Book*, 4:15); Chet Baker 1962 (*Chet Is Back*, 3:28); Ben Webster 1964 (*See You at the Fair*, 4:42); Keith Jarrett 1995 (*La Scala*, 6:02).
+Left out: Art Pepper 1977 (only compilations/other sessions of the wrong length turned up); Mary Lou Williams, Eva Cassidy, Jane Monheit, Bob Crosby, Decca Garland (not queried).
+
+### 64. The Nearness of You
+Matched: Glenn Miller 1940 (*Candlelight Miller*, RCA, 3:14); Sarah Vaughan 1949 (*Columbia Jazz Profile*, 3:19); Mulligan/Baker 1953 (*The Original Quartet with Chet Baker*, 2:53); Ella and Louis 1956 (5:42); Helen Merrill 1958 (*The Nearness of You*, 4:02); Shearing/Nancy Wilson 1960 (*The Swingin's Mutual!*, 3:00); Branford Marsalis 1988 (*Trio Jeepy*, 10:30, longer than guessed but the only studio version on the album); Roy Hargrove 1995 (*Family*, 7:03); Bill Charlap 2001 (*Stardust*, 7:27).
+Left out: Chick Bullock 1940 (first recording; not on Spotify, search found nothing); Lionel Hampton 1953 (not queried).
+
+### 65. If I Had You
+Matched: Elizalde/Al Bowlly 1928 (*The Al Bowlly Story*, credited "Al Bowlly with Fred Elizalde & His Music", 2:49; compilation, but artist, title and length fit; first recording); Goodman Sextet 1941 (*Small Groups 1941-1945*, 3:01); Ike Quebec 1944 (*Tenor Sax: Blue Harlem*, Blue Note, 3:25); Nat King Cole Trio 1947 (*Complete Capitol Recordings*, 3:03); Art Blakey Quintet 1954 (*A Night at Birdland, Vol. 2*, 3:30); Tristano 1955 (*Lennie Tristano*, 6:26); Etta Jones 1960 (*Don't Go to Strangers*, 3:50).
+Left out: Rudy Vallée, Sinatra, Eddie Davis/Griffin (not queried).
+
+### 66. (I Don't Stand A) Ghost of a Chance
+Matched: Cab Calloway 1940 (*The Columbia and Victor Sessions, Vol. 3*, track labelled "78rpm Version", 3:02); Brown/Roach 1954 (*Brown and Roach Incorporated*, 7:22); Billie Holiday 1955 (*Music for Torching*, 4:28); Monk 1957 (*Thelonious Himself*, 4:24, the album master, not take 5); Sinatra 1959 (*No One Cares*, 3:16); Wes Montgomery 1960 (*Movin' Along*, 5:00); Diana Krall 1997 (*Love Scenes*, 6:15).
+Left out: Bing Crosby 1932 (first recording; the only candidate, on *Classic Crosby*, is credited to Victor Young rather than Lennie Hayton, so the session is doubtful); Bobby Hackett 1938 (compilations of unclear provenance); Illinois Jacquet 1968 (*Bottoms Up* not found, hits were other sessions); Mildred Bailey, Benny Carter (not queried).
+
+### 67. Angel Eyes
+Matched: Nat King Cole 1953 (*Ballads of the Day*, Capitol singles album, 3:15); MJQ 1956 (*Fontessa*, 3:51); Sinatra 1958 (*Sings for Only the Lonely*, 1958 mono mix, 3:42); Gene Ammons 1960 (*Angel Eyes*, 8:48); Mark Murphy 1961 (*Rah*, 3:12).
+Left out: Herb Jeffries (first recording, year-only/uncertain date, not queried); Ella Fitzgerald 1952 (search only returned later versions).
+
+### 68. Out of Nowhere
+Matched: Bing Crosby 1931 (*Hits of the 1930s, Vol. 2*, credited with Johnny Green, 3:11; budget compilation, but title, artist and length fit and Crosby's other compilations of this track are 3:10-3:11; first recording); Hawkins All Star Jam Band 1937 (*All Star Sessions*, 3:20); Lena Horne with Teddy Wilson 1941 (*Billie, Ella, Lena, Sarah!*, 3:29); Charlie Parker 1947 (*Complete Savoy & Dial Master Takes*, 3:48); Stan Getz 1950 (*Complete Roost Recordings*, 2:29); Joe Williams/Sweets Edison 1961 (*Together*, 4:08); Sonny Stitt 1982 (*The Last Stitt Sessions*, 5:02).
+Left out: Don Byas 1945 (only budget compilations); Ahmed Abdul-Malik 1961 (the album was not found); Leo Reisman, Dameron (not queried).
+
+### 69. Lover Come Back to Me
+Matched: Artie Shaw 1939 (*Greatest Hits*, RCA, 3:29); Dinah Washington/Clifford Brown 1954 (*Dinah Jams*, 9:54); Hampton Hawes 1956 (*Everybody Likes Hampton Hawes*, 5:10); Ben Webster Quintet 1957 (*Soulville*, 8:28); Coltrane 1958 (*Black Pearls*, 7:24); Cassandra Wilson 2007 (*Loverly*, 4:14).
+Left out: Arden-Ohman 1928 (earliest; only compilations of unclear provenance); Mildred Bailey 1938 (compilations, several takes); Billie Holiday 1944 (only the 1950s Verve versions turned up, not the Commodore session); Whiteman, Arnett Cobb (not queried).
+
+### 70. Darn That Dream
+Matched: Goodman/Mildred Bailey 1939 (*The Complete Columbia Recording Sessions, Vol. 3*, 2:56; earliest recording); Miles Davis nonet 1950 (*The Complete Birth of the Cool*, 3:23, not the 1948 Royal Roost broadcast); Mulligan/Baker 1953 (*The Original Quartet with Chet Baker*, 3:50, not the alternate take); Monk 1956 (*The Unique Thelonious Monk*, 6:28); Billie Holiday 1957 (*Body and Soul*, 6:15; the same length on three compilations); Shearing/Montgomery Brothers 1961 (4:21); Bill Evans/Jim Hall 1962 (*Undercurrent*, 5:09); Dexter Gordon 1964 (*One Flight Up*, 7:29).
+Left out: Count Basie 1940 (only a live version found); Dorsey, Dorham, Dianne Reeves (not queried).
+
+## Top-up pass (Nov 2026)
+- #65: Sinatra 1947-08-11 (*The Columbia Years*, 3:06). Left out: Norvo, Konitz, Green, Peterson/Grappelli (not tied to a session).
+- #66: Benny Carter 1960-02-05 (*Sax ala Carter!*, 2:50). Left out: Lester Young, McRae/Shearing, Lateef (one version was enough).
+- #67 (no CJS page): Kenny Burrell 1968 (*Blues - The Common Ground*, 4:03 against 4:59 on the article, doubtful length;
+  release year, `dateIsRelease`, because the album was made in Dec 1967 and Feb 1968); J.J. Johnson 1956-07 (*J Is for
+  Jazz*, 3:36). Left out: Bud Shank/Bill Perkins (the Dec 11, 1956 session is a Perkins quintet date, not a Shank one),
+  Brubeck (no hit), Ella 1952 (no dated source). The MJQ 1956 track keeps its year-only date: *Fontessa* was recorded
+  Jan 22 and Feb 14, 1956 and no per-track date exists, so no 1956-01-22 was set.
+- #68: Charlie Parker with Strings 1950-07-05 (3:06). Left out: Farlow, Waldron (no hit), Django 1939.
+- #69: Stan Getz 1952-12-12 (*Stan Getz Plays*, 2:56); Gillespie/Stitt/Getz 1956-10-16 (*For Musicians Only*, 9:31); Donald
+  Byrd 1958-12-21 (*Off to the Races*, 6:50). Left out: Jimmy Smith (not tied to the session), Chris Connor.

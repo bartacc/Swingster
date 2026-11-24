@@ -2,7 +2,7 @@
 
 How the first recordings in [`src/data/songs-781-800.ts`](../src/data/songs-781-800.ts) were chosen. Written in November 2026.
 
-**Status:** Spotify was not used for this batch. Every song has `recordings: []` marked `// TODO pending Spotify match`; the candidates are in the table at the end.
+**Status:** Spotify matching done on 2026-11-20 (see "Spotify matching" at the end); five query lines were not run because of a rate limit.
 
 ## Method
 
@@ -11,6 +11,7 @@ How the first recordings in [`src/data/songs-781-800.ts`](../src/data/songs-781-
 - Wikipedia song/album articles and UCSB DAHR (some DAHR/Cast Albums/discography facts were seen only in search-result text because direct fetches failed; these are marked "via search").
 - `documented` is used for none: no source read says outright that a recording was the first. All are `earliest-known`.
 - Dates are session dates. Nothing here comes from memory; blank cells mean not found.
+- **Extended research (November 2026):** every tune now has 9–18 candidate rows with a session date (or a year, or an original-release date marked "released"), each with the URL of the page that states it. Sources used: jazzdisco.org label discographies (Atlantic, Bethlehem, Blue Note, Contemporary/Good Time Jazz, CTI, Debut, Dial, ECM, Fantasy, Impulse, Landmark, Mercury/EmArcy, Pablo, Pacific Jazz, Prestige, Riverside, Savoy, Verve; each page fetched once, about 1.5 s apart) and its Monk, Parker, Gillespie, Bud Powell, Wes Montgomery, Chet Baker, Rollins, Bill Evans, Oscar Peterson, Getz, Blakey and Roach discographies; Wikipedia song and album articles (read as wikitext a few seconds apart; the "what links here" and search APIs were used to find album articles; no 429 seen); the Phil Schaap essay on "Salt Peanuts" (search snippet); UCSB DAHR via search-result snippets only. Refused: DAHR (adp.library.ucsb.edu) answered 403 to a direct fetch, so its dates are marked "(snippet)"; it was not retried and no other hostname was tried. MusicBrainz mirrors and musicfactsdb appeared in search results but were not used or counted (one Ella Fitzgerald date seen there is only mentioned as a conflict). The tables were restructured per tune; rows that the earlier sweep/review had already corrected (first recordings of #787 and #794) now match the findings. No page asked the agent to do anything.
 
 ## Per-song findings
 
@@ -18,14 +19,17 @@ How the first recordings in [`src/data/songs-781-800.ts`](../src/data/songs-781-
 Trad.: earliest Selah Jubilee Singers 1941-10-08, Decca 7872 (Wikipedia, DAHR matrix 69798 seen via search). Rosetta Tharpe/Lucky Millinder 1941-12-02 (Wikipedia; another source says 12-01).
 ### 782. Namely You 
 cast album 1956-11-18 (Cast Albums, via search; show opened 1956-11-15). A Percy Faith 1956 release for the show was seen but not confirmed to contain the song. Rollins 1957-09-22 (Blue Note, via search).
+- **Extended research (Nov 2026):** jazzdisco.org confirms Rollins 1957-09-22 (take 17). The earliest jazz version found after the cast album is Shelly Manne & His Friends (Li'l Abner), 1957-02-06/25. No change to the first recording.
 ### 783. Oh You Crazy Moon 
 Tommy Dorsey/Jack Leonard 1939-06-15, Victor 26287 (DAHR via search). Wikipedia: Dorsey earliest, six more in 1939.
+- **Extended research (Nov 2026):** no recording earlier than Dorsey's found. The old candidate "Chet Baker & Stan Getz, The Legacy Vol. 4" is, per jazzdisco, a Chet Baker Quartet concert (Stuttgart, 1978-12-09) without Getz.
 ### 784. Trust in Me 
 Wayne King 1936-12-22 Chicago (DAHR BS-01915, via search); Johnny Hamp 1936-12-24. JS credits Ager/Schwartz/Wever as "words and music"; Wever treated as lyricist (DAHR lists him as songwriter).
 ### 785. Things We Did Last Summer 
 Sinatra 1946-07-24, Crosby 1946-08-01 (Wikipedia).
 ### 786. And the Angels Sing 
 Goodman/Tilton 1939-02-01 (DAHR BS-031875, via search). Radio broadcast 1939-05-02 is not a studio recording.
+- **Extended research (Nov 2026), first-recording challenge:** Ziggy Elman and His Orchestra recorded the melody as an instrumental on **1938-12-28** (Victor Studio 2, NYC, matrix BS-030770, take 1 issued on Bluebird B-10103). DAHR lists the primary title as "And the angels sing", with "Fralich in swing" as the ledger title; a 45worlds page says first pressings (dated 18 Jan 1939) were labelled "Fralich in Swing". Same melody (Elman's), but without Mercer's lyric, which came later. Issued: yes. Source: https://adp.library.ucsb.edu/index.php/matrix/refer/200035187 (snippet). The catalog's first recording (Goodman/Tilton 1939-02-01) was not changed; whether an instrumental under another title counts is a catalog decision.
 ### 787. Careless Love — `earliest-known` (corrected in review: Original Tuxedo Jazz Orchestra 1925-01-23)
 Noble Sissle 1921-01 as "Loveless Love", from one web page seen via search only; **unconfirmed**. Bessie Smith 1925 (year only). Writer split (music Handy/Williams, lyric Koenig) is a judgment from JS's "Words and Music" list.
 - **Sweep:** Wikipedia (read) names no record before 1925. DAHR via search snippets: Edison matrix 7717, Ernest Hare, “Loveless Love”, Jan 4, 1921, credited to Handy. Sissle’s Pathé version is placed only in “January 1921” and his Emerson version on Mar 2, 1921. No earlier dated folk “Careless Love” record found (DAHR results start in 1926). Changed to Hare, `1921-01-04`, matching #715. Source: https://adp.library.ucsb.edu/index.php/matrix/refer/2000154721
@@ -38,8 +42,10 @@ Crosby 1950-09-21 (Wikipedia). Original cast, Como, Day singles undated.
 ### 790. Centerpiece — `earliest-known` (changed in sweep: was LH&R 1959-08-06)
 LHR with Edison 1959-08-06 (album catalog entry via search). An earlier Edison instrumental ("Keester Parade") is rumored, undated.
 - **Sweep:** Wikipedia’s Sweetenings article (read): Edison’s Roulette LP was recorded Nov 12–14, 1958 in New York, “Centerpiece” (credited to Edison) is track 1; no per-track day. Changed to Harry Edison, `1958-11`. Source: https://en.wikipedia.org/wiki/Sweetenings
+- **Extended research (Nov 2026):** the rumored earlier Edison instrumental is the Cy Touff Octet's "Keester Parade", Forum Theatre, Los Angeles, **1955-12-04**, with Harry Edison on trumpet (jazzdisco.org https://www.jazzdisco.org/pacific-jazz-records/discography-1955-1956/ ; Pacific Jazz X-339, PJ-1211). No source read gives its composer or says it is the same melody as "Centerpiece", so it is not treated as a challenge; it would need a listening check.
 ### 791. Sugar Blues 
 Leona Williams 1922-08-19 (Wikipedia).
+- **Extended research (Nov 2026):** no earlier recording found. Conflict: Ella Fitzgerald's "Sugar Blues" is 1939 on Wikipedia but 1940-01-26 in a track list seen only on a MusicBrainz mirror (not cited).
 ### 792. Sentimental Journey 
 Doris Day/Les Brown 1944-11-20 (Wikipedia).
 ### 793. Un Poco Loco 
@@ -52,94 +58,499 @@ Nat King Cole 1948-12-21 (Capitol discography, via search). Deauville's film-rel
 - **Sweep:** Confirmed: the Nat King Cole Capitol discography (read) gives Dec 21, 1948, session 1118, matrix 3808-2 (Chicago; Ruppli says LA), trio overdubbed on an orchestral track. No Deauville “Portrait of Jennie” is in DAHR (only Signature sides with Ray Anthony), so his record stays undated. Source: https://patsyclinediscography.com/natkingcole/nat-king-cole-capitol-1948-1952.php
 ### 796. Salt Peanuts 
 Auld-Hawkins-Webster 1944-05-17 (via search; Wikipedia gives 1944 only). Gillespie/Parker 1945-05-11 Guild.
+- **Extended research (Nov 2026):** Phil Schaap's essay (search snippet, https://philschaapjazz.com/essays/the-etymology-of-salt-peanuts) gives **1944-05-17** for the Apollo session; a 45worlds listing gives May 19, 1944. The first recording stays the Auld-Hawkins-Webster Saxtet; the day is unconfirmed. jazzdisco adds Gillespie's own "Salted Peanuts" (Manor 5000, 1945-01-09), still later.
 ### 797. Let's Do It 
 Irving Aaronson 1928-10-16 (database entry via search). Verify in DAHR. Ella: Cole Porter Songbook, 1956 (one source February 7, another May 15; year only).
+- **Extended research (Nov 2026):** DAHR snippets confirm Aaronson 1928-10-16 (https://adp.library.ucsb.edu/index.php/matrix/refer/800021593); the next dated versions are Specht's Georgians (1928-11-01), Lee Morse (1928-12-07) and Whiteman (Dec 1928). The Dorsey Brothers/Bing Crosby record, "1928" on Wikipedia, is 1929-01-26 in DAHR (snippet). Ella's Song Book take is 1956-02-08 per jazzdisco (settles the Feb 7 / May 15 question).
 ### 798. Monk's Dream 
 Monk/Mapp/Blakey 1952-10-15 Prestige; JS year 1962 reflects the Columbia album. Blue Note 1940s not checked.
+- **Extended research (Nov 2026):** jazzdisco.org's Monk discography confirms 1952-10-15 (Prestige 850, matrix 370) and lists nothing earlier under this title.
 ### 799. Chasin' the Bird 
 Parker quintet 1947-05-08 Savoy (Wikipedia). A web page pairing it with the 1947-12-17 Dial date is wrong per the Dial session list.
+- **Extended research (Nov 2026):** jazzdisco.org's Savoy 1947 page confirms 1947-05-08 (four takes, S3421-1 to -4).
 ### 800. On a Clear Day 
 Mathis 1965-08-27 (Wikipedia); Goulet 1965 and Broadway cast undated.
+- **Extended research (Nov 2026):** the song article says Goulet's single was the first recording to reach the charts (October 1965) but gives no session date; it could predate Mathis's 1965-08-27 session. Not changed.
 
 ## Pending Spotify match
 
-First recording marked **(1st)**. "Partial" = date only partly confirmed.
+Tables show only values read in a source. "FIRST" marks the first recording. "(snippet)" = date seen only in a search-result snippet that shows the date and its source. "check before matching" marks an album name not confirmed by a source.
 
-| # | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
-|---|---|---|---|---|---|---|---|---|
-| 781 | Selah Jubilee Singers (1st) | | 1941-10-08 | Wikipedia | Decca 7872 | | | Gospel |
-| 781 | Sister Rosetta Tharpe / Lucky Millinder | | 1941-12-02 (partial) | Wikipedia | Decca 8594 | | | Gospel/swing |
-| 781 | Jimmy Smith | | | | | Rockin' the Boat (RVG Edition) | | Soul jazz/organ |
-| 781 | Louis Armstrong | | | | | Pops | | Vocal/trad |
-| 782 | Original cast, Peter Palmer & Edith Adams (1st) | | 1956-11-18 (partial) | Cast Albums via search | Columbia OL 5150 | | | Show |
-| 782 | Sonny Rollins | Wynton Kelly, Doug Watkins, Philly Joe Jones | 1957-09-22 | Blue Note via search | Newk's Time | Newk's Time or Ballads (RVG) | | Hard bop |
-| 782 | Benny Golson Sextet | | | | | The Modern Touch | | Hard bop |
-| 782 | Carmen McRae | | | | | Finest Hour | | Vocal jazz |
-| 783 | Tommy Dorsey, Jack Leonard (1st) | | 1939-06-15 | DAHR via search | Victor 26287 | | | Swing |
-| 783 | Wes Montgomery | | | | California Dreaming (1966, year per Wikipedia) | Smokin' at the Half Note (JS sample) | | Soul jazz/guitar |
-| 783 | Peggy Lee | | | | Extra Special! (1967) | Trav'lin' Light | | Vocal jazz |
-| 783 | Chet Baker & Stan Getz | | | | | The Legacy Vol. 4 | | Cool |
-| 784 | Wayne King (1st) | | 1936-12-22 | DAHR via search | Victor, issued Jan 1937 | | 2:09 | Dance band |
-| 784 | Connee Boswell | | 1937-02-15 | Wikipedia | Decca 1161 | | | Vocal |
-| 784 | Louis Jordan | | 1951-08-08 | Wikipedia | Decca | | | Jump/R&B |
-| 784 | Dinah Washington | | 1961 (year) | Wikipedia | | What a Diff'rence a Day Makes | | Vocal jazz |
-| 785 | Frank Sinatra (1st) | | 1946-07-24 | Wikipedia | Columbia | | | Vocal |
-| 785 | Bing Crosby/Jimmy Dorsey | | 1946-08-01 | Wikipedia | | | | Vocal |
-| 785 | Jo Stafford | Paul Weston | 1946 (day unknown) | Wikipedia | Capitol | Capitol Collectors Series | | Vocal |
-| 785 | George Shearing & Nancy Wilson | | | | | The Great American Songbook | | Vocal jazz |
-| 786 | Benny Goodman, Martha Tilton (1st) | | 1939-02-01 | DAHR via search | Victor 26170 | Sing, Sing, Sing | | Swing |
-| 786 | Glenn Miller | | | | | Complete Glenn Miller | | Swing |
-| 786 | Count Basie | | | | | Count Basie & His Great Vocalists | | Swing |
-| 786 | Terry Gibbs | | | | | Plays Jewish Melodies in Jazztime | | Mainstream |
-| 787 | Noble Sissle (1st, unconfirmed) | | 1921-01 (partial) | one web page via search | as "Loveless Love" | | | Early jazz |
-| 787 | Bessie Smith | Louis Armstrong (cornet) per a listing | 1925 (year; day not found) | Wikipedia | Careless Love Blues | | | Blues |
-| 787 | Papa Celestin's Tuxedo Dixieland Jazz Band | | 1925 (year) | Wikipedia | OKeh | | | New Orleans |
-| 787 | Bunk Johnson | | | | | New Orleans (1942-1945) | | New Orleans |
-| 788 | Carousel cast (Raitt/Clayton) (1st, partial) | | 1945-05-16 | DAHR via search | Decca | | | Show |
-| 788 | Perry Como | | 1945-05-19 | Wikipedia | RCA single | | | Vocal |
-| 788 | Sarah Vaughan | | | | | Sarah Vaughan Sings Broadway | | Vocal jazz |
-| 788 | Bob Brookmeyer | | | | | Stay Out of the Sun | | Cool |
-| 789 | Bing Crosby (1st) | | 1950-09-21 | Wikipedia | | | | Vocal |
-| 789 | Nat King Cole | | | | | Nat King Cole | | Vocal jazz |
-| 789 | Ahmad Jamal | | | | | Cross Country Tour | | Piano trio |
-| 789 | Chet Baker | | 1977 (year) | Wikipedia | released 1989 | You Can't Go Home Again | | Cool/later |
-| 790 | Lambert, Hendricks & Ross (1st) | Harry Edison, Ike Isaacs Trio | 1959-08-06 | album catalog via search | The Hottest New Group in Jazz | | | Vocalese |
-| 790 | Milt Jackson & John Coltrane | | | | | Bags & Trane | | Hard bop |
-| 790 | Joni Mitchell | | released 1975, session date not found | Wikipedia | The Hissing of Summer Lawns | | | Pop/jazz |
-| 791 | Leona Williams Dixie Band (1st) | | 1922-08-19 | Wikipedia | Columbia | | 2:55 | Early jazz |
-| 791 | Ella Fitzgerald/Chick Webb | | 1939 (year) | Wikipedia | | | | Swing |
-| 791 | Count Basie | | | | | 1937-1943 | | Swing |
-| 791 | Don Byas | | | | | Riffin' and Jivin' | | Swing/bop |
-| 792 | Doris Day/Les Brown (1st) | | 1944-11-20 | Wikipedia | Columbia 36769 | | | Big band |
-| 792 | Ella Fitzgerald | | | | | Greatest Hits | | Vocal jazz |
-| 792 | Frank Sinatra | | | | | Complete Capitol Singles | | Vocal |
-| 792 | Houston Person | | | | | The Art and Soul of Houston Person | | Soul jazz |
-| 793 | Bud Powell (1st) | Curly Russell, Max Roach | 1951-05-01 | Wikipedia | Blue Note single | The Amazing Bud Powell Vol. 1 | 4:42 | Bebop |
-| 793 | Shorty Rogers / Bud Shank | | | | | America the Beautiful! | | West Coast |
-| 793 | Johnny Smith | | | | | The Sound of Johnny Smith | | Cool guitar |
-| 793 | Wallace Roney | | | | | Jazz | | Post-bop |
-| 794 | Ruth Etting (1st) | Ben Selvin orchestra | 1930-08-27 | DAHR via search | Columbia 2318-D | Ten Cents a Dance | | Vocal |
-| 794 | Billie Holiday | | | | | Priceless Jazz 23 | | Vocal jazz |
-| 795 | Nat King Cole Trio (1st, partial) | | 1948-12-21 | Capitol discography via search | Capitol 78 | | | Vocal |
-| 795 | Clifford Brown with Strings | Neal Hefti | 1955-01-18/20 | Wikipedia via search | EmArcy | Clifford Brown with Strings | | Hard bop/strings |
-| 795 | Wes Montgomery | | | | | Smokin' at the Half Note | | Soul jazz |
-| 795 | Blue Mitchell | | released 1966 per Wikipedia (Bring It Home to Me) | | | Stablemates | | Hard bop |
-| 796 | Auld-Hawkins-Webster Saxtet (1st, partial) | Georgie Auld, Coleman Hawkins, Ben Webster | 1944-05-17 | via search | Apollo | | | Swing |
-| 796 | Dizzy Gillespie/Charlie Parker | Al Haig, Curly Russell, Sid Catlett | 1945-05-11 | plosin via search | Guild | | | Bebop |
-| 796 | Gillespie & Parker, Town Hall | | 1945-06-22 | OUP page title via search | | Town Hall, NYC | | Bebop live |
-| 796 | Terry Gibbs | | | | | 52nd and Broadway | | Bebop |
-| 797 | Irving Aaronson (1st, partial) | | 1928-10-16 | database via search | Victor | | | Dance band |
-| 797 | Billie Holiday | | 1941 (year) | Wikipedia | | Love Songs | | Vocal jazz |
-| 797 | Peggy Lee/Benny Goodman | | 1941 (year) | Wikipedia | | Complete Recordings 1941-47 | | Swing |
-| 797 | Ella Fitzgerald | Buddy Bregman | 1956 (Feb 7 or May 15) | via search | Cole Porter Songbook | | | Vocal jazz |
-| 798 | Monk Trio (1st) | Gary Mapp, Art Blakey | 1952-10-15 | Monk discography via search | Prestige 78/10" LP | | | Bop |
-| 798 | Monk Quartet | Rouse, Ore, Dunlop | 1962-11-02 | Wikipedia | Monk's Dream (Columbia) | Monk's Dream | | Hard bop |
-| 798 | Larry Young | | | | | Unity | | Organ |
-| 799 | Parker Quintet (1st) | Miles Davis, Bud Powell, Tommy Potter, Max Roach | 1947-05-08 | Wikipedia | Savoy | | | Bebop |
-| 799 | Parker, Bird on 52nd Street | | | | | Bird on 52nd Street | | Bebop live |
-| 799 | Jackie McLean | | | | | Makin' the Changes | | Hard bop |
-| 799 | Paul Chambers | | | | | Bass on Top | | Hard bop |
-| 800 | Johnny Mathis (1st) | Glenn Osser (cond.) | 1965-08-27 | Wikipedia | | | | Vocal pop |
-| 800 | Robert Goulet | Don Costa | 1965 (year) | Wikipedia | | | | Vocal |
-| 800 | Bill Evans | | | | Alone (1970, year) | Alone | | Piano solo |
-| 800 | Barbra Streisand | | 1970 | Wikipedia | | | | Vocal |
+### 781. Just a Closer Walk with Thee
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Length | Style |
+|---|---|---|---|---|---|---|---|
+| Selah Jubilee Singers (FIRST) | Thurman Ruth, John Ford lead vocal, Fred Baker guitar | 1941-10-08 (NYC) | Wikipedia https://en.wikipedia.org/wiki/Just_a_Closer_Walk_with_Thee (cites Dixon, Blues and Gospel Records) | Decca 7872 | | | Gospel |
+| Sister Rosetta Tharpe / Lucky Millinder | Lucky Millinder and His Orchestra | 1941-12-02 (partial: another source gives 12-01) | Wikipedia https://en.wikipedia.org/wiki/Just_a_Closer_Walk_with_Thee | Decca 8594 | | | Gospel/swing |
+| Bunk Johnson's Brass Band | | 1945 (year) | Wikipedia https://en.wikipedia.org/wiki/Just_a_Closer_Walk_with_Thee | | | | New Orleans brass band |
+| Turk Murphy's Jazz Band | Don Kinch trumpet, Turk Murphy trombone, Bill Napier clarinet, Skippy Anderson piano, Pat Patton banjo, George Bruns tuba, Stan Ward drums | 1950-05-08 (Radio Recorders, Los Angeles) | jazzdisco.org https://www.jazzdisco.org/contemporary-records/discography-1949-1950/#500508 | Good Time Jazz 39 (as "A Closer Walk With Thee"); LP Turk No. 3 (L-7, 1953) | Turk Murphy's Jazz Band Favorites (check before matching) | | Trad revival |
+| Paul Barbarin and His Jazz Band | Ernest Cagnolatti trumpet, Edward Pierson trombone, Albert Burbank clarinet, Lester Santiago piano, Johnny St. Cyr banjo, Richard McLean bass, Paul Barbarin drums | 1951-01-23 (New Orleans) | jazzdisco.org https://www.jazzdisco.org/riverside-records/discography-1951-1952/#510123 | Circle J-1078 (1951) | New Orleans Contrasts (Riverside RLP 12-217) | | New Orleans |
+| George Lewis' Ragtime Band | Avery "Kid" Howard trumpet, Jim Robinson trombone, George Lewis clarinet, Alton Purnell piano, Lawrence Marrero banjo, Alcide Pavageau bass, Joe Watkins drums | 1953-10-26 (Capitol studios, Los Angeles) | jazzdisco.org https://www.jazzdisco.org/contemporary-records/discography-1953-1954/#531026 | Jazz Man 501 (as "Closer Walk With Thee") | Doctor Jazz (Good Time Jazz CD) | | New Orleans |
+| George Lewis and His Ragtime Band (live in church) | same band as above | 1954-02-21 (Holy Trinity Episcopal Church, Oxford, Ohio) | jazzdisco.org https://www.jazzdisco.org/riverside-records/discography-1953-1954/#540221 | Empirical EM-107 Spirituals in Ragtime (1954) | Jazz at Vespers (Riverside RLP 12-230) | | New Orleans |
+| Kid Ory's Creole Jazz Band | Alvin Alcorn trumpet, Kid Ory trombone, George Probert clarinet, Don Ewell piano, Barney Kessel guitar, Ed Garland bass, Minor Hall drums | 1954-11-30 / 12-02 (album sessions) | jazzdisco.org https://www.jazzdisco.org/contemporary-records/discography-1953-1954/#541130 | Kid Ory's Creole Jazz Band 1955 (Good Time Jazz L-12008) | same | | New Orleans |
+| Red Foley (remake) | | 1956-08-22 (NYC, Decca matrix 100488) (snippet) | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/2000318790 (snippet) | Decca DL-8767 | | | Country gospel |
+| The Young Tuxedo Brass Band | John Casimir E-flat clarinet, leader; Andrew Anderson, John Brunious, Albert Walters trumpets; Paul Barbarin snare drum | 1958-11-01 (New Orleans) | jazzdisco.org https://www.jazzdisco.org/atlantic-records/discography-1958/#581101 | Jazz Begins (Atlantic LP 1297, 1959) | Jazz Begins | | Brass band |
+| Hampton Hawes Trio | Hampton Hawes piano, Leroy Vinnegar bass, Stan Levey drums | 1958-11-24 / 11-25 | jazzdisco.org https://www.jazzdisco.org/contemporary-records/discography-1957-1958/#581124 | The Sermon (Contemporary C-7653, 1987) | The Sermon | | Piano trio |
+| Patti Page | | 1959-11-16 (Fine Recording, NYC) | jazzdisco.org https://www.jazzdisco.org/mercury-records/discography-1959/#591116 ; Wikipedia https://en.wikipedia.org/wiki/Just_a_Closer_Walk_with_Thee_(album) | Just a Closer Walk with Thee (Mercury, 1960) | same | 3:30 | Pop vocal |
+| Red Allen Sextet | Henry "Red" Allen trumpet/vocal, Herb Fleming trombone, Buster Bailey clarinet, Milt Hinton bass, Sol Hall drums | 1960-11-21 (NYC) | jazzdisco.org https://www.jazzdisco.org/verve-records/discography-1960/#601121-2- | Red Allen Plays King Oliver (Verve, 1961) | same | | Trad/swing |
+| Earl "Fatha" Hines and His Band (live) | Eddie Smith trumpet, Jimmy Archey trombone, Darnell Howard clarinet, Earl Hines piano, Pops Foster bass, Earl Watkins drums | 1961-09-08 (The Birdhouse, Chicago) | jazzdisco.org https://www.jazzdisco.org/riverside-records/discography-1961/#610908-2- | A Monday Date (Riverside RLP 398, 1961) | same | | Dixieland |
+| Grant Green Quintet | Grant Green guitar, Herbie Hancock piano, Butch Warren bass, Billy Higgins drums, Garvin Masseaux tambourine | 1962-12-21 (Van Gelder, Englewood Cliffs) | jazzdisco.org https://www.jazzdisco.org/blue-note-records/discography-1961-1962/#621221 | Feelin' the Spirit (Blue Note BLP 4132, 1963) | Feelin' the Spirit | | Soul jazz |
+| Jimmy Smith | Jimmy Smith organ, Lou Donaldson alto sax, Quentin Warren guitar, Donald Bailey drums | 1963-02-07 (Van Gelder) | Wikipedia https://en.wikipedia.org/wiki/Rockin%27_the_Boat ; jazzdisco.org https://www.jazzdisco.org/blue-note-records/discography-1963-1964/#630207 | Rockin' the Boat (Blue Note) | Rockin' the Boat (RVG Edition) | 3:48 | Soul jazz/organ |
+| Louis Armstrong | | | | | Pops | | Vocal/trad |
+
+Notes: Patti Page's track is credited on Wikipedia to "Stuart Hine (adapted by Malcolm Dodds)", which looks like a credit error; it is the same hymn title. Red Foley's 1950 hit version is undated here (his 1956 row is a remake; a further remake is DAHR matrix NA 12430, 1963-03-19, snippet). Elvis Presley's home recording of 1958-05-17 (Wikipedia) was not released at the time, so it is not listed.
+
+### 782. Namely You
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Length | Style |
+|---|---|---|---|---|---|---|---|
+| Original cast, Peter Palmer & Edith Adams (FIRST) | | 1956-11-18 (partial, via search) | Cast Albums via search | Li'l Abner, Columbia OL 5150 | | | Show |
+| Shelly Manne & His Friends | Andre Previn piano, Leroy Vinnegar bass, Shelly Manne drums | 1957-02-06 / 02-25 (album sessions) | jazzdisco.org https://www.jazzdisco.org/contemporary-records/discography-1957-1958/#570206 | Li'l Abner (Contemporary C3533, 1957) | Li'l Abner | | West Coast piano trio |
+| Curtis Fuller Quintet | Curtis Fuller trombone, Sonny Red Kyner alto sax, Hank Jones piano, Doug Watkins bass, Louis Hayes drums | 1957-05-11 (Van Gelder, Hackensack) | jazzdisco.org https://www.jazzdisco.org/prestige-records/discography-1957/#570511 | New Trombone (Prestige PRLP 7107, 1957) | New Trombone | | Hard bop |
+| Stu Williamson Quartet | Stu Williamson trumpet, Russ Freeman piano, Monte Budwig bass, Shelly Manne drums | 1957-08-12 (Los Angeles) | jazzdisco.org https://www.jazzdisco.org/pacific-jazz-records/discography-1957-1958/#570812-3- | Jazz Swings Broadway (World Pacific PJM-404, 1957) | Jazz Swings Broadway (check before matching) | | West Coast |
+| Sonny Rollins | Wynton Kelly piano, Doug Watkins bass, Philly Joe Jones drums | 1957-09-22 (Van Gelder, Hackensack; take 17) | Wikipedia https://en.wikipedia.org/wiki/Newk%27s_Time ; jazzdisco.org https://www.jazzdisco.org/blue-note-records/discography-1957-1958/#570922 | Newk's Time (Blue Note BLP 4001, 1959) | Newk's Time | 3:18 | Hard bop |
+| Benny Golson Sextet | Benny Golson tenor sax, Kenny Dorham trumpet, J. J. Johnson trombone, Wynton Kelly piano, Paul Chambers bass, Max Roach drums | 1957-12-19 / 12-23 (Reeves Sound, NYC) | Wikipedia https://en.wikipedia.org/wiki/The_Modern_Touch ; jazzdisco.org https://www.jazzdisco.org/riverside-records/discography-1957/#571219 | The Modern Touch (Riverside RLP 12-256, 1958) | The Modern Touch | 4:42 | Hard bop |
+| Max Roach Sextet | Stanley Turrentine tenor sax, Ray Bryant piano, Bob Boswell bass, Max Roach drums | 1959-10-09 / 10-10 (Universal, Chicago) | jazzdisco.org https://www.jazzdisco.org/mercury-records/discography-1959/#591009 | Moon Faced and Starry Eyed (Mercury MG-20539, 1960) | Moon Faced and Starry Eyed | | Hard bop |
+| Gene Ammons Quintet | Gene Ammons tenor sax, Clarence "Sleepy" Anderson organ, Doug Watkins bass, Ray Barretto conga, J. C. Heard drums | 1961-01-27 (Van Gelder, Englewood Cliffs) | jazzdisco.org https://www.jazzdisco.org/prestige-records/discography-1961/#610127 | "Jug" (Prestige PRLP 7192, 1961) | Jug | | Soul jazz |
+| Bobby Timmons Trio | Bobby Timmons piano, Sam Jones or Ron Carter bass, Connie Kay drums | 1963-08 / 1963-09 (Plaza Sound, NYC) | jazzdisco.org https://www.jazzdisco.org/riverside-records/discography-1963/#630800 | Born to Be Blue! (Riverside RM 468, 1963) | Born to Be Blue! | | Piano trio |
+| Kenny Burrell Quartet | Kenny Burrell guitar, Richard Wyands piano, Ron Carter bass, Freddie Waits drums | 1969-01-17 (A&R Studios, NYC) | jazzdisco.org https://www.jazzdisco.org/verve-records/discography-1969/#690117 | Night Song (Verve V6-8751, 1969) | Night Song | | Guitar jazz |
+| Art Farmer Quintet | Art Farmer flugelhorn, Art Pepper alto sax, Hampton Hawes piano, Ray Brown bass, Steve Ellington drums | 1976-07-26 (Los Angeles) | jazzdisco.org https://www.jazzdisco.org/contemporary-records/discography-1971-1976/#760726 | On the Road (Contemporary S7636, 1976) | On the Road | | Hard bop |
+| Carmen McRae | | | | | Finest Hour | | Vocal jazz |
+
+### 783. Oh You Crazy Moon
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Length | Style |
+|---|---|---|---|---|---|---|---|
+| Tommy Dorsey, Jack Leonard (FIRST) | | 1939-06-15 (snippet) | DAHR via search | Victor 26287 | | | Swing |
+| Chris Connor | Ralph Burns arranger, conductor | 1956-06-05 (NYC) | jazzdisco.org https://www.jazzdisco.org/atlantic-records/discography-1956/#560605 | He Loves Me, He Loves Me Not (Atlantic LP 1240, 1956) | He Loves Me, He Loves Me Not | | Vocal jazz |
+| Mel Tormé | Russell Garcia arranger, conductor | 1960-08-05 (Los Angeles, master 23304-4) | jazzdisco.org https://www.jazzdisco.org/verve-records/discography-1960/#600805 ; Wikipedia https://en.wikipedia.org/wiki/Swingin%27_on_the_Moon (album 1960-08-03/05) | Swingin' on the Moon (Verve MGV-2144) | Swingin' on the Moon | 3:16 | Vocal jazz |
+| Red Mitchell Quintet (live) | Red Mitchell cello, Frank Strazzeri piano, Jim Hall guitar, Jimmy Bond bass, Frank Butler drums | 1960-11 (The Renaissance, Hollywood) | jazzdisco.org https://www.jazzdisco.org/pacific-jazz-records/discography-1959-1960/#601100 | Rejoice! (Pacific Jazz PJ-22, 1961) | Rejoice! | | West Coast |
+| Stan Kenton Orchestra | Gabe Baltazar alto sax, Sam Donahue tenor sax | 1961-03-11 / 03-20 (Goldwyn Sound Stage 5, Hollywood) | Wikipedia https://en.wikipedia.org/wiki/The_Romantic_Approach | The Romantic Approach (Capitol T 1533) | The Romantic Approach | 2:20 | Big band |
+| Sarah Vaughan | Don Costa arranger, conductor | 1962 (year) | Wikipedia https://en.wikipedia.org/wiki/Snowbound_(Sarah_Vaughan_album) | Snowbound (Roulette, 1962) | Snowbound | 3:43 | Vocal jazz |
+| Tony Bennett | Ralph Sharon piano, arranger | 1964-02-26 (track 8; CBS 30th Street, NYC) | Wikipedia https://en.wikipedia.org/wiki/When_Lights_Are_Low_(Tony_Bennett_album) | When Lights Are Low (Columbia CS 8975, 1964) | When Lights Are Low | 2:23 | Vocal |
+| Wes Montgomery with Wynton Kelly Trio (live) | Wynton Kelly piano, Paul Chambers bass, Jimmy Cobb drums; Claus Ogerman overdubs 1968-10-08 | 1965-08-13 (Half Note, NYC) | jazzdisco.org https://www.jazzdisco.org/wes-montgomery/discography/#650813-2- ; Wikipedia https://en.wikipedia.org/wiki/Willow_Weep_for_Me_(album) | Willow Weep for Me (Verve V6-8765, 1968) | Willow Weep for Me (un-overdubbed take: Smokin' at the Half Note Vol. 2) | 5:27 | Soul jazz/guitar |
+| Frank Sinatra | Nelson Riddle arranger, conductor; Al Viola guitar | 1965-11-29 / 11-30 | Wikipedia https://en.wikipedia.org/wiki/Moonlight_Sinatra | Moonlight Sinatra (Reprise FS 1018, 1966) | Moonlight Sinatra | 3:12 | Vocal |
+| Wes Montgomery with Don Sebesky Orchestra | Herbie Hancock piano, Bernie Glow trumpet | 1966-09-16 (Van Gelder, Englewood Cliffs) | jazzdisco.org https://www.jazzdisco.org/verve-records/discography-1966/#660916 ; Wikipedia https://en.wikipedia.org/wiki/California_Dreaming_(Wes_Montgomery_album) | California Dreaming (Verve V6-8672, 1966) | California Dreaming | 3:44 | Soul jazz/guitar |
+| Peggy Lee | | 1960 / 1966 (album range; no per-track date) | Wikipedia https://en.wikipedia.org/wiki/Extra_Special! | Extra Special! (Capitol, 1967) | Extra Special! | 2:47 | Vocal jazz |
+| Chet Baker Sextet | Chet Baker trumpet, Paul Desmond alto sax, Kenny Barron electric piano, Ron Carter bass, Tony Williams drums | 1977-02 / 1977-05 (NYC) | jazzdisco.org https://www.jazzdisco.org/chet-baker/discography/#770200-2- | The Best Thing for You (A&M CD 0832, 1989) | The Best Thing for You | | Cool/later |
+| Chet Baker Quartet (live) | Phil Markowitz piano, Scott Lee bass, Jeff Brillinger drums | 1978-12-09 (Stuttgart) | jazzdisco.org https://www.jazzdisco.org/chet-baker/discography/#781209 | Oh You Crazy Moon: The Legacy Vol. 4 (Enja, 2003) | The Legacy Vol. 4 | | Cool/later |
+| Mel Tormé & George Shearing | Mel Tormé vocals, George Shearing piano | 1985-05 | Wikipedia https://en.wikipedia.org/wiki/An_Elegant_Evening | An Elegant Evening (Concord, 1985), medley | An Elegant Evening | 4:17 (medley) | Vocal jazz |
+
+Notes: the earlier row "Chet Baker & Stan Getz, The Legacy Vol. 4" was corrected: jazzdisco.org lists that Enja CD as a Chet Baker Quartet concert (Stuttgart, 1978-12-09), with no Getz. The earlier Wes Montgomery row mixed two versions: the Half Note take (1965) and the California Dreaming studio take (1966); both are now listed. Wikipedia also lists Chet Baker's VARA studio version (1979-04-10 per jazzdisco https://www.jazzdisco.org/chet-baker/discography/#790410, released 2023).
+
+### 784. Trust in Me
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Length | Style |
+|---|---|---|---|---|---|---|---|
+| Wayne King (FIRST) | | 1936-12-22 (Chicago, DAHR BS-01915) (snippet) | DAHR via search | Victor, issued Jan 1937 (Wikipedia: released 1937-01-06) | | 2:09 | Dance band |
+| Connee Boswell | | 1937-02-15 | Wikipedia https://en.wikipedia.org/wiki/Trust_in_Me_(1937_song) | Decca 1161 | | | Vocal |
+| Russ Morgan's Music | | 1937-06-01 | Wikipedia https://en.wikipedia.org/wiki/Trust_in_Me_(1937_song) | Brunswick 7808 | | | Dance band |
+| Louis Jordan & His Trio | | 1951-08-08 | Wikipedia https://en.wikipedia.org/wiki/Trust_in_Me_(1937_song) | Decca 27784 | | | Jump/R&B |
+| Chris Connor | Ray Ellis arranger, conductor | 1956-10-16 (NYC) | jazzdisco.org https://www.jazzdisco.org/atlantic-records/discography-1956/#561016 | Atlantic 1138 (single, 1957); I Miss You So (Atlantic LP 8014) | I Miss You So | | Vocal jazz |
+| Dakota Staton | | 1957-02-28 / 03-02 (album sessions) | Wikipedia https://en.wikipedia.org/wiki/The_Late,_Late_Show_(album) | The Late, Late Show (Capitol, 1957) | The Late, Late Show | 2:44 | Vocal jazz |
+| Clark Terry with Thelonious Monk | Clark Terry flugelhorn, Thelonious Monk piano, Sam Jones bass, Philly Joe Jones drums | 1958-05-07 / 05-12 (Reeves Sound, NYC) | jazzdisco.org https://www.jazzdisco.org/riverside-records/discography-1958/#580507 | In Orbit (Riverside RLP 12-271, 1958) | In Orbit | | Hard bop |
+| The Prestige Blues-Swingers featuring Coleman Hawkins | Idrees Sulieman trumpet, Jerome Richardson alto sax, Coleman Hawkins tenor sax, Pepper Adams baritone sax, Ray Bryant piano, Roy Gaines guitar, Wendell Marshall bass, Walter Bolden drums | 1959-02-05 (Van Gelder, Hackensack) | jazzdisco.org https://www.jazzdisco.org/prestige-records/discography-1959/#590205 | Stasch (Swingville SVLP 2013, 1960) | Stasch | | Mainstream |
+| Etta James | | 1960-01 / 1960-10 (album range) | Wikipedia https://en.wikipedia.org/wiki/At_Last! | At Last! (Argo, 1960); single a 1961 hit | At Last! | 3:01 | R&B/vocal |
+| Dinah Washington with Quincy Jones and His Orchestra | Joe Newman trumpet, Billy Byers trombone, Jack Wilson piano | 1961-12 (Chicago) | jazzdisco.org https://www.jazzdisco.org/mercury-records/discography-1961/#611200 ; Wikipedia gives 1961 | This Is My Story Volume I (Mercury, 1963) | What a Diff'rence a Day Makes (check before matching: jazzdisco does not list it there) | | Vocal jazz |
+| Jimmy Smith Quintet | Lou Donaldson alto sax, Jimmy Smith organ, Quentin Warren guitar, Donald Bailey drums | 1963-02-07 (Van Gelder, Englewood Cliffs) | jazzdisco.org https://www.jazzdisco.org/blue-note-records/discography-1963-1964/#630207 | Rockin' the Boat (Blue Note BLP 4141, 1963) | Rockin' the Boat | | Soul jazz |
+| Wes Montgomery | Don Sebesky arranger (orchestra) | 1967-06-06 / 06-26 (album sessions, Van Gelder) | jazzdisco.org https://www.jazzdisco.org/wes-montgomery/discography/#670606 | A Day in the Life (A&M SP-3001, 1967) | A Day in the Life | | Jazz/pop |
+| Houston Person Quintet | Houston Person tenor sax, Cedar Walton piano, Paul Chambers bass, Lenny McBrowne drums, Ralph Dorsey conga | 1967-10-13 (NYC) | Wikipedia https://en.wikipedia.org/wiki/Trust_in_Me_(album) ; jazzdisco.org https://www.jazzdisco.org/prestige-records/discography-1967/#671013 | Trust in Me (Prestige PR 7548) | Trust in Me | 4:57 | Soul jazz |
+| Oscar Peterson & Clark Terry | Clark Terry trumpet, Oscar Peterson piano | 1975-05-18 (Cherokee Studios, Los Angeles) | jazzdisco.org https://www.jazzdisco.org/pablo-records/discography-1973-1976/#750518 | Oscar Peterson & Clark Terry (Pablo 2310-742, 1975) | Oscar Peterson & Clark Terry | | Mainstream duo |
+
+Notes: Wikipedia also lists Mildred Bailey (1937 hit, undated), Eddie Fisher (RCA 20-4444, charted 1952-02-01), Patti Page (1958) and Harry Nilsson (A Touch More Schmilsson in the Night, 1988, from March 1973 sessions; the track is not shown on the album page).
+
+### 785. Things We Did Last Summer
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Length | Style |
+|---|---|---|---|---|---|---|---|
+| Frank Sinatra (FIRST) | | 1946-07-24 | Wikipedia https://en.wikipedia.org/wiki/The_Things_We_Did_Last_Summer (cites jazzdiscography.com Sinatra Columbia page) | Columbia | | | Vocal |
+| Bing Crosby / Jimmy Dorsey | Jimmy Dorsey and His Orchestra | 1946-08-01 | Wikipedia https://en.wikipedia.org/wiki/The_Things_We_Did_Last_Summer | Decca | | | Vocal |
+| Jo Stafford | Paul Weston | 1946 (year) | Wikipedia https://en.wikipedia.org/wiki/The_Things_We_Did_Last_Summer | Capitol single, 1946 | Capitol Collectors Series | | Vocal |
+| Jazz at the Philharmonic (Fats Navarro feature) | Fats Navarro trumpet, Coleman Hawkins tenor sax, Hank Jones piano, Ray Brown bass, Shelly Manne drums | 1949 (Carnegie Hall, NYC; February 11 or November 2) | jazzdisco.org https://www.jazzdisco.org/verve-records/discography-1949/#490211-4- | J.A.T.P. at Carnegie Hall 1949 (Pablo, 2002) | J.A.T.P. at Carnegie Hall 1949 | | Bebop live |
+| Lou Donaldson Quartet | Lou Donaldson alto sax, Horace Silver piano, Gene Ramey bass, Art Taylor drums | 1952-06-20 (WOR Studios, NYC) | jazzdisco.org https://www.jazzdisco.org/blue-note-records/discography-1951-1952/#520620 | Blue Note 1599 (78); New Faces-New Sounds (BLP 5021, 1953) | Lou Donaldson Quartet/Quintet/Sextet | | Bebop |
+| Oscar Peterson Trio (Peterson vocal) | Oscar Peterson piano/vocal, Barney Kessel guitar, Ray Brown bass | 1953-05-21 (NYC) | jazzdisco.org https://www.jazzdisco.org/verve-records/discography-1953/#530521 | Oscar Peterson Sings (Clef MGC-145, 1954) | Romance: The Vocal Styling of Oscar Peterson (check before matching) | | Vocal/piano trio |
+| Herbie Mann Quartet | Herbie Mann flute, Benny Weeks guitar, Keith Hodgson bass, Lee Rockey drums | 1954-12 (NYC) | jazzdisco.org https://www.jazzdisco.org/bethlehem-records/discography-1946-1954/#541200-2- ; Wikipedia https://en.wikipedia.org/wiki/Herbie_Mann_Plays | East Coast Jazz/4 (Bethlehem BCP-1018) | Herbie Mann Plays | 4:15 | Cool |
+| Freddie Redd Trio | Freddie Redd piano, John Ore bass, Ron Jefferson drums | 1955-02-28 (Van Gelder, Hackensack) | jazzdisco.org https://www.jazzdisco.org/prestige-records/discography-1955/#550228 | Introducing Freddie Redd (Prestige PRLP 197, 1955) | Piano: East/West | | Bebop piano |
+| Sammy Davis Jr. & Carmen McRae | Jack Pleis director | 1957-02-18 / 02-19 | Wikipedia https://en.wikipedia.org/wiki/Boy_Meets_Girl_(Sammy_Davis_Jr._and_Carmen_McRae_album) | Boy Meets Girl (Decca, 1957) | Boy Meets Girl | 3:09 | Vocal |
+| Helen Merrill | Marian McPartland piano, Bill Mure guitar, Milt Hinton bass, Sol Gubin drums, Hal Mooney arranger | 1957-02-27 (NYC) | jazzdisco.org https://www.jazzdisco.org/mercury-records/discography-1957/#570227 ; Wikipedia https://en.wikipedia.org/wiki/Merrill_at_Midnight | Merrill at Midnight (EmArcy MG 36107, 1957) | Merrill at Midnight | 3:02 | Vocal jazz |
+| Sahib Shihab Sextet | John Jenkins alto sax, Clifford Jordan tenor sax, Sahib Shihab baritone sax, Hank Jones piano, Addison Farmer bass, Danny Richmond drums | 1957-06-06 (Van Gelder, Hackensack) | jazzdisco.org https://www.jazzdisco.org/savoy-records/discography-1957/#570606 (Wikipedia album infobox says June 7) | The Jazz We Heard Last Summer (Savoy MG 12112, 1957) | The Jazz We Heard Last Summer | 7:03 | Hard bop |
+| Dean Martin | | 1959-07-29 (Capitol session 7851, take 8) | Wikipedia https://en.wikipedia.org/wiki/A_Winter_Romance | A Winter Romance (Capitol, 1959) | A Winter Romance | 3:37 | Vocal |
+| Nancy Wilson & George Shearing | George Shearing piano, Dick Garcia guitar | 1960-06-29 / 1961-01-07 (album range) | Wikipedia https://en.wikipedia.org/wiki/The_Swingin%27s_Mutual! | The Swingin's Mutual! (Capitol, 1961) | The Swingin's Mutual! | 2:41 | Vocal jazz |
+| Grant Green Quartet | Grant Green guitar, Sonny Clark piano, Sam Jones bass, Art Blakey drums | 1962-01-13 (Van Gelder, Englewood Cliffs) | jazzdisco.org https://www.jazzdisco.org/blue-note-records/discography-1961-1962/#620113 | Nigeria (Blue Note LT-1032, 1980) | Nigeria | | Hard bop |
+| Kai Winding Quartet | Kai Winding trombone, Ross Tompkins piano, Russell George bass, Gus Johnson drums | 1963-01-24 (NYC) | jazzdisco.org https://www.jazzdisco.org/verve-records/discography-1963/#630124 | Solo (Verve V6-8525, 1963) | Solo | | Mainstream |
+| Richard "Groove" Holmes Trio | Richard Holmes organ, Gene Edwards guitar, Jimmie Smith drums | 1965-08-03 (Van Gelder, Englewood Cliffs) | Wikipedia https://en.wikipedia.org/wiki/Soul_Message ; jazzdisco.org https://www.jazzdisco.org/prestige-records/discography-1965/#650803 | Soul Message (Prestige PR 7435, 1966) | Soul Message | 6:06 | Soul jazz |
+| George Shearing & Nancy Wilson (old row) | | | | | The Great American Songbook | | Vocal jazz |
+
+Notes: the old "George Shearing & Nancy Wilson" row is probably the Swingin's Mutual! track above; keep only one when matching. Sahib Shihab conflict: jazzdisco June 6, 1957, Wikipedia June 7; give jazzdisco's day with the conflict noted. Also seen: Vic Damone, This Game of Love (Columbia, released 1959-11, Wikipedia).
+
+### 786. And the Angels Sing
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Length | Style |
+|---|---|---|---|---|---|---|---|
+| Ziggy Elman and His Orchestra (instrumental; first-recording challenge, see note) | Ziggy Elman trumpet | 1938-12-28 (Victor Studio 2, NYC; matrix BS-030770) (snippet) | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/200035187 (snippet) | Bluebird B-10103, first pressing titled "Fralich in Swing" | | | Swing |
+| Benny Goodman, Martha Tilton (FIRST) | Ziggy Elman trumpet | 1939-02-01 (matrix BS-031875) (snippet) | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/200035587 (snippet) | Victor 26170 | Sing, Sing, Sing | | Swing |
+| Glenn Miller Orchestra, Ray Eberle | Ray Eberle vocal | 1939-04-04 (matrix BS-035700) (snippet) | DAHR https://adp.library.ucsb.edu/index.php/objects/refer/58849 (snippet) | Bluebird B-10201 | Complete Glenn Miller (check before matching) | | Swing |
+| Kate Smith | Jack Miller director | 1939-04-17 (NYC, matrix BS-035755) (snippet) | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/200036932 (snippet) | Victor | | | Vocal |
+| Benny Goodman and His Orchestra (film soundtrack remake) | Buck Clayton, Harry James (some tracks), Urbie Green | 1955-08 (Los Angeles) | jazzdisco.org https://www.jazzdisco.org/stan-getz/discography/#550800 | The Benny Goodman Story (Decca DL 8252) | The Benny Goodman Story | | Swing |
+| Eddie Chamblee Septet | Johnny Coles trumpet, Julian Priester trombone, Eddie Chamblee tenor sax, Jack Wilson piano, Charlie Persip drums | 1957-10 (Fine Sound, NYC) | jazzdisco.org https://www.jazzdisco.org/mercury-records/discography-1957/#571000 | Chamblee Music (EmArcy MG-36124, 1958) | Chamblee Music | | R&B/jazz |
+| The Red Garland Trio | Red Garland piano, Paul Chambers bass, Art Taylor drums | 1958-11-21 (Van Gelder, Hackensack) | jazzdisco.org https://www.jazzdisco.org/prestige-records/discography-1958/#581121 | The Red Garland Trio (Moodsville MVLP 6, 1960) | The Red Garland Trio (Moodsville) | | Piano trio |
+| Etta Jones | Jimmy Neeley piano, Wally Richardson guitar, Michel Mulia bass, Rudy Lawless drums | 1961-03-30 (Van Gelder, Englewood Cliffs) | jazzdisco.org https://www.jazzdisco.org/prestige-records/discography-1961/#610330 | Hollar! (Prestige PRLP 7284, 1963) | Hollar! | | Vocal jazz |
+| Terry Gibbs Octet | Terry Gibbs vibes/marimba, Alice McLeod (Coltrane) piano, Ray Musiker clarinet, Sam Kutcher trombone | 1963-01-11 / 01-12 (A&R Studios, NYC) | jazzdisco.org https://www.jazzdisco.org/mercury-records/discography-1963/#630111 | Terry Gibbs Plays Jewish Melodies in Jazztime (Mercury MG-20812, 1963) | same | | Mainstream |
+| Ella Fitzgerald (live) | Tommy Flanagan piano, Bill Yancey bass, Gus Johnson drums | 1965-08-03 (Musikhalle, Hamburg) | jazzdisco.org https://www.jazzdisco.org/verve-records/discography-1965/#650803-2- | Ella in Hamburg (Verve V6-4069, 1965) | Ella in Hamburg | | Vocal jazz |
+| Brother Jack McDuff Quartet | Danny Turner tenor sax/flute, Jack McDuff organ, Calvin Green guitar, Joe Dukes drums | 1966-08-23 (NYC) | jazzdisco.org https://www.jazzdisco.org/atlantic-records/discography-1966/#660823 | Tobacco Road (Atlantic SD 1472, 1967) | Tobacco Road | | Soul jazz |
+| Ella Fitzgerald | Jackie Davis organ, Louie Bellson drums | 1978-06-19 / 06-20 (Los Angeles) | jazzdisco.org https://www.jazzdisco.org/pablo-records/discography-1977-1978/#780619 | Lady Time (Pablo 2310-825, 1978) | Lady Time | | Vocal jazz |
+| Count Basie | | | | | Count Basie & His Great Vocalists | | Swing |
+
+Notes: the old "Glenn Miller" row is now the dated 1939 row. Also seen: Alec Templeton's comic version (Victor 26353, recorded August 1939, snippet without a day) and Red Prysock (Mercury, 1958, https://www.jazzdisco.org/mercury-records/discography-1958/#580000-5-).
+
+### 787. Careless Love
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Length | Style |
+|---|---|---|---|---|---|---|---|
+| Celestin's Original Tuxedo Jazz Orchestra (FIRST) | | 1925-01-23 (New Orleans, OKeh matrix 8907) | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/2000201045 (per the review note above); Wikipedia https://en.wikipedia.org/wiki/Careless_Love gives 1925 | OKeh | | | New Orleans |
+| Bessie Smith ("Careless Love Blues") | Louis Armstrong cornet (per a listing; not confirmed) | 1925 (year; the review note gives Columbia W140626, 1925-05-26) | Wikipedia https://en.wikipedia.org/wiki/Careless_Love | Columbia | | | Blues |
+| Noble Sissle ("Loveless Love"; not this tune) | | 1921-01 (partial) | one web page via search | as "Loveless Love" | | | Early jazz |
+| State Street Ramblers | Roy Palmer trombone, Darnell Howard clarinet, Jimmy Blythe piano, Ed Hudson vocal | 1931-03-17 (Richmond, Indiana) | jazzdisco.org https://www.jazzdisco.org/riverside-records/discography-1931-1950/#310317 | Champion 16464 | | | Chicago jazz |
+| Josh White Trio | Sidney Bechet soprano sax, Josh White guitar/vocal, Wilson Myers bass | 1940-03-07 (Reeves Sound, NYC) | jazzdisco.org https://www.jazzdisco.org/blue-note-records/discography-1939-1944/#400307 | Blue Note 23 (as "Careless Love (Blues)") | The Complete Blue Note Recordings of Sidney Bechet (check before matching) | | Blues/New Orleans |
+| Bunk Johnson's Street Paraders | Bunk Johnson trumpet, Jim Robinson trombone, George Lewis clarinet, Alton Purnell piano, Lawrence Marrero banjo, Slow Drag Pavageau bass | 1945-02-02 (New Orleans) | jazzdisco.org https://www.jazzdisco.org/riverside-records/discography-1931-1950/#450202 | Metronome (Swd) B 531 | New Orleans Legends (Riverside) | | New Orleans |
+| Kid Ory's Creole Jazz Band | Mutt Carey trumpet, Kid Ory trombone, Omer Simeon clarinet, Buster Wilson piano, Bud Scott guitar, Ed Garland bass, Minor Hall drums | 1945-08-05 (International Studios, Los Angeles) | jazzdisco.org https://www.jazzdisco.org/contemporary-records/discography-1938-1948/#450805 | Crescent 5 | Kid Ory's Creole Jazz Band 1944/45 (check before matching) | | New Orleans |
+| Baby Dodds' Jazz Four | Albert Nicholas clarinet, Art Hodes piano, Wellman Beaud (as spelled by jazzdisco) bass, Baby Dodds drums | 1945-12-26 (WOR Studios, NYC) | jazzdisco.org https://www.jazzdisco.org/blue-note-records/discography-1945-1950/#451226 | Blue Note 518 | | | New Orleans |
+| Joe Turner | Riley Hampton alto sax, Ike Perkins guitar, Ellsworth Liggett piano | 1947-11-29 (Chicago) | jazzdisco.org https://www.jazzdisco.org/savoy-records/discography-1947/#471129 | Careless Love (Savoy MG 14016, 1958) | Careless Love | | Blues/R&B |
+| Sidney Bechet's Jazz Ltd. Orchestra | Munn Ware trombone, Bill Reinhardt clarinet, Sidney Bechet soprano sax, Don Ewell piano | 1949-02-12 (Chicago) | jazzdisco.org https://www.jazzdisco.org/atlantic-records/discography-1949/#490212 | Jazz Ltd. 201 (1949) | Dixieland at Jazz, Ltd. | | Dixieland |
+| Sidney Bechet with Claude Luter | Claude Luter clarinet, Sidney Bechet clarinet/vocal | 1950-10-06 (Paris) | jazzdisco.org https://www.jazzdisco.org/dial-records/discography-1943-1951/#501006 | Vogue (F) V 5068 | | | New Orleans revival |
+| George Lewis Quartet | George Lewis clarinet, Alton Purnell piano/vocal, Lawrence Marrero banjo, Slow Drag Pavageau bass | 1953-09-25 (New Orleans) | jazzdisco.org https://www.jazzdisco.org/riverside-records/discography-1953-1954/#530925 | Riverside RLP 2512 | Jazz in the Classic New Orleans Tradition | | New Orleans |
+| Dinah Washington with Eddie Chamblee Orchestra | Clark Terry trumpet, Quentin Jackson trombone, Eddie Chamblee tenor sax | 1957-12-30 (Chicago) | jazzdisco.org https://www.jazzdisco.org/mercury-records/discography-1957/#571230 | Dinah Sings Bessie Smith (EmArcy MG-36130, 1958) | Dinah Sings Bessie Smith | | Vocal jazz/blues |
+| Lonnie Johnson with Elmer Snowden | Lonnie Johnson guitar/vocal, Elmer Snowden guitar, Wendell Marshall bass | 1960-04-05 (Van Gelder, Englewood Cliffs) | jazzdisco.org https://www.jazzdisco.org/prestige-records/discography-1960/#600405 | Blues & Ballads (Bluesville BVLP 1011, 1960) | Blues & Ballads | | Blues |
+| Jimmy Smith Trio | Jimmy Smith organ, Quentin Warren guitar, Donald Bailey drums | 1963-02-01 (Van Gelder, Englewood Cliffs) | jazzdisco.org https://www.jazzdisco.org/blue-note-records/discography-1963-1964/#630201 | Bucket! (Blue Note BLP 4235, 1966) | Bucket! | | Soul jazz |
+| Madeleine Peyroux | | released 2004-09-14 (session date not found) | Wikipedia https://en.wikipedia.org/wiki/Careless_Love_(album) | Careless Love (Rounder, 2004) | Careless Love | 3:50 | Vocal jazz |
+| Bunk Johnson (old row) | | | | | New Orleans (1942-1945) | | New Orleans |
+
+Notes: the old table still showed Noble Sissle as first; per the review note above the first recording is Celestin (1925-01-23), and Sissle's record is "Loveless Love" (#715), so that row is kept only for reference. The old Bunk Johnson row may be the 1945-02-02 Street Paraders take or a 1944 Yerba Buena take (spring 1944, https://www.jazzdisco.org/contemporary-records/discography-1938-1948/#440300). Also on jazzdisco: Mezz Mezzrow as "Swingin' for Mezz (Careless Love)", 1938-11-21; Lu Watters 1942-04-01; Chippie Hill 1946-02-05.
+
+### 788. If I Loved You
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Length | Style |
+|---|---|---|---|---|---|---|---|
+| Harry James Orchestra, Buddy DiVito (FIRST) | Buddy DiVito vocal | 1945-04-25 (HCO1370) (snippet) | DAHR https://adp.library.ucsb.edu/index.php/objects/refer/497994 (snippet) | Columbia 36806 | | | Big band |
+| Frank Sinatra | | 1945-05-01 (Hollywood) (snippet) | CAST Albums via search (unopened) | Columbia | | | Vocal |
+| Carousel cast (Raitt/Clayton) | John Raitt, Jan Clayton | 1945-05-16 (snippet) | DAHR via search | Decca | | | Show |
+| Perry Como | | 1945-05-19 | Wikipedia https://en.wikipedia.org/wiki/If_I_Loved_You | RCA Victor single (released 1945-06-04) | | | Vocal |
+| Erroll Garner Trio | Erroll Garner piano, Red Callender bass, Nick Fatool drums | 1946-04-09 (Los Angeles) | jazzdisco.org https://www.jazzdisco.org/mercury-records/discography-1946/#460409 | Mercury 1034 | Erroll Garner at the Piano (check before matching) | | Piano trio |
+| Don Byas Quartet | Don Byas tenor sax | 1946-08-21 (NYC) | jazzdisco.org https://www.jazzdisco.org/savoy-records/discography-1946/#460821 | first issued on LP (Savoy Tenor Sax Solos / Savoy Jam Party) | Savoy Jam Party (check before matching) | | Swing/bop |
+| Dinah Washington with Teddy Stewart's Orchestra | Teddy Stewart drums | 1950-02-27 (NYC) | jazzdisco.org https://www.jazzdisco.org/mercury-records/discography-1950/#500227 | Mercury 8206 | Music for a First Love (check before matching) | | Vocal jazz |
+| Roy Hamilton | | released 1954 (Epic 9047; session date not found) | Wikipedia https://en.wikipedia.org/wiki/Roy_Hamilton | Epic 9047 | | | R&B ballad |
+| Georgie Auld and His Orchestra | Maynard Ferguson trumpet, Frank Rosolino trombone, Georgie Auld tenor sax | 1955-09-29 (Los Angeles) | jazzdisco.org https://www.jazzdisco.org/mercury-records/discography-1955/#550929 | Georgie Auld in the Land of Hi-Fi (EmArcy MG-36060, 1956) | same | | Big band |
+| Gordon MacRae & Shirley Jones (film) | | released 1956 (soundtrack LP, Capitol) | Wikipedia https://en.wikipedia.org/wiki/Carousel_(film) | Carousel soundtrack | Carousel (soundtrack) | | Show/film |
+| Sarah Vaughan | | 1958 (year as given on Wikipedia) | Wikipedia https://en.wikipedia.org/wiki/Sarah_Vaughan_Sings_Broadway:_Great_Songs_from_Hit_Shows | Great Songs from Hit Shows (Mercury) | Sarah Vaughan Sings Broadway | 3:28 | Vocal jazz |
+| Dinah Washington with Quincy Jones | Quincy Jones conductor | 1961-12-04 (Chicago) | jazzdisco.org https://www.jazzdisco.org/mercury-records/discography-1961/#611204 | This Is My Story Volume I (Mercury, 1963) | | | Vocal jazz |
+| Etta Jones | Jerome Richardson flute, Sam Bruno organ, Kenny Burrell guitar | 1962-11-28 (Van Gelder, Englewood Cliffs) | jazzdisco.org https://www.jazzdisco.org/prestige-records/discography-1962/#621128 | Love Shout (Prestige PRLP 7272, 1963) | Love Shout | | Vocal jazz |
+| Bud Powell Trio | Bud Powell piano, John Ore bass, J. C. Moses drums | 1964-09-18 (NYC) | jazzdisco.org https://www.jazzdisco.org/bud-powell/discography/#640918 | The Return of Bud Powell (Roulette, 1964) | The Return of Bud Powell | | Bebop piano |
+| Charles McPherson Quintet | Carmell Jones trumpet, Charles McPherson alto sax, Barry Harris piano, Nelson Boyd bass, Al Heath drums | 1964-11-20 (Van Gelder, Englewood Cliffs) | jazzdisco.org https://www.jazzdisco.org/prestige-records/discography-1964/#641120 | Bebop Revisited! (Prestige PR 7359, 1965) | Bebop Revisited! | | Bebop |
+| Rahsaan Roland Kirk (live) | Ron Burton piano, Henry Pearson bass, Robert Shy drums | 1973-06-08 / 06-09 (Keystone Korner, San Francisco) | jazzdisco.org https://www.jazzdisco.org/atlantic-records/discography-1973/#730608 | Bright Moments (Atlantic SD 2-907, 1974) | Bright Moments | | Post-bop |
+| Barbra Streisand | | 1985 (spring–summer) | Wikipedia https://en.wikipedia.org/wiki/The_Broadway_Album | The Broadway Album (Columbia, 1985) | The Broadway Album | 2:38 | Vocal |
+| Bob Brookmeyer | | | | | Stay Out of the Sun (check before matching) | | Cool |
+
+Notes: Sarah Vaughan's year is Wikipedia's infobox value and was not confirmed in a discography. Bud Powell also played it at Edenville, France, 1964-08-08/14 (jazzdisco). Australian Jazz Quintet (Bethlehem, 1957) and A. K. Salim (Savoy, 1957-07-01) also on jazzdisco.
+
+### 789. Best Thing for You
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Length | Style |
+|---|---|---|---|---|---|---|---|
+| Bing Crosby (FIRST) | | 1950-09-21 | Wikipedia https://en.wikipedia.org/wiki/The_Best_Thing_for_You_(Would_Be_Me) (cites the Bing magazine Decca discography) | Decca; album Bing Crosby Sings the Song Hits from... (1951) | | | Vocal |
+| Stan Getz Quartet | Stan Getz tenor sax, Horace Silver piano, Joe Calloway bass, Walter Bolden drums | 1951-01-23 (NYC, matrix R1062) | jazzdisco.org https://www.jazzdisco.org/stan-getz/discography/#510123 ; Wikipedia https://en.wikipedia.org/wiki/The_Complete_Roost_Recordings (disc 1 track 21) | Roost 526 | The Complete Roost Recordings | 2:41 | Cool |
+| Alberto Semprini (medley) | Semprini piano with rhythm | 1952-01-25 (London) | Wikipedia https://en.wikipedia.org/wiki/The_Best_Thing_for_You_(Would_Be_Me) | HMV (medley "Hit Medley of Foxtrots from Call Me Madam") | | | Light music |
+| Red Norvo Trio | Red Norvo vibes, Jimmy Raney guitar, Red Mitchell bass | 1953-09-14 (San Francisco) | jazzdisco.org https://www.jazzdisco.org/fantasy-records/discography-1953-1954/#530914 | Red Norvo Trio (Fantasy LP 3-12, 1953) | The Red Norvo Trios | | Cool chamber jazz |
+| Bud Powell Trio | Bud Powell piano, Lloyd Trotman bass, Art Blakey drums | 1955-01-12 (Fine Sound, NYC; issued as "The Best") | jazzdisco.org https://www.jazzdisco.org/bud-powell/discography/#550112 | Bud Powell's Moods (Norgran MGN-1064, 1956) | The Complete Bud Powell on Verve (check before matching) | | Bebop piano |
+| Barbara Lea | Johnny Windhurst trumpet, Billy Taylor piano, Jimmy Shirley guitar, Earl May bass, Percy Brice drums | 1955-03-15 / 03-16 (Van Gelder, Hackensack) | jazzdisco.org https://www.jazzdisco.org/riverside-records/discography-1955/#550315 | A Woman in Love (Riverside RLP 2518, 1955) | A Woman in Love | | Vocal jazz |
+| June Christy | Pete Rugolo arranger, Don Fagerquist trumpet, Frank Rosolino trombone, Bud Shank alto sax | 1957-01-03 / 01-21 (album sessions) | Wikipedia https://en.wikipedia.org/wiki/Fair_and_Warmer! | Fair and Warmer! (Capitol, 1957) | Fair and Warmer! | 2:14 | Vocal jazz |
+| Nat King Cole | | released 1960-03 (session date not found) | Wikipedia https://en.wikipedia.org/wiki/Tell_Me_All_About_Yourself | Tell Me All About Yourself (Capitol, 1960) | Tell Me All About Yourself | 2:01 | Vocal jazz |
+| Art Farmer | Art Farmer trumpet, Tommy Flanagan piano, Tommy Williams bass, Albert Heath drums | 1960-09-21 / 09-23 (Nola Penthouse, NYC) | Wikipedia https://en.wikipedia.org/wiki/Art_(album) | Art (Argo LP-678, 1961) | Art | 4:06 | Hard bop ballad |
+| Bud Powell Trio | Bud Powell piano, Niels-Henning Ørsted Pedersen bass, William Schiøpffe drums | 1962-04-26 (Copenhagen) | Wikipedia https://en.wikipedia.org/wiki/Bouncing_with_Bud_(album) ; jazzdisco.org https://www.jazzdisco.org/bud-powell/discography/#620426 | Bouncing with Bud (Sonet, 1962) | Bouncing with Bud | 6:02 | Bebop piano |
+| Della Reese (live) | | 1964 (year) | Wikipedia https://en.wikipedia.org/wiki/Della_Reese_at_Basin_Street_East | Della Reese at Basin Street East (RCA Victor, 1964) | same | 2:42 | Vocal |
+| Bud Powell Trio | Bud Powell piano, John Ore bass, J. C. Moses drums | 1964-09-18 (NYC) | jazzdisco.org https://www.jazzdisco.org/bud-powell/discography/#640918 | The Return of Bud Powell (Roulette, 1964) | The Return of Bud Powell | | Bebop piano |
+| Chet Baker Sextet | Chet Baker trumpet, Paul Desmond alto sax, Kenny Barron electric piano, Ron Carter bass, Tony Williams drums | 1977-02 / 1977-05 (NYC; Wikipedia: Feb 16, 21–22 and May 13) | jazzdisco.org https://www.jazzdisco.org/chet-baker/discography/#770200-2- ; Wikipedia https://en.wikipedia.org/wiki/The_Best_Thing_for_You_(album) | The Best Thing for You (A&M, released 1989) | You Can't Go Home Again / The Best Thing for You | 4:20 | Cool/later |
+| Rosemary Clooney | Warren Vaché cornet, Scott Hamilton tenor sax, John Oddo piano, Ed Bickert guitar, Gus Johnson drums | 1984 (year) | Wikipedia https://en.wikipedia.org/wiki/Rosemary_Clooney_Sings_the_Music_of_Irving_Berlin | Rosemary Clooney Sings the Music of Irving Berlin (Concord, 1984) | same | 4:25 | Vocal jazz |
+| Gary Thomas | Gary Thomas tenor sax, Pat Metheny guitar | 1992-05-08 / 05-14 | Wikipedia https://en.wikipedia.org/wiki/Till_We_Have_Faces_(Gary_Thomas_album) | Till We Have Faces (JMT, 1992) | Till We Have Faces | 8:00 | Post-bop |
+| Diana Krall | | released 1999-06-08 (session date not found) | Wikipedia https://en.wikipedia.org/wiki/When_I_Look_in_Your_Eyes | When I Look in Your Eyes (Verve, 1999) | same | | Vocal jazz |
+| Ahmad Jamal | | | | | Cross Country Tour | | Piano trio |
+
+Notes: Wikipedia also lists Perry Como, Doris Day and Margaret Whiting singles (all 1950, undated) and Eddie Fisher (1958 album). The old Nat King Cole row is the 1960 album track above.
+
+### 790. Centerpiece
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Length | Style |
+|---|---|---|---|---|---|---|---|
+| Harry "Sweets" Edison (FIRST) | Harry Edison trumpet, Jimmy Forrest tenor sax, Kenny Drew or Jimmy Jones piano | 1958-11 (Nov 12–14 album sessions; no per-track day) | Wikipedia https://en.wikipedia.org/wiki/Sweetenings | Sweetenings (Roulette SR 52023, 1958) | Sweetenings | 3:25 | Swing/mainstream |
+| Milt Jackson & John Coltrane | John Coltrane tenor sax, Milt Jackson vibes, Hank Jones piano, Paul Chambers bass, Connie Kay drums | 1959-01-15 (Atlantic Studios, NYC) | jazzdisco.org https://www.jazzdisco.org/atlantic-records/discography-1959/#590115 ; Wikipedia https://en.wikipedia.org/wiki/Bags_%26_Trane | first issued on The Coltrane Legacy (Atlantic SD 1553, 1970); CD bonus track of Bags & Trane | Bags & Trane (CD) | 7:06 | Hard bop |
+| Lambert, Hendricks & Ross | Harry Edison trumpet, Ike Isaacs Trio (per the old row); Walter Bolden drums, Ron Carter bass listed on Wikipedia | 1959-08-06 (partial, album catalog via search) | album catalog via search; Wikipedia https://en.wikipedia.org/wiki/The_Hottest_New_Group_in_Jazz gives only release Dec 1959 | The Hottest New Group in Jazz (Columbia, 1959) | The Hottest New Group in Jazz | 2:29 | Vocalese |
+| Joni Mitchell (medley "Harry's House/Centerpiece") | | released 1975-11-17 (session date not found) | Wikipedia https://en.wikipedia.org/wiki/The_Hissing_of_Summer_Lawns | The Hissing of Summer Lawns (Asylum, 1975) | same | | Pop/jazz |
+| Milt Jackson Quintet (live) | Teddy Edwards tenor sax, Milt Jackson vibes, Cedar Walton piano, Ray Brown bass, Billy Higgins drums | 1976-03-22 / 03-23 (Kosei Nenkin Kaikan, Tokyo) | jazzdisco.org https://www.jazzdisco.org/pablo-records/discography-1973-1976/#760322 | Milt Jackson at the Kosei Nenkin (Pablo Live 2620-103, 1977) | At the Kosei Nenkin Vol. 2 - Centerpiece | | Hard bop |
+| Roseanna Vitro | Bliss Rodriguez piano (on this track) | 1982-10-04 | Wikipedia https://en.wikipedia.org/wiki/Listen_Here_(Roseanna_Vitro_album) | Listen Here (Texas Rose TRM-1001, 1984) | Listen Here | | Vocal jazz |
+| Harry Edison All-Stars (live) | Harry Edison trumpet, Zoot Sims tenor sax, Mike Wofford piano, Monte Budwig bass, Shelly Manne drums | 1982-10-19 (Club House 33, Tokyo) | jazzdisco.org https://www.jazzdisco.org/pablo-records/discography-1979-1982/#821019 | 'S Wonderful: Live at Club House 33 (Pablo Live 2308-237, 1983) | 'S Wonderful | | Mainstream |
+| Van Morrison, Georgie Fame & Friends | Annie Ross vocal, Pee Wee Ellis saxophone | 1995-05-03 | Wikipedia https://en.wikipedia.org/wiki/How_Long_Has_This_Been_Going_On_(Van_Morrison_album) | How Long Has This Been Going On (Verve, 1995) | same | 4:08 (with "Blues Backstage") | Vocal jazz/R&B |
+| Ray Brown, John Clayton, Christian McBride (live) | Benny Green piano, Gregory Hutchinson drums | released 1997 (recorded live at Scullers; session date not found) | Wikipedia https://en.wikipedia.org/wiki/SuperBass | SuperBass (Telarc, 1997) | SuperBass | | Mainstream |
+
+Notes: the Lambert, Hendricks & Ross personnel cells mix the old row and Wikipedia's album list (not per track); check before matching. Possible earlier tune: the Cy Touff Octet, with Harry Edison on trumpet, recorded "Keester Parade" at the Forum Theatre, Los Angeles, 1955-12-04 (jazzdisco.org https://www.jazzdisco.org/pacific-jazz-records/discography-1955-1956/ , Pacific Jazz X-339 / PJ-1211). No source read says "Keester Parade" is the same melody as "Centerpiece", so this is not treated as the first recording.
+
+### 791. Sugar Blues
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Length | Style |
+|---|---|---|---|---|---|---|---|
+| Leona Williams and Her Dixie Band (FIRST) | | 1922-08-19 | Wikipedia https://en.wikipedia.org/wiki/Sugar_Blues_(song) | Columbia (released 1922-09) | | 2:55 | Early jazz/blues |
+| Sara Martin | Clarence Williams piano | 1922 (year) | Wikipedia https://en.wikipedia.org/wiki/Sugar_Blues_(song) | OKeh | | | Classic blues |
+| Clyde McCoy and His Orchestra | Clyde McCoy trumpet | 1931-01-22 | Wikipedia https://en.wikipedia.org/wiki/Clyde_McCoy | Columbia (DAHR matrix W151238 seen via search, no date shown) | The Complete Clyde McCoy on Columbia: Sugar Blues (check before matching) | | Sweet band/novelty |
+| Ella Fitzgerald / Chick Webb orchestra | | 1939 (year per Wikipedia; see note) | Wikipedia https://en.wikipedia.org/wiki/Sugar_Blues_(song) | Decca | | | Swing |
+| Clyde McCoy and His Orchestra (remake) | Clyde McCoy trumpet | 1946-05-11 (Detroit) | jazzdisco.org https://www.jazzdisco.org/mercury-records/discography-1946/#460511 | Mercury 5118 | Dancing to the Blues with Clyde McCoy (check before matching) | | Sweet band |
+| Buck Clayton Sextet | Buck Clayton trumpet, Don Byas tenor sax, Charlie Lewis piano, Wallace Bishop drums | 1949-10-10 (Paris) | jazzdisco.org https://www.jazzdisco.org/dial-records/discography-1943-1951/#491010 | Royal Jazz (F) RJ 720 | | | Swing |
+| Kid Ory's Creole Jazz Band | Alvin Alcorn trumpet, Kid Ory trombone, Phil Gomez clarinet, Wellman Braud bass, Minor Hall drums | 1955-11-22 / 11-25 (album sessions, Los Angeles) | jazzdisco.org https://www.jazzdisco.org/contemporary-records/discography-1955-1956/#551122 | The Legendary 'Kid' (Good Time Jazz L-12016, 1956) | The Legendary Kid | | New Orleans |
+| George Lewis Band (live) | Thomas Jefferson trumpet, Bob Thomas trombone, George Lewis clarinet, Alton Purnell piano | 1956-06-07 (San Francisco) | jazzdisco.org https://www.jazzdisco.org/verve-records/discography-1956/#560607 | On Stage: George Lewis Concert (Verve MGV-8303/8304, 1959) | | | New Orleans |
+| Barney Kessel | Joe Gordon trumpet, Art Pepper reeds, Jimmie Rowles piano, Barney Kessel guitar, Monty Budwig bass, Shelly Manne drums | 1959-03-30 / 03-31 (Contemporary studio, Los Angeles) | jazzdisco.org https://www.jazzdisco.org/contemporary-records/discography-1959-1960/#590330 ; Wikipedia https://en.wikipedia.org/wiki/Some_Like_It_Hot_(Barney_Kessel_album) | Some Like It Hot (Contemporary, 1959) | Some Like It Hot | 3:24 | West Coast |
+| Pete Rugolo and His Orchestra | Don Fagerquist trumpet | 1961-06-08 (United Recording, Los Angeles; Wikipedia album range June 7–9) | jazzdisco.org https://www.jazzdisco.org/mercury-records/discography-1961/#610608 ; Wikipedia https://en.wikipedia.org/wiki/Ten_Trumpets_and_2_Guitars | 10 Trumpets and 2 Guitars (Mercury PPS-2016, 1961) | same | 2:23 | Big band |
+| Cootie Williams Quartet | Cootie Williams trumpet, Nat Jones piano, Harold Dodson bass, Bill Peeples drums | 1962-04-04 (Miami) | jazzdisco.org https://www.jazzdisco.org/prestige-records/discography-1962/#620404-2- ; Wikipedia https://en.wikipedia.org/wiki/The_Solid_Trumpet_of_Cootie_Williams | The Solid Trumpet of Cootie Williams (Moodsville MVLP 27, 1962) | same | 2:51 | Mainstream |
+| Punch Miller's Bunch & George Lewis (live) | Punch Miller trumpet, Louis Nelson trombone, George Lewis clarinet | 1962-07-06 (Preservation Hall, New Orleans) | jazzdisco.org https://www.jazzdisco.org/atlantic-records/discography-1962/#620706-2- | Jazz at Preservation Hall III (Atlantic LP 1410, 1963) | Jazz at Preservation Hall III | | New Orleans |
+| Nelson Riddle | | 1967 (year) | Wikipedia https://en.wikipedia.org/wiki/The_Bright_and_the_Beautiful | The Bright and the Beautiful (Liberty, 1967) | same | 2:59 | Orchestral pop |
+| Count Basie | | | | | 1937-1943 | | Swing |
+| Don Byas | | | | | Riffin' and Jivin' | | Swing/bop |
+
+Notes: Ella Fitzgerald's "Sugar Blues" is 1939 on Wikipedia, but a Chronological Classics track list seen only on a MusicBrainz mirror (not cited) gives 1940-01-26, Decca matrix 67120, as "Ella Fitzgerald and Her Famous Orchestra"; treat the year as unconfirmed. Clyde McCoy's 1931 date rests on Wikipedia only (DAHR snippets show the matrix but no date).
+
+### 792. Sentimental Journey
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Length | Style |
+|---|---|---|---|---|---|---|---|
+| Doris Day / Les Brown (FIRST) | Les Brown and His Band of Renown, Doris Day vocal | 1944-11-20 | Wikipedia https://en.wikipedia.org/wiki/Sentimental_Journey_(song) | Columbia 36769 (1945) | | | Big band |
+| Ella Fitzgerald | Eddie Heywood and his Orchestra (Heywood piano, Billy Taylor bass, Keg Purnell drums) | 1947-01-24 (Decca matrix 73787) (snippet) | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/2000302004 (snippet) | Decca 23844 | | | Vocal jazz |
+| Ruth Brown with Sid Bass' Orchestra | Ernie Hayes piano, John Collins guitar, The Delta Rhythm Boys vocal group | 1950-02-28 (NYC) | jazzdisco.org https://www.jazzdisco.org/atlantic-records/discography-1950/#500228 | Atlantic 905 | Rock & Roll (Atlantic LP 8004) (check before matching) | | R&B |
+| Pee Wee Russell & Ruby Braff (live, Jazz at Storyville) | Ruby Braff trumpet, Ephy Resnick trombone, Pee Wee Russell clarinet, Red Richards piano | 1952-01-27 (Storyville, Boston) | jazzdisco.org https://www.jazzdisco.org/savoy-records/discography-1952/#520127 | Savoy XP 8074 | Jazz at Storyville Vol. 2 (check before matching) | | Dixieland/mainstream |
+| Tommy Dorsey Orchestra | | 1953-03-18 (Decca matrix 84171) (snippet) | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/2000312388 (snippet) | Decca | | | Big band |
+| Jackie McLean Quartet | Jackie McLean alto sax, Mal Waldron piano, Doug Watkins bass, Art Taylor drums | 1956-07-13 (Van Gelder, Hackensack) | jazzdisco.org https://www.jazzdisco.org/prestige-records/discography-1956/#560713 | 4, 5 and 6 (Prestige PRLP 7048, 1956) | 4, 5 and 6 | | Hard bop |
+| Frank Sinatra | Billy May conductor, Heinie Beau arranger | 1961-03-20 / 03-22 (album sessions) | Wikipedia https://en.wikipedia.org/wiki/Come_Swing_with_Me! | Come Swing with Me! (Capitol, 1961) | Come Swing with Me! | 3:26 | Vocal |
+| The Three Sounds | Gene Harris piano, Andy Simpkins bass, Bill Dowdy drums | 1963-07-17 / 07-18 (NYC) | jazzdisco.org https://www.jazzdisco.org/mercury-records/discography-1963/#630717 | Some Like It Modern (Mercury SR-60839, 1963) | Some Like It Modern | | Soul jazz |
+| Don Patterson with Booker Ervin | Booker Ervin tenor sax, Don Patterson organ, Billy James drums | 1964-07-10 (Van Gelder, Englewood Cliffs) | jazzdisco.org https://www.jazzdisco.org/prestige-records/discography-1964/#640710 | Prestige PR 7381 (per jazzdisco issue column) | (check before matching) | | Soul jazz |
+| Doris Day (remake) | Mort Garson orchestra | 1964-09-11 (track note; the infobox gives the album range as Nov 11–21, 1964) | Wikipedia https://en.wikipedia.org/wiki/Doris_Day%27s_Sentimental_Journey | Doris Day's Sentimental Journey (Columbia, 1965) | same | | Vocal |
+| Booker T. & the M.G.'s | Booker T. Jones organ, Steve Cropper guitar, Donald "Duck" Dunn bass, Al Jackson drums | 1966-09-19 (Memphis) | jazzdisco.org https://www.jazzdisco.org/atlantic-records/discography-1966/#660919-2- | And Now! (Stax LP 711, 1966) | And Now! | | Soul instrumental |
+| Ringo Starr | Richard Perry arranger (per Wikipedia text) | 1970-01-14 (vocal, Olympic Sound; backing track recorded in the US in late 1969) | Wikipedia https://en.wikipedia.org/wiki/Sentimental_Journey_(Ringo_Starr_album) | Sentimental Journey (Apple, 1970-03-27) | Sentimental Journey | | Pop |
+| Rahsaan Roland Kirk & the Vibration Society (live) | Ron Burton piano, Vernon Martin bass, James Madison drums | 1970-05-12 (Village Vanguard, NYC) | jazzdisco.org https://www.jazzdisco.org/atlantic-records/discography-1970/#700512-3- | Rahsaan Rahsaan (Atlantic SD 1575, 1970) | Rahsaan Rahsaan | | Post-bop |
+| Lou Donaldson | Lonnie Smith organ, Peter Bernstein guitar, Fukushi Tainaka drums | 1994-08-14 / 08-15 (NYC) | Wikipedia https://en.wikipedia.org/wiki/Sentimental_Journey_(Lou_Donaldson_album) | Sentimental Journey (Columbia, 1995) | same | 8:19 | Soul jazz |
+| Rosemary Clooney | | 2001 (year) | Wikipedia https://en.wikipedia.org/wiki/Sentimental_Journey:_The_Girl_Singer_and_Her_New_Big_Band | Sentimental Journey: The Girl Singer and Her New Big Band (Concord, 2001) | same | 4:06 | Vocal jazz |
+| Houston Person | Richard Wyands piano, Russell Malone guitar, Peter Washington bass | 2002-05-22 | Wikipedia https://en.wikipedia.org/wiki/Sentimental_Journey_(Houston_Person_album) | Sentimental Journey (HighNote HCD 7101, 2002) | same | 6:08 | Soul jazz |
+| Bob Dylan | | released 2017-03-31 (session date not found) | Wikipedia https://en.wikipedia.org/wiki/Triplicate_(Bob_Dylan_album) | Triplicate (Columbia, 2017) | Triplicate | | Vocal |
+| Frank Sinatra (old row) | | | | | Complete Capitol Singles | | Vocal |
+| Ella Fitzgerald (old row) | | | | | Greatest Hits | | Vocal jazz |
+| Houston Person (old row) | | | | | The Art and Soul of Houston Person | | Soul jazz |
+
+Notes: the three "old row" entries are probably the dated rows above (Sinatra 1961, Ella 1947, Person 2002), but the compilations were not checked. Ringo's arranger cell is from the Wikipedia text ("Perry-arranged"). Also on jazzdisco: Ethan Iverson Quartet with Tom Harrell, Village Vanguard, 2017-01 (ECM, Common Practice).
+
+### 793. Un Poco Loco
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Length | Style |
+|---|---|---|---|---|---|---|---|
+| Bud Powell (FIRST) | Curly Russell bass, Max Roach drums | 1951-05-01 (WOR Studios, NYC; master take BN382-4, takes 1 and 2 also issued) | Wikipedia https://en.wikipedia.org/wiki/Un_Poco_Loco ; jazzdisco.org https://www.jazzdisco.org/blue-note-records/discography-1951-1952/#510501 | Blue Note 1577 (78) | The Amazing Bud Powell Vol. 1 | 4:42 | Bebop |
+| Shelly Manne & His Men | Stu Williamson trumpet, Charlie Mariano alto sax, Russ Freeman piano, Leroy Vinnegar bass, Shelly Manne drums | 1956-01-19 / 02-02 (album sessions, Los Angeles) | jazzdisco.org https://www.jazzdisco.org/contemporary-records/discography-1955-1956/#560119 | Swinging Sounds, Vol. 4 (Contemporary C3516, 1956) | Swinging Sounds | | West Coast |
+| The Mastersounds | Buddy Montgomery vibes, Richie Crabtree piano, Monk Montgomery electric bass, Benny Barth drums | 1957-09-12 (Los Angeles) | jazzdisco.org https://www.jazzdisco.org/pacific-jazz-records/discography-1957-1958/#570912-2- | Jazz Showcase (World Pacific PJM-403, 1957) | Jazz Showcase | | West Coast |
+| Shorty Rogers | Shorty Rogers flugelhorn, arranger | 1958-06-19 / 06-26 | Wikipedia https://en.wikipedia.org/wiki/Afro-Cuban_Influence | Afro-Cuban Influence (RCA Victor, 1958) | Afro-Cuban Influence | 3:36 | Latin jazz |
+| Barry Harris (live) | Barry Harris piano, Sam Jones bass, Leroy Williams drums | 1976-04-12 / 04-14 (Tokyo) | Wikipedia https://en.wikipedia.org/wiki/Live_in_Tokyo_(Barry_Harris_album) | Live in Tokyo (Xanadu 130, 1976) | Live in Tokyo | 6:14 | Bebop piano |
+| Chet Baker | Chet Baker trumpet, Hubert Laws flute, Michael Brecker tenor sax, Don Sebesky and Richie Beirach electric piano, John Scofield guitar, Ron Carter bass, Tony Williams drums | 1977-02-16 / 05-13 (album sessions, NYC) | jazzdisco.org https://www.jazzdisco.org/chet-baker/discography/#770216 ; Wikipedia https://en.wikipedia.org/wiki/You_Can%27t_Go_Home_Again_(album) | You Can't Go Home Again (Horizon SP-726, 1977) | You Can't Go Home Again | 9:20 | Fusion/later |
+| Ralph Moore | Ralph Moore tenor sax, David Kikoski piano, Buster Williams bass, Billy Hart drums | 1987-02-27 (Van Gelder, Englewood Cliffs; track 1) | Wikipedia https://en.wikipedia.org/wiki/623_C_Street | 623 C Street (Criss Cross 1028, 1987) | 623 C Street | 10:22 | Post-bop |
+| Toshiko Akiyoshi | Toshiko Akiyoshi piano, George Mraz or Ray Drummond bass, Lewis Nash or Al Harewood drums | 1990-07-31 / 08-01 | Wikipedia https://en.wikipedia.org/wiki/Remembering_Bud:_Cleopatra%27s_Dream | Remembering Bud: Cleopatra's Dream (Nippon Crown, 1990) | same | 6:10 | Piano trio |
+| Jim McNeely (solo) | Jim McNeely piano | 1992-01 | Wikipedia https://en.wikipedia.org/wiki/Jim_McNeely_at_Maybeck | Live at Maybeck Recital Hall (Concord) | Jim McNeely at Maybeck | 5:51 | Solo piano |
+| Bruce Hornsby, Christian McBride, Jack DeJohnette | Bruce Hornsby piano, Christian McBride bass, Jack DeJohnette drums | 2007-04-05 (medley "Un Poco Loco/Chant Song") | Wikipedia https://en.wikipedia.org/wiki/Camp_Meeting_(album) | Camp Meeting (Legacy, 2007) | Camp Meeting | 7:55 | Post-bop |
+| Shorty Rogers / Bud Shank (old row) | | | | | America the Beautiful! (check before matching) | | West Coast |
+| Johnny Smith | | | | | The Sound of Johnny Smith | | Cool guitar |
+| Wallace Roney | | | | | Jazz | | Post-bop |
+
+Notes: Bud Powell also played it on Birdland radio broadcasts in September 1953 and at Birdland in January 1957 (jazzdisco, bootleg-type issues; not listed). Grant Green (1964-02-12) and Dorothy Ashby (1966-08-29) recorded it per jazzdisco, but no issue is listed there.
+
+### 794. I'm Yours
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Length | Style |
+|---|---|---|---|---|---|---|---|
+| Fred Rich Orchestra (FIRST) | vocal take | 1930-06-07 (OKeh matrix W404211) (snippet) | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/2000213151 (snippet) | OKeh | | | Dance band |
+| Ben Bernie Orchestra | | 1930-08-22 (snippet) | DAHR via search (see sweep note above) | | | | Dance band |
+| Ruth Etting | Ben Selvin orchestra | 1930-08-27 (Columbia W150742) (snippet) | DAHR via search | Columbia 2318-D | Ten Cents a Dance | | Vocal |
+| Russ Morgan | | 1930-09-02 (OKeh matrix W404391) (snippet) | DAHR via search (see sweep note above) | OKeh | | | Dance band |
+| Billie Holiday | | 1944-04-01 | Wikipedia https://en.wikipedia.org/wiki/The_Complete_Commodore_%26_Decca_Masters (track 10, credited Green/Harburg) | Commodore 585 (1944) | The Complete Commodore & Decca Masters (old row: Priceless Jazz 23) | 3:16 | Vocal jazz |
+| Coleman Hawkins Quintet | Buck Clayton trumpet, Coleman Hawkins tenor sax, Teddy Wilson piano, Slam Stewart bass, Denzil Best drums | 1944-10-17 (NYC) | jazzdisco.org https://www.jazzdisco.org/mercury-records/discography-1941-1944/#441017 (no composer shown; check it is the Green song) | Keynote | Coleman Hawkins and the Trumpet Kings (check before matching) | | Swing |
+| Red Norvo Trio | Red Norvo vibes, Tal Farlow guitar, Charles Mingus bass | 1951-04-13 (Los Angeles) | jazzdisco.org https://www.jazzdisco.org/savoy-records/discography-1951/#510413 ; Wikipedia https://en.wikipedia.org/wiki/Midnight_on_Cloud_69 (credits Green/Harburg) | Discovery 166 | Midnight on Cloud 69 / Move! | 4:11 | Cool chamber jazz |
+| Dean Martin | | 1952-11-20 (Capitol session 2827, master 10836) | Wikipedia https://en.wikipedia.org/wiki/Dean_Martin_Sings | Dean Martin Sings (Capitol, 1953) | Dean Martin Sings | 3:15 | Vocal |
+| Coleman Hawkins with Glenn Osser's orchestra | Coleman Hawkins tenor sax, Glenn Osser arranger | 1956-10-17 / 1957-02-08 (album sessions) | Wikipedia https://en.wikipedia.org/wiki/The_Gilded_Hawk | The Gilded Hawk (Capitol T 819, 1957) | The Gilded Hawk | 2:53 | Ballad/swing |
+| Jerry Vale | | released 1965-02 (session date not found) | Wikipedia https://en.wikipedia.org/wiki/Have_You_Looked_into_Your_Heart_(album) | Have You Looked into Your Heart (Columbia, 1965) | same | 2:32 | Pop vocal |
+
+Notes: the old table still marked Ruth Etting as first; per the sweep note above, Fred Rich (1930-06-07) is the first recording. Several other songs share this title (for example the 1952 Mellin song); jazzdisco rows for Ralph Marterie (1952), Varetta Dillard (1952), the Four Buddies (1951) and Thelma Gracen (1955) were left out because no composer is shown. The Bernie, Etting and Morgan dates are DAHR snippets with no URL recorded.
+
+### 795. Portrait of Jennie
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Length | Style |
+|---|---|---|---|---|---|---|---|
+| Nat King Cole (FIRST) | trio overdubbed on an orchestral track | 1948-12-21 (Capitol session 1118, matrix 3808-2) | Nat King Cole Capitol discography https://patsyclinediscography.com/natkingcole/nat-king-cole-capitol-1948-1952.php | Capitol 78 | | | Vocal |
+| Clifford Brown with Strings | Clifford Brown trumpet, Richie Powell piano, Barry Galbraith guitar, George Morrow bass, Max Roach drums, Neal Hefti arranger | 1955-01-18 (Fine Sound, NYC; matrix 11116-6) | jazzdisco.org https://www.jazzdisco.org/mercury-records/discography-1955/#550118 ; Wikipedia https://en.wikipedia.org/wiki/Clifford_Brown_with_Strings (album Jan 18–20) | Clifford Brown with Strings (EmArcy MG 36005, 1955) | Clifford Brown with Strings | 3:24 | Hard bop/strings |
+| J. J. Johnson Quintet | J. J. Johnson trombone, Hank Mobley tenor sax, Horace Silver piano, Paul Chambers bass, Kenny Clarke drums | 1955-06-06 (Van Gelder, Hackensack) | jazzdisco.org https://www.jazzdisco.org/blue-note-records/discography-1955-1956/#550606 | The Eminent Jay Jay Johnson Vol. 3 (Blue Note BLP 5070, 1955) | The Eminent Jay Jay Johnson Vol. 2 | | Hard bop |
+| Buddy Morrow and His Orchestra | Buddy Morrow trombone, Scott LaFaro bass | 1956 (Chicago) | jazzdisco.org https://www.jazzdisco.org/mercury-records/discography-1956/#560000 | Buddy Morrow and His Golden Trombone (Mercury MG-20221, 1956) | | | Big band |
+| Red Garland Trio plus Ray Barretto | Red Garland piano, Paul Chambers bass, Art Taylor drums, Ray Barretto conga | 1958-04-11 (Van Gelder, Hackensack) | jazzdisco.org https://www.jazzdisco.org/prestige-records/discography-1958/#580411 | Manteca (Prestige PRLP 7139, 1958) | Manteca | | Piano trio |
+| Johnny "Hammond" Smith | Johnny Hammond Smith organ, George Tucker bass, Art Taylor drums, Ray Barretto conga | 1960-04-22 (Van Gelder, Englewood Cliffs) | jazzdisco.org https://www.jazzdisco.org/prestige-records/discography-1960/#600422 | Talk That Talk (New Jazz NJLP 8241, 1960) | Talk That Talk | | Soul jazz |
+| Donald Byrd Quintet (live) | Donald Byrd trumpet, Duke Pearson piano, Laymon Jackson bass, Lex Humphries drums | 1960-11-11 (Half Note, NYC, 2nd set) | jazzdisco.org https://www.jazzdisco.org/blue-note-records/discography-1959-1960/#601111-2- | At the Half Note Cafe Vol. 1 (Blue Note BLP 4060, 1961) | At the Half Note Cafe Vol. 1 | | Hard bop |
+| Oscar Peterson Trio with Nelson Riddle | Oscar Peterson piano, Ray Brown bass, Ed Thigpen drums, Nelson Riddle arranger | 1963-11-08 (Radio Recorders, Los Angeles) | jazzdisco.org https://www.jazzdisco.org/verve-records/discography-1963/#631108 | Oscar Peterson & Nelson Riddle (Verve V6-8562, 1964) | same | | Piano with orchestra |
+| Wynton Kelly | Wynton Kelly piano, Kenny Burrell guitar, Paul Chambers bass, Jimmy Cobb drums, Candido conga | 1964-03-19 (Webster Hall, NYC) | jazzdisco.org https://www.jazzdisco.org/verve-records/discography-1964/#640319 | It's All Right! (Verve V6-8588, 1964) | It's All Right! | | Hard bop |
+| Wes Montgomery with Wynton Kelly Trio (live) | Wynton Kelly piano, Paul Chambers bass, Jimmy Cobb drums; Claus Ogerman overdubs 1968-10-08 | 1965-06-25 (Half Note, NYC) | jazzdisco.org https://www.jazzdisco.org/wes-montgomery/discography/#650625-2- | Willow Weep for Me (Verve V6-8765, 1968) | Willow Weep for Me (old row: Smokin' at the Half Note) | | Soul jazz/guitar |
+| Blue Mitchell Quintet | Blue Mitchell trumpet, Junior Cook tenor sax, Harold Mabern piano, Gene Taylor bass, Billy Higgins drums | 1966-01-06 (Van Gelder, Englewood Cliffs) | jazzdisco.org https://www.jazzdisco.org/blue-note-records/discography-1965-1966/#660106 | Bring It Home to Me (Blue Note BLP 4228, 1967) | Bring It Home to Me (old row: Stablemates) | | Hard bop |
+| Freddie Hubbard with the Oscar Peterson Big 4 | Freddie Hubbard trumpet, Oscar Peterson piano, Joe Pass guitar, Niels-Henning Ørsted Pedersen bass, Martin Drew drums | 1982-05-24 (Group IV Studios, Los Angeles) | jazzdisco.org https://www.jazzdisco.org/pablo-records/discography-1979-1982/#820524 | Face to Face (Pablo 2310-876, 1982) | Face to Face | | Mainstream |
+| Joe Lovano Quartet | Joe Lovano saxes, Michel Petrucciani piano, Dave Holland bass, Ed Blackwell drums | 1991-12-28 (Skyline Studios, NYC) | jazzdisco.org https://www.jazzdisco.org/blue-note-records/discography-1991-1992/#911228 | From the Soul (Blue Note, 1992) | From the Soul | | Post-bop |
+
+Notes: the old Blue Mitchell row (Wikipedia, "released 1966") is the 1966-01-06 session above; Blue Note issued the album in 1967 per jazzdisco. The old Wes Montgomery row is the 1965 Half Note performance (un-overdubbed take on Smokin' at the Half Note Vol. 2 / The Small Group Recordings).
+
+### 796. Salt Peanuts
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Length | Style |
+|---|---|---|---|---|---|---|---|
+| Auld-Hawkins-Webster Saxtet (FIRST) | Georgie Auld, Coleman Hawkins, Ben Webster tenor saxes; Charlie Shavers trumpet; Specs Powell drums (Schaap) | 1944-05-17 (snippet; a 45worlds listing gives May 19) | Phil Schaap essay https://philschaapjazz.com/essays/the-etymology-of-salt-peanuts (snippet); Wikipedia https://en.wikipedia.org/wiki/Salt_Peanuts gives 1944 | Apollo (755 per Schaap, 754 per 45worlds) | | | Swing |
+| Dizzy Gillespie Sextet ("Salted Peanuts") | Dizzy Gillespie trumpet, Trummy Young trombone, Don Byas tenor sax, Clyde Hart piano, Oscar Pettiford bass, Irv Kluger drums | 1945-01-09 (NYC, matrix W-1225) | jazzdisco.org https://www.jazzdisco.org/dizzy-gillespie/discography/#450109 | Manor 5000 | | | Bebop |
+| Dizzy Gillespie and His All Stars | Dizzy Gillespie trumpet/vocal, Charlie Parker alto sax, Al Haig piano, Curly Russell bass, Sid Catlett drums | 1945-05-11 (NYC, matrix G565A-1) | jazzdisco.org https://www.jazzdisco.org/dizzy-gillespie/discography/#450511 | Guild 1003 | Groovin' High (Savoy) / Shaw 'Nuff | 2:20 (Groovin' High track list) | Bebop |
+| Gillespie & Parker, Town Hall (live) | Dizzy Gillespie trumpet, Charlie Parker alto sax, Al Haig piano, Curly Russell bass, Max Roach drums | 1945-06-22 (Town Hall, NYC) | jazzdisco.org https://www.jazzdisco.org/dizzy-gillespie/discography/#450622 | Town Hall, New York City, June 22, 1945 (Uptown, 2005) | Town Hall, NYC | | Bebop live |
+| Dizzy Gillespie and His Orchestra (live) | Dizzy Gillespie trumpet/vocal, James Moody tenor sax, Cecil Payne baritone sax, Milt Jackson vibes, John Lewis piano | 1947-09-29 (Carnegie Hall, NYC) | jazzdisco.org https://www.jazzdisco.org/dizzy-gillespie/discography/#470929-2- | Dizzy Gillespie and His Orchestra (Arco AL 8) | Carnegie Hall Concert (check before matching) | | Big band bebop |
+| The Quintet (live) | Dizzy Gillespie trumpet/vocal, Charlie Parker alto sax, Bud Powell piano, Charles Mingus bass, Max Roach drums | 1953-05-15 (Massey Hall, Toronto) | Wikipedia https://en.wikipedia.org/wiki/Jazz_at_Massey_Hall ; jazzdisco.org https://www.jazzdisco.org/debut-records/discography-1948-1965/#530515 | Jazz at Massey Hall (Debut, 1953) | Jazz at Massey Hall | 7:39 | Bebop live |
+| Bud Powell Trio | Bud Powell piano, Percy Heath bass, Kenny Clarke drums | 1955-01-13 (Fine Sound, NYC) | jazzdisco.org https://www.jazzdisco.org/bud-powell/discography/#550113 | The Lonely One... (Verve MGV-8301, 1959) | The Lonely One... | | Bebop piano |
+| Miles Davis Quintet | Miles Davis trumpet, John Coltrane tenor sax, Red Garland piano, Paul Chambers bass, Philly Joe Jones drums | 1956-05-11 (Van Gelder, Hackensack) | jazzdisco.org https://www.jazzdisco.org/prestige-records/discography-1956/#560511 | Steamin' with the Miles Davis Quintet (Prestige PRLP 7200, 1961) | Steamin' | | Hard bop |
+| Bud Powell Trio | Bud Powell piano | 1957-02-11 (NYC) | jazzdisco.org https://www.jazzdisco.org/bud-powell/discography/#570211 | Swingin' with Bud (RCA Victor LPM-1507) | Swingin' with Bud | | Bebop piano |
+| Philly Joe Jones Quintet | Michael Downs cornet, Bill Barron tenor sax, Walter Davis piano, Paul Chambers bass, Philly Joe Jones drums | 1960-05-20 (Atlantic Studios, NYC) | jazzdisco.org https://www.jazzdisco.org/atlantic-records/discography-1960/#600520 | Philly Joe's Beat (Atlantic LP 1340, 1960) | Philly Joe's Beat | | Hard bop |
+| Dizzy Gillespie Quintet (live) | Dizzy Gillespie trumpet, Leo Wright alto sax, Lalo Schifrin piano, Bob Cunningham bass, Chuck Lampkin drums | 1961-02-09 (Museum of Modern Art, NYC) | jazzdisco.org https://www.jazzdisco.org/verve-records/discography-1961/#610209 | An Electrifying Evening with the Dizzy Gillespie Quintet (Verve V6-8401, 1961) | same | | Bebop live |
+| Phineas Newborn Trio | Phineas Newborn piano, Ray Brown bass, Jimmie Smith drums | 1976-12-07 / 12-08 (RCA Studios, Los Angeles) | jazzdisco.org https://www.jazzdisco.org/pablo-records/discography-1973-1976/#761207 | Look Out - Phineas Is Back! (Pablo 2310-801, 1978) | same | | Bebop piano |
+| Max Roach & Dizzy Gillespie (live duo) | Dizzy Gillespie trumpet, Max Roach drums | 1989-03-23 (Bobigny, Paris) | jazzdisco.org https://www.jazzdisco.org/dizzy-gillespie/discography/#890323 | Max and Diz, Paris 1989 (A&M, 1989) | Max + Dizzy: Paris 1989 (check before matching) | | Bebop duo |
+| Terry Gibbs | | | | | 52nd and Broadway | | Bebop |
+
+Notes: the first-recording day conflicts (Schaap May 17 vs 45worlds May 19, 1944); keep 1944-05-17 only as "per Schaap". Parker also played it on many 1948–49 Royal Roost broadcasts and in Paris in May 1949 (jazzdisco); not listed. The 2:20 length is from the Groovin' High album page and was not checked against the Guild take.
+
+### 797. Let's Do It
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Length | Style |
+|---|---|---|---|---|---|---|---|
+| Irving Aaronson and His Commanders (FIRST) | Phil Saxe, Jack Armstrong (DAHR title credits) | 1928-10-16 (Victor matrix BVE-47749) (snippet) | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/800021593 (snippet) | Victor 21745 | | | Dance band |
+| The Georgians (Paul Specht Orchestra) | Johnny Morris vocal | 1928-11-01 (Columbia matrix 147175) (snippet) | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/2000036836 (snippet) | Harmony 776-H | | | Dance band |
+| Lee Morse and Her Blue Grass Boys | | 1928-12-07 (NYC, Columbia matrix W147396) (snippet) | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/2000036961 (snippet) | Columbia 1659-D | | | Vocal |
+| Paul Whiteman Orchestra | | 1928-12 (Columbia matrix W147536) (snippet) | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/2000037100 (snippet); Wikipedia https://en.wikipedia.org/wiki/Let%27s_Do_It,_Let%27s_Fall_in_Love gives 1928 | Columbia 1701-D | | | Dance band |
+| Dorsey Brothers Orchestra, Bing Crosby vocal | | 1929-01-26 (NYC, OKeh matrix W401561, take B) (snippet; Wikipedia says 1928) | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/2000210387 (snippet) | OKeh 41181 | | | Dance band |
+| Billie Holiday | | 1941 (year) | Wikipedia https://en.wikipedia.org/wiki/Let%27s_Do_It,_Let%27s_Fall_in_Love | Columbia/OKeh | Love Songs (check before matching) | | Vocal jazz |
+| Peggy Lee / Benny Goodman | | 1941 (year) | Wikipedia (old row) | Columbia | Complete Recordings 1941-47 | | Swing |
+| Mary Martin with Ray Sinatra's orchestra | | 1944 (year) | Wikipedia https://en.wikipedia.org/wiki/Let%27s_Do_It,_Let%27s_Fall_in_Love | Decca | | | Show vocal |
+| Oscar Peterson Trio | Oscar Peterson piano, Barney Kessel guitar, Ray Brown bass | 1952-12 (early December, Los Angeles) | jazzdisco.org https://www.jazzdisco.org/verve-records/discography-1952/#521201 | Oscar Peterson Plays Cole Porter (Clef MGC-603, 1953) | Oscar Peterson Plays Cole Porter | | Piano trio |
+| Bud Freeman Quintet | Ruby Braff trumpet, Bud Freeman tenor sax, Ken Kersey piano, Al Hall bass, George Wettling drums | 1955-07 (Van Gelder, Hackensack) | jazzdisco.org https://www.jazzdisco.org/bethlehem-records/discography-1955/#550700-2- | Bud Freeman (Bethlehem BCP-29, 1955) | (check before matching) | | Mainstream |
+| Ella Fitzgerald | Buddy Bregman arranger, conductor | 1956-02-08 (Los Angeles, master 20086-1) | jazzdisco.org https://www.jazzdisco.org/verve-records/discography-1956/#560208 | Ella Fitzgerald Sings the Cole Porter Song Book (Verve MGV-4001-2, 1956) | Ella Fitzgerald Sings the Cole Porter Song Book | | Vocal jazz |
+| Dinah Washington with Hal Mooney Orchestra | Cannonball Adderley alto sax, Junior Mance piano | 1956-04-24 (NYC) | jazzdisco.org https://www.jazzdisco.org/mercury-records/discography-1956/#560424 | In the Land of Hi-Fi (EmArcy MG-36073, 1956) | In the Land of Hi-Fi | | Vocal jazz |
+| Louis Armstrong | Oscar Peterson piano, Herb Ellis guitar, Ray Brown bass, Louis Bellson drums | 1957-07-31 (Radio Recorders, Los Angeles) | jazzdisco.org https://www.jazzdisco.org/verve-records/discography-1957/#570731-3- | Ella and Louis Again (Verve MGV-4006-2, 1957) | Ella and Louis Again | | Vocal jazz |
+| Stan Getz & Gerry Mulligan | Stan Getz and Gerry Mulligan saxes, Lou Levy piano, Ray Brown bass, Stan Levey drums | 1957-10-12 (Los Angeles) | jazzdisco.org https://www.jazzdisco.org/verve-records/discography-1957/#571012 | Getz Meets Mulligan in Hi-Fi (Verve MGV-8249, 1957) | Getz Meets Mulligan in Hi-Fi | | Cool |
+| Louis Armstrong with Oscar Peterson Quartet | Oscar Peterson piano, Herb Ellis guitar, Ray Brown bass, Louis Bellson drums | 1957-10-14 (Chicago) | jazzdisco.org https://www.jazzdisco.org/verve-records/discography-1957/#571014-4- | Louis Armstrong Meets Oscar Peterson (Verve MGV-8322, 1959) | same | | Vocal jazz |
+| Terry Gibbs Quintet | Terry Gibbs vibes, Frank Strazzeri piano, Herb Ellis guitar, Al McKibbon bass, Frank Capp drums | 1960-03-10 (Los Angeles) | jazzdisco.org https://www.jazzdisco.org/verve-records/discography-1960/#600310 | Music from Cole Porter's Can-Can (Verve MGV-2136, 1960) | same | | Mainstream |
+| Charlie Byrd Trio (live) | Charlie Byrd guitar, Keter Betts bass, Bill Reichenbach drums | 1963-05-09 / 05-10 (Village Gate, NYC) | jazzdisco.org https://www.jazzdisco.org/riverside-records/discography-1963/#630509 | Byrd at the Gate (Riverside RM 467, 1963) | Byrd at the Gate | | Guitar jazz |
+| Ella Fitzgerald (live) | Tommy Flanagan piano, Keter Betts bass, Bobby Durham drums | 1975-07-17 (Montreux) | jazzdisco.org https://www.jazzdisco.org/pablo-records/discography-1973-1976/#750717-2- | Montreux '75 (Pablo 2310-751, 1975) | Ella at Montreux 1975 (check before matching) | | Vocal jazz |
+
+Notes: Ella's Song Book take is the February 8, 1956 session (jazzdisco), which settles the old "Feb 7 or May 15" note; a remake (master 20126-3, 1956-03-27) is listed by jazzdisco without a clear issue. Wikipedia dates the Dorsey Brothers/Crosby record to 1928, but DAHR (snippet) gives 1929-01-26; the DAHR day is shown. Rudy Vallée also recorded it in 1928 (Wikipedia, no day).
+
+### 798. Monk's Dream
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Length | Style |
+|---|---|---|---|---|---|---|---|
+| Thelonious Monk Trio (FIRST) | Thelonious Monk piano, Gary Mapp bass, Art Blakey drums | 1952-10-15 (NYC, matrix 370) | jazzdisco.org https://www.jazzdisco.org/thelonious-monk/discography/#521015 | Prestige 850 (78); 10" LP PRLP 142 | Thelonious Monk Trio (Prestige) | | Bop |
+| Thelonious Monk Quartet | Charlie Rouse tenor sax, Thelonious Monk piano, John Ore bass, Frankie Dunlop drums | 1962-11-02 (NYC, Columbia CO76897) | Wikipedia https://en.wikipedia.org/wiki/Monk%27s_Dream_(Thelonious_Monk_album) ; jazzdisco.org https://www.jazzdisco.org/thelonious-monk/discography/#621102 | Monk's Dream (Columbia CL 1965, 1963) | Monk's Dream | 6:26 | Hard bop |
+| Larry Young Quartet | Woody Shaw trumpet, Joe Henderson tenor sax, Larry Young organ, Elvin Jones drums | 1965-11-10 (Van Gelder, Englewood Cliffs) | jazzdisco.org https://www.jazzdisco.org/blue-note-records/discography-1965-1966/#651110 ; Wikipedia https://en.wikipedia.org/wiki/Unity_(Larry_Young_album) | Unity (Blue Note BLP 4221, 1966) | Unity | 5:48 | Organ/post-bop |
+| Johnny Griffin Quartet | Johnny Griffin tenor sax, Ronnie Mathews piano, Ray Drummond bass, Keith Copeland drums | 1978-10-17 (Fantasy Studios, Berkeley) | jazzdisco.org https://www.jazzdisco.org/fantasy-records/discography-1977-1978/#781017 | Return of the Griffin (Galaxy GXY-5117, 1979) | Return of the Griffin | | Hard bop |
+| Sphere | Charlie Rouse tenor sax, Kenny Barron piano, Buster Williams bass, Ben Riley drums | 1982-02-17 | Wikipedia https://en.wikipedia.org/wiki/Four_in_One_(Sphere_album) | Four in One (Elektra/Musician 60166, 1982) | Four in One | 6:01 | Post-bop |
+| Carmen McRae ("Man, That Was a Dream", lyric by Jon Hendricks) | Clifford Jordan saxes, Eric Gunnison piano, George Mraz bass | 1988 (Jan 30 / Feb 1 live, or Apr 12–13 studio; track not assigned) | Wikipedia https://en.wikipedia.org/wiki/Carmen_Sings_Monk | Carmen Sings Monk (Novus, 1990) | Carmen Sings Monk | 2:55 | Vocal jazz |
+| McCoy Tyner Trio (live) | McCoy Tyner piano, Avery Sharpe bass, Aaron Scott drums | 1989-05-19 / 05-20 (Sweet Basil, NYC) | Wikipedia https://en.wikipedia.org/wiki/Live_at_Sweet_Basil_(McCoy_Tyner_album) | Live at Sweet Basil (King, 1989) | (check before matching) | 9:35 | Post-bop |
+| Ralph Moore Quintet | Ralph Moore tenor sax, Benny Green piano, Peter Washington bass, Victor Lewis drums | 1990-03-03 / 03-05 (Van Gelder, Englewood Cliffs) | jazzdisco.org https://www.jazzdisco.org/landmark-records/discography-1985-1995/#900303 | Furthermore (Landmark LLP-1526, 1990) | Furthermore | | Hard bop |
+| McCoy Tyner (live) | McCoy Tyner piano | 1991-10-24 / 10-27 (Warsaw) | Wikipedia https://en.wikipedia.org/wiki/Live_in_Warsaw_(McCoy_Tyner_album) | Live in Warsaw (Who's Who in Jazz, 1991) | Live in Warsaw | 3:39 | Post-bop |
+| Sonny Fortune | Sonny Fortune alto sax, Kirk Lightsey piano, Buster Williams bass, Billy Hart drums | 1994-01-17 / 01-27 (Van Gelder, Englewood Cliffs) | jazzdisco.org https://www.jazzdisco.org/blue-note-records/discography-1993-1994/#940117 | Four in One (Blue Note, 1994) | Four in One | | Post-bop |
+| Max Roach & Mal Waldron (live duo) | Mal Waldron piano, Max Roach drums | 1995-09-20 (deSingel, Antwerp) | jazzdisco.org https://www.jazzdisco.org/max-roach/discography/#950920 | Explorations ... to the Mth Degree (Slam, 1999) | (check before matching) | | Post-bop duo |
+| Steve Lacy & Roswell Rudd | | 1999-06-21 / 06-22 | Wikipedia https://en.wikipedia.org/wiki/Monk%27s_Dream_(Steve_Lacy_album) | Monk's Dream (Verve, 2000) | Monk's Dream | | Avant-garde |
+| Brad Mehldau (solo, live) | Brad Mehldau piano | 2003-02-15 (Tokyo) | Wikipedia https://en.wikipedia.org/wiki/Live_in_Tokyo_(Brad_Mehldau_album) | Live in Tokyo (Nonesuch, 2004) | Live in Tokyo | 7:59 | Solo piano |
+
+Notes: the 1962 Columbia master exists in an edited (LP) and an original full version (Columbia JG 35720), per jazzdisco. McCoy Tyner's Warsaw bassist and drummer are not shown on the page. Ralph Moore track: personnel per jazzdisco's numbering (#2: no Hargrove; Victor Lewis drums).
+
+### 799. Chasin' the Bird
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Length | Style |
+|---|---|---|---|---|---|---|---|
+| Charlie Parker All Stars (FIRST) | Miles Davis trumpet, Charlie Parker alto sax, Bud Powell piano, Tommy Potter bass, Max Roach drums | 1947-05-08 (Harry Smith Studios, NYC; four takes, issued master S3421-4) | Wikipedia https://en.wikipedia.org/wiki/Chasin%27_the_Bird_(song) ; jazzdisco.org https://www.jazzdisco.org/savoy-records/discography-1947/#470508 | Savoy 977 | The Complete Savoy & Dial Master Takes (check before matching) | | Bebop |
+| Original Charlie Parker Quintet (live) | Miles Davis trumpet, Charlie Parker alto sax, Duke Jordan piano, Tommy Potter bass, Max Roach drums | 1948-07-06 (Onyx Club, NYC) | Wikipedia https://en.wikipedia.org/wiki/Bird_on_52nd_St. ; jazzdisco.org https://www.jazzdisco.org/charlie-parker/discography/#480706 | Bird on 52nd St. (Jazz Workshop JWS 501, 1957) | Bird on 52nd Street | 1:47 | Bebop live |
+| Charlie Parker Quintet (broadcast) | Miles Davis trumpet, Charlie Parker alto sax, Al Haig piano, Tommy Potter bass, Max Roach drums | 1948-12-18 (Royal Roost, NYC) | jazzdisco.org https://www.jazzdisco.org/savoy-records/discography-1948/#481218 | Charlie Parker on the Air Vol. 1 (Everest) | Bird at the Roost (check before matching) | | Bebop live |
+| Charlie Parker Septet (broadcast) | Kenny Dorham trumpet, Charlie Parker alto sax, Lucky Thompson tenor sax, Milt Jackson vibes, Al Haig piano, Tommy Potter bass, Max Roach drums | 1949-03-12 (Royal Roost, NYC) | jazzdisco.org https://www.jazzdisco.org/savoy-records/discography-1949/#490312 | The 'Bird' Returns (Savoy MG 12179, 1962) | (check before matching) | | Bebop live |
+| Herbie Mann & Bobby Jaspar | Herbie Mann and Bobby Jaspar flute/tenor sax, Tommy Flanagan piano, Joe Puma guitar, Wendell Marshall bass, Bobby Donaldson drums | 1957-03-21 | Wikipedia https://en.wikipedia.org/wiki/Flute_Souffl%C3%A9 | Flute Soufflé (Prestige PRLP 7101, 1957) | Flute Soufflé | 8:13 | Cool/hard bop |
+| Paul Chambers Quartet | Paul Chambers bass, Hank Jones piano, Kenny Burrell guitar, Art Taylor drums | 1957-07-14 (Van Gelder, Hackensack) | Wikipedia https://en.wikipedia.org/wiki/Bass_on_Top ; jazzdisco.org https://www.jazzdisco.org/blue-note-records/discography-1957-1958/#570714 | Bass on Top (Blue Note BLP 1569, 1957) | Bass on Top | 6:18 | Hard bop |
+| Jackie McLean Sextet | Webster Young trumpet, Curtis Fuller trombone, Jackie McLean alto sax, Gil Coggins piano, Paul Chambers bass, Louis Hayes drums | 1957-08-30 (Van Gelder, Hackensack) | jazzdisco.org https://www.jazzdisco.org/prestige-records/discography-1957/#570830 ; Wikipedia https://en.wikipedia.org/wiki/Makin%27_the_Changes | Makin' the Changes (New Jazz NJLP 8231, 1960) | Makin' the Changes | 6:35 | Hard bop |
+| Barry Harris Trio | Barry Harris piano, Bob Cranshaw bass, Clifford Jarvis drums | 1962-05 (Plaza Sound, NYC; Wikipedia: May 31 or Aug 23) | jazzdisco.org https://www.jazzdisco.org/riverside-records/discography-1962/#620500-2- ; Wikipedia https://en.wikipedia.org/wiki/Chasin%27_the_Bird_(Barry_Harris_album) | Chasin' the Bird (Riverside RLP 435, 1962) | Chasin' the Bird | 5:32 | Bebop piano |
+| Red Rodney | Red Rodney trumpet, Charles McPherson alto sax, Barry Harris piano, Sam Jones bass, Roy Brooks drums | 1973-07-09 | Wikipedia https://en.wikipedia.org/wiki/Bird_Lives! | Bird Lives! (Muse MR 5034, 1973) | Bird Lives! | 9:22 | Bebop |
+| Jimmy Raney | Jimmy Raney guitar, Hank Jones piano, Pierre Michelot bass, Jimmy Cobb drums | 1980-07-21 (France) | Wikipedia https://en.wikipedia.org/wiki/Here%27s_That_Raney_Day | Here's That Raney Day (Ahead, 1980) | Here's That Raney Day | 7:13 | Bebop guitar |
+| Chet Baker Quartet (live) | Chet Baker trumpet, René Urtreger piano, Pierre Michelot bass, Aldo Romano drums | 1981-11-03 (Théâtre de la Ville, Paris) | jazzdisco.org https://www.jazzdisco.org/chet-baker/discography/#811103 | Chet Baker in Paris 1981 (Carlyne Music CAR 015) | (check before matching) | | Bebop/cool |
+| Tom Harrell (big band) | Tom Harrell flugelhorn/trumpet | 1999-03-11 / 03-12 | Wikipedia https://en.wikipedia.org/wiki/Time%27s_Mirror | Time's Mirror (RCA Victor, 1999) | Time's Mirror | | Big band |
+
+Notes: the old Jackie McLean personnel (from the Wikipedia album page) differ from jazzdisco for the 1957-08-30 session (Wikipedia's side-two list has no bass/drums shown; jazzdisco gives Paul Chambers and Louis Hayes); jazzdisco is used. Barry Harris: jazzdisco "May 1962" vs Wikipedia "May 31 and August 23, 1962" (album range); only the month is shown. Miles Davis also broadcast it from the Royal Roost on 1948-09-18 and 09-25 (jazzdisco, Max Roach discography; private tapes).
+
+### 800. On a Clear Day
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Length | Style |
+|---|---|---|---|---|---|---|---|
+| Johnny Mathis (FIRST) | Glenn Osser conductor | 1965-08-27 | Wikipedia https://en.wikipedia.org/wiki/On_a_Clear_Day_(You_Can_See_Forever) | Mercury single; The Shadow of Your Smile (1966) | The Shadow of Your Smile | | Vocal pop |
+| Robert Goulet | Don Costa arranger, conductor | 1965 (year; charted October 1965) | Wikipedia https://en.wikipedia.org/wiki/On_a_Clear_Day_(You_Can_See_Forever) | Columbia single | | | Vocal |
+| Johnny "Hammond" Smith with Byrdie Green | Houston Person tenor sax, Johnny Hammond Smith organ, Eddie McFadden guitar, Leo Stevens drums, Byrdie Green vocal | 1966-01-04 (Van Gelder, Englewood Cliffs) | jazzdisco.org https://www.jazzdisco.org/prestige-records/discography-1966/#660104 | The Stinger Meets the Golden Thrush (Prestige PR 7464, 1966) | same | | Soul jazz |
+| Shirley Scott Trio | Shirley Scott organ, Ron Carter bass, Jimmy Cobb drums | 1966-01-06 (NYC) | jazzdisco.org https://www.jazzdisco.org/impulse-records/discography-1965-1966/#660106 | On a Clear Day (Impulse! A-9109, 1966) | On a Clear Day | | Soul jazz |
+| Hank Crawford Octet | Hank Crawford alto sax | 1966-03-21 (NYC) | jazzdisco.org https://www.jazzdisco.org/atlantic-records/discography-1966/#660321 | Mr. Blues (Atlantic SD 1470, 1967) | Mr. Blues | | Soul jazz |
+| Stanley Turrentine Quartet | Stanley Turrentine tenor sax, Shirley Scott organ, Ron Carter bass, Mack Simpkins drums | 1966-04-06 (Van Gelder, Englewood Cliffs) | jazzdisco.org https://www.jazzdisco.org/impulse-records/discography-1965-1966/#660406 | Let It Go (Impulse! A-9115, 1966) | Let It Go | | Soul jazz |
+| Frank Sinatra | | 1966-04-11 / 05-16 (album sessions, Hollywood) | Wikipedia https://en.wikipedia.org/wiki/Strangers_in_the_Night_(Frank_Sinatra_album) | Strangers in the Night (Reprise F 1017, 1966) | Strangers in the Night | 3:17 | Vocal |
+| Cal Tjader & Eddie Palmieri | | 1966-05-25 (Van Gelder, Englewood Cliffs) | jazzdisco.org https://www.jazzdisco.org/verve-records/discography-1966/#660525 | El Sonido Nuevo (Verve V6-8651, 1966) | El Sonido Nuevo | | Latin jazz |
+| Eddie Harris Quartet | Eddie Harris tenor sax, Cedar Walton piano, Ron Carter bass, Bobby Thomas drums | 1966-09-19 (NYC) | jazzdisco.org https://www.jazzdisco.org/atlantic-records/discography-1966/#660919 | The Tender Storm (Atlantic SD 1478, 1967) | The Tender Storm | | Soul jazz |
+| Sonny Criss Quartet | Sonny Criss alto sax, Walter Davis piano, Paul Chambers bass, Alan Dawson drums | 1967-03-23 (Van Gelder, Englewood Cliffs) | jazzdisco.org https://www.jazzdisco.org/prestige-records/discography-1967/#670323 | Portrait of Sonny Criss (Prestige PRST 7526, 1967) | Portrait of Sonny Criss | | Hard bop |
+| Oscar Peterson Trio | Oscar Peterson piano, Sam Jones bass, Bob Durham drums | 1967-11 (Villingen, West Germany) | jazzdisco.org https://www.jazzdisco.org/oscar-peterson/discography/#671100 | Girl Talk (MPS 15 179, 1968) | Girl Talk | | Piano trio |
+| Joe Henderson with Wynton Kelly Trio (live) | Joe Henderson tenor sax, Wynton Kelly piano, Paul Chambers bass, Jimmy Cobb drums | 1968-04-21 (Famous Ballroom, Baltimore) | jazzdisco.org https://www.jazzdisco.org/verve-records/discography-1968/#680421 | Four! (Verve, CD issue) | Four! | | Hard bop |
+| Bill Evans (solo) | Bill Evans piano | 1968-09-23 / 10-21 (Webster Hall, NYC; album sessions) | jazzdisco.org https://www.jazzdisco.org/bill-evans/discography/#680923 | Alone (Verve V6-8792, 1970) | Alone | | Solo piano |
+| Barbra Streisand (film) | | 1970 (early 1970, Samuel Goldwyn Studios) | Wikipedia https://en.wikipedia.org/wiki/On_a_Clear_Day_(You_Can_See_Forever) | On a Clear Day You Can See Forever soundtrack (Columbia, 1970-07-01) | same | | Vocal |
+| Carmen McRae (live) | Dizzy Gillespie trumpet (some tracks), Marshall Otwell keyboards, Ed Bennett bass, Joey Baron drums | 1976-06-15 / 06-17 (Great American Music Hall, San Francisco) | jazzdisco.org https://www.jazzdisco.org/blue-note-records/discography-1975-1976/#760615 | At the Great American Music Hall (Blue Note BN-LA709-H2, 1977) | same | | Vocal jazz |
+
+Notes: Wikipedia calls Goulet's single the first recording "to reach the record charts" but gives no session date, so it could be earlier than Mathis's 1965-08-27 session; the original Broadway cast album (1965) is also undated here. The old Bill Evans row ("Alone, 1970") is the 1968 Webster Hall recording above. Also on jazzdisco: Carmen McRae, Century Plaza, 1968-12-27/28; Richard "Groove" Holmes 1968-08-26; Johnny Smith 1967-03-30; Bud Shank 1966-12; Eddie Lockjaw Davis 1976-05-03; Red Garland 1978-08-04/05.
+
+## Spotify matching
+
+Done 2026-11-20 with `tracks:search` (159 query lines in the first call, saved to `.matching/match/781-800/search.txt`, plus 13 re-search lines of which 8 ran, in `search2.txt`) and `tracks:verify` (output in `verify.txt`). The second call stopped with RATE LIMITED (QUOTA_EXCEEDED, wait about 18 h, until 2026-11-21 13:16); nothing was retried. Candidates were matched by album, credited artists and track length; Spotify release dates were never used as recording dates. 118 recordings were added; every tune has at least 3.
+
+**Query lines not run in the first session (run on 2026-11-21 in `queries3.txt`/`search3.txt`, no rate limit): `799-raney2` (Jimmy Raney, Here's That Raney Day, 1980), `783-dorsey2` (Tommy Dorsey/Jack Leonard, 1939, the first recording), `783-shearing2` (Mel Tormé & George Shearing, An Elegant Evening, 1985), `798-sphere2` (Sphere, Four in One, 1982), `781-tharpe2` (Sister Rosetta Tharpe, 1941). Queries run that found nothing usable: Brown (Clifford Brown with Strings), Garland (Manteca), Harris (Live in Tokyo), Rodney (Bird Lives!), Shearing, Raney (first call), Celestin 1925, Fred Rich 1930, Bing Crosby 1950 (twice).
+
+**2026-11-21 follow-up (5 lines, all run):** added #783 Tommy Dorsey/Jack Leonard 1939-06-15 (FIRST; Complete Jazz Series 1939 Vol. 2, "Oh, You Crazy Moon (06-15-39)", 3:00) and #781 Sister Rosetta Tharpe/Lucky Millinder (Gospel 1938-1943, 2:48, year-month only as sources give 12-01 or 12-02). No hit for Raney (#799), Tormé/Shearing (#783) or Sphere (#798; the hits were Monk). Total now 120; first recordings on Spotify now 15 of 20 (#783 Dorsey added).
+
+**First recordings on Spotify (14 of 20, before the follow-up):** #781 Selah Jubilee Singers, #782 cast album, #785 Sinatra, #786 Ziggy Elman, #788 Harry James, #790 Edison, #791 Leona Williams, #792 Doris Day/Les Brown, #793 Bud Powell, #795 Nat King Cole, #797 Aaronson, #798 Monk Trio, #799 Parker, #800 Mathis. Not found: #783 Dorsey (search returned unrelated tracks; re-search not run), #784 Wayne King (the only hit is a 3:12 compilation track against a 2:09 side in the notes, so left out), #787 Celestin 1925, #789 Crosby 1950, #794 Fred Rich 1930, #796 Auld-Hawkins-Webster 1944.
+
+### 781. Just a Closer Walk with Thee (7, Tharpe added 2026-11-21)
+Matched: Selah Jubilee Singers (Selah Jubilee Singers Vol. 2 (1941-1944/45), 3:22; FIRST), George Lewis (1954 church session, Jazz at Vespers, 6:18), Young Tuxedo Brass Band (Jazz Begins, 3:58), Hampton Hawes (The Sermon, 5:00), Patti Page (Just a Closer Walk with Thee, 3:24), Grant Green (Feelin' the Spirit, 7:24). Left out: Tharpe/Millinder (only a compilation with other songs; re-search not run), Barbarin 1951 (Spotify hits were other sessions), Lewis 1953 (the hits were the 1954 church album), Turk Murphy, Kid Ory, Red Allen, Hines and Jimmy Smith (not queried, budget).
+
+### 782. Namely You (8)
+Matched: cast album (Li'l Abner original cast, 3:00; FIRST), Shelly Manne & His Friends (Li'l Abner, 5:51), Rollins (Newk's Time, 3:18), Golson (The Modern Touch, 4:46), Roach (The Complete Mercury Sessions, 2:54, no Moon Faced and Starry Eyed track found), Ammons (Jug, 4:46), Burrell (Night Song, 4:26), Farmer (On the Road, 6:51). Not queried: Curtis Fuller, Stu Williamson, Timmons.
+
+### 783. Oh You Crazy Moon (7, Dorsey added 2026-11-21)
+Matched: Connor (He Loves Me, He Loves Me Not, 3:40), Tormé (Swingin' on the Moon, 3:16), Kenton (The Romantic Approach, 2:26), Bennett (When Lights Are Low, 2:23), Sinatra (Moonlight Sinatra, 3:12), Chet Baker (The Best Thing for You, 3:33). Not found: Dorsey/Leonard 1939 (FIRST), Tormé/Shearing 1985; both re-searches were not run. Not queried: Red Mitchell, Wes Montgomery (two), Sarah Vaughan and Peggy Lee (year-only).
+
+### 784. Trust in Me (4)
+Matched: Connee Boswell (Selected Favorites Vol. 4, 2:58; compilation, provenance not confirmed), Chris Connor (I Miss You So, 2:16), Dakota Staton (The Late, Late Show, 2:42), Clark Terry/Monk (In Orbit, 4:29). Left out: Wayne King (length 3:12 vs 2:09), Louis Jordan and Houston Person (no hit), Coleman Hawkins (the hits were another album and a compilation, not Stasch).
+
+### 785. Things We Did Last Summer (6)
+Matched: Sinatra (Columbia Years Complete Vol. 4, 3:15; FIRST), Herbie Mann (Herbie Mann Plays, 4:14), Davis/McRae (Boy Meets Girl), Helen Merrill (Merrill at Midnight, 3:06), Dean Martin (A Winter Romance, 3:39), Groove Holmes (Soul Message, 6:03). Left out: Crosby (no hit), Lou Donaldson (the 2016 single-session release could not be tied to the 1952 session with certainty).
+
+### 786. And the Angels Sing (8)
+Matched: Ziggy Elman and His Orchestra, "Fralich in Swing (And the Angels Sing)" on Selected Hits (3:17) or its twin on Ziggity Zagg! (3:18); the Selected Hits entry is "Original" but there is no way to confirm it is the Bluebird take, so treat as probable. Goodman/Tilton (Showdown - Battle of the Bands, 3:10), Miller (Complete Glenn Miller, 2:49), Red Garland (Moodsville Volume 6, 6:51), Etta Jones (Hollar!, 2:37), Terry Gibbs (Plays Jewish Melodies in Jazztime, 2:43), Ella (Ella in Hamburg, 4:00), McDuff (Tobacco Road, 4:10). First recording changed to Elman (see the decision above): `firstRecording` is now Ziggy Elman and His Orchestra, 1938-12-28, Bluebird B-10103 (DAHR snippet), and `year` was lowered from 1939 to 1938.
+
+### 787. Careless Love (4)
+Matched: State Street Ramblers (State Street Ramblers Vol. 2, 3:18), Dinah Washington (Dinah Sings Bessie Smith, 3:36), Lonnie Johnson/Snowden (Blues, Ballads and Jumpin' Jazz Vol. 2, 3:57), Jimmy Smith (Bucket, 3:53). Left out: Celestin 1925 (FIRST; not found, re-search returned nothing), Bunk Johnson, Joe Turner, Bechet 1949 (compilation tracks I could not tie to the dated sessions). Kept the catalog's first recording (Original Tuxedo Jazz Orchestra 1925-01-23) as decided.
+
+### 788. If I Loved You (5)
+Matched: Harry James (The Hits Collection 1938-53, 3:15; FIRST), Garner (Standards 1945-1949, 2:49), Auld (In the Land of Hi-Fi, 2:49), Bud Powell (The Return of Bud Powell, 4:36), McPherson (Bebop Revisited!, 6:18). Left out: the cast album (no source URL for its date beyond a DAHR search snippet), Sinatra 1945-05-01 (only a Cast Albums snippet), Como (compilations only).
+
+### 789. Best Thing for You (7)
+Matched: Getz (Complete Roost Recordings, 2:43), Barbara Lea (A Woman in Love, 2:47), June Christy (Fair and Warmer, 2:17), Art Farmer (Art, "The Best Thing for You Is Me", 4:18), Bud Powell 1962 (Bouncing with Bud, 6:02) and 1964 (The Return of Bud Powell, 4:56), Chet Baker (The Best Thing for You, 4:14). Left out: Crosby 1950 (FIRST; two searches found nothing), Red Norvo (hits were Fantasy/Discovery compilations of uncertain provenance).
+
+### 790. Centerpiece (5)
+Matched: Harry Edison (Sweetenings, 3:29; FIRST), Milt Jackson/Coltrane (Bags & Trane, 7:07), Lambert, Hendricks & Ross (The Hottest New Group in Jazz, 2:27; year only, `dateIsRelease` because the day is not sourced), Roseanna Vitro (Listen Here, 4:59), Van Morrison (How Long Has This Been Going On, 4:07). Left out: Milt Jackson 1976 live and Edison 1982 live (no hit). Cy Touff "Keester Parade" not treated as the first recording, as decided.
+
+### 791. Sugar Blues (6)
+Matched: Leona Williams and Her Dixie Band (Sugar Blues, The Complete Recorded Works 1922-1927, 3:00; FIRST), Clyde McCoy (Clyde McCoy At His Best, 2:53; compilation labelled 1931), Kid Ory (The Legendary Kid, 4:56), Kessel (Some Like It Hot, 3:30), Rugolo (Ten Trumpets & Two Guitars, 2:24), Cootie Williams (The Solid Trumpet, 2:47). Left out: Buck Clayton 1949, George Lewis 1956 (hits could not be tied to those sessions).
+
+### 792. Sentimental Journey (6)
+Matched: Doris Day/Les Brown (Golden Girl, Columbia Recordings 1944-1966, 3:10; FIRST), Ella (The War Years 1941-1947, 3:15), Jackie McLean (4, 5 and 6, 9:53), Sinatra (Come Swing with Me!, 3:26), Three Sounds (Some Like It Modern, 3:27), Booker T. & the M.G.'s (And Now!, 3:13). Left out: Tommy Dorsey 1953 (compilation tracks of 2:34-2:39 not tied to the Decca session), Rahsaan Kirk (only a medley).
+
+### 793. Un Poco Loco (7)
+Matched: Bud Powell (The Amazing Bud Powell Vol. 1, RVG edition, master take, 4:46; FIRST), Shelly Manne (Swinging Sounds, 9:00), Mastersounds (Jazz Showcase, 3:52), Shorty Rogers (Afro-Cuban Influence, 3:37), Chet Baker (You Can't Go Home Again, 9:25), Toshiko Akiyoshi (Remembering Bud, 6:11), Jim McNeely (Maybeck Recital Series Vol. 20). Barry Harris (Live in Tokyo) found nothing.
+
+### 794. I'm Yours (3)
+Matched: Billie Holiday (Complete Commodore/Decca Masters, 3:16), Red Norvo Trio (Midnight on Cloud 69, 4:11), Dean Martin (Dean Martin Sings, 3:15). Left out: Fred Rich 1930 (FIRST; not found twice), Ruth Etting (the research gives no URL for its date), Ben Bernie and Russ Morgan (no confident hit), Coleman Hawkins (the Gilded Hawk session dates span two months with no per-track day).
+
+### 795. Portrait of Jennie (6)
+Matched: Nat King Cole Trio (Unforgettable, 3:07; FIRST, kept as decided), Donald Byrd (At the Half Note Cafe, 7:03), Oscar Peterson/Nelson Riddle (Oscar Peterson & Nelson Riddle, 4:25, Spotify spells "Jenny"), Wynton Kelly (It's All Right!, 4:35, "Jenny"), Wes Montgomery/Wynton Kelly (Smokin' at the Half Note, 3:27), Joe Lovano (From the Soul, 8:03). Left out: Clifford Brown with Strings and Red Garland (no hit), J. J. Johnson (the hits were different sessions).
+
+### 796. Salt Peanuts (6)
+Matched: Gillespie/Parker Town Hall 1945 (concert; unissued at the time, so not a first recording), Massey Hall (Jazz at Massey Hall, 7:42), Bud Powell (Complete Bud Powell on Verve, 2:21), Miles Davis Quintet (Steamin', 6:06), Philly Joe Jones (Philly Joe's Beat, 6:14), Phineas Newborn (Look Out: Phineas Is Back!, 5:42). Left out: Auld-Hawkins-Webster Saxtet 1944 (FIRST; no hit), Gillespie All Stars 1945-05-11 (the hit, 3:16, does not match the 2:20 in the notes), Gillespie 1961 live (hits were other albums).
+
+### 797. Let's Do It (8)
+Matched: Aaronson (Wob-a-Ly Walk 1928-1932, 3:25; FIRST), The Georgians (Static Strut, 2:4x), Lee Morse (We Call It Jazz! Vol. 12, 2:45), Dorsey Brothers/Bing Crosby (The Essential Bing Crosby), Oscar Peterson (Plays Cole Porter, 2:55), Ella (Cole Porter Song Book, 3:34), Dinah Washington (In the Land of Hi-Fi, 2:35), Charlie Byrd (Byrd at the Gate, 4:26). The Aaronson, Georgians, Morse and Dorsey dates are DAHR snippets.
+
+### 798. Monk's Dream (5)
+Matched: Monk Trio (Thelonious Monk Trio RVG Remaster, 3:04; FIRST), Monk Quartet (Monk's Dream, take 8, 6:25), Larry Young (Unity, 5:47), Johnny Griffin (Return of the Griffin, 6:20), Sonny Fortune (Four in One, 7:42). Left out: McCoy Tyner Warsaw (6:10 vs 3:39 in the notes), Lacy/Rudd (the hit was School Days, a different album), Sphere (hit not found; re-search not run), Carmen McRae (different title/lyric).
+
+### 799. Chasin' the Bird (5)
+Matched: Parker (Complete Savoy & Dial Master Takes, 2:46; FIRST), Herbie Mann/Bobby Jaspar (Flute Soufflé, "Chasing the Bird", 8:13), Paul Chambers (Bass on Top, 6:15), Jackie McLean (Makin' the Changes, 6:35), Barry Harris (Chasin' the Bird, 5:35). Left out: Bird on 52nd St. (hits were other compilations), Red Rodney and Jimmy Raney (no hit; the Raney re-search was not run).
+
+### 800. On a Clear Day (7)
+Matched: Mathis (The Shadow of Your Smile, 2:45; FIRST, kept; no dated earlier session found), Shirley Scott (On a Clear Day, 4:46), Hank Crawford (Mr. Blues, 3:07), Turrentine (Let It Go, 6:56), Sinatra (Strangers in the Night, 3:20), Cal Tjader/Eddie Palmieri (El Sonido Nuevo, 1:55, unusually short: doubtful), Bill Evans (Alone, 4:48; year only). Left out: Oscar Peterson (the hits were live versions, not the studio Girl Talk).

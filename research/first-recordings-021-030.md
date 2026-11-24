@@ -292,3 +292,106 @@ CJS URLs: `https://www.classicjazzstandards.com/songs/<slug>/` with slugs `how-h
   1993 date; it is not clear which recording CJS means.
 - Tony Bennett & Lady Gaga, "Love for Sale" (2021): no exact recording date found.
 - Mel Tormé, "On Green Dolphin Street" (1947): its existence is unconfirmed.
+
+## Spotify matching
+
+Done on 2026-11-10 with `npm run tracks:search` (one query file for all ten tunes, 133 lines). A second
+search for the candidates that found nothing was stopped by `RATE LIMITED` on its first request, so those
+were not retried and are left out. Matched tracks were checked against the session list on CJS (date,
+personnel, album); lengths are Spotify's. "Left out" means no confident match. After the matching, the
+notes' "likely album" and personnel cells were replaced by what CJS actually lists (CJS gives no labels).
+
+### 21. How High the Moon (9)
+Matched: King Cole Trio 1947-08-13 (*Complete Capitol Recordings*, 2:41; the 3:59 "1946 Version" is a
+different recording); Ella Fitzgerald 1947-12-20 (*Legendary Decca Recordings*, 3:16); Stan Kenton/June Christy
+1947-12 (*Retrospective: The Capitol Years*, 2:32; month only because CJS gives Dec 21 and Dec 31); Les Paul &
+Mary Ford 1951-01-04 (*Best of the Capitol Masters*, 2:07); Tatum/Hampton/Rich 1955-08-01 (trio album, 5:09);
+Sarah Vaughan 1957-08-06 (*At Mister Kelly's*, 2:57); Chet Baker 1958-12-30 (*Chet*, 3:38); Ella Fitzgerald
+1960-02-13 (*Ella in Berlin*, 8:09); Grappelli/Tyner 1990-04-18 (*One on One*, 3:57).
+Left out: Goodman 1940 (first recording; only unlabelled compilation tracks of 2:57 and 3:01 with no Forrest
+credit; re-search rate limited), Garner 1950 (only "Columbia Jazz" compilation, unclear provenance), Basie in
+London and Jaki Byard (not found).
+
+### 22. Oh, Lady Be Good! (8)
+Matched: Carl Fenton 1924-12-11 (*Song Collection: Volume 2*, 2:45; first recording, doubtful compilation but
+the only Fenton track and the length fits); Paul Whiteman 1924-12-29 (*Fascinating Rhythm: The Broadway
+Gershwin*, 3:00); Goodman Trio 1936-04-27 (*Complete RCA Victor Small Group Recordings*, 2:59); Jones-Smith
+Inc. 1936-10-09 (*Columbia Jazz*, "78rpm Version", 3:04); JATP 1946-01-28 (*Complete JATP 1944-1949*, 11:13,
+title names the Los Angeles auditorium); Ella 1947-03-19 (*Legendary Decca Recordings*, 3:08); Oscar Peterson
+1959-07 (*Gershwin Song Book*, 3:01); Kenny Burrell 1959-08-25 (*On View at the Five Spot Cafe*, 9:59).
+Left out: Cliff Edwards 1925 (CJS gives month only; several compilations, no way to tell), Django 1934,
+Dameron 1948, Jimmy Smith 1956, Gaillard 1959 (not found), Flanagan 1993 (split into Pt. 1 and Pt. 2).
+
+### 23. Take the "A" Train (10)
+Matched: Ellington 1941-02-15 (*Never No Lament*, 2:54); Peterson Trio 1952-12-01 (*Plays Duke Ellington*,
+3:15); Brown–Roach 1955-02-23 (*Study in Brown*, 4:15); Betty Roché 1956-04 (*Take the "A" Train*, 3:15);
+Ella with Ellington 1957-06-24 (*Duke Ellington Song Book*, 6:44); Clark Terry 1957-09-06 (*Duke with a
+Difference*, 3:29); Stuff Smith 1959-10-22 (*Cat on a Hot Fiddle*, 4:10); Ellington 1960-06-28 (*Piano in the
+Background*, 5:31); Sun Ra 1977-11-24 (*Solo Piano Venice 1977*, 3:55); Joe Henderson 1991-09-06 (*Lush Life*, 7:12).
+The first recording (1941-01-15, unissued) is not on Spotify. Left out: Burrell 1975 (two different "A" Train
+tracks on *Ellington Is Forever* Vol. 1 and 2; unclear which is the Feb 5 session).
+
+### 24. Embraceable You (10)
+Matched: Red Nichols 1930-10-23 (*Red Nichols 1929-1930*, 3:09, first recording); Cole Trio 1943-12-15
+(*Complete Capitol Recordings*, 3:24, master not the alternate take); Billie Holiday 1944-04-01 (*Commodore
+Master Takes*, 3:18); Sinatra 1944-12-19 (*Columbia Years Vol. 2*, 3:16); Parker 1947-10-28 (*Complete Savoy &
+Dial Master Takes*, 3:21); Sarah Vaughan/Clifford Brown 1954-12-18 (*Brownie: Complete EmArcy*, 4:49); Clifford
+Brown with Strings 1955-01 (3:00); Ornette Coleman 1960-07-26 (*This Is Our Music*, 4:54); Eric Kloss 1965-09-01
+(*About Time*, 4:31); George Cables 1987-02-27 (*By George*, 6:51).
+Left out: Hackett 1939 (no clear match), Chet Baker 1957 (2:09 on the 1995 *Embraceable You* album, too short
+to trust as the documented trio session).
+
+### 25. On Green Dolphin Street (10)
+Matched: Jimmy Dorsey 1947 (*Jimmy Dorsey Hits Collection 1935-57*, 2:52; first recording, year only, the
+only Dorsey version); Urbie Green 1955-01-12 (*East Coast Jazz /6*, 3:33; album label not confirmed against
+the "Blue Note" in the old notes, so no label given); Miles Davis 1958-05-26 (*1958 Miles*, 9:49); Bill Evans
+1959-01-19 (*On Green Dolphin Street*, 8:08; longer than the old estimate); Dolphy 1960-04-01 (*Outward Bound*,
+5:44); Nancy Wilson/Shearing 1960-07-05 (2:23); Milt Jackson/Peterson 1961-09-15 (*Very Tall*, 7:31); Mark
+Murphy 1961-09-19 (*Rah!*, 3:43); Joe Henderson 1968-04-21 (*Four!*, 16:04, live); Hancock 1978-10-25
+(*The Piano*, 3:20). Left out: Al Grey 1962 (surplus), Getz 1987 (not found).
+
+### 26. Tenderly (8)
+Matched: Nat Cole 1953-01-27 (*Sings for Two in Love*, 2:57); Ben Webster 1953-12-08 (*King of the Tenors*,
+3:05); Ella & Louis 1956-08-16 (5:10); Ellington 1957-09-09 (*Ellington Indigos*, 5:20; CJS date, album
+recording dates not independently checked); Bill Evans 1958-12-15 (*Everybody Digs*, 3:34); Dolphy
+1960-12-21 (*Far Cry*, 4:18; Spotify also credits Booker Little, CJS lists Dolphy alone); Phineas Newborn
+1969-02-13 (5:53); Gary Burton 1996-10-05 (*Departure*, 5:48).
+Left out: Farney (first recording; compilations undated), Sarah Vaughan 1947 (2:31 / 2:33 / 3:08 versions
+and no way to tell which is the Musicraft side), Herman 1949, Peterson 1950 (only 1949 concert), Clooney 1951.
+
+### 27. The Way You Look Tonight (10)
+Matched: Guy Lombardo 1936-07-24 (*Hits Collection Vol. 1 1927-37*, 3:18, first recording); Billie Holiday
+1936-10-21 (*Complete Jazz Series 1935-1936*, "10/21/36", 3:02); Goodman Sextet/Peggy Lee 1942-03-10 (3:20);
+Getz 1952-12-12 (*Stan Getz Plays*, 3:04); Blakey 1954-02-21 (*A Night at Birdland Vol. 2*, 10:14); Hampton
+1954-04-13 (11:11); Griffin 1957-04-06 (*A Blowing Session*, 9:36); Desmond–Mulligan 1962-06-26 (7:21);
+Barry Harris 1962-08-23 (4:56); Sinatra 1964-01-27 (3:22).
+Left out: Astaire 1936 (can't separate the 1936 side from his 1952 remake), Garner 1951 (not found), Tina
+Brooks 1958 (surplus).
+
+### 28. These Foolish Things (10)
+Matched: Benny Carter 1936-04-15 (*Complete Jazz Series 1933-1936*, "04-15-36", 3:05); Goodman/Helen Ward
+1936-06-15 (*The Birth of Swing*, 2:45); Holiday/Wilson 1936-06-30 (*Complete Columbia*, 3:17); Lester Young
+1945-12-01 (*Complete Aladdin*, 3:10); Young/Peterson 1952-08-04 (3:24); Monk 1952-12-18 (*Thelonious Monk Trio*,
+2:45); Ella 1957-10-19 (*At the Opera House*, Chicago track, 3:45); Chet Baker 1962-01-05 (*Chet Is Back!*, 4:54);
+Johnny Hartman 1964-09-22 (4:19); Grappelli/Petrucciani 1995-06-15 (*Flamingo*, 4:30).
+Left out: Hutch (first recording; no dated Spotify track), Goodman Sextet 1940 (not found), Sinatra 1961 (3:59
+long for the old estimate; surplus), Garner 1962 (surplus).
+
+### 29. I'll Remember April (10)
+Matched: Bud Powell 1947-01-10 (*Roost Sessions*, 2:53); Shearing 1949-12-12 (*September in the Rain*, 2:46);
+Red Norvo Trio 1950-10-13 (*The Savoy Sessions*, 3:21; reissue of the Discovery sides); Garner 1955-09-19
+(*Concert by the Sea*, 4:19); Hartman 1955-10 (*Songs from the Heart*, 3:11); Brown–Roach 1956-02-17 (*At Basin
+Street*, 9:13); Julie London 1956-05 (*Calendar Girl*, 2:01); Rollins 1957-11-03 (*Village Vanguard*, 9:34);
+Sinatra 1961-09-12 (*Point of No Return*, 2:50); Hall/Carter 1972-08-04 (*Alone Together*, 6:50).
+Left out: Woody Herman 1941 (first recording; search returned nothing), Dorham 1957 (12:02 vs the old
+estimate; surplus), Herbie Mann 1960 (album unconfirmed).
+
+### 30. Love for Sale (11)
+Matched: Libby Holman 1931-02-02 (*The First Torch Singers Vol. 2*, 3:15); Hal Kemp 1939-05-19 (*Swingtime
+Elegance: The 1939 Hal Kemp Recordings*, 3:14); Sidney Bechet Quartet 1947-07-31 (3:19; compilation of
+uncertain provenance, accepted on artist, title and length); Art Tatum 1953-12-28 (*Solo Masterpieces Vol. 1*,
+4:39); Dinah Washington 1954-02-05 (*After Hours with Miss D*, 2:11); Ella 1956-02-08 (*Cole Porter Song Book*,
+5:52); Cannonball Adderley 1958-03-09 (*Somethin' Else*, 7:04); Miles Davis 1958-05-26 (*1958 Miles*, 11:47);
+Cecil Taylor 1959-04-15 (8:15); Dexter Gordon 1962-08-27 (*Go!*, 7:37); Eddie Harris 1965-08-30 (*The In Sound*, 6:02).
+Left out: Fred Waring 1930 (first recording; 3:36-3:41 is too long for a Victor side), Ahmad Jamal 1955 (8:30
+vs the expected short Epic side; unclear), Shearing/Montgomery 1961 (surplus).

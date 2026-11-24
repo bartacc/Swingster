@@ -4,10 +4,8 @@ These notes record how Swingster decides, for each tune in this batch, which rec
 **first**, and how the recording dates in [`src/data/songs-151-160.ts`](../src/data/songs-151-160.ts)
 were chosen. Written in November 2026.
 
-**Status:** Spotify access is banned for this account, so **no Spotify track has been matched**.
-Every song is fully written in the data file, but its `recordings` list is empty and marked
-`// TODO pending Spotify match`. The researched candidates are listed under
-[Pending Spotify match](#pending-spotify-match) below.
+**Status:** Spotify matching was done on 2026-11-12 (one batch of 107 searches through the throttled
+tools; no rate limit or daily cap was hit). See [Spotify matching](#spotify-matching) at the end.
 
 ## Method
 
@@ -287,3 +285,84 @@ Not usable yet (no reliable date): Count Basie at Birdland (JS: 1953 broadcast),
 - Frances Langford's MGM soundtrack take of "I've Got You Under My Skin" (reported 1936-08-02): from
   a fan site only.
 - Johnny Hodges' 1952 "Come Sunday": no session date checked.
+
+## Spotify matching
+
+Done 2026-11-12: 107 query lines in one search call, then `tracks:verify` (0 flags). Lengths are from
+Spotify. No query lines are left to run.
+
+**151. Come Sunday** (4). Matched: Ellington/Mahalia Jackson, *Black, Brown & Beige (with Mahalia Jackson)*
+(track "Part IV ... aka Come Sunday", 7:58; the 3:46 "Part V" and the 5:47 a cappella track are other
+pieces); Abbey Lincoln, *Abbey Is Blue* (5:12); Tommy Flanagan, *The Tommy Flanagan Trio* (Moodsville 9,
+3:38, solo); Ben Webster/Zawinul, *Soulmates* (5:11). Left out: Ellington Carnegie Hall 1943 and Victor
+1944 (not found; the 5:47 *Essential* track is the 1958 length), Dolphy/Davis (not on Spotify results).
+
+**152. I Let a Song Go Out of My Heart** (8). Matched: Ellington 1938 (*Essential Duke Ellington*, 3:05, first
+recording), Goodman/Tilton (*Collection 1937-52*, 3:22), Mildred Bailey (*Rock It for Me*, 3:00),
+Gillespie/Getz (*Diz and Getz*, 6:19), Dinah Washington (*After Hours with Miss D*, 7:00), Monk (*Plays Duke
+Ellington*, 5:39), Ella (*Duke Ellington Song Book*, 4:11), Lockjaw Davis/Shirley Scott (*Jaws*, 5:19; the
+notes' album hint "Jazz Club" did not appear, *Jaws* is matched by artists and CJS date). Left out: Ellington/
+Sherrill 1945 and Jeanne Lee/Waldron (no hits), Garner 1949 (*Jazz Around Midnight*, provenance unclear).
+
+**153. Lullaby of Birdland** (5). Matched: Shearing 1952 (*Lullaby of Birdland*, 2:40, first recording), Bud Powell
+(*Jazz at Massey Hall Vol. 2*, 2:32), Ella (*Lullabies of Birdland*, 2:51), Sarah Vaughan (*Sarah Vaughan*,
+4:00), Tormé/Paich (*Mel Tormé with the Marty Paich Dek-Tette*, 4:53). Left out: Getz 1952-12-19 (2:26 on
+*Complete Roost*, but the date is only partly confirmed and no URL source), Garner 1953 (two lengths, 3:13 and
+7:00, cannot tell which is the 1953-02-27 session).
+
+**154. It's Only a Paper Moon** (9). Matched: Whiteman/Healy (*Hits of the 1930s Vol. 2*, 3:27, first recording; a
+little longer than expected), Kirby (*Complete Jazz Series 1941-1943*, date in the track title), King Cole Trio
+(*The King Cole Trio*, 2:56), Ella/Delta Rhythm Boys (*Complete Decca Singles Vol. 3*, 2:43), Lester Young
+(*Complete Aladdin*, 3:05), Miles Davis (*Dig*, 5:25), Kenny Drew (6:22, longer than the notes guessed),
+Nat King Cole (*After Midnight*, 3:07), Grappelli/Taylor (*Reunion*, 3:42). Left out: Cliff Edwards (several
+different lengths), Hampton (5:55 and 6:47, unclear), Blakey (13:27 on a Three Blind Mice CD, volume unclear).
+
+**155. If I Could Be with You** (6). Matched: Mound City Blue Blowers (*Essential Coleman Hawkins*, 3:31, issued as
+"One Hour"), McKinney's (*Complete Jazz Series 1929-1930*, date in title), Pollack (*Ben Pollack Vol. 4*, 3:02;
+separate takes exist, same session), Armstrong (*Vol. 6 St. Louis Blues*, 3:35), Basie/Humes (*Essential Count
+Basie Vol. 1*, 2:56), Benny Carter (*Swingin' the '20s*, 2:40). Left out: Eva Taylor 1927 (not found), James P.
+Johnson 1944, Helen Humes 1960 and Carmen McRae 1965 (the right albums did not appear).
+
+**156. Time on My Hands** (8). Matched: Reisman/Wiley (*Can't Get Out of This Mood*, 3:19; Reisman's own
+collection has a 3:09 version), Billie Holiday (*Complete Columbia Vol. 6*, 3:04), Rollins (*with the MJQ*, 2:41),
+Getz (*Stan Getz Plays*, 2:56; Clef album, not the Roost box the notes expected), Webster (*Soulville*, 4:19),
+Jimmy Scott (2:41), Hawkins (*Sirius*, 4:04), Pepper Adams (*Urban Dreams*, 6:55). Left out: the first recording
+(Noble/Bowlly 1931-02-19: Bowlly recorded the tune several times in 1931 and the Spotify tracks of 3:14 and 3:16
+cannot be told apart), Smith Ballew (budget compilation only), Django (three different lengths).
+
+**157. Between the Devil and the Deep Blue Sea** (9). Matched: Calloway (*Chronological Cab Calloway*, 3:05),
+Boswell Sisters (*Collection Vol. 1 1931-1932*, 3:07), Goodman/Ward (*The Birth of Swing*, 2:49), Basie/Humes
+(*Rock-A-Bye Basie*, 2:34), Ella (*Sweet and Hot*, 2:17), MJQ (*The Modern Jazz Quartet*, 6:55), Stitt (*Personal
+Appearance*, 5:14), Byrd (*At the Half Note Café*, 9:55), Monk (*Straight, No Chaser*, 7:36). Left out: Jack Payne
+1931 (only a "Roamin' Thru' the Roses, Vol. 6" compilation, provenance unclear), Armstrong 1932 (two *Stardust*
+tracks of 2:59 and 3:16), Bob Crosby 1937 (unclear compilations).
+
+**158. Nice Work If You Can Get It** (10). Matched: Astaire/Noble (*BD Music Presents Fred Astaire*, 2:44, budget
+compilation but fits), Maxine Sullivan (date in title), Billie Holiday (*Complete Columbia Vol. 4*, 3:07), Monk
+(*Genius of Modern Music Vol. 1*, 3:01), Sarah Vaughan (*In Hi-Fi*, 2:39), Ella/Larkins (*Pure Ella*, 2:37),
+Tormé (*Sound of Bethlehem Records*, 3:08; a compilation, the least certain match here), Sinatra/Basie (2:35),
+Charlie Byrd (*Bluebyrd*, 3:08), Benny Green (*Green's Blues*, 2:21). Left out: Shep Fields (3:21 on a
+compilation, too long for the 78), Johnny Smith/Getz (no hits).
+
+**159. The Song Is You** (10). Matched: Jack Denny (*Top 70 Classics*, 3:17, first recording, budget compilation),
+Getz (live at Storyville 1951-10-28, *Stan Getz at Storyville*, 7:11), Parker (*Complete Charlie Parker on Verve*,
+2:56), Brubeck (*Jazz Goes to College*, 5:38), Giuffre 3 (3:58), Teri Thornton (*Devil May Care*, 2:33), Blakey
+(*A Jazz Message*, 5:06), Jarrett (*Still Live*, 17:33), Marsalis (*Standard Time Vol. 1*, 5:09), Konitz/Mehldau/
+Haden (*Alone Together*, 12:55). Left out: Sinatra 1942 (credit and session did not match the tracks found),
+Nancy Wilson 1963 (album not clearly the 1963 session).
+
+**160. I've Got You Under My Skin** (10). Matched: Noble/Bowlly (*The Al Bowlly Story*, 2:58), Getz (*Quartets*,
+3:14), Red Norvo Trio (*The Modern Red Norvo*, 2:24), Parker (*Cole Porter Songbook*, 3:34), Dinah Washington
+(*Dinah Jams*, 5:26), Sinatra (*Songs for Swingin' Lovers!*, 3:43), Rollins (Village Vanguard, afternoon take,
+9:52), Evans/Hall (*Intermodulation*, 3:21), Henderson (*Tetragon*, 4:58), Diana Krall (6:10). Left out: Jimmy
+Dorsey 1936 (no hits), Hal Kemp (3:20-3:23, too long for the 78), Lee Wiley 1937 (only 4:14-4:18 versions,
+which are later remakes).
+
+## Top-up pass (Nov 2026)
+
+### Phase 1 (first recordings and citations)
+- **#151 Come Sunday: first recording changed** from the Carnegie Hall premiere (1943-01-23, first issued on LP in 1977, so not issued at the time) to Ellington's Victor session of 1944-12-11 (D4VC-561-2, Victor 28-0401, 12-in. 78; Fitt Collection and JAMU discography). The Carnegie recording stays a candidate for an ordinary recording.
+- **Citations:** the song's Wikipedia page was replaced by the album's article for these recordings (the date is the album's session date): `come-sunday--duke-ellington-mahalia-jackson-1958` -> Black, Brown and Beige (1958 album); `ive-got-you-under-my-skin--frank-sinatra-1956` -> Songs for Swingin' Lovers!.
+
+### Phase 2 (searches of Nov 23)
+- **#151 Come Sunday (4 -> 6):** added Oscar Peterson Trio with Nelson Riddle's orchestra, 1963-11-08 (Oscar Peterson & Nelson Riddle, 3:20; jazzdisco) and Dizzy Gillespie Orchestra, 1960-04-27 (A Portrait of Duke Ellington, 2:58; jazzdisco). Left out: the Ellington Victor session of 1944-12-11 and the Carnegie Hall premiere of 1943 (searches found only the 1958 Columbia recording, other re-recordings and tribute versions), so no `isFirstRecording` flag is set on #151.
