@@ -382,3 +382,7 @@ dates come from search-result snippets of the matrix pages. Recordings per tune:
   1958, so not even a year), Streisand (sessions span 1963–64), Scott Hamilton (different album).
 - **Earlier first recordings:** none raised by the extended research (it states that no dated recording earlier
   than any current firstRecording was found); all firstRecording entries unchanged.
+
+## Doubts pass (Nov 2026)
+
+- **#225 When You're Smiling:** the jazzdisco/DAHR matrix conflict concerns the instrumental Teddy Wilson session of 1937-12-17 (jazzdisco gives matrix B22194-1 and a Sally Gooding vocal), which is not in the data. The recording used is the Wilson/Holiday/Young side of 1938-01-06, Brunswick 8070, matrix B22194 per DAHR and Mosaic. Confirmed, no change.

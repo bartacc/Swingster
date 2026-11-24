@@ -498,3 +498,7 @@ Matched on 2026-11-19 with one `tracks:search` query per dated candidate (129 li
 
 Verify exceptions needed: none (all 83 recordings passed). Doubtful but kept: #661 Norvo (compilation), #662 Lunceford (several 2:41 compilations), #663 Crosby, #664 Tormé and Baker/Pepper (single-source dates), #666 Henderson and Vaughan 1957 (1:00), #667 Revelers (3:25), #670 Bailey, #673 Harris, #680 Waring.
 
+## Doubts pass (Nov 2026)
+
+- **#662 Easter Parade** (the brief says #663): `year` 1933 is later than the first recording "Smile and Show Your Dimple" (Sam Ash, 1918), the same melody under another title. Left as is, for the user to decide.
+- **#674 Gloomy Sunday:** `year` 1936 (Sam Lewis's English lyric) is later than the first recording (Pal Kalmar, 1935) and the composition (1933). Left as is, for the user to decide.

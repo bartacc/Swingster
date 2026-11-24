@@ -307,7 +307,7 @@ export const songs: Song[] = [
       performer: 'Helen Jepson, with Alexander Smallens conducting the Porgy and Bess orchestra and chorus',
       recorded: '1935-10-23',
       certainty: 'earliest-known',
-      note: 'Recorded for Victor in New York two weeks after the opera opened, with Gershwin supervising, and issued that December on Victor 11881 (Highlights from Porgy and Bess, album C-25). Abbie Mitchell’s rehearsal take with Gershwin at the piano (1935-07-19) is earlier but was not issued until decades later, so it does not count. Billie Holiday’s Vocalion record of 1936-07-10 was the first jazz version, not the first record. The Jepson date and issue rest on DAHR search-result snippets and a MusicBrainz release (crowd-edited), because the DAHR page could not be read.',
+      note: 'Recorded for Victor in New York two weeks after the opera opened, with Gershwin supervising, and issued that December on Victor 11881 (Highlights from Porgy and Bess, album C-25). Abbie Mitchell’s rehearsal take with Gershwin at the piano (1935-07-19) is earlier but was not issued until decades later, so it does not count. Billie Holiday’s Vocalion record of 1936-07-10 was the first jazz version, not the first record. The Jepson date (matrix CS-95465, 1935-10-23) and issue (Victor 11881) come from DAHR search-result snippets (the DAHR pages returned 403), so the date does not rest on MusicBrainz alone; a MusicBrainz release (crowd-edited) adds only that this was the first release of the song.',
     },
     facts: [
       'It was the first number Gershwin completed for Porgy and Bess, in early 1934.',
@@ -447,7 +447,7 @@ export const songs: Song[] = [
         genre: 'Other',
         style: 'Opera / art song',
         isFirstRecording: true,
-        note: 'The first record of the song that was issued at the time, made two weeks after the opera opened with Gershwin supervising; the date and issue rest on DAHR search snippets and MusicBrainz, because the DAHR page could not be read.',
+        note: 'The first record of the song that was issued at the time, made two weeks after the opera opened with Gershwin supervising; the date and issue are from DAHR search snippets (the page could not be read); MusicBrainz (crowd-edited) only supports that it was the first release.',
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200021950', 'https://adp.library.ucsb.edu/index.php/objects/refer/171563'],
       },
     ],

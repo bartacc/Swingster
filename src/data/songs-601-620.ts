@@ -13,6 +13,7 @@
 //   used. See "Spotify matching" in research/first-recordings-601-620.md.
 // - firstRecording was changed for #611 (Julie London, 1965) and #617 (Ipana Troubadours, 1928-06-29), and
 //   the notes of #605, #606, #607 and #613 explain what was checked and why they were kept.
+// - Doubts pass (Nov 2026): #605 firstRecording changed to Jimmy Rowles with Rusty Gilder (Halcyon, 1974-04), #613 issue checked.
 
 import type { Song } from '../catalog.ts';
 import { wiki } from './helpers.ts';
@@ -351,22 +352,22 @@ export const songs: Song[] = [
     id: 'the-peacocks',
     rank: 605,
     title: 'The Peacocks',
-    year: 1975,
+    year: 1974,
     music: ['Jimmy Rowles'],
     lyrics: [],
     origin: 'Ballad by pianist Jimmy Rowles, title piece of his 1975 duo album with Stan Getz.',
     jazzStandardsUrl: 'https://www.jazzstandards.com/compositions-6/thepeacocks.htm',
     firstRecording: {
-      performer: 'Stan Getz Presents Jimmy Rowles',
-      recorded: '1975-07',
+      performer: 'Jimmy Rowles (with Rusty Gilder, bass)',
+      recorded: '1974-04',
       certainty: 'earliest-known',
-      note: 'The Peacocks album was recorded in July 1975 in New York and issued in 1977 (Wikipedia album article). No source calls it the first recording. Jimmy Rowles recorded the tune earlier, in April 1974 (April 7, New York, with Rusty Gilder, for the Halcyon label; swingandbeyond.com and allsolos.com), but a Halcyon issue in 1974 is not confirmed in sources that could be opened (AllMusic and Jazz Music Archives pages returned 403), so the 1975 Getz album stays as the first issued recording found.',
+      note: 'Recorded April 1974 for Halcyon (the LP The Special Magic of Jimmy Rowles, HAL 100; April 7, New York, per swingandbeyond.com, and allsolos.com agrees on April 1974). Wikipedia’s Rowles discography lists the Halcyon album under 1974, so it was issued at the time. It precedes Stan Getz Presents Jimmy Rowles (recorded 1975, issued on Columbia in 1977). Sources: two blogs for the day, Wikipedia for the issue year.',
     },
     facts: [
       'The album was recorded in July 1975 but not released until 1977 on Columbia; Stan Getz produced it and plays tenor on most tracks.',
       'Bill Evans also recorded it, on the album You Must Believe in Spring.',
     ],
-    sources: [JSU('thepeacocks'), wiki('The_Peacocks_(album)')],
+    sources: [JSU('thepeacocks'), wiki('The_Peacocks_(album)'), wiki('Jimmy_Rowles'), { label: 'Swing and Beyond (blog)', url: 'https://swingandbeyond.com/2025/05/03/the-peacocks-1974-jimmy-rowles-1977-bill-evans/' }, { label: 'allsolos.com', url: 'https://www.allsolos.com/tune/32/the-peacocks' }],
     recordings: [
       {
         id: 'the-peacocks--getz-rowles-1975',
@@ -377,7 +378,6 @@ export const songs: Song[] = [
         originalRelease: 'Columbia JC 34873 (1977)',
         genre: 'Mainstream jazz',
         style: 'Tenor saxophone with piano trio',
-        isFirstRecording: true,
         note: 'Title track of The Peacocks (5:39), issued in 1977; the session is July 1975 per Wikipedia and AllMusic but October 1975 per Discogs, so only the year is kept.',
         sources: ['https://en.wikipedia.org/wiki/The_Peacocks_(album)', 'https://jazzhistoryonline.com/jimmy-rowles/'],
       },
@@ -989,13 +989,13 @@ export const songs: Song[] = [
       performer: 'Yellow Nunez with the Louisiana Five',
       recorded: '1919',
       certainty: 'earliest-known',
-      note: 'Wikipedia gives the year only. The record label and issue could not be confirmed (the DAHR page for Columbia A2742 does not list it), so that it was issued at the time is not verified.',
+      note: 'Wikipedia gives the year only. The band’s Emerson discography (Red Hot Jazz / Syncopated Times) lists “Weary Blues” as Emerson 10116, matrix 4738, so it was issued at the time; that listing dates the session to January 1920, not 1919, so the year is in conflict and Wikipedia’s 1919 is kept.',
     },
     facts: [
       'Despite the title it is a multi-strain ragtime piece rather than a conventional blues.',
       'New Orleans bands often call it “Shake It and Break It.”',
     ],
-    sources: [JSU('wearyblues'), wiki('Weary_Blues')],
+    sources: [JSU('wearyblues'), wiki('Weary_Blues'), { label: 'Syncopated Times: Louisiana Five discography', url: 'https://syncopatedtimes.com/louisiana-five' }],
     recordings: [
       {
         id: 'weary-blues--nork-1923',

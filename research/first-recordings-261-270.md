@@ -367,3 +367,6 @@ KNOWN_OK (see the end of this section). Counts below match `src/data/songs-261-2
 - `i-loves-you-porgy--ella-louis-1957`: the track is titled "I Wants to Stay Here", the number's opening words; Wikipedia's
   album article links that title to "I Loves You, Porgy".
 
+## Doubts pass (Nov 2026)
+
+- **#267 Indian Summer:** already applied. The first recording is Victor Herbert's Orchestra, Victor 55200, recorded 1923-06-07. The 1921-11-18 attempts on the same matrix were not issued, so they do not count; Victor Young's Decca (1938-12-13) and Dorsey (1939-09-27) are later. Confirmed.

@@ -277,3 +277,7 @@ Matched (album, length) and left out:
 - #540: Whiteman (compilation, 3:18, of uncertain provenance), Comedian Harmonists (3:11), Goodman Quartet (3:23), T. Dorsey/Sinatra (3:00), Belafonte (2:17), Davis sextet (Miles Davis and Horns, 3:02), Les Paul/Mary Ford (2:00), Carter/Peterson (4:52). Left out: Ray Miller (not found), Oscar Peterson/Roberts (CBC transcription, not on Spotify).
 
 Doubtful: #522 Newman (same tune?), #522 Vaughan and James (snippet dates), #529 Powell 1946 (budget compilation), #536 Manne/Freeman, #540 Whiteman, #524 Davis Jr. (year-only). No KNOWN_OK entries were needed. The song fact in #539 that Fitzgerald and Armstrong recorded it "in 1959" follows Wikipedia's song article; the album article says 1957.
+
+## Doubts pass (Nov 2026)
+
+- **#522 Until I Met You (Corner Pocket):** the Newman track is the same piece. The Wikipedia article for the album All I Wanna Do Is Swing lists "Corner Pocket" (Freddie Green, 2:42) as track 4, recorded 1955-02-08 at Webster Hall, New York; freddiegreen.org agrees on the date and RCA release. Source added; confirmed.

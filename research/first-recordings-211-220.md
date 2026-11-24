@@ -322,3 +322,6 @@ One search call with 73 query lines (`queries.txt` / `search.txt` in the session
 - **219 Lester Leaps In (2 → 5):** added Basie at Newport 1957-07-07 (*Count Basie At Newport*, 3:02, found this time with an album hint), Slide Hampton 1979-01 (*World Of Trombones*, 4:27; WP album gives Jan 8-9, 1979), Zoot Sims 1981-08-09 (*Recorded Live at E.J.'s*, 7:41; Storyville's page gives the date). Not found: Lester Young Town Hall 1947. Left out: JATP Carnegie 1949 (only a 6:56 soundtrack track; the concert version runs 12:12).
 - **220 Ev'ry Time We Say Goodbye (9 → 12):** added Jeri Southern 1954-02-18 (*Southern Hospitality*, 3:18, credited with the Dave Barbour Trio as in CJS), Coltrane 1960-10-26 (*My Favorite Things*, 5:45; CJS day, WP sessions Oct 21/24/26), Kurt Elling 1998-01 (*This Time It's Love*, 3:28). Left out: Teddy Wilson/Maxine Sullivan (only a Teddy Wilson track without Sullivan on a blues compilation), Joe Williams/Basie 1960 (hits are from *Sings About You*, not tied to the Roulette session CJS dates).
 
+## Doubts pass (Nov 2026)
+
+- **#217 When Your Lover Has Gone:** already applied. The first recording is the Gene Austin/Leonard Joy side of 1931-02-05 (DAHR, Victor 22635), tied with Goodman's Brunswick of the same day; Ethel Waters (02-10) and Armstrong (April) are later. Confirmed, no change.

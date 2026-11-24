@@ -165,7 +165,7 @@ export const songs: Song[] = [
       performer: 'Frank Sinatra',
       recorded: '1944',
       certainty: 'documented',
-      note: 'Wikipedia says the song was originally recorded by Sinatra in 1944 (for Columbia). No session date found (sources conflict: July 8 and December 3, 1944), and the Columbia issue was not checked. The tune started life as “Bessie (with the Laughing Face)”, written for Johnny Burke’s wife.',
+      note: 'Wikipedia says the song was originally recorded by Sinatra in 1944 (for Columbia). No session date found (sources conflict: July 8, December 1 and December 3, 1944). Issued at the time: the Columbia 78 (36868, paired with “Cradle Song”) came out in 1945 per Wikipedia’s image caption. The tune started life as “Bessie (with the Laughing Face)”, written for Johnny Burke’s wife.',
     },
     facts: [
       'It began as a birthday song called “Bessie (with the Laughing Face)”, for the wife of lyricist Johnny Burke, with words by the comedian Phil Silvers.',
@@ -187,7 +187,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Crooner with orchestra',
         isFirstRecording: true,
-        note: 'Wikipedia says Sinatra first recorded the song in 1944; the day is unknown (sources give July 8 and December 3, 1944, unresolved). Spotify has it on the Columbia complete recordings set (3:18); the exact take is not confirmed.',
+        note: 'Wikipedia says Sinatra first recorded the song in 1944; the day is unknown (sources give July 8, December 1 and December 3, 1944, unresolved; the Columbia 78, 36868, came out in 1945). Spotify has it on the Columbia complete recordings set (3:18); the exact take is not confirmed.',
         sources: ['https://en.wikipedia.org/wiki/Nancy_(with_the_Laughing_Face)'],
       },
       {
@@ -1486,10 +1486,10 @@ export const songs: Song[] = [
     lyrics: ['Gus Kahn'],
     jazzStandardsUrl: 'https://www.jazzstandards.com/compositions-6/imthruwithlove.htm',
     firstRecording: {
-      performer: 'Lee Morse and Her Blue Grass Boys',
-      recorded: '1931-06-03',
-      certainty: 'earliest-known',
-      note: 'Date from a SecondHandSongs snippet seen in search results (not opened); that the record was issued at the time is not confirmed. Wikipedia names Henry Busse and His Orchestra (Richard Barry, vocal) as the first, in 1931, without a day; the two sources conflict.',
+      performer: 'Henry Busse and His Orchestra (Richard Barry, vocal)',
+      recorded: '1931-04-14',
+      certainty: 'documented',
+      note: 'Victor matrix BRC-68896, recorded April 14, 1931 and issued on Victor 22677 (DAHR, from search-result snippets; the page returned 403). Wikipedia names the Busse record as the first, and SecondHandSongs agrees. Lee Morse and Her Blue Grass Boys (Columbia W151586, June 3, 1931, issued on Columbia 2474-D) came two months later.',
     },
     facts: [
       'Marilyn Monroe sang it in the 1959 film Some Like It Hot.',
@@ -1498,6 +1498,8 @@ export const songs: Song[] = [
     sources: [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-6/imthruwithlove.htm' },
       wiki('I%27m_Thru_with_Love'),
+      { label: 'UCSB DAHR: Victor matrix BRC-68896 (Henry Busse)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/800035558' },
+      { label: 'UCSB DAHR: Columbia matrix W151586 (Lee Morse)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000041083' },
     ],
     recordings: [
       {

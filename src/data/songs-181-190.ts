@@ -369,7 +369,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Hot dance band',
         isFirstRecording: true,
-        note: 'Date from two discography databases (45worlds and a MusicBrainz-derived listing); not confirmed in DAHR.',
+        note: 'Date from a 45worlds listing of the UK Brunswick 78 (both sides recorded in New York on November 9, 1932) and MusicFactsDB; a MusicBrainz-derived listing agrees (crowd-edited); not confirmed in DAHR.',
         sources: ['https://www.jazzstandards.com/compositions-1/ivegottheworldonastring.htm', 'https://en.wikipedia.org/wiki/I%27ve_Got_the_World_on_a_String'],
       },
       {

@@ -371,3 +371,8 @@ are titled "Cotton Tail" on Spotify while the catalog title is "Cottontail" (one
 `cottontail: 'Cotton Tail'`, would clear them); the Caselotti track is spelled "Some Day My Prince Will
 Come". The "Subtle Slough" and "Gambler's Blues" tracks pass because their `originalRelease` names the
 issued title.
+
+## Doubts pass (Nov 2026)
+
+- **#233 Cottontail (Lambert, Hendricks & Ross):** the track is the opening track of the original LP Sing Ellington (Columbia CL 1510, June 1961; bsnpubs Columbia listing), recorded May-June 1960 (AllMusic). Wikipedia's Cotton Tail list shows "Everybody's Boppin', August 6, 1959", which is another album and is not supported. The data note called it a CD bonus track; corrected, year-level date 1960 kept.
+- **#234 Ill Wind:** the Duchin date is settled: Victor BS-81755 was recorded 1934-02-28; 03-21 is the release. Neither is the first recording (Harold Arlen with Arthur Schutt, 1934-02-06). Confirmed.

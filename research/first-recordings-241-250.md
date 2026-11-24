@@ -348,3 +348,7 @@ Song Book, 3:27); Paul Desmond (Pure Desmond, 4:54); Cassandra Wilson (on the 19
 Jerome Kern Songbook, 3:06; Blue Skies itself not found; length fits the 3:07 album track); Kenny Burrell (Sunup to
 Sundown, 7:01); Ryan Kisor (Battle Cry, 10:43; Criss Cross gives the session as 1997-10-11). Left out: Fred Astaire
 1942 Decca (first recording): two searches found only the film soundtrack with Nan Wynn, not the Decca record.
+
+## Doubts pass (Nov 2026)
+
+- **#243 You're Driving Me Crazy:** already applied. Vallee (Victor BVE-64351, 1930-11-10, issued on Victor 22572) is a day before Lombardo's Columbia (W150944, 11-11). Confirmed.

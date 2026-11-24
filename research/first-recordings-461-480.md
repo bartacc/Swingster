@@ -395,3 +395,10 @@ session and a page states its date; Spotify's own release dates were never used.
 - **#480 (5)**: Duchin (compilation, 3:07), Hanshaw (compilation, 2:50), Getz/Mulligan (6:30), Armstrong/Peterson (3:16, `1957`), Sinatra (2:11). Left out: George Hall (not found), Hodges (date inferred only), Ella (range spans 1960-61).
 
 Not first recordings but flagged: #461 Ellington, #469 Kahn, #468 Booze, #463 Dorsey, #477 Farmer use snippets or single pages for the date; #473 Django rests on MusicBrainz alone.
+
+## Doubts pass (Nov 2026)
+
+- **#478 Swing Low, Sweet Chariot:** Standard Quartette, 1894, a Columbia wax cylinder from a spring 1894 trip to Columbia's Washington studio (Archeophone, 2016; SecondHandSongs gives 1894-04-11 and probably released 1895). The quartet's cylinders are documented in period catalogues, but no catalogue listing of this title was seen, so issue at the time is probable, not proven. Kept; note extended.
+- **#479 The Girl from Ipanema:** Pery Ribeiro is called the first commercial recording by Wikipedia's song article (1962), so it was issued; the Pery Ribeiro article says it was recorded in January 1963 for the LP Pery e Todo Bossa (Odeon). Date conflict 1962 vs 1963 noted; either way before the Getz/Gilberto session (March 1963). Kept.
+- **#480 Let's Fall in Love: first recording changed** to Harold Arlen with Ray Sinatra's Orchestra, Victor BS-78375, recorded 1933-11-01, Victor 24467 (DAHR search snippets; pages 403). It is earlier than George Hall (BVE-81010, 1933-12-27, Bluebird B-5314, DAHR snippet), whose date and issue are now confirmed, so Hall is no longer a doubt. Not on Spotify yet (query 480-90, 480-91).
+- **Search results (Nov 24):** 480-90 (Harold Arlen 1933) found only later Arlen versions and reissues with no tie to the 1933-11-01 session, and 480-91 (George Hall) found nothing. Neither is matched; the first recording is not on Spotify.

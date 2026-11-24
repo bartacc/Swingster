@@ -473,9 +473,9 @@ export const songs: Song[] = [
     jazzStandardsUrl: 'https://www.jazzstandards.com/compositions-5/loveyoumadly.htm',
     firstRecording: {
       performer: 'Duke Ellington and His Orchestra',
-      recorded: '1950',
+      recorded: '1950-11-20',
       certainty: 'earliest-known',
-      note: 'Discography listings place the Columbia session in New York in late 1950 (one gives November 20, another lists a December 18 session), so only the year is stated. Not confirmed as the first recording of the tune. Whether the Columbia record was issued at the time is not confirmed in the sources I read.',
+      note: 'Columbia matrix CO-44663-1, New York, November 20, 1950 (Classics 1217 notes and a Columbia matrix listing; the December 18 session some listings give is a different date for other titles). Not confirmed as the first recording of the tune. A Columbia issue number was not found; the Classics notes list no unissued material, but whether the record was issued at the time is still unconfirmed.',
     },
     facts: [],
     sources: [
@@ -886,7 +886,7 @@ export const songs: Song[] = [
       performer: 'Woody Herman and His Orchestra (vocal by Mary Ann McCall)',
       recorded: '1949',
       certainty: 'earliest-known',
-      note: 'One source calls the Herman band’s record the first, and a music database gives July 14, 1949; I could not check that against a discography, so only the year is stated. Claimed by one source to be a hit for the Soft Winds in 1948, unverified. Whether this Woody Herman side was issued at the time is not confirmed; the date is a database year only.',
+      note: 'One source calls the Herman band’s record the first, and a music database gives July 14, 1949; I could not check that against a discography, so only the year is stated. Claimed by one source to be a hit for the Soft Winds in 1948, unverified. Whether this Woody Herman side was issued at the time is not confirmed: the same database gives 1992 as its first release, and the July 14, 1949 session is probably one of the Capitol sessions (a ‘Detour ahead’ is on a Capitol 1948–1950 compilation); another listing dates the vocal version to January 1950. If it was first issued in 1992 it would not count as a first recording; no discography was found to settle it.',
     },
     facts: [
       'Ellis, Frigo and Carter wrote it in 1947 as the Soft Winds trio, after leaving Jimmy Dorsey’s orchestra.',

@@ -120,7 +120,7 @@ export const songs: Song[] = [
       performer: 'Joe Newman (with Freddie Green)',
       recorded: '1955-02-08',
       certainty: 'earliest-known',
-      note: 'Earliest dated recording found: a freddiegreen.org discography lists “Corner Pocket” on a 1955-02-08 Joe Newman session (RCA). Basie’s well-known version is on April in Paris (Verve, released 1956/57; session date not found). Recorded as the instrumental “Corner Pocket”. No source calls any recording the first. JazzStandards.com dates the tune 1956; Wikipedia says 1955.',
+      note: 'Earliest dated recording found: a freddiegreen.org discography lists “Corner Pocket” on a 1955-02-08 Joe Newman session (RCA). The album All I Wanna Do Is Swing lists “Corner Pocket” as track 4, credited to Freddie Green (2:42), recorded February 8, 1955 at Webster Hall (Wikipedia album article), so it is the same piece. Basie’s well-known version is on April in Paris (Verve, session 1955-07-26). Recorded as the instrumental “Corner Pocket”. No source calls any recording the first. JazzStandards.com dates the tune 1956; Wikipedia says 1955.',
     },
     facts: [
       'The instrumental “Corner Pocket” came first; the title “Until I Met You” belongs to the later vocal version with Donald Wolf’s lyrics.',
@@ -142,8 +142,8 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Small-group swing',
         isFirstRecording: true,
-        note: 'Freddie Green is the composer; the date comes from his discography site and the Spotify track is on Newman’s RCA album, whose track list is assumed to hold the same tune (2:41).',
-        sources: ['https://freddiegreen.org/discog_date.html', 'https://en.wikipedia.org/wiki/Corner_Pocket'],
+        note: 'Freddie Green is the composer; the date comes from his discography site and the Wikipedia article for the album All I Wanna Do Is Swing, which lists “Corner Pocket” (Green, 2:42) as track 4 (Spotify 2:41).',
+        sources: ['https://freddiegreen.org/discog_date.html', 'https://en.wikipedia.org/wiki/All_I_Wanna_Do_Is_Swing', 'https://en.wikipedia.org/wiki/Corner_Pocket'],
       },
       {
         id: 'until-i-met-you-corner-pocket--count-basie-1955',

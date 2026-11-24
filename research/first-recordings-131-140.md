@@ -377,3 +377,7 @@ Update (query lines now run): the "Pending" note above is resolved.
 - **#135 Days of Wine and Roses (+2, now 7):** Andy Williams (2:45; no session date, March 1963 single release with `dateIsRelease`); Guaraldi/Bola Sete (5:22, Aug 1963, Wikipedia album article). Left out: Joe Pass *Catch Me!* (only Capitol Vaults/compilation hits, length not documented), Mancini (*Our Man in Hollywood* 2:10 cannot be tied to the 1962 single).
 - **#138 I Remember Clifford (+3, now 10):** Kenny Dorham *This Is the Moment!* (2:56; dates conflict, so 1958 release year), Milt Jackson *Bags' Opus* (5:56, 1958-12), Art Blakey *1958 – Paris Olympia* (5:35, year only: Nov 22 and Dec 17, 1958). Left out: Golson *Stockholm Sojourn* (no result).
 - **#140 In a Mellotone (+1, now 7):** Oscar Peterson Villingen April 1968 (6:01 on *Exclusively for My Friends: Mellow Mood*, vs 6:07 on the Wikipedia album article; doubtful). No result for Hawkins/Davis, Pepper/Cables, Ella; Basie only a Berlin broadcast.
+
+## Doubts pass (Nov 2026)
+
+- **MusicBrainz audit, #131 Time After Time:** MusicBrainz metadata and CJS give 1946-10-24 for Sinatra, JazzStandards.com 10-26; only the month is stored, so nothing rests on MusicBrainz alone.

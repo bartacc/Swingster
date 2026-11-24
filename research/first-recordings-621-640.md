@@ -363,3 +363,10 @@ Per tune (matched / left out):
 - 640 You're Blase (9): Hale (3:11), Hylton, Duchin (3:10, first; compilation Sometimes, moderately confident), Lee (2:48), Getz (4:13), Armstrong (5:00), Ella/DeVol (3:58), Ella/Pass (3:23), Vaughan (5:05). Left out: Bullock (not found).
 
 Verify flags needing KNOWN_OK (spelling "Through" for "Thru"): im-thru-with-love--elman-1939, --vaughan-1947, --jarrett-1998.
+
+## Doubts pass (Nov 2026)
+
+- **#622 Nancy:** issue confirmed: Columbia 36868 ("Nancy" / "Cradle Song"), 1945 per Wikipedia's image caption. Session day still unsettled (July 8, December 1 and December 3, 1944 appear in databases; MusicBrainz and MusicFactsDB, crowd-edited). Year kept.
+- **#636 I'm Thru with Love: first recording changed** to Henry Busse and His Orchestra (Richard Barry), Victor BRC-68896, 1931-04-14, Victor 22677 (DAHR snippets; Wikipedia and SecondHandSongs call it the first). Lee Morse (Columbia W151586, 1931-06-03, Columbia 2474-D) is two months later, its issue confirmed. Queries 636-90 and 636-91.
+- **#640 You're Blase:** the Duchin side (W152231, 1932-07-01, Columbia 2677-D) is solid, but the Spotify track on the compilation Sometimes is a weak match. Query 640-90 looks for a better release. Binnie Hale and Hylton dates still not found; open.
+- **Search results (Nov 24):** 636-90 (Busse) and 636-91 (Morse) found nothing relevant, so neither is on Spotify. 640-90 (Duchin, alternative release) returned no tracks at all, so the weak Duchin match on the compilation Sometimes stays, as moderately confident (title, artist and 3:10 length fit the 78 side).

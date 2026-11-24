@@ -246,3 +246,7 @@ documented session with confidence:
   Smallens, 2:31, on *Gershwin: Porgy and Bess (Original Cast Recordings) (1935-1942)*; a compilation, but artist,
   conductor and length fit the Victor side) and flagged it `isFirstRecording`. Its date and issue rest on DAHR search
   snippets plus MusicBrainz, flagged in the data note.
+
+## Doubts pass (Nov 2026)
+
+- **MusicBrainz audit, #3 Summertime (Jepson):** the date (Victor matrix CS-95465, 1935-10-23) and the issue (Victor 11881) are both in DAHR search snippets (the DAHR pages return 403), so they do not rest on MusicBrainz alone. MusicBrainz (crowd-edited) only supports that the Jepson side was the first release of the song. Notes in the data reworded. Miles Davis 'Round Midnight 1956-09-10 is given by Wikipedia as well.

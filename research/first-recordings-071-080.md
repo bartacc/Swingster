@@ -394,3 +394,7 @@ Searches were run once (see `.matching/topup/070-110/search.txt`); no first-reco
 - **#77 Someone to Watch Over Me (7 -> 9):** added Blossom Dearie (*My Gentleman Friend*, 5:57; 1959-05-22, Wikipedia May 21-22) and Keith Jarrett (*The Melody at Night, with You*, 5:00; year 1998, Wikipedia). Left out: Garner and Grappelli (only undated compilations).
 - **#78 I've Found a New Baby (6 -> 7):** added Herb Ellis/Joe Pass (*Two for the Road*, 3:58; Wikipedia: sessions Jan 30-Feb 20, 1974, stored as 1974). Left out: Ted Lewis 1926 (no URL for the DAHR date, compilations only), Goodman Sextet 1941 (cannot pin the take), Crosby/Heywood 1945 (no hit).
 - **#80 Easy Living (7 -> 9):** added George Benson/Jack McDuff (*The New Boss Guitar of George Benson*, 6:36; 1964-05-01) and June Christy (*June's Got Rhythm*, 4:17; CJS 1958-07, month only). Left out: Lee Morgan (*Expoobident*; Wikipedia says October 14, 1960, CJS October 13), Hartman (album-to-session link unconfirmed).
+
+## Doubts pass (Nov 2026)
+
+- **MusicBrainz audit:** Luis Russell 1930-10-24 (MusicBrainz only, crowd-edited, sole source) is mentioned in these notes but not used in the data. No date in songs-071-080.ts rests on MusicBrainz alone.

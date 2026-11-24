@@ -180,13 +180,14 @@ export const songs: Song[] = [
       performer: 'Oscar Pettiford and Harry Babasin (two cellos)',
       recorded: '1953',
       certainty: 'earliest-known',
-      note: 'Search results give a May 14, 1953 Hollywood session (Pettiford and Babasin on cellos with Joe Comfort, Arnold Ross, Alvin Stoller) and a June 27, 1953 radio recording, so only the year is certain. Sources disagree on the date (May 14 per Fresh Sound; May 31 or June 1953 per others), so only the year is kept; the June 27 radio recording is not counted. Not confirmed as the first recording; JazzStandards.com dates the tune 1955.',
+      note: 'Search results give a May 14, 1953 Hollywood session (Pettiford and Babasin on cellos with Joe Comfort, Arnold Ross, Alvin Stoller) and a June 27, 1953 radio recording, so only the year is certain. Sources disagree on the date (May 14 per Fresh Sound; May 31 or June 1953 per others), so only the year is kept; the June 27 radio recording is not counted. Issued at the time: Fresh Sound’s reissue notes say these tracks first appeared on a 7-inch EP, Oscar Pettiford & His Jazz All Stars (Imperial IMP122), and SecondHandSongs dates the original to June 1953. Not confirmed as the first recording; JazzStandards.com dates the tune 1955.',
     },
     facts: ['It also circulates under the title “Collard Greens and Black Eyed Peas”.', 'Harry Babasin is credited alongside Pettiford as co-writer on Wikipedia’s disambiguation page.', 'Bud Powell recorded it in September 1956 for the Verve album that took its name from the tune.'],
     sources: [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-5/bluesinthecloset.htm' },
       { label: 'Wikipedia: Blues in the Closet', url: 'https://en.wikipedia.org/wiki/Blues_in_the_Closet' },
       { label: 'Wikipedia: Blues in the Closet (Bud Powell album)', url: 'https://en.wikipedia.org/wiki/Blues_in_the_Closet_(Bud_Powell_album)' },
+      { label: 'Fresh Sound Records: In a Cello Mood', url: 'https://www.freshsoundrecords.com/oscar-pettiford-albums/4801-in-a-cello-mood-digipack-edition.html' },
     ],
     recordings: [
       {

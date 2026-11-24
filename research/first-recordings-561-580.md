@@ -358,3 +358,9 @@ Done 2026-11-17: 125 throttled `tracks:search` queries in one run (no DAILY CAP,
 - **580 Penthouse Serenade (6):** Froos (3:07); Hope/Ross (2:38); Reisman (see track); Three Suns (2:50); Nat King Cole trio (3:07, dateIsRelease 1952); Bennett (6:15). First recording (Gerun) and Selvin, Arden-Ohman were not found.
 
 First-recording decisions: #564 kept Blackbirds Orchestra/Adelaide Hall 1928-08-14 (issued Brunswick; the Victor test is unissued); #570 date refined to 1957-08-13 with Wikipedia source; #567 and #572 notes now say the issue at the time is unconfirmed; all others kept (issued records with sourced dates).
+
+## Doubts pass (Nov 2026)
+
+- **#567 Love You Madly:** date fixed to 1950-11-20 (Columbia matrix CO-44663-1; Classics 1217 notes and a Columbia matrix listing; the December 18 session belongs to other titles). Issue at the time is still unconfirmed: no Columbia issue number found, though the Classics notes list no unissued material. Still open.
+- **#572 Detour Ahead:** still open. MusicFactsDB dates the Herman session 1949-07-14 but gives 1992 as the first release, and a Capitol 1948-1950 compilation holds a "Detour ahead", so it may have been unissued at the time; another listing dates the McCall vocal to January 1950. No discography found. Data kept with a note.
+- **Search results (Nov 24):** 567-90 returned only Ellington versions from 1956, 1980, a Broadway cast album and compilations of unclear provenance (a 3:02 track on BD Music Presents Duke Ellington was not tied to the 1950-11-20 session). No match added.

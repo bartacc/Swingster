@@ -334,3 +334,7 @@ DAILY CAP or RATE LIMITED. `tracks:verify 181-190` reports 0 flags. Lengths are 
 - **#183 Don't Be That Way (4 -> 6):** Ella Fitzgerald and Louis Armstrong 1957-08-13 (Ella and Louis Again, 4:59); Lionel Hampton Quintet 1954-04-13 (Complete Hampton Quartets and Quintets with Peterson, 9:25, Clef matrix 1563-3). Left out: Ozzie Nelson 1938 (3:29 on a compilation, too long for the 78).
 - **#185 Blue Monk (4 -> 7):** Bill Evans 1963-05-20 (Conversations with Myself, 4:32); Kai Winding and J. J. Johnson 1960-11-02 (The Great Kai & J.J., 4:28); Thelonious Monk Quartet, live in Tokyo 1963-05-21 (Monk in Tokyo, 13:18). Left out: Monk Orchestra at Town Hall (no hit).
 - **#186 Groovin' High (3 -> 7):** Dizzy Gillespie Big Band 1957-04-08 (Birks' Works, 3:53); Gillespie and the Double Six of Paris 1963-07-08 (2:27); Tommy Flanagan Trio 1978-01-30 (Something Borrowed, Something Blue, 6:16); Hampton Hawes Quartet 1956-11-12 (All Night Session! Vol. 1, 5:45). Left out: Gil Fuller / Monterey Jazz Festival Orchestra 1965 (a hit exists; left out to keep the spread of styles).
+
+## Doubts pass (Nov 2026)
+
+- **MusicBrainz audit, #184 I've Got the World on a String:** Cab Calloway 1932-11-09, matrix 12543-A: a 45worlds listing of the UK Brunswick 78 (01542) says both sides were recorded in New York on November 9, 1932, and MusicFactsDB agrees, so the date does not rest on MusicBrainz alone. Not found in DAHR. A Dippermouth blog mentions a Calloway Victor session on November 2, which is a different session. Data note updated.

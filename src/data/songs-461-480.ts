@@ -1472,7 +1472,7 @@ export const songs: Song[] = [
       performer: 'Standard Quartette',
       recorded: '1894',
       certainty: 'earliest-known',
-      note: 'Year only (Wikipedia); no exact date found. The earliest exactly dated recording found is the Fisk University Jubilee Quartet on Victor, December 1, 1909.',
+      note: 'Year only (Wikipedia); no exact date found. A Columbia wax cylinder made on the group’s spring 1894 visit to Columbia’s Washington studio (Archeophone Records, 2016; SecondHandSongs gives April 11, 1894, probably issued in 1895). The group’s cylinders are documented in period catalogues, but no catalogue listing of this exact title was seen, so the issue at the time is probable, not proven. The earliest exactly dated disc is the Fisk University Jubilee Quartet on Victor, December 1, 1909.',
     },
     facts: [
       'Minister Alexander Reid transcribed the song at a Choctaw boarding school and sent it to the Fisk Jubilee Singers, who spread it on tours in the US and Europe.',
@@ -1544,7 +1544,7 @@ export const songs: Song[] = [
       performer: 'Pery Ribeiro',
       recorded: '1962',
       certainty: 'earliest-known',
-      note: 'Year only (Wikipedia). The Getz/Gilberto session followed in March 1963.',
+      note: 'Wikipedia’s song article calls it the first commercial recording (1962); its Pery Ribeiro article says it was recorded in January 1963 for Odeon, for the LP Pery é Todo Bossa, so the year is uncertain. Either way it precedes the Getz/Gilberto session of March 1963.',
     },
     facts: [
       'Jobim wrote the music and Vinicius de Moraes the Portuguese words in 1962; the muse was Heloísa Pinheiro, a teenager who walked past the Veloso bar-café in Ipanema.',
@@ -1666,17 +1666,17 @@ export const songs: Song[] = [
     origin: 'Written for the Columbia film Let’s Fall in Love (1934); published 1933.',
     jazzStandardsUrl: 'https://www.jazzstandards.com/compositions-4/letsfallinlove.htm',
     firstRecording: {
-      performer: 'George Hall and His Hotel Taft Orchestra (Barry Wells, vocal)',
-      recorded: '1933-12-27',
+      performer: 'Harold Arlen with Ray Sinatra’s Orchestra',
+      recorded: '1933-11-01',
       certainty: 'earliest-known',
-      note: 'Victor master BVE-81010, from a DAHR listing of a Montgomery Ward reissue; the date is unconfirmed by a matrix page. Eddy Duchin’s Victor session (Lew Sherwood, vocal) is dated January 5, 1934, and Annette Hanshaw’s Vocalion February 3, 1934. No source calls any of them the first.',
+      note: 'Victor matrix BS-78375, recorded November 1, 1933 and issued on Victor 24467 (DAHR, from search-result snippets; the pages returned 403). The composer’s own record precedes George Hall’s Hotel Taft side (Victor BVE-81010, 1933-12-27, issued on Bluebird B-5314), Eddy Duchin’s Victor (BS-81037, January 5, 1934) and Annette Hanshaw’s Vocalion (February 3, 1934). No source calls any of them the first.',
     },
     facts: [
       'Arlen and Koehler wrote it for the 1934 film Let’s Fall in Love.',
       'Eddy Duchin’s orchestra with Lew Sherwood had the major hit when the song appeared.',
       'It became a jazz and vocal favourite, recorded by Nat King Cole, Stan Getz, Oscar Peterson and Ahmad Jamal among others.',
     ],
-    sources: [JSU('letsfallinlove'), wiki('Let%27s_Fall_in_Love'), { label: 'UCSB DAHR: Victor matrix BS-81037 (Eddy Duchin)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/200015683' }],
+    sources: [JSU('letsfallinlove'), wiki('Let%27s_Fall_in_Love'), { label: 'UCSB DAHR: Victor matrix BS-81037 (Eddy Duchin)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/200015683' }, { label: 'UCSB DAHR: Victor matrix BS-78375 (Harold Arlen)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/800043137' }, { label: 'UCSB DAHR: Victor matrix BVE-81010 (George Hall)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/200015644' }],
     recordings: [
       {
         id: 'lets-fall-in-love--eddy-duchin-1934',

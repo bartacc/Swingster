@@ -339,3 +339,7 @@ Done 2026-11-17: 119 `tracks:search` queries plus 8 re-searches; no DAILY CAP or
 - `how-insensitive--stan-getz-luiz-bonfa-1963`: recorded as "Insensatez", the Portuguese original title.
 - `how-insensitive--jobim-1963`: Spotify title "Insensatez - Instrumental".
 - `upper-manhattan-medical-group--duke-ellington-dizzy-gillespie-1959`: Spotify title "U.M.M.G. (feat. Dizzy Gillespie)" (abbreviated title).
+
+## Doubts pass (Nov 2026)
+
+- **#543 Blues in the Closet:** issue confirmed. Fresh Sound's In a Cello Mood notes say the tracks first appeared on a 7-inch EP, Oscar Pettiford & His Jazz All Stars (Imperial IMP122), and SecondHandSongs gives June 1953 for the original; a forum post says the same. The day stays open (May 14 per Fresh Sound, May 31/June per others), so `1953`. Kept.

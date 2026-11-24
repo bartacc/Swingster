@@ -351,3 +351,9 @@ Evans (Moon Beams, 2:42; year only), Davis (6:43), Jarrett 1983 (5:12), Jarrett 
 Mehldau (7:18), Bennett 1992 (2:01). Left out: Chet Baker Sings (1953/1954 date conflict).
 
 Not run: nothing; every query line was searched.
+
+## Doubts pass (Nov 2026)
+
+- **#292 My Ship:** already applied (Hildegarde, Decca 68648, 1941-02-02, ahead of Kaye 02-03, Chester 02-04 and Lawrence 02-23). Confirmed.
+- **#296:** already applied. DAHR (search results) shows Decca DLA 728, Jimmy Dorsey, Los Angeles, 1937-02-26, issued on Brunswick (UK) 02423; this is earlier than Ellington/Anderson 1937-06-08. DAHR is the only source; still flagged single-source.
+- **#299 Long Ago (and Far Away):** Jo Stafford, Capitol 153, 1944-01-21 (SecondHandSongs and a 45worlds listing agree) is already the first recording, six days before the Decca duet of 01-27. No primary discography found; kept as earliest-known.

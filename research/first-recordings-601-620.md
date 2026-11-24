@@ -290,3 +290,9 @@ Per tune (matched / left out)
 - 620 (4): Raney/Brookmeyer (4:17), Wes Montgomery Trio (4:55), Webster/Zawinul (6:26), McRae/Shearing (5:04). Left out: Jane Powell soundtrack (see above), Mel Tormé and Nancy Wilson (undated).
 
 Verify exception needed: `goodbye-pork-pie-hat--mingus-lester-1963` (recorded as "Theme for Lester Young", the tune's earlier title). Spotify gives some albums a placeholder date earlier than the session (Hebb 1966-01-01, Basie 1966-01-01, McRae/Shearing 1980-01-01 and others); `tracks:verify` did not flag them.
+
+## Doubts pass (Nov 2026)
+
+- **#605 The Peacocks: first recording changed** to Jimmy Rowles with Rusty Gilder, Halcyon HAL 100 (The Special Magic of Jimmy Rowles), 1974-04 (April 7 per swingandbeyond.com; allsolos.com says April 1974). Issued in 1974: Wikipedia's Jimmy Rowles discography lists the Halcyon album under 1974 (AllMusic and Jazz Music Archives returned 403). Tune `year` set to 1974. The Getz/Rowles track lost its `isFirstRecording`. Query 605-90 looks for the Halcyon track on Spotify.
+- **#613 Weary Blues:** issue confirmed: Red Hot Jazz / Syncopated Times list the Louisiana Five's "Weary Blues" as Emerson 10116, matrix 4738, but date it to January 1920 (Wikipedia: 1919). Date conflict noted; 1919 kept as the Wikipedia date.
+- **Search results (Nov 24):** query 605-90 found no Halcyon track; only the Getz/Rowles album (already matched) and later Rowles versions. The Rowles/Gilder first recording stays off Spotify.
