@@ -17,7 +17,8 @@ Then press **Next tune**. Within a browser session, the same recording never pla
 ## Running it
 
 Requirements: Node 20+ and a **Spotify Premium** account. The Web Playback SDK only streams for
-Premium users.
+Premium users. The catalog scripts (`npm run tracks:*`) need Node 22.21+. They read `.env` when it exists,
+otherwise the credentials already set in the environment.
 
 1. Create an app at <https://developer.spotify.com/dashboard>, enable **Web Playback SDK** and
    **Web API**, and add the redirect URI `http://127.0.0.1:5173/callback`. Spotify no longer accepts
