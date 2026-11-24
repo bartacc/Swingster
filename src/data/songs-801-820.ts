@@ -1565,6 +1565,18 @@ export const songs: Song[] = [
         note: 'Played from the Henderson arrangement; the date is from a DAHR search snippet (Victor matrix PBS-09689).',
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200027629'],
       },
+      {
+        id: 'sugar-foot-stomp--schwings-2018',
+        spotifyId: '0uiXz1YOAjhKRuBexTHygO',
+        performer: 'The Schwings Band',
+        recorded: '2018-07-27',
+        dateIsRelease: true,
+        originalRelease: 'Flying Home, 2018',
+        genre: 'Swing (modern)',
+        style: 'Swing band (vocal), modern',
+        note: 'Date is Spotify release date of the band’s own original release (no web source gave a date; Bandcamp page lists the release but no dates). Assumed to be the Henderson/Oliver "Sugar Foot Stomp"; 2:45.',
+        sources: ['https://theschwingsband.bandcamp.com/music'],
+      },
     ],
   },
 

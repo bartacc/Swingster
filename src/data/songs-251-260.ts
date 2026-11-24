@@ -670,6 +670,18 @@ export const songs: Song[] = [
         note: '3:27.',
         sources: ['https://musicbrainz.org/release/a5168279-7ee5-4d8a-808c-95eb20d48ede'],
       },
+      {
+        id: 'flying-home--schwings-2018',
+        spotifyId: '1hyqOJBEHcy64MI9BEwy8N',
+        performer: 'The Schwings Band',
+        recorded: '2018-07-27',
+        dateIsRelease: true,
+        originalRelease: 'Flying Home, 2018',
+        genre: 'Swing (modern)',
+        style: 'Swing band (vocal), modern',
+        note: 'Date is Spotify release date of the band’s own original release (no web source gave a date; Bandcamp page lists the release but no dates); 2:46.',
+        sources: ['https://theschwingsband.bandcamp.com/music'],
+      },
     ],
   },
 

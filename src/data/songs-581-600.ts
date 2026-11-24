@@ -607,6 +607,18 @@ export const songs: Song[] = [
         note: 'From Interaction (5:01).',
         sources: ['https://www.jazzdisco.org/art-farmer/discography/'],
       },
+      {
+        id: 'my-little-suede-shoes--schwings-2022',
+        spotifyId: '7BlOSGBEx1W5o8Lmp5kRSK',
+        performer: 'The Schwings Band',
+        recorded: '2022-08-15',
+        dateIsRelease: true,
+        originalRelease: 'Nyan Cat, 2022',
+        genre: 'Swing (modern)',
+        style: 'Swing band (vocal), modern',
+        note: 'Date is Spotify release date of the band’s own original release (no web source gave a date; Bandcamp page lists the release but no dates); 3:34.',
+        sources: ['https://theschwingsband.bandcamp.com/music'],
+      },
     ],
   },
 

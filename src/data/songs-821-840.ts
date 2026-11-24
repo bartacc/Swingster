@@ -1088,6 +1088,18 @@ export const songs: Song[] = [
         note: '4:21.',
         sources: ['https://musicbrainz.org/release/7d0a6238-3075-4f21-b2b1-15f56090983d'],
       },
+      {
+        id: 'taint-what-you-do--schwings-2019',
+        spotifyId: '7y3TFLXiB8U1BFj6UzoRJr',
+        performer: 'The Schwings Band',
+        recorded: '2019-08-26',
+        dateIsRelease: true,
+        originalRelease: 'Tain’t What You Do, 2019',
+        genre: 'Swing (modern)',
+        style: 'Swing band (vocal), modern',
+        note: 'Date is Spotify release date of the band’s own original release (no web source gave a date; Bandcamp page lists the release but no dates); 2:54.',
+        sources: ['https://theschwingsband.bandcamp.com/music'],
+      },
     ],
   },
 

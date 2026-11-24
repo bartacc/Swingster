@@ -662,6 +662,18 @@ export const songs: Song[] = [
         note: '4:25.',
         sources: ['https://musicbrainz.org/release/ce932b16-68b1-4f10-800b-8b3dea3b37b2'],
       },
+      {
+        id: 'dinah--schwings-2020',
+        spotifyId: '685tmr5D6cGL1wXWuqeCp8',
+        performer: 'The Schwings Band',
+        recorded: '2020-11-27',
+        dateIsRelease: true,
+        originalRelease: 'Dinah, 2020',
+        genre: 'Swing (modern)',
+        style: 'Swing band (vocal), modern',
+        note: 'Date is Spotify release date of the band’s own original release (no web source gave a date; Bandcamp page lists the release but no dates). Also on the later Plazi compilation of singles; 2:30.',
+        sources: ['https://theschwingsband.bandcamp.com/music'],
+      },
     ],
   },
 

@@ -1726,6 +1726,18 @@ export const songs: Song[] = [
         style: 'Neo-traditional with strings',
         sources: [CJS('star-dust'), JS('stardust')],
       },
+      {
+        id: 'star-dust--schwings-2022',
+        spotifyId: '27GxNgq2vip1YfOCpyxuI2',
+        performer: 'The Schwings Band',
+        recorded: '2022-08-15',
+        dateIsRelease: true,
+        originalRelease: 'Nyan Cat, 2022',
+        genre: 'Swing (modern)',
+        style: 'Swing band (vocal), modern',
+        note: 'Date is Spotify release date of the band’s own original release (no web source gave a date; Bandcamp page lists the release but no dates); 4:41.',
+        sources: ['https://theschwingsband.bandcamp.com/music'],
+      },
     ],
   },
 

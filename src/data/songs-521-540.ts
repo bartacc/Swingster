@@ -1742,6 +1742,18 @@ export const songs: Song[] = [
         note: '4:52 on Spotify.',
         sources: ['https://en.wikipedia.org/wiki/Whispering_(song)'],
       },
+      {
+        id: 'whispering--schwings-2022',
+        spotifyId: '7a0SyqEwLtxMOgpW0alZmU',
+        performer: 'The Schwings Band',
+        recorded: '2022-08-15',
+        dateIsRelease: true,
+        originalRelease: 'Nyan Cat, 2022',
+        genre: 'Swing (modern)',
+        style: 'Swing band (vocal), modern',
+        note: 'Date is Spotify release date of the band’s own original release (no web source gave a date; Bandcamp page lists the release but no dates); 4:14.',
+        sources: ['https://theschwingsband.bandcamp.com/music'],
+      },
     ],
   },
 ];

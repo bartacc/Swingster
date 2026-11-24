@@ -48,12 +48,19 @@ Left out:
 ## The Schwings Band
 
 - MusicBrainz: https://musicbrainz.org/artist/556e99d5-0700-4785-b223-ee022385724c
-- Notes: Lithuanian swing band. Only two catalog tunes on MB: "Smoke Gets in Your Eyes" (on Jackfruit, MB date 2025, status unofficial; on Spotify the Jackfruit tracks are singles from 2026, so the original release date is unclear) and "Dark Eyes" (MB release "The Schwings Band feat Migloko", no date). Neither was confirmed on Spotify within the pages checked (artist album list read to offset 20 only), so both are left out.
-- Added: 1 recording
+- Notes: Lithuanian swing band. Only two catalog tunes on MB: "Smoke Gets in Your Eyes" (on Jackfruit, MB date 2025, status unofficial; on Spotify the Jackfruit tracks are singles from 2026, so the original release date is unclear) and "Dark Eyes" (MB release "The Schwings Band feat Migloko", no date). Neither was confirmed on Spotify within the pages checked (artist album list read to offset 20 only), so both are left out. Gap pass: all ~40 Spotify releases checked; these 7 added from singles/EPs missing on MB (Spotify-only; no MB durations). Tracks of Good Thing, Teisutis, Lithuanian Artillery, Something About Us were already covered via MB; Jackfruit-era singles are originals.
+- Added: 8 recordings
 
 | Tune | Track | Release | Date | Spotify | Source |
 |---|---|---|---|---|---|
 | Dark Eyes | Dark Eyes | The Schwings Band Feat. Migloko | 2016-04-13 (release) | `7yRat4uWwCImpLG8XZkwBJ` | [1](https://musicbrainz.org/release/a2c77437-cdf4-4aa0-a9f9-db0075480f85) |
+| Dinah | Dinah | Dinah | 2020-11-27 (release) | `685tmr5D6cGL1wXWuqeCp8` | [1](https://theschwingsband.bandcamp.com/music) |
+| Flying Home | Flying Home | Flying Home | 2018-07-27 (release) | `1hyqOJBEHcy64MI9BEwy8N` | [1](https://theschwingsband.bandcamp.com/music) |
+| My Little Suede Shoes | My Little Suede Shoes | Nyan Cat | 2022-08-15 (release) | `7BlOSGBEx1W5o8Lmp5kRSK` | [1](https://theschwingsband.bandcamp.com/music) |
+| Star Dust | Stardust | Nyan Cat | 2022-08-15 (release) | `27GxNgq2vip1YfOCpyxuI2` | [1](https://theschwingsband.bandcamp.com/music) |
+| Sugar Foot Stomp | Sugarfoot Stomp | Flying Home | 2018-07-27 (release) | `0uiXz1YOAjhKRuBexTHygO` | [1](https://theschwingsband.bandcamp.com/music) |
+| Tain’t What You Do | Tain't What You Do | Tain't What You Do | 2019-08-26 (release) | `7y3TFLXiB8U1BFj6UzoRJr` | [1](https://theschwingsband.bandcamp.com/music) |
+| Whispering | Whispering | Nyan Cat | 2022-08-15 (release) | `7a0SyqEwLtxMOgpW0alZmU` | [1](https://theschwingsband.bandcamp.com/music) |
 
 Left out:
 
@@ -158,7 +165,7 @@ Left out:
 
 - MusicBrainz: https://musicbrainz.org/artist/2c2ac39d-c8fb-459d-a337-a0fa5d384d6f
 - Notes: Dates are original album release dates from MusicBrainz (no session dates found; Bandcamp/other pages not readable via search). Debut 2014 album is self-titled and appears twice on MB (duplicate release groups). Spotify also has That Little Devil EP (2026), not checked/not on MB. Leader/singer is Naomi Uyama per a Swing City Radio blurb in a search result (not opened).
-- Added: 23 recordings
+- Added: 24 recordings
 
 | Tune | Track | Release | Date | Spotify | Source |
 |---|---|---|---|---|---|
@@ -171,6 +178,7 @@ Left out:
 | I Hear Music | I Hear Music | Live at the Uptown Swingout | 2019-12-20 (release) | `2sQaVWczenGPE1Hnvhu6LE` | [1](https://musicbrainz.org/release/ce932b16-68b1-4f10-800b-8b3dea3b37b2) |
 | I Let a Song Go Out of My Heart | I Let a Song Go Out of My Heart | The Devils’ Music | 2016-12-01 (release) | `1NAcJoywOMfA9kyR260cmm` | [1](https://musicbrainz.org/release/bec01336-a23e-4473-a0e7-938b272f7bb7) |
 | I’m Crazy ’Bout My Baby | I'm Crazy 'bout My Baby | Live at the Uptown Swingout | 2019-12-20 (release) | `2aLmW1bNBHJgimtCIdJKnJ` | [1](https://musicbrainz.org/release/ce932b16-68b1-4f10-800b-8b3dea3b37b2) |
+| I’m Gonna Sit Right Down and Write Myself a Letter | I'm Gonna Sit Right and Write Myself a Letter | That Little Devil EP | 2026-04-24 (release) | `6I18HXmx5nWqg5H9QIWJv5` |  |
 | If I Could Be with You (One Hour Tonight) | If I Could Be With You One Hour Tonight | Naomi & Her Handsome Devils | 2014-07-01 (release) | `2snL6ZNhfulcCxGAmfoX3t` | [1](https://musicbrainz.org/release/18d90c6c-de9e-4635-85f1-19cfc6272852) |
 | Is You Is or Is You Ain’t My Baby? | Is You Is or Is You Ain't My Baby | Naomi & Her Handsome Devils | 2014-07-01 (release) | `6dURIHYUgkYSA1mpVQKauj` | [1](https://musicbrainz.org/release/18d90c6c-de9e-4635-85f1-19cfc6272852) |
 | Isn’t It Romantic | Isn’t It Romantic | The Devils’ Music | 2016-12-01 (release) | `3hHCJpROUa9RJP3ZHKSfuP` | [1](https://musicbrainz.org/release/bec01336-a23e-4473-a0e7-938b272f7bb7) |
