@@ -194,6 +194,8 @@ request through `scripts/spotify-throttle.mjs`, shared by all running scripts:
 - a long rate-limit response stops every script instead of retrying;
 - access tokens are renewed when they expire (they last an hour);
 - a dropped connection is retried after a minute instead of ending the run;
+- when `HTTPS_PROXY` is set, a script restarts itself with `NODE_USE_ENV_PROXY=1` so Node's `fetch` uses
+  the proxy (Node 22.21+; otherwise `fetch` ignores it);
 - every track a request returns is cached, so `tracks:verify` asks Spotify only about tracks that no
   search has returned. Set `SPOTIFY_NO_CACHE=1` to check everything live.
 
