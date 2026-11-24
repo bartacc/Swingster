@@ -899,6 +899,18 @@ export const songs: Song[] = [
         style: 'Mainstream jazz',
         sources: ['https://en.wikipedia.org/wiki/Down_Home_(Zoot_Sims_album)'],
       },
+      {
+        id: 'jive-at-five--swing-shouters-2017',
+        spotifyId: '1TgZ58cSdz5Bbg2gdG9vW4',
+        performer: 'Swing Shouters',
+        recorded: '2017-05-07',
+        dateIsRelease: true,
+        originalRelease: 'Jitterbug’s Delight, 2017',
+        genre: 'Swing (modern)',
+        style: 'Small-group dance swing band, Lindy-hop repertoire (Ellington/Basie/Kansas City swing)',
+        note: '3:12.',
+        sources: ['https://musicbrainz.org/release/7d0a6238-3075-4f21-b2b1-15f56090983d'],
+      },
     ],
   },
 

@@ -437,6 +437,18 @@ export const songs: Song[] = [
         style: 'Vocal organ jazz',
         sources: ['https://en.wikipedia.org/wiki/You%27re_Driving_Me_Crazy_(album)'],
       },
+      {
+        id: 'youre-driving-me-crazy--swing-shouters-2019',
+        spotifyId: '4pzoXUfoRrmh4FxsHJIbeL',
+        performer: 'Swing Shouters',
+        recorded: '2019-06-14',
+        dateIsRelease: true,
+        originalRelease: 'Tailor Made, 2019',
+        genre: 'Swing (modern)',
+        style: 'Small-group dance swing band, Lindy-hop repertoire (Ellington/Basie/Kansas City swing)',
+        note: '3:51.',
+        sources: ['https://musicbrainz.org/release/6ae4ee2c-9b50-4436-9f3a-1f8fbd26cf87'],
+      },
     ],
   },
 
