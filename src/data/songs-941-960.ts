@@ -9,6 +9,8 @@
 //   credited artists and track length. Spotify's own release dates are reissue dates and are never used
 //   as recording dates. #958 has no match; see
 //   "Spotify matching" in research/first-recordings-941-960.md.
+// - Doubts pass (Nov 2026): dates and first recordings of #946, #947, #950, #951, #953, #954, #956 and #958 rechecked;
+//   see "Doubts pass (Nov 2026)" in research/first-recordings-941-960.md.
 
 import type { Song } from '../catalog.ts';
 import { wiki } from './helpers.ts';
@@ -360,14 +362,18 @@ export const songs: Song[] = [
       performer: 'Carl Ravell and His Orchestra',
       recorded: '1937-06-04',
       certainty: 'earliest-known',
-      note: 'Wikipedia: Ravell’s session of 4 June 1937 was “the earliest recording of the song”, though unclear whether it was the first released; the earliest popular versions were Guy Lombardo and Gus Arnheim in 1937.',
+      note: 'Wikipedia: Ravell’s session of 4 June 1937 was “the earliest recording of the song”, though unclear whether it was the first released; the earliest popular versions were Guy Lombardo and Gus Arnheim in 1937. A 45worlds listing confirms the session (New York, 1937-06-04, matrix 21224-2) and shows it was issued on Perfect 7-08-07 (August 1937). The next dated versions are Henry King (DAHR Decca 62255, 1937-06-14) and Jimmy Ray (07-09). Not matched on Spotify.',
     },
     facts: [
       'Fred Astaire sang it on his radio show The Packard Hour before it was recorded or published, according to a writer on the show.',
       'Jimmy Dorsey’s rhythm-and-blues-flavored remake, recorded on 11 November 1956, reached No. 2 on the pop chart in 1957, the biggest big-band hit of the early rock and roll years.',
       'Dorsey died of lung cancer less than two months after the record hit.',
     ],
-    sources: [{ label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-9/sorare.htm' }, wiki('So_Rare')],
+    sources: [
+      { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-9/sorare.htm' }, wiki('So_Rare'),
+      { label: '45worlds: Perfect 7-08-07 (Ravell, matrix 21224-2)', url: 'https://www.45worlds.com/78rpm/record/70807us' },
+      { label: 'UCSB DAHR: Decca matrix 62255 (Henry King, 1937-06-14)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000290368' },
+    ],
     recordings: [
       {
         id: 'so-rare--jimmy-dorsey-1956',
@@ -463,7 +469,7 @@ export const songs: Song[] = [
         originalRelease: 'Columbia (78)',
         genre: 'Swing',
         style: 'Big band',
-        note: 'Year only: search snippets give 20 May and 10 June 1941, which conflict.',
+        note: 'Year only. DAHR (Columbia matrix CO30509, issued as Columbia 36296) gives 20 May 1941, but a 45worlds listing says 10 June 1941 and appears to have swapped its dates with the neighbouring matrix, so the day stays open.',
         sources: ['https://en.wikipedia.org/wiki/You_Made_Me_Love_You_(I_Didn%27t_Want_to_Do_It)'],
       },
       {
@@ -589,6 +595,18 @@ export const songs: Song[] = [
         note: 'Brunswick matrix B18832-1, one of Ella Fitzgerald’s earliest records. SecondHandSongs gives only “April 1936”; the two discographies agree on 17 March. Spotify track is on a Teddy Wilson compilation (3:15), album provenance not documented.',
         sources: ['https://jazzdisco.org/teddy-wilson/catalog'],
       },
+      {
+        id: 'all-my-life--fats-waller-1936',
+        spotifyId: '5ETqZZ83CkqPHfV6uYMnrm',
+        performer: 'Fats Waller and His Rhythm',
+        recorded: '1936-04-08',
+        location: 'New York',
+        originalRelease: 'Victor 25296 (78)',
+        genre: 'Swing',
+        style: 'Small-band swing with vocal',
+        note: 'DAHR matrix BS-101189. The Spotify track is titled “All of My Life” (Milestones of a Jazz Legend – Fats Waller, Vol. 5, 2:48) and credits Sam Stept and Sidney Mitchell, the writers of this song; Waller recorded the song only once, so the match is likely but the album’s provenance is not documented.',
+        sources: ['https://adp.library.ucsb.edu/index.php/objects/refer/23553'],
+      },
     ],
   },
 
@@ -605,7 +623,7 @@ export const songs: Song[] = [
       performer: 'King Cole Trio',
       recorded: '1943-11-30',
       certainty: 'earliest-known',
-      note: 'Wikipedia: recorded for Capitol at C.P. MacGregor Studios, Hollywood, 30 November 1943, Johnny Mercer producing. No source calls it the first recording. JazzStandards.com lists 1944 (the release).',
+      note: 'Wikipedia: recorded for Capitol at C.P. MacGregor Studios, Hollywood, 30 November 1943, Johnny Mercer producing; issued as Capitol 154 on 14 April 1944, which is why JazzStandards.com says 1944. The session date is not in dispute. No source calls it the first recording.',
     },
     facts: [
       'Cole based it on a folk tale his preacher father used in a sermon, about a buzzard who gives other animals rides and then eats them.',
@@ -743,7 +761,7 @@ export const songs: Song[] = [
       performer: 'Duke Ellington and His Orchestra (Adelaide Hall, vocal)',
       recorded: '1927-10-26',
       certainty: 'earliest-known',
-      note: 'Victor 21137, matrix BVE-39370-1, 26 October 1927 (discography entries; location New York or Camden NJ is disputed). Wikipedia calls it a 1927 song credited to Ellington, Bubber Miley and Rudy Jackson. No source calls it the first; earlier versions were not found.',
+      note: 'Victor 21137, matrix BVE-39370-1, 26 October 1927 (discography entries; location New York or Camden NJ is disputed). Wikipedia calls it a 1927 song credited to Ellington, Bubber Miley and Rudy Jackson. The date is confirmed by DAHR and its Victor date list; only the place is disputed (Camden per DAHR, New York in one Fitt Collection entry, which another Fitt note calls unconfirmed). No source calls it the first; earlier versions were not found.',
     },
     facts: [
       'Wikipedia credits Ellington, Bubber Miley and Rudy Jackson and associates the song with vocalist Adelaide Hall.',
@@ -762,7 +780,7 @@ export const songs: Song[] = [
         genre: 'Early jazz',
         style: 'Early jazz, jungle style with wordless vocal',
         isFirstRecording: true,
-        note: 'DAHR gives Camden; one Fitt Collection entry says New York. Spotify is a single credited Duke Ellington and Adelaide Hall (3:14); album provenance not documented.',
+        note: 'DAHR gives Camden, the better-supported place; one Fitt Collection entry says New York. Spotify is a single credited Duke Ellington and Adelaide Hall (3:14); album provenance not documented.',
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/800013629'],
       },
       {
@@ -795,15 +813,31 @@ export const songs: Song[] = [
       performer: 'The Rounders',
       recorded: '1929-04-26',
       certainty: 'earliest-known',
-      note: 'SecondHandSongs lists The Rounders (US) as first recording, 26 April 1929 (as quoted in a search result; not independently confirmed). Cliff Edwards recorded it for Columbia on 28 May 1929.',
+      note: 'DAHR: Victor matrix BVE-50576, The Rounders (Norman Bennett, tenor vocal), recorded 1929-04-26, issued on Victor 22002 in August 1929; SecondHandSongs also lists it as the first recording. Next come Sam Lanin for Harmony (1929-05-24), Cliff Edwards for Columbia (1929-05-28, DAHR W148563) and B. A. Rolfe for Edison (1929-06-07); the film opened on 1929-07-20.',
     },
     facts: [
       'Wikipedia: Gus Arnheim, Earl Burtnett and Cliff Edwards all had hits with it in 1929.',
       'Arthur Freed later built the 1952 film Singin’ in the Rain around his and Brown’s back catalog; Gene Kelly’s puddle dance ranked third on AFI’s 100 Years…100 Songs.',
       'The chorus has an unusual form; the song entered the US public domain on January 1, 2025.',
     ],
-    sources: [{ label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-9/singinintherain.htm' }, wiki('Singin%27_in_the_Rain_(song)')],
+    sources: [
+      { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-9/singinintherain.htm' }, wiki('Singin%27_in_the_Rain_(song)'),
+      { label: 'UCSB DAHR: Victor matrix BVE-50576 (The Rounders)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/800023787' },
+    ],
     recordings: [
+      {
+        id: 'singin-in-the-rain--the-rounders-1929',
+        spotifyId: '7eciHFyCWCFDEoZTWbeOdj',
+        performer: 'The Rounders',
+        recorded: '1929-04-26',
+        location: 'New York',
+        originalRelease: 'Victor 22002 (78)',
+        genre: 'Early jazz',
+        style: 'Dance band with vocal',
+        isFirstRecording: true,
+        note: 'DAHR matrix BVE-50576. Matched by title, artist and length (2:44); the Spotify single is dated 1929-04-11, a placeholder earlier than the session, and its provenance is not documented, so treat as moderately sure.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/800023787'],
+      },
       {
         id: 'singin-in-the-rain--annette-hanshaw-1929',
         spotifyId: '1xhCGqtHiCn0l2Af5xHx4h',
@@ -918,7 +952,7 @@ export const songs: Song[] = [
       performer: 'Guy Lombardo and His Royal Canadians',
       recorded: '1928-11-10',
       certainty: 'earliest-known',
-      note: 'Chicago, 10 November 1928, Columbia 1628-D (Canadian Songwriters Hall of Fame, via search result). Lillie Delk Christian with Louis Armstrong recorded it for OKeh on 1928-12-12 (DAHR). No source calls Lombardo’s the first; Brunswick sides by Carmen Lombardo and Lew White exist but were undated.',
+      note: 'Chicago, 10 November 1928, Columbia 1628-D (Canadian Songwriters Hall of Fame, via search result). Lillie Delk Christian with Louis Armstrong recorded it for OKeh on 1928-12-12 (DAHR). No source calls Lombardo’s the first; Brunswick sides by Carmen Lombardo and Lew White exist but were undated. Doubts pass: the Spotify track could not be tied to the 1928 session (Lombardo remade the tune for Victor in 1936 and Decca later), see the research file.',
     },
     facts: [],
     sources: [{ label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-9/sweetheartsonparade.htm' }],
@@ -1024,8 +1058,34 @@ export const songs: Song[] = [
       { label: 'UCSB DAHR: Berliner matrix 899', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000148272' },
       { label: 'Tinfoil.com: Cylinder of the Month (Edison 2202)', url: 'https://tinfoil.com/cm-1212.htm' },
     ],
-    // No Spotify match: Diamond Four (1897) is not on Spotify; Lombardo 1947 and Ellington hits have no documented provenance or date.
-    recordings: [],
+    // Diamond Four (1897) is not on Spotify; the Lombardo hits have no documented provenance; the Crosby 1947 query found nothing.
+    recordings: [
+      {
+        id: 'auld-lang-syne--don-redman-1938',
+        spotifyId: '78VVBdsGVTIOF19VPr3lzV',
+        performer: 'Don Redman and His Orchestra',
+        recorded: '1938-12-06',
+        location: 'Victor Studio 2, New York',
+        originalRelease: 'Bluebird B-10095 (78, 1939-01-11)',
+        genre: 'Swing',
+        style: 'Swing big band with band vocal',
+        note: 'DAHR matrix BS-030356, take 1, arranged by Redman. Spotify 2:34 on “Sweet Sue, Just You (In Chronological Order 1937-1939)”; Redman made no other recording of the tune that DAHR lists, but the album’s provenance is not documented.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200035026', 'https://adp.library.ucsb.edu/index.php/objects/refer/58744'],
+      },
+      {
+        id: 'auld-lang-syne--duke-ellington-1962',
+        spotifyId: '3ST9nLlYx7MgDhLSfEapkH',
+        performer: 'Duke Ellington and His Orchestra',
+        personnel: 'Duke Ellington, piano; Cootie Williams, trumpet; Cat Anderson, trumpet; Roy Burrowes, trumpet; Lawrence Brown, trombone; Buster Cooper, trombone; Chuck Connors, trombone; Johnny Hodges, alto saxophone; Paul Gonsalves, tenor saxophone; Harry Carney, baritone saxophone; Russell Procope; Jimmy Hamilton; Ernie Shepard, bass; Sam Woodyard, drums',
+        recorded: '1962-12-29',
+        location: 'Fine Recording Studios, New York',
+        originalRelease: 'Recollections of the Big Band Era (Atlantic SD 1665, 1974)',
+        genre: 'Swing',
+        style: 'Big band',
+        note: 'Mosaic’s Reprise sessions discography lists it as take 3387-3/7 from the 1962-12-29 session, first issued on Atlantic SD 1665; MusicFactsDB gives the same date and first release. Spotify 2:19 on the 1982 reissue of that album. The line-up is the one both sources list; Mosaic also names Ray Nance, whom MusicFactsDB leaves out.',
+        sources: ['https://www.mosaicrecords.com/duke-ellington-reprise-sessions-mosaic-records/', 'https://musicfactsdb.com/Recording/Index/1224639'],
+      },
+    ],
   },
 
   // ───────────────────────────── 959. Heat Wave ─────────────────────────────

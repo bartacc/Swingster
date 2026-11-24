@@ -313,3 +313,7 @@ Per tune (matched / left out)
 - 600 (4): Henry Red Allen 1935-11-08 (Henry Allen Collection Vol. 3, 3:04), Guy Lombardo 1935-10-11 (Enjoy Yourself, MCA hits set, 3:14; moderate), Bing Crosby 1935-11-12 (Centennial Anthology single version, 3:11), Albert Ammons 1946-07-02 (Complete Jazz Series 1939-1946, 2:31; the track title carries the date). Left out: Jack Jackson (only a later live recording), Bowlly/Noble and Little Ramblers (no hit), Three Sounds (two different recordings on Blue Genes 3:40 and Standards 4:38, and the sources disagree on the session, so the right one cannot be told).
 
 Verify exception needed: `you-must-believe-in-spring--jacques-revaux-1967` (the song was recorded as "Chanson de Maxence", its French original).
+
+## Doubts pass (Nov 2026)
+
+#583 keeps Louis Prima's medley track "Just a Gigolo / I Ain't Got Nobody" (0NI42v4l2AxIbgoIrWKiBU); #415 gave it up. The note says it is used for this tune only. The tune has seven other recordings, so no further query is needed.

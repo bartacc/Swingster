@@ -943,7 +943,7 @@ export const songs: Song[] = [
         originalRelease: 'Prestige LP 7094 (July 1957)',
         genre: 'Hard bop',
         style: 'Classic first quintet',
-        note: 'Cookin’ with the Miles Davis Quintet; the track runs on into “When Lights Are Low” (13:02).',
+        note: 'Cookin’ with the Miles Davis Quintet; the Spotify track is the medley “Tune Up / When Lights Are Low” (13:02) and is used for this tune only (not for #349).',
         sources: ['https://en.wikipedia.org/wiki/Cookin%27_with_the_Miles_Davis_Quintet'],
       },
       {

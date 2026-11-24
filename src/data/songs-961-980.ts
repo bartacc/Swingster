@@ -5,6 +5,7 @@
 //   paraphrased from Wikipedia articles and, where noted, DAHR or discographies. ClassicJazzStandards.com has
 //   no page for any tune in this batch.
 // - Recording dates are ORIGINAL session dates, never reissue dates; where only a year was found it is a year.
+// - Doubts pass (Nov 2026): #963, #965, #978 and #980 dates rechecked; see research/first-recordings-961-980.md.
 // - Spotify matching was done on 2026-11-23 with `tracks:search`. The first-recording lines ran first; the daily
 //   cap then stopped the search, and the remaining candidate lines ran later the same day. Only candidates with
 //   a sourced date (a session date, a year, or the original release year) were used.
@@ -197,7 +198,7 @@ export const songs: Song[] = [
       performer: 'Original Broadway cast of How to Succeed in Business Without Really Trying',
       recorded: '1961-10-22',
       certainty: 'earliest-known',
-      note: 'The 1961 original cast album is the earliest recording found, recorded on 1961-10-22 per a cast-album database (snippet; AllMusic gives 10-14). It won the Grammy for Best Musical Theatre Album.',
+      note: 'The 1961 original cast album is the earliest recording found, recorded on 1961-10-22 at Webster Hall (the Cast Albums database and library catalogue records agree; only AllMusic says 10-14, the show’s opening night). It won the Grammy for Best Musical Theatre Album.',
     },
     facts: [
       'The musical is based on Shepherd Mead’s 1952 satirical bestseller and was developed by Abe Burrows and Frank Loesser.',
@@ -219,8 +220,8 @@ export const songs: Song[] = [
         genre: 'Other',
         style: 'Broadway cast recording',
         isFirstRecording: true,
-        note: 'Robert Morse sings it to himself in the executive washroom mirror. The day is from a cast-album database (snippet); AllMusic gives October 14.',
-        sources: ['https://castalbums.org/releases/502'],
+        note: 'Robert Morse sings it to himself in the executive washroom mirror. The day, 22 October, is given by the Cast Albums database and by library catalogue records; only AllMusic gives October 14.',
+        sources: ['https://castalbums.org/releases/502', 'https://lib.ecu.edu/catalog-preview/catalog/2657625'],
       },
       {
         id: 'i-believe-in-you--gary-mcfarland-1961',
@@ -403,12 +404,13 @@ export const songs: Song[] = [
         id: 'pinetops-boogie-woogie--louis-jordan-1950',
         spotifyId: '4NQ4KUWXRhmAyepz3Lsztp',
         performer: 'Louis Jordan and His Tympany Five',
-        recorded: '1950',
-        originalRelease: 'Decca (78)',
+        recorded: '1941-01-24',
+        location: 'New York',
+        originalRelease: 'Decca 8525 (78)',
         genre: 'Swing',
         style: 'Jump blues',
-        note: 'Doubtful date: Wikipedia gives 1950, but a discography listing (not cited) gives 1941-01-24 on Decca 8525.',
-        sources: ['https://en.wikipedia.org/wiki/Pine_Top%27s_Boogie_Woogie'],
+        note: 'DAHR: Decca matrix 68621, “Pinetop’s boogie woogie (Instrumental)”, recorded 1941-01-24 in New York and issued on Decca 8525 (coupled with “T-Bone Blues”); Wikipedia’s 1950 is wrong. Spotify track “Pinetop’s Boogie Woogie – Original” (2:56) is on a Jordan hits compilation, so its match to this session is likely but not proven.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000296734', 'https://adp.library.ucsb.edu/index.php/objects/refer/315461'],
       },
       {
         id: 'pinetops-boogie-woogie--blind-willie-mctell-1949',
@@ -1382,7 +1384,7 @@ export const songs: Song[] = [
       performer: 'Tiny Grimes Quintet (Charlie Parker, alto saxophone)',
       recorded: '1944-09-15',
       certainty: 'earliest-known',
-      note: 'Jazzdisco and Plosin give 1944-09-15 at WOR Studios, New York, for Savoy (matrix S5713); Wikipedia’s Immortal Charlie Parker article gives the 14th in one place. Allsolos.com credits the tune to Grimes; JazzStandards.com credits Parker.',
+      note: 'Jazzdisco and Plosin give 1944-09-15 at WOR Studios, New York, for Savoy (matrix S5713), and other discographies agree; the 14th that Wikipedia’s Immortal Charlie Parker article gives in one place is an outlier. Allsolos.com credits the tune to Grimes; JazzStandards.com credits Parker.',
     },
     facts: [
       'It is a contrafact on the chord changes of Gershwin’s “I Got Rhythm”.',
@@ -1407,7 +1409,7 @@ export const songs: Song[] = [
         genre: 'Bebop',
         style: 'Early bebop',
         isFirstRecording: true,
-        note: 'Charlie Parker’s first record date as a leader’s sideman for Savoy. Wikipedia gives the 14th in one place; discographies give the 15th.',
+        note: 'Charlie Parker’s first record date as a leader’s sideman for Savoy. Jazzdisco, Plosin and other discographies agree on the 15th; Wikipedia’s 14th in one place is an outlier.',
         sources: ['https://jazzdisco.org/savoy-records/catalog-78-rpm-500-600-series'],
       },
     ],
@@ -1565,12 +1567,14 @@ export const songs: Song[] = [
         id: 'wham--teddy-wilson-1939',
         spotifyId: '3seefTvDBCStc6ABeaapjq',
         performer: 'Teddy Wilson and His Orchestra',
+        personnel: 'Teddy Wilson, piano; Ben Webster, tenor saxophone; Doc Cheatham, trumpet; Harold Baker, trumpet; Albert Casey, guitar; Al Hall, bass; J. C. Heard, drums',
         recorded: '1939-12-11',
-        originalRelease: 'Brunswick (78)',
+        location: 'New York',
+        originalRelease: 'Columbia 35354 (78)',
         genre: 'Swing',
-        style: 'Small-group swing',
-        note: 'Date from the track title on the Classics compilation (12-11-39); no discography page was read.',
-        sources: ['https://www.jazzstandards.com/compositions-9/wham.htm'],
+        style: 'Big band',
+        note: 'Jazzdisco’s Teddy Wilson catalog lists “Wham (Re-Bop-Boom-Bam)” (matrix 25735-1) at the session of 1939-12-11, issued on Columbia 35354 with J. C. Heard on the vocal; this also agrees with the date in the Classics track title.',
+        sources: ['https://jazzdisco.org/teddy-wilson/catalog'],
       },
     ],
   },

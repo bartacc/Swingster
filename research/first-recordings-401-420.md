@@ -426,3 +426,9 @@ Done 2026-11-15: one throttled `tracks:search` run of 150 query lines (all compl
 First-recording challenges: none in this batch; the tune-level first recordings stand as set in the sweep (403 Dolmetsch and 420 Tibbett; only Tibbett is on Spotify). Wikipedia pages fetched this run: My Blue Heaven (song), Sinatra's Swingin' Session!!!, Only You (Connick); the Tormé album title guess returned 404.
 
 `tracks:verify` flags accepted: `white-christmas--bing-crosby-1947` (Spotify shows a placeholder album date 1945-01-01; the track is the 1947 re-recording), `raincheck--art-farmer-1962` (Spotify spells "Rain Check"), `santa-claus-is-coming-to-town--frank-sinatra-1947` (Spotify spells "Comin'").
+
+## Doubts pass (Nov 2026)
+
+#415 I Ain't Got Nobody: Louis Prima's track "Just a Gigolo / I Ain't Got Nobody" (0NI42v4l2AxIbgoIrWKiBU) was also used for #583 Just a Gigolo. #583 keeps it, as the medley's lead title, and it is removed here. Separate non-medley versions are queried: Fats Waller and His Rhythm (DAHR BS-88777, 1935-03-06), Ruth Etting (Columbia W144952, 1927-11-15), Fats Waller solo (Victor BS-010656, 1937-06-11) and Marion Harris (1921, the first recording, year only). #415 now has one recording (Art Tatum 1934) until the results arrive.
+
+**Results of the queries:** added Fats Waller and His Rhythm 1935-03-06 (DAHR BS-88777, Victor 25026; Milestones of a Jazz Legend Vol. 3, 2:54) and Fats Waller solo 1937-06-11 (DAHR BS-010656, Victor 25631; Milestones Vol. 7, 3:10). Left out: Ruth Etting (the 3:14 hits are labelled "recorded 1928" and the 2:40 ones "recorded 1926", none clearly Columbia 1312-D of 1927-11-15); Marion Harris (a hit is labelled "Recorded April 1920", which conflicts with Wikipedia's 1921, plus a 1923 Brunswick remake, so no exact session). #415 now has 3 recordings.

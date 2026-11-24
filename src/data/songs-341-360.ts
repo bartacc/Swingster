@@ -11,6 +11,8 @@
 //   `dateIsRelease` marks an original release date. Candidates without a confident match were left out; see
 //   "Spotify matching" in research/first-recordings-341-360.md.
 // - On 2026-11-14 #341's first-recording session was dated to 1950-04-26 (jazzdisco.org).
+// - Doubts pass (Nov 2026): Miles Davis's "Tune Up / When Lights Are Low" track now belongs to #652 Tune Up only;
+//   #349 has no replacement (the one query hit, a BBC Maida Vale set, could not be tied to the 1936 session).
 
 import type { Song } from '../catalog.ts';
 
@@ -639,6 +641,7 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-3/whenlightsarelow.htm' },
       { label: 'UCSB DAHR: Victor matrix BS-041406 (Hampton)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/200039311' },
     ],
+    // Davis Quintet medley track moved to #652 Tune Up (doubts pass, Nov 2026).
     recordings: [
       {
         id: 'when-lights-are-low--lionel-hampton-1939',
@@ -660,18 +663,6 @@ export const songs: Song[] = [
         originalRelease: 'Prestige PRLP 161 (Blue Haze)',
         genre: 'Bebop',
         style: 'Early Prestige quartet',
-        sources: ['https://www.jazzdisco.org/miles-davis/discography/'],
-      },
-      {
-        id: 'when-lights-are-low--miles-davis-quintet-1956',
-        spotifyId: '6rJ1SneeD09ovx3sBVlTxB',
-        performer: 'Miles Davis Quintet',
-        personnel: 'Miles Davis, trumpet; John Coltrane, tenor saxophone; Red Garland, piano; Paul Chambers, bass; Philly Joe Jones, drums',
-        recorded: '1956-10-26',
-        originalRelease: 'Prestige PRLP 7094 (Cookin’ with the Miles Davis Quintet)',
-        genre: 'Hard bop',
-        style: 'First Great Quintet',
-        note: 'Played as a medley with “Tune-Up” (13:02).',
         sources: ['https://www.jazzdisco.org/miles-davis/discography/'],
       },
       {

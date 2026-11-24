@@ -7,6 +7,7 @@
 // - Recording dates are ORIGINAL session dates, never reissue dates. They come from Wikipedia song/album
 //   articles and the UCSB Discography of American Historical Recordings (DAHR). Where only a year is known,
 //   `recorded` is the year and the note says so.
+// - Doubts pass (Nov 2026): #983 and #994 rechecked; see research/first-recordings-981-1000.md.
 // - Spotify matching was done on 2026-11-23 with `npm run tracks:search` (127 queries in two runs). Only tracks
 //   whose artist, session or year agree with a sourced candidate were added; the rest are listed under "Spotify
 //   matching" in research/first-recordings-981-1000.md. Year-only dates are marked in each recording's note.
@@ -214,7 +215,7 @@ export const songs: Song[] = [
       performer: 'George Gershwin (piano solo)',
       recorded: '1926-11-12',
       certainty: 'earliest-known',
-      note: 'Columbia matrix W142932, issued on Columbia 812-D according to a DAHR search result (the DAHR page itself gave 403 and was not read). Franklyn Baur’s Victor BVE-37119 (1926-12-10) may be unissued, and Baur and Virginia Rea’s Brunswick E20842 (1926-11-30) is later and not confirmed as issued. Gertrude Lawrence’s London recording is dated only 1927.',
+      note: 'Columbia matrix W142932, take date 1926-11-12, issued on Columbia 812-D (coupled with “Someone to Watch Over Me”): both DAHR’s matrix page and its Columbia 812-D release page say so, as seen in search results (the pages themselves return 403). IMSLP’s list of Gershwin’s recorded performances independently gives “Maybe, November 1926” as a solo disc, without a day or label. Franklyn Baur’s Victor BVE-37119 (1926-12-10) may be unissued, and Baur and Virginia Rea’s Brunswick E20842 (1926-11-30) is later and not confirmed as issued. Gertrude Lawrence’s London recording is dated only 1927.',
     },
     facts: [
       'In the Oh, Kay! synopsis, “Maybe” is sung by Jimmy and Kay in Act I, when Kay has to stay the night in Jimmy’s room.',
@@ -225,6 +226,8 @@ export const songs: Song[] = [
       wiki('Oh,_Kay!', 'Wikipedia: Oh, Kay!'),
       { label: 'UCSB DAHR: Columbia matrix W142932 (George Gershwin, search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000032690' },
       { label: 'UCSB DAHR: Ira Gershwin', url: 'https://adp.library.ucsb.edu/index.php/mastertalent/detail/102148/Gershwin_Ira' },
+      { label: 'UCSB DAHR: Columbia 812-D', url: 'https://adp.library.ucsb.edu/index.php/objects/refer/194412' },
+      { label: 'IMSLP: List of recorded performances by George Gershwin', url: 'https://imslp.org/wiki/List_of_recorded_performances_by_George_Gershwin' },
     ],
     recordings: [
       {
@@ -238,9 +241,11 @@ export const songs: Song[] = [
         genre: 'Early jazz',
         style: 'Piano solo',
         isFirstRecording: true,
-        note: 'Columbia matrix W142932, issued on Columbia 812-D according to a DAHR search result (the DAHR page itself returned 403 and was not read). The Spotify track is from a Naxos Gershwin Plays Gershwin compilation (3:17); its match to this session is likely but not proven.',
+        note: 'Columbia matrix W142932, issued on Columbia 812-D (DAHR matrix and release pages, seen in search results; IMSLP’s Gershwin recordings list independently gives November 1926). The Spotify track is from a Naxos Gershwin Plays Gershwin compilation (3:17); its match to this session is likely but not proven.',
         sources: [
           'https://adp.library.ucsb.edu/index.php/matrix/refer/2000032690',
+          'https://adp.library.ucsb.edu/index.php/objects/refer/194412',
+          'https://imslp.org/wiki/List_of_recorded_performances_by_George_Gershwin',
         ],
       },
     ],
@@ -1049,7 +1054,7 @@ export const songs: Song[] = [
     id: 'harvard-blues',
     rank: 994,
     title: 'Harvard Blues',
-    year: 1942,
+    year: 1941,
     music: ['Count Basie', 'Tab Smith'],
     lyrics: ['George Frazier'],
     origin: 'Blues written for the Count Basie band, with lyrics by the Harvard-educated writer George Frazier; sung by Jimmy Rushing.',
@@ -1058,7 +1063,7 @@ export const songs: Song[] = [
       performer: 'Count Basie and His Orchestra (Jimmy Rushing, vocal)',
       recorded: '1941-11-17',
       certainty: 'earliest-known',
-      note: 'Okeh 6564, recorded in New York with John Hammond producing, per discography listings found by web search (not fetched directly). JazzStandards.com dates the tune 1942. No source says outright that this was the first recording.',
+      note: 'DAHR lists Columbia matrix 31768, “Harvard blues”, Count Basie Orchestra and Jimmy Rushing, recorded 1941-11-17 (issued on Okeh 6564); Wikipedia’s Don Byas article also gives November 17, 1941. JazzStandards.com dates the tune 1942. No source says outright that this was the first recording.',
     },
     facts: [
       'George Frazier, a Harvard graduate of 1932, wrote the lyric; Basie and arranger Tab Smith composed the tune.',
@@ -1069,21 +1074,25 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-9/harvardblues.htm' },
       { label: 'Harvard Magazine: Jimmy Rushing sings the Harvard Blues', url: 'https://www.harvardmagazine.com/2002/09/i-love-my-vincent-baby-html' },
       wiki('Jimmy_Rushing', 'Wikipedia: Jimmy Rushing'),
+      wiki('Don_Byas', 'Wikipedia: Don Byas'),
+      { label: 'UCSB DAHR: Count Basie (matrix 31768)', url: 'https://adp.library.ucsb.edu/index.php/mastertalent/detail/103042/Basie_Count' },
     ],
     recordings: [
       {
         id: 'harvard-blues--count-basie-1941',
         spotifyId: '7ukuPDv9BL0DIXkGZDgLyG',
         performer: 'Count Basie and His Orchestra (Jimmy Rushing, vocal)',
-        recorded: '1941',
+        recorded: '1941-11-17',
         location: 'New York',
         originalRelease: 'Okeh 6564 (78)',
         genre: 'Swing',
         style: 'Swing big band, blues',
         isFirstRecording: true,
-        note: 'Harvard Magazine dates the first recording to late 1941; the exact date 1941-11-17 appears only in discography search snippets, so only the year is given here. Spotify track is the 2000 remaster on Swinging the Blues (3:17).',
+        note: 'Columbia matrix 31768, issued on Okeh 6564; Don Byas takes the tenor solo. Spotify track is the 2000 remaster on Swinging the Blues (3:17).',
         sources: [
           'https://www.harvardmagazine.com/2002/09/i-love-my-vincent-baby-html',
+          'https://adp.library.ucsb.edu/index.php/mastertalent/detail/103042/Basie_Count',
+          'https://en.wikipedia.org/wiki/Don_Byas',
         ],
       },
     ],

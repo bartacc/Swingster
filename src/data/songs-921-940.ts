@@ -9,6 +9,8 @@
 //   spotifyId was matched to the session by album, credited artists and track length. Spotify's own release
 //   dates are reissue dates and are never used as recording dates. Candidates without a confident match
 //   were left out; see "Spotify matching" in research/first-recordings-921-940.md.
+// - Doubts pass (Nov 2026): #938 Mambo Inn rechecked and still has no dated first recording; #940 Porter date conflict
+//   resolved (see research/first-recordings-921-940.md).
 
 import type { Song } from '../catalog.ts';
 
@@ -1324,7 +1326,7 @@ export const songs: Song[] = [
       performer: 'Paul Whiteman and His Orchestra (Johnny Hauser and Peggy Healy, vocal)',
       recorded: '1934-10-26',
       certainty: 'earliest-known',
-      note: 'From a Victor card seen via search (BS-84772, release 1934-11-19). Wikipedia’s song article dates Cole Porter’s own voice-and-piano record 1934-11-26, which would be later; a secondary source said Porter’s was the same day as Whiteman’s, unverified.',
+      note: 'DAHR: Victor matrix BS-84772, recorded 1934-10-26, issued on Victor 24769 (release 1934-11-19). Cole Porter’s own voice-and-piano record (BVE-84901, Victor 24766) is dated the same day in DAHR; Wikipedia’s 1934-11-26 cannot be right, because Victor 24766 was released on 1934-11-07. The two sessions are on the same day; Whiteman stays first because his matrix number is lower (BS-84772 against BVE-84901), which is inference only. Porter’s record is not matched on Spotify.',
     },
     facts: [
       'Porter reportedly wrote it in Paris at Le Boeuf sur le Toit, playing a rhyming word game of superlatives with Lela Emery.',
@@ -1334,6 +1336,9 @@ export const songs: Song[] = [
     sources: [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-9/yourethetop.htm' },
       { label: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/You%27re_the_Top' },
+      { label: 'UCSB DAHR: Victor matrix BS-84772 (Whiteman)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/200017999' },
+      { label: 'UCSB DAHR: Victor matrix BVE-84901 (Cole Porter)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/200018028' },
+      { label: 'UCSB DAHR: Victor 24766 (Porter, released 1934-11-07)', url: 'https://adp.library.ucsb.edu/index.php/objects/refer/22544' },
     ],
     recordings: [
       {

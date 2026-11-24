@@ -370,3 +370,8 @@ Done 2026-11-23 in two runs: the first stopped at the shared daily cap after 35 
 - 999: O'Day, Sinatra 1957, Dearie, Whiting, Ella 1961, Sinatra/Basie, Peggy Lee (all year only). Left out: Hall and Lombardo (DAHR dates without URLs), Cavallaro.
 - 1000: Tony Martin, Modernaires, Ink Spots (1946, year only, compilation tracks, less certain), Hartman 1959. Left out: Freddy Martin (undated), Platters, Robbins (not jazz), Rayburn (not found).
 - Tunes with no match from either run: none. 989 and 984 have only French/Christmas versions.
+
+## Doubts pass (Nov 2026)
+
+- **#983 Maybe: first recording kept; second source found for the date only.** Gershwin's solo, Columbia W142932, 1926-11-12, issued on Columbia 812-D (coupled with "Someone to Watch Over Me"). Both DAHR pages (matrix and release 812-D, seen in search results; pages return 403) agree. IMSLP's list of Gershwin's recordings independently gives "Maybe, November 1926" as a solo disc (no day, no label). The 812-D issue still rests on DAHR; no non-DAHR source gives the number. Sources added to the data.
+- **#994 Harvard Blues: session day found.** DAHR (via the Count Basie talent page) lists Columbia matrix 31768, Count Basie Orchestra with Jimmy Rushing, 1941-11-17 (issued on Okeh 6564); Wikipedia's Don Byas article also says November 17, 1941. `recorded` is now 1941-11-17 and the tune `year` lowered from 1942 to 1941 to match the first recording.

@@ -9,6 +9,8 @@
 // - Spotify matching: done on 2026-11-15 with one throttled tracks:search run (150 query lines, one per
 //   dated candidate). Tracks were matched by album, credited artists, session date and track length;
 //   versions without a confident match were left out (see "Spotify matching" in the research notes).
+// - Doubts pass (Nov 2026): the Louis Prima medley track "Just a Gigolo / I Ain't Got Nobody" now belongs to #583 only;
+//   #415 got Fats Waller 1935 and 1937 instead.
 
 import type { Song } from '../catalog.ts';
 
@@ -1322,7 +1324,33 @@ export const songs: Song[] = [
       { label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-4/iaintgotnobody.htm' },
       { label: 'Wikipedia', url: 'https://en.wikipedia.org/wiki/I_Ain%27t_Got_Nobody' },
     ],
+    // Prima's medley track moved to #583 Just a Gigolo (doubts pass, Nov 2026).
     recordings: [
+      {
+        id: 'i-aint-got-nobody--fats-waller-rhythm-1935',
+        spotifyId: '55VQQquHNMkOjCfdfAwDUJ',
+        performer: 'Fats Waller and His Rhythm',
+        recorded: '1935-03-06',
+        location: 'New York',
+        originalRelease: 'Victor 25026 (78)',
+        genre: 'Swing',
+        style: 'Small-band swing with vocal',
+        note: 'DAHR matrix BS-88777. Spotify: Milestones of a Jazz Legend - Fats Waller, Vol. 3 (2:54), a chronological series; the match is likely but the album’s provenance is not documented.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200019451'],
+      },
+      {
+        id: 'i-aint-got-nobody--fats-waller-1937',
+        spotifyId: '3McEl8lNX1wzY0cl2s9CJd',
+        performer: 'Fats Waller',
+        personnel: 'Fats Waller, piano',
+        recorded: '1937-06-11',
+        location: 'Victor Studio 3, New York',
+        originalRelease: 'Victor 25631 (78, 1937-08-04)',
+        genre: 'Swing',
+        style: 'Stride piano solo',
+        note: 'DAHR matrix BS-010656, a piano solo. Spotify: Milestones of a Jazz Legend - Fats Waller, Vol. 7 (3:10), a chronological series; the match is likely but the album’s provenance is not documented. Waller’s two other versions (1927, 1935) have different matrices.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200027949'],
+      },
       {
         id: 'i-aint-got-nobody--art-tatum-1934',
         spotifyId: '5jstNuiAFyxKSLjMmIlnSj',
@@ -1333,18 +1361,6 @@ export const songs: Song[] = [
         style: 'Solo stride piano',
         note: 'Date from a Discogs/DAHR search snippet (Decca 38428); matched on a compilation of his 1934–37 solos.',
         sources: ['https://www.discogs.com/release/8767695-Art-Tatum-I-Aint-Got-Nobody-When-A-Woman-Loves-A-Man'],
-      },
-      {
-        id: 'i-aint-got-nobody--louis-prima-1956',
-        spotifyId: '0NI42v4l2AxIbgoIrWKiBU',
-        performer: 'Louis Prima and Keely Smith with Sam Butera and the Witnesses',
-        personnel: 'Louis Prima, trumpet and vocal; Keely Smith, vocal; Sam Butera, tenor saxophone',
-        recorded: '1956-04',
-        originalRelease: 'Capitol (The Wildest!)',
-        genre: 'Swing',
-        style: 'Jump blues / swing',
-        note: 'Medley “Just a Gigolo / I Ain’t Got Nobody”; sessions April 19–20, 1956.',
-        sources: ['https://en.wikipedia.org/wiki/The_Wildest!'],
       },
     ],
   },

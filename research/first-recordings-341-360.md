@@ -367,3 +367,9 @@ First-recording decisions: #341 dated to 1950-04-26 (jazzdisco.org lists "Gravy 
 - **360 I Want a Little Girl (6):** McKinney's 1930-07-30 (Complete Jazz Series 1929-1930, "(07-30-30)", FIRST); Kansas City Six 1938-09-27 (The Best of Lester Young, 2:52; one blog says March 1938); Armstrong Hot Six 1946-09-06 (Stop Playing Those Blues 1946-1947, 3:03); Turrentine 1960-12-16 (Blue Hour, 7:05); Ike Quebec 1961-11-26 (Heavy Soul, 5:22); Donaldson 1967-04-07 (Alligator Bogaloo, 4:29).
 
 KNOWN_OK entries needed (scripts/ not edited): `bags-groove--j-j-johnson-kai-winding-1954` (Spotify spells the tune "Bag's Groove"; the album is Jay and Kai Dec. 3, 1954); `12th-street-rag--louis-armstrong-hot-seven-1927` (the tune is issued as "Twelfth Street Rag").
+
+## Doubts pass (Nov 2026)
+
+#349 When Lights Are Low: Miles Davis Quintet's track "Tune Up / When Lights Are Low" (6rJ1SneeD09ovx3sBVlTxB, 13:02) was also used for #652 Tune Up. #652 keeps it, as the medley's lead title, and it is removed here. Spotify has no separate Davis Quintet track for this tune from that session. Left: Hampton 1939, Davis Quartet 1953, Bennett 1964. Queried instead: the first recording, Benny Carter Swing Quartet with Elisabeth Welch, 1936-06-20 (Vocalion; date from a search snippet of allsolos.com).
+
+**Result of the query:** the only hit for Benny Carter/Elisabeth Welch is "Swingin' At Maida Vale" (2:52), a BBC-studio set that could not be tied to the Vocalion session of 1936-06-20, so nothing was added. #349 keeps three recordings.

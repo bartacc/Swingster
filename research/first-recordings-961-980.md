@@ -363,3 +363,10 @@ Done 2026-11-23 with `tracks:search` (141 query lines, first-recording lines fir
 - 978: nothing new (Byas, Chaloff, Hargrove undated or not matched).
 - 979: Bessie Smith 1929-05-15 (with Ed Allen and Garvin Bushell); Basie/Thomas 1965-01; Derek and the Dominos 1970; Clapton 1992 (Unplugged). Left out: Pinetop Smith (no hit), Simone, Condon, Harris (undated).
 - 980: Lunceford 1939-12-14 (doubtful, not re-confirmed); Andy Kirk 1940-01-02; Mildred Bailey 1940-01-15; Teddy Wilson 1939-12-11 (date from the track title). Left out: Hodges, Gibbs/DeFranco (no date); Miller 1939 first recording not on Spotify.
+
+## Doubts pass (Nov 2026)
+
+- **#963 I Believe in You: 1961-10-22 confirmed.** The Cast Albums database and library catalogue records (ECU, NYPL, seen in search results) give 1961-10-22 at Webster Hall; only AllMusic says 10-14, which was the show's opening night. 
+- **#965 Louis Jordan: fixed to 1941-01-24.** DAHR Decca matrix 68621, "Pinetop's boogie woogie (Instrumental)", New York, Decca 8525 (with "T-Bone Blues"); Wikipedia's 1950 was wrong. The Spotify track "Pinetop's Boogie Woogie - Original" (Selected Hits Vol. 3, 2:56) is on a compilation, so likely but not proven.
+- **#978 Red Cross: 1944-09-15 confirmed** (jazzdisco, Plosin and other discographies); Wikipedia's 14th is an outlier.
+- **#980 Wham: Wilson 1939-12-11 now sourced to jazzdisco.org's Teddy Wilson catalog** (Columbia 35354, matrix 25735-1, with Ben Webster, Doc Cheatham, J. C. Heard; not Brunswick as the data said). Label and personnel corrected. Lunceford's 1939-12-14 (45worlds snippet) is still unconfirmed.

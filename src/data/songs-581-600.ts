@@ -254,7 +254,7 @@ export const songs: Song[] = [
         originalRelease: 'Capitol (1956)',
         genre: 'Swing',
         style: 'Jump swing medley with I Ain’t Got Nobody',
-        note: 'Capitol Studios, Los Angeles; the track on The Wildest! combines the song with “I Ain’t Got Nobody” (4:44).',
+        note: 'Capitol Studios, Los Angeles; the track on The Wildest! combines the song with “I Ain’t Got Nobody” (4:44) and is used for this tune only (not for #415).',
         sources: ['https://en.wikipedia.org/wiki/Just_a_Gigolo_(song)'],
       },
       {

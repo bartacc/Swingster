@@ -424,3 +424,7 @@ Matched on 2026-11-18 with one `tracks:search` query per dated candidate (124 li
 - 660 (2): Goodman/Ward (The Birth of Swing, 2:51, moderate), Wilson (title shows 08-24-36, 2:55). Left out: Hackett (no citable source URL), Goodman 1955 (Martha Tilton track, no source URL for the date), Vaughan/Basie (the date is either 1960 or 1961).
 
 Verify exceptions needed: `baia--miranda-1938` (Portuguese title “Na Baixa do Sapateiro”), `baia--getz-byrd-1962` (Spotify title “Bahia”), `aint-she-sweet--carter-1958` (Spotify’s album date 1957-06-11 is the first Jazz Giant session; the album came out in 1958), `taint-nobodys-business-if-i-do--bessie-smith-1923` (spelled “T'ain't”), and the four Ja-Da recordings (`ja-da--onoj-1918`, `ja-da--ladnier-bechet-1938`, `ja-da--mcpartland-1954`, `ja-da--brown-trio-1991`: the two-letter words of “Ja-Da” are not compared by verify).
+
+## Doubts pass (Nov 2026)
+
+#652 Tune Up keeps Miles Davis Quintet's medley track "Tune Up / When Lights Are Low" (6rJ1SneeD09ovx3sBVlTxB, 13:02); #349 gave it up. The note says it is used for this tune only. Tune Up has six other recordings, so no further query is needed.
