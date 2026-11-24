@@ -317,3 +317,7 @@ session rather than Holiday's 1950 Decca remake. Andy Bey (undated).
 
 ### Phase 1 (first recordings and citations)
 - **Citations:** the song's Wikipedia page was replaced by the album's article for these recordings (the date is the album's session date): `yardbird-suite--carmen-mcrae-1955` -> By Special Request (Carmen McRae album); `god-bless-the-child--billie-holiday-1956` -> Lady Sings the Blues (Billie Holiday album).
+
+### Phase 2 (searches of Nov 23)
+- **#165 Sheik of Araby (3 -> 6):** Fats Waller 1938-04-12 (The Very Best of Fats Waller, 3:11; DAHR BS-022434; other compilations carry 3:07 to 3:16 tracks, the same Victor side); Tommy Dorsey's Clambake Seven 1938-07-09 (Complete Recordings 1935-1939, 2:29; DAHR PBS-019418); Benny Goodman Sextet 1940-04 (BD Music Presents Charlie Christian, 3:18; 45worlds and MusicBrainz differ between April 3 and 10, so month only). Left out: Club Royal Orchestra 1921 (no hit), Jack Teagarden 1939-04-14 (MusicBrainz and a 45worlds listing without the title; the hits, 2:30 to 3:13, could not be tied to the session).
+- **#168 Yardbird Suite (3 -> 7):** Max Roach 4 1957-12-23 (The Max Roach 4 Plays Charlie Parker, 3:55; personnel from the December 20 session, which the listing says is the same); Al Haig Trio 1954-03-13 (Al Haig Trio, 3:06); Jimmy Smith 1957-02-12 (Jimmy Smith at the Organ Vol. 1, 8:56, BLP 1551); Gene Ammons and James Moody, live, 1971-11-21 (Chicago Concert, 14:06). Left out: Bud Powell, Bud Plays Bird (no hit).

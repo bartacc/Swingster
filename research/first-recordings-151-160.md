@@ -363,3 +363,6 @@ which are later remakes).
 ### Phase 1 (first recordings and citations)
 - **#151 Come Sunday: first recording changed** from the Carnegie Hall premiere (1943-01-23, first issued on LP in 1977, so not issued at the time) to Ellington's Victor session of 1944-12-11 (D4VC-561-2, Victor 28-0401, 12-in. 78; Fitt Collection and JAMU discography). The Carnegie recording stays a candidate for an ordinary recording.
 - **Citations:** the song's Wikipedia page was replaced by the album's article for these recordings (the date is the album's session date): `come-sunday--duke-ellington-mahalia-jackson-1958` -> Black, Brown and Beige (1958 album); `ive-got-you-under-my-skin--frank-sinatra-1956` -> Songs for Swingin' Lovers!.
+
+### Phase 2 (searches of Nov 23)
+- **#151 Come Sunday (4 -> 6):** added Oscar Peterson Trio with Nelson Riddle's orchestra, 1963-11-08 (Oscar Peterson & Nelson Riddle, 3:20; jazzdisco) and Dizzy Gillespie Orchestra, 1960-04-27 (A Portrait of Duke Ellington, 2:58; jazzdisco). Left out: the Ellington Victor session of 1944-12-11 and the Carnegie Hall premiere of 1943 (searches found only the 1958 Columbia recording, other re-recordings and tribute versions), so no `isFirstRecording` flag is set on #151.

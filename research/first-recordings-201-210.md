@@ -448,3 +448,6 @@ snippet; it may be one of the first issued versions and is worth a look.
 ### Phase 1 (first recordings and citations)
 - **#204 Royal Garden Blues: first recording changed** from George Morrison 1920-04-02 (three takes, never issued; DAHR matrix 79097) to Mary Stafford and Her Jazz Band, Columbia A3365, 1921-01-05 (DAHR 79628), `earliest-known`; `isFirstRecording` moved to the Mary Stafford recording. Mamie Smith (OKeh 4254) was recorded the same month (no day).
 - **Citations:** the song's Wikipedia page was replaced by the album's article for these recordings (the date is the album's session date): `love-me-or-leave-me--lester-young-teddy-wilson-1956` -> Pres and Teddy; `love-me-or-leave-me--anita-oday-1957` -> Anita Sings the Most.
+
+### Phase 2
+- No new recordings in this range (no thin tunes); only the #204 first-recording change above.

@@ -10,6 +10,7 @@
 //   release dates are reissue dates and are never used as recording dates. Candidates without a confident
 //   match to a documented session were left out; see "Spotify matching" in
 //   research/first-recordings-151-160.md.
+// - Top-up pass (Nov 2026): more versions were added from dated sessions (jazzdisco.org, DAHR, Wikipedia album articles), matched through a second batch of searches on 2026-11-23; first recordings that were not issued at the time were replaced and album dates cite the album's article. See "Top-up pass" in research/first-recordings-151-160.md.
 
 import type { Song } from '../catalog.ts';
 import { CJS, WIKI, cjs, wiki } from './helpers.ts';
@@ -82,6 +83,32 @@ export const songs: Song[] = [
         genre: 'Mainstream jazz',
         style: 'Mainstream ballad',
         sources: [WIKI('Soulmates_(Ben_Webster_and_Joe_Zawinul_album)')],
+      },
+      {
+        id: 'come-sunday--oscar-peterson-nelson-riddle-1963',
+        spotifyId: '5sE85hQnrZd2BCdihwdGqW',
+        performer: 'Oscar Peterson Trio with Nelson Riddle’s Orchestra',
+        personnel: 'Oscar Peterson, piano; Ray Brown, bass; Ed Thigpen, drums; Nelson Riddle, arranger and conductor',
+        recorded: '1963-11-08',
+        location: 'Los Angeles',
+        originalRelease: 'Verve (LP)',
+        genre: 'Mainstream jazz',
+        style: 'Piano trio with orchestra',
+        note: 'From Oscar Peterson & Nelson Riddle, recorded at Radio Recorders (matrix 63VK716).',
+        sources: ['https://www.jazzdisco.org/oscar-peterson/discography/'],
+      },
+      {
+        id: 'come-sunday--dizzy-gillespie-1960',
+        spotifyId: '70NPduTRBpW3QOc2nPIjXz',
+        performer: 'Dizzy Gillespie and His Orchestra',
+        personnel: 'Dizzy Gillespie, trumpet; Bennie Green, trombone; Hank Jones, piano; George Duvivier, bass; Charlie Persip, drums; Clare Fischer, arranger',
+        recorded: '1960-04-27',
+        location: 'New York',
+        originalRelease: 'Verve MGV-8386 (LP)',
+        genre: 'Mainstream jazz',
+        style: 'Jazz orchestra, Ellington tribute',
+        note: 'From the Verve album A Portrait of Duke Ellington, arranged by Clare Fischer.',
+        sources: ['https://www.jazzdisco.org/dizzy-gillespie/discography/'],
       },
     ],
   },

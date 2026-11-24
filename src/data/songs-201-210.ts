@@ -14,6 +14,7 @@
 //   for versions not yet in this file, each matched by album, credited artist and length and cited to a page
 //   that states its session date (jazzdisco, DAHR, Wikipedia album articles). One recording with no known
 //   session date uses its original release year (dateIsRelease).
+// - Top-up pass (Nov 2026): more versions were added from dated sessions (jazzdisco.org, DAHR, Wikipedia album articles), matched through a second batch of searches on 2026-11-23; first recordings that were not issued at the time were replaced and album dates cite the album's article. See "Top-up pass" in research/first-recordings-201-210.md.
 
 import type { Song } from '../catalog.ts';
 import { cjs, wiki } from './helpers.ts';
