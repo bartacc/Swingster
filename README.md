@@ -99,7 +99,15 @@ the game. Traditional tunes ("Trad." on JazzStandards.com) have `year: null`.
 **Two research tiers.** JazzStandards.com has full pages (history, analysis, recommended recordings) for
 tunes #1–#300, so those were researched in depth: 3–5 facts each and 5–12 candidate versions. For
 #301–#1000 the site has only a short page (writers, year, a few audio samples), so those tunes have 2–3
-facts from Wikipedia or ClassicJazzStandards.com (sometimes none) and 3–5 candidate versions.
+facts from Wikipedia or ClassicJazzStandards.com (sometimes none). Their candidate versions came from a
+second research pass: only versions whose session or original-release date was found in a source that
+was actually read (Wikipedia album articles, label discographies, jazzdisco.org, DAHR).
+
+In all, the 1000 tunes have 5,772 matched recordings: a median of 8 per tune for #1–#300 and 5 for
+#301–#1000. Every tune has at least one. 669 tunes have their first recording on Spotify. A later
+top-up pass went back over #1–#210, which were matched first, under the same rules: it added versions to
+the thinnest tunes and replaced first recordings that were not issued at the time (such as rehearsals
+and concert tapes released decades later).
 
 ### How dates and versions were checked
 
@@ -185,6 +193,9 @@ request through `scripts/spotify-throttle.mjs`, shared by all running scripts:
 - a dropped connection is retried after a minute instead of ending the run;
 - every track a request returns is cached, so `tracks:verify` asks Spotify only about tracks that no
   search has returned. Set `SPOTIFY_NO_CACHE=1` to check everything live.
+
+Each batch was verified when it was matched (November 2026). The cache doesn't survive a reboot, so a
+later full re-check costs one request per recording: about 5,800 requests, or 8 days or more at the daily cap.
 
 The request log, the cache and the shared state live in `swingster-spotify/` in the OS temp directory.
 `responses.log` there records every response; for a refused request it also records Spotify's stated
