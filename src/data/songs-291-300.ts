@@ -578,6 +578,18 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/objects/refer/311406'],
       },
       {
+        id: 'deep-purple--earl-bostic-1953',
+        spotifyId: '5mKLc8TrByZuPrhtReunZN',
+        performer: 'Earl Bostic and His Orchestra',
+        recorded: '1953-08-24',
+        location: 'New York City',
+        originalRelease: 'King, 1953',
+        genre: 'Rhythm and blues',
+        style: 'R&B instrumental, Bostic alto sax feature with small band',
+        note: 'Undated on Spotify; 2:27 is the length of the original single (other compilations 2:23-2:33).',
+        sources: ['https://copaceticcomics.com/artists/Earl%20Bostic'],
+      },
+      {
         id: 'deep-purple--earl-grant-1961',
         spotifyId: '5YSScSJFuTNxhxrRgK1X4j',
         performer: 'Earl Grant',

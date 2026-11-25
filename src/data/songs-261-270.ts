@@ -478,6 +478,18 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000472267', 'https://billieholiday.be/song/0265_them_there_eyes.html'],
       },
       {
+        id: 'them-there-eyes--roy-milton-1946',
+        spotifyId: '2pf7SBUxs4wbXq2bLoIe7F',
+        performer: 'Roy Milton and His Solid Senders',
+        recorded: '1946',
+        dateIsRelease: true,
+        originalRelease: 'Roy Milton USA 201',
+        genre: 'Jump blues',
+        style: 'Jump blues with the Solid Senders',
+        note: 'Spotify title and the 1945-1946 Classics chronology give 1946; earlier release data said 1947. Year only, treated as release/approximate.',
+        sources: ['https://secondhandsongs.com', 'https://musicbrainz.org/artist/2714bc8c-2755-47e3-803a-27826568f7d8'],
+      },
+      {
         id: 'them-there-eyes--gene-ammons-1951',
         spotifyId: '0Qz7G3yXEhBgMMAsY2PFyw',
         performer: 'Gene Ammons Quartet',

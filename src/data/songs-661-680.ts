@@ -444,6 +444,18 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000156257'],
       },
       {
+        id: 'linger-awhile--earl-bostic-1952',
+        spotifyId: '0eH1UU4NPnL4kEw1gCWelo',
+        performer: 'Earl Bostic and His Orchestra',
+        recorded: '1952-04-07',
+        location: 'New York City',
+        originalRelease: 'King, 1952',
+        genre: 'Rhythm and blues',
+        style: 'R&B instrumental, Bostic alto sax feature with small band',
+        note: 'Spotify title carries the session date 04-07-52.',
+        sources: ['https://copaceticcomics.com/artists/Earl%20Bostic'],
+      },
+      {
         id: 'linger-awhile--vaughan-1957',
         spotifyId: '6Mpj9Z9R4tmZmgHXnEztqJ',
         performer: 'Sarah Vaughan',

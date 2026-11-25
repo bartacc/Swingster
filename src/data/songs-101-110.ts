@@ -956,6 +956,18 @@ export const songs: Song[] = [
         sources: [CJS('very-thought-of-you-1')],
       },
       {
+        id: 'the-very-thought-of-you--earl-bostic-1953',
+        spotifyId: '09yeyvybOLUae03CIyk3zb',
+        performer: 'Earl Bostic and His Orchestra',
+        recorded: '1953-06',
+        location: 'New York City',
+        originalRelease: 'King, 1953',
+        genre: 'Rhythm and blues',
+        style: 'R&B instrumental, Bostic alto sax feature with small band',
+        note: 'Date conflict: the session list gives 1953-06-06, the Spotify title says 06-04-53; year-month used.',
+        sources: ['https://copaceticcomics.com/artists/Earl%20Bostic'],
+      },
+      {
         id: 'the-very-thought-of-you--art-farmer-1958',
         spotifyId: '0FYndAl54Pg8migLPS3x02',
         performer: 'Art Farmer Quartet',

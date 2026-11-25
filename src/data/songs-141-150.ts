@@ -769,7 +769,7 @@ export const songs: Song[] = [
         performer: 'Earl Bostic',
         recorded: '1951-01-10',
         originalRelease: 'King',
-        genre: 'Other',
+        genre: 'Rhythm and blues',
         style: 'Jump / R&B alto saxophone',
         note: 'Bostic’s R&B hit of the song.',
         sources: [CJS('flamingo')],

@@ -1093,6 +1093,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Wrap_Your_Troubles_in_Dreams_(song)'],
       },
       {
+        id: 'wrap-your-troubles-in-dreams--earl-bostic-1950',
+        spotifyId: '6RZDYpbRGrmYFz1cvp3v9S',
+        performer: 'Earl Bostic and His Orchestra',
+        recorded: '1950-03-23',
+        location: 'New York City',
+        originalRelease: 'King, 1950',
+        genre: 'Rhythm and blues',
+        style: 'R&B instrumental, Bostic alto sax feature with small band',
+        note: 'Spotify title carries the session date 03-23-50.',
+        sources: ['https://copaceticcomics.com/artists/Earl%20Bostic'],
+      },
+      {
         id: 'wrap-your-troubles-in-dreams--hampton-hawes-1958',
         spotifyId: '4UihOLBcgBwV0y1MVXDPyE',
         performer: 'Hampton Hawes Quartet',

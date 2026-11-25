@@ -230,6 +230,18 @@ export const songs: Song[] = [
         sources: [CJS('you-go-to-my-head')],
       },
       {
+        id: 'you-go-to-my-head--earl-bostic-1952',
+        spotifyId: '0cZaYXBquDLRK4AgLyWsOB',
+        performer: 'Earl Bostic and His Orchestra',
+        recorded: '1952-08-14',
+        location: 'Los Angeles',
+        originalRelease: 'King, 1952',
+        genre: 'Rhythm and blues',
+        style: 'R&B instrumental, Bostic alto sax feature with small band',
+        note: 'Spotify 3:10 on a compilation; other releases 3:06-3:14 (a different session-date-tagged copy was not found). Original take not confirmed beyond title, artist and length.',
+        sources: ['https://copaceticcomics.com/artists/Earl%20Bostic'],
+      },
+      {
         id: 'you-go-to-my-head--lennie-tristano-1955',
         spotifyId: '0Guw8pDdKVw0ZKlUy4UIos',
         performer: 'Lennie Tristano Quartet',

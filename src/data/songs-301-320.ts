@@ -169,6 +169,18 @@ export const songs: Song[] = [
     ],
     recordings: [
       {
+        id: 'always--earl-bostic-1951',
+        spotifyId: '5l0yLjehwwTLp3UR4Ekcwx',
+        performer: 'Earl Bostic and His Orchestra',
+        recorded: '1951-01-23',
+        location: 'New York City',
+        originalRelease: 'King, 1951',
+        genre: 'Rhythm and blues',
+        style: 'R&B instrumental, Bostic alto sax feature with small band',
+        note: 'Length 2:57 vs 2:58-3:01 on other compilations; Spotify title carries no date.',
+        sources: ['https://copaceticcomics.com/artists/Earl%20Bostic'],
+      },
+      {
         id: 'always--billy-eckstine-sarah-vaughan-1957',
         spotifyId: '25BGLEchxWjGgzbCQQEszT',
         performer: 'Billy Eckstine and Sarah Vaughan',

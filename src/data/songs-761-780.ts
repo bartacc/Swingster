@@ -2367,6 +2367,18 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000041102'],
       },
       {
+        id: 'the-hour-of-parting--earl-bostic-1952',
+        spotifyId: '0yAZSgCPSRDA1hjCw09XDc',
+        performer: 'Earl Bostic and His Orchestra',
+        recorded: '1952-08-14',
+        location: 'Los Angeles',
+        originalRelease: 'King, 1952',
+        genre: 'Rhythm and blues',
+        style: 'R&B instrumental, Bostic alto sax feature with small band',
+        note: 'Spotify title carries the session date 08-14-52; 2:27 on every compilation.',
+        sources: ['https://copaceticcomics.com/artists/Earl%20Bostic'],
+      },
+      {
         id: 'the-hour-of-parting--sun-ra-1959',
         spotifyId: '1v4yicTH3mCQfxnyVcyVuy',
         performer: 'Sun Ra and His Arkestra',

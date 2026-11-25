@@ -603,6 +603,18 @@ export const songs: Song[] = [
         sources: [CJS('time-on-my-hands')],
       },
       {
+        id: 'time-on-my-hands--earl-bostic-1954',
+        spotifyId: '47IuwfyH2kvvOxmsNi4ZnR',
+        performer: 'Earl Bostic and His Orchestra',
+        recorded: '1954-05-27',
+        location: 'New York City',
+        originalRelease: 'King, 1954',
+        genre: 'Rhythm and blues',
+        style: 'R&B instrumental, Bostic alto sax feature with small band',
+        note: 'Spotify title carries the session date 05-27-54.',
+        sources: ['https://copaceticcomics.com/artists/Earl%20Bostic'],
+      },
+      {
         id: 'time-on-my-hands--ben-webster-1957',
         spotifyId: '7k4AgaEdsJsfq8r76BfO4D',
         performer: 'Ben Webster Quintet',

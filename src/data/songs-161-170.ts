@@ -638,6 +638,18 @@ export const songs: Song[] = [
         sources: ['https://www.45worlds.com/78rpm/record/35466', 'https://musicbrainz.org/work/c55ad2a2-1859-3cb6-ba9c-21a16b97ecff', 'https://musicbrainz.org/release/3af06770-05a3-42ca-b4b1-e85e82a0d649'],
       },
       {
+        id: 'sheik-of-araby--earl-bostic-1952',
+        spotifyId: '62A2GXAJnIAiMhRVkLLhKf',
+        performer: 'Earl Bostic and His Orchestra',
+        recorded: '1952-12-17',
+        location: 'New York City',
+        originalRelease: 'King, 1952',
+        genre: 'Rhythm and blues',
+        style: 'R&B instrumental, Bostic alto sax feature with small band',
+        note: 'Undated on Spotify; date from the session list. Compilation lengths 2:42-2:46 (a 2:43 Bostic Rocks track is the alternative).',
+        sources: ['https://copaceticcomics.com/artists/Earl%20Bostic'],
+      },
+      {
         id: 'sheik-of-araby--hot-sugar-2011',
         spotifyId: '1YLKuxO4yQKQG6W7cvFq1p',
         performer: 'Hot Sugar Band',

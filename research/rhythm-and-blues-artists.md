@@ -124,3 +124,129 @@ Left out:
 - How Long, How Long Blues (National 1945-47; Savoy) (Atomic Boogie): Remake era National session; not dated or searched (a 1948 single exists).
 - Kansas City Blues / Corrine, Corrina / Honey Hush / Shake, Rattle and Roll / Flip, Flop and Fly / Wee Baby Blues / Cherry Red / Piney Brown Blues / Chains of Love / Midnight Special Train and other sides (Decca, National, Atlantic): Not in catalog. (Kansas City Blues is a different song from the catalog's Kansas City, #929; no Joe Turner recording of that was found.)
 
+## Earl Bostic
+
+- MusicBrainz: https://musicbrainz.org/artist/4fa43047-75f2-4590-b7a9-4c66dba0099d
+- Notes: Earl Bostic, alto saxophonist, King Records 1948-59. Session dates from the King session list on copaceticcomics.com (Wikipedia-derived; the Wikipedia page itself gives no session dates), and from date tags in Spotify track titles on the Classics compilations (mm-dd-yy), which agree with the list except The Very Thought of You (06-04 vs 06-06). MusicBrainz title matches against the catalog; originals identified by length (Spotify vs MusicBrainz lengths of the 78s). Not every track is individually confirmed against matrix numbers: where Spotify carries no date the track is a compilation of original takes chosen by length. Gotham-era sides rejected for lack of precise dates.
+- Added: 21 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| These Foolish Things | These Foolish Things (05-27-54) | King, 1954 | 1954-05-27 | Rhythm and blues | `5HQmI2Cp8rOL9ucKyznlGz` | [1](https://copaceticcomics.com/artists/Earl%20Bostic) |
+| Ain’t Misbehavin’ | Ain't Misbehavin' (04-07-52) | King, 1952 | 1952-04-07 | Rhythm and blues | `6ONdsTgGGGpSN7eBLTlpcO` | [1](https://copaceticcomics.com/artists/Earl%20Bostic) |
+| Night and Day | Night And Day | King, 1954 | 1954-10-08 | Rhythm and blues | `0eInDGmFs9vFc6KO0ytR6j` | [1](https://copaceticcomics.com/artists/Earl%20Bostic) |
+| Sweet Lorraine | Sweet Lorraine | King, 1954 | 1954-10-09 | Rhythm and blues | `6YN8HdOs61MaWCQ0rGNNfl` | [1](https://copaceticcomics.com/artists/Earl%20Bostic) |
+| You Go to My Head | You Go To My Head | King, 1952 | 1952-08-14 | Rhythm and blues | `0cZaYXBquDLRK4AgLyWsOB` | [1](https://copaceticcomics.com/artists/Earl%20Bostic) |
+| Lover Come Back to Me | Lover Come Back To Me (10-04-51) | King, 1951 | 1951-10-04 | Rhythm and blues | `1hbHLDagwQqaNnJyYv9hJf` | [1](https://copaceticcomics.com/artists/Earl%20Bostic) |
+| September Song | September Song | King, 1951 | 1951-01-10 | Rhythm and blues | `23zbhCWZlEsC48CSTG4Is1` | [1](https://copaceticcomics.com/artists/Earl%20Bostic) |
+| Smoke Gets in Your Eyes | Smoke Gets In Your Eyes (08-14-52) | King 4570, 1952 | 1952-08-14 | Rhythm and blues | `6RVOJubXKOWQEK4wURDhk6` | [1](https://copaceticcomics.com/artists/Earl%20Bostic) |
+| The Very Thought of You | The Very Thought of You (06-04-53) | King, 1953 | 1953-06 | Rhythm and blues | `09yeyvybOLUae03CIyk3zb` | [1](https://copaceticcomics.com/artists/Earl%20Bostic) |
+| East of the Sun (and West of the Moon) | East Of The Sun | King, 1955 | 1955-05-04 | Rhythm and blues | `6TVLELtQYcJYz3anhQzh67` | [1](https://copaceticcomics.com/artists/Earl%20Bostic) |
+| Moonglow | Moonglow | King, 1952 | 1952-04-07 | Rhythm and blues | `2NLx2pZbb2FAorCTfQWCNs` | [1](https://copaceticcomics.com/artists/Earl%20Bostic) |
+| Blue Skies | Blue Skies | King, 1954 | 1954-05-27 | Rhythm and blues | `3dsAbbkSCVvdGEo5DTl8zr` | [1](https://copaceticcomics.com/artists/Earl%20Bostic) |
+| Time on My Hands | Time On My Hands (05-27-54) | King, 1954 | 1954-05-27 | Rhythm and blues | `47IuwfyH2kvvOxmsNi4ZnR` | [1](https://copaceticcomics.com/artists/Earl%20Bostic) |
+| Sheik of Araby | The Sheik of Araby (2003 - Remaster) | King, 1952 | 1952-12-17 | Rhythm and blues | `62A2GXAJnIAiMhRVkLLhKf` | [1](https://copaceticcomics.com/artists/Earl%20Bostic) |
+| I’m Getting Sentimental Over You | I'm Getting Sentimental Over You | King, 1951 | 1951-01-23 | Rhythm and blues | `1YePDEvDypuuefwsC1mmHP` | [1](https://copaceticcomics.com/artists/Earl%20Bostic) |
+| Wrap Your Troubles in Dreams | Wrap Your Troubles In Dreams (03-23-50) | King, 1950 | 1950-03-23 | Rhythm and blues | `6RZDYpbRGrmYFz1cvp3v9S` | [1](https://copaceticcomics.com/artists/Earl%20Bostic) |
+| Deep Purple | Deep Purple | King, 1953 | 1953-08-24 | Rhythm and blues | `5mKLc8TrByZuPrhtReunZN` | [1](https://copaceticcomics.com/artists/Earl%20Bostic) |
+| Always | Always | King, 1951 | 1951-01-23 | Rhythm and blues | `5l0yLjehwwTLp3UR4Ekcwx` | [1](https://copaceticcomics.com/artists/Earl%20Bostic) |
+| The Song Is Ended | The Song Is Ended (12-17-52) | King, 1952 | 1952-12-17 | Rhythm and blues | `61IhvZG5dpanSC1JLmufBI` | [1](https://copaceticcomics.com/artists/Earl%20Bostic) |
+| Linger Awhile | Linger Awhile (04-07-52) | King, 1952 | 1952-04-07 | Rhythm and blues | `0eH1UU4NPnL4kEw1gCWelo` | [1](https://copaceticcomics.com/artists/Earl%20Bostic) |
+| The Hour of Parting | The Hour of Parting (08-14-52) | King, 1952 | 1952-08-14 | Rhythm and blues | `0yAZSgCPSRDA1hjCw09XDc` | [1](https://copaceticcomics.com/artists/Earl%20Bostic) |
+
+Left out:
+
+- Temptation (Gotham 160, 1947): session date only approximate; Spotify lengths 2:31-2:45 vary and no track identified as the original Gotham take
+- Where or When (Gotham, 1947): session date only approximate (mid-1947); compilation tracks 2:40-3:05 unverified
+- Liza, The Man I Love, Tiger Rag (Gotham 1945-47): approximate dates, no confirmed original take; not searched on Spotify
+- The Song Is Ended 4:19 (Earl's Pearls): different (longer) version
+- Harlem Nocturne / Night Train: undated; later King LP material
+- Cherokee, Flamingo: already in catalog
+- other Bostic sides (Sleep, Steam Heat, Flamingo variants, etc.): not in catalog
+
+## Lloyd Glenn
+
+- MusicBrainz: https://musicbrainz.org/artist/deff83b6-99fc-4e17-b08a-ffc22797c2b6
+- Notes: Lloyd Glenn, LA R&B/blues pianist (Swing Time, Aladdin). Candidates from MusicBrainz and bebopwinorip's All Time Favorites post. After Hours dated 1951-04-13 from the Spotify Classics title; Pine Top Boogie Woogie dated by release. Spotify: 2 queries.
+- Added: 2 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| After Hours | After Hours (04-13-51) | Swing Time 292, 1952 | 1951-04-13 | Rhythm and blues | `5Wadqmw5ZZkxSW0BtBhCxs` | [1](https://bebopwinorip.blogspot.com/2020/02/lloyd-glenn-presents-all-time-favorites.html) |
+| Pinetop’s Boogie Woogie | Pine Top Boogie Woogie | Swing Time 293, 1952 | 1952 (release) | Rhythm and blues | `24unxY7gfXQvDTo4puBTyr` | [1](https://bebopwinorip.blogspot.com/2020/02/lloyd-glenn-presents-all-time-favorites.html) |
+
+Left out:
+
+- After Hours Part 1 / Part 2 (Lloyd Glenn After Hours, 2001; Expanded Edition, 3:13): alternate/later versions; the 1951 side is added
+- later remakes (Aladdin, 1970s-80s): re-recordings
+- Every Day I Have the Blues, Love for Sale, Muskrat Ramble, Heat Wave, Liza, Sunny Side, Sheik of Araby, St. Louis Blues, Strollin': MusicBrainz title hits from 1960s-2000s reissue/LP material, undated, not searched
+
+## Sammy Price
+
+- MusicBrainz: https://musicbrainz.org/artist/a5eaa73b-62e7-4a6e-9723-2437dcb43ed5
+- Notes: Sammy Price, boogie/blues pianist. Catalog tunes found on Jazz in Paris: Sammy Price & Doc Cheatham Play George Gershwin (MusicBrainz track list: tracks 1-16 solo piano, 17-24 Gershwin). Dates: one listing (via search of jazzmusicarchives, page blocked) says tracks 1-16 recorded 1956-04-09 and 17-24 October 1958 in Paris; Presto says 1956 for most and Qobuz gives a 1959 Decca France copyright; so dates are moderately uncertain. Spotify track lengths match MusicBrainz lengths for the CD (and each track is on several repackagings). Spotify: 14 queries.
+- Added: 14 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Summertime | Summertime - Instrumental | French Vogue/Decca sessions, issued on Jazz in Paris (Gitanes, 2002) | 1958-10 | Mainstream jazz | `0fLgfZTvdvUSpB1y5mrfQb` | [1](https://musicbrainz.org/release/cddb9735-3523-49a5-a5da-91a156e85f1f) [2](https://www.jazzmusicarchives.com/album/sammy-price/play-george-gershwin(compilation)) |
+| Willow Weep for Me | Willow Weep For Me - Instrumental | French Vogue/Decca sessions, issued on Jazz in Paris (Gitanes, 2002) | 1956-04-09 | Mainstream jazz | `0HEtwaVbEHJv1HwqxZkuCg` | [1](https://musicbrainz.org/release/cddb9735-3523-49a5-a5da-91a156e85f1f) [2](https://www.jazzmusicarchives.com/album/sammy-price/play-george-gershwin(compilation)) |
+| The Man I Love | The Man I Love - Instrumental | French Vogue/Decca sessions, issued on Jazz in Paris (Gitanes, 2002) | 1958-10 | Mainstream jazz | `0fFQu7Y7I11DrrzgPUVndx` | [1](https://musicbrainz.org/release/cddb9735-3523-49a5-a5da-91a156e85f1f) [2](https://www.jazzmusicarchives.com/album/sammy-price/play-george-gershwin(compilation)) |
+| St. Louis Blues | Saint Louis Blues - Instrumental | French Vogue/Decca sessions, issued on Jazz in Paris (Gitanes, 2002) | 1956-04-09 | Mainstream jazz | `4RQ7LItE2w4vAzzpTCOmki` | [1](https://musicbrainz.org/release/cddb9735-3523-49a5-a5da-91a156e85f1f) [2](https://www.jazzmusicarchives.com/album/sammy-price/play-george-gershwin(compilation)) |
+| Embraceable You | Embraceable You - Instrumental | French Vogue/Decca sessions, issued on Jazz in Paris (Gitanes, 2002) | 1958-10 | Mainstream jazz | `6tLcBgeVB8ocIkHo7Pam6W` | [1](https://musicbrainz.org/release/cddb9735-3523-49a5-a5da-91a156e85f1f) [2](https://www.jazzmusicarchives.com/album/sammy-price/play-george-gershwin(compilation)) |
+| On the Sunny Side of the Street | On The Sunny Side Of The Street - Instrumental | French Vogue/Decca sessions, issued on Jazz in Paris (Gitanes, 2002) | 1956-04-09 | Mainstream jazz | `1TprKxOKWPhxM7rQieI8eR` | [1](https://musicbrainz.org/release/cddb9735-3523-49a5-a5da-91a156e85f1f) [2](https://www.jazzmusicarchives.com/album/sammy-price/play-george-gershwin(compilation)) |
+| Tea for Two | Tea For Two - Instrumental | French Vogue/Decca sessions, issued on Jazz in Paris (Gitanes, 2002) | 1956-04-09 | Mainstream jazz | `4kHknkOrBFyQ0ilh0FThq2` | [1](https://musicbrainz.org/release/cddb9735-3523-49a5-a5da-91a156e85f1f) [2](https://www.jazzmusicarchives.com/album/sammy-price/play-george-gershwin(compilation)) |
+| I Got Rhythm | I Got Rhythm | French Vogue/Decca sessions, issued on Jazz in Paris (Gitanes, 2002) | 1958-10 | Mainstream jazz | `5U2e2utIalrErSHLvFELF1` | [1](https://musicbrainz.org/release/cddb9735-3523-49a5-a5da-91a156e85f1f) [2](https://www.jazzmusicarchives.com/album/sammy-price/play-george-gershwin(compilation)) |
+| Someone to Watch Over Me | Someone To Watch Over Me | French Vogue/Decca sessions, issued on Jazz in Paris (Gitanes, 2002) | 1956-04-09 | Mainstream jazz | `3flzKTrClQbcRMXb7EIn46` | [1](https://musicbrainz.org/release/cddb9735-3523-49a5-a5da-91a156e85f1f) [2](https://www.jazzmusicarchives.com/album/sammy-price/play-george-gershwin(compilation)) |
+| ’S Wonderful! | 'S Wonderful - Instrumental | French Vogue/Decca sessions, issued on Jazz in Paris (Gitanes, 2002) | 1958-10 | Mainstream jazz | `14ifaBDL7GdVp8svx2V9Jg` | [1](https://musicbrainz.org/release/cddb9735-3523-49a5-a5da-91a156e85f1f) [2](https://www.jazzmusicarchives.com/album/sammy-price/play-george-gershwin(compilation)) |
+| Somebody Loves Me | Somebody Loves Me - Instrumental | French Vogue/Decca sessions, issued on Jazz in Paris (Gitanes, 2002) | 1958-10 | Mainstream jazz | `35WliBdIcZe8g4G6adYwR8` | [1](https://musicbrainz.org/release/cddb9735-3523-49a5-a5da-91a156e85f1f) [2](https://www.jazzmusicarchives.com/album/sammy-price/play-george-gershwin(compilation)) |
+| Baby Won’t You Please Come Home | Baby Won't You Please Come Home | French Vogue/Decca sessions, issued on Jazz in Paris (Gitanes, 2002) | 1956-04-09 | Mainstream jazz | `51UnYy2X0d1OLUdf9je3r3` | [1](https://musicbrainz.org/release/cddb9735-3523-49a5-a5da-91a156e85f1f) [2](https://www.jazzmusicarchives.com/album/sammy-price/play-george-gershwin(compilation)) |
+| Blues in My Heart | Blues In My Heart - Instrumental | French Vogue/Decca sessions, issued on Jazz in Paris (Gitanes, 2002) | 1956-04-09 | Mainstream jazz | `14lhA8SBWAYBZTXPOFbFfW` | [1](https://musicbrainz.org/release/cddb9735-3523-49a5-a5da-91a156e85f1f) [2](https://www.jazzmusicarchives.com/album/sammy-price/play-george-gershwin(compilation)) |
+| Pinetop’s Boogie Woogie | Pinetop's Boogie Woogie - Instrumental | French Vogue/Decca sessions, issued on Jazz in Paris (Gitanes, 2002) | 1956-04-09 | Mainstream jazz | `0Dn2Oshd8piKF2bQxuOqdx` | [1](https://musicbrainz.org/release/cddb9735-3523-49a5-a5da-91a156e85f1f) [2](https://www.jazzmusicarchives.com/album/sammy-price/play-george-gershwin(compilation)) |
+
+Left out:
+
+- Keepin' Out of Mischief Now: 1:07 fragment (same 1956 session)
+- Rosetta; I Can't Give You Anything but Love: 1956 fragments of 1:43 / 1:45; not searched
+- After You've Gone, Body and Soul, Begin the Beguine, Honeysuckle Rose, Royal Garden Blues, Sweet Georgia Brown, St. James Infirmary, Please Don't Talk About Me, Trouble in Mind, I Want a Little Girl, Kansas City, Roll 'Em, Avalon, Love for Sale, Stormy Weather, etc.: 1970s-90s LP/ reissue material or undated, not searched
+- Jazz Me Blues (Sidney Bechet with Sammy Price, 1956): already in catalog (Bechet recording)
+- Spotify 'Piano Solo (Remastered Edition) (1956-05-19)' / Blues Legend duplicates: same takes as the chosen Play George Gershwin tracks; Spotify date is not a recording date
+
+## Carrie Smith
+
+- MusicBrainz: https://musicbrainz.org/artist/0ee6f0bd-60ab-478c-9a5f-98d1af110102
+- Notes: Carrie Smith, blues/jazz singer (Black & Blue, Evidence, West 54, Audiophile). MusicBrainz releases checked (Confessin' the Blues, Evidence ECD 26021-2, 1993; Harlem on Parade 77; Jazz & Blues on Marians' Records). Per-track session dates not found (allmusic blocked; AllMusic range 1976-07-26 to 1977-07-19 reported by an earlier pass; Wikipedia lists When You're Down and Out, Black & Blue, 1977), so release year 1977 used with dateIsRelease. Spotify: 8 queries.
+- Added: 2 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| St. Louis Blues | Saint Louis Blues | Black & Blue (LP, 1977); reissued on Evidence, Confessin' the Blues, 1993 | 1977 (release) | Vocal jazz | `4anPTQtUjzWVFpoZXB7oMI` | [1](https://musicbrainz.org/release/dfe15d98-2b80-4c57-bae7-4ba34779d7f0) [2](https://musicbrainz.org/artist/0ee6f0bd-60ab-478c-9a5f-98d1af110102) |
+| Trouble in Mind | Trouble In Mind | Black & Blue (LP, 1977); reissued on Evidence, Confessin' the Blues, 1993 | 1977 (release) | Vocal jazz | `6n1FJlL5P6Mbbu1jTKcDQm` | [1](https://musicbrainz.org/release/dfe15d98-2b80-4c57-bae7-4ba34779d7f0) [2](https://musicbrainz.org/artist/0ee6f0bd-60ab-478c-9a5f-98d1af110102) |
+
+Left out:
+
+- Nobody Knows You When You're Down and Out: no Spotify match under that title (only 'Nobody Wants You When You're Down and Out' on the compilation, not searched further)
+- Deed I Do: Spotify only has a 1978 Nice live version
+- Careless Love; Everybody Loves My Baby; Yesterdays: no Spotify match for Carrie Smith
+- Ill Wind: only Spotify track is on Roland Hanna's I've Got a Right to Sing the Blues (2002), 5:37 vs 5:34 original; different album, not the original take
+- Deep Purple; Mean to Me (Jazz & Blues on Marians' Records, 1997); Am I Blue; Body and Soul: undated and not searched
+- other repertoire (Do Your Duty, Country Man, etc.): not in catalog
+
+## Roy Milton
+
+- MusicBrainz: https://musicbrainz.org/artist/2714bc8c-2755-47e3-803a-27826568f7d8
+- Notes: Roy Milton and His Solid Senders (Specialty, Roy Milton USA). MusicBrainz title matches against the catalog; release dates from secondhandsongs / 45worlds as found earlier; no session dates in readable sources, so dateIsRelease is set. Spotify: 3 queries, one result set each.
+- Added: 3 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| On the Sunny Side of the Street | On the Sunny Side of the Street | Specialty 513, 1947 | 1947 (release) | Jump blues | `6iIbZVYWb2HAFQQIS5YqjX` | [1](https://secondhandsongs.com) [2](https://musicbrainz.org/artist/2714bc8c-2755-47e3-803a-27826568f7d8) |
+| Them There Eyes | Them There Eyes (1946) | Roy Milton USA 201 | 1946 (release) | Jump blues | `2pf7SBUxs4wbXq2bLoIe7F` | [1](https://secondhandsongs.com) [2](https://musicbrainz.org/artist/2714bc8c-2755-47e3-803a-27826568f7d8) |
+| My Blue Heaven | My Blue Heaven | Specialty 522, 1948 | 1948 (release) | Jump blues | `56b9La9CANFoJJ1vXCMFH0` | [1](https://secondhandsongs.com) [2](https://musicbrainz.org/artist/2714bc8c-2755-47e3-803a-27826568f7d8) |
+
+Left out:
+
+- Night and Day (I Miss You So): different song
+- One O'Clock Jump, Blue Skies, Coquette, Marie, Bye Bye Blues, Blues in My Heart, I Want a Little Girl, Blue Turning Grey Over You, Sometimes I'm Happy, The Song Is Ended: undated (later LP/ reissue material or unclear)
+- other Milton hits (R.M. Blues, Milton's Boogie, Information Blues, etc.): not in catalog
+

@@ -1023,6 +1023,18 @@ export const songs: Song[] = [
         sources: [CJS('lover-come-back-to-me'), WIKI('Lover,_Come_Back_to_Me')],
       },
       {
+        id: 'lover-come-back-to-me--earl-bostic-1951',
+        spotifyId: '1hbHLDagwQqaNnJyYv9hJf',
+        performer: 'Earl Bostic and His Orchestra',
+        recorded: '1951-10-04',
+        location: 'New York City',
+        originalRelease: 'King, 1951',
+        genre: 'Rhythm and blues',
+        style: 'R&B instrumental, Bostic alto sax feature with small band',
+        note: 'Spotify title carries the session date 10-04-51.',
+        sources: ['https://copaceticcomics.com/artists/Earl%20Bostic'],
+      },
+      {
         id: 'lover-come-back-to-me--dinah-washington-clifford-brown-1954',
         spotifyId: '3ocodtLjGIQUhBls4wO6bh',
         performer: 'Dinah Washington with Clifford Brown',
