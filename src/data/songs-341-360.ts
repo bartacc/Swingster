@@ -937,6 +937,19 @@ export const songs: Song[] = [
     ],
     recordings: [
       {
+        id: 'where-are-you--illinois-jacquet-1952',
+        spotifyId: '70JbNZQHjLDaIJgILCIPvn',
+        performer: 'Illinois Jacquet and His Orchestra',
+        personnel: 'Illinois Jacquet, tenor saxophone; Hank Jones, organ; Sir Charles Thompson, piano; Joe Sinacore, guitar; Al Lucas, bass; Shadow Wilson, drums',
+        recorded: '1952-12-31',
+        location: 'New York City',
+        originalRelease: 'Verve, 1953',
+        genre: 'Mainstream jazz',
+        style: 'Short tenor ballad feature (Evensmo: ’one and a half chorus’)',
+        note: 'Matrix 1126-3. Spotify spells the title "Where Are You’". Same length (2:56-2:57) appears on many compilations.',
+        sources: ['https://www.jazzarcheology.com/'],
+      },
+      {
         id: 'where-are-you--frank-sinatra-1957',
         spotifyId: '1wVLaNc1qRgI56HWauLFee',
         performer: 'Frank Sinatra',

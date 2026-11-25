@@ -1165,6 +1165,19 @@ export const songs: Song[] = [
     ],
     recordings: [
       {
+        id: 'big-foot--illinois-jacquet-1949',
+        spotifyId: '655sGA5oTPDdSbsdxfvxgj',
+        performer: 'Illinois Jacquet and His Orchestra',
+        personnel: 'Russell Jacquet, Joe Newman, trumpet; Henry Coker, trombone; Illinois Jacquet, Maurice Simon, tenor saxophone; John Lewis, piano; John Collins, guitar; Al Lucas, bass; Jo Jones, drums',
+        recorded: '1949-04-06',
+        location: 'Hollywood',
+        originalRelease: 'RCA Victor, 1949',
+        genre: 'Jump blues',
+        style: 'Medium riffing jump with horns and the Jacquet honk',
+        note: 'Matrix 581-1. Catalog number not checked, hence listed only as RCA Victor, 1949.',
+        sources: ['https://www.jazzarcheology.com/'],
+      },
+      {
         id: 'big-foot--rich-roach-1959',
         spotifyId: '6QssBD0P1E3qcNiyrMq9AT',
         performer: 'Buddy Rich and Max Roach',

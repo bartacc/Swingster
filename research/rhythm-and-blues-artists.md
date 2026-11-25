@@ -500,3 +500,62 @@ Left out:
 - Out in the Cold Again, Since I Met You Baby, You're Always on My Mind, Hey There, Mona Lisa, Too Young, The Great Pretender, Unchained Melody, Far Away Places, Under Paris Skies, South of the Border, Tammy, Canadian Sunset, Around the World, Chain Gang, Another Saturday Night, You Send Me, Wonderful World etc. (various): not in catalog (or originals/pop songs outside it)
 - Tribute to the Lady, Mr. Soul etc. Spotify issues: 'International Version', Mono and 'Wonderful World' (Sam Cooke & The Soul Stirrers) compilations: alternate issues of the same sessions; the plain album track was chosen; the 'Sam Cooke & The Soul Stirrers' budget compilations were not used
 
+
+# Further artists
+
+Artists from the "Artists to add next" list in [`rhythm-and-blues-research.md`](rhythm-and-blues-research.md), same method.
+
+## Illinois Jacquet
+
+- MusicBrainz: https://musicbrainz.org/artist/15ab8bb8-7348-4377-ab73-b7acdad1459c
+- Notes: Tenor saxophonist (1922-2004). Session dates and personnel come from Jan Evensmo's Jacquet solography (jazzarcheology.com, PDF read in full), cross-checked with Wikipedia album pages (Groovin' with Jacquet, The Kid and the Brute). Candidate tunes were found by matching MusicBrainz recordings and the Evensmo session lists against the catalog. Spotify was reached through the shared throttle; after about a dozen searches by this pass and eight by an earlier one (plus reuse of tracks already in the shared cache) Spotify returned a ~4.5 hour rate limit, so the remaining candidates (mostly 1951-1980 sessions listed under rejected) were not searched. Where a Spotify track carries the session date in its title (Classics 'Complete Jazz Series' compilations), the date and the take are confirmed. Existing catalog entries (Lullaby of the Leaves 1956, Just A-Sittin' 1951, Robbins' Nest 1947, Tickle Toe 1987) were not re-added. The Evensmo solography ends in 1969, so the 1970s-90s sessions are undated here. Genres: ballad features of 1945-47 are Swing, the honking riff numbers (Woodside, Big Foot) Jump blues, the 1951-55 Clef/Verve small-group sides Mainstream jazz.
+- Added: 14 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Star Dust | Star Dust | Clef, 1956 | 1955-11-03 | Mainstream jazz | `01sGV8c5EqxntIMBUyv3Do` | [1](https://www.jazzarcheology.com/) |
+| (I Don’t Stand A) Ghost of a Chance | Ghost Of A Chance (08-?-45) | Apollo, 1945 | 1945-08 | Swing | `3xtLcmsc4iCXltSyo1fYYk` | [1](https://www.jazzarcheology.com/) |
+| Mean to Me | Mean to Me | Clef, 1951 (LP Groovin' with Jacquet, 1953) | 1951-05-24 | Mainstream jazz | `0BS3S85nbnTe4AMi7MgByN` | [1](https://en.wikipedia.org/wiki/Groovin%27_with_Jacquet) [2](https://www.jazzarcheology.com/) |
+| September Song | September Song | Clef, 1955 | 1954-12-13 | Mainstream jazz | `2Hsq4AYagQLz7rsimXiErH` | [1](https://en.wikipedia.org/wiki/The_Kid_and_the_Brute) [2](https://www.jazzarcheology.com/) |
+| Memories of You | Memories Of You (08-02-45) | Apollo, 1945 | 1945-08-02 | Swing | `6rrQII5pQB0BGXxRGfzqMn` | [1](https://www.jazzarcheology.com/) [2](https://en.wikipedia.org/wiki/Illinois_Jacquet) |
+| I Surrender Dear | I Surrender Dear (11-28-47) | Aladdin, 1947 | 1947-11-28 | Swing | `7wO37FrlbwPgMKU9asdpWC` | [1](https://www.jazzarcheology.com/) |
+| Wrap Your Troubles in Dreams | Wrap Your Troubles In Dreams (05-24-51) | Clef, 1951 | 1951-05-24 | Mainstream jazz | `0DyfSz0ODrOncRxDTLa4ul` | [1](https://en.wikipedia.org/wiki/Groovin%27_with_Jacquet) [2](https://www.jazzarcheology.com/) |
+| She’s Funny That Way (1928; Charles N. Daniels | She's Funny That Way (08-?-46) | Apollo, 1946 | 1946-08 | Swing | `38eaiQr5Q1OESG1Cfr1cvP` | [1](https://www.jazzarcheology.com/) |
+| Blues in the Night | Blues In The Night (12-31-52) | Verve, 1953 | 1952-12-31 | Mainstream jazz | `2HnixB0ju8TmQX2qvUhHJP` | [1](https://www.jazzarcheology.com/) |
+| Cottontail | Cottontail | Clef, 1951 | 1951-05-24 | Mainstream jazz | `1AMnNXHn8fQLqqcJioBJvR` | [1](https://www.jazzarcheology.com/) |
+| Where Are You | Where Are You' | Verve, 1953 | 1952-12-31 | Mainstream jazz | `70JbNZQHjLDaIJgILCIPvn` | [1](https://www.jazzarcheology.com/) |
+| Jumpin’ At the Woodside | Jumpin' At The Woodside (05-21-47) | Apollo, 1947 | 1947-05-21 | Jump blues | `0brrvawbL6qXUcGMR73huW` | [1](https://www.jazzarcheology.com/) |
+| Weary Blues | Weary Blues (05-24-51) | Clef, 1951 | 1951-05-24 | Mainstream jazz | `2Cla1mgzcbCn7RX3fwoKpP` | [1](https://en.wikipedia.org/wiki/Groovin%27_with_Jacquet) [2](https://www.jazzarcheology.com/) |
+| Big Foot | Big Foot (04-06-49) | RCA Victor, 1949 | 1949-04-06 | Jump blues | `655sGA5oTPDdSbsdxfvxgj` | [1](https://www.jazzarcheology.com/) |
+
+Left out:
+
+- On the Sunny Side of the Street (Clef/Verve 494-500 session, LA 1951-01-18 (matrix 496-1)): not searched: Spotify blocked
+- All of Me (Clef/Verve, LA 1951-01-18 (matrix 500-2); also Birdland broadcasts 1952): not searched: Spotify blocked
+- Flying Home (leader versions) (1945 Philo, 1952 Birdland, 1953-10-12 Boston, 1958-04-21 Verve with Wild Bill Davis): not searched: Spotify blocked
+- Love Is Here to Stay (Clef/Verve, LA 1955-11-03 (matrix 2545)): not searched: Spotify blocked
+- East of the Sun (Clef/Verve, LA 1955-11-03 (matrix 2547)): not searched: Spotify blocked
+- Honeysuckle Rose (Clef/Verve, LA 1955-11-03 (matrix 2550)): not searched: Spotify blocked
+- Harlem Nocturne / Can't We Be Friends / Have You Met Miss Jones (Swing's the Thing, Verve; Evensmo July 1957, Tom Lord 1956-10-16) (existing catalog already uses 1956-10-16 for Lullaby of the Leaves, same session): not searched: Spotify blocked
+- Ghost of a Chance (Roulette 1959-11-09, Bottoms Up 1968-03-26) (separate sessions): not searched: Spotify blocked
+- Robbins' Nest (Roulette 1959-11-09) (different session from the existing 1947 entry): not searched: Spotify blocked
+- Satin Doll (1962-02-05), Indiana (1962-03-28), Stella by Starlight and Imagination (1962-05-21) (Argo/Cadet sessions, album 'Illinois Jacquet' (1963)): not searched: Spotify blocked
+- Star Eyes and Lester Leaps In (Desert Winds, 1964-02-13) (Argo): not searched: Spotify blocked
+- Begin the Beguine, It's All Right with Me, I've Got You Under My Skin, I Love You, I Concentrate on You, Get Out of Town, So in Love, All Through the Night, You Do Something to Me (Bosses of the Ballad, Argo, 1964-10-29/30): not searched: Spotify blocked
+- Watermelon Man, On a Clear Day, I Want a Little Girl (Go Power!, Cadet, West Peabody MA, 1966-03-15/17): not searched: Spotify blocked
+- Our Delight, Don't Blame Me (Bottoms Up, Prestige, 1968-03-26): not searched: Spotify blocked
+- I Wish I Knew, How High the Moon, Blue and Sentimental, Caravan (The King!, Prestige, 1968-08-20): not searched: Spotify blocked
+- After Hours, St. Louis Blues, I'm a Fool to Want You (The Soul Explosion, Prestige, 1969-03-25): not searched: Spotify blocked
+- 'Round Midnight (The Blues; That's Me!, Prestige, 1969-09-16; bassoon): not searched: Spotify blocked
+- 1970s-80s: Take the A Train, Easy Living, C Jam Blues (Genius at Work!, 1971); It Don't Mean a Thing, Blue Skies (with Wild Bill Davis, 1973); Black & Blue Paris sessions 1973-74; Texas Tenors with Buddy Tate (If I Had You, Mean to Me, Someone to Watch Over Me); Loot to Boot (Soft Winds, Sweet Georgia Brown); big-band Village Vanguard/Berlin 1987 live sets (candidates identified from MusicBrainz, dates not checked): not searched: Spotify blocked
+- Lover Come Back to Me (Clef, 1954-12-13): no Spotify match found (search returned only a 1970s Nice live track and other artists)
+- Stardust compilations (Cotton Tail Blues, Jump Jazz, Illinois Jacquet and His Orchestra 2007; 3:41-3:44): duplicates of the added Star Dust take (3:44); the Verve compilation track was used
+- I Surrender Dear (The Ultimate Collection, 9:25): wrong length, a live or other recording
+- Flying Home (Philo 1945 / Verve compilation 3:09 / Hampton Decca): 3:09 on Verve compilation is not dated; Hampton's 1942 Decca Flying Home is already in the catalog
+- Robbins' Nest (Apollo 1947-05-21): already in catalog (robbins-nest--jacquet-1947)
+- Just A Sittin' And A Rockin' (Clef 1951-05-24): already in catalog
+- Lullaby of the Leaves (Verve Swing's the Thing): already in catalog (1956-10-16)
+- Tickle Toe (1987): already in catalog
+- Jazz at the Philharmonic items (Body and Soul, Perdido, How High the Moon, etc.): Granz-led JATP, not credited to Jacquet
+- Other non-catalog repertoire (Jacquet Mood, Bottoms Up, Black Velvet, Port of Rico, Uptown Boogie, Destination Moon, Jet Propulsion, etc.): not in catalog
+
