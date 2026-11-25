@@ -1273,6 +1273,18 @@ export const songs: Song[] = [
         sources: ['https://musicbrainz.org/release/a12ede89-23d1-450c-824e-1d5c2b9e8081'],
       },
       {
+        id: 'sentimental-journey--earl-bostic-1959',
+        spotifyId: '486EEBZNLDI7gSppTlQY3F',
+        performer: 'Earl Bostic and His Orchestra',
+        recorded: '1959',
+        dateIsRelease: true,
+        originalRelease: 'King 613, 1959',
+        genre: 'Rhythm and blues',
+        style: 'Alto-sax dance feature',
+        note: 'Session date not found; date is the LP’s original release year (King 613, 1959 per Wikipedia). Spotify album is the CD reissue titled ’Dance Music’.',
+        sources: ['https://en.wikipedia.org/wiki/Earl_Bostic', 'https://musicbrainz.org/release-group/4f5e0465-a31e-4a40-9277-ec1e62631d9b'],
+      },
+      {
         id: 'sentimental-journey--frank-sinatra-1961',
         spotifyId: '7rlOJGsQO6LsTsERxG6UqS',
         performer: 'Frank Sinatra',

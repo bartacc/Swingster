@@ -81,6 +81,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/The_Creative_Teddy_Wilson'],
       },
       {
+        id: 'birth-of-the-blues--louis-prima-1957',
+        spotifyId: '4ve245VkthFHUZwhirvlO0',
+        performer: 'Louis Prima, Keely Smith, Sam Butera and The Witnesses',
+        recorded: '1957',
+        dateIsRelease: true,
+        originalRelease: 'Capitol T-836, 1957',
+        genre: 'Jump blues',
+        style: 'Studio, Keely Smith feature with the Witnesses',
+        note: 'Session date not found in a readable source; date is the LP’s original release year (MusicBrainz).',
+        sources: ['https://musicbrainz.org/release/a12ede89-23d1-450c-824e-1d5c2b9e8081'],
+      },
+      {
         id: 'birth-of-the-blues--oscar-peterson-trio-1959',
         spotifyId: '1E1XVbXdquVKOd5UNHx4XV',
         performer: 'Oscar Peterson Trio',

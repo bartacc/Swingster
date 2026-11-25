@@ -1793,6 +1793,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Night_Train_(Jimmy_Forrest_composition)'],
       },
       {
+        id: 'night-train--earl-bostic-1958',
+        spotifyId: '2GEyHIbIdGMCWkgB4egy3r',
+        performer: 'Earl Bostic and His Orchestra',
+        recorded: '1958',
+        dateIsRelease: true,
+        originalRelease: 'King 571, 1958',
+        genre: 'Rhythm and blues',
+        style: 'Alto-sax feature with riffing band, R&B treatment of a swing standard',
+        note: 'Session date not found; date is the LP’s original release year (King 571, 1958 per Wikipedia and MusicBrainz). Spotify length matches the MusicBrainz length of the LP track.',
+        sources: ['https://musicbrainz.org/release-group/65c7a741-dfde-4330-8804-44ec4c1a5959', 'https://en.wikipedia.org/wiki/Earl_Bostic'],
+      },
+      {
         id: 'night-train--brown-apollo-1962',
         spotifyId: '6I7wH6m7RKvgNNHLjkxGqJ',
         performer: 'James Brown and the Famous Flames',

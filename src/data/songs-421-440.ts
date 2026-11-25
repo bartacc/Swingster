@@ -1681,6 +1681,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Buddy_Rich_in_Miami'],
       },
       {
+        id: 'jumpin-at-the-woodside--earl-bostic-1958',
+        spotifyId: '6BIRgK1rpfinXC8GV3DPIa',
+        performer: 'Earl Bostic and His Orchestra',
+        recorded: '1958',
+        dateIsRelease: true,
+        originalRelease: 'King 571, 1958',
+        genre: 'Rhythm and blues',
+        style: 'Alto-sax feature with riffing band, R&B treatment of a swing standard',
+        note: 'Session date not found; date is the LP’s original release year (King 571, 1958 per Wikipedia and MusicBrainz). Spotify length matches the MusicBrainz length of the LP track.',
+        sources: ['https://musicbrainz.org/release-group/65c7a741-dfde-4330-8804-44ec4c1a5959', 'https://en.wikipedia.org/wiki/Earl_Bostic'],
+      },
+      {
         id: 'jumpin-at-the-woodside--count-basie-oscar-peterson-1974',
         spotifyId: '4Pt1inGewD8y8B7iowzmVJ',
         performer: 'Count Basie and Oscar Peterson',

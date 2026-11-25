@@ -896,6 +896,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Ella_Fitzgerald_Sings_the_Rodgers_and_Hart_Song_Book'],
       },
       {
+        id: 'manhattan--earl-bostic-1959',
+        spotifyId: '5yfi0ETdGUEaSqjWcKGMzD',
+        performer: 'Earl Bostic and His Orchestra',
+        recorded: '1959',
+        dateIsRelease: true,
+        originalRelease: 'King 620, 1959',
+        genre: 'Rhythm and blues',
+        style: 'Alto-sax feature of a 1920s song with rhythm section and strings/band',
+        note: 'Session date not found; date is the LP’s original release year (King 620, 1959).',
+        sources: ['https://musicbrainz.org/release-group/be9d1947-fbd1-4c00-bd81-8146e6a688df', 'https://en.wikipedia.org/wiki/Earl_Bostic'],
+      },
+      {
         id: 'manhattan--tony-bennett-1973',
         spotifyId: '6eK1Qfm5lLK9drSFvIkXpN',
         performer: 'Tony Bennett',

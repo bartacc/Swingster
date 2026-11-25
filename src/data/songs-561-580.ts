@@ -243,6 +243,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Sam_Cooke_(album)'],
       },
       {
+        id: 'canadian-sunset--earl-bostic-1958',
+        spotifyId: '1Xa7JkwfJvJ2DbXqxihQTJ',
+        performer: 'Earl Bostic and His Orchestra',
+        recorded: '1958',
+        dateIsRelease: true,
+        originalRelease: 'King 602, 1958',
+        genre: 'Rhythm and blues',
+        style: 'Alto-sax feature on a 1950s pop hit',
+        note: 'Session date not found; date is the LP’s original release year (King 602, 1958 per Wikipedia). The side may have been cut (and issued as a single) earlier.',
+        sources: ['https://en.wikipedia.org/wiki/Earl_Bostic'],
+      },
+      {
         id: 'canadian-sunset--gene-ammons-1960',
         spotifyId: '3GI9lPBk2rZFBDEeQLkAdz',
         performer: 'Gene Ammons',

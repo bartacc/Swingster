@@ -357,6 +357,18 @@ export const songs: Song[] = [
         sources: ['https://jazzomat.hfm-weimar.de/dbformat/synopsis/solo359.html'],
       },
       {
+        id: 'be-my-love--earl-bostic-1958',
+        spotifyId: '4ZOL6qdMkbnPjnIPaXzlfA',
+        performer: 'Earl Bostic and His Orchestra',
+        recorded: '1958',
+        dateIsRelease: true,
+        originalRelease: 'King 597, 1958',
+        genre: 'Rhythm and blues',
+        style: 'Alto-sax dance-party feature',
+        note: 'Session date not found; date is the LP’s original release year (King 597, 1958 per Wikipedia). The LP may collect sides cut earlier.',
+        sources: ['https://en.wikipedia.org/wiki/Earl_Bostic'],
+      },
+      {
         id: 'be-my-love--harris-1962',
         spotifyId: '38spJWxQO90wDRQAOhvAEc',
         performer: 'Eddie Harris (with Dick Marx orchestra)',

@@ -85,6 +85,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Chet_Baker_Plays_the_Best_of_Lerner_and_Loewe'],
       },
       {
+        id: 'i-could-have-danced-all-night--louis-prima-1960',
+        spotifyId: '70YYlpTf6xky5Lb9b8LXha',
+        performer: 'Louis Prima and His Orchestra',
+        recorded: '1960',
+        dateIsRelease: true,
+        originalRelease: 'Dot, Wonderland by Night, 1960',
+        genre: 'Other',
+        style: 'Pop trumpet/vocal feature with studio orchestra (Dot, mood-music album)',
+        note: 'Session date not found; date is the LP’s original release year (MusicBrainz release group first-release-date 1960). Not a Witnesses jump session; genre is a judgement call (pop/easy-listening orchestra).',
+        sources: ['https://musicbrainz.org/release-group/f5258ff3-9eb6-3251-a56d-d5fffbb2a48a'],
+      },
+      {
         id: 'i-could-have-danced-all-night--ella-fitzgerald-1962',
         spotifyId: '7t10OEDQzexihUV4uDA299',
         performer: 'Ella Fitzgerald (Marty Paich, arranger and conductor)',

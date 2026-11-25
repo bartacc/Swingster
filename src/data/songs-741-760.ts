@@ -317,6 +317,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Sleep_Warm'],
       },
       {
+        id: 'goodnight-my-love--louis-prima-1960',
+        spotifyId: '1dTUV52ZYa8i3xikQUnRjO',
+        performer: 'Louis Prima and His Orchestra',
+        recorded: '1960',
+        dateIsRelease: true,
+        originalRelease: 'Dot, Wonderland by Night, 1960',
+        genre: 'Other',
+        style: 'Pop trumpet/vocal feature with studio orchestra (Dot, mood-music album)',
+        note: 'Session date not found; date is the LP’s original release year (MusicBrainz release group first-release-date 1960). Not a Witnesses jump session; genre is a judgement call (pop/easy-listening orchestra).',
+        sources: ['https://musicbrainz.org/release-group/f5258ff3-9eb6-3251-a56d-d5fffbb2a48a'],
+      },
+      {
         id: 'goodnight-my-love--mathis-1960',
         spotifyId: '5MpB10C3N1K2AISkQm6p79',
         performer: 'Johnny Mathis',

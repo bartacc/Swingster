@@ -648,6 +648,18 @@ export const songs: Song[] = [
         sources: ['https://musicbrainz.org/release/cddb9735-3523-49a5-a5da-91a156e85f1f', 'https://www.jazzmusicarchives.com/album/sammy-price/play-george-gershwin(compilation)'],
       },
       {
+        id: 'baby-wont-you-please-come-home--louis-prima-1957',
+        spotifyId: '43nAwASZ7AZMWzfGyCnY48',
+        performer: 'Louis Prima, Keely Smith, Sam Butera and The Witnesses',
+        recorded: '1957-03-07',
+        dateIsRelease: true,
+        originalRelease: 'Capitol single, 1957-03-07',
+        genre: 'Jump blues',
+        style: 'Short jump duet with Keely Smith',
+        note: 'Session date not found; date is the single’s release date (MusicBrainz release group f3674257-e8f3-45ba-8eed-696833592306, read in the first pass).',
+        sources: ['https://musicbrainz.org/release/a12ede89-23d1-450c-824e-1d5c2b9e8081', 'https://musicbrainz.org/release-group/f3674257-e8f3-45ba-8eed-696833592306'],
+      },
+      {
         id: 'baby-wont-you-please-come-home--cooke-1961',
         spotifyId: '071slpSEp0A0cPdOfxInZ7',
         performer: 'Sam Cooke',

@@ -917,6 +917,18 @@ export const songs: Song[] = [
         sources: [WIKI('Stairway_to_the_Stars')],
       },
       {
+        id: 'stairway-to-the-stars--earl-bostic-1958',
+        spotifyId: '7dh5kuVIPrC4LbFDDw7Pfc',
+        performer: 'Earl Bostic and His Orchestra',
+        recorded: '1958',
+        dateIsRelease: true,
+        originalRelease: 'King 597, 1958',
+        genre: 'Rhythm and blues',
+        style: 'Alto-sax dance-party feature',
+        note: 'Session date not found; date is the LP’s original release year (King 597, 1958 per Wikipedia). The LP may collect sides cut earlier.',
+        sources: ['https://en.wikipedia.org/wiki/Earl_Bostic'],
+      },
+      {
         id: 'stairway-to-the-stars--milt-jackson-wes-montgomery-1961',
         spotifyId: '4bIpTVrp233SVtB0ZnGZWe',
         performer: 'Milt Jackson and Wes Montgomery',

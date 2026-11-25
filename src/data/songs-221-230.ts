@@ -579,6 +579,18 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000472243', 'https://www.mosaicrecords.com/lester-young-and-billie-holiday/'],
       },
       {
+        id: 'when-youre-smiling--louis-prima-1957',
+        spotifyId: '5D4yBkYPvTRQXNhOPtS6QR',
+        performer: 'Louis Prima, Keely Smith, Sam Butera and The Witnesses',
+        recorded: '1957',
+        dateIsRelease: true,
+        originalRelease: 'Capitol T-836, 1957',
+        genre: 'Jump blues',
+        style: 'Jump medley of When You’re Smiling and The Sheik of Araby with the Witnesses',
+        note: 'Medley (also covers sheik-of-araby). Session date not found; date is the LP’s original release year.',
+        sources: ['https://musicbrainz.org/release/a12ede89-23d1-450c-824e-1d5c2b9e8081'],
+      },
+      {
         id: 'when-youre-smiling--art-pepper-1957',
         spotifyId: '4TfSvXTOIWXMr0FS25hIEz',
         performer: 'Art Pepper Quartet',

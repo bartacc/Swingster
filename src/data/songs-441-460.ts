@@ -677,6 +677,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/verve-records/clef-records-catalog-700-jatp-1000-4000-2000-series/'],
       },
       {
+        id: 'air-mail-special--earl-bostic-1958',
+        spotifyId: '53sUJhuPakjusSDIC0156r',
+        performer: 'Earl Bostic and His Orchestra',
+        recorded: '1958',
+        dateIsRelease: true,
+        originalRelease: 'King 571, 1958',
+        genre: 'Rhythm and blues',
+        style: 'Alto-sax feature with riffing band, R&B treatment of a swing standard',
+        note: 'Session date not found; date is the LP’s original release year (King 571, 1958 per Wikipedia and MusicBrainz). Spotify length matches the MusicBrainz length of the LP track.',
+        sources: ['https://musicbrainz.org/release-group/65c7a741-dfde-4330-8804-44ec4c1a5959', 'https://en.wikipedia.org/wiki/Earl_Bostic'],
+      },
+      {
         id: 'air-mail-special--quincy-jones-1961',
         spotifyId: '49pNQneCJ7ZEH3uuY7pD13',
         performer: 'Quincy Jones and His Orchestra',
