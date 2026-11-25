@@ -231,6 +231,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Canadian_Sunset'],
       },
       {
+        id: 'canadian-sunset--cooke-1958',
+        spotifyId: '45QzzfPhnzjW8aXJ4DTb3W',
+        performer: 'Sam Cooke',
+        recorded: '1958',
+        dateIsRelease: true,
+        originalRelease: 'Keen, 1958',
+        genre: 'Vocal jazz',
+        style: 'Pop standard with orchestra',
+        note: 'No recording date available for the 1958 Keen LP (released January/February 1958); release year given. Mono issue of the same take, 2:58 vs LP 2:57.',
+        sources: ['https://en.wikipedia.org/wiki/Sam_Cooke_(album)'],
+      },
+      {
         id: 'canadian-sunset--gene-ammons-1960',
         spotifyId: '3GI9lPBk2rZFBDEeQLkAdz',
         performer: 'Gene Ammons',

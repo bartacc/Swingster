@@ -1149,6 +1149,18 @@ export const songs: Song[] = [
         note: 'Mosaic’s Reprise sessions discography lists it as take 3387-3/7 from the 1962-12-29 session, first issued on Atlantic SD 1665; MusicFactsDB gives the same date and first release. Spotify 2:19 on the 1982 reissue of that album. The line-up is the one both sources list; Mosaic also names Ray Nance, whom MusicFactsDB leaves out.',
         sources: ['https://www.mosaicrecords.com/duke-ellington-reprise-sessions-mosaic-records/', 'https://musicfactsdb.com/Recording/Index/1224639'],
       },
+      {
+        id: 'auld-lang-syne--bb-king-2001',
+        spotifyId: '3k5ja9RLntFO9cfn0PwinU',
+        performer: 'B.B. King',
+        recorded: '2001',
+        dateIsRelease: true,
+        originalRelease: 'MCA, 2001',
+        genre: 'Rhythm and blues',
+        style: 'Blues guitar and vocal reading of the New Year’s tune',
+        note: 'No session date found; album release year 2001 given (Spotify’s 2001-01-01 is a placeholder).',
+        sources: ['https://musicbrainz.org/artist/dcb03ce3-67a5-4eb3-b2d1-2a12d93a38f3'],
+      },
     ],
   },
 

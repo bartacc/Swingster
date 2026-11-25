@@ -577,6 +577,18 @@ export const songs: Song[] = [
         sources: [CJS('blue-moon')],
       },
       {
+        id: 'blue-moon--cooke-1958',
+        spotifyId: '4GkG3eq0ry0El9lfARgqqB',
+        performer: 'Sam Cooke',
+        recorded: '1958',
+        dateIsRelease: true,
+        originalRelease: 'Keen single, 1958',
+        genre: 'Vocal jazz',
+        style: 'Pop standard with vocal group and orchestra',
+        note: 'No recording date found; single release year 1958 per MusicBrainz and the Wikipedia discography (single reissued with sides switched a month later). Wikipedia album track time 2:45; Spotify mono track 2:50.',
+        sources: ['https://en.wikipedia.org/wiki/Sam_Cooke_discography'],
+      },
+      {
         id: 'blue-moon--art-blakey-jazz-messengers-1962',
         spotifyId: '1p7zIx9w8478cdE4VIN2Y9',
         performer: 'Art Blakey and the Jazz Messengers',

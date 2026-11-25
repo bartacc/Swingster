@@ -338,6 +338,17 @@ export const songs: Song[] = [
         sources: ['https://www.prestomusic.com/jazz/products/8534352--the-complete-dinah-washington-on-mercury-vol-6-1958-1960'],
       },
       {
+        id: 'cry-me-a-river--cooke-1962',
+        spotifyId: '1hnmifV30f0m8YPIZIqnCF',
+        performer: 'Sam Cooke',
+        recorded: '1962',
+        originalRelease: 'RCA Victor LPM-2625, 1963',
+        genre: 'Vocal jazz',
+        style: 'Torch ballad with orchestra',
+        note: 'Album recorded August 23, November 29 and December 14-16, 1962 (Los Angeles, RCA’s Music Center of the World); no per-track date, so year only like the other Mr. Soul entries. Wikipedia lists 2:47; Spotify 2:49.',
+        sources: ['https://en.wikipedia.org/wiki/Mr._Soul_(Sam_Cooke_album)'],
+      },
+      {
         id: 'cry-me-a-river--diana-krall-2001',
         spotifyId: '3k8WOOIt8iHgfXzTXBonDC',
         performer: 'Diana Krall',

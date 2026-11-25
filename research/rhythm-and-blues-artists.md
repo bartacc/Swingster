@@ -559,3 +559,98 @@ Left out:
 - Jazz at the Philharmonic items (Body and Soul, Perdido, How High the Moon, etc.): Granz-led JATP, not credited to Jacquet
 - Other non-catalog repertoire (Jacquet Mood, Bottoms Up, Black Velvet, Port of Rico, Uptown Boogie, Destination Moon, Jet Propulsion, etc.): not in catalog
 
+## Ray Charles (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/2ce02909-598b-44ef-a456-151ba0a3bd70
+- Notes: Second pass. Dates re-read from the Ray Charles Video Museum blog (one entry per tune) and Wikipedia album pages. About 25 Spotify searches in total across both attempts; the ABC/Tangerine 1964-72 and Crossover 1974-79 albums are mostly absent from the PL catalog. Four additions: Louise (1974, dateIsRelease), Winter Wonderland (1984 sessions), and the Genius Loves Company duets Fever (Natalie Cole) and Over the Rainbow (Johnny Mathis), both dated by release. How Long Has This Been Going On and I Didn't Know What Time It Was remain rejected for length/date mismatch.
+- Added: 4 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Over the Rainbow | Over The Rainbow | Concord, 2004 | 2004-08-31 (release) | Vocal jazz | `31llHJejDfaxqbv7I8Ecnf` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/over-rainbow-with-johnny-mathis.html) |
+| Winter Wonderland | Winter Wonderland - Remastered | Columbia 39415 | 1984 | Vocal jazz | `3wjffQonihCzjoM3MoBt71` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/winter-wonderland.html) |
+| Louise | Louise - 2025 Remaster | Crossover 9000, 1974 | 1974-01 (release) | Rhythm and blues | `2zmxJW2k43m0ofBeOkYcJS` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/louise.html) |
+| Fever (1956; Eddie Cooley, John Davenport | Fever | Concord, 2004 | 2004-08-31 (release) | Vocal jazz | `6aJEgZFcPFJ3WuGm6EzqfH` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/the-fever.html) [2](https://raycharlesvideomuseum.blogspot.com/2014/11/fever.html) |
+
+Left out:
+
+- How Long Has This Been Going On (True to Life, Crossover 19142 (1977-10)): Spotify has only the 2006 'Ray Sings, Basie Swings' overdub (6:22) and a True Genius track of 5:21 that does not match the LP length 5:07; not accepted.
+- I Didn't Know What Time It Was (I'm All Yours Baby (1969-02), recorded at RPM LA): candidate: True Genius 6nv1BLpYvXF4u3Z3MVWw4l (4:52) but LP length not verified; undated beyond release (1969-02).
+- Cry Me a River, I Cried for You, Willow Weep for Me (Sweet & Sour Tears, ABC-Paramount 480): not searched: Spotify blocked (QUOTA_EXCEEDED, Retry-After ~16,500 s from 08:54 UTC). recorded 1964-05-08 at United Studios Hollywood (Ray Charles Video Museum); first pass and this pass found no Spotify track.
+- I Want to Talk About You, Without a Song (ABC singles (1965-02 / 1963-07-10)): not searched: Spotify blocked (QUOTA_EXCEEDED, Retry-After ~16,500 s from 08:54 UTC). dated; Singular Genius 2011 compilation not found in PL.
+- Someone to Watch Over Me (single ABC 11251 (1969-11) / Through the Eyes of Love (1972)): searched with album hint, no Spotify result; undated (RPM LA).
+- Gloomy Sunday, Yesterdays (A Portrait of Ray (1968) / I'm All Yours Baby (1969)): recorded February 1968 at RPM International LA; searched, no Spotify result.
+- What'll I Do, Blues in the Night (Ain't It So, Crossover 19251 (1979-09)): searched, no Spotify result (Blues in the Night only a 7:39 'Jazz & Blues' track, likely live); undated RPM LA.
+- Be My Love (True to Life (1977-10)): searched twice (with album hint): no Spotify result.
+- Love Is Here to Stay, Memories of You (I'm All Yours Baby, ABC/Tangerine 675 (1969-02)): searched with and without album hint: only Ray Charles Singers.
+- You Leave Me Breathless, I May Be Wrong (Through the Eyes of Love (1972-08); Volcanic Action of My Soul (1971-04)): searched with album hints: no results.
+- Let's Call the Whole Thing Off (Just Between Us, Columbia 40703 (1988-09)): searched with album hint: no result (already in catalog by Sam Cooke only).
+- Bess, You Is My Woman Now; It Ain't Necessarily So (Porgy and Bess, RCA (1976-04)): searched again with 'Ray Charles, Cleo Laine': only classical/Ella-Louis versions.
+- You Are My Sunshine (2005 duet, Genius & Friends) (2005): searched: only the 1962 versions on Spotify.
+
+## Sam Cooke (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/6c8fd0be-d961-454c-aee0-4366a6dbc993
+- Notes: Second pass. Wikipedia album pages were matched against the catalog; the first pass missed Cry Me a River (Mr. Soul), Canadian Sunset (1958 LP), Blue Moon (Keen single) and Basin Street Blues (1964 single), and rejected Frankie and Johnny, which exists as a live Copa track (1964-07-07/08). Five additions. Genre calls: Vocal jazz for the orchestral pop standards (as existing entries), Rhythm and blues for the 1964 band tracks. Spotify requests this pass: 8 for Sam Cooke.
+- Added: 5 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Blue Moon | Blue Moon - Mono | Keen single, 1958 | 1958 (release) | Vocal jazz | `4GkG3eq0ry0El9lfARgqqB` | [1](https://en.wikipedia.org/wiki/Sam_Cooke_discography) |
+| Basin Street Blues | Basin Street Blues | RCA Victor single, 1964 | 1964 (release) | Vocal jazz | `1mePtzDteUn8PLk3YW5WDf` | [1](https://en.wikipedia.org/wiki/Sam_Cooke_discography) |
+| Cry Me a River | Cry Me a River | RCA Victor LPM-2625, 1963 | 1962 | Vocal jazz | `1hnmifV30f0m8YPIZIqnCF` | [1](https://en.wikipedia.org/wiki/Mr._Soul_(Sam_Cooke_album)) |
+| Frankie and Johnny | Frankie And Johnny - Live | RCA Victor, 1964 | 1964-07 | Vocal jazz | `7lCkX8C2en1tHHvryx1ywx` | [1](https://en.wikipedia.org/wiki/Sam_Cooke_at_the_Copa) |
+| Canadian Sunset | Canadian Sunset - Mono | Keen, 1958 | 1958 (release) | Vocal jazz | `45QzzfPhnzjW8aXJ4DTb3W` | [1](https://en.wikipedia.org/wiki/Sam_Cooke_(album)) |
+
+Left out:
+
+- Crazy He Calls Me (#388) (Tribute to the Lady (1959)): searched with album hint 'Tribute to the Lady': no Spotify result (twice in total).
+- Bill Bailey, Won't You Please Come Home (#975), Try a Little Tenderness (#663) (Sam Cooke at the Copa (recorded 1964-07-07/08)): Bill Bailey searched twice (second with Copa hint) with no result; Try a Little Tenderness is only inside a Copa medley (not searched separately). Frankie and Johnny was found and added.
+- Deep River (#651) (Swing Low (1960)): Cooke's Tour / Swing Low track lists in w/ did not show Deep River for Cooke; unverified, not pursued.
+- Mona Lisa, Too Young, Unchained Melody, Tammy, Hey There, The Great Pretender, Around the World (Hits of the 50's) (Keen/RCA 1960): not in catalog; only Secret Love matched (already added).
+
+## B.B. King (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/dcb03ce3-67a5-4eb3-b2d1-2a12d93a38f3
+- Notes: Second pass. Re-matched the 2291-title MusicBrainz list against the catalog and existing entries. Only Auld Lang Syne (2001 Christmas album) was new and found; Yesterday from Reflections was not found on Spotify. Other candidates (Trouble in Mind, Lover Man, Crown Ellington/instrumental items) are undated RPM takes, live jams or unverifiable. Spotify requests this pass: 3 for B.B. King.
+- Added: 1 recording
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Auld Lang Syne | Auld Lang Syne | MCA, 2001 | 2001 (release) | Rhythm and blues | `3k5ja9RLntFO9cfn0PwinU` | [1](https://musicbrainz.org/artist/dcb03ce3-67a5-4eb3-b2d1-2a12d93a38f3) |
+
+Left out:
+
+- Yesterday (#619) (MCA/Geffen, Reflections (2003-06-10)): searched twice (with 'B.B. King' and 'BB King'); no Spotify track returned. Reflections 'Yesterday' is not found in the PL search.
+- Auld Lang Syne (#958) (2001 release (MusicBrainz lists one 2001 recording)): not searched: Spotify blocked (QUOTA_EXCEEDED, Retry-After ~16,500 s from 08:54 UTC). album and session date not yet identified; candidate for dateIsRelease 2001. Query: auld | Auld Lang Syne | B.B. King | | 2000
+- Trouble in Mind (2:36, B.B. King Wails 2003 / RPM-Kent box); Lover Man (7:28 Move to the Groove 2005); I Love You (not the Porter song, 'I Love You So'-type RPM side) (various): undated RPM take / live jam / wrong song; not pursued.
+- Walkin', Cottontail, Sophisticated Lady, Take the 'A' Train, Don't Get Around Much Anymore, Blue 'n' Boogie (Crown 1960-62 / 1982): unchanged from first pass: Maxwell Davis-led instrumental Crown LPs, B.B. King's role and dates unverified.
+
+## Big Joe Turner (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/b123ba15-c4a5-4281-8117-2e57f8f02496
+- Notes: Second pass. Re-reading the jazzdisco Pablo listing (https://www.jazzdisco.org/pablo-records/) showed the first pass was wrong to treat Pablo 2310-776 'In the Evening' (RCA Studios LA, 1976-03-10, Joe Turner vocal with a blues band) as the stride pianist's album; four tunes from it, four from The Midnight Special (1976-05-27), Red Sails in the Sunset (Nobody in Mind, 1975-08-27) and St. Louis Blues / Time After Time (1977-02-08) were matched and added (11 additions). Only the Pablo I Want a Little Girl was not on Spotify. Spotify requests this pass: about 15 searches for Joe Turner.
+- Added: 11 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Summertime | Summertime | Pablo 2310-776 | 1976-03-10 | Mainstream jazz | `3bOsn9FoYfJ0nPW8onduPv` | [1](https://www.jazzdisco.org/pablo-records/) |
+| St. Louis Blues | St. Louis Blues | Pablo 2310-800, 1977 | 1977-02-08 | Mainstream jazz | `7gSATPhDl8RlqEUM8Mo40Y` | [1](https://www.jazzdisco.org/pablo-records/) |
+| Sweet Lorraine | Sweet Lorraine | Pablo 2310-776 | 1976-03-10 | Mainstream jazz | `4IPhjwtWLXPFtxI12FVwvn` | [1](https://www.jazzdisco.org/pablo-records/) |
+| Pennies from Heaven | Pennies From Heaven | Pablo 2310-776 | 1976-03-10 | Mainstream jazz | `7mPXPNNNk6fltDmIQlprYL` | [1](https://www.jazzdisco.org/pablo-records/) |
+| Time After Time | Time After Time | Pablo 2310-943, 1991 (recorded for 2310-800) | 1977-02-08 | Mainstream jazz | `4RWQufzlsXnJG8qMBTdisq` | [1](https://www.jazzdisco.org/pablo-records/) |
+| I Can’t Give You Anything but Love | I Can't Give You Anything But Love | Pablo 2310-844, 1980 | 1976-05-27 | Mainstream jazz | `5zSTShXHT6oFheRg4pYkbg` | [1](https://www.jazzdisco.org/pablo-records/) |
+| I’ve Got the World on a String | I've Got The World On A String | Pablo 2310-776 | 1976-03-10 | Mainstream jazz | `2ub6bqUfTL4ao6h2t4DUzQ` | [1](https://www.jazzdisco.org/pablo-records/) |
+| You’re Driving Me Crazy (What Did I Do?) | You're Driving Me Crazy | Pablo 2310-844 | 1976-05-27 | Mainstream jazz | `0gazLqN1uKgJLpYWMI8OFh` | [1](https://www.jazzdisco.org/pablo-records/) |
+| I’m Gonna Sit Right Down and Write Myself a Letter | I'm Gonna Sit Right Down And Write Myself A Letter | Pablo 2310-844, 1980 | 1976-05-27 | Mainstream jazz | `6DhHlugT4yYfF94UrbQQUk` | [1](https://www.jazzdisco.org/pablo-records/) |
+| Red Sails in the Sunset | Red Sails In The Sunset | Pablo 2310-760, 1976 | 1975-08-27 | Mainstream jazz | `5O2eTZA2P0Lvzs2DyWQm1P` | [1](https://www.jazzdisco.org/pablo-records/) |
+| I Left My Heart in San Francisco | I Left My Heart In San Francisco | Pablo 2310-844 | 1976-05-27 | Mainstream jazz | `569Fshh8fZVx32mOU3ZKku` | [1](https://www.jazzdisco.org/pablo-records/) |
+
+Left out:
+
+- Somebody Loves Me / Rocks in My Bed (Pablo 2310-863 (1978-06-22)): Somebody Loves Me already in catalog; Rocks in My Bed 1978 is a remake of his own 1941 hit.
+- Pennies from Heaven (Atlantic, Big Joe Rides Again) (Atlantic 1332): still undated (4:19); the 1976 Pablo take was added instead.
+- Every Day I Have the Blues (Bluesway 1967-70), How Long (National 1945-47), Honeysuckle Rose/Perdido (Feel So Fine 1965) (various): undated or doubtful vocal; unchanged from first pass. Summertime etc. from the stride pianist's 'Another Epoch' (1976, Pablo 2310-763, solo piano) are NOT Big Joe; 'In the Evening' is.
+- Stormy Monday, Jump for Joy (Turner original), Roll 'Em Pete / Rocks in My Bed / Careless Love remakes (various): wrong song or remake of own earlier hit; unchanged from first pass.
+- I Want a Little Girl (#360) (Pablo 2310-760, Nobody in Mind (1975-08-27)): no Pablo track found on Spotify in two searches (only the 1956 Atlantic take and Roomful of Blues remakes).
+
