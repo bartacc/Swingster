@@ -1222,6 +1222,18 @@ export const songs: Song[] = [
         note: 'A live recording.',
         sources: [CJS('i-cover-the-waterfront')],
       },
+      {
+        id: 'i-cover-the-waterfront--cooke-1958',
+        spotifyId: '04xW8v9BFblHbbBmBIqBxm',
+        performer: 'Sam Cooke',
+        recorded: '1958',
+        dateIsRelease: true,
+        originalRelease: 'Keen, 1958',
+        genre: 'Vocal jazz',
+        style: 'Pop-vocal with the Bumps Blackwell orchestra',
+        note: 'No session date found; the album (Keen, produced by Bumps Blackwell) came out in 1958, so the release year is used. Spotify length 2:15.',
+        sources: ['https://en.wikipedia.org/wiki/Encore_(Sam_Cooke_album)'],
+      },
     ],
   },
 ];

@@ -1204,6 +1204,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Lady_Sings_the_Blues_(Billie_Holiday_album)'],
       },
       {
+        id: 'god-bless-the-child--cooke-1959',
+        spotifyId: '17TPP9Gg9Lw9eYq1AIuF45',
+        performer: 'Sam Cooke',
+        recorded: '1959',
+        location: 'Los Angeles',
+        originalRelease: 'Keen, April 1959',
+        genre: 'Vocal jazz',
+        style: 'Soul-pop vocal with the Rene Hall orchestra',
+        note: 'Recorded in the January and February 1959 album sessions in Los Angeles; no per-track date is given (same treatment as the existing Let’s Call the Whole Thing Off). Spotify length 2:39.',
+        sources: ['https://en.wikipedia.org/wiki/Tribute_to_the_Lady'],
+      },
+      {
         id: 'god-bless-the-child--sonny-rollins-1962',
         spotifyId: '7DUGRxCf9NFJffb5Eei8Ar',
         performer: 'Sonny Rollins',

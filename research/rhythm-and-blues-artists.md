@@ -37,6 +37,8 @@ following the rule that the first genre a style names wins:
   Orioles.
 - Left as they were: big-band jump (Cootie Williams, Lionel Hampton’s Red Top) stays `Swing`, King Curtis’s organ
   Harlem Nocturne stays `Soul jazz`, Al Hibbler’s R&B-flavoured jazz vocal stays `Vocal jazz`.
+- Ray Charles’s Ruby (1960), from Dedicated to You, moves from `Soul jazz` to `Vocal jazz` like the rest of that
+  album’s orchestral vocals.
 
 ## Roy Brown
 
@@ -369,4 +371,132 @@ Left out:
 - Caravan (Exclusive 216): Spotify matches exist (e.g. 0tmBHaV7rSX5aRMQIcOFD6, 2:58) but no readable source dates the session or the Exclusive 216 release; the only date was in a Spotify track title
 - Tenderly (MusicBrainz 1992 comp): could not confirm it is a Liggins recording
 - Other sides (The Honeydripper, Pink Champagne, ...): not in catalog
+
+## Ray Charles
+
+- MusicBrainz: https://musicbrainz.org/artist/2ce02909-598b-44ef-a456-151ba0a3bd70
+- Notes: Ray Charles (1930-2004). Discography worked out from the Ray Charles Video Museum blog (raycharlesvideomuseum.blogspot.com; one entry per tune with album, label number and session date, drawn from the Atlantic/ABC sessionographies) cross-checked against the Wikipedia album articles (recording spans, personnel, track lists); DAHR (UCSB) was unreachable (403) and jazzdisco.org had no Ray Charles pages. About 70 catalog tunes with Ray Charles recordings were identified beyond the 17 already in the catalog; 58 candidates were searched on Spotify (about 60 requests; the PL catalog is missing most of the 1964-70 ABC/Tangerine albums, hence the many rejections). Where sources give only an album span (Dedicated to You 23/24 Aug 1960, Betty Carter 13/14 Jun 1961, Genius + Soul = Jazz 26/27 Dec 1960, Ingredients 10/13 Jul 1963) the month is given, as the earlier entries' day-precision (e.g. Ruby 1960-08-23, Birth of the Blues 1960-12-27) cannot be verified per track. Genre calls follow the existing catalog: orchestral and duet standards as Vocal jazz, organ/combo and big-band instrumentals as Soul jazz, Swing Time-era blues sides as Rhythm and blues, the country album as Other. Sideman appearances (Fathead Newman, Jimmy Scott, Milt Jackson dates credited to others) were not counted. Spotify tracks on compilations (True Genius, The Complete ABC Recordings, Complete Swing Time & Atlantic) match the original session length.
+- Added: 38 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Summertime | Summertime | RCA 1831, November 1976 | 1976-04 | Vocal jazz | `2n410Ec0g1k2oqj75xyELT` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/summertime-with-cleo-laine.html) [2](https://en.wikipedia.org/wiki/Porgy_and_Bess_(Ray_Charles_and_Cleo_Laine_album)) |
+| Stella by Starlight | Stella By Starlight | ABC-Paramount 355, January 1961 | 1960-08 | Vocal jazz | `6BO52x84aQ5oDpoUG8ZCa0` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/stella-by-starlight.html) [2](https://en.wikipedia.org/wiki/Dedicated_to_You_(Ray_Charles_album)) |
+| Sweet Georgia Brown | Sweet Georgia Brown | ABC-Paramount 355, January 1961 | 1960-08 | Vocal jazz | `6gyyr3Q0t9kaDfd2HkwmWT` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/sweet-georgia-brown.html) [2](https://en.wikipedia.org/wiki/Dedicated_to_You_(Ray_Charles_album)) |
+| Ain’t Misbehavin’ | Ain't Misbehavin' | Atlantic 1369, 1961 | 1956-11-20 | Soul jazz | `5ruNjsKQkm3gUlvJlmtHiC` | [1](https://raycharlesvideomuseum.blogspot.com/2014/11/aint-misbehavin.html) [2](https://en.wikipedia.org/wiki/The_Genius_After_Hours) |
+| Over the Rainbow | Over The Rainbow - 2025 Remaster | ABC-Paramount 465, August 1963 | 1963-07 | Vocal jazz | `1VwNzTiPuB3rErrvCcIHuQ` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/over-rainbow.html) [2](https://en.wikipedia.org/wiki/Ingredients_in_a_Recipe_for_Soul) |
+| Alone Together | Alone Together | ABC-Paramount 385, July 1961 | 1961-06 | Vocal jazz | `5gDIzUeelWejRrV6l8dup8` | [1](https://raycharlesvideomuseum.blogspot.com/2014/11/alone-together-with-betty-carter.html) [2](https://en.wikipedia.org/wiki/Ray_Charles_and_Betty_Carter) |
+| Just You, Just Me | Just You Just Me | ABC-Paramount 385, July 1961 | 1961-06 | Vocal jazz | `2F4XzAkbC1ptIuhc9sdm7U` | [1](https://raycharlesvideomuseum.blogspot.com/2014/11/just-you-just-me-with-betty-carter.html) [2](https://en.wikipedia.org/wiki/Ray_Charles_and_Betty_Carter) |
+| I Surrender Dear | I Surrender Dear | Atlantic 1259, August 1957 | 1956-11-20 | Soul jazz | `0oUXvUPubL9IpJQXGNg4K4` | [1](https://raycharlesvideomuseum.blogspot.com/2014/11/i-surrender-dear-with-ray-charles-sextet.html) [2](https://en.wikipedia.org/wiki/The_Great_Ray_Charles) |
+| Undecided | Undecided | Atlantic 1259, August 1957 | 1956-11-26 | Soul jazz | `5aSuFAoabHj932nDpTnaZG` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/undecided.html) [2](https://en.wikipedia.org/wiki/The_Great_Ray_Charles) |
+| For All We Know | For All We Know | ABC-Paramount 385, July 1961 | 1961-06 | Vocal jazz | `26X6VL3LXLKNxRBuYs97iN` | [1](https://raycharlesvideomuseum.blogspot.com/2014/11/for-all-we-know-with-betty-carter.html) [2](https://en.wikipedia.org/wiki/Ray_Charles_and_Betty_Carter) |
+| I Remember Clifford | I Remember Clifford - Live | TCB, 2016 (Swiss Radio broadcast) | 1961-10-18 | Soul jazz | `2t7ZUfWkJm0OuqVC0ShKYg` | [1](https://raycharlesvideomuseum.blogspot.com/2014/11/i-remember-clifford-with-ray-charles.html) [2](https://raycharlesvideomuseum.blogspot.com/2014/10/misty-ray-charles-band.html) |
+| Moonlight in Vermont | Moonlight In Vermont | ABC-Paramount 335, July 1960 | 1960-03-25 | Vocal jazz | `5ixyrCHBgJcHkRCHbTuhVY` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/moonlight-in-vermont.html) [2](https://en.wikipedia.org/wiki/The_Genius_Hits_the_Road) |
+| Basin Street Blues | Basin Street Blues | ABC-Paramount 335, July 1960 | 1960-03-25 | Vocal jazz | `3eP5dQ5GTlN4yT9IMA1i5H` | [1](https://raycharlesvideomuseum.blogspot.com/2014/11/basin-street-blues.html) [2](https://en.wikipedia.org/wiki/The_Genius_Hits_the_Road) |
+| Rosetta | Rosetta | ABC-Paramount 355, January 1961 | 1960-08 | Vocal jazz | `6ONNdRXBnlDZLAcanS95ZX` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/rosetta.html) [2](https://en.wikipedia.org/wiki/Dedicated_to_You_(Ray_Charles_album)) |
+| Baby Won’t You Please Come Home | Baby Won't You Please Come Home | Swing Time, 1952 | 1951 | Rhythm and blues | `6T7MONp2Tkog3sj0xXr8nJ` | [1](https://raycharlesvideomuseum.blogspot.com/2014/11/baby-wont-you-please-come-home.html) |
+| When Your Lover Has Gone | When Your Lover Has Gone | Atlantic 1312, October 1959 | 1959-06 | Vocal jazz | `35xK16DKd81nlo1y0lXR1L` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/when-your-lover-has-gone.html) [2](https://en.wikipedia.org/wiki/The_Genius_of_Ray_Charles) |
+| Ev’ry Time We Say Goodbye | Ev'ry Time We Say Goodbye | ABC-Paramount 385, July 1961 | 1961-06 | Vocal jazz | `4m4V7lqTM8Dx3y6OOAeYo4` | [1](https://raycharlesvideomuseum.blogspot.com/2014/11/evry-time-we-say-goodbye-with-betty.html) [2](https://en.wikipedia.org/wiki/Ray_Charles_and_Betty_Carter) |
+| Ol’ Man River | Ol' Man River - 2025 Remaster | ABC-Paramount 465, August 1963 | 1963-07 | Vocal jazz | `5l0i1p33cFCEPG1O875ZIs` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/ol-man-river_24.html) [2](https://en.wikipedia.org/wiki/Ingredients_in_a_Recipe_for_Soul) |
+| Margie | Margie | ABC-Paramount 355, January 1961 | 1960-08 | Vocal jazz | `3dT1YFegISFJaUH9L3pSw2` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/margie.html) [2](https://en.wikipedia.org/wiki/Dedicated_to_You_(Ray_Charles_album)) |
+| Strike Up the Band | Strike Up the Band | Impulse! A-2, February 1961 | 1960-12 | Soul jazz | `72DR3AZFNQRjIC30TeVb2c` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/strike-up-band.html) [2](https://en.wikipedia.org/wiki/Genius_%2B_Soul_%3D_Jazz) |
+| Born to Be Blue | Born To Be Blue - 2025 Remaster | ABC-Paramount 465, August 1963 | 1963-07 | Vocal jazz | `4be6OI3603cCdJ77Tb0itC` | [1](https://raycharlesvideomuseum.blogspot.com/2014/11/born-to-be-blue.html) [2](https://en.wikipedia.org/wiki/Ingredients_in_a_Recipe_for_Soul) |
+| ‘Deed I Do | Deed I Do | Atlantic 1312, October 1959 | 1959-06-23 | Vocal jazz | `31l3ePVWG2fXl3fw5rwWiT` | [1](https://raycharlesvideomuseum.blogspot.com/2014/11/deed-i-do.html) [2](https://en.wikipedia.org/wiki/The_Genius_of_Ray_Charles) |
+| ‘Deed I Do | Deed I Do | Atlantic 1279, June 1958 | 1957-09-12 | Soul jazz | `5AB9TeXC22s1kjcLyr4fKT` | [1](https://raycharlesvideomuseum.blogspot.com/2014/11/deed-i-do-with-milt-jackson.html) [2](https://en.wikipedia.org/wiki/Soul_Brothers) |
+| I Want a Little Girl | I Want A Little Girl | Atlantic single, 1957 | 1957-05-26 | Rhythm and blues | `1Ji97JsTJcQxJ0pcQSeU3s` | [1](https://raycharlesvideomuseum.blogspot.com/2014/11/i-want-little-girl.html) |
+| See See Rider | See See Rider | Swing Time 1950 | 1950 | Rhythm and blues | `4dICAb3fOBKN64ZgF6YKjB` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/see-see-rider-aka-cc-rider.html) |
+| There’s No You | There's No You | Atlantic 1259, August 1957 | 1956-11-26 | Soul jazz | `6R4nwrx8ugGN1NAh4nbJvG` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/theres-no-you.html) [2](https://en.wikipedia.org/wiki/The_Great_Ray_Charles) |
+| Moanin’ | Moanin' | Impulse! A-2, February 1961 | 1960-12 | Soul jazz | `7lT3RZfvUfECg9OWmnFmjD` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/moanin.html) [2](https://en.wikipedia.org/wiki/Genius_%2B_Soul_%3D_Jazz) |
+| Cocktails for Two | Cocktails for Two | ABC-Paramount 385, July 1961 | 1961-06 | Vocal jazz | `6zthOD1teQ50j5gIg0RG48` | [1](https://raycharlesvideomuseum.blogspot.com/2014/11/cocktails-for-two-with-betty-carter.html) [2](https://en.wikipedia.org/wiki/Ray_Charles_and_Betty_Carter) |
+| This Love of Mine | This Love Of Mine | Down Beat 1949 | 1949-02 | Rhythm and blues | `7dmga2FjkxwaKIwobF7OxE` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/this-love-of-mine.html) |
+| Cherry | Cherry | ABC-Paramount 355, January 1961 | 1960-08 | Vocal jazz | `7rfQmnvzDKoaOh54wXgmno` | [1](https://raycharlesvideomuseum.blogspot.com/2014/11/cherry.html) [2](https://en.wikipedia.org/wiki/Dedicated_to_You_(Ray_Charles_album)) |
+| Yesterday | Yesterday | ABC/Tangerine 595, June 1967 | 1967-06 (release) | Vocal jazz | `6YdQlJSWvVBj4KPm9QrdsH` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/yesterday.html) [2](https://en.wikipedia.org/wiki/Ray_Charles_Invites_You_to_Listen) |
+| In a Little Spanish Town | In a Little Spanish Town - Live at Newport Jazz Festival, Rhode Island, 7/5/1958 | Atlantic 1289, November 1958 | 1958-07-05 | Soul jazz | `4DuuGAKt3Bx7ULqdvo4KBt` | [1](https://raycharlesvideomuseum.blogspot.com/2014/11/in-little-spanish-town-with-ray-charles.html) [2](https://en.wikipedia.org/wiki/Ray_Charles_at_Newport) |
+| Candy | Candy | ABC-Paramount 355, January 1961 | 1960-08 | Vocal jazz | `5G8PsD0oYNMabhPheWUPAq` | [1](https://raycharlesvideomuseum.blogspot.com/2014/11/candy.html) [2](https://en.wikipedia.org/wiki/Dedicated_to_You_(Ray_Charles_album)) |
+| Together | Together | ABC-Paramount 385, July 1961 | 1961-06 | Vocal jazz | `5O5lAy3phZJVPvmGsfnSZs` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/together.html) [2](https://en.wikipedia.org/wiki/Ray_Charles_and_Betty_Carter) |
+| Careless Love | Careless Love - 2024 Remaster | ABC-Paramount 410, April 1962 | 1962-02 | Other | `1mqf3MJ2jihxesfGT8vxqI` | [1](https://raycharlesvideomuseum.blogspot.com/2014/11/careless-love.html) |
+| Sentimental Journey | Sentimental Journey | ABC-Paramount/Tangerine 550, July 1966 | 1966-04 | Rhythm and blues | `7aGveGQtDTlTqVl5BpepAK` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/sentimental-journey.html) [2](https://en.wikipedia.org/wiki/Ray%27s_Moods) |
+| People Will Say We’re in Love | People Will Say We're In Love | ABC-Paramount 385, July 1961 | 1961-06 | Vocal jazz | `43S94XMUitO9QaCGXNeX87` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/people-will-say-were-in-love-with-betty.html) [2](https://en.wikipedia.org/wiki/Ray_Charles_and_Betty_Carter) |
+| Marie | Marie | ABC-Paramount 355, January 1961 | 1960-08 | Vocal jazz | `2cstRfKmacylCn5rpjyuct` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/marie.html) [2](https://en.wikipedia.org/wiki/Dedicated_to_You_(Ray_Charles_album)) |
+
+Left out:
+
+- Nancy (With the Laughing Face) (Dedicated to You, ABC-Paramount 355 (1960-08)): catalog #622; no Ray Charles track in the Spotify PL search (only Coltrane/Marsalis/Elling 'Dedicated to You' results)
+- Cry Me a River / I Cried for You (Sweet & Sour Tears, ABC-Paramount 480 (recorded 1964-05-08)): catalog #423 / #245; Spotify search returned nothing for these titles (Tangerine/ABC 1964-70 catalog mostly missing in PL)
+- Willow Weep for Me (Sweet & Sour Tears (1964-05-08)): catalog #13; Spotify only has Ray's 1950s piano/sideman take on David 'Fathead' Newman's album (credited Newman, Ray on piano), not the 1964 vocal
+- Without a Song (recorded 1963-07-10, ABC single 10663) (Singular Genius (2011)): catalog #370; not found on Spotify
+- I Want to Talk About You (1965-02) (ABC 10901 / Singular Genius): catalog #905; not found on Spotify
+- She's Funny That Way, How Deep Is the Ocean, You Made Me Love You, I'll Be Seeing You, Love Walked In, Gee Baby Ain't I Good to You, People (Ray Charles Invites You to Listen, ABC/Tangerine 595 (1967)): catalog #192, #49, #947, #453, #201, #150, #508; Spotify PL returned no Ray Charles track for any of them (only Yesterday, via the True Genius box, was found and added). Recorded 'in 1966 or 1967'; People in January 1967
+- Am I Blue (1968 remake) (A Portrait of Ray, Tangerine 625 (1968-02)): catalog #486; only the 1959 Atlantic version is on Spotify (already in the catalog)
+- Yesterdays, Gloomy Sunday, Love Is Here to Stay, I Didn't Know What Time It Was, Memories of You (A Portrait of Ray (1968), I'm All Yours Baby (1969)): catalog #9, #674, #57, #82, #83; Yesterdays and Gloomy Sunday searched with no result; the other three not searched (budget)
+- Bess You Is My Woman Now, It Ain't Necessarily So (Porgy and Bess with Cleo Laine, RCA 1831 (1976-04)): catalog #539, #420; only classical or Ella/Louis versions found; Summertime from the same album was added
+- Sidewinder, Sister Sadie, I Remember Clifford (1970 studio) (My Kind of Jazz, Tangerine 1512 (1970-01) / Crossover 9007 (1974-75)): catalog #727, #544, #138; no Spotify match (the live 1961 Zurich Clifford was added instead)
+- Someone to Watch Over Me, You Leave Me Breathless, I May Be Wrong, Louise, Be My Love, How Long Has This Been Going On, Blues in the Night, What'll I Do, Winter Wonderland, Let's Call the Whole Thing Off (1970s-80s Tangerine/Crossover/Columbia sides), Over the Rainbow and Fever (Genius Loves Company 2004) (various): catalog tunes found in the Ray Charles Video Museum discography with dates 'RPM International, Los Angeles' or release only; not searched on Spotify to stay in budget (low priority, mostly pop-soul and duet remakes)
+- Tin Tin Deo, Willow Weep for Me (1958), Mean to Me, Just Friends etc. (David 'Fathead' Newman sessions / Jimmy Scott / Milt Jackson sideman dates): Ray Charles on piano as sideman on someone else's date; not credited as Ray Charles recordings
+- If I Should Lose You, I'm Just a Lucky So and So (Milt Jackson 1957-09-12 / 1958-04-10) (unissued Atlantic takes): catalog #179, #363; never issued on the original LPs; not searched
+- Frenesi (live 1959), Makin' Whoopee, Georgia on My Mind, You Are My Sunshine, Ruby, Come Rain or Come Shine, Alexander's Ragtime Band, It Had to Be You, Am I Blue (1959), Black Coffee, My Melancholy Baby, The Man I Love, Birth of the Blues, How Long How Long Blues, Baby It's Cold Outside, I Can't Stop Loving You (various): already in the catalog (existing-related.txt); not re-added
+- Margie / Makin' Whoopee / Georgia on My Mind (live, Shrine Auditorium 1964-09-20) (Live in Concert, ABC-Paramount 500): catalog #268; live Margie not searched (Makin' Whoopee live 1964-09-20 already in the catalog)
+- Who Cares (For Me), Who Cares (with Janie Fricke) (Have a Smile with Me (1964); Friendship (1984)): near-miss: not the Gershwin 'Who Cares?' (#419)
+- Cry, Don't Cry Baby, Teardrops..., 'Born to Lose', 'Hit the Road Jack', 'What'd I Say', 'I Got a Woman', 'Hallelujah I Love Her So' etc.: not in catalog (Cry as a different song from Cry Me a River; 'Hallelujah I Love Her So' is not the Youmans 'Hallelujah')
+- Hardhearted Hannah, Diane, Josephine, Let the Good Times Roll, Just for a Thrill, Two Years of Torture, Doodlin', Sweet Sixteen Bars, Hornful Soul, Alabamy Bound, California Here I Come, Mississippi Mud, Blue Hawaii, Deep in the Heart of Texas, Carry Me Back to Old Virginny, Moon Over Miami (Genius Hits the Road), One Mint Julep, I'm Gonna Move to the Outskirts of Town, Stompin' Room Only (Dedicated to You; The Genius of Ray Charles; Genius + Soul = Jazz; The Great Ray Charles; Genius Hits the Road): not in catalog (Chattanooga Choo Choo is #914 but is on Genius Hits the Road as a country-ish remake; not searched)
+
+## Sam Cooke
+
+- MusicBrainz: https://musicbrainz.org/artist/6c8fd0be-d961-454c-aee0-4366a6dbc993
+- Notes: Sam Cooke (1931-1964). Albums and per-album recording spans from Wikipedia (Tribute to the Lady, Encore, Sam Cooke 1958, Hits of the 50's, Swing Low, My Kind of Blues, Mr. Soul, Night Beat, Sam Cooke at the Copa) plus You Send Me for the Summertime single; no per-track session dates exist in these sources (songsofsamcooke.com archive and ABKCO pages not reachable), so album-span precision is used, matching the existing Tribute to the Lady entry (1959, Vocal jazz). Encore and the 1958 debut LP have no recording date at all, so they carry their release year with dateIsRelease. Spotify tracks are the original Keen/RCA album tracks wherever possible; I've Got a Right to Sing the Blues and Don't Get Around Much Anymore are only on a 2024 budget compilation, with lengths matching the LP. Tribute to the Lady has three Spotify issues (stereo, mono, 'International Version'); the standard stereo track was used.
+- Added: 41 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Summertime | Summertime | Keen 34013, September 1957 | 1957 | Vocal jazz | `6fHXOGDMpnJk9I1JbNruEr` | [1](https://en.wikipedia.org/wiki/You_Send_Me) |
+| Lover Man (Oh, Where Can You Be?) | Lover Girl (Man) | Keen, April 1959 | 1959 | Vocal jazz | `4FgyLTSqxuPwIgZPUZYmhN` | [1](https://en.wikipedia.org/wiki/Tribute_to_the_Lady) |
+| Willow Weep for Me | Willow Weep for Me | RCA Victor, February 1963 | 1962 | Vocal jazz | `1WaeZCnuwuioJM2ih0oBqM` | [1](https://en.wikipedia.org/wiki/Mr._Soul_(Sam_Cooke_album)) |
+| These Foolish Things | These Foolish Things | RCA Victor, February 1963 | 1962 | Vocal jazz | `3nMviSfK7JsFJPvEZpwjnZ` | [1](https://en.wikipedia.org/wiki/Mr._Soul_(Sam_Cooke_album)) |
+| Ain’t Misbehavin’ | Ain't Misbehavin' - Mono | Keen, early 1958 | 1958 (release) | Vocal jazz | `3xAFVxwmz9AZqcDpoJSay5` | [1](https://en.wikipedia.org/wiki/Sam_Cooke_(album)) |
+| I Cover the Waterfront | I Cover The Waterfront | Keen, 1958 | 1958 (release) | Vocal jazz | `04xW8v9BFblHbbBmBIqBxm` | [1](https://en.wikipedia.org/wiki/Encore_(Sam_Cooke_album)) |
+| But Not for Me | But Not for Me | RCA Victor, October 1961 | 1961-05 | Vocal jazz | `2ctN9s8Mlw8iUxbtdKgo06` | [1](https://en.wikipedia.org/wiki/My_Kind_of_Blues_(Sam_Cooke_album)) |
+| Lover Come Back to Me | Lover Come Back To Me | Keen, April 1959 | 1959 | Vocal jazz | `0lJ3LDs5euTvzC24HBIM1B` | [1](https://en.wikipedia.org/wiki/Tribute_to_the_Lady) |
+| They Can’t Take That Away from Me | They Can't Take That Away From Me | Keen, April 1959 | 1959 | Vocal jazz | `1l8flIFoTNsrJDotF9JzTp` | [1](https://en.wikipedia.org/wiki/Tribute_to_the_Lady) |
+| My Foolish Heart | My Foolish Heart | Keen, 1958 | 1958 (release) | Vocal jazz | `37i63i40Xd7VpfuerSdWVZ` | [1](https://en.wikipedia.org/wiki/Encore_(Sam_Cooke_album)) |
+| Don’t Get Around Much Anymore | Don't Get Around Much Anymore | RCA Victor, October 1961 | 1961-05 | Vocal jazz | `4qjzSjQDrHwj70fB63l4nq` | [1](https://en.wikipedia.org/wiki/My_Kind_of_Blues_(Sam_Cooke_album)) |
+| Exactly Like You | Exactly Like You | RCA Victor, October 1961 | 1961-05 | Vocal jazz | `6CQJ1QHy9dukvRHsxXDxPO` | [1](https://en.wikipedia.org/wiki/My_Kind_of_Blues_(Sam_Cooke_album)) |
+| Little Girl Blue | Little Girl Blue | RCA Victor, October 1961 | 1961-05 | Vocal jazz | `2FmUsHQRVuWAwW9bmLtsVv` | [1](https://en.wikipedia.org/wiki/My_Kind_of_Blues_(Sam_Cooke_album)) |
+| Solitude | Solitude | Keen, April 1959 | 1959 | Vocal jazz | `6loBOtGPAFkQdspeKRfr2z` | [1](https://en.wikipedia.org/wiki/Tribute_to_the_Lady) |
+| When I Fall in Love | When I Fall In Love | Keen, 1958 | 1958 (release) | Vocal jazz | `4wSZrq0IJTh3gfho3iVlAE` | [1](https://en.wikipedia.org/wiki/Encore_(Sam_Cooke_album)) |
+| When I Fall in Love | When I Fall In Love - Live | RCA Victor, October 1964 | 1964-07 | Vocal jazz | `6bwIa8RuzGNJfbXKURkBKm` | [1](https://en.wikipedia.org/wiki/Sam_Cooke_at_the_Copa) |
+| Moonlight in Vermont | Moonlight In Vermont - Mono | Keen, early 1958 | 1958 (release) | Vocal jazz | `2tX5u0tKj6VdtDoUJ0PB85` | [1](https://en.wikipedia.org/wiki/Sam_Cooke_(album)) |
+| God Bless the Child | God Bless The Child | Keen, April 1959 | 1959 | Vocal jazz | `17TPP9Gg9Lw9eYq1AIuF45` | [1](https://en.wikipedia.org/wiki/Tribute_to_the_Lady) |
+| She’s Funny That Way (1928; Charles N. Daniels | She's Funny That Way | Keen, April 1959 | 1959 | Vocal jazz | `5TDgTCaSugd6JnsHMDVfJu` | [1](https://en.wikipedia.org/wiki/Tribute_to_the_Lady) |
+| Baby Won’t You Please Come Home | Baby Won't You Please Come Home | RCA Victor, October 1961 | 1961-05 | Vocal jazz | `071slpSEp0A0cPdOfxInZ7` | [1](https://en.wikipedia.org/wiki/My_Kind_of_Blues_(Sam_Cooke_album)) |
+| Ol’ Man River | Ol' Man River - Mono | Keen, early 1958 | 1958 (release) | Vocal jazz | `5E0Lq0EW0vwmYP8ZBqAwwI` | [1](https://en.wikipedia.org/wiki/Sam_Cooke_(album)) |
+| It’s the Talk of the Town | It's The Talk Of The Town | Keen, 1958 | 1958 (release) | Vocal jazz | `6tcXC2x7AZe1ZpAfal7Y95` | [1](https://en.wikipedia.org/wiki/Encore_(Sam_Cooke_album)) |
+| Secret Love | Secret Love | RCA Victor, 1960 | 1960-03 | Vocal jazz | `3X82EVOumHfXjVSn5f7Fkp` | [1](https://en.wikipedia.org/wiki/Hits_of_the_50%27s) |
+| Good Morning Heartache | Good Morning Heartache | Keen, April 1959 | 1959 | Vocal jazz | `0kXTWwLrFYtQeVXgPQzTiv` | [1](https://en.wikipedia.org/wiki/Tribute_to_the_Lady) |
+| I’m Just a Lucky So and So | I'm Just a Lucky So and So | RCA Victor, October 1961 | 1961-05 | Vocal jazz | `73appqZRUSyRZqeyolIzM4` | [1](https://en.wikipedia.org/wiki/My_Kind_of_Blues_(Sam_Cooke_album)) |
+| Trouble in Mind | Trouble in Mind | RCA Victor, October 1961 | 1961-05 | Vocal jazz | `3CbFkICYryJs4zB8ON1Qf7` | [1](https://en.wikipedia.org/wiki/My_Kind_of_Blues_(Sam_Cooke_album)) |
+| Swing Low, Sweet Chariot | Swing Low, Sweet Chariot | RCA Victor, February 1961 | 1960-09 | Other | `0PNOCYE2gdXUEGY5jKboIr` | [1](https://en.wikipedia.org/wiki/Swing_Low_(album)) |
+| Runnin’ Wild | Running Wild | Keen, 1958 | 1958 (release) | Vocal jazz | `1jP0eqBKJrDkv2QnTmBlIB` | [1](https://en.wikipedia.org/wiki/Encore_(Sam_Cooke_album)) |
+| I Gotta Right to Sing the Blues | I've Got a Right to Sing the Blues | Keen, April 1959 | 1959 | Vocal jazz | `2UDx2fPssYzE3LAtZAmPyS` | [1](https://en.wikipedia.org/wiki/Tribute_to_the_Lady) |
+| Nobody Knows the Trouble I’ve Seen | Nobody Knows the Trouble I've Seen | RCA Victor, August 1963 | 1963-02 | Rhythm and blues | `6g9uN89pIVbpvE6m9C3PQ3` | [1](https://en.wikipedia.org/wiki/Night_Beat_(Sam_Cooke_album)) |
+| All the Way | All the Way | RCA Victor, February 1963 | 1962 | Vocal jazz | `2uiL9EezD9Wkb9hHb0C3dk` | [1](https://en.wikipedia.org/wiki/Mr._Soul_(Sam_Cooke_album)) |
+| Lonesome Road | The Lonesome Road - Mono | Keen, early 1958 | 1958 (release) | Vocal jazz | `0ptfKkR87Ubiy2Lok9E8Ci` | [1](https://en.wikipedia.org/wiki/Sam_Cooke_(album)) |
+| The Song Is Ended | The Song Is Ended (But the Melody Lingers On) | RCA Victor, October 1961 | 1961-05 | Vocal jazz | `1Gut3bRB1wNdxKZOoGt10p` | [1](https://en.wikipedia.org/wiki/My_Kind_of_Blues_(Sam_Cooke_album)) |
+| Danny Boy | Danny Boy - Mono | Keen, early 1958 | 1958 (release) | Vocal jazz | `5hTWO8pxKBI5vnNQl2Gbaj` | [1](https://en.wikipedia.org/wiki/Sam_Cooke_(album)) |
+| Tain’t Nobody’s Business If I Do | T'aint Nobody's Bizness (If I Do) | Keen, April 1959 | 1959 | Vocal jazz | `05dPSvwS5WzOEm4oETUzEf` | [1](https://en.wikipedia.org/wiki/Tribute_to_the_Lady) |
+| Comes Love | Comes Love | Keen, April 1959 | 1959 | Vocal jazz | `3ULWsU8IwoH7pXTY3nDHYw` | [1](https://en.wikipedia.org/wiki/Tribute_to_the_Lady) |
+| The Best Things in Life Are Free | The Best Things In Life Are Free - Live | RCA Victor, October 1964 | 1964-07 | Vocal jazz | `6jF3FFsAvliEqH0mWrkOla` | [1](https://en.wikipedia.org/wiki/Sam_Cooke_at_the_Copa) |
+| For Sentimental Reasons | For Sentimental Reasons | RCA Victor, February 1963 | 1962 | Vocal jazz | `0GRfCw2nYmAECI8Jqacn6d` | [1](https://en.wikipedia.org/wiki/Mr._Soul_(Sam_Cooke_album)) |
+| Nobody Knows You When You’re Down and Out | Nobody Knows You When You're Down and Out | RCA Victor, October 1961 | 1961-05 | Vocal jazz | `3XCRKvfPGU0Smib9MCXCvx` | [1](https://en.wikipedia.org/wiki/My_Kind_of_Blues_(Sam_Cooke_album)) |
+| Nobody Knows You When You’re Down and Out | Nobody Knows You When You're Down And Out - Live | RCA Victor, October 1964 | 1964-07 | Vocal jazz | `2GWKLTkrYqDGdmgm3AgqXn` | [1](https://en.wikipedia.org/wiki/Sam_Cooke_at_the_Copa) |
+| I Wish You Love | I Wish You Love | RCA Victor, February 1963 | 1962 | Vocal jazz | `7uIaBPSTlBaAQr1asfZ3B4` | [1](https://en.wikipedia.org/wiki/Mr._Soul_(Sam_Cooke_album)) |
+
+Left out:
+
+- Crazy He Calls Me (Tribute to the Lady (1959)): catalog #388; no Spotify result
+- Bill Bailey Won't You Please Come Home (live at the Copa 1964-07) (Sam Cooke at the Copa): catalog #975; no Spotify result
+- Frankie and Johnny (RCA single, 1963) (RCA Victor 8086): catalog #514; Spotify returned only other artists' versions; also a Cooke rewrite credited to Cooke
+- Let's Call the Whole Thing Off (Tribute to the Lady): already in the catalog (lets-call-the-whole-thing-off--cooke-1959)
+- Try a Little Tenderness / For Sentimental Reasons / You Send Me medley (Copa) (Sam Cooke at the Copa): catalog #663, #863; a single medley track, not searched separately
+- Out in the Cold Again, Since I Met You Baby, You're Always on My Mind, Hey There, Mona Lisa, Too Young, The Great Pretender, Unchained Melody, Far Away Places, Under Paris Skies, South of the Border, Tammy, Canadian Sunset, Around the World, Chain Gang, Another Saturday Night, You Send Me, Wonderful World etc. (various): not in catalog (or originals/pop songs outside it)
+- Tribute to the Lady, Mr. Soul etc. Spotify issues: 'International Version', Mono and 'Wonderful World' (Sam Cooke & The Soul Stirrers) compilations: alternate issues of the same sessions; the plain album track was chosen; the 'Sam Cooke & The Soul Stirrers' budget compilations were not used
 

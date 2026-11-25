@@ -588,6 +588,18 @@ export const songs: Song[] = [
         style: 'Mainstream small group',
         sources: ['https://www.jazzdisco.org/verve-records/discography-1955/'],
       },
+      {
+        id: 'its-the-talk-of-the-town--cooke-1958',
+        spotifyId: '6tcXC2x7AZe1ZpAfal7Y95',
+        performer: 'Sam Cooke',
+        recorded: '1958',
+        dateIsRelease: true,
+        originalRelease: 'Keen, 1958',
+        genre: 'Vocal jazz',
+        style: 'Pop-vocal with the Bumps Blackwell orchestra',
+        note: 'No session date found; the album (Keen, produced by Bumps Blackwell) came out in 1958, so the release year is used. Spotify length 3:12.',
+        sources: ['https://en.wikipedia.org/wiki/Encore_(Sam_Cooke_album)'],
+      },
     ],
   },
 

@@ -1721,7 +1721,7 @@ export const songs: Song[] = [
         recorded: '1960-08-23',
         location: 'Bell Sound Studios, New York',
         originalRelease: 'ABC-Paramount (1960 single)',
-        genre: 'Soul jazz',
+        genre: 'Vocal jazz',
         style: 'Soul ballad with orchestra',
         note: 'Ray Charles’s hit version (3:54, on the True Genius set), with an orchestra directed by Marty Paich.',
         sources: ['https://en.wikipedia.org/wiki/Dedicated_to_You_(Ray_Charles_album)'],

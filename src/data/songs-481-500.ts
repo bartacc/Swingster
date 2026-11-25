@@ -211,6 +211,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Runnin%27_Wild_(1922_song)'],
       },
       {
+        id: 'runnin-wild--cooke-1958',
+        spotifyId: '1jP0eqBKJrDkv2QnTmBlIB',
+        performer: 'Sam Cooke',
+        recorded: '1958',
+        dateIsRelease: true,
+        originalRelease: 'Keen, 1958',
+        genre: 'Vocal jazz',
+        style: 'Pop-vocal with the Bumps Blackwell orchestra',
+        note: 'No session date found; the album (Keen, produced by Bumps Blackwell) came out in 1958, so the release year is used. Spotify length 1:27.',
+        sources: ['https://en.wikipedia.org/wiki/Encore_(Sam_Cooke_album)'],
+      },
+      {
         id: 'runnin-wild--ella-fitzgerald-1962',
         spotifyId: '2gRcqllCDpqKA5rCX6nabQ',
         performer: 'Ella Fitzgerald',

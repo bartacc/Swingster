@@ -233,6 +233,18 @@ export const songs: Song[] = [
         sources: [JSC('shesfunnythatway').url, wiki('She%27s_Funny_That_Way').url],
       },
       {
+        id: 'shes-funny-that-way--cooke-1959',
+        spotifyId: '5TDgTCaSugd6JnsHMDVfJu',
+        performer: 'Sam Cooke',
+        recorded: '1959',
+        location: 'Los Angeles',
+        originalRelease: 'Keen, April 1959',
+        genre: 'Vocal jazz',
+        style: 'Soul-pop vocal with the Rene Hall orchestra',
+        note: 'Recorded in the January and February 1959 album sessions in Los Angeles; no per-track date is given (same treatment as the existing Let’s Call the Whole Thing Off). Spotify length 1:53.',
+        sources: ['https://en.wikipedia.org/wiki/Tribute_to_the_Lady'],
+      },
+      {
         id: 'shes-funny-that-way--count-basie-oscar-peterson-1977',
         spotifyId: '4ZtzmBSIGL8S8AWrzk1SNn',
         performer: 'Count Basie & Oscar Peterson',

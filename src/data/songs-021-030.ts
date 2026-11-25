@@ -1083,6 +1083,17 @@ export const songs: Song[] = [
         sources: [CJS('these-foolish-things')],
       },
       {
+        id: 'these-foolish-things--cooke-1962',
+        spotifyId: '3nMviSfK7JsFJPvEZpwjnZ',
+        performer: 'Sam Cooke',
+        recorded: '1962',
+        originalRelease: 'RCA Victor, February 1963',
+        genre: 'Vocal jazz',
+        style: 'Soul-pop vocal with orchestra (Hugo & Luigi production)',
+        note: 'Album recorded on 23 August, 29 November and 14-16 December 1962; no per-track date, so only the year. Spotify length 4:01.',
+        sources: ['https://en.wikipedia.org/wiki/Mr._Soul_(Sam_Cooke_album)'],
+      },
+      {
         id: 'these-foolish-things--chet-baker-1962',
         spotifyId: '5RxZwg8IMvhgaGieGEVVeC',
         performer: 'Chet Baker Sextet',

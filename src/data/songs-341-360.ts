@@ -1565,6 +1565,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/atlantic-records/discography-1956/', 'https://en.wikipedia.org/wiki/The_Boss_of_the_Blues'],
       },
       {
+        id: 'i-want-a-little-girl--ray-charles-1957',
+        spotifyId: '1Ji97JsTJcQxJ0pcQSeU3s',
+        performer: 'Ray Charles',
+        recorded: '1957-05-26',
+        location: 'New York City',
+        originalRelease: 'Atlantic single, 1957',
+        genre: 'Rhythm and blues',
+        style: 'Blues ballad with small band',
+        note: 'Spotify track is on The Complete Swing Time & Atlantic Recordings vol. 4, 2:59. Spotify length 2:59.',
+        sources: ['https://raycharlesvideomuseum.blogspot.com/2014/11/i-want-little-girl.html'],
+      },
+      {
         id: 'i-want-a-little-girl--stanley-turrentine-three-sounds-1960',
         spotifyId: '2HF4RIEdFVWMuIQM4n2hD0',
         performer: 'Stanley Turrentine with the Three Sounds',

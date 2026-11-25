@@ -237,6 +237,17 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/(I_Love_You)_For_Sentimental_Reasons'],
       },
       {
+        id: 'for-sentimental-reasons--cooke-1962',
+        spotifyId: '0GRfCw2nYmAECI8Jqacn6d',
+        performer: 'Sam Cooke',
+        recorded: '1962',
+        originalRelease: 'RCA Victor, February 1963',
+        genre: 'Vocal jazz',
+        style: 'Soul-pop vocal with orchestra (Hugo & Luigi production)',
+        note: 'Album recorded on 23 August, 29 November and 14-16 December 1962; no per-track date, so only the year. Spotify length 3:17.',
+        sources: ['https://en.wikipedia.org/wiki/Mr._Soul_(Sam_Cooke_album)'],
+      },
+      {
         id: 'for-sentimental-reasons--marvin-gaye-mary-wells-1964',
         spotifyId: '0Bom4SERJ9X8ei1EbYoLYy',
         performer: 'Marvin Gaye and Mary Wells',
