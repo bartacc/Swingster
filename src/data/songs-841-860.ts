@@ -1213,7 +1213,7 @@ export const songs: Song[] = [
         performer: 'Little Willie John',
         recorded: '1956-03-01',
         originalRelease: 'King 4935 (single, April 1956)',
-        genre: 'Other',
+        genre: 'Rhythm and blues',
         style: 'R&B',
         isFirstRecording: true,
         sources: ['https://en.wikipedia.org/wiki/Fever_(Little_Willie_John_song)'],

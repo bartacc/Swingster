@@ -419,6 +419,18 @@ export const songs: Song[] = [
         note: 'Date from a UCSB DAHR search snippet (Victor matrix BS-92707); the DAHR page itself returned 403 when fetched.',
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200020668'],
       },
+      {
+        id: 'someday-sweetheart--joe-liggins-1947',
+        spotifyId: '6huEm80WEk350nUFgtggQw',
+        performer: 'Joe Liggins and His Honeydrippers',
+        recorded: '1947-02',
+        dateIsRelease: true,
+        originalRelease: 'Exclusive 238, 1947',
+        genre: 'Jump blues',
+        style: 'Honeydrippers instrumental/vocal jump treatment',
+        note: 'No session date found (DAHR gives only 1945-1948 for the sessions). Date is release (Exclusive, Feb 1947 per SecondHandSongs listing seen via search; page itself 403). Spotify track on the Classics 1944-1946 CD is titled ’(1946)’; length 2:30 fits a 78 side.',
+        sources: ['https://secondhandsongs.com/artist/35856/releases', 'https://en.wikipedia.org/wiki/Joe_Liggins'],
+      },
     ],
   },
 

@@ -140,7 +140,7 @@ export const songs: Song[] = [
         performer: 'Percy Mayfield',
         recorded: '1950-08-16',
         originalRelease: 'Specialty single, 1950-09',
-        genre: 'Other',
+        genre: 'Rhythm and blues',
         style: 'Rhythm and blues',
         isFirstRecording: true,
         note: 'The original R&B hit, written and sung by Mayfield; the Spotify album collects his Specialty singles.',

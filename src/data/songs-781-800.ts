@@ -1250,6 +1250,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/prestige-records/discography-1956/#560713'],
       },
       {
+        id: 'sentimental-journey--louis-prima-1957',
+        spotifyId: '4HVqqvvkVfFtdTZ5oXIZX2',
+        performer: 'Louis Prima, Keely Smith, Sam Butera and The Witnesses',
+        recorded: '1957',
+        dateIsRelease: true,
+        originalRelease: 'Capitol T-836, 1957',
+        genre: 'Jump blues',
+        style: 'Studio, Keely Smith feature with the Witnesses',
+        note: 'Session date not found in any readable source; date is the LP’s original release year (MusicBrainz release page).',
+        sources: ['https://musicbrainz.org/release/a12ede89-23d1-450c-824e-1d5c2b9e8081'],
+      },
+      {
         id: 'sentimental-journey--frank-sinatra-1961',
         spotifyId: '7rlOJGsQO6LsTsERxG6UqS',
         performer: 'Frank Sinatra',

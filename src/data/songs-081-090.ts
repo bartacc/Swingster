@@ -128,7 +128,7 @@ export const songs: Song[] = [
         performer: 'Louis Prima with Sam Butera and The Witnesses',
         recorded: '1957-01-31',
         originalRelease: 'The Call of the Wildest (Capitol, 1957)',
-        genre: 'Swing',
+        genre: 'Jump blues',
         style: 'Jump / Las Vegas swing',
         sources: [CJS('pennies-from-heaven')],
       },

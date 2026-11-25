@@ -72,7 +72,7 @@ export const songs: Song[] = [
         personnel: 'Ruth Brown, vocal; Budd Johnson, orchestra leader',
         recorded: '1949-09-18',
         originalRelease: 'Atlantic 893 (78)',
-        genre: 'Vocal jazz',
+        genre: 'Rhythm and blues',
         style: 'R&B jazz vocal',
         note: 'The Spotify track title carries the session date 09-18-49; the DAHR date comes from a search snippet.',
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000494439'],

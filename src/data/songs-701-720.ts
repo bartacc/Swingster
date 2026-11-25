@@ -1433,7 +1433,7 @@ export const songs: Song[] = [
         recorded: '1956-05-14',
         location: 'Hackensack',
         originalRelease: 'Savoy 1195 (1956)',
-        genre: 'Other',
+        genre: 'Rhythm and blues',
         style: 'R&B',
         note: 'Savoy 1195, recorded at the Van Gelder Studio, Hackensack (2:42); date from a snippet of the jazzdisco.org Big Maybelle catalog.',
         sources: ['https://www.jazzdisco.org/big-maybelle/catalog/'],

@@ -817,6 +817,18 @@ export const songs: Song[] = [
         sources: [CJS('stormy-weather')],
       },
       {
+        id: 'stormy-weather-keeps-rainin-all-the-time--buddy-johnson-1951',
+        spotifyId: '1UVMX2fmodyJAkeRDolW30',
+        performer: 'Buddy Johnson and His Orchestra',
+        recorded: '1951-01-24',
+        location: 'New York City',
+        originalRelease: 'Decca 27711, 1951',
+        genre: 'Rhythm and blues',
+        style: 'R&B ballad with orchestra, Ella Johnson vocal chorus',
+        note: 'Decca matrix 80456. Ella Johnson per Prysock discography via search. Spotify length 3:17 (also 3:18 on 1946-1952 comp).',
+        sources: ['https://www.78discography.com/Dec27500.htm', 'https://en.wikipedia.org/wiki/Buddy_Johnson'],
+      },
+      {
         id: 'stormy-weather-keeps-rainin-all-the-time--red-garland-1958',
         spotifyId: '32pQP3XD7rIYraHKMVq9pu',
         performer: 'Red Garland Trio',

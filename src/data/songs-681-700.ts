@@ -133,6 +133,18 @@ export const songs: Song[] = [
         note: 'OKeh matrix W405058, recorded in Chicago; heard on the Classics chronological volume 1930-1931 (3:03).',
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000214158'],
       },
+      {
+        id: 'lazy-river--louis-prima-1959',
+        spotifyId: '26feoXbsEjnLfHirBRDYEp',
+        performer: 'Louis Prima, Sam Butera and The Witnesses',
+        recorded: '1959',
+        dateIsRelease: true,
+        originalRelease: 'Capitol T-1160 / EAP 2-1160, 1959',
+        genre: 'Jump blues',
+        style: 'Medium swing from the Columbia film Hey Boy! Hey Girl!',
+        note: 'Film soundtrack recording; date is release year per MusicBrainz.',
+        sources: ['https://musicbrainz.org/release/789c4712-987b-477a-93db-ca4144815509'],
+      },
     ],
   },
 

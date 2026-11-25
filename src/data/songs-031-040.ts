@@ -848,6 +848,18 @@ export const songs: Song[] = [
         sources: [CJS('sweet-lorraine'), WIKI('Louis_Armstrong_Meets_Oscar_Peterson')],
       },
       {
+        id: 'sweet-lorraine--louis-jordan-1958',
+        spotifyId: '2D0wUJtC1oe4QMvzPAcWnX',
+        performer: 'Louis Jordan and His Tympany Five',
+        recorded: '1958',
+        dateIsRelease: true,
+        originalRelease: 'Mercury, 1958',
+        genre: 'Rhythm and blues',
+        style: 'Medium swing ballad',
+        note: 'Mercury-era remake-free new standard (not a remake of a Decca hit). Recorded 1956-57 per MusicBrainz compilation titles ’Rockin’ & Jivin’ 1956/57’; no session date found, so release year of the LP is used.',
+        sources: ['https://musicbrainz.org/release/10e128be-af31-47b8-8d8d-01eb9c30b51f', 'https://en.wikipedia.org/wiki/Louis_Jordan_discography'],
+      },
+      {
         id: 'sweet-lorraine--benny-carter-oscar-peterson-1986',
         spotifyId: '2JcTTQUThZ0RDIdZJmKAhA',
         performer: 'Benny Carter and Oscar Peterson',

@@ -1295,7 +1295,7 @@ export const songs: Song[] = [
         recorded: '1961-07',
         dateIsRelease: true,
         originalRelease: 'Mercury (single, 1961)',
-        genre: 'Other',
+        genre: 'Rhythm and blues',
         style: 'R&B and pop vocal',
         note: 'Wikipedia gives only the 1961 release; 2:27.',
         sources: ['https://en.wikipedia.org/wiki/Frankie_and_Johnny_(song)'],

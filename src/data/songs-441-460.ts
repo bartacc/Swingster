@@ -273,7 +273,7 @@ export const songs: Song[] = [
         recorded: '1954-11-02',
         location: 'Fine Sound, New York',
         originalRelease: 'Mercury 70497 (78)',
-        genre: 'Vocal jazz',
+        genre: 'Rhythm and blues',
         style: 'R&B/jazz vocal',
         note: 'On Spotify it is The Complete Dinah Washington on Mercury Vol. 4 (1954-1956), 2:47.',
         sources: ['https://www.jazzdisco.org/mercury-records/discography-1954'],

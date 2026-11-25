@@ -1015,6 +1015,18 @@ export const songs: Song[] = [
         sources: ['https://copaceticcomics.com/artists/Earl%20Bostic'],
       },
       {
+        id: 'moonglow--louis-prima-1958',
+        spotifyId: '3PqmT2ODhr5osJzkOZB7b1',
+        performer: 'Louis Prima, Sam Butera and The Witnesses',
+        recorded: '1958',
+        dateIsRelease: true,
+        originalRelease: 'Capitol T-1132, 1958',
+        genre: 'Jump blues',
+        style: 'Slow-medium swing ballad with the Witnesses',
+        note: 'Release year 1958 per Wikipedia; MusicBrainz lists 1959. A 2:51 version also appears on a second Strictly Prima track.',
+        sources: ['https://musicbrainz.org/release/008e1821-aef7-4340-9698-c551b0cac306', 'https://en.wikipedia.org/wiki/Louis_Prima'],
+      },
+      {
         id: 'moonglow--dizzy-gillespie-1959',
         spotifyId: '5OmzAr75MPxKsGKuPhmbvF',
         performer: 'Dizzy Gillespie',

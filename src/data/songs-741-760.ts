@@ -1099,7 +1099,7 @@ export const songs: Song[] = [
         recorded: '1960',
         location: 'Chicago',
         originalRelease: 'At Last! (Argo, 1960)',
-        genre: 'Vocal jazz',
+        genre: 'Rhythm and blues',
         style: 'R&B jazz vocal',
         note: 'Recorded between January and October 1960; Wikipedia does not date the track.',
         sources: ['https://en.wikipedia.org/wiki/At_Last!'],

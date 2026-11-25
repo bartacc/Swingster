@@ -872,7 +872,7 @@ export const songs: Song[] = [
         recorded: '1945-11-07',
         location: 'New York',
         originalRelease: 'Decca 48016 (78)',
-        genre: 'Swing',
+        genre: 'Jump blues',
         style: 'Jump blues / R&B ballad',
         isFirstRecording: true,
         note: 'The first recording; Buddy Johnson wrote the song and Ella Johnson sings it.',

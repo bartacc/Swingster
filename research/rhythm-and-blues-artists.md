@@ -20,6 +20,24 @@ Background on the genres, and the artists to go through next, are in
   R&B from about 1950 that isn't jump, `Soul jazz`, `Vocal jazz`, `Swing` and `Mainstream jazz` as before. Each
   recording is classified by its own style, so one artist can appear in several genres.
 
+## Existing recordings moved to the new genres
+
+Recordings already in the catalog whose `style` names jump blues or R&B first were moved to the new genres,
+following the rule that the first genre a style names wins:
+
+- To `Jump blues`: Louis Jordan’s Is You Is or Is You Ain’t My Baby? (1943), Pinetop’s Boogie Woogie (1941) and
+  Baby, It’s Cold Outside with Ella Fitzgerald (1949); Louis Prima’s Just a Gigolo (1956), Pennies from Heaven
+  (1957) and That Old Black Magic (1958); Buddy Johnson’s Since I Fell for You (1945); Illinois Jacquet’s Just
+  A-Sittin’ and A-Rockin’ (1951); Wee Bea Booze’s See See Rider (1942); Eddie “Cleanhead” Vinson’s Is You Is
+  (1957).
+- To `Rhythm and blues`: Earl Bostic’s Flamingo (1951) and Cherokee (1952); Percy Mayfield, The Drifters, Fats
+  Domino, Dinah Washington (Teach Me Tonight), Brook Benton, Ray Charles (Alexander’s Ragtime Band), Jimmy
+  Forrest (Night Train), Big Maybelle, Ruth Brown (Happiness Is a Thing Called Joe), Etta James (At Last, A
+  Sunday Kind of Love), Little Willie John, The Coasters, Little Willie Littlefield, Wilbert Harrison and The
+  Orioles.
+- Left as they were: big-band jump (Cootie Williams, Lionel Hampton’s Red Top) stays `Swing`, King Curtis’s organ
+  Harlem Nocturne stays `Soul jazz`, Al Hibbler’s R&B-flavoured jazz vocal stays `Vocal jazz`.
+
 ## Roy Brown
 
 - MusicBrainz: https://musicbrainz.org/artist/2054c4db-4d37-4748-a355-de7ee7a6d6fa
@@ -249,4 +267,106 @@ Left out:
 - Night and Day (I Miss You So): different song
 - One O'Clock Jump, Blue Skies, Coquette, Marie, Bye Bye Blues, Blues in My Heart, I Want a Little Girl, Blue Turning Grey Over You, Sometimes I'm Happy, The Song Is Ended: undated (later LP/ reissue material or unclear)
 - other Milton hits (R.M. Blues, Milton's Boogie, Information Blues, etc.): not in catalog
+
+## Louis Jordan
+
+- MusicBrainz: https://musicbrainz.org/artist/b8b30699-7814-4fd1-ab75-6f22f5da0fac
+- Notes: Scanned MusicBrainz recordings for Jordan, the Tympany Five and his orchestra (1,500+ mostly reissue-duplicated entries; no session dates), then used the Wikipedia Louis Jordan discography (Decca singles with recording dates) and 78discography.com Decca numerical listings for session dates; the Armstrong duet date is from Michael Minn's Armstrong discography/Dippermouth via search. DAHR (adp.library.ucsb.edu) returned 403 so was not read directly. Most Jordan sides are not catalog tunes. Catalog tunes found as Decca 78s: Honeysuckle Rose (1939), You Rascal You (with Armstrong, 1950), I Can't Give You Anything but Love (1951), Trust in Me (1951), Nobody Knows You When You're Down and Out (1954), Perdido (1954), I Didn't Know What Time It Was (1953). Spotify run was slow (shared throttle) so only one or two query pairs per tune were spent; those not found may exist under different titles. Second pass added four Mercury 'Man, We're Wailin'' tracks (1958 LP, recorded 1956-57; not remakes of Decca hits).
+- Added: 7 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Honeysuckle Rose | Honeysuckle Rose | Decca 7675, 1939 | 1939-11-14 | Jump blues | `21Z8D4tEoNFx1Ke5n4TgRX` | [1](https://www.78discography.com/Dec7500.htm) [2](https://en.wikipedia.org/wiki/Louis_Jordan_discography) |
+| Sweet Lorraine | Sweet Lorraine | Mercury, 1958 | 1958 (release) | Rhythm and blues | `2D0wUJtC1oe4QMvzPAcWnX` | [1](https://musicbrainz.org/release/10e128be-af31-47b8-8d8d-01eb9c30b51f) [2](https://en.wikipedia.org/wiki/Louis_Jordan_discography) |
+| The Nearness of You | The Nearness Of You | Mercury, 1958 | 1958 (release) | Rhythm and blues | `5XxDUoOFiqIAtn1pmW93hO` | [1](https://musicbrainz.org/release/10e128be-af31-47b8-8d8d-01eb9c30b51f) [2](https://en.wikipedia.org/wiki/Louis_Jordan_discography) |
+| Sunday | Sunday | Mercury, 1958 | 1958 (release) | Jump blues | `6Sf7uOyBEEu4SpiIHUnA5p` | [1](https://musicbrainz.org/release/10e128be-af31-47b8-8d8d-01eb9c30b51f) [2](https://en.wikipedia.org/wiki/Louis_Jordan_discography) |
+| (I’ll Be Glad When You’re Dead) You Rascal You | (I'll Be Glad When You're Dead) You Rascal You | Decca 27212, 1950 | 1950-08-23 | Jump blues | `1bivtRzhgd2wxib82uiHF1` | [1](https://michaelminn.net/discographies/armstrong/all-stars/index.html) [2](https://dippermouth.blogspot.com/2010/09/louie-louie-louis-armstrong-meets-louis-jordan.html) |
+| Route 66 | Route 66 | Mercury, 1958 | 1958 (release) | Jump blues | `2I0w7hQ8sjP1vInBZ6Guae` | [1](https://musicbrainz.org/release/10e128be-af31-47b8-8d8d-01eb9c30b51f) [2](https://en.wikipedia.org/wiki/Louis_Jordan_discography) |
+| Nobody Knows You When You’re Down and Out | Nobody Knows You When You’re Down and Out | Decca 29018, 1954 | 1954-01-04 | Rhythm and blues | `0rV7c9SzqVrFLTJ9C0ACjy` | [1](https://www.78discography.com/Dec29000.htm) [2](https://en.wikipedia.org/wiki/Louis_Jordan_discography) |
+
+Left out:
+
+- I Can't Give You Anything but Love, Baby (Decca 27620, rec. 1951-03-01): no Spotify match for Jordan (two query pairs: only other artists); retried with 'Complete Jazz Series' album hints and 'and his Tympany Five' artist, still nothing
+- Trust in Me (Decca 27784, rec. 1951-06-05 (Louis Jordan & His Trio)): no Spotify match (two query pairs); retried with 'Complete Jazz Series' album hints and 'and his Tympany Five' artist, still nothing
+- Perdido (Decca 29424, rec. 1954-01-04): no Spotify match (two query pairs); retried with 'Complete Jazz Series' album hints and 'and his Tympany Five' artist, still nothing
+- I Didn't Know What Time It Was (Decca 29166, 1953): no Spotify match for Jordan (one query pair); session date only Feb 1953 per Wikipedia; retried with 'Complete Jazz Series' album hints and 'and his Tympany Five' artist, still nothing
+- I've Found a New Baby (V-Disc 175, 1943): undated session; not searched on Spotify
+- Is You Is or Is You Ain't My Baby / Pinetop's Boogie Woogie / Baby It's Cold Outside (Decca 1941-49): already in catalog
+- Other sides (Caldonia, Choo Choo Ch'Boogie, Saturday Night Fish Fry, Ain't Nobody Here But Us Chickens, G.I. Jive, Five Guys Named Moe ...) (Decca): not in catalog
+- I Hadn't Anyone Till You, I Cried for You, September Song (Tangerine 1964), Black and Tan Fantasy (with Chris Barber), Take the A Train, Smooth Sailing, How Deep Is the Ocean, Georgia on My Mind (various Mercury/Tangerine/compilation): not searched on Spotify (budget) or no dated source; I Hadn't Anyone Till You is not a catalog tune
+
+## Louis Prima
+
+- MusicBrainz: https://musicbrainz.org/artist/b5997eef-2516-491a-a10e-5cee842bbcdc
+- Notes: Scanned MusicBrainz recordings for Prima (1,800+, mostly reissues, only first-release years) and read Wikipedia articles on The Wildest!, Breaking It Up! and Just a Gigolo. Session dates for the Capitol and Dot albums are not available in sources I could read (Bear Family box booklet not online; DAHR blocked), so most Capitol-era catalog tunes (Autumn Leaves, Embraceable You, Lazy River, I've Got You Under My Skin, Sentimental Journey, When You're Smiling/Sheik of Araby, Them There Eyes/Honeysuckle Rose, On the Sunny Side/Exactly Like You, Too Marvelous for Words, Moonglow, Baby Won't You Please Come Home, When the Saints, Chinatown etc.) were left out as undated. The Wildest! tracks added: Wikipedia says the album was cut 1956-04-19 in the Sahara lounge (live feel) with Capitol studio work (Just a Gigolo was 1956-04-23 at Capitol per the Just a Gigolo article, which the existing catalog uses); I therefore give only 1956-04. Spotify budget used: about 36 requests across the whole assignment. Second pass: used MusicBrainz release pages (read) for the Capitol LP tracklists and release years; album tracks were taken from Spotify's 'Expanded Edition'/live Capitol reissues of the original LPs and matched by title, album and length. Live Tahoe/Sahara tracks are labelled live in the style.
+- Added: 18 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Body and Soul | Body And Soul - Remastered | Capitol T-755, 1956 | 1956-04 | Jump blues | `1kUwssSD3fdInbhV3b8Y75` | [1](https://en.wikipedia.org/wiki/The_Wildest!) |
+| Autumn Leaves (Les Feuilles Mortes) | Autumn Leaves | Capitol T-836, 1957 | 1957 (release) | Jump blues | `0KFAM8DHNyrJq4mcPQzPkR` | [1](https://musicbrainz.org/release/a12ede89-23d1-450c-824e-1d5c2b9e8081) |
+| How High the Moon | How High The Moon - Live | Capitol T-908, 1958 | 1958 (release) | Jump blues | `6h4krDQ3r9sChDdsaHO1XH` | [1](https://musicbrainz.org/release/df53df20-4810-45e3-b187-25f787c73e8f) |
+| Embraceable You | Embraceable You/I Got It Bad and That Ain't Good - Medley / Live At Sahara Hotel, Las Vegas, 1958 | Capitol T-1010, 1958 | 1958 (release) | Jump blues | `3EQGtKKIk2utGnnGlwAjM8` | [1](https://musicbrainz.org/release/1aa9e986-edbd-4678-abda-fea790d792f9) |
+| On the Sunny Side of the Street | On The Sunny Side Of The Street/Exactly Like You - Live/Medley | Capitol T-908, 1958 | 1958 (release) | Jump blues | `658DKqlA5wVDFRIRv7cK7F` | [1](https://musicbrainz.org/release/df53df20-4810-45e3-b187-25f787c73e8f) |
+| Moonglow | Moonglow | Capitol T-1132, 1958 | 1958 (release) | Jump blues | `3PqmT2ODhr5osJzkOZB7b1` | [1](https://musicbrainz.org/release/008e1821-aef7-4340-9698-c551b0cac306) [2](https://en.wikipedia.org/wiki/Louis_Prima) |
+| Don’t Worry ’Bout Me | Don't Worry 'Bout Me/I'm In The Mood For Love - Live/Medley | Capitol T-908, 1958 | 1958 (release) | Jump blues | `45sbaOMcEj2w5xl0FS5Q3r` | [1](https://musicbrainz.org/release/df53df20-4810-45e3-b187-25f787c73e8f) |
+| Basin Street Blues | Basin Street Blues/When It's Sleepy Time Down South - Medley / Remastered | Capitol T-755, 1956 | 1956-04 | Jump blues | `3jCLGbY1yiTKGyDztuHc2j` | [1](https://en.wikipedia.org/wiki/The_Wildest!) [2](https://en.wikipedia.org/wiki/Just_a_Gigolo_(song)) |
+| I’ve Got the World on a String | I've Got The World On A String | Capitol T-836, 1957 | 1957 (release) | Jump blues | `5UfOTKJ286FZcqwJGV5IJr` | [1](https://musicbrainz.org/release/a12ede89-23d1-450c-824e-1d5c2b9e8081) |
+| Tiger Rag | Tiger Rag/Just Because - Medley / Live At Sahara Hotel, Las Vegas, 1958 | Capitol T-1010, 1958 | 1958 (release) | Jump blues | `3U3DrUpwBGQssvmqBXRWtv` | [1](https://musicbrainz.org/release/1aa9e986-edbd-4678-abda-fea790d792f9) |
+| Them There Eyes | Them There Eyes/Honeysuckle Rose - Medley / Live At Sahara Hotel, Las Vegas, 1958 | Capitol T-1010, 1958 | 1958 (release) | Jump blues | `6fQC7h4dtJgNK3Z7pqUJ9L` | [1](https://musicbrainz.org/release/1aa9e986-edbd-4678-abda-fea790d792f9) |
+| When the Saints Go Marching In | When The Saints Go Marching In | Capitol T-836, 1957 | 1957 (release) | Jump blues | `4Q7nagoDhHS8WBPfoskd4m` | [1](https://musicbrainz.org/release/a12ede89-23d1-450c-824e-1d5c2b9e8081) |
+| Too Marvelous for Words | Too Marvelous for Words - Live At Sahara Hotel, Las Vegas, 1958 / Remastered 1999 | Capitol T-1010, 1958 | 1958 (release) | Jump blues | `1GpgrH6CN42DHx4IvXlIQJ` | [1](https://musicbrainz.org/release/1aa9e986-edbd-4678-abda-fea790d792f9) |
+| I Gotta Right to Sing the Blues | I Gotta Right To Sing The Blues - Live | Capitol T-908, 1958 | 1958 (release) | Jump blues | `6qG3MMOw5W38lhFKAfasv9` | [1](https://musicbrainz.org/release/df53df20-4810-45e3-b187-25f787c73e8f) |
+| (I’ll Be Glad When You’re Dead) You Rascal You | (I'll Be Glad When You're Dead) You Rascal You - Remastered | Capitol T-755, 1956 | 1956-04 | Jump blues | `3by1VIPUbXseKgDEc7nlnI` | [1](https://en.wikipedia.org/wiki/The_Wildest!) |
+| Sing, Sing, Sing | Sing, Sing, Sing - Live | Capitol T-1132, 1958 | 1958 (release) | Jump blues | `1mA5jK262ewtVQicJhaRT5` | [1](https://musicbrainz.org/release/008e1821-aef7-4340-9698-c551b0cac306) [2](https://en.wikipedia.org/wiki/Louis_Prima) |
+| Lazy River | Lazy River | Capitol T-1160 / EAP 2-1160, 1959 | 1959 (release) | Jump blues | `26feoXbsEjnLfHirBRDYEp` | [1](https://musicbrainz.org/release/789c4712-987b-477a-93db-ca4144815509) |
+| Sentimental Journey | Sentimental Journey | Capitol T-836, 1957 | 1957 (release) | Jump blues | `4HVqqvvkVfFtdTZ5oXIZX2` | [1](https://musicbrainz.org/release/a12ede89-23d1-450c-824e-1d5c2b9e8081) |
+
+Left out:
+
+- Sing, Sing, Sing (With a Swing) (Brunswick 7628, 1936 (released Feb 1936)): original 1936 Prima/New Orleans Gang take not found on Spotify (only Witnesses remakes and Goodman-style reissues); session date not found either
+- Just a Gigolo / Pennies from Heaven / That Old Black Magic / I'll Walk Alone (1944) (various): already in catalog
+- Just a Gigolo (V-Disc 554, 1945), I'll Walk Alone (Mercury 1945) (V-Disc / Mercury): undated sessions, not searched
+- Stardust, Dinah (1933-34 Brunswick/Bluebird, Prima & New Orleans Gang) (Brunswick): no session date found, not searched
+- Columbia 1951-53 (Breaking It Up!), Oh Marie, Buona Sera, Jump Jive an' Wail, The Lip, Night Train etc.: not in catalog
+- Fever (Hey Boy! Hey Girl! 1959): Spotify track credited to Sam Butera & The Witnesses only (Butera feature, not Prima); film version
+- Louis and Keely! (Dot 1959): Night and Day, Tea for Two, And the Angels Sing, Why Do I Love You, I Don't Know Why, You're My Everything, I've Grown Accustomed to Her Face, Cheek to Cheek (Dot DLP 3210): only Spotify copy is credited 'Various Artists' (2011 reissue); could not confirm it is the original Dot album with Prima; not added
+- Stardust, Dinah (1933-34), Lazy River/Basin Street with Wingy Manone 1934-35 (Brunswick/Bluebird): Stardust/Dinah not found on Spotify under Prima's own name; Manone Brunswick sides on Spotify have no dated source
+- Dot 1960-61 albums (Prima Plays Pretty for the People etc.) and later Capitol albums: many are re-recordings of Capitol material, not searched
+
+## Buddy Johnson
+
+- MusicBrainz: https://musicbrainz.org/artist/62924f76-6c13-4e81-8c07-387acd278829
+- Notes: Pianist-bandleader (Decca 1939-52, Mercury later). Used Wikipedia's Buddy Johnson page for Decca single listings, 78discography.com Decca listings for matrix numbers and session dates (stormy weather, at last, when day is done), and Classics 'Complete Jazz Series 1950-1951' Spotify track titles, which carry the session dates (consistent with 78discography wherever both exist). Personnel not found. MusicBrainz recordings scan failed due to server busy; used web sources instead. Existing catalog already has Since I Fell for You (1945). Sessions are on Decca in New York (location assumed from Decca practice, not stated by sources). Vocal credits conflict between sources for My Reverie/Am I Blue (Prysock vs Ella Johnson).
+- Added: 6 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Stormy Weather (Keeps Rainin’ All the Time) | Stormy Weather (01-24-51) | Decca 27711, 1951 | 1951-01-24 | Rhythm and blues | `1UVMX2fmodyJAkeRDolW30` | [1](https://www.78discography.com/Dec27500.htm) [2](https://en.wikipedia.org/wiki/Buddy_Johnson) |
+| Am I Blue | Am I Blue (03-14-51) | Decca 27567, 1951 | 1951-03-14 | Rhythm and blues | `2RMrlBkTi6ssxgeh5XsCDb` | [1](https://en.wikipedia.org/wiki/Buddy_Johnson) [2](https://ia-petabox.archive.org/details/78_am-i-blue_buddy-johnson-and-his-orchestra-ella-johnson-harry-akst-grant-clarke_gbia0055232b) [3](https://www.78discography.com/Dec27500.htm) |
+| What Will I Tell My Heart | What Will I Tell My Heart? (01-24-51) | Decca 27486, 1951 | 1951-01-24 | Rhythm and blues | `5FtizSejJ7Fua9j2ZrOZFN` | [1](https://en.wikipedia.org/wiki/Buddy_Johnson) [2](https://www.soulfulkindamusic.net/aprysock.htm) |
+| My Reverie (1938; Larry Clinton, Claude Debussy | My Reverie (03-14-51) | Decca 27567, 1951 | 1951-03-14 | Rhythm and blues | `0cTfYAqzarYhoIxxdyXTn9` | [1](https://en.wikipedia.org/wiki/Buddy_Johnson) |
+| At Last | At Last (01-24-51) | Decca 27998, 1952 | 1951-01-24 | Rhythm and blues | `7dl9fIPhoJ0NYgbSBLW5c5` | [1](https://www.78discography.com/Dec27500.htm) [2](https://en.wikipedia.org/wiki/Buddy_Johnson) |
+| When Day Is Done | When Day Is Done (02-08-50) | Decca 24920, 1950 | 1950-02-08 | Rhythm and blues | `6K1QBUuIpPaGOtLquCTQM5` | [1](https://www.78discography.com/Dec24500.htm) [2](https://en.wikipedia.org/wiki/Buddy_Johnson) |
+
+Left out:
+
+- Since I Fell for You (Decca 48016, 1945): already in catalog
+- Other sides (Because, Jet, Satisfy My Soul, Root Man Blues, When My Man Comes Home, They All Say I'm the Biggest Fool ...) (Decca): not in catalog
+
+## Joe Liggins
+
+- MusicBrainz: https://musicbrainz.org/artist/0f466952-be31-4c2e-a74c-daf799d89ab3
+- Notes: Pianist-bandleader (Honeydrippers; Exclusive 1945-50, Specialty 1950-54). Wikipedia (The Honeydripper) gives Exclusive 207 recorded 1945-04-20; Liggins's Exclusive 216 (Caravan) and 238 (Someday Sweetheart) have no readable session dates. DAHR dates Liggins's Exclusive sessions only as 1945-1948 (search snippet). Honeydripper, Pink Champagne etc. are not catalog tunes. Tenderly (MusicBrainz 1992 comp) could not be tied to Liggins.
+- Added: 1 recording
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Someday Sweetheart | Someday Sweetheart (1946) | Exclusive 238, 1947 | 1947-02 (release) | Jump blues | `6huEm80WEk350nUFgtggQw` | [1](https://secondhandsongs.com/artist/35856/releases) [2](https://en.wikipedia.org/wiki/Joe_Liggins) |
+
+Left out:
+
+- Caravan (Exclusive 216): Spotify matches exist (e.g. 0tmBHaV7rSX5aRMQIcOFD6, 2:58) but no readable source dates the session or the Exclusive 216 release; the only date was in a Spotify track title
+- Tenderly (MusicBrainz 1992 comp): could not confirm it is a Liggins recording
+- Other sides (The Honeydripper, Pink Champagne, ...): not in catalog
 

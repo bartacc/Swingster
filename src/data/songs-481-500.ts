@@ -555,6 +555,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/billie-holiday/discography/'],
       },
       {
+        id: 'am-i-blue--buddy-johnson-1951',
+        spotifyId: '2RMrlBkTi6ssxgeh5XsCDb',
+        performer: 'Buddy Johnson and His Orchestra',
+        recorded: '1951-03-14',
+        location: 'New York City',
+        originalRelease: 'Decca 27567, 1951',
+        genre: 'Rhythm and blues',
+        style: 'R&B ballad with orchestra, Ella Johnson vocal (some sources disagree)',
+        note: 'Matrix 80699 (Internet Archive scan of Decca 27567), directly before 80700 ’I’m in Your Power’ dated 1951-03-14 on 78discography.com, so same session; date inferred from matrix sequence. Vocal credit uncertain.',
+        sources: ['https://en.wikipedia.org/wiki/Buddy_Johnson', 'https://ia-petabox.archive.org/details/78_am-i-blue_buddy-johnson-and-his-orchestra-ella-johnson-harry-akst-grant-clarke_gbia0055232b', 'https://www.78discography.com/Dec27500.htm'],
+      },
+      {
         id: 'am-i-blue--ray-charles-1959',
         spotifyId: '066an408paSNQBAsAxWtMJ',
         performer: 'Ray Charles',

@@ -1010,7 +1010,7 @@ export const songs: Song[] = [
         recorded: '1958',
         dateIsRelease: true,
         originalRelease: 'Atco, The Coasters (1958)',
-        genre: 'Other',
+        genre: 'Rhythm and blues',
         style: 'Rhythm and blues vocal group',
         note: 'No session date was found, so the original release year is given.',
         sources: ['https://en.wikipedia.org/wiki/Brazil_(1939_song)'],

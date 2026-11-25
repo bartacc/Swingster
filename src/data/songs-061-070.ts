@@ -446,6 +446,18 @@ export const songs: Song[] = [
         sources: [CJS('the-nearness-of-you'), JS('thenearnessofyou')],
       },
       {
+        id: 'the-nearness-of-you--louis-jordan-1958',
+        spotifyId: '5XxDUoOFiqIAtn1pmW93hO',
+        performer: 'Louis Jordan and His Tympany Five',
+        recorded: '1958',
+        dateIsRelease: true,
+        originalRelease: 'Mercury, 1958',
+        genre: 'Rhythm and blues',
+        style: 'Ballad feature',
+        note: 'Mercury-era remake-free new standard (not a remake of a Decca hit). Recorded 1956-57 per MusicBrainz compilation titles ’Rockin’ & Jivin’ 1956/57’; no session date found, so release year of the LP is used.',
+        sources: ['https://musicbrainz.org/release/10e128be-af31-47b8-8d8d-01eb9c30b51f', 'https://en.wikipedia.org/wiki/Louis_Jordan_discography'],
+      },
+      {
         id: 'the-nearness-of-you--helen-merrill-1958',
         spotifyId: '0rKG9RSD6FQYUqvSfodlYL',
         performer: 'Helen Merrill',
