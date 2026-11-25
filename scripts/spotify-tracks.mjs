@@ -150,6 +150,10 @@ const KNOWN_OK = {
   'confirmation--charlie-parker-1953': 'Spotify misdates the 1956 LP Now\'s the Time to 1952; title, artist and length fit the 1953 session.',
   'pennies-from-heaven--jj-johnson-1955':
     'Spotify dates the album to the 1954 10-inch LP; this 1955 track was added on the 12-inch edition.',
+  'sweet-sue-just-you--big-joe-turner-1958': 'Spotify titles it "Sweet Sue", without "Just You".',
+  'i-gotta-right-to-sing-the-blues--cooke-1959': 'Spotify spells it "I\'ve Got a Right to Sing the Blues".',
+  'taint-nobodys-business-if-i-do--cooke-1959': 'Spotify spells it "T\'aint Nobody\'s Bizness (If I Do)".',
+  'pinetops-boogie-woogie--lloyd-glenn-1952': 'Spotify spells it "Pine Top Boogie Woogie".',
 };
 // Other spellings Spotify uses for a whole tune's title (song id → title), checked like the catalog title.
 const TITLE_ALIASES = {
