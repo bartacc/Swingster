@@ -1731,6 +1731,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Satch_and_Josh'],
       },
       {
+        id: 'jumpin-at-the-woodside--jay-mcshann-1977',
+        spotifyId: '57jBS0TBM802QEbePGcX10',
+        performer: 'Jay McShann',
+        personnel: 'Jay McShann, piano; Joe Newman, trumpet; Paul Quinichette, Buddy Tate, tenor sax; John Scofield, guitar; Milt Hinton, bass; Jackie Williams, drums',
+        recorded: '1977-06-29',
+        location: 'Atlantic Studios, New York City',
+        originalRelease: 'Atlantic SD-8800, 1978',
+        genre: 'Mainstream jazz',
+        style: 'Kansas City small-band swing',
+        sources: ['https://musicbrainz.org/artist/3043ab78-07a1-4a2a-9528-c873ceddba94', 'https://en.wikipedia.org/wiki/The_Last_of_the_Blue_Devils_(album)', 'https://musicbrainz.org/artist/3043ab78-07a1-4a2a-9528-c873ceddba94'],
+      },
+      {
         id: 'jumpin-at-the-woodside--solomon-douglas-swingtet-2009',
         spotifyId: '57W2o05Ye8n4l1ID5JZB2l',
         performer: 'The Solomon Douglas Swingtet',

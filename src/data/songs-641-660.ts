@@ -836,6 +836,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Ain%27t_She_Sweet'],
       },
       {
+        id: 'aint-she-sweet--pearl-bailey-hot-lips-page-1949',
+        spotifyId: '6ONjguM8selVtVCEepD5JL',
+        performer: 'Pearl Bailey and Hot Lips Page',
+        personnel: 'Hot Lips Page, trumpet and vocals; Pearl Bailey, vocals; Al Hall, bass; Specs Powell, drums',
+        recorded: '1949',
+        originalRelease: 'Columbia/Harmony, 1949',
+        genre: 'Swing',
+        style: 'Vocal duet with small swing band, same pairing as the catalog Baby, It’s Cold Outside',
+        note: 'Year only: SecondHandSongs gives July 1949; no matrix date found. Length 2:58 matches the Classics CD (2:58).',
+        sources: ['https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e', 'https://www.discogs.com/Hot-Lips-Page-1946-1950/release/14436533'],
+      },
+      {
         id: 'aint-she-sweet--oliver-1950',
         spotifyId: '6ac77mRuTGuReJDkQxz5hL',
         performer: 'Sy Oliver Orchestra',

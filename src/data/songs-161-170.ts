@@ -736,6 +736,18 @@ export const songs: Song[] = [
         sources: ['https://copaceticcomics.com/artists/Earl%20Bostic'],
       },
       {
+        id: 'sheik-of-araby--page-1953',
+        spotifyId: '3MkOsc496cGYHoRNZEBAGZ',
+        performer: 'Hot Lips Page',
+        recorded: '1953-05-27',
+        location: 'New York City',
+        originalRelease: 'Decca matrices 84618-84621, 1953 (Brunswick BL-54002)',
+        genre: 'Mainstream jazz',
+        style: 'Small-group swing with trumpet and vocals, one of Page’s last sessions',
+        note: 'Dated by DAHR Decca matrix 84621 (5/27/1953). Spotify length 5:21 vs 5:19 on the Classics CD; other Spotify copies run 5:39 (probably a different recording), so this one was chosen.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000312838', 'https://adp.library.ucsb.edu/index.php/matrix/detail/2000312835/84618-St._Louis_blues', 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000312836', 'https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e'],
+      },
+      {
         id: 'sheik-of-araby--hot-sugar-2011',
         spotifyId: '1YLKuxO4yQKQG6W7cvFq1p',
         performer: 'Hot Sugar Band',

@@ -730,6 +730,18 @@ export const songs: Song[] = [
         note: 'Recorded on 3 and 5 May 1966; Chico O’Farrill arranged.',
         sources: ['https://en.wikipedia.org/wiki/Basie%27s_Beatle_Bag'],
       },
+      {
+        id: 'kansas-city--jay-mcshann-1977',
+        spotifyId: '2KN5iLbfcZ8FBzl56c0q1q',
+        performer: 'Jay McShann',
+        personnel: 'Jay McShann, piano; Joe Newman, trumpet; Paul Quinichette, Buddy Tate, tenor sax; John Scofield, guitar; Milt Hinton, bass; Jackie Williams, drums',
+        recorded: '1977-06-29',
+        location: 'Atlantic Studios, New York City',
+        originalRelease: 'Atlantic SD-8800, 1978',
+        genre: 'Mainstream jazz',
+        style: 'Kansas City small-band swing, McShann vocal',
+        sources: ['https://musicbrainz.org/artist/3043ab78-07a1-4a2a-9528-c873ceddba94', 'https://en.wikipedia.org/wiki/The_Last_of_the_Blue_Devils_(album)', 'https://musicbrainz.org/artist/3043ab78-07a1-4a2a-9528-c873ceddba94'],
+      },
     ],
   },
 
