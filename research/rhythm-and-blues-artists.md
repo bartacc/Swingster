@@ -1488,3 +1488,33 @@ Left out:
 - These Foolish Things; Moten Swing; Somebody Stole My Gal; Muskrat Ramble; Honeysuckle Rose (Sweets, Lips and Lots of Jazz); Body and Soul; Indiana (Harry Edison/Roy Eldridge albums): undated or sideman/various-artists compilations; not pursued
 - Other sides (Uncle Sam Blues, Pagin' Mr. Page, Just Another Woman, Harlem Rhumbain' the Blues, La Danse, Huckle Buck, etc.): not in catalog
 
+## Illinois Jacquet (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/15ab8bb8-7348-4377-ab73-b7acdad1459c
+- Notes: Second pass, continuing results/illinois-jacquet.json (14 recordings already merged). Dates and personnel from Jan Evensmo's Jacquet solography (jazzarcheology.com), jazzdisco.org Verve/Clef year pages and Wikipedia album pages; matches are by title, credited artist, album and track length against MusicBrainz track lengths of the original releases. Searched this pass: 20 tune queries; 12 matched. Spotify then returned QUOTA_EXCEEDED with a ~5.6 hour wait (until about 14:05 on 2026-11-26), so the rest of the queue is listed as not searched. Genre for all: Mainstream jazz (1955-64 small-group dates).
+- Added: 12 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Stella by Starlight | Stella By Starlight | Epic BA 17033, 1962 | 1962-05-21 | Mainstream jazz | `0hdJ2KslW0sX8YcCLMLulY` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| Honeysuckle Rose | Honeysuckle Rose | Clef 89164 / MGC-676, 1956 | 1955-11-03 | Mainstream jazz | `7EzvezcvVSZWSe00sI3lVf` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) [2](https://www.jazzdisco.org/verve-records/discography-1955/) |
+| Indiana (Back Home Again in Indiana) | Indiana | Epic BA 17033, 1962 | 1962-03-28 | Mainstream jazz | `4L7xbsyMFHR9unmESpO9re` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| Satin Doll | Satin Doll | Epic BA 17033, 1962 | 1962-02-05 | Mainstream jazz | `27Wm6aovgWQaAh4hXrOrD1` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| Love Is Here to Stay | Love Is Here to Stay (11-03-55) | Clef MGC-676, 1955 | 1955-11-03 | Mainstream jazz | `3FE9m9aKHMEykp7Yh8F37J` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) [2](https://www.jazzdisco.org/verve-records/discography-1955/) |
+| Star Eyes | Star Eyes | Argo LPS-735, 1964 | 1964-02-13 | Mainstream jazz | `32k0EneWITMli1uqyhFzlr` | [1](https://en.wikipedia.org/wiki/Desert_Winds) [2](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| East of the Sun (and West of the Moon) | East Of The Sun (11-03-55) | Clef MGC-676, 1955 | 1955-11-03 | Mainstream jazz | `4AtnWAFYhsm84rGnT33x9b` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) [2](https://www.jazzdisco.org/verve-records/discography-1955/) |
+| Imagination | Imagination | Epic BA 17033, 1962 | 1962-05-21 | Mainstream jazz | `7sPsZJ2qdXYONODiSbipxM` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| Lester Leaps In | Lester Leaps In | Argo LPS-735, 1964 | 1964-02-13 | Mainstream jazz | `7I4a4qeYHd0P2Bt69aghzG` | [1](https://en.wikipedia.org/wiki/Desert_Winds) [2](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| Have You Met Miss Jones | Have You Met Miss Jones? | Clef MGC-750 / Verve MGV-8023, 1956-57 | 1956-10-16 | Mainstream jazz | `6KO87DQYGK9J6D7FEgM4Rh` | [1](https://en.wikipedia.org/wiki/Swing%27s_the_Thing_(Illinois_Jacquet_album)) [2](https://www.jazzdisco.org/verve-records/discography-1956/) [3](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| Can’t We Be Friends | Can't We Be Friends? | Clef MGC-750 / Verve MGV-8023, 1956-57 | 1956-10-16 | Mainstream jazz | `4rc6WCoDUe430F5aQqydZ1` | [1](https://en.wikipedia.org/wiki/Swing%27s_the_Thing_(Illinois_Jacquet_album)) [2](https://www.jazzdisco.org/verve-records/discography-1956/) [3](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| Harlem Nocturne | Harlem Nocturne | Clef MGC-750 / Verve MGV-8023, 1956-57 | 1956-10-16 | Mainstream jazz | `6fZsI1PDozJ7AZZ2mRlZ9l` | [1](https://en.wikipedia.org/wiki/Swing%27s_the_Thing_(Illinois_Jacquet_album)) [2](https://www.jazzdisco.org/verve-records/discography-1956/) [3](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+
+Left out:
+
+- Robbins' Nest (Roulette 1959-11-09): Spotify search found only the 1947 Apollo takes (already in catalog) and a 1966 live Go Power! take; no 1959 Roulette version
+- Lover Come Back to Me, On the Sunny Side of the Street, All of Me, Flying Home (leader versions): not searched: Spotify blocked (QUOTA_EXCEEDED, ~5.6 h wait, until about 14:05 on 2026-11-26)
+- Begin the Beguine, It's All Right with Me, I've Got You Under My Skin, I Love You, I Concentrate on You, Get Out of Town, So in Love, All Through the Night, You Do Something to Me (Bosses of the Ballad, 1964-10-29/30): not searched: Spotify blocked
+- On a Clear Day, Watermelon Man, I Want a Little Girl (Go Power!, 1966-03): not searched: Spotify blocked
+- Don't Blame Me, Our Delight, Ghost of a Chance (1968-03-26 Bottoms Up); I Wish I Knew, How High the Moon, Blue and Sentimental, Caravan (The King!, 1968-08-20); After Hours, St. Louis Blues, I'm a Fool to Want You (1969-03-25); 'Round Midnight (1969-09-16); Canadian Sunset, You're My Thrill (Desert Winds 1964-02-13); Goin' Out of My Head (Spectrum 1965-04-30): not searched: Spotify blocked
+- Ghost of a Chance (Roulette 1959-11-09): not searched: Spotify blocked (only the 1945 Apollo and 1968 Prestige takes have been seen)
+
