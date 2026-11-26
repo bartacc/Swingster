@@ -1031,3 +1031,316 @@ Left out:
 - Other Jimmy Smith repertoire (originals, pop/soul covers, film themes, Peter and the Wolf, etc.): not in catalog
 - Rejected/unissued takes in jazzdisco listing (Lover Man tk.12, I'll Remember April, etc.): rejected takes, not released
 
+## Shirley Scott
+
+- MusicBrainz: https://musicbrainz.org/artist/f80398eb-64c2-4abb-8572-cd8ab96f6522
+- Notes: Shirley Scott (1934-2002), Philadelphia organist. Dates, personnel and locations come from the jazzdisco.org Shirley Scott session discography (Prestige/Moodsville/Impulse!/Atlantic/Candid sessions with exact dates). Spotify matches by title, album, and length against the Prestige/Impulse! originals; compilation tracks are used only where the original album track was not found (flagged in the notes). Genre: organ-trio and funky combo sessions are Soul jazz; the 1960 Latin Jazz Quintet date is Latin jazz; the 1991-92 Candid sessions (piano trio and an acoustic quintet) are Mainstream jazz. Joint Scott/Davis records are filed under Davis (the leader on the original release) and appear only in eddie-lockjaw-davis.json; Scott/Turrentine Prestige albums (Hip Twist, Soul Is Willing, Soul Shoutin', Blue Flames) are credited to Scott as on the records. Searches stopped being an obstacle once Spotify's quota block (about 08:54 UTC on 2026-11-25, retry-after about 4.6 h) expired; all queued candidates were searched. Out Of This World (1961-06-02) uses the Hip Soul track (the session's LP is Soul Shoutin'/Hip Soul). Gaps: Scott's sideman dates (see rejected), Mucho Mucho Lady Is A Tramp/Walkin' (inconsistent lengths on Spotify), and tracks never issued on Spotify.
+- Added: 93 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| All the Things You Are | All The Things You Are | Candid CCD79705 Skylark, 1995 | 1991-11 | Mainstream jazz | `52PAw82fIHNIhV2Pn4ipkz` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Summertime | Summertime | Prestige 45-147 / PRLP 7195 Shirley's Sounds, 1959-61 | 1958-05-27 | Soul jazz | `0d6jPmhbGdcdn8cihNflgD` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| ’Round Midnight | 'Round Midnight | Candid CCD79525 Blues Everywhere, 1992 | 1991-11-22 | Mainstream jazz | `7kP0T7GWZZL9JH1Hoadgsj` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Lover Man (Oh, Where Can You Be?) | Lover Man ( Oh Where Can You Be? ) | Moodsville MVLP 5 The Shirley Scott Trio, 1960 | 1960-04-08 | Soul jazz | `5WvRajYKumlsbt18QLcvsW` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Autumn Leaves (Les Feuilles Mortes) | Autumn Leaves - Remastered 1993 | Prestige PR 7424 Workin', 1967 | 1960-04-08 | Soul jazz | `6dyWddLfdOM9XVjB6em12q` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Autumn Leaves (Les Feuilles Mortes) | Autumn Leaves | Candid CCD79525 Blues Everywhere, 1992 | 1991-11-22 | Mainstream jazz | `5Zyn8ZihTs82iYHvPCTWSs` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Caravan | Caravan | Prestige PRLP 7163 Scottie Plays the Duke, 1959 | 1959-04-24 | Soul jazz | `18IkKzH4vxqVbg4EXSbf6p` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| In a Sentimental Mood | In a Sentimental Mood | Prestige PRLP 7163 Scottie Plays the Duke, 1959 | 1959-04-24 | Soul jazz | `3mueBSpBDiL00VLUAEkLLz` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Embraceable You | Embraceable You | Candid CCD79525 Blues Everywhere, 1992 | 1991-11-22 | Mainstream jazz | `3Jgooir9K6G54tSHiwu9FW` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| On Green Dolphin Street | On Green Dolphine Street | Prestige 45-437 / PR 7392 Soul Sister!, 1960 | 1960-06-23 | Soul jazz | `0YLQFiPF3n0k0ikOh0Vz5u` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Ain’t Misbehavin’ | Ain't Misbehavin' | Impulse! A-9119 Roll 'Em, 1966 | 1966-04-15 | Soul jazz | `3wecyzXuDVc03k9r4C9R8q` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Laura | Laura | Moodsville MVLP 19 Like Cozy, 1961 | 1960-09-27 | Soul jazz | `6nntEJljukYRYMRGez9BH3` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Sweet Lorraine | Sweet Lorraine | Moodsville MVLP 5 The Shirley Scott Trio, 1960 | 1958-10-23 | Soul jazz | `1z2egeGJXNsC5BeVOT6u5k` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Cherokee (Indian Love Song) | Cherokee | Prestige PRLP 7143 Great Scott!, 1958 | 1958-05-27 | Soul jazz | `4025w5GMKTVuoXF8o2iKir` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Indiana (Back Home Again in Indiana) | Indiana | Prestige 45-156 / PRLP 7195 Shirley's Sounds, 1959-61 | 1958-05-27 | Soul jazz | `3JhOpMml0M7YekGW6q6fK8` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| There Will Never Be Another You | There Will Never Be Another You | Prestige PRLP 7195 Shirley's Sounds, 1961 | 1958-05-27 | Soul jazz | `2GMit6731fi5VQoCCAl6U8` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Satin Doll | Satin Doll | Prestige 45-292 / PRLP 7283 Satin Doll, 1961 | 1961-03-07 | Soul jazz | `7KNbEZk2N3N80nzb8cHJkd` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Prelude to a Kiss | Prelude to a Kiss | Prestige 45-154 / PRLP 7163 Scottie Plays the Duke, 1959 | 1959-04-24 | Soul jazz | `30KF2wS54doteNkt96kLTF` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| I Should Care | I Should Care | Moodsville MVLP 5 The Shirley Scott Trio, 1960 | 1958-10-23 | Soul jazz | `7ptvJ4vyEdzpBjUhmkqZju` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Stompin’ at the Savoy | Stompin' At The Savoy - Remastered 1993 | Prestige Travelin' Light / Workin', 1961-67 | 1961-03-24 | Soul jazz | `2jTiTGfPuowY99siJgTZ6G` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Stompin’ at the Savoy | Stompin' At The Savoy | Impulse! A-9119 Roll 'Em, 1966 | 1966-04-19 | Soul jazz | `33vLbHWmol7QY2X6K5VnJ9` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| How Deep Is the Ocean? | How Deep Is the Ocean | Prestige PRLP 7155 Scottie, 1959 | 1958-10-23 | Soul jazz | `1qcCetkRjekhM8iynRlwke` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Perdido | Perdido | Prestige PRLP 7283 Satin Doll, 1961 | 1961-03-07 | Soul jazz | `6pGpSvOY281knjIqDal059` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| It Could Happen to You | It Could Happen To You | Prestige PRLP 7195 Shirley's Sounds, 1961 | 1958-05-27 | Soul jazz | `4NmRCKoNxErQKn2dAGhRUQ` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| I Got It Bad (and That Ain’t Good) | I've Got It Bad | Prestige PRLP 7163 Scottie Plays the Duke, 1959 | 1959-04-24 | Soul jazz | `0djXfhoHiKvEvdXtTbnMU0` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Skylark | Skylark | Candid CCD79705 Skylark, 1995 | 1991-11 | Mainstream jazz | `1hOCMtRLRcGRfHU3uWwgoA` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| More Than You Know | More Than You Know | Muse MCD 5434 Skylark, 1991 | 1991-07-07 | Mainstream jazz | `1QoXcdR15WUdfHGlQLxGCi` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| I Didn’t Know What Time It Was | I Didn't Know What Time It Was | Moodsville MVLP 5 / MVLP 35, 1960 | 1960-04-08 | Soul jazz | `6yRYiA72HBO4XeAwdVUKZt` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| It Don’t Mean a Thing (If It Ain’t Got That Swing) | It Don’t Mean a Thing If It Don't Swing | Prestige PRLP 7283 Satin Doll, 1961 | 1961-03-07 | Soul jazz | `4rboPRhObXtQLzTRnwYMR9` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Alone Together | Alone Together | Candid CCD79705 Skylark, 1995 | 1991-11 | Mainstream jazz | `0L06EU0edy5vcFiyhYQNvb` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| My Romance | My Romance | Prestige 45-408 / PRLP 7262 Happy Talk, 1963 | 1962-12-05 | Soul jazz | `23e8AQ6UcuX3iIGaJLLyh7` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Things Ain’t What They Used to Be | Things Ain't What They Used to Be | Prestige PRLP 7283 Satin Doll, 1961 | 1961-03-07 | Soul jazz | `0Jf98JPGX42b4Ni8DdpwwB` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Things Ain’t What They Used to Be | Things Ain't What They Used To Be | Impulse! A-9119 Roll 'Em, 1966 | 1966-04-15 | Soul jazz | `7bNFF6Dy5LGprxhlawzxjf` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| The Very Thought of You | The Very Thought of You - Remastered | Prestige PRLP 7226 Hip Twist, 1962 | 1961-11-17 | Soul jazz | `7BtHWvKbulYJzpNMQa6MQX` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Goodbye | Goodbye | Prestige 45-118 / PRLP 7143 Great Scott!, 1958 | 1958-05-27 | Soul jazz | `0xH02iQjO2eKrAPUll2m1V` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Little Girl Blue | Little Girl Blue | Moodsville MVLP 19 Like Cozy, 1961 | 1960-09-27 | Soul jazz | `66iuEun7jkoytR5s8pcoz5` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Bye Bye Blackbird | Bye Bye Blackbird | Prestige PRLP 7195 Shirley's Sounds, 1961 | 1960-04-08 | Soul jazz | `5yo2ADRxlBYVlpXHmlfTja` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Days of Wine and Roses | Days Of Wine And Roses | Impulse! A-9109 On a Clear Day, 1966 | 1966-01-06 | Soul jazz | `3L2QJadbagKbjT4Bc4E0Rv` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Solitude | Solitude | Prestige PRLP 7283 Satin Doll, 1961 | 1961-03-07 | Soul jazz | `6HD8KjWFUi9drB5XIfGCSC` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| I Get a Kick Out of You | I Get A Kick Out of You | Prestige PRLP 7182 Mucho, Mucho, 1960 | 1960-07-08 | Latin jazz | `3x5T0EQubigV131XGrqGn7` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Flamingo | Flamingo | Prestige PR 7338 Blue Flames, 1964 | 1964-03-31 | Soul jazz | `1JmlYfv1i7fJYeizo6XZkI` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| C Jam Blues | C Jam Blues | Prestige PRLP 7163 Scottie Plays the Duke, 1959 | 1959-04-24 | Soul jazz | `2PSHB4PECYEcKPIJ8FoAl1` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Sometimes I’m Happy | Sometimes I'm Happy | Impulse! A-9119 Roll 'Em, 1966 | 1966-04-19 | Soul jazz | `1hPPMhLLnHrMUiTLo5lpMe` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Gee Baby, Ain’t I Good to You | Gee, Baby, Ain't I Good To You | Moodsville MVLP 5 The Shirley Scott Trio, 1960 | 1958-10-23 | Soul jazz | `3eCU5OguOtxSd3N1NUc0fN` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Gee Baby, Ain’t I Good to You | Gee Baby Ain't I Good to You | Prestige 45-179 / PRLP 7173 Soul Searching, 1960 | 1959-12-04 | Soul jazz | `6Nta7CYrrYlQ1wveiTXRec` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Time on My Hands | Time on My Hands | Prestige 45-145 / PRLP 7155 Scottie, 1959 | 1958-10-23 | Soul jazz | `7gtkmmXuB4rcSMcKQMYQnO` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Mood Indigo | Mood Indigo | Prestige PRLP 7283 Satin Doll, 1961 | 1961-03-07 | Soul jazz | `3YWXSaBfoZGG4LWC0m79nl` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Baby Won’t You Please Come Home | Baby Won't You Please Come Home | Prestige 45-156 / PRLP 7195 Shirley's Sounds, 1959-61 | 1958-05-27 | Soul jazz | `6ps9DCycBV1XOTW75BR8VS` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Where or When | Where or When | Prestige 45-408 / PRLP 7262 Happy Talk, 1963 | 1962-12-05 | Soul jazz | `0osTCxAn8HX6YnbldY7w2L` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| In the Still of the Night | In the Still of the Night | Prestige PR 7312 Soul Shoutin', 1963 | 1963-10-15 | Soul jazz | `3YCyoWjODWCtNLxbRSSjyG` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| I Hear a Rhapsody | I Hear a Rhapsody | Prestige PRLP 7262 Happy Talk, 1963 | 1962-12-05 | Soul jazz | `7MNu4kchNnrqMYEGEEW9TG` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Spring Is Here | Spring Is Here | Moodsville MVLP 5 The Shirley Scott Trio, 1960 | 1960-04-08 | Soul jazz | `3luY6FCR5eNfuQPdTAh1g5` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Just Squeeze Me (But Don’t Tease Me) | Just Squeeze Me | Prestige 45-149 / PRLP 7163 Scottie Plays the Duke, 1959 | 1959-04-24 | Soul jazz | `1uITac4bIcqTOxCDKopjkk` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| We’ll Be Together Again | We'll Be Together Again | Impulse! A-9141 Girl Talk, 1967 | 1967-01-13 | Soul jazz | `23PDpI6IkJUAjZvgPDIPh5` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| My Heart Stood Still | My Heart Stood Still | Moodsville MVLP 19 Like Cozy, 1961 | 1960-09-27 | Soul jazz | `16Btqfz0APXc7LQj0ix8mL` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| That’s All | That's All - Remastered | Prestige PRLP 7226 Hip Twist, 1962 | 1961-11-17 | Soul jazz | `7pYK4Xl1bcUKC7JXTGadO2` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Once in a While | Once in a While | Moodsville MVLP 19 Like Cozy, 1961 | 1960-09-27 | Soul jazz | `3MasBKCCbIOsxTkc5HjxLE` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| I’ve Grown Accustomed to Her Face | I've Grown Accustomed To Her Face | Impulse! A-51 For Members Only, 1963 | 1963-08-22 | Soul jazz | `2jaq6vPgH0BxyrIjk9snbG` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Secret Love | Secret Love | Prestige PRLP 7267 The Soul Is Willing, 1963 | 1963-01-10 | Soul jazz | `6BW1CY6tVZkncITBBsmlIO` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Until the Real Thing Comes Along | Until The Real Thing Comes Along | Moodsville MVLP 5 The Shirley Scott Trio, 1960 | 1958-10-23 | Soul jazz | `5ZnpsyrqH6vAFCzxfu1mzR` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| The More I See You | The More I See You | Prestige PR 7392 Soul Sister! | 1960-06-23 | Soul jazz | `6AkXYr8Nbuqiy0O4FkxKx1` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Please Send Me Someone to Love | Please Send Me Someone to Love | Prestige 45-135 / PRLP 7155 Scottie, 1959 | 1958-10-23 | Soul jazz | `5VcKBWs1yx9y70sSJ0q7JW` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| ‘Deed I Do | 'Deed I Do | Moodsville MVLP 19 Like Cozy, 1961 | 1960-09-27 | Soul jazz | `0DEYwFI0gfi3wqRIRI0fs9` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Work Song | Work Song - Remastered 1993 | Prestige PR 7424 Workin', 1967 | 1961-03-24 | Soul jazz | `63vbeiIH7Ut4zRBDP4tajA` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| All of You | All Of You | Prestige 45-117 / PRLP 7143 Great Scott!, 1958 | 1958-05-27 | Soul jazz | `1Lo5qHG3q7trVWPp2xzUcW` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Remember | Remember | Prestige PRLP 7267 The Soul Is Willing, 1963 | 1963-01-10 | Soul jazz | `0D194D6aA5pemWNjijLeQP` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Corcovado (Quiet Nights of Quiet Stars) | Corcovado | Impulse! A-9109 On a Clear Day, 1966 | 1966-01-06 | Soul jazz | `44R5aHIXwuscAWuW1mXrEk` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| You’re My Everything | You're My Everything - Remastered 1993 | Prestige Travelin' Light / Workin', 1961-67 | 1961-03-24 | Soul jazz | `5HEau7eJf4CnkJpNVxbwDo` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Solar | Solar | Prestige PR 7328 Travelin' Light, 1964 | 1964-02-17 | Soul jazz | `13HwjJhKf5uI4S22tS6wPW` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Travelin’ Light | Travelin' Light - Remastered 1993 | Prestige PRST 7456 Travelin' Light, 1962 | 1961-03-24 | Soul jazz | `1fco2pkn9h2GSOUkABqIx1` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Out of This World | Out Of This World | Prestige PRLP 7205, 1961 | 1961-06-02 | Soul jazz | `1UtdPq5ZjI4vj0yuqjn3M0` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Just A-Sittin’ and A-Rockin’ | Just A-Sittin' and A-Rockin' | Prestige 45-154 / PRLP 7163 Scottie Plays the Duke, 1959 | 1959-04-24 | Soul jazz | `6GD33xEriAIoDdFreb9Cus` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Four | Four | Prestige 45-118 / PRLP 7143 Great Scott!, 1958 | 1958-05-27 | Soul jazz | `4wBFR015hRQwPJArMypczD` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Chicago (That Toddlin’ Town) | Chicago, My Kind Of Town | Impulse! A-9141 Girl Talk, 1967 | 1967-01-12 | Soul jazz | `32IXeapGFJJ7XqUY6MQEMq` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Moanin’ | Moanin' | Prestige 45-179 / PRLP 7173 Soul Searching, 1960 | 1959-12-04 | Soul jazz | `0w97BFftTfvacgRjNvwhAR` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| How Am I to Know? | How Am I To Know - Remastered | Candid CCD79719 A Walkin' Thing, 1992 | 1992-11-17 | Mainstream jazz | `5QcQJlEiSDQ9sLpTfS2Ul0` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| This Love of Mine | This Love Of Mine | Impulse! A-93 Latin Shadows, 1966 | 1965-07-21 | Soul jazz | `2t7GyfOaLArlwhECYrW3Jp` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| The Preacher | The Preacher | Prestige PRLP 7240 Shirley Scott Plays Horace Silver, 1962 | 1961-11-17 | Soul jazz | `1PG10TnLK5mLWWhJXmjEtO` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Girl Talk | Girl Talk | Impulse! A-9141 Girl Talk, 1967 | 1967-01-12 | Soul jazz | `1Ln1eJOxsyYflY7UsN7KVx` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Cherry | Cherry | Prestige 45-136 / PRLP 7155 Scottie, 1959 | 1958-10-23 | Soul jazz | `15wrol3GefK3RyqUht97vk` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Strollin’ | Strollin' | Prestige PRLP 7240 Shirley Scott Plays Horace Silver, 1962 | 1961-11-17 | Soul jazz | `6hVgd0ahzpvQ6ZhEfRLr8m` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| You Do Something to Me | You Do Something to Me | Moodsville MVLP 19 Like Cozy, 1961 | 1960-09-27 | Soul jazz | `3qMPv7o8zxoBy2t0Qa3sUl` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| What’ll I Do | What'll I Do | Impulse! A-9109 On a Clear Day, 1966 | 1966-01-06 | Soul jazz | `6USkQSlQ34TZcebM9n3Lgo` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| You’re a Sweetheart | You're A Sweetheart | Impulse! A-9141 Girl Talk, 1967 | 1967-01-13 | Soul jazz | `3AFDSPAhlcUpLoUk5uZw43` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| At Last | At Last - Remastered | Prestige PRLP 7226 Hip Twist, 1962 | 1961-11-17 | Soul jazz | `7G2i9jcmTVwWV3lLrkAvpd` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Triste | Triste | Candid CCD79525 Blues Everywhere, 1992 | 1991-11-22 | Mainstream jazz | `3pwLOaf21oQxKwCW4NJ4c8` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Make Someone Happy | Make Someone Happy | Impulse! A-67 Great Scott!!, 1964 | 1964-05-14 | Soul jazz | `62KVjKMrwyzJWleJN0m1id` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Serenata | Serenata | Prestige PR 7312 Soul Shoutin', 1963 | 1963-10-15 | Soul jazz | `1M7iYwoxbdy8m7SRZjEvLf` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Baby, It’s Cold Outside | Baby It's Cold Outside | Prestige PR 7328 Travelin' Light, 1964 | 1964-02-17 | Soul jazz | `6dMydKthACQ4VCteLYT01g` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Brazil | Brazil | Prestige PRLP 7143 Great Scott!, 1958 | 1958-05-27 | Soul jazz | `1qfTbH4QkedKY8FiGbgqvI` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| All Alone | All Alone | Impulse! A-9109 On a Clear Day, 1966 | 1966-01-06 | Soul jazz | `3buQpz4c0wLF0l0SrO7yQe` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Peace | Peace | Candid CCD79705 Skylark, 1995 | 1991-11 | Mainstream jazz | `1cgVMrGLK2UUWBfBopjTRc` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Heat Wave | Heat Wave | Impulse! A-9133 Soul Duo, 1966 | 1966-08-19 | Soul jazz | `1UwxxOREqer06M3t5knYHs` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+
+Left out:
+
+- Alone Together (Oasis (1989-08-28)): Spotify result is the 1991 Candid live trio take (10:56), used for that session instead
+- Body And Soul (Rencontres Du Cloitre (1996-07-21)): solo concert (Bayonne 1996) not on Spotify; results were the 1958 Davis/Scott take
+- C Jam Blues (Soul Is Willing (1961-03-07)): only the 1959 Scottie Plays the Duke version is on Spotify; the Satin Doll-session take was not found
+- Crazy He Calls Me (Rencontres Du Cloitre (1996-07-21)): no Spotify result
+- Crazy Rhythm (Shirley Scott Plays (1960-04-08)): unissued by Prestige; no Spotify track by Scott (results were Shirley Bassey)
+- Have You Met Miss Jones (Great Scott Muse (1991-07-07)): no Spotify result
+- How High The Moon (Rencontres Du Cloitre (1996-07-21)): no Spotify result
+- How Insensitive (Lean On Me (1972)): no Spotify result
+- I Wish I Knew (Shirley Scott Atlantic (1968-09-10)): near miss: the Spotify track is "I Wish I Knew How It Would Feel to Be Free", a different song from the catalog's "I Wish I Knew"
+- If I Were A Bell (Rencontres Du Cloitre (1996-07-21)): no Spotify result
+- Jitterbug Waltz (Rencontres Du Cloitre (1996-07-21)): only the 1962 Happy Talk take, already in the catalog (jitterbug-waltz--shirley-scott-trio-1962)
+- Just In Time (Blue Seven Front Room (1964-12-05)): Spotify has a live "Just In Time - Live From The Front Room" (7:40, Queen Of The Organ, credited to Scott alone) and a Priceless Jazz compilation (7:34); the album provenance could not be confirmed as the 1964-12-05 Impulse session, so it was left out
+- Lament (Oasis (1989-08-28)): no Spotify result for the Muse session
+- Nature Boy (Oasis (1989-08-28)): no Spotify result
+- On The Alamo (Shirley Scott (1968-02-14)): unissued session; no Spotify result
+- Out Of This World (Scottie (1958-10-23)): Spotify only has the 1961 Hip Soul version (11:16); the 1958 take was issued on Now's the Time (1967) and was not found
+- Remember (Shirley Scott Quintet Candid (1992-11-17)): only the 1963 Soul Is Willing track found; the Candid 1992 version was not found
+- Skylark (Great Scott Muse (1991-07-07)): Spotify "Skylark" (8:21) is the Candid live trio take (used for 1991-11); the Muse studio track was not found
+- Smile (Lean On Me (1972)): only live 2023 releases (Left Bank concert); the 1972 Cadet studio track was not found
+- Sometimes I Feel Like A Motherless Child (Rencontres Du Cloitre (1996-07-21)): no Spotify result
+- Squeeze Me (Blue Seven Front Room (1964-12-05)): Spotify only has Ellington's "Just Squeeze Me" (1959 session), a different song
+- Superstition (Shirley Scott Superstition (1973)): no Spotify result
+- The Lady Is A Tramp (Mucho Mucho (1960-07-08)): Spotify shows two inconsistent edits (4:48 and 9:40) with swapped lengths between releases of Mucho, Mucho; unclear which is the original take
+- The Lamp Is Low (Everybody Loves a Lover (1964-09-21)): only Spotify track is on Turrentine's "Let It Go" (1966, 8:05) with unclear provenance; not confident it is the 1964 Scott quartet take, rejected
+- The Second Time Around (Shirley Scott Trio (1963-05-27)): no Spotify results
+- The Shadow Of Your Smile (Shirley Scott Trio Chicago (1967-01-12)): unissued; no Spotify result
+- The Song Is Ended (Shirley Scott Trio (1963-05-27)): no Spotify result
+- Time After Time (Everybody Loves a Lover (1964-09-21)): only Spotify track is on Turrentine's "Let It Go" (1966, 9:17) with unclear provenance; not confident it is the 1964 Scott quartet take, rejected
+- Together (Blue Seven Front Room (1964-12-05)): unissued on the original albums; no Spotify match
+- Travelin' Light (Shirley Scott Kenny Burrell Travelin Light (1964-02-17)): Spotify results were the 1961 quintet "Traveling Light" (5:42); the 1964 Kenny Burrell version was not found
+- Triste (Great Scott Muse (1991-07-07)): Spotify "Triste" (8:55) is the Candid live trio take (used for 1991-11-22); the Muse studio track was not found
+- Walkin' (Mucho Mucho (1960-07-08)): Spotify shows two inconsistent lengths (3:42 and 9:42) with swapped titles between releases of Mucho, Mucho; unclear which is the original take
+- Yours Is My Heart Alone (Great Scott Muse (1991-07-07)): no Spotify result
+- Sessions where Scott is a sideman (Stanley Turrentine Blue Note dates, Joe Newman Coral 1958, Al Grey/Jimmy Forrest 1977-78, Dexter Gordon 1982, Jimmy Rushing 1967, Lou Rawls 1980, Ed Wiley 1995): led by others; left to those artists
+- Other Scott repertoire (Soul Searchin', Hip Soul, Soul Song, Atlantic 1968-70 pop covers, Cadet 1971-73 and so on): not in the catalog
+
+## Eddie “Lockjaw” Davis
+
+- MusicBrainz: https://musicbrainz.org/artist/defbbe54-02dd-4df1-a5b7-31724ff02133
+- Notes: Tenor saxophonist Eddie "Lockjaw" Davis (1922-1986). Dates and personnel for the Davis/Scott sessions come from jazzdisco.org's Shirley Scott discography (King 1956-58, Roulette/Roost 1958, Prestige Cookbook series and Jaws sessions 1958-60, Moodsville 1959-60); the rest come from the 'recorded' fields and track lists of the Wikipedia album pages (Jazzland/Riverside/Prestige 1960-62, RCA 1966, Pablo/SteepleChase/Muse/Enja 1975-83). Where Wikipedia gives a range (Tough Tenors 1960-11, Blues Up & Down 1961-06) the month is used; the March and May 1958 Roulette/Roost sessions have only a month. Genres: organ combos and funky Davis/Scott dates are Soul jazz; two-tenor sessions with Johnny Griffin and the Parlan quartet are Hard bop; the 1966-83 later sessions, the Edison, Basie and Moodsville piano-ballad dates, and the Tenor Giants live set are Mainstream jazz. Existing catalog items (pennies-from-heaven, i-let-a-song-go-out-of-my-heart, blue-lou 1958-09-12, i-surrender-dear 1958-12-05, im-just-a-lucky-so-and-so, people-will-say 1962, i've-got-a-crush 1962, tickle-toe, west-coast-blues, stolen-moments) were not re-added. Tracks that come from reissue compilations of the original take (for example Gentle Jaws, Complete Recordings, Moon of Manakoora) are flagged in the notes.
+- Added: 130 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Body and Soul | Body and Soul | Prestige PRLP 7154 "Jaws", 1959 | 1958-09-12 | Soul jazz | `7oAOi6ZfTQzxL3lGxByZek` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Jaws_(album)) |
+| ’Round Midnight | 'Round Midnight | Jazzland JLP 44 Lookin' at Monk!, 1961 | 1961-02-07 | Hard bop | `415h6IIRra8hr4dOpHT2bY` | [1](https://en.wikipedia.org/wiki/Lookin'_at_Monk!) |
+| What Is This Thing Called Love? | What Is This Thing Called Love | Enja 4048 Jaw's Blues, 1986 | 1981-02-11 | Mainstream jazz | `2K7dMqL31A3Xfdbl2OAFch` | [1](https://en.wikipedia.org/wiki/Jaw's_Blues) |
+| Star Dust | Stardust | Prestige 45-155 / PRLP 7161 Cookbook Vol. 2, 1959 | 1958-12-05 | Soul jazz | `2mbrfFYOTSzKpczgaiy75j` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Willow Weep for Me | Willow Weep For Me | Prestige, Cookbook Vol. 2 | 1958-09-12 | Soul jazz | `7IUXwQ8FBEjV1iGQoqwVXR` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Jaws_(album)) |
+| What’s New? | What's New | Moodsville MVLP 4, 1960 | 1960-01-31 | Mainstream jazz | `6cPClIa4AhQSpRqBNJDZQl` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Eddie_%22Lockjaw%22_Davis_with_Shirley_Scott) |
+| What’s New? | What's New | Prestige PR 7269 Trackin' / I Only Have Eyes for You, 1963 | 1962-11-15 | Soul jazz | `7sSjPbkF8MAtTYB7Up91W3` | [1](https://en.wikipedia.org/wiki/Trackin'_(album)) [2](https://en.wikipedia.org/wiki/I_Only_Have_Eyes_for_You_(Eddie_%22Lockjaw%22_Davis_album)) |
+| The Man I Love | The Man I Love | Moodsville MVLP 4, 1960 | 1960-01-31 | Mainstream jazz | `2Jc7gZTrIEcqQgbIqR68Sw` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Eddie_%22Lockjaw%22_Davis_with_Shirley_Scott) |
+| The Man I Love | The Man I Love - Live In Malmö, SE / October 16, 1975 | Pablo 2310 806 The Tenor Giants Featuring Oscar Peterson, 1975 | 1975-10 | Mainstream jazz | `63FQFrvT1SDsH3hYv6DrIK` | [1](https://en.wikipedia.org/wiki/The_Tenor_Giants_Featuring_Oscar_Peterson) |
+| On Green Dolphin Street | On Green Dolphin Street (From "Green Dolphin Street") | RCA Victor LSP-3680 Lock, the Fox, 1966 | 1966-06-21 | Mainstream jazz | `0fays3ePRL7jaXwCXlRnxa` | [1](https://en.wikipedia.org/wiki/Lock,_the_Fox) |
+| On Green Dolphin Street | On Green Dolphin Street | Enja 4048 Jaw's Blues, 1986 | 1981-02-11 | Mainstream jazz | `5LHyL9nR6Pff8TwDQxWkSQ` | [1](https://en.wikipedia.org/wiki/Jaw's_Blues) |
+| The Way You Look Tonight | The Way You Look Tonight | Prestige PR 7269 Trackin' / I Only Have Eyes for You, 1963 | 1962-11-15 | Soul jazz | `5rhcq4ZGGmBep7XfJ8rDkC` | [1](https://en.wikipedia.org/wiki/Trackin'_(album)) [2](https://en.wikipedia.org/wiki/I_Only_Have_Eyes_for_You_(Eddie_%22Lockjaw%22_Davis_album)) |
+| I’ll Remember April | I'll Remember April - from the album "Griff and Lock" | Jazzland JLP 31 Tough Tenors / JLP 49 Griff & Lock | 1960-11 | Hard bop | `1482JVtcEHTuyosnxSWsbZ` | [1](https://en.wikipedia.org/wiki/Tough_Tenors) [2](https://en.wikipedia.org/wiki/Griff_%26_Lock) |
+| I’ll Remember April | I'll Remember April | Prestige PRLP 7191 The Tenor Scene / The Midnight Show | 1961-01-06 | Hard bop | `24Sq9SV63Z5Q1HrTLOypcR` | [1](https://en.wikipedia.org/wiki/The_Tenor_Scene) [2](https://en.wikipedia.org/wiki/The_Midnight_Show_(album)) [3](https://en.wikipedia.org/wiki/The_First_Set) |
+| Love for Sale | Love for sale | SteepleChase SCS 1068 Swingin' Till the Girls Come Home | 1976-03-08 | Mainstream jazz | `6WkoLT8rCf5eq2qh7AIHi0` | [1](https://en.wikipedia.org/wiki/Swingin'_Till_the_Girls_Come_Home) |
+| Night and Day | Night And Day | Roulette R-52019, 1959 | 1958-03 | Soul jazz | `7JetbmtjbfA7PEXsA2h5P1` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Night and Day | Night and Day | Prestige PRLP 7255 Goin' to the Meeting, 1962 | 1962-05-01 | Hard bop | `05Wdrmw3UhF6Sx2lR0phn8` | [1](https://en.wikipedia.org/wiki/Goin'_to_the_Meeting) |
+| Don’t Blame Me | Don't Blame Me | Roulette R-52007, 1958 | 1957-12-19 | Mainstream jazz | `4RJuv18WexG59FRcNQPIXU` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Count_Basie_Presents_Eddie_Davis_Trio_%2B_Joe_Newman) |
+| Indiana (Back Home Again in Indiana) | Back home in Indiana | SteepleChase SCS 1068 Swingin' Till the Girls Come Home | 1976-03-08 | Mainstream jazz | `0mr0L8JYslrXC2Hdci3Sua` | [1](https://en.wikipedia.org/wiki/Swingin'_Till_the_Girls_Come_Home) |
+| There Will Never Be Another You | There Will Never Be Another You | Prestige PR 7269 Trackin' / I Only Have Eyes for You, 1963 | 1962-11-15 | Soul jazz | `4G7bWHlUHK5DnxAmJWvAyA` | [1](https://en.wikipedia.org/wiki/Trackin'_(album)) [2](https://en.wikipedia.org/wiki/I_Only_Have_Eyes_for_You_(Eddie_%22Lockjaw%22_Davis_album)) |
+| There Will Never Be Another You | There Will Never Be Another You - Live In Stuttgart, DE / October 10, 1975 | Pablo 2310 806 The Tenor Giants Featuring Oscar Peterson, 1975 | 1975-10 | Mainstream jazz | `17vANAZ0zX61BGSIoFZrhE` | [1](https://en.wikipedia.org/wiki/The_Tenor_Giants_Featuring_Oscar_Peterson) |
+| I Cover the Waterfront | I Cover the Waterfront | Moodsville MVLP 4, 1960 | 1960-01-31 | Mainstream jazz | `6tzhNCPHC8tZQ6CVNCRKLr` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Eddie_%22Lockjaw%22_Davis_with_Shirley_Scott) |
+| Come Rain or Come Shine | Come Rain Or Come Shine - Remastered 2003 | Prestige PRLP 7178 Bacalao, 1960 | 1959-12-20 | Soul jazz | `1m5yniaTrK1nAI2u0aUDpT` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Bacalao_(album)) |
+| There Is No Greater Love | There Is No Greater Love | Roulette R-52019, 1959 | 1958-03 | Soul jazz | `0fShrppOatK2wsxdhd2xcI` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| There Is No Greater Love | There Is No Greater Love | SteepleChase SCS 1196 All of Me | 1983-08-23 | Mainstream jazz | `6AKblGzjETi5uXb46coiBb` | [1](https://en.wikipedia.org/wiki/All_of_Me_(Eddie_%22Lockjaw%22_Davis_album)) |
+| But Not for Me | But Not for Me | Prestige PRLP 7154 "Jaws", 1959 | 1958-09-12 | Soul jazz | `0ZuUpMbCImgcJpu0nSl3ur` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Jaws_(album)) |
+| Misty | Misty | Prestige 45-163 / Moodsville MVLP 30 Misty, 1963 | 1959-12-04 | Soul jazz | `2DmhmC2cz4QxC1eYA2L7pr` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Misty_(Eddie_%22Lockjaw%22_Davis_album)) |
+| Love Is Here to Stay | Our Love Is Here to Stay | Prestige PRLP 7255 Goin' to the Meeting, 1962 | 1962-05-01 | Hard bop | `1R80iHedHIKvUtM0PWVqas` | [1](https://en.wikipedia.org/wiki/Goin'_to_the_Meeting) |
+| It Could Happen to You | It Could Happen To You | Moodsville MVLP 4, 1960 | 1960-01-31 | Mainstream jazz | `4VAxk8E01zm4YBYwWZWFoO` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Eddie_%22Lockjaw%22_Davis_with_Shirley_Scott) |
+| If I Had You | If I Had You | Prestige PR 7288 Battle Stations, 1963 | 1960-09-02 | Hard bop | `6dX4Ni0ja6BTgIHVFZ7QVy` | [1](https://en.wikipedia.org/wiki/Battle_Stations_(album)) |
+| Out of Nowhere | Out Of Nowhere | King LP 606 Uptown, 1958 | 1958-06-14 | Soul jazz | `7iJhBOgOJnaed0ulZR8tmY` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Out of Nowhere | Out Of Nowhere - Live In Geneva, CH / October 17, 1975 | Pablo 2310 806 The Tenor Giants Featuring Oscar Peterson, 1975 | 1975-10 | Mainstream jazz | `0xfIUZlwtOwpW10fcIYzgv` | [1](https://en.wikipedia.org/wiki/The_Tenor_Giants_Featuring_Oscar_Peterson) |
+| Out of Nowhere | Out of nowhere | SteepleChase SCS 1068 Swingin' Till the Girls Come Home | 1976-03-08 | Mainstream jazz | `3SBRGqsWp1fSRRwlvqxkZJ` | [1](https://en.wikipedia.org/wiki/Swingin'_Till_the_Girls_Come_Home) |
+| All of Me | All of me | SteepleChase SCS 1196 All of Me | 1983-08-23 | Mainstream jazz | `0s06waLESy0t8Ykj3dk4dN` | [1](https://en.wikipedia.org/wiki/All_of_Me_(Eddie_%22Lockjaw%22_Davis_album)) |
+| Just One of Those Things | Just One Of Those Things | Muse MR 5195 The Heavy Hitter, 1979 | 1979-01-18 | Mainstream jazz | `3a0QukOLoGDxcovFvAErWO` | [1](https://en.wikipedia.org/wiki/The_Heavy_Hitter) |
+| Mean to Me | Mean to Me | King LP 606 Uptown, 1958 | 1958-06-14 | Soul jazz | `1Vh1TIv9hBPT8xdj4qnxCA` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Just Friends | Just Friends | Moodsville MVLP 30 Misty, 1963 | 1960-04-12 | Soul jazz | `3DzoY2MZhVETyL00TNJHFk` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Misty_(Eddie_%22Lockjaw%22_Davis_album)) |
+| A Foggy Day | A Foggy Day | Prestige PR 7269 Trackin' / I Only Have Eyes for You, 1963 | 1962-11-15 | Soul jazz | `4AyMjPWhqZMmGgI5Wd5739` | [1](https://en.wikipedia.org/wiki/Trackin'_(album)) [2](https://en.wikipedia.org/wiki/I_Only_Have_Eyes_for_You_(Eddie_%22Lockjaw%22_Davis_album)) |
+| Do Nothin’ Till You Hear from Me | Do Nothing Till You Hear From Me | Roost RLP 2227 | 1958-05 | Soul jazz | `4rFrJ2th1RC2VCWugXVKqB` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| You Stepped Out of a Dream | You Stepped Out of a Dream | Prestige PRLP 7154 "Jaws", 1959 | 1958-09-12 | Soul jazz | `6hdPNZGj93IDTz7emuOZn3` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Jaws_(album)) |
+| You Stepped Out of a Dream | You Stepped Out Of A Dream | Muse MR 5195 The Heavy Hitter, 1979 | 1979-01-18 | Mainstream jazz | `0GQOqasijxus7mFmoyhPgw` | [1](https://en.wikipedia.org/wiki/The_Heavy_Hitter) |
+| Smoke Gets in Your Eyes | Smoke Gets in Your Eyes | Moodsville MVLP 4, 1960 | 1960-01-31 | Mainstream jazz | `6JN0RWC03UQnC4FcNsLJDy` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Eddie_%22Lockjaw%22_Davis_with_Shirley_Scott) |
+| My Old Flame | My Old Flame - Remastered 1992 | Prestige PRLP 7219 Cookbook Vol. 3, 1962 | 1958-12-05 | Soul jazz | `3yBEtFkvyQWjQiK5a4cLML` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| My Old Flame | My Old Flame - Live In Malmö, SE / October 16, 1975 | Pablo 2310 806 The Tenor Giants Featuring Oscar Peterson, 1975 | 1975-10 | Mainstream jazz | `4NJbZ6RXWiriFzxgNFyGhq` | [1](https://en.wikipedia.org/wiki/The_Tenor_Giants_Featuring_Oscar_Peterson) |
+| Don’t Get Around Much Anymore | Don't Get Around Much Anymore | Roost RLP 2227 | 1958-05 | Soul jazz | `59TiOy8hKPwYd5RntrRFp6` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| The Very Thought of You | The Very Thought of You | Moodsville MVLP 4, 1960 | 1960-01-31 | Mainstream jazz | `5Eq41C9Px57d9lVaMIevFT` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Eddie_%22Lockjaw%22_Davis_with_Shirley_Scott) |
+| Avalon | Avalon | Prestige, Cookbook Vol. 1 | 1958-09-12 | Soul jazz | `0p6MkdQWZmcWK6Lx8MnyAt` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Jaws_(album)) |
+| Billie’s Bounce | Billie's Bounce | Prestige PRLP 7191 The Tenor Scene / The Midnight Show | 1961-01-06 | Hard bop | `7gngCbehrkCusz3meOO8iy` | [1](https://en.wikipedia.org/wiki/The_Tenor_Scene) [2](https://en.wikipedia.org/wiki/The_Midnight_Show_(album)) [3](https://en.wikipedia.org/wiki/The_First_Set) |
+| I Remember You | I Remember You | Roost RLP 2227 | 1958-05 | Soul jazz | `5l6HIdseXN7ObDhbfZqnGG` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Lover | Lover - Remastered 1991 | Pablo 2310 779 Straight Ahead, 1976 | 1976-05-03 | Mainstream jazz | `74JVDhQG3AmwP5P3yrSa2f` | [1](https://en.wikipedia.org/wiki/Straight_Ahead_(Eddie_%22Lockjaw%22_Davis_album)) |
+| Speak Low | Speak Low | Moodsville MVLP 30 Misty, 1963 | 1960-04-12 | Soul jazz | `4Tj9gHwW4Ktagwt5WAajbi` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Misty_(Eddie_%22Lockjaw%22_Davis_album)) |
+| Speak Low | Speak Low (From "One Touch of Venus") | RCA Victor LSP-3680 Lock, the Fox, 1966 | 1966-06-21 | Mainstream jazz | `6k39e4wrGJoSFA604jsEjF` | [1](https://en.wikipedia.org/wiki/Lock,_the_Fox) |
+| Autumn in New York | Autumn In New York | Roost RLP 2227 | 1958-05 | Soul jazz | `7yuI6Rjtv97u4KjtAtexFL` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| This Can’t Be Love | This Can't Be Love | King LP 606 Uptown, 1958 | 1958-06-14 | Soul jazz | `2WcHSmnu1bxlfSxKqgRDlq` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Bye Bye Blackbird | Bye bye blackbird | SteepleChase SCS 1068 Swingin' Till the Girls Come Home | 1976-03-08 | Mainstream jazz | `4vKfWkaLc1gJ5swCnib2a6` | [1](https://en.wikipedia.org/wiki/Swingin'_Till_the_Girls_Come_Home) |
+| But Beautiful | But Beautiful | Prestige PRLP 7141 The Cookbook, 1958 | 1958-06-20 | Soul jazz | `4dG6OOpSzBULiuVZP6UBYY` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Days of Wine and Roses | Days of Wine and Roses (From "Days of Wine and Roses") | RCA Victor LSP-3680 Lock, the Fox, 1966 | 1966-06-21 | Mainstream jazz | `3cZjoIX0uKN7uypKaXMOTv` | [1](https://en.wikipedia.org/wiki/Lock,_the_Fox) |
+| Days of Wine and Roses | The Days of Wine and Roses | Enja 4048 Jaw's Blues, 1986 | 1981-02-11 | Mainstream jazz | `7MSfA5qxvUsFEgnxi3GjaL` | [1](https://en.wikipedia.org/wiki/Jaw's_Blues) |
+| Sweet and Lovely (1931; Charles N. Daniels | Sweet and Lovely | Prestige PR 7269 Trackin' / I Only Have Eyes for You, 1963 | 1962-11-15 | Soul jazz | `1fWrM56WXw5831Le3ugKN0` | [1](https://en.wikipedia.org/wiki/Trackin'_(album)) [2](https://en.wikipedia.org/wiki/I_Only_Have_Eyes_for_You_(Eddie_%22Lockjaw%22_Davis_album)) |
+| Sometimes I’m Happy | Sometimes I'm Happy | Prestige PRLP 7178 Bacalao, 1960 | 1959-12-20 | Soul jazz | `1CIer4DTHl2VCd2JjswW97` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Bacalao_(album)) |
+| Time on My Hands | Time on My Hands | Prestige PR 7269 Trackin' / I Only Have Eyes for You, 1963 | 1962-11-15 | Soul jazz | `4ZyTh7Ix2AA4NMQuaPOiqn` | [1](https://en.wikipedia.org/wiki/Trackin'_(album)) [2](https://en.wikipedia.org/wiki/I_Only_Have_Eyes_for_You_(Eddie_%22Lockjaw%22_Davis_album)) |
+| Straight No Chaser | Straight, No Chaser | Prestige PRLP 7191 The Tenor Scene / The Midnight Show | 1961-01-06 | Hard bop | `2sK8egyq540s3W41Lmhss3` | [1](https://en.wikipedia.org/wiki/The_Tenor_Scene) [2](https://en.wikipedia.org/wiki/The_Midnight_Show_(album)) [3](https://en.wikipedia.org/wiki/The_First_Set) |
+| Woody’n You | Woody'n You | Prestige PRLP 7191 The Tenor Scene / The Midnight Show | 1961-01-06 | Hard bop | `6wl403eQ4KVqCGMAP6Dc4Q` | [1](https://en.wikipedia.org/wiki/The_Tenor_Scene) [2](https://en.wikipedia.org/wiki/The_Midnight_Show_(album)) [3](https://en.wikipedia.org/wiki/The_First_Set) |
+| Don’t Worry ’Bout Me | Don't Worry 'Bout Me | Roost RLP 2227 | 1958-05 | Soul jazz | `3rFe6JlgrP6slOeNPsMjov` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Don’t Worry ’Bout Me | Don't Worry 'Bout Me - Live In Malmö, SE / October 16, 1975 | Pablo 2310 806 The Tenor Giants Featuring Oscar Peterson, 1975 | 1975-10 | Mainstream jazz | `5D47dPBBrmLM4yJxvVjsiS` | [1](https://en.wikipedia.org/wiki/The_Tenor_Giants_Featuring_Oscar_Peterson) |
+| Imagination | Imagination | Jazzland JLP 31 Tough Tenors / JLP 49 Griff & Lock | 1960-11 | Hard bop | `5ilgsytzjuwZaEbEP24qH9` | [1](https://en.wikipedia.org/wiki/Tough_Tenors) [2](https://en.wikipedia.org/wiki/Griff_%26_Lock) |
+| That Old Black Magic | That Old Black Magic | Prestige PRLP 7178 Bacalao, 1960 | 1959-12-20 | Soul jazz | `4ywlA9SKueWjEDZHpSqRAh` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Bacalao_(album)) |
+| Groovin’ High | Groovin' High - Live In Paris, FR / October 19, 1975 | Pablo 2310 806 The Tenor Giants Featuring Oscar Peterson, 1975 | 1975-10 | Mainstream jazz | `0dgYDwhZFSdBKShTjVdyRR` | [1](https://en.wikipedia.org/wiki/The_Tenor_Giants_Featuring_Oscar_Peterson) |
+| I Only Have Eyes for You | I Only Have Eyes For You | Prestige PR 7269 Trackin' / I Only Have Eyes for You, 1963 | 1962-11-15 | Soul jazz | `1Ptj6MKC81Sh4orIvPdvXV` | [1](https://en.wikipedia.org/wiki/Trackin'_(album)) [2](https://en.wikipedia.org/wiki/I_Only_Have_Eyes_for_You_(Eddie_%22Lockjaw%22_Davis_album)) |
+| I Only Have Eyes for You | I only have eyes for you | SteepleChase SCS 1196 All of Me | 1983-08-23 | Mainstream jazz | `6pUyDv2TgT5kFz8tXoLkOI` | [1](https://en.wikipedia.org/wiki/All_of_Me_(Eddie_%22Lockjaw%22_Davis_album)) |
+| I’ll Never Be the Same | I'll Never Be the Same | Prestige PRLP 7154 "Jaws", 1959 | 1958-09-12 | Soul jazz | `5f1NELQI2e0dJceOOKzqDX` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Jaws_(album)) |
+| I’ll Never Be the Same | I'll Never Be The Same - Remastered 1991 | Pablo 2310 779 Straight Ahead, 1976 | 1976-05-03 | Mainstream jazz | `23kU8yG0KK1ABCEV8TVuAI` | [1](https://en.wikipedia.org/wiki/Straight_Ahead_(Eddie_%22Lockjaw%22_Davis_album)) |
+| Tangerine | Tangerine | Prestige PRLP 7154 "Jaws", 1959 | 1958-09-12 | Soul jazz | `4EWuEctQUUwIO771fTrJuS` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Jaws_(album)) |
+| Tangerine | Tangerine - Live In Antwerp, BE / October 12, 1975 | Pablo 2310 806 The Tenor Giants Featuring Oscar Peterson, 1975 | 1975-10 | Mainstream jazz | `2YctNxOjYi4r626EgOUDmO` | [1](https://en.wikipedia.org/wiki/The_Tenor_Giants_Featuring_Oscar_Peterson) |
+| Wave | Wave | SteepleChase SCS 1068 Swingin' Till the Girls Come Home | 1976-03-08 | Mainstream jazz | `0ram76BVyFilr78gZ55jx6` | [1](https://en.wikipedia.org/wiki/Swingin'_Till_the_Girls_Come_Home) |
+| Wave | Wave - Remastered 1991 | Pablo 2310 779 Straight Ahead, 1976 | 1976-05-03 | Mainstream jazz | `0es3Nkyz6sAT60bcjbI5Zg` | [1](https://en.wikipedia.org/wiki/Straight_Ahead_(Eddie_%22Lockjaw%22_Davis_album)) |
+| When Your Lover Has Gone | When Your Lover Has Gone - Remastered 2003 | Prestige PRLP 7178 Bacalao, 1960 | 1959-12-20 | Soul jazz | `6sUeJI5mnI1JJQDRhOaaUV` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Bacalao_(album)) |
+| When Your Lover Has Gone | When Your Lover Has Gone | Muse MR 5195 The Heavy Hitter, 1979 | 1979-01-18 | Mainstream jazz | `6nEcoK2DredVjmG3MKPNHp` | [1](https://en.wikipedia.org/wiki/The_Heavy_Hitter) |
+| Lester Leaps In | Lester Leaps In | Prestige PRLP 7167 Very Saxy, 1959 | 1959-04-29 | Mainstream jazz | `2gaXIMVnHwQBktF2MYiyoJ` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Very_Saxy) |
+| What Is There to Say | What Is There To Say | Roulette R-52019, 1959 | 1958-03 | Soul jazz | `2gkGG7txd0n248lfhlLBuN` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Old Devil Moon | Old Devil Moon | Prestige PRLP 7154 "Jaws", 1959 | 1958-09-12 | Soul jazz | `3RmVFecfRZ34nZzdGayxN6` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Jaws_(album)) |
+| That’s All | That's all | SteepleChase SCS 1196 All of Me | 1983-08-23 | Mainstream jazz | `1L0QlWTdR3ddLtpy2gnOUX` | [1](https://en.wikipedia.org/wiki/All_of_Me_(Eddie_%22Lockjaw%22_Davis_album)) |
+| Good Bait | Good Bait - 2018 Digitally Remastered | Jazzland JLP 31 Tough Tenors / JLP 49 Griff & Lock | 1960-11 | Hard bop | `24SC0TsvSirEmPcwxcDcZi` | [1](https://en.wikipedia.org/wiki/Tough_Tenors) [2](https://en.wikipedia.org/wiki/Griff_%26_Lock) |
+| All God’s Chillun Got Rhythm | All God's Chillun Got Rhythm | King LP 606 Uptown, 1958 | 1958-06-14 | Soul jazz | `1jtlbFvId37cppXi69nCqX` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Close Your Eyes | Close Your Eyes | Roulette R-52019, 1959 | 1958-03 | Soul jazz | `4pfgAshXNatv0sPLvJhZa3` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Close Your Eyes | Close Your Eyes | Riverside RLP 9372 Jawbreakers, 1962 | 1962-04-18 | Mainstream jazz | `7nNZTU7ODNeLmhPLbRAIEN` | [1](https://en.wikipedia.org/wiki/Jawbreakers_(album)) |
+| Secret Love | Secret Love | Muse MR 5195 The Heavy Hitter, 1979 | 1979-01-18 | Mainstream jazz | `6BL5mgfHaeZzu3VwfdqIQv` | [1](https://en.wikipedia.org/wiki/The_Heavy_Hitter) |
+| Well You Needn’t | Well, You Needn't - 2018 Digitally Remastered | Jazzland JLP 44 Lookin' at Monk!, 1961 | 1961-02-07 | Hard bop | `1ZLmG4xEBfBDxdIC16J47h` | [1](https://en.wikipedia.org/wiki/Lookin'_at_Monk!) |
+| Soft Winds | Soft Winds | Jazzland JLP 31 Tough Tenors / JLP 49 Griff & Lock | 1960-11 | Hard bop | `4FlMky7el91AEvGT4pC9Hy` | [1](https://en.wikipedia.org/wiki/Tough_Tenors) [2](https://en.wikipedia.org/wiki/Griff_%26_Lock) |
+| Strike Up the Band | Strike Up the Band | Prestige, Cookbook Vol. 3 | 1958-09-12 | Soul jazz | `74XnEvchqsZX6dEMH9zFjF` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Jaws_(album)) |
+| Please Send Me Someone to Love | Please Send Me Someone to Love | Prestige PRLP 7255 Goin' to the Meeting, 1962 | 1962-05-01 | Hard bop | `2Z5N3ENPKCLxrEbUeDZfJy` | [1](https://en.wikipedia.org/wiki/Goin'_to_the_Meeting) |
+| Midnight Sun | Midnight Sun | RCA Victor LSP-3680 Lock, the Fox, 1966 | 1966-06-21 | Mainstream jazz | `0C9pXWwvlOkJKt8aDO7iWu` | [1](https://en.wikipedia.org/wiki/Lock,_the_Fox) |
+| On the Street Where You Live | On The Street Where You Live | Roost RLP 2227 | 1958-05 | Soul jazz | `3yLjVDDkowUcPJR5OROvFx` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Walkin’ | Walkin' - 2018 Digitally Remastered | Jazzland JLP 57 Blues Up & Down, 1962 | 1961-06 | Hard bop | `1xXFVMx6GlHZrEHvvwQ7A6` | [1](https://en.wikipedia.org/wiki/Blues_Up_%26_Down) |
+| Too Marvelous for Words | Too Marvelous for Words | Prestige PR 7269 Trackin' / I Only Have Eyes for You, 1963 | 1962-11-15 | Soul jazz | `77og04k5OjQuORAn6Skemv` | [1](https://en.wikipedia.org/wiki/Trackin'_(album)) [2](https://en.wikipedia.org/wiki/I_Only_Have_Eyes_for_You_(Eddie_%22Lockjaw%22_Davis_album)) |
+| Epistrophy | Epistrophy | Prestige PRLP 7191 The Tenor Scene / The Midnight Show | 1961-01-06 | Hard bop | `2lBjgH64WQGaEUtJhXJ9R6` | [1](https://en.wikipedia.org/wiki/The_Tenor_Scene) [2](https://en.wikipedia.org/wiki/The_Midnight_Show_(album)) [3](https://en.wikipedia.org/wiki/The_First_Set) |
+| Epistrophy | Epistrophy | Jazzland JLP 44 Lookin' at Monk!, 1961 | 1961-02-07 | Hard bop | `1Tzm6ULS97cfABN1P8wgZH` | [1](https://en.wikipedia.org/wiki/Lookin'_at_Monk!) |
+| Rhythm-A-Ning | Rhythm-a-Ning | Jazzland JLP 44 Lookin' at Monk!, 1961 | 1961-02-07 | Hard bop | `4SqUPY99YMOkyr80xM8dzN` | [1](https://en.wikipedia.org/wiki/Lookin'_at_Monk!) |
+| Ruby My Dear | Ruby My Dear | Jazzland JLP 44 Lookin' at Monk!, 1961 | 1961-02-07 | Hard bop | `1Yn7ap8ahy3HO1zBQROnIZ` | [1](https://en.wikipedia.org/wiki/Lookin'_at_Monk!) |
+| All of You | All of You | King LP 606 Uptown, 1958 | 1958-06-14 | Soul jazz | `2jJVbAOZ8kPIM4QlzAGU77` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Fine and Dandy | Fine and Dandy | Roulette R-52019, 1959 | 1958-03 | Soul jazz | `7lK7myTrx0qbXsbk1c3DZR` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Broadway | Broadway | Roulette R-52007, 1958 | 1957-12-19 | Mainstream jazz | `51rt3gTxBXaOre3cbyTRj9` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Count_Basie_Presents_Eddie_Davis_Trio_%2B_Joe_Newman) |
+| Broadway | Broadway | Riverside RLP 9372 Jawbreakers, 1962 | 1962-04-18 | Mainstream jazz | `3bFudOdndaOurBEqIRPi6z` | [1](https://en.wikipedia.org/wiki/Jawbreakers_(album)) |
+| Broadway | Broadway | Enja 4048 Jaw's Blues, 1986 | 1981-02-11 | Mainstream jazz | `1VWPzZExqOkkdyU1Snum1l` | [1](https://en.wikipedia.org/wiki/Jaw's_Blues) |
+| I Wished on the Moon | I Wished on the Moon | Moodsville MVLP 30 Misty, 1963 | 1960-04-12 | Soul jazz | `6Uy3IDiKJaUP8ObdpCOJxK` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Misty_(Eddie_%22Lockjaw%22_Davis_album)) |
+| I Wished on the Moon | I Wished on the Moon | Jazzland JLP 69 Tough Tenor Favorites, 1962 | 1962-02-05 | Hard bop | `7crJYLvfYEux2c6W7d5gM8` | [1](https://en.wikipedia.org/wiki/Tough_Tenor_Favorites) |
+| From This Moment On | From This Moment On | King LP 599 Big Beat Jazz, 1958 | 1957-02-05 | Soul jazz | `11xBADJ1No9qhoUv0wY8Og` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| From This Moment On | From This Moment On | Jazzland JLP 69 Tough Tenor Favorites, 1962 | 1962-02-05 | Hard bop | `3tgYpyX86hGlfFwCgGgFHk` | [1](https://en.wikipedia.org/wiki/Tough_Tenor_Favorites) |
+| Too Close for Comfort | Too Close for Comfort | Prestige PRLP 7154 "Jaws", 1959 | 1958-09-12 | Soul jazz | `5FyA2JE1OkYKIyQMzm9565` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Jaws_(album)) |
+| This Time the Dream’s on Me | This Time the Dream's on Me | Roulette R-52019, 1959 | 1958-03 | Soul jazz | `4KO2SrIvyJvfKqmF1c9cn9` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| If I Were a Bell | If I Were a Bell | King LP 606 Uptown, 1958 | 1958-06-14 | Soul jazz | `6MLwYfAwNz3m35FJfesNz7` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Our Delight | Our Delight | Prestige PRLP 7171 Jaws in Orbit, 1959 | 1959-05-01 | Soul jazz | `1iABwp09iP30Z3WQqP3T2h` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Our Delight | Our Delight | Prestige PRLP 7191 The Tenor Scene / The Midnight Show | 1961-01-06 | Hard bop | `6ukdO8rad8xLVhCEJ7mL09` | [1](https://en.wikipedia.org/wiki/The_Tenor_Scene) [2](https://en.wikipedia.org/wiki/The_Midnight_Show_(album)) [3](https://en.wikipedia.org/wiki/The_First_Set) |
+| In Walked Bud | In Walked Bud | Prestige PRLP 7191 The Tenor Scene / The Midnight Show | 1961-01-06 | Hard bop | `55C8XnSG7brXNeGeUcuM6v` | [1](https://en.wikipedia.org/wiki/The_Tenor_Scene) [2](https://en.wikipedia.org/wiki/The_Midnight_Show_(album)) [3](https://en.wikipedia.org/wiki/The_First_Set) |
+| In Walked Bud | In Walked Bud - 2018 Digitally Remastered | Jazzland JLP 44 Lookin' at Monk!, 1961 | 1961-02-07 | Hard bop | `4KkCORMpxHAaTT5f9vgVvy` | [1](https://en.wikipedia.org/wiki/Lookin'_at_Monk!) |
+| Four | Four | Riverside RLP 9372 Jawbreakers, 1962 | 1962-04-18 | Mainstream jazz | `4KuNCuMNXlnXxSzg3w1Jw9` | [1](https://en.wikipedia.org/wiki/Jawbreakers_(album)) |
+| Canadian Sunset | Canadian Sunset | Roulette R-52019, 1959 | 1958-03 | Soul jazz | `5NA6G3wylNN1tZd1gA4Cir` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Everything I Have Is Yours | Everything I Have Is Yours | Roost RLP 2227 | 1958-05 | Soul jazz | `5myN4gp0wP3EuL3bSOdhpg` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Penthouse Serenade | Penthouse Serenade | Roost RLP 2227 | 1958-05 | Soul jazz | `4suoxv7TY1dpSBec8I7zal` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| How Am I to Know? | How Am I To Know? | Jazzland JLP 69 Tough Tenor Favorites, 1962 | 1962-02-05 | Hard bop | `4YA6x1pKpaPhECYoLNiq8b` | [1](https://en.wikipedia.org/wiki/Tough_Tenor_Favorites) |
+| It’s a Blue World | It's A Blue World - Remastered 1991 | Prestige, Smokin' | 1958-09-12 | Soul jazz | `5M76nEfkkHenopJ6rtaMEH` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Jaws_(album)) |
+| Serenade in Blue | Serenade in Blue | Moodsville MVLP 4, 1960 | 1960-01-31 | Mainstream jazz | `4eRzgg25ACwyey1aS8UVFY` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Eddie_%22Lockjaw%22_Davis_with_Shirley_Scott) |
+| Day by Day | Day By Day | Roost RLP 2227 | 1958-05 | Soul jazz | `0iUsEXGCE0J71ncMTMfc99` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+| Day by Day | Day By Day | Prestige PR 7269 Trackin' / I Only Have Eyes for You, 1963 | 1962-11-15 | Soul jazz | `4SNZzj5ljJCt0YGmaxc3nb` | [1](https://en.wikipedia.org/wiki/Trackin'_(album)) [2](https://en.wikipedia.org/wiki/I_Only_Have_Eyes_for_You_(Eddie_%22Lockjaw%22_Davis_album)) |
+| Robbin’s Nest | Robbins Nest | Prestige PRLP 7191 The Tenor Scene / The Midnight Show | 1961-01-06 | Hard bop | `651ifbE9wfECdwk1SgxeE8` | [1](https://en.wikipedia.org/wiki/The_Tenor_Scene) [2](https://en.wikipedia.org/wiki/The_Midnight_Show_(album)) [3](https://en.wikipedia.org/wiki/The_First_Set) |
+| Robbin’s Nest | Robbins Nest | Prestige PR 7269 Trackin' / I Only Have Eyes for You, 1963 | 1962-11-15 | Soul jazz | `68E006QApcWsewXKSRsRLp` | [1](https://en.wikipedia.org/wiki/Trackin'_(album)) [2](https://en.wikipedia.org/wiki/I_Only_Have_Eyes_for_You_(Eddie_%22Lockjaw%22_Davis_album)) |
+| On a Clear Day (You Can See Forever) | On a Clear Day (You Can See Forever) [From "On a Clear Day You Can See Forever"] | RCA Victor LSP-3680 Lock, the Fox, 1966 | 1966-06-21 | Mainstream jazz | `59ZzYfI7VekE2ZyeVTTz0I` | [1](https://en.wikipedia.org/wiki/Lock,_the_Fox) |
+| On a Clear Day (You Can See Forever) | On A Clear Day (You Can See Forever) - Remastered 1991 | Pablo 2310 779 Straight Ahead, 1976 | 1976-05-03 | Mainstream jazz | `6awPZLLFQHisutRz6SVGEr` | [1](https://en.wikipedia.org/wiki/Straight_Ahead_(Eddie_%22Lockjaw%22_Davis_album)) |
+| Marie | Marie | Roulette R-52007, 1958 | 1957-12-19 | Mainstream jazz | `288et9GEVXxkMHCwJXmtXO` | [1](https://www.jazzdisco.org/shirley-scott/discography/) [2](https://en.wikipedia.org/wiki/Count_Basie_Presents_Eddie_Davis_Trio_%2B_Joe_Newman) |
+| Snowfall | Snowfall | Roulette R-52019, 1959 | 1958-03 | Soul jazz | `0zLlF2eHwg7YiheuiJ9mpG` | [1](https://www.jazzdisco.org/shirley-scott/discography/) |
+
+Left out:
+
+- All The Things You Are (The Battle of Birdland (1954)): 1954 Birdland live (8:23) not on Spotify; the 2:31 King-era tracks are of unconfirmed date
+- Blue And Sentimental (Jaws Strikes Again (1976-01-21)): no Spotify result
+- Blues In The Night (Jazz With A Beat (1956-07-16)): no Spotify result (King Records 1956 Davis trio)
+- But Beautiful (Jaw's Blues (1981-02-11)): only the 1958 Cookbook take found
+- Bye Bye Blackbird (The Fox & The Hounds (1967)): no Spotify track that can be matched to this session (only other sessions, live/remake versions or unrelated artists)
+- Day By Day (The Fox & The Hounds (1967)): no Spotify track that can be matched to this session (only other sessions, live/remake versions or unrelated artists)
+- Don't Blame Me (The Battle of Birdland (1954)): 1954 Birdland live not found on Spotify; the 3:52 studio track is used for the 1957 Basie-presents session instead
+- Don't Worry 'Bout Me (Jaws Strikes Again (1976-01-21)): Spotify only has other recordings of the song (1958 Roost, 1975 live); the Black & Blue 1976 track was not found
+- Four (All Of Me (1983-08-23)): only the 1962 Jawbreakers take (3:36) and "Fourmost" found; the 1983 SteepleChase Four was not found
+- From This Moment On (Misty (1960-04-12)): only the 1962 Tough Tenor Favorites version found; no 1960 Moodsville take
+- I Can't Get Started (The Battle of Birdland (1954)): 1954 Birdland live (7:21) not on Spotify; found only later versions
+- I Remember You (The Fox & The Hounds (1967)): no Spotify track that can be matched to this session (only other sessions, live/remake versions or unrelated artists)
+- I Wished On The Moon (Jazz With A Beat (1957-01-22)): Spotify tracks are the 1960 Prestige take (4:59) and the 1962 quintet; the 1957 King take was not found
+- I Wished On The Moon (The Fox & The Hounds (1967)): no Spotify track that can be matched to this session (only other sessions, live/remake versions or unrelated artists)
+- If I Had You (Tough Tenors Again 'n' Again (1970-04-24)): only the 1960 Battle Stations take found; the 1970 MPS Tough Tenors Again track was not found
+- I'll Remember April (Jaw's Blues (1981-02-11)): only the 1960/1961 versions found
+- It Ain't Necessarily So (Jazz With A Beat (1957-02-05)): no Spotify result
+- Out Of Nowhere (The Fox & The Hounds (1967)): no Spotify track that can be matched to this session (only other sessions, live/remake versions or unrelated artists)
+- Out Of Nowhere (The Heavy Hitter (1979-01-18)): Spotify track is the medley "Old Folks / Out Of Nowhere"; not a plain version of the tune
+- People Will Say We're In Love (The Fox & The Hounds (1967)): no Spotify track that can be matched to this session (only other sessions, live/remake versions or unrelated artists)
+- Speak Low (Jazz With A Beat (1957-01-22)): only the 1960 Prestige take (6:52) found; the 1957 King Speak Low was not found
+- Star Eyes (Afro-Jaws (1960-05)): Afro-Jaws track on Spotify is a 1:15 fragment; other 6:17-6:22 tracks (Cal Tjader compilation / "Wild Rice") not confirmed as the same take
+- Stompin' At The Savoy (Jaws Strikes Again (1976-01-21)): only live 1975/1978/1983 versions found
+- Teach Me Tonight (Jazz With A Beat (1956-07-16)): no Spotify result (King Records 1956 Davis trio)
+- The Man I Love (Jaws Strikes Again (1976-01-21)): only the 1960 Moodsville and 1975 live versions found
+- Well You Needn't (The First Set (1961-01-06)): only the 1961-02-07 studio version found; the Minton's live take was not found
+- When Your Lover Has Gone (The Fox & The Hounds (1967)): no Spotify track that can be matched to this session (only other sessions, live/remake versions or unrelated artists)
+- Other Davis repertoire (Jaws, The Chef, Light and Lovely, Bingo Domingo, Goin' to the Meetin', Trane Whistle, The Stolen Moment, Leapin' on Lenox, etc.): not in the catalog
+- Fox & the Hounds (RCA 1967): I Wished On The Moon, When Your Lover Has Gone, People Will Say We're In Love, Day By Day, Bye Bye Blackbird, I Remember You, Out Of Nowhere (RCA Victor, 1967): no matching Spotify tracks (only other-session versions of the same songs)
+- Davis as sideman: Count Basie 1952-67, Al Smith/Mildred Anderson Bluesville 1959-60, Tiny Grimes, Arnett Cobb, Red Garland (blue-room, wonder-why already in catalog): led by others; left to those artists
+- Cross-artist overlap: the Johnny Griffin/Davis two-tenor records (Tough Tenors, Griff & Lock, Tenor Scene, Lookin' at Monk, Blues Up & Down, Tough Tenor Favorites, Battle Stations) are credited to both leaders; a Griffin pass may find them too (merge by Spotify id). Very Saxy (Lester Leaps In) is shared with Hawkins/Tate/Cobb
+
