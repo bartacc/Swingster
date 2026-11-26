@@ -953,6 +953,17 @@ export const songs: Song[] = [
         sources: ['https://www.mosaicrecords.com/louis-armstrong-complete-decca-studio-recordings-mosaic-records/'],
       },
       {
+        id: 'margie--jimmy-smith-1957',
+        spotifyId: '31hUV4OvBY9LUjfsGI3NWF',
+        performer: 'Jimmy Smith Trio',
+        personnel: 'Jimmy Smith, organ; Eddie McFadden, guitar; Donald Bailey, drums',
+        recorded: '1957-11-20',
+        location: 'Manhattan Towers, NYC',
+        genre: 'Soul jazz',
+        style: 'Organ soul jazz',
+        sources: ['https://www.jazzdisco.org/jimmy-smith/discography/'],
+      },
+      {
         id: 'margie--gene-krupa-1958',
         spotifyId: '0fYJtPlIropUjy9EP67BkI',
         performer: 'Gene Krupa and His Orchestra',

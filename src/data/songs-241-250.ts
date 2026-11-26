@@ -269,6 +269,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Anita_Sings_the_Most'],
       },
       {
+        id: 'old-devil-moon--jimmy-smith-1957',
+        spotifyId: '5tMdyqZsEcohNbNq1QMCdN',
+        performer: 'Jimmy Smith Trio',
+        personnel: 'Jimmy Smith, organ; Eddie McFadden, guitar; Donald Bailey, drums',
+        recorded: '1957-05-08',
+        location: 'Manhattan Towers, NYC',
+        originalRelease: 'Blue Note BLP 1563',
+        genre: 'Soul jazz',
+        style: 'Organ soul jazz',
+        sources: ['https://www.jazzdisco.org/jimmy-smith/discography/'],
+      },
+      {
         id: 'old-devil-moon--sonny-rollins-1957',
         spotifyId: '0pcThGopzWv6J8yvvcMELs',
         performer: 'Sonny Rollins',

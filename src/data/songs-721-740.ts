@@ -1453,6 +1453,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/A_Classy_Pair'],
       },
       {
+        id: 'organ-grinders-swing--jimmy-smith-1990',
+        spotifyId: '4Ew4dgoXOOSR8IyRyuVe1m',
+        performer: 'Jimmy Smith Quartet',
+        personnel: 'Stanley Turrentine, tenor sax; Jimmy Smith, organ; Kenny Burrell, guitar; Grady Tate, drums, vocal',
+        recorded: '1990-11',
+        location: 'Fat Tuesday’s, NYC',
+        genre: 'Soul jazz',
+        style: 'Organ soul jazz (live)',
+        note: 'Session date given by jazzdisco.org as Tuesday’s, NYC, November 16 and 17, 1990.',
+        sources: ['https://www.jazzdisco.org/jimmy-smith/discography/'],
+      },
+      {
         id: 'organ-grinders-swing--miss-mikey-may-2016',
         spotifyId: '4euwPs163hfMledmokIsoZ',
         performer: 'Miss Mikey May & The Organ Grinders',

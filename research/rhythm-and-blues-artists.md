@@ -821,3 +821,213 @@ Left out:
 - Nobody Knows You When You're Down and Out; Careless Love; Everybody Loves My Baby; Yesterdays (Black & Blue / Evidence): retried 2026-11-25 with track:/artist: queries under 'Carrie Smith': Spotify returned no tracks at all
 - Deep Purple; Mean to Me; Am I Blue; Body and Soul (Marians' / Evidence): undated and Spotify has no Carrie Smith album (album search 'Carrie Smith blues singer' found nothing)
 
+## Jimmy Smith
+
+- MusicBrainz: https://musicbrainz.org/artist/4f8a0d9b-5777-40da-b29a-e9753d5ae693
+- Notes: Jimmy Smith (1925-2005), organist. Candidate list built from the complete jazzdisco.org discography (Blue Note 1956-63 sessions, Verve 1962-73, Mercury/Milestone/Elektra/Blue Note 1976-90s, Verve 1995, Blue Thumb 2000), matched to catalog titles including variants (Lady Be Good = Oh, Lady Be Good!; Our Love Is Here To Stay = Love Is Here to Stay; Stormy Monday = Stormy Monday Blues; Silent Night = Silent Night, Holy Night). 190 unique tune/session candidates were not already in the catalog; each was searched on Spotify by track search (market PL); 147 matched, the rest are in rejected. Session dates come from jazzdisco (multi-day sessions given as YYYY-MM). Spotify tracks are mostly original-album versions where present; where the original LP is not on Spotify the 1998 'Standards' / 'Music For Lovers' / 2024 'INTEGRAL' remaster compilations of the same take were used. Existing catalog problems noticed: Bye Bye Blackbird (3KYwdG, Standards) is jazzdisco's 1958-07-15 take, not 1957-08-25; The Preacher existing entry (6HAWpN) is the Baby Grand live version although its date is the same day, fine. Genre: Soul jazz for organ trios and Verve big-band dates (Oliver Nelson/Ogerman/Schifrin) per existing Jimmy Smith entries; Contemporary jazz for 1989+ studio dates (Prime Time, Sum Serious Blues, Damn!/Angel Eyes, Dot Com Blues) following Woody'n You 1995. Spotify use: about 200 requests (track searches plus 5 album calls and 4 list pages; 4 batches lost to throttle timeouts/ QUOTA block at 08:54 UTC, later resumed).
+- Added: 147 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Body and Soul | Body and Soul (Groovin’ at Smalls’ Paradise Vol. 2) | Four Classic Albums (Live at Club “Baby Grand” Vol 1 / Live at Club “Baby Grand” Vol 2 / Groovin’ at Smalls’ Paradise Vol 1 / Groovin’ at Smalls’ Paradise Vol 2) (Digitally Remastered) | 1957-11-15 | Soul jazz | `34xh2YfEQnWUIgDB1iMhwK` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| All the Things You Are | All The Things You Are - Rudy Van Gelder Edition/2005 Digital Remaster | Blue Note BLP 1556 | 1957-02-13 | Soul jazz | `6tDCc1NB8tdiakQdQMBEqW` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Summertime | Summertime | Blue Note 45-1667 | 1957-02-12 | Soul jazz | `4HRvWG7OOmqxVDCCbRTW5v` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| ’Round Midnight | 'Round Midnight | Blue Note (J) BNJ-61013 | 1957-07-04 | Soul jazz | `3RDPjy7dqnznW0dtUrFXGb` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| ’Round Midnight | 'Round Midnight | Verve V6-8804 | 1966-09-23 | Soul jazz | `0x9p7H65aV9S2g9rhiEUXR` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| I Can’t Get Started (with You) | I Can't Get Started | Blue Note 45-1682 | 1957-05-08 | Soul jazz | `4204LEZmkwdiwOZDIxI0p9` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| My Funny Valentine | My Funny Valentine - Remastered | Jimmy Smith At The Organ | 1956-06-17 | Soul jazz | `6A3o9vJyYkDpoAbvRWNoLj` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| My Funny Valentine | My Funny Valentine - Live At Smalls' Paradise, Harlem, NYC, 1957 / Remastered 1999 / Rudy Van Gelder Edition | Blue Note BLP 1585 | 1957-11-15 | Soul jazz | `4I8YCDGwGIopBbCE6uLTdZ` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| My Funny Valentine | My Funny Valentine | Fourmost | 1990-11 | Soul jazz | `0vdEDGNskvFulK3f5caeiC` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Lover Man (Oh, Where Can You Be?) | Lover Man - 2020 Digitally Remastered | Blue Note 45-1704 | 1957-11-15 | Soul jazz | `5R80FQVPxBazNID3kdfCBV` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| What Is This Thing Called Love? | What Is This Thing Called Love? | Blue Note (J) TOCJ-1612 | 1957-07-03 | Soul jazz | `2GFItmP8vN0OWlF068kdBo` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Autumn Leaves (Les Feuilles Mortes) | Autumn Leaves - Remastered | Blue Note 45-1643 | 1956-06-17 | Soul jazz | `7HLizR9vt6G5nPOuHqdsP3` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Star Dust | Star Dust - From The Album Straight Life - Remastered | INTEGRAL JIMMY SMITH 1957 - 1962 (Remastered Version) | 1961-06-22 | Soul jazz | `204JZ9shgb0XSAJPVVDSes` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Willow Weep for Me | Willow Weep For Me - Remastered | Blue Note 45-1644 | 1956-06-17 | Soul jazz | `7KOiO3jKhpf77cGOLrjBnC` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| What’s New? | What's New - Live At Small's Paradise, New York/1958/Remastered 2002 | Blue Note CDP 7 84441 2 | 1958-04-07 | Soul jazz | `6mLVHzQhwy839yUr0Qeuf6` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| What’s New? | What's New - 2018 Digitally Remastered | Crazy! Baby | 1960-01-04 | Soul jazz | `5pT0CNj9t28iIDHH6jSxW8` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Honeysuckle Rose | Honeysuckle Rose | Blue Note 45-1852 | 1962-01-23 | Soul jazz | `2BuA2qnP4unSe4yshT517k` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Sweet Georgia Brown | Sweet Georgia Brown - 2020 Digitally Remastered | Blue Note BLP 1528 | 1956-08-04 | Soul jazz | `4aD2A3xvBI8f6yxHz9mZ8y` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Caravan | Caravan - Remastered 2007 / Rudy Van Gelder Edition | Blue Note BLP 1529 | 1956-08-04 | Soul jazz | `1nM5EO48QUYyQxRAQDtPrP` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| St. Louis Blues | St. Louis Blues | Verve V/V6-8587 | 1964-04-29 | Soul jazz | `38clowRiKyq5oKoYARog4x` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| How High the Moon | How High The Moon | Blue Note 45-1667 | 1957-02-13 | Soul jazz | `0UonD6B78qujnd5PPOFrPH` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Oh, Lady Be Good! | Lady Be Good | Blue Note BLP 1512 | 1956-02-18 | Soul jazz | `2Gq68PR0H016Iw1PXl7Ffc` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Embraceable You | Embraceable You | Open House | 1960-03-22 | Soul jazz | `3B3TfKaTzeZFjquAPS1gQL` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Tenderly | Tenderly | Blue Note 45-1637 | 1956-02-18 | Soul jazz | `0U75Uq1FS16r1QXUUOmjr0` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Tenderly | Tenderly | Angel Eyes | 1995-01 | Contemporary jazz | `6mHqkTW5Ml2QHAKIg1vD71` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| The Way You Look Tonight | The Way You Look Tonight | A New Sound - A New Star, Vol. 1 | 1956-02-18 | Soul jazz | `0NnNwJxIbi37z87URzajBw` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| These Foolish Things | These Foolish Things - 20 Bit Mastering; 1998 Digital Remaster | Softly As A Summer Breeze | 1958-02-26 | Soul jazz | `5yih6kBPAUIyKuN3M9doR2` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Ain’t Misbehavin’ | Ain't Misbehavin' | Blue Note BLP 4100 | 1962-01-23 | Soul jazz | `6e82Fe7OJzDEDWZMhaXUjE` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Laura | Laura | Cherokee | 1957-07-03 | Soul jazz | `2V46Wou6bU9T0ZNaVkeGmj` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Laura | Laura (Groovin’ at Smalls’ Paradise Vol. 1) | Blue Note BLP 1585 | 1957-11-15 | Soul jazz | `3nGebVAkJHLY5Dqd9ZXbNz` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Cherokee (Indian Love Song) | Cherokee | Cherokee | 1957-07-03 | Soul jazz | `6W4pMnQei6fOhTr7mpOYGu` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Night in Tunisia | A Night In Tunisia - Live At Small's Paradise, New York/1958/Remastered 2002 | Blue Note LT-1054 | 1958-04-07 | Soul jazz | `5dWO2emEBWvtd7jn5zFl1k` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Night in Tunisia | A Night in Tunisia - 2018 Digitally Remastered | Blue Note BLP 4030 | 1960-01-04 | Soul jazz | `5niLJqhNmc6aWuT3HicIwb` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Indiana (Back Home Again in Indiana) | Indiana - 2020 Digitally Remastered | Blue Note BLP 1586 | 1957-11-15 | Soul jazz | `59vJDPlz6vctdJM1A2Uk14` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| I Cover the Waterfront | I Cover The Waterfront - Remastered | Blue Note 45-1652 | 1956-06-18 | Soul jazz | `1jEviKxATZqth8DzDqYYqY` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Come Rain or Come Shine | Come Rain Or Come Shine | Bucket | 1963-02-01 | Soul jazz | `5aUXE5d1armR4uc4EBnt6q` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| But Not for Me | But Not For Me | Blue Note BLP 1512 | 1956-02-18 | Soul jazz | `1yEbrC8CLdiKHyZzkssfz3` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| On the Sunny Side of the Street | On The Sunny Side Of The Street - Edit | Blue Note (J) TOCJ-1612 | 1957-07-03 | Soul jazz | `4UmnljG7NRSOytREhJuxR1` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Love Is Here to Stay | Our Love Is Here To Stay | Blue Note (J) TOCJ-1615 | 1957-11-20 | Soul jazz | `2OUh1ZKbkTo4BCxHEKEBwr` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| It Could Happen to You | It Could Happen To You - 20 Bit Mastering; 1998 Digital Remaster | Blue Note BLP 4200 | 1958-02-26 | Soul jazz | `0jQIUWSmU8Easueyl7rcvC` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| The Nearness of You | The Nearness Of You | Blue Note BLP 1563 | 1957-05-08 | Soul jazz | `0TQOMgbYEtXqIVEQbUXnZb` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Angel Eyes | Angel Eyes | Angel Eyes | 1995-01 | Contemporary jazz | `3cKRh5zRVQXvUYuouHWTkJ` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Lover Come Back to Me | Lover Come Back To Me - Remastered | Blue Note BLP 1525 | 1956-06-18 | Soul jazz | `4QR7BCBJYLDpSMvu7IrBKy` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Darn That Dream | Darn That Dream | Jimmy Smith Trio + LD | 1957-07-04 | Soul jazz | `1wsdoCLMlFmb3m6B3McHw2` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| September Song | September Song - Remastered | Standards | 1958-07-15 | Soul jazz | `2eoZF2iMQAUjcKTLcWEj6R` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Someone to Watch Over Me | Someone To Watch Over Me - 20 Bit Mastering; 1998 Digital Remaster | Softly As A Summer Breeze | 1958-02-26 | Soul jazz | `3WjYAirgrENWHbhf3e8gox` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| I’ve Found a New Baby | I've Found a New Baby | Blue Note BLP 4100 | 1962-01-23 | Soul jazz | `7H3o9T0z2hHDowdVPJDuOr` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| I Didn’t Know What Time It Was | I Didn't Know What Time It Was | Standards | 1959-05-24 | Soul jazz | `3KRUkmQakRvF83xPd72NT7` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Memories of You | Memories Of You - Remastered | Blue Note CDP 7243 8 21282 2 9 | 1959-05-24 | Soul jazz | `1eh6BYSYCSletYGAHDzRtC` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Just Friends | Just Friends (Jimmy Smith's House Party) | Blue Note BLP 4002 | 1957-08-25 | Soul jazz | `5miMZmlzXZlECQSoAAA4yK` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Just Friends | Just Friends - 2020 Digitally Remastered | Blue Note 45-1704 | 1957-11-15 | Soul jazz | `2Mfo6mU0cQiUihGOe6oTtf` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| My Romance | マイ・ロマンス | ザ・マスターII | 1993-12 | Soul jazz | `6zsMRYYrbo1Lldubi2K3wu` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Things Ain’t What They Used to Be | Things Ain't What They Used to Be | Cherokee | 1957-07-03 | Soul jazz | `74snvns3kynKJmUu21rHMP` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Things Ain’t What They Used to Be | Things Ain't What They Used To Be | Fourmost | 1990-11 | Soul jazz | `5bWL8DiGXcVNl5Iy95Pj4i` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Blue Moon | Blue Moon - Remastered | Blue Note 45-1685 | 1957-02-13 | Soul jazz | `4OBvbpsRMS9nQGSPOv4wKr` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| My One and Only Love | My One And Only Love | Blue Note BST 84296 | 1960-03-22 | Soul jazz | `6m4Ih2baQH4ImOJE2HJEvf` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| ’S Wonderful! | 'S Wonderful | Blue Note (J) BNJ-50101 | 1957-08-25 | Soul jazz | `1MzHxnQqToRdIr6Ak3R5Vc` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| The Very Thought of You | The Very Thought Of You | Blue Note 45-1683 | 1957-05-08 | Soul jazz | `4cPSKKyE88llxtwWzyggi5` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Mack the Knife | Mack the Knife - 2018 Digitally Remastered | Blue Note 45-1766 | 1960-01-04 | Soul jazz | `38OYRGycxgr9c0pu0g3QD9` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Billie’s Bounce | Billie's Bounce | Blue Note BLP 1552 | 1957-02-12 | Soul jazz | `0EBSpChJMesmnUqeeGUFei` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| It Might As Well Be Spring | It Might As Well Be Spring - Remastered | Blue Note CDP 7243 8 21282 2 9 | 1959-05-24 | Soul jazz | `2LJKSs6PrpnU6ZVjpJG5ya` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Autumn in New York | Autumn In New York | Blue Note BLP 1563 | 1957-05-08 | Soul jazz | `4Tzy6Se3Ov0t7WGiLNYA5u` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Little Girl Blue | Little Girl Blue - Remastered | Blue Note LT-1092 | 1957-08-25 | Soul jazz | `6HGHEIaTcQtxbAS4F3zEK5` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| East of the Sun (and West of the Moon) | East Of The Sun | Blue Note 45-1683 | 1957-05-08 | Soul jazz | `0bLC11DC74pS7uH2Inmh9j` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Time After Time | Time After Time - Remastered | Plain Talk | 1960-03-22 | Soul jazz | `2UqiN1ASIc7dsa98nrMsvk` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| But Beautiful | But Beautiful - Remastered | Standards | 1959-05-24 | Soul jazz | `5T5Hee9P8GRblzanrBGs8P` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Days of Wine and Roses | Days Of Wine And Roses | Angel Eyes | 1995-01 | Contemporary jazz | `723GAQuHOgdUgw0MzekIGZ` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Moonlight in Vermont | Moonlight in Vermont | A New Sound - A New Star, Vol. 2 | 1956-03-27 | Soul jazz | `2rmniN4wATw1zJCqpEC9B4` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Gone with the Wind | Gone With The Wind | Blue Note CDP 7243 8 57191 2 7 | 1956-03-27 | Soul jazz | `4fzSwiPOSZW4KzBjzuUqgP` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| C Jam Blues | C Jam Blues | Verve V/V6-8641 | 1965-12-17 | Soul jazz | `0xBOsBjtlubanGtJNrnhNj` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| C Jam Blues | C Jam Blues | Prime Time | 1989-08 | Contemporary jazz | `6G34up5nTVkhxXPMVjxtjS` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| I Let a Song Go Out of My Heart | I Let A Song Go Out Of My Heart | A Date With Jimmy Smith (Volume Two) | 1957-02-11 | Soul jazz | `5Yuo8GSja2SYYh19os9lTF` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| It’s Only a Paper Moon | It's Only A Paper Moon - Live At Smalls' Paradise, Harlem, NYC, 1957 / Remastered 1999 / Rudy Van Gelder Edition | Blue Note 7243 4 99777 2 3 | 1957-11-15 | Soul jazz | `6mkAD2A86okuJnkJEfQLL4` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Mood Indigo | Mood Indigo - Remastered | Standards | 1959-05-24 | Soul jazz | `5iEro4D8rKq75OPbiYsEDD` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Mood Indigo | Mood Indigo (Live) | Fourmost Return | 1990-11 | Soul jazz | `2B9GYjR07PWBpQislyVlPD` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Mood Indigo | Mood Indigo | Dot Com Blues | 2000 | Contemporary jazz | `7eKLiQEO9ANLs3S1NlyI5j` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| I Can’t Give You Anything but Love | I Can't Give You Anything But Love - Remastered | Blue Note 45-1652 | 1956-06-18 | Soul jazz | `5eFDg1lHQh65tVBmzM3zYA` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Somebody Loves Me | Somebody Loves Me - Remastered | Blue Note BLP 1556 | 1957-02-12 | Soul jazz | `7wmSCm9sqanU8sQ79DG8dF` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Somebody Loves Me | Somebody Loves Me | Blue Note (J) TOCJ-1612 | 1957-05-08 | Soul jazz | `4FfMKuZ1S7YJ2G2W4yhYwx` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| I’m Getting Sentimental Over You | I'm Getting Sentimental Over You | Blue Note 45-1668 | 1957-02-12 | Soul jazz | `4YZmIcgsvLNOpCoJGfHFxH` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Imagination | Imagination - 2020 Digitally Remastered | Blue Note BLP 1586 | 1957-11-15 | Soul jazz | `6SBNq3PA39SrHvyBGxym9Q` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| If I Should Lose You | If I Should Lose You | Blue Note CDP 7 84030 2 | 1960-01-04 | Soul jazz | `3QRdUFbHnf3GWsFqWkRPPq` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Basin Street Blues | Basin Street Blues | Verve VK-10330 | 1964-04-29 | Soul jazz | `3gdL0brNfzd8C3YEJ4zwSs` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Sweet Sue, Just You | Sweet Sue, Just You | Straight Life | 1961-06-22 | Soul jazz | `5jdqJX8I09BRX60DUGVrFD` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| I’m in the Mood for Love | I'm In The Mood For Love | Cherokee | 1957-07-03 | Soul jazz | `7fxoEMuWWK8l4G3sPBYCZy` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Since I Fell for You | Since I Fell For You - Rudy Van Gelder/24-Bit Remastering/2003 | Blue Note 45-1769 | 1958-07-15 | Soul jazz | `4jDM9lr7jwinQZft5WTJxJ` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Blue Lou | Blue Lou | Lonesome Road | 1957-11-20 | Soul jazz | `74HhPOrr6JJl8g6B7Hy2Dg` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Jitterbug Waltz | The Jitterbug Waltz | Blue Note 45-1686 | 1957-05-08 | Soul jazz | `59v1elViEGBhlptwOZ6uSF` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Makin’ Whoopee | Makin' Whoopee - 2018 Digitally Remastered | Blue Note 45-1765 | 1960-01-04 | Soul jazz | `58lpRcK9il6dh1qiADsbFq` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Rosetta | Rosetta - 2020 Digitally Remastered | Blue Note BLP 1528 | 1956-08-04 | Soul jazz | `3QloKxuvkp0vogbdU0xiBG` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Where or When | Where or When - 2020 Digitally Remastered | Live at Club “Baby Grand” Vol. 1 | 1956-08-04 | Soul jazz | `1SOQLpwNypUrVY8TfKmm14` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Confirmation | Confirmation - Remastered 1998 / Rudy Van Gelder Edition | Blue Note LT-992 | 1958-02-25 | Soul jazz | `6rIA9yLKyEDrsKOdoT5G82` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Just Squeeze Me (But Don’t Tease Me) | Just Squeeze Me (But Please Don't Tease Me) | Blue Note BLP 4235 | 1963-02-01 | Soul jazz | `7h4C465kXVoLrkd74jcTdo` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| St. James Infirmary | St. James Infirmary | Walk On The Wild Side: Best Of The Verve Years | 1965-01-19 | Soul jazz | `5dg4OFRoTsQKT6HrRzgbuO` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Old Devil Moon | Old Devil Moon | Blue Note BLP 1563 | 1957-05-08 | Soul jazz | `5tMdyqZsEcohNbNq1QMCdN` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Margie | Margie | Lonesome Road | 1957-11-20 | Soul jazz | `31hUV4OvBY9LUjfsGI3NWF` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Scrapple from the Apple | Scrapple From The Apple | Damn! | 1995-01 | Contemporary jazz | `6bAxW4H4rnXR0mBO0Omeih` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| It’s All Right with Me | It's All Right With Me - Remastered 2007 / Rudy Van Gelder Edition | Blue Note BLP 1529 | 1956-08-04 | Soul jazz | `2ANRJKQtBxorOkj9UgykWB` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| When the Saints Go Marching In | When the Saints Go Marching In | Prayer Meetin' | 1963-02-08 | Soul jazz | `3k7Mmq3kZx4d4N3PukUL17` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| There’s a Small Hotel | There's A Small Hotel | Blue Note BLP 1551 | 1957-02-12 | Soul jazz | `28cH3moE3grdkmunJRNuEO` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Li’l Darlin’ | L'il Darlin' | Angel Eyes | 1995-01 | Contemporary jazz | `1ogqlExgsdaBP6q4ZlWtHs` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Deep Purple | Deep Purple | A New Sound - A New Star, Vol. 2 | 1956-03-27 | Soul jazz | `3BScdfgjI892tkawFCptSW` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| The Christmas Song | The Christmas Song | Christmas Cookin' | 1964-09-29 | Soul jazz | `01Xpn7kMfMWpWG9oEUVmyp` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Soft Winds | Soft Winds | Jimmy Smith Trio + LD | 1957-07-04 | Soul jazz | `6ctSkbxS44qUqOmAtm2Tvy` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| A Child Is Born | チャイルド・イズ・ボーン | ザ・マスターII | 1993-12 | Soul jazz | `4GAvuJmqkLTkLJ8aj14CsZ` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Midnight Sun | Midnight Sun | Blue Note 45-1636 | 1956-02-18 | Soul jazz | `3Wk3Jbp71GkpiJ4vDyjMUD` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Walkin’ | Walkin' - Live At Smalls' Paradise, Harlem, NYC, 1957 / Remastered 1999 / Rudy Van Gelder Edition | Blue Note 7243 4 99777 2 3 | 1957-11-15 | Soul jazz | `6A6S6PcPFcG3VWvJ2JxsKl` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| When Lights Are Low | When Lights Are Low | Blue Note CDP 7 84030 2 | 1960-01-04 | Soul jazz | `74OYt6UJJAGbEPalQc9KpM` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| I Want a Little Girl | I Want A Little Girl | Lonesome Road | 1957-11-20 | Soul jazz | `6yCIP0zdrO6v8aBLkISGAc` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| I’m Just a Lucky So and So | I'm Just A Lucky So And So | Blue Note LT-1092 | 1958-07-15 | Soul jazz | `3y40xvLhbP1KfUfmRv9yqy` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Street of Dreams | Street Of Dreams | Jimmy Smith Trio + LD | 1957-07-04 | Soul jazz | `1cQwO8Rm9QZUlO1p2CGai9` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Why Was I Born | Why Was I Born? - Remastered 2007/Rudy Van Gelder Edition | Blue Note BLP 4078 | 1960-04-25 | Soul jazz | `0qYi5rEWWSI0TTs545L2cK` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| You’ve Changed | You've Changed | Sum Serious Blues | 1993-01 | Contemporary jazz | `4ePa8oJyU5jcbRhjLkoYFy` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Dark Eyes | Dark Eyes - Live At Small's Paradise, New York/1958/Remastered 2002 | Cool Blues | 1958-04-07 | Soul jazz | `7LcpW0Dhn3YWMl7cAc1TBE` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| White Christmas | White Christmas | Christmas Cookin' | 1964-09-29 | Soul jazz | `3lWUiy98rt8djwvyDKetm6` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Trouble in Mind | Trouble In Mind | Blue Note 7243 5 24550 2 7 | 1963-02-01 | Soul jazz | `5vtwomP8OwwkDgHg2wpxMg` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Trouble in Mind | Trouble In Mind | Verve V/V6-8544 | 1963-03-15 | Soul jazz | `5DrJ9WnLFapJurhY3u3X5L` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Santa Claus Is Coming to Town | Santa Claus Is Coming To Town | Christmas Cookin' | 1964-04-20 | Soul jazz | `5IKDGRnRfzxi0GZoDCHjzP` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Silent Night, Holy Night | Silent Night | Christmas Cookin' | 1964-09-29 | Soul jazz | `4PorrquGVd7Ku1soqq4BZ4` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Main Stem | Main Stem | Fourmost | 1990-11 | Soul jazz | `2OZch7nlhjv804j9eGin7f` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Day In, Day Out | Day In - Day Out | Blue Note (J) BNJ-50101 | 1963-01-31 | Soul jazz | `5o6aKdIGoLTdg3ioMd00AX` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Everybody Loves My Baby | Everybody Loves My Baby | Blue Note 45-1851 | 1962-01-23 | Soul jazz | `6CdVU62HGeHk091Vx3ucRK` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Sister Sadie | Sister Sadie | Damn! | 1995-01 | Contemporary jazz | `2n6dVpZyMZYL0J9pZLR2BH` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| You Better Go Now | You Better Go Now | Angel Eyes | 1995-01 | Contemporary jazz | `10Mgxhp9TwA9wysYqKsWnI` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Lonesome Road | Lonesome Road | Lonesome Road | 1957-11-20 | Soul jazz | `3sa0kk9GLXcq4IPzOURMfn` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Penthouse Serenade | Penthouse Serenade | Blue Note 45-1682 | 1957-05-08 | Soul jazz | `4yhJs0Zn7JhRG1TAb95BZF` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| The Preacher | The Preacher | Blue Note 45-1636 | 1956-02-18 | Soul jazz | `13YKzwXBbowC4lGED8CIxO` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| The Preacher | The Preacher | Verve V/V6-8544 | 1963-03-20 | Soul jazz | `27AyaDrq4gYlSoqmtxhLss` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Blueberry Hill | Blueberry Hill | Verve VK-10298 | 1963-03-15 | Soul jazz | `27goylufH61gvXSwDGqeXm` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Watermelon Man | Watermelon Man | Damn! | 1995-01 | Contemporary jazz | `1QDtu7hJ5WiV668Nddwv9A` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Cherry | Cherry | Blue Note BLP 4255 | 1963-01-31 | Soul jazz | `0OOtVlO4AWXtS9Vj7oV1fH` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Ruby | Ruby - Remastered | Blue Note LT-1092 | 1958-07-15 | Soul jazz | `0BTaSqZYqhjHtEUc7XpP1E` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Ruby | Ruby | Verve V/V6-8552 | 1963-07-25 | Soul jazz | `6K7w1Zmg5RzIwvPhvCqGnE` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Night Train | Night Train | Verve V/V6-8678 | 1966-09-23 | Soul jazz | `7aX1iYsj0PzsnAmNNDREY8` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Ain’t She Sweet | Ain't She Sweet | Fourmost Return | 1990-11 | Soul jazz | `211OPLS3DWlWolG2fDBefg` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Meditation | Meditation | Hobo Flats | 1963-03-15 | Soul jazz | `33fBrntLFCfYS9h14FcqY4` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Organ Grinder’s Swing | Organ Grinder's Swing | Fourmost Return | 1990-11 | Soul jazz | `4Ew4dgoXOOSR8IyRyuVe1m` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| After Hours | After Hours - Live At Smalls' Paradise, Harlem, NYC, 1957 / Remastered 1999 / Rudy Van Gelder Edition | Blue Note 45-1703 | 1957-11-15 | Soul jazz | `1zCsqCHvdc1uLFNO10Onsz` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| After Hours | After Hours - Live | Verve V6-8806 | 1972-02-08 | Soul jazz | `3lDlxgT3eygZ4pDrtcxSkB` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Johnny Come Lately | Johnny Come Lately | Verve V/V6-8641 | 1965-12-17 | Soul jazz | `2fY7qHlwkNzWwHGL2nRv4M` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Stolen Moments | Stolen Moments | Verve 314 527 632-2 | 1995-01 | Contemporary jazz | `6WyolulovaedELlAyilEla` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| I’ll Close My Eyes | I'll Close My Eyes | Verve VK-10363 | 1965-06 | Soul jazz | `3A1CDORhTXXXbYjHx7zk2W` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| I’m an Old Cowhand (From the Rio Grande) | I'm An Old Cowhand (From The Rio Grande) | Verve V/V6-8474 | 1962-03-26 | Soul jazz | `1x1uEhlVq0N0OXYeEZTFFY` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Stormy Monday Blues | ストーミー・マンディ | ザ・マスターII | 1993-12 | Soul jazz | `4EZ8fpN6J6cKaXGDivaoBh` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| What a Wonderful World (1967; Bob Thiele | What A Wonderful World | Angel Eyes | 1995-01 | Contemporary jazz | `1F05ZLlN8aByFjN6GHMmH1` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| What Kind of Fool Am I? | What Kind Of Fool Am I | Blue Note BLP 4255 | 1963-01-31 | Soul jazz | `2LnyXFRBmudK9BBytSQBtv` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+| Wives and Lovers (Hey Little Girl) | Wives And Lovers | Verve V/V6-8583 | 1964-01-27 | Soul jazz | `6f82MzRmx4TJB59DkzVaBC` | [1](https://www.jazzdisco.org/jimmy-smith/discography/) |
+
+Left out:
+
+- Indiana (1956-08-04): Baby Grand Indiana not found on Spotify; the 15:38 hits are the 1957 Smalls Paradise version
+- Joy Spring (1956-08-04): no Spotify match found (searched)
+- My Old Flame (1956-08-04): no Spotify match found (searched)
+- A Night In Tunisia (1956-08-04): no Spotify match found (searched)
+- Red Sails In The Sunset (1956-08-04): no Spotify match found (searched)
+- Someone To Watch Over Me (1956-08-04): no Spotify match found (searched)
+- The Nearness Of You (1956-08-04): no Spotify match found (searched)
+- This Can't Be Love (1956-08-04): no Spotify match found (searched)
+- Star Eyes (1957-07-04): not found on Spotify (only 1957 'Trio + LD' tracks for other tunes)
+- Blue Room (1957-08-25): no Spotify match
+- Cherokee (1957-08-25): Only Cherokee takes on Spotify are 1957-02-13 (existing) and 1957-07-03 (added); the 08-25 take (Confirmation LT-992) not found
+- What Is This Thing Called Love (1957-08-25): the Spotify match is the 1957-07-03 take (7:03); 08-25 take not found
+- Taking A Chance On Love (1957-11-20): no Spotify match
+- Red Sails In The Sunset (1958-04-07): no Spotify match
+- Yesterdays (1958-04-07): no Spotify match
+- Bye Bye Blackbird (1958-07-15): duplicate of existing: Spotify track 3KYwdGthloszHBNahKVMB5 (Standards, 'Instrumental' 6:11) is already in the catalog, dated 1957-08-25, but jazzdisco.org gives 1958-07-15 for this take; existing date looks wrong
+- Lonesome Road (1960-06-13): no confirmed match: Spotify has the 1957 Lonesome Road and the Prayer Meetin' track (8:52); not verified as the 1960 session
+- Ol' Man River (1962-03-28): duplicate of existing (ol-man-river--jimmy-smith-1962, same session)
+- Trust In Me (1963-02-07): no Spotify match
+- Jingle Bells (1964-04-20): duplicate of existing (same session)
+- Winter Wonderland (1964-04-20): no Spotify match
+- Gloomy Sunday (1965-01-19): no Spotify match
+- More (1965-05-28): no Spotify match
+- Organ Grinder's Swing (1965-05-28): Paris live 1965-05-28: Spotify has only 2:07 'Organ Grinder Swing - Live' singles of uncertain origin; not accepted
+- Satin Doll (Part 1) (1965-05-28): Salle Pleyel Satin Doll is split into Part 1 / Part 2; catalog already has Satin Doll from 1965-06-15; not searched
+- Satin Doll (1965-06): duplicate of existing (1965-06-15)
+- Mack The Knife (1965-11): Hamburg live 1965-11 (Metro M-607): only the 1960 studio versions found on Spotify
+- Night In Tunisia (1965-11): Hamburg live 1965-11: only 1958/1960 versions found on Spotify
+- Baby, It's Cold Outside (1966-09-28): duplicate of existing (same session)
+- Autumn Leaves (1968): Atlanta, Paschal's La Carousel 1968 (year only): no matching Spotify track found (only 1956 Autumn Leaves versions)
+- The Masquerade Is Over (1968): Atlanta 1968 live (year only): no Jimmy Smith track found on Spotify
+- Tuxedo Junction (1968): Atlanta 1968 live (year only): no Jimmy Smith track found on Spotify
+- Days Of Wine And Roses (1968-11-20): only Spotify match is the 1995 'Angel Eyes' take (6:51); 1968 Verve take not found
+- Satin Doll (1968-11-20): misattributed date in my parse; Satin Doll 1968 is the Atlanta live trio set (year only, 1968); existing catalog Satin Doll is 1965; not searched
+- Sunny (1968-11-20): no Spotify match (Sunny / Groove Drops era sides not found)
+- What Are You Doing The Rest Of Your Life (1970-08-10): no Spotify match
+- Yesterday (1970-08-10): no Spotify match
+- You Don't Know What Love Is (1970-08-10): no Spotify match (Jimmy Raney hits are another artist)
+- A Child Is Born (1981-08-23): Keystone Korner (All The Way Live) not found on Spotify
+- Autumn Leaves (1981-08-23): Keystone Korner version not found on Spotify (only 1956 take)
+- Old Folks (1981-08-23): Keystone Korner version not found on Spotify (only the 1960 Open House take, already in catalog)
+- A Child Is Born (1985-02-22): Town Hall 1985 with Stanley Turrentine not found on Spotify
+- Laura (1990-11): Fat Tuesday's Laura not found on Spotify
+- Summertime (1990-11): Fat Tuesday's Summertime not found on Spotify
+- Laura (1993-12): Osaka Laura not found on Spotify
+- Mack The Knife (1993-12): Osaka Mack the Knife not found on Spotify
+- The Organ Grinder's Swing (1993-12): no Osaka 1993 track found; only 1965 studio versions
+- The Preacher (1993-12): no Osaka 1993 The Preacher on Spotify; only 1956/1963 versions
+- Woody'n You (1995-01): duplicate of existing (woody-n-you--jimmy-smith-1995)
+- Other Jimmy Smith repertoire (originals, pop/soul covers, film themes, Peter and the Wolf, etc.): not in catalog
+- Rejected/unissued takes in jazzdisco listing (Lover Man tk.12, I'll Remember April, etc.): rejected takes, not released
+

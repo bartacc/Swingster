@@ -1408,6 +1408,17 @@ export const songs: Song[] = [
     ],
     recordings: [
       {
+        id: 'silent-night-holy-night--jimmy-smith-1964',
+        spotifyId: '4PorrquGVd7Ku1soqq4BZ4',
+        performer: 'Jimmy Smith with Billy Byers Or Al Cohn Orchestra',
+        recorded: '1964-09-29',
+        location: 'Van Gelder Studio, Englewood Cliffs, NJ',
+        genre: 'Soul jazz',
+        style: 'Soul jazz with big-band/orchestra arrangements',
+        note: 'Orchestra personnel: see jazzdisco.org session listing.',
+        sources: ['https://www.jazzdisco.org/jimmy-smith/discography/'],
+      },
+      {
         id: 'silent-night-holy-night--dave-brubeck-1996',
         spotifyId: '1BlzNN0QpNDzjnQ2lqXTkT',
         performer: 'Dave Brubeck',

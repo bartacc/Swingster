@@ -1032,6 +1032,18 @@ export const songs: Song[] = [
         ],
       },
       {
+        id: 'what-kind-of-fool-am-i--jimmy-smith-1963',
+        spotifyId: '2LnyXFRBmudK9BBytSQBtv',
+        performer: 'Jimmy Smith Trio',
+        personnel: 'Jimmy Smith, organ; Grant Green, guitar; Donald Bailey, drums',
+        recorded: '1963-01-31',
+        location: 'Van Gelder Studio, Englewood Cliffs, NJ',
+        originalRelease: 'Blue Note BLP 4255',
+        genre: 'Soul jazz',
+        style: 'Organ soul jazz',
+        sources: ['https://www.jazzdisco.org/jimmy-smith/discography/'],
+      },
+      {
         id: 'what-kind-of-fool-am-i--vince-guaraldi-1964',
         spotifyId: '13oNDM5ef66RDhnEFuCQ01',
         performer: 'Vince Guaraldi',
@@ -1248,6 +1260,18 @@ export const songs: Song[] = [
         sources: [
           'https://en.wikipedia.org/wiki/Wives_and_Lovers',
         ],
+      },
+      {
+        id: 'wives-and-lovers--jimmy-smith-1964',
+        spotifyId: '6f82MzRmx4TJB59DkzVaBC',
+        performer: 'Jimmy Smith with Claus Ogerman Orchestra',
+        recorded: '1964-01-27',
+        location: 'Van Gelder Studio, Englewood Cliffs, NJ',
+        originalRelease: 'Verve V/V6-8583',
+        genre: 'Soul jazz',
+        style: 'Soul jazz with big-band/orchestra arrangements',
+        note: 'Orchestra personnel: see jazzdisco.org session listing.',
+        sources: ['https://www.jazzdisco.org/jimmy-smith/discography/'],
       },
       {
         id: 'wives-and-lovers--grant-green-1964',

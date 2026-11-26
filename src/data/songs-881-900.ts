@@ -1503,6 +1503,18 @@ export const songs: Song[] = [
         sources: ['https://blp1553.blogspot.com/2021/04/lt-991.html'],
       },
       {
+        id: 'im-an-old-cowhand--jimmy-smith-1962',
+        spotifyId: '1x1uEhlVq0N0OXYeEZTFFY',
+        performer: 'Jimmy Smith with Oliver Nelson Big Band ',
+        recorded: '1962-03-26',
+        location: 'Van Gelder Studio, Englewood Cliffs, NJ',
+        originalRelease: 'Verve V/V6-8474',
+        genre: 'Soul jazz',
+        style: 'Soul jazz with big-band/orchestra arrangements',
+        note: 'Orchestra personnel: see jazzdisco.org session listing.',
+        sources: ['https://www.jazzdisco.org/jimmy-smith/discography/'],
+      },
+      {
         id: 'im-an-old-cowhand--herb-alpert-1969',
         spotifyId: '6S4icjCblL9evFul8tRg9K',
         performer: 'Herb Alpert and the Tijuana Brass',

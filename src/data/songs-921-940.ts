@@ -386,6 +386,18 @@ export const songs: Song[] = [
         note: 'Sessions ran 22 May to 28 July 1959; Wikipedia gives no per-track date. Spotify 3:14 vs 3:11 in the notes (remaster).',
         sources: ['https://en.wikipedia.org/wiki/Basie/Eckstine_Incorporated'],
       },
+      {
+        id: 'stormy-monday-blues--jimmy-smith-1993',
+        spotifyId: '4EZ8fpN6J6cKaXGDivaoBh',
+        performer: 'Jimmy Smith Trio Featuring Kenny Burrell',
+        personnel: 'Jimmy Smith, organ; Kenny Burrell, guitar; Jimmie Smith, drums',
+        recorded: '1993-12',
+        location: 'Kirin Plaza, Osaka, Japan',
+        genre: 'Soul jazz',
+        style: 'Organ soul jazz (live)',
+        note: 'Credited on Spotify as Jimmy Smith, ケニー・バレル. Spotify track title is in Japanese (ストーミー・マンディ). Session date given by jazzdisco.org as , Osaka, Japan, December 24 and 25, 1993.',
+        sources: ['https://www.jazzdisco.org/jimmy-smith/discography/'],
+      },
     ],
   },
 

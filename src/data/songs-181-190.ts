@@ -248,6 +248,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Sam_Cooke_discography'],
       },
       {
+        id: 'basin-street-blues--jimmy-smith-1964',
+        spotifyId: '3gdL0brNfzd8C3YEJ4zwSs',
+        performer: 'Jimmy Smith with Lalo Schifrin Orchestra',
+        recorded: '1964-04-29',
+        location: 'Van Gelder Studio, Englewood Cliffs, NJ',
+        originalRelease: 'Verve VK-10330',
+        genre: 'Soul jazz',
+        style: 'Soul jazz with big-band/orchestra arrangements',
+        note: 'Orchestra personnel: see jazzdisco.org session listing.',
+        sources: ['https://www.jazzdisco.org/jimmy-smith/discography/'],
+      },
+      {
         id: 'basin-street-blues--shirley-horn-1997',
         spotifyId: '5WWQTUCocy15m2k6VsMqBn',
         performer: 'Shirley Horn',

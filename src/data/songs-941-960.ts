@@ -336,6 +336,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/What_a_Wonderful_World'],
       },
       {
+        id: 'what-a-wonderful-world--jimmy-smith-1995',
+        spotifyId: '1F05ZLlN8aByFjN6GHMmH1',
+        performer: 'Jimmy Smith Sextet',
+        personnel: 'Roy Hargrove, Nicholas Payton, trumpet; Jimmy Smith, organ; Mark Whitfield, guitar; Christian McBride, bass; Gregory Hutchinson, drums',
+        recorded: '1995-01',
+        location: 'NYC',
+        genre: 'Contemporary jazz',
+        style: 'Contemporary jazz with organ',
+        note: 'Session date given by jazzdisco.org as NYC, January 25 and 26, 1995.',
+        sources: ['https://www.jazzdisco.org/jimmy-smith/discography/'],
+      },
+      {
         id: 'what-a-wonderful-world--tony-bennett-k-d-lang-2002',
         spotifyId: '1I1nwFdcQIvMGMqLVsa5NO',
         performer: 'Tony Bennett and k.d. lang',

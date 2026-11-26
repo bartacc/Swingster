@@ -886,6 +886,18 @@ export const songs: Song[] = [
         sources: ['https://www.allmusic.com/album/fire-mw0000654034', 'https://www.jazzmusicarchives.com/album/sammy-price/fire', 'https://www.radioswissjazz.ch/en/music-database/title/651412113b77be445fbc27cf86e9941d9baf'],
       },
       {
+        id: 'aint-she-sweet--jimmy-smith-1990',
+        spotifyId: '211OPLS3DWlWolG2fDBefg',
+        performer: 'Jimmy Smith Quartet',
+        personnel: 'Stanley Turrentine, tenor sax; Jimmy Smith, organ; Kenny Burrell, guitar; Grady Tate, drums, vocal',
+        recorded: '1990-11',
+        location: 'Fat Tuesday’s, NYC',
+        genre: 'Soul jazz',
+        style: 'Organ soul jazz (live)',
+        note: 'Session date given by jazzdisco.org as Tuesday’s, NYC, November 16 and 17, 1990.',
+        sources: ['https://www.jazzdisco.org/jimmy-smith/discography/'],
+      },
+      {
         id: 'aint-she-sweet--hot-swing-sextet-2015',
         spotifyId: '19WsQGBHrreToBeTfgcLGD',
         performer: 'Hot Swing Sextet',

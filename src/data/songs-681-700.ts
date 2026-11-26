@@ -379,6 +379,17 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Cal_Tjader_Plays_the_Contemporary_Music_of_Mexico_and_Brazil'],
       },
       {
+        id: 'meditation--jimmy-smith-1963',
+        spotifyId: '33fBrntLFCfYS9h14FcqY4',
+        performer: 'Jimmy Smith with Oliver Nelson Orchestra',
+        recorded: '1963-03-15',
+        location: 'A&R Studios, NYC',
+        genre: 'Soul jazz',
+        style: 'Soul jazz with big-band/orchestra arrangements',
+        note: 'Orchestra personnel: see jazzdisco.org session listing.',
+        sources: ['https://www.jazzdisco.org/jimmy-smith/discography/'],
+      },
+      {
         id: 'meditation--sinatra-jobim-1967',
         spotifyId: '0YdmDUlLgMsejrjx6A2I0y',
         performer: 'Frank Sinatra with Antonio Carlos Jobim',
