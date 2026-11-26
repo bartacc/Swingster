@@ -21,4 +21,4 @@ Manually created TODO file:
    - Heart of Dixie
 6. Experiment with the visual side of the website. Make it more swinging and crazy. Generate a few visual prototypes.
 7. Add an option before starting a game to restrict the game only to the 300 most popular jazz standards, rather than all 1000
-8. After the first R&B / jump blues artists (Louis Prima … Big Joe Turner) are done, add the further R&B, jump blues and soul-jazz artists listed in research/rhythm-and-blues-research.md ("Artists to add next"), the same way: only tunes we already support, genre per recording.
+8. (In progress; see research/rhythm-and-blues-remaining-work.md.) After the first R&B / jump blues artists (Louis Prima … Big Joe Turner) are done, add the further R&B, jump blues and soul-jazz artists listed in research/rhythm-and-blues-research.md ("Artists to add next"), the same way: only tunes we already support, genre per recording.

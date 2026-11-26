@@ -1,0 +1,103 @@
+{
+ "artist": "Arnett Cobb",
+ "musicbrainz": "https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75",
+ "notes": "Houston tenor saxophonist (1918-1989). Candidates were found by matching the MusicBrainz release track lists against the catalog and by reading the Wikipedia discography; session dates for the Prestige/Moodsville/Progressive/Muse/Timeless/Fantasy albums come from the 'recorded' fields of the Wikipedia album pages (Arnett_Cobb and the individual album articles). The shared Spotify throttle was saturated by other researchers and then returned a ~4.5 hour rate limit before any Cobb track could be searched (the shared track cache holds no Cobb tracks), so nothing is added; every dated candidate is listed under rejected as 'not searched: Spotify blocked' so a later pass can search them directly. Existing catalog entries (Smooth Sailing 1959, Blue Lou 1960, P.S. I Love You 1960, Isfahan 1980) were not repeated. Resume attempt on 2026-11-26: the Jacquet queue ran first and Spotify returned QUOTA_EXCEEDED (~5.6 h wait, until about 14:05 that day) before any Cobb query was reached; Lester Leaps In 1959 (Very Saxy) is already in the catalog under Eddie Lockjaw Davis.",
+ "added": [],
+ "rejected": [
+  {
+   "track": "Ghost of a Chance; Exactly Like You; Softly, As in a Morning Sunrise; Walkin'",
+   "release": "Prestige Movin' Right Along, Van Gelder Studio, 1960-02-16/17",
+   "reason": "not searched: Spotify blocked"
+  },
+  {
+   "track": "Lover Come Back to Me; Sometimes I'm Happy (Blue Lou 1960-02-16 is already in catalog)",
+   "release": "Prestige More Party Time, 1960-02-16/17",
+   "reason": "not searched: Spotify blocked"
+  },
+  {
+   "track": "Flying Home; Blues in the Closet; Lonesome Road; Cocktails for Two",
+   "release": "Prestige Party Time, Van Gelder Studio, 1959-05-14",
+   "reason": "not searched: Spotify blocked"
+  },
+  {
+   "track": "(I'm Left with the) Blues in My Heart (Smooth Sailing already in catalog)",
+   "release": "Prestige Smooth Sailing, 1959-02-27",
+   "reason": "not searched: Spotify blocked"
+  },
+  {
+   "track": "Lester Leaps In",
+   "release": "Prestige Very Saxy (Cobb, Davis, Hawkins, Tate; co-billed), 1959-04-29",
+   "reason": "not searched: Spotify blocked"
+  },
+  {
+   "track": "Sweet Georgia Brown; The Way You Look Tonight; Georgia on My Mind",
+   "release": "Prestige Sizzlin', 1960-11-30",
+   "reason": "not searched: Spotify blocked"
+  },
+  {
+   "track": "Willow Weep for Me; Darn That Dream; Blue and Sentimental (P.S. I Love You already in catalog)",
+   "release": "Moodsville Ballads by Cobb, 1960-11-01",
+   "reason": "not searched: Spotify blocked"
+  },
+  {
+   "track": "Sweet Georgia Brown; Take the A Train; Flying Home; Cherry",
+   "release": "Progressive Arnett Cobb Is Back, 1978-06-27",
+   "reason": "not searched: Spotify blocked"
+  },
+  {
+   "track": "On the Sunny Side of the Street; September Song; Blue and Sentimental; Just a Closer Walk with Thee",
+   "release": "Muse Live at Sandy's!, Beverly MA, 1978-08-25/26",
+   "reason": "not searched: Spotify blocked"
+  },
+  {
+   "track": "Georgia on My Mind; Satin Doll; I Got Rhythm; September in the Rain; Jumpin' at the Woodside (Isfahan already in catalog)",
+   "release": "Progressive Funky Butt, 1980-01-22",
+   "reason": "not searched: Spotify blocked"
+  },
+  {
+   "track": "Body and Soul; Sweet Georgia Brown; I Got Rhythm; Just a Closer Walk with Thee",
+   "release": "Timeless Arnett Cobb Live, Groningen, 1982-11-13",
+   "reason": "not searched: Spotify blocked"
+  },
+  {
+   "track": "Indiana; Deep River (date not checked)",
+   "release": "Bee Hive Keep on Pushin', 1984",
+   "reason": "not searched: Spotify blocked"
+  },
+  {
+   "track": "Night in Tunisia; Time After Time; Just a Closer Walk with Thee",
+   "release": "Fantasy Show Time, Houston, 1987-08-10",
+   "reason": "not searched: Spotify blocked"
+  },
+  {
+   "track": "Willow Weep for Me; Deep Purple; Solitude; Candy; Smooth Sailing; Body and Soul; Just You, Just Me; On Green Dolphin Street; Make Someone Happy; Misty; Mood Indigo; Where or When; Blue Moon; etc. (session dates not checked)",
+   "release": "Black & Blue Paris sessions 1973-80 (Again with Milt Buckner; Live in Paris 1974; Tenor Abrupt with Guy Lafitte, 1980; Midnight Slows)",
+   "reason": "not searched: Spotify blocked"
+  },
+  {
+   "track": "You Stepped Out of a Dream; Old Folks; Doxy; I Got It Bad; On the Trail; Someone to Watch Over Me; Cocktails for Two; It's Magic (dates not checked)",
+   "release": "Prestige/Muse 1970s-90s (Chittlin' Shout 1971; Al Grey Featuring Arnett Cobb and Jimmy Forrest; Cobb and His Mob; The Wild Man From Texas)",
+   "reason": "not searched: Spotify blocked"
+  },
+  {
+   "track": "Jumpin' at the Woodside; I Want a Little Girl (dates not checked)",
+   "release": "Apollo 1947 (Arnett Blows for 1300) / Jumpin' at the Woodside",
+   "reason": "not searched: Spotify blocked"
+  },
+  {
+   "track": "Smooth Sailing; Blue Lou; P.S. I Love You; Isfahan",
+   "release": "",
+   "reason": "already in catalog"
+  },
+  {
+   "track": "Jazz at Town Hall (Flying Home, Smooth Sailing, On a Clear Day)",
+   "release": "",
+   "reason": "Granz/Town Hall various-artists live set, not Cobb-led; not checked"
+  },
+  {
+   "track": "Non-catalog repertoire (Go Red Go, Blow Arnett Blow, Party Time originals, Funky Butt, etc.)",
+   "release": "",
+   "reason": "not in catalog"
+  }
+ ]
+}
