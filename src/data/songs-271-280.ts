@@ -878,6 +878,17 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Brothers-4'],
       },
       {
+        id: 'good-bait--hank-crawford-2000',
+        spotifyId: '75QDA8cPqMoyrm8DAf8ZqS',
+        performer: 'Hank Crawford',
+        recorded: '2000-02',
+        originalRelease: 'The World of Hank Crawford (Milestone, 2000)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz alto quartet/quintet',
+        note: 'Date from Wikipedia album page (recording dates: February 8 & 9, 2000); exact track session not confirmed. Spotify length 6:58.',
+        sources: ['https://en.wikipedia.org/wiki/The_World_of_Hank_Crawford'],
+      },
+      {
         id: 'good-bait--solomon-douglas-swingtet-2006',
         spotifyId: '31I03QcLv07l6xq490Ou5w',
         performer: 'The Solomon Douglas Swingtet',

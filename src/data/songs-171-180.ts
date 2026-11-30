@@ -1107,6 +1107,17 @@ export const songs: Song[] = [
         note: 'Matrix 7359-1. Length matches MusicBrainz 262000 ms (4:22).',
         sources: ['https://www.jazzarcheology.com/artists/illinois_jacquet.pdf'],
       },
+      {
+        id: 'imagination--hank-crawford-1972',
+        spotifyId: '72oBAFiDKI4b3cG4KCdd8G',
+        performer: 'Hank Crawford',
+        recorded: '1972',
+        originalRelease: 'We Got a Good Thing Going (Kudu, 1972)',
+        genre: 'Contemporary jazz',
+        style: 'CTI/Kudu-style crossover with strings and electric bass',
+        note: 'Date from Wikipedia album page (recording dates: September 21 & 28 and October 10, 1972); exact track session not confirmed. Spotify length 3:08.',
+        sources: ['https://en.wikipedia.org/wiki/We_Got_a_Good_Thing_Going'],
+      },
     ],
   },
 

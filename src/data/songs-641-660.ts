@@ -954,6 +954,17 @@ export const songs: Song[] = [
     ],
     recordings: [
       {
+        id: 'deep-river--hank-crawford-1982',
+        spotifyId: '5WO9g3a1Rn2rtSg07nhHIG',
+        performer: 'Hank Crawford',
+        recorded: '1982-11',
+        originalRelease: 'Midnight Ramble (Milestone, 1983)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz alto quartet',
+        note: 'Date from Wikipedia album page (recording dates: JAC Studio, New York, November 4, 5 & 10, 1982); exact track session not confirmed. Spotify length 5:52.',
+        sources: ['https://en.wikipedia.org/wiki/Midnight_Ramble_(album)'],
+      },
+      {
         id: 'deep-river--lloyd-2002',
         spotifyId: '2hPYUl3nUQ93XzkEtn4UtJ',
         performer: 'Charles Lloyd',

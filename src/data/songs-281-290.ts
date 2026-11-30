@@ -1098,6 +1098,17 @@ export const songs: Song[] = [
         style: 'Piano trio, live',
         sources: ['https://en.wikipedia.org/wiki/Standards_Live'],
       },
+      {
+        id: 'falling-in-love-with-love--hank-crawford-1992',
+        spotifyId: '1PxF1awYfNLn73PkG2zFXc',
+        performer: 'Hank Crawford',
+        recorded: '1992-08',
+        originalRelease: 'South Central (Milestone, 1993)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz alto quartet',
+        note: 'Date from Wikipedia album page (recording dates: August 1992); exact track session not confirmed. Spotify length 4:42.',
+        sources: ['https://en.wikipedia.org/wiki/South_Central_(album)'],
+      },
     ],
   },
 

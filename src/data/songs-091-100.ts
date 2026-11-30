@@ -372,6 +372,17 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Giants_of_the_Organ_Come_Together'],
       },
       {
+        id: 'things-aint-what-they-used-to-be--hank-crawford-1983',
+        spotifyId: '05ZAJIcutUHqxDVLW49hWd',
+        performer: 'Hank Crawford',
+        recorded: '1983-08',
+        originalRelease: 'Indigo Blue (Milestone, 1983)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz alto quartet',
+        note: 'Date from Wikipedia album page (recording dates: August 1983); exact track session not confirmed. Spotify length 5:22.',
+        sources: ['https://en.wikipedia.org/wiki/Indigo_Blue_(album)'],
+      },
+      {
         id: 'things-aint-what-they-used-to-be--jimmy-smith-1990',
         spotifyId: '5bWL8DiGXcVNl5Iy95Pj4i',
         performer: 'Jimmy Smith Quartet',

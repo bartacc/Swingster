@@ -463,6 +463,17 @@ export const songs: Song[] = [
         note: 'Recorded at the 7 and 12 May 1958 sessions for In Orbit.',
         sources: ['https://www.jazzdisco.org/riverside-records/discography-1958/#580507'],
       },
+      {
+        id: 'trust-in-me--hank-crawford-2000',
+        spotifyId: '7GKp30j5JLRj7UvsQxgNj8',
+        performer: 'Hank Crawford',
+        recorded: '2000-02',
+        originalRelease: 'The World of Hank Crawford (Milestone, 2000)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz alto quartet/quintet',
+        note: 'Date from Wikipedia album page (recording dates: February 8 & 9, 2000); exact track session not confirmed. Spotify length 5:01.',
+        sources: ['https://en.wikipedia.org/wiki/The_World_of_Hank_Crawford'],
+      },
     ],
   },
 

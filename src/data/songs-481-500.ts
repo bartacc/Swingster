@@ -831,6 +831,17 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Stitt_Plays_Bird'],
       },
       {
+        id: 'parkers-mood--hank-crawford-1970',
+        spotifyId: '6dCTtFGLHeakgd1W4k47Yk',
+        performer: 'Hank Crawford',
+        recorded: '1970-12-10',
+        originalRelease: 'It’s a Funky Thing to Do (Cotillion, 1971)',
+        genre: 'Soul jazz',
+        style: 'Funky soul jazz alto',
+        note: 'Date from Wikipedia album page (recording dates: December 10, 1970 at Regent Sounds Studios in NYC); exact track session not confirmed. Spotify length 6:23.',
+        sources: ['https://en.wikipedia.org/wiki/It%27s_a_Funky_Thing_to_Do'],
+      },
+      {
         id: 'parkers-mood--roy-hargrove-christian-mcbride-stephen-scott-1995',
         spotifyId: '7CFt0wOFHwRZ9PzNSF4dzq',
         performer: 'Roy Hargrove, Christian McBride and Stephen Scott',

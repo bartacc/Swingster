@@ -1679,6 +1679,17 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Swingin%27_Till_the_Girls_Come_Home'],
       },
       {
+        id: 'love-for-sale--hank-crawford-2000',
+        spotifyId: '6tocNOHW2ORw84dOOIFsuL',
+        performer: 'Hank Crawford',
+        recorded: '2000-02',
+        originalRelease: 'The World of Hank Crawford (Milestone, 2000)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz alto quartet/quintet',
+        note: 'Date from Wikipedia album page (recording dates: February 8 & 9, 2000); exact track session not confirmed. Spotify length 6:37.',
+        sources: ['https://en.wikipedia.org/wiki/The_World_of_Hank_Crawford'],
+      },
+      {
         id: 'love-for-sale--le-dancing-pepa-swing-2026',
         spotifyId: '0xBOpQHXxkiDsLaCJsHpCM',
         performer: 'Le Dancing Pepa Swing Band',

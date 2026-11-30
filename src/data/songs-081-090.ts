@@ -1228,6 +1228,17 @@ export const songs: Song[] = [
         style: 'Neo-bop trio tribute',
         sources: [CJS('star-eyes')],
       },
+      {
+        id: 'star-eyes--hank-crawford-2000',
+        spotifyId: '7IgXIkmLtYAR2KAbdlFURj',
+        performer: 'Hank Crawford',
+        recorded: '2000-02',
+        originalRelease: 'The World of Hank Crawford (Milestone, 2000)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz alto quartet/quintet',
+        note: 'Date from Wikipedia album page (recording dates: February 8 & 9, 2000); exact track session not confirmed. Spotify length 5:12.',
+        sources: ['https://en.wikipedia.org/wiki/The_World_of_Hank_Crawford'],
+      },
     ],
   },
 

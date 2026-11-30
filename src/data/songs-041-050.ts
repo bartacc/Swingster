@@ -1181,6 +1181,17 @@ export const songs: Song[] = [
         sources: [CJS('i-should-care')],
       },
       {
+        id: 'i-should-care--hank-crawford-1992',
+        spotifyId: '66Om6upoL0NNhClKT20ekA',
+        performer: 'Hank Crawford',
+        recorded: '1992-08',
+        originalRelease: 'South Central (Milestone, 1993)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz alto quartet',
+        note: 'Date from Wikipedia album page (recording dates: August 1992); exact track session not confirmed. Spotify length 6:13.',
+        sources: ['https://en.wikipedia.org/wiki/South_Central_(album)'],
+      },
+      {
         id: 'i-should-care--abbey-lincoln-hank-jones-1992',
         spotifyId: '03md542JmRUxarQtBj2AT3',
         performer: 'Abbey Lincoln and Hank Jones',

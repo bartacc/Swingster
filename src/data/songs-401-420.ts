@@ -1072,6 +1072,17 @@ export const songs: Song[] = [
         note: 'Date from MusicBrainz. Credited to the Sackville All Stars; MusicBrainz also credits Jay McShann, Buddy Tate and Jim Galloway. Individual personnel not checked. Length 4:55 vs 4:52.',
         sources: ['https://musicbrainz.org/artist/3043ab78-07a1-4a2a-9528-c873ceddba94', 'https://en.wikipedia.org/wiki/Saturday_Night_Function'],
       },
+      {
+        id: 'trouble-in-mind--hank-crawford-1988',
+        spotifyId: '3ABJgsQrdVltj0LNy3DsWo',
+        performer: 'Hank Crawford',
+        recorded: '1988',
+        originalRelease: 'Night Beat (Milestone, 1989)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz alto quartet/quintet',
+        note: 'Date from Wikipedia album page (recording dates: September and October, 1988); exact track session not confirmed. Spotify length 4:19.',
+        sources: ['https://en.wikipedia.org/wiki/Night_Beat_(Hank_Crawford_album)'],
+      },
     ],
   },
 

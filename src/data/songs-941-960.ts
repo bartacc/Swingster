@@ -349,6 +349,17 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/What_a_Wonderful_World'],
       },
       {
+        id: 'what-a-wonderful-world--hank-crawford-1988',
+        spotifyId: '2wdHMgtUbA5F75SB6ibGXr',
+        performer: 'Hank Crawford',
+        recorded: '1988',
+        originalRelease: 'Night Beat (Milestone, 1989)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz alto quartet/quintet',
+        note: 'Date from Wikipedia album page (recording dates: September and October, 1988); exact track session not confirmed. Spotify length 5:28.',
+        sources: ['https://en.wikipedia.org/wiki/Night_Beat_(Hank_Crawford_album)'],
+      },
+      {
         id: 'what-a-wonderful-world--jimmy-smith-1995',
         spotifyId: '1F05ZLlN8aByFjN6GHMmH1',
         performer: 'Jimmy Smith Sextet',

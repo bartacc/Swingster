@@ -1209,6 +1209,17 @@ export const songs: Song[] = [
         sources: [CJS('very-thought-of-you-1')],
       },
       {
+        id: 'the-very-thought-of-you--hank-crawford-1983',
+        spotifyId: '0j3TiPZpObCmBJLb4BaBO2',
+        performer: 'Hank Crawford',
+        recorded: '1983-08',
+        originalRelease: 'Indigo Blue (Milestone, 1983)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz alto quartet',
+        note: 'Date from Wikipedia album page (recording dates: August 1983); exact track session not confirmed. Spotify length 5:31.',
+        sources: ['https://en.wikipedia.org/wiki/Indigo_Blue_(album)'],
+      },
+      {
         id: 'the-very-thought-of-you--charlie-haden-kenny-barron-1996',
         spotifyId: '004oeTCw4hjMAyz8atruoz',
         performer: 'Charlie Haden and Kenny Barron',

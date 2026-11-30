@@ -110,6 +110,17 @@ export const songs: Song[] = [
         note: 'From the Verve album A Portrait of Duke Ellington, arranged by Clare Fischer.',
         sources: ['https://www.jazzdisco.org/dizzy-gillespie/discography/'],
       },
+      {
+        id: 'come-sunday--hank-crawford-2000',
+        spotifyId: '3If8KQWtApPUzWpCGJi7A5',
+        performer: 'Hank Crawford',
+        recorded: '2000-02',
+        originalRelease: 'The World of Hank Crawford (Milestone, 2000)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz alto quartet/quintet',
+        note: 'Date from Wikipedia album page (recording dates: February 8 & 9, 2000); exact track session not confirmed. Spotify length 5:12.',
+        sources: ['https://en.wikipedia.org/wiki/The_World_of_Hank_Crawford'],
+      },
     ],
   },
 

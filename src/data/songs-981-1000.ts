@@ -1371,6 +1371,17 @@ export const songs: Song[] = [
         ],
       },
       {
+        id: 'this-is-all-i-ask--hank-crawford-1972',
+        spotifyId: '3U77QK3UFn7as0L7PqdT0G',
+        performer: 'Hank Crawford',
+        recorded: '1972',
+        originalRelease: 'We Got a Good Thing Going (Kudu, 1972)',
+        genre: 'Contemporary jazz',
+        style: 'CTI/Kudu-style crossover with strings and electric bass',
+        note: 'Date from Wikipedia album page (recording dates: September 21 & 28 and October 10, 1972); exact track session not confirmed. Spotify length 3:42.',
+        sources: ['https://en.wikipedia.org/wiki/We_Got_a_Good_Thing_Going'],
+      },
+      {
         id: 'this-is-all-i-ask--harry-nilsson-1973',
         spotifyId: '7hX4LWLjSgfYLXN7uM3AbF',
         performer: 'Harry Nilsson',

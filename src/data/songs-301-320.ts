@@ -466,6 +466,17 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/gene-ammons/discography/'],
       },
       {
+        id: 'the-christmas-song--hank-crawford-1972',
+        spotifyId: '5ecYOZpUjpwBCxtfoZ9nU6',
+        performer: 'Hank Crawford',
+        recorded: '1972',
+        originalRelease: 'We Got a Good Thing Going (Kudu, 1972)',
+        genre: 'Contemporary jazz',
+        style: 'CTI/Kudu-style crossover with strings and electric bass',
+        note: 'Date from Wikipedia album page (recording dates: September 21 & 28 and October 10, 1972); exact track session not confirmed. Spotify length 3:40.',
+        sources: ['https://en.wikipedia.org/wiki/We_Got_a_Good_Thing_Going'],
+      },
+      {
         id: 'the-christmas-song--jim-galloway-jay-mcshann-1992',
         spotifyId: '7uoxEBZXYkUlg5kQSdQGaY',
         performer: 'Jim Galloway and Jay McShann',

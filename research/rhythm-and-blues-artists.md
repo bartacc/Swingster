@@ -1916,3 +1916,47 @@ Left out:
 - Midnight Sun (1963-01-02 big-band session): unissued per jazzdisco
 - (non-catalog) (-): Other McDuff sides (Brother Jack, Rock Candy, Sanctified Waltz, Hot Barbeque, etc.): not in catalog.
 
+## Hank Crawford
+
+- MusicBrainz: https://musicbrainz.org/artist/7892bb19-96be-4e3a-b537-208700210a3f
+- Added: 25 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Love for Sale | Love For Sale | The World of Hank Crawford (Milestone, 2000) | 2000-02 | Mainstream jazz | `6tocNOHW2ORw84dOOIFsuL` | [1](https://en.wikipedia.org/wiki/The_World_of_Hank_Crawford) |
+| I Should Care | I Should Care | South Central (Milestone, 1993) | 1992-08 | Mainstream jazz | `66Om6upoL0NNhClKT20ekA` | [1](https://en.wikipedia.org/wiki/South_Central_(album)) |
+| Star Eyes | Star Eyes | The World of Hank Crawford (Milestone, 2000) | 2000-02 | Mainstream jazz | `7IgXIkmLtYAR2KAbdlFURj` | [1](https://en.wikipedia.org/wiki/The_World_of_Hank_Crawford) |
+| Things Ain’t What They Used to Be | Things Ain't What They Used To Be | Indigo Blue (Milestone, 1983) | 1983-08 | Mainstream jazz | `05ZAJIcutUHqxDVLW49hWd` | [1](https://en.wikipedia.org/wiki/Indigo_Blue_(album)) |
+| The Very Thought of You | The Very Thought Of You | Indigo Blue (Milestone, 1983) | 1983-08 | Mainstream jazz | `0j3TiPZpObCmBJLb4BaBO2` | [1](https://en.wikipedia.org/wiki/Indigo_Blue_(album)) |
+| Come Sunday | Come Sunday | The World of Hank Crawford (Milestone, 2000) | 2000-02 | Mainstream jazz | `3If8KQWtApPUzWpCGJi7A5` | [1](https://en.wikipedia.org/wiki/The_World_of_Hank_Crawford) |
+| Imagination | Imagination | We Got a Good Thing Going (Kudu, 1972) | 1972 | Contemporary jazz | `72oBAFiDKI4b3cG4KCdd8G` | [1](https://en.wikipedia.org/wiki/We_Got_a_Good_Thing_Going) |
+| Good Bait | Good Bait | The World of Hank Crawford (Milestone, 2000) | 2000-02 | Mainstream jazz | `75QDA8cPqMoyrm8DAf8ZqS` | [1](https://en.wikipedia.org/wiki/The_World_of_Hank_Crawford) |
+| Falling in Love with Love | Falling In Love With Love | South Central (Milestone, 1993) | 1992-08 | Mainstream jazz | `1PxF1awYfNLn73PkG2zFXc` | [1](https://en.wikipedia.org/wiki/South_Central_(album)) |
+| The Christmas Song | The Christmas Song | We Got a Good Thing Going (Kudu, 1972) | 1972 | Contemporary jazz | `5ecYOZpUjpwBCxtfoZ9nU6` | [1](https://en.wikipedia.org/wiki/We_Got_a_Good_Thing_Going) |
+| Winter Wonderland | Winter Wonderland | We Got a Good Thing Going (Kudu, 1972) | 1972 | Contemporary jazz | `1QHv0EKNMeAlqLJVPfLpAR` | [1](https://en.wikipedia.org/wiki/We_Got_a_Good_Thing_Going) |
+| Never Let Me Go | Never Let Me Go | Mr. Blues Plays Lady Soul (Atlantic, 1969) | 1969-02 | Soul jazz | `61sclrBtOuUOh2HfEfP6Uc` | [1](https://en.wikipedia.org/wiki/Mr._Blues_Plays_Lady_Soul) |
+| I’m Just a Lucky So and So | I'm Just a Lucky so and So | We Got a Good Thing Going (Kudu, 1972) | 1972 | Contemporary jazz | `6e9VP1DnOoPCPuKtTKFJGQ` | [1](https://en.wikipedia.org/wiki/We_Got_a_Good_Thing_Going) |
+| Street of Dreams | Street Of Dreams | Midnight Ramble (Milestone, 1983) | 1982-11 | Mainstream jazz | `6bUgYNDrtaJQ33E8762hWI` | [1](https://en.wikipedia.org/wiki/Midnight_Ramble_(album)) |
+| Trouble in Mind | Trouble In Mind | Night Beat (Milestone, 1989) | 1988 | Mainstream jazz | `3ABJgsQrdVltj0LNy3DsWo` | [1](https://en.wikipedia.org/wiki/Night_Beat_(Hank_Crawford_album)) |
+| Parker’s Mood | Parker's Mood | It's a Funky Thing to Do (Cotillion, 1971) | 1970-12-10 | Soul jazz | `6dCTtFGLHeakgd1W4k47Yk` | [1](https://en.wikipedia.org/wiki/It's_a_Funky_Thing_to_Do) |
+| Canadian Sunset | Canadian Sunset | Hank Crawford's Back (Kudu, 1976) | 1976 | Soul jazz | `4yppnXveKHDcV0dnjCuup7` | [1](https://en.wikipedia.org/wiki/Hank_Crawford's_Back) |
+| Canadian Sunset | Canadian Sunset | Groove Master (Milestone, 1990) | 1990 | Soul jazz | `5J8FqELmWU5BcN7FeWAUr4` | [1](https://en.wikipedia.org/wiki/Groove_Master) |
+| Everything I Have Is Yours | Everything I Have Is Yours | Tight (Milestone, 1996) | 1996 | Mainstream jazz | `5hEV9v2cHs8VeZxnSKhpdb` | [1](https://en.wikipedia.org/wiki/Tight_(Hank_Crawford_album)) |
+| Deep River | Deep River | Midnight Ramble (Milestone, 1983) | 1982-11 | Mainstream jazz | `5WO9g3a1Rn2rtSg07nhHIG` | [1](https://en.wikipedia.org/wiki/Midnight_Ramble_(album)) |
+| Trust in Me | Trust In Me | The World of Hank Crawford (Milestone, 2000) | 2000-02 | Mainstream jazz | `7GKp30j5JLRj7UvsQxgNj8` | [1](https://en.wikipedia.org/wiki/The_World_of_Hank_Crawford) |
+| I Want to Talk About You | I Want To Talk About You | South Central (Milestone, 1993) | 1992-08 | Mainstream jazz | `371JBsltENPSrT6PWWdzqa` | [1](https://en.wikipedia.org/wiki/South_Central_(album)) |
+| I Can’t Stop Loving You | I Can't Stop Loving You | Hank Crawford's Back (Kudu, 1976) | 1976 | Soul jazz | `2ieDnWCwFSESDjT0Ru4uxc` | [1](https://en.wikipedia.org/wiki/Hank_Crawford's_Back) |
+| What a Wonderful World (1967; Bob Thiele | What A Wonderful World | Night Beat (Milestone, 1989) | 1988 | Mainstream jazz | `2wdHMgtUbA5F75SB6ibGXr` | [1](https://en.wikipedia.org/wiki/Night_Beat_(Hank_Crawford_album)) |
+| This Is All I Ask | This Is All I Ask | We Got a Good Thing Going (Kudu, 1972) | 1972 | Contemporary jazz | `3U77QK3UFn7as0L7PqdT0G` | [1](https://en.wikipedia.org/wiki/We_Got_a_Good_Thing_Going) |
+
+Left out:
+
+- The Second Time Around (Double Cross / Soul Survivors): recording date ambiguous (Double Cross sessions 1965 and 1967; Soul Survivors 1986 version not found on Spotify)
+- Caravan (Road Tested): no Spotify match for Road Tested track
+- Blueberry Hill (Soul of the Ballad): Soul of the Ballad (1963): only on compilation "Memphis, Ray & A Touch of Moody" (or no match); album/take not confirmed, rejected
+- I Left My Heart in San Francisco (Soul of the Ballad): Soul of the Ballad (1963): only on compilation "Memphis, Ray & A Touch of Moody" (or no match); album/take not confirmed, rejected
+- Star Dust (Soul of the Ballad): no Spotify match
+- Stormy Weather (Keeps Rainin’ All the Time) (Soul of the Ballad): Soul of the Ballad (1963): only on compilation "Memphis, Ray & A Touch of Moody" (or no match); album/take not confirmed, rejected
+- The Second Time Around (Double Cross / Soul Survivors): recording date ambiguous (Double Cross sessions 1965 and 1967; Soul Survivors 1986 version not found on Spotify)
+- Good Morning Heartache (Wildflower): duplicate of existing catalog entry (good-morning-heartache--hank-crawford-1973)
+
