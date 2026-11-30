@@ -296,6 +296,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Tribute_to_the_Lady'],
       },
       {
+        id: 'shes-funny-that-way--willis-jackson-1959',
+        spotifyId: '7pM8mordzxcp759fnGAO7y',
+        performer: 'Willis Jackson Quintet',
+        personnel: 'Willis Jackson, tenor sax; Jack McDuff, organ; Bill Jennings, guitar; Tommy Potter, bass; Alvin Johnson, drums',
+        recorded: '1959-05-25',
+        location: 'Van Gelder Studio, Hackensack, NJ',
+        originalRelease: 'Prestige PRLP 7183 (Blue Gator)',
+        genre: 'Soul jazz',
+        style: 'Medium organ-tenor swinger with the Jack McDuff quintet',
+        sources: ['https://www.jazzdisco.org/prestige-records/discography-1959/'],
+      },
+      {
         id: 'shes-funny-that-way--count-basie-oscar-peterson-1977',
         spotifyId: '4ZtzmBSIGL8S8AWrzk1SNn',
         performer: 'Count Basie & Oscar Peterson',

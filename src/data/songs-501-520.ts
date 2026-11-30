@@ -503,6 +503,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Sometimes_I_Feel_Like_a_Motherless_Child'],
       },
       {
+        id: 'sometimes-i-feel-like-a-motherless-child--willis-jackson-1961',
+        spotifyId: '6P1cTRH3GA2DNbFya5g3PZ',
+        performer: 'Willis Jackson Quartet',
+        personnel: 'Willis Jackson, tenor sax; Richard Wyands, piano; Peck Morrison, bass; Granville Roker, drums',
+        recorded: '1961-04-11',
+        location: 'Van Gelder Studio, Englewood Cliffs, NJ',
+        originalRelease: 'Prestige Moodsville MVLP 17 (In My Solitude), 1961',
+        genre: 'Mainstream jazz',
+        style: 'Spiritual as slow quartet ballad (Moodsville)',
+        sources: ['https://www.jazzdisco.org/prestige-records/discography-1961/'],
+      },
+      {
         id: 'sometimes-i-feel-like-a-motherless-child--grant-green-1962',
         spotifyId: '7D3xgKXliI7uxGSlDPkMKh',
         performer: 'Grant Green',

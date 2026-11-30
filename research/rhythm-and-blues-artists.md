@@ -1847,3 +1847,72 @@ Left out:
 - The More I See You: the-more-i-see-you--gene-ammons-sonny-stitt-1973: no confident Spotify match (not found, or only a different session/remake/other artist's version)
 - other sides: Not in catalog: Ammons' other sessions (Red Top, Blue 'n' Boogie, The Twister, Jug, Hittin' the Jug etc.), Eckstine, Woody Herman and Mingus sideman work, and unissued/broadcast items (Birdland 1951, Ahus Pennies) were skipped. Red Top 1947/1953 skipped: existing catalog entry covers the same Spotify track. Sideman-led Herman/Eckstine sessions excluded.
 
+## Willis Jackson
+
+- MusicBrainz: https://musicbrainz.org/artist/826a05c0-d560-4411-a39b-2d6d50a2acc6
+- Notes: Willis 'Gator' Jackson (1932-1987), tenor saxophonist: Atlantic honking R&B/jump sides 1950-57, then Prestige organ-tenor combos 1959-68. Used jazzdisco.org Prestige session discographies 1959-1970 (all Jackson sessions scanned for catalog tunes) and Atlantic discographies 1950-1958 (only existing Harlem Nocturne is a catalog tune). Dates/personnel are jazzdisco's. Genre: organ combos Soul jazz; piano-led quintet/quartet dates (1961, 1962-10) Mainstream jazz, consistent with the existing They Didn't Believe Me entry; no Jump blues/R&B entries because none of the early sides are catalog tunes. Several Spotify copies are only on reissue compilations (Cool Gator/Really Groovin'/Cookin' Sherry; Grease 'N' Gravy/The Good Life/Thunderbird; Keep Cooking Gator) - lengths match the originals, none looks like a remake. Muse/Cotillion/later 1970-80s Jackson dates were not checked (jazzdisco has no leader page; Wikipedia lists albums only). MusicBrainz id from search; discography not mined there.
+- Added: 27 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Body and Soul | Body and Soul | Prestige PRLP 7232 (Thunderbird), 1962 | 1962-03-31 | Soul jazz | `68yDHEAp1tn9E6tX6HfHuG` | [1](https://www.jazzdisco.org/prestige-records/discography-1962/) |
+| The Man I Love | The Man I Love | Prestige PRLP 7172 (Cool "Gator"), 1960 | 1959-05-25 | Soul jazz | `2PvcKZ8tOs9USslFWQwMpB` | [1](https://www.jazzdisco.org/prestige-records/discography-1959/) |
+| Stompin’ at the Savoy | Stompin' at the Savoy | Prestige PRLP 7296 (The Good Life) / PRLP 7285 (Grease 'N' Gravy); jazzdisco gives "-" | 1963-05-24 | Soul jazz | `5PZc5qzbM0wr9a9WD5mTKT` | [1](https://www.jazzdisco.org/prestige-records/discography-1963/) |
+| How Deep Is the Ocean? | How Deep Is the Ocean? | Prestige PRLP 7172 (Cool Gator), 1959 | 1959-05-25 | Soul jazz | `5ia3iopEpf3N54qAB0h3GD` | [1](https://www.jazzdisco.org/prestige-records/discography-1959/) |
+| On the Sunny Side of the Street | On the Sunny Side of the Street | Prestige 45-170, PRLP 7172 (Cool Gator) | 1959-11-09 | Soul jazz | `2LaupTf26zbxAza5nQei1U` | [1](https://www.jazzdisco.org/prestige-records/discography-1959/) |
+| Angel Eyes | Angel Eyes | Prestige PRST 7428 (Together Again, Again), 1967 | 1959-05-25 | Soul jazz | `3CL8tWwiODHaae2c8cRomM` | [1](https://www.jazzdisco.org/prestige-records/discography-1959/) |
+| Angel Eyes | Angel Eyes | Prestige PRLP 7296 (The Good Life), 1964 | 1963-05-23 | Soul jazz | `5OgC09PJOrD51G9jrgL1j6` | [1](https://www.jazzdisco.org/prestige-records/discography-1963/) |
+| Memories of You | Memories Of You | Prestige PRLP 7162 (Please Mr. Jackson), 1959 | 1959-05-25 | Soul jazz | `3tzY9o9kEgxMmtprfX4eOY` | [1](https://www.jazzdisco.org/prestige-records/discography-1959/) |
+| It Might As Well Be Spring | It Might As Well Be Spring | Prestige PR 7364 (Together Again!), 1965 | 1960-02-26 | Soul jazz | `3tw3pZVeMhOTXQSKtWgjg2` | [1](https://www.jazzdisco.org/prestige-records/discography-1960/) |
+| Days of Wine and Roses | Days of Wine and Roses | Prestige PRLP 7296 (The Good Life), 1964 | 1963-05-23 | Soul jazz | `1Mj6iY1qcQM1si9gaVCKcF` | [1](https://www.jazzdisco.org/prestige-records/discography-1963/) |
+| When I Fall in Love | When I Fall in Love | Prestige PRLP 7211 (Cookin' Sherry), 1961 | 1959-11-09 | Soul jazz | `0D2tbeHnrYRN1ZI4pV2tZD` | [1](https://www.jazzdisco.org/prestige-records/discography-1959/) |
+| I Remember Clifford | I Remember Clifford | Prestige PRLP 7196 (Really Groovin'), 1961 | 1961-01-10 | Mainstream jazz | `14cihJiVTDmcVoG0qI0GNk` | [1](https://www.jazzdisco.org/prestige-records/discography-1961/) |
+| It Never Entered My Mind | It Never Entered My Mind | Prestige Moodsville MVLP 17 (In My Solitude), 1961 | 1961-04-11 | Mainstream jazz | `1dsNMMiPLXVqrcg91v8bdb` | [1](https://www.jazzdisco.org/prestige-records/discography-1961/) |
+| She’s Funny That Way (1928; Charles N. Daniels | She's Funny That Way | Prestige PRLP 7183 (Blue Gator) | 1959-05-25 | Soul jazz | `7pM8mordzxcp759fnGAO7y` | [1](https://www.jazzdisco.org/prestige-records/discography-1959/) |
+| Secret Love | Secret Love | Prestige 45-258 (Secret Love Parts 1 & 2), PRLP 7273 (Loose...), 1963 | 1963-03-26 | Soul jazz | `6PZOdfXZVy37ldml26Vj4e` | [1](https://www.jazzdisco.org/prestige-records/discography-1963/) |
+| Fly Me to the Moon (In Other Words) | Fly Me to the Moon | Prestige PRLP 7296 (The Good Life), 1964 | 1963-05-23 | Soul jazz | `6Qypdm3Wvl300AN51MuIHj` | [1](https://www.jazzdisco.org/prestige-records/discography-1963/) |
+| Where Are You | Where Are You? | Prestige PRLP 7211 (Cookin' Sherry), 1961 | 1960-02-26 | Soul jazz | `5SQTJ7CspP7E0JS2bILRId` | [1](https://www.jazzdisco.org/prestige-records/discography-1960/) |
+| Without a Song | Without a Song | Prestige PRST 7428 (Together Again, Again), 1967; the same session's Backtrack was Tru-Sound 45-410 | 1961-12-13 | Soul jazz | `7Br4CC14MV2ww2KK2ENGVJ` | [1](https://www.jazzdisco.org/prestige-records/discography-1961/) [2](https://www.jazzdisco.org/brother-jack-mcduff/discography/) |
+| The Good Life | The Good Life | Prestige PRLP 7296 (The Good Life), 1964 | 1963-05-23 | Soul jazz | `6rYninYS6wHOjATAbt4RUY` | [1](https://www.jazzdisco.org/prestige-records/discography-1963/) |
+| Sometimes I feel Like a Motherless Child | Sometimes I Feel Like a Motherless Child | Prestige Moodsville MVLP 17 (In My Solitude), 1961 | 1961-04-11 | Mainstream jazz | `6P1cTRH3GA2DNbFya5g3PZ` | [1](https://www.jazzdisco.org/prestige-records/discography-1961/) |
+| Nancy (with the Laughing Face) | Nancy (with the Laughing Face) | Prestige Moodsville MVLP 17 (In My Solitude), 1961 | 1961-04-11 | Mainstream jazz | `7quLKEcRtL7JugnPKC5oj5` | [1](https://www.jazzdisco.org/prestige-records/discography-1961/) |
+| Try a Little Tenderness | Try a Little Tenderness | Prestige PRLP 7183 (Blue Gator) | 1960-08-16 | Soul jazz | `1Siwalleuwb563zlKD7AtT` | [1](https://www.jazzdisco.org/prestige-records/discography-1960/) |
+| Dancing on the Ceiling | Dancing On The Ceiling | Prestige PRST 7428 (Together Again, Again), 1967 | 1960-02-26 | Soul jazz | `6MeDFwc4hOXqO3PUVai6aQ` | [1](https://www.jazzdisco.org/prestige-records/discography-1960/) |
+| Careless Love | Careless Love | Prestige 45-194, PRLP 7196 (Really Groovin'), 1961 | 1961-01-10 | Mainstream jazz | `6P41bpywlMUjxD6WyGdgvg` | [1](https://www.jazzdisco.org/prestige-records/discography-1961/) |
+| What Will I Tell My Heart | What Will I Tell My Heart | Prestige PRLP 7273 (Loose...), 1963 (jazzdisco "-" for this track) | 1963-03-26 | Soul jazz | `4ByUD3PuaQRplFa2n2sXae` | [1](https://www.jazzdisco.org/prestige-records/discography-1963/) |
+| After Hours | After Hours | Prestige PRLP 7273 (Loose...), 1963 | 1963-03-26 | Soul jazz | `5szVZjl2BHud56yyoGI3oG` | [1](https://www.jazzdisco.org/prestige-records/discography-1963/) |
+| I Left My Heart in San Francisco | I Left My Heart In San Francisco | Prestige 45-234, PRLP 7260 (Bossa Nova Plus), 1963 | 1962-10-30 | Mainstream jazz | `6vEhoiYbDCOU4yLNcd04Cz` | [1](https://www.jazzdisco.org/prestige-records/discography-1962/) |
+
+Left out:
+
+- Three Little Words (Prestige PR 7364): duplicate of existing catalog entry (three-little-words--willis-jackson-jack-mcduff-1959, same 1959-05-25 session)
+- They Didn't Believe Me (Moodsville MVLP 17): duplicate of existing catalog entry (they-didnt-believe-me--willis-jackson-1961, 1961-04-11)
+- Harlem Nocturne (Atlantic 946): already in catalog (harlem-nocturne--willis-jackson-1951; note it is genred Swing there although the style reads honking R&B)
+- What Kind of Fool Am I (Prestige 45-234 / PRLP 7260 (1962-10-30)): no Spotify match (searched Willis Jackson, More Gravy, 1962; no results)
+- (non-catalog) (-): Other sides not in catalog (e.g. Prestige originals Gator Tail, Please Mr. Jackson, Cool Grits, Come Back to Sorrento (not a catalog title), Neapolitan Nights; Atlantic 1950-57 sides Gator's Groove, Estrellita, Here in My Heart, Back Door, plus Ruth Brown backing dates): not in catalog.
+
+## Jack McDuff
+
+- MusicBrainz: https://musicbrainz.org/search?query=Brother+Jack+McDuff&type=artist (id not retrieved, MB rate-limited)
+- Notes: Brother Jack McDuff (1926-2001), Hammond organist. Used the jazzdisco.org Brother Jack McDuff discography (1960-1976, leader sessions; every title compared against the catalog). Only 1960-63 Prestige dates hit catalog tunes; the Atlantic/Cadet/Muse-era titles had none. Sideman dates (Gene Ammons, Sonny Stitt, George Benson, Kenny Burrell etc.) are already in the catalog under those leaders. The Willis Jackson/McDuff joint dates are in willis-jackson.json. All genres Soul jazz (organ combos), consistent with existing McDuff entries. After Hours / I Cover the Waterfront / One O'Clock Jump are only on compilations on Spotify (lengths match across several compilations, 'Screamin'' itself is not on Spotify).
+- Added: 8 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| I Cover the Waterfront | I Cover The Waterfront | Prestige PRLP 7259 (Screamin'), PRST 7596 | 1962-10-23 | Soul jazz | `6KJ86PJ7l3hrpQr6HLveWJ` | [1](https://www.jazzdisco.org/brother-jack-mcduff/discography/) |
+| Mean to Me | Mean To Me | Prestige PRLP 7185 (Tough 'Duff), 1960 | 1960-07-12 | Soul jazz | `2yF9YJEHH6Asc20FD0zoTW` | [1](https://www.jazzdisco.org/brother-jack-mcduff/discography/) |
+| One O’clock Jump | One O'Clock Jump | Prestige PRLP 7259 (Screamin') | 1962-10-23 | Soul jazz | `2t2C2epG51TGBzYhYB1eFV` | [1](https://www.jazzdisco.org/brother-jack-mcduff/discography/) |
+| You’re Driving Me Crazy (What Did I Do?) | You're Driving Me Crazy | Prestige PRLP 7174 (Brother Jack), 1960 | 1960-01-25 | Soul jazz | `2sV4LC63NcYZHOuPgOOzgp` | [1](https://www.jazzdisco.org/brother-jack-mcduff/discography/) |
+| I Want a Little Girl | I Want a Little Girl | Prestige PRLP 7199 (The Honeydripper), 1961 | 1961-02-03 | Soul jazz | `4cuQWqRw1DS2o9IOlD7hTP` | [1](https://www.jazzdisco.org/brother-jack-mcduff/discography/) |
+| It Ain’t Necessarily So | It Ain't Necessarily So | Prestige PRLP 7274 (Live!), 1963 | 1963-06-05 | Soul jazz | `47bhRswu63Jl8eCF6jr1zy` | [1](https://www.jazzdisco.org/brother-jack-mcduff/discography/) |
+| I’ll Be Seeing You | I'll Be Seeing You | Prestige PRLP 7220 (Goodnight, It's Time to Go), 1962 | 1961-07-14 | Soul jazz | `2hPDEGTTLZ9Pr6rmqkUsbs` | [1](https://www.jazzdisco.org/brother-jack-mcduff/discography/) |
+| After Hours | After Hours | Prestige PRLP 7259 (Screamin') | 1962-10-23 | Soul jazz | `4u3ifngad16tBhLBvOjC4y` | [1](https://www.jazzdisco.org/brother-jack-mcduff/discography/) |
+
+Left out:
+
+- Organ Grinder's Swing (Prestige 45-169 / PRLP 7174 (1960-01-25)): duplicate of existing catalog entry (organ-grinders-swing--mcduff-1960)
+- Undecided (Prestige PRLP 7274 (1963-06-05)): duplicate of existing catalog entry (undecided--jack-mcduff-1963)
+- 9:20 Special (Prestige PRST 7791 (Soul/Jazz Giants, 1970), session 1963-01-02 big band): no Spotify match (searched Jack McDuff, Soul Jazz Giants, 1963; no results)
+- Midnight Sun (1963-01-02 big-band session): unissued per jazzdisco
+- (non-catalog) (-): Other McDuff sides (Brother Jack, Rock Candy, Sanctified Waltz, Hot Barbeque, etc.): not in catalog.
+

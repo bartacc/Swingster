@@ -581,6 +581,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/jimmy-smith/discography/'],
       },
       {
+        id: 'memories-of-you--willis-jackson-1959',
+        spotifyId: '3tzY9o9kEgxMmtprfX4eOY',
+        performer: 'Willis Jackson Quintet',
+        personnel: 'Willis Jackson, tenor sax; Jack McDuff, organ; Bill Jennings, guitar; Tommy Potter, bass; Alvin Johnson, drums',
+        recorded: '1959-05-25',
+        location: 'Van Gelder Studio, Hackensack, NJ',
+        originalRelease: 'Prestige PRLP 7162 (Please Mr. Jackson), 1959',
+        genre: 'Soul jazz',
+        style: 'Organ-tenor ballad feature with the Jack McDuff quintet',
+        sources: ['https://www.jazzdisco.org/prestige-records/discography-1959/'],
+      },
+      {
         id: 'memories-of-you--ray-brown-1960',
         spotifyId: '0PT0YD8gDfLl4gQXK6Pyhk',
         performer: 'Ray Brown',

@@ -97,6 +97,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Coleman_Hawkins_Encounters_Ben_Webster', 'https://www.jazzstandards.com/compositions-1/itneverenteredmymind.htm'],
       },
       {
+        id: 'it-never-entered-my-mind--willis-jackson-1961',
+        spotifyId: '1dsNMMiPLXVqrcg91v8bdb',
+        performer: 'Willis Jackson Quartet',
+        personnel: 'Willis Jackson, tenor sax; Richard Wyands, piano; Peck Morrison, bass; Granville Roker, drums',
+        recorded: '1961-04-11',
+        location: 'Van Gelder Studio, Englewood Cliffs, NJ',
+        originalRelease: 'Prestige Moodsville MVLP 17 (In My Solitude), 1961',
+        genre: 'Mainstream jazz',
+        style: 'Slow quartet ballad with piano (Moodsville)',
+        sources: ['https://www.jazzdisco.org/prestige-records/discography-1961/'],
+      },
+      {
         id: 'it-never-entered-my-mind--johnny-hartman-1964',
         spotifyId: '2SSK6RiaaoQDCdXbfI5gcc',
         performer: 'Johnny Hartman',

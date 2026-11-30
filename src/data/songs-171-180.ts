@@ -641,6 +641,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/oscar-peterson/discography/'],
       },
       {
+        id: 'one-o-clock-jump--mcduff-1962',
+        spotifyId: '2t2C2epG51TGBzYhYB1eFV',
+        performer: 'Brother Jack McDuff Quartet',
+        personnel: 'Leo Wright, alto sax; Jack McDuff, organ; Kenny Burrell, guitar; Joe Dukes, drums',
+        recorded: '1962-10-23',
+        location: 'Van Gelder Studio, Englewood Cliffs, NJ',
+        originalRelease: 'Prestige PRLP 7259 (Screamin’)',
+        genre: 'Soul jazz',
+        style: 'Up-tempo Basie riff for organ quartet',
+        sources: ['https://www.jazzdisco.org/brother-jack-mcduff/discography/'],
+      },
+      {
         id: 'one-o-clock-jump--stanley-turrentine-1963',
         spotifyId: '2pAa7dkGGCmsAZG5EAGWR2',
         performer: 'Stanley Turrentine',

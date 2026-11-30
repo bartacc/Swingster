@@ -2230,6 +2230,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/atlantic-records/discography-1961/#611108-2-'],
       },
       {
+        id: 'what-will-i-tell-my-heart--willis-jackson-1963',
+        spotifyId: '4ByUD3PuaQRplFa2n2sXae',
+        performer: 'Willis Jackson Quintet',
+        personnel: 'Frank Robinson, trumpet; Willis Jackson, tenor sax; Carl Wilson, organ; Bill Jones, guitar; Joe Hadrick, drums',
+        recorded: '1963-03-26',
+        location: 'Van Gelder Studio, Englewood Cliffs, NJ',
+        originalRelease: 'Prestige PRLP 7273 (Loose...), 1963 (jazzdisco "-" for this track)',
+        genre: 'Soul jazz',
+        style: 'Soul-jazz ballad with trumpet and organ',
+        sources: ['https://www.jazzdisco.org/prestige-records/discography-1963/'],
+      },
+      {
         id: 'what-will-i-tell-my-heart--arthur-prysock-count-basie-1965',
         spotifyId: '2D0bzgOHWA4RmQVkjAV3ip',
         performer: 'Arthur Prysock with Count Basie and His Orchestra',
