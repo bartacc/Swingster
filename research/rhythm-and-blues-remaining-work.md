@@ -23,18 +23,20 @@ was left out per artist. When an artist is complete, its leftover "not searched"
 
 ## How long it will take
 
-The two limits are Spotify's quota and the Claude usage limit, not wall-clock work.
+Estimate from the pace on 2026-11-30, with two Sonnet agents at a time:
 
-- **Spotify:** the API returned QUOTA_EXCEEDED about once a day (2026-11-25 08:54 and 2026-11-26 ~08:30 UTC,
-  each with a ~5–6 hour wait), after roughly 500–650 searches. One search = one query line.
-  - Prolific artists cost a lot: Jimmy Smith ~200 searches, Shirley Scott + Lockjaw Davis ~295.
-  - Lower-priority artists usually have 10–50 catalog tunes.
-  - Estimate for the rest: ~120 searches to finish the partial artists, and about 4,000–6,000 for the other
-    73 artists. That is **roughly 8–12 Spotify days** if agents search whenever the quota allows.
-- **Claude:** each artist pair cost roughly 0.5–1.5 M Sonnet subagent tokens across its runs. This week
-  covered 14 + 7 artists before nearly reaching the weekly limit. The remaining 73 are mostly smaller, so
-  expect **about 3–5 more weeks at this week's pace**, or longer if fewer agents run at once.
-- Merging, genre review and commits are quick (minutes per artist) and done by the main session.
+- **Spotify quota:** about 700 searches a day. On 11-30 the 698th search, at 15:26 UTC, got QUOTA_EXCEEDED
+  with a ~16.6 h wait. The previous window, 11-25 14:00 to 11-26 08:31, allowed 724.
+- **Searches per artist:** the eight new artists researched on 11-30 needed about 50 searches each on average.
+  - The big ones need more: McGriff + Ammons ~210.
+  - The small ones need fewer: Jackson + McDuff 35.
+- **Remaining searches:** about 160 for the artists that are already researched (Newman, Humes, Rushing and
+  Crawford's leftovers). The 69 untouched artists need about 3,500. That is **about 5–6 days of Spotify quota**.
+- **Claude:** a pair of artists cost about 140–250 k Sonnet subagent tokens, roughly 110 k per artist. On 11-30
+  the two agents researched about 8 artists in a day and hit the 5-hour limit once. At that rate the 69
+  untouched artists need about **9 working days**. Research, not Spotify, is then the bottleneck.
+- **Overall:** about **9–10 more working days, or about two calendar weeks**, if the weekly Claude limit
+  allows. A third agent could make it faster but would use the weekly Claude limit sooner.
 
 ## How to resume
 
