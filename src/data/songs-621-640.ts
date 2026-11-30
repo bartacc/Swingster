@@ -393,6 +393,18 @@ export const songs: Song[] = [
     ],
     recordings: [
       {
+        id: 'sing-sing-sing--louis-prima-1936',
+        spotifyId: '2KkOOLkS8r64TZGx2ZjCoO',
+        performer: 'Louis Prima and His New Orleans Gang',
+        recorded: '1936-02-28',
+        location: 'Los Angeles',
+        originalRelease: 'Brunswick (LA1106), 1936',
+        genre: 'Swing',
+        style: 'Small-band New Orleans-style swing with vocal',
+        note: 'Studio original (Prima’s composition), 2:47; different session from the catalog’s 1958 live Witnesses version. Spotify credits Prima with Wingy Manone, which is a compilation credit. Date from research/rhythm-and-blues-artists.md (DAHR matrix, same session as the catalog Dinah, LA1103); the LA1106 matrix page itself was not re-read.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000664671'],
+      },
+      {
         id: 'sing-sing-sing--henderson-1936',
         spotifyId: '2wtVHdBNF0EaDfkpZDdIuq',
         performer: 'Fletcher Henderson and His Orchestra',

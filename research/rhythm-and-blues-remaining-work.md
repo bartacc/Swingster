@@ -12,17 +12,14 @@ was left out per artist. When an artist is complete, its leftover "not searched"
 
 ## Left to do
 
-1. **A few unsearched tunes of finished artists** (Spotify was blocked; dated, only the search is missing):
-   Ray Charles (Cry Me a River, I Cried for You, Willow Weep for Me, I Want to Talk About You, Without a Song),
-   B. B. King (Auld Lang Syne) and Louis Prima (Lazy River, Sing, Sing, Sing from 1936).
-2. **In progress:** Hank Crawford, David "Fathead" Newman.
-3. **The remaining further artists** from "Artists to add next", in priority order: Helen Humes, Lionel Hampton,
-   Jimmy Rushing, Bill Doggett, Stanley Turrentine, Tiny Grimes, Sam "The Man" Taylor, Eddie "Cleanhead" Vinson,
+1. **In progress (waiting for Spotify):** Hank Crawford, David "Fathead" Newman, Helen Humes, Jimmy Rushing.
+2. **The remaining further artists** from "Artists to add next", in priority order: Lionel Hampton,
+   Bill Doggett, Stanley Turrentine, Tiny Grimes, Sam "The Man" Taylor, Eddie "Cleanhead" Vinson,
    Nat King Cole Trio, Nellie Lutcher, Ruth Brown, Dinah Washington, then the Medium and Low lists and the
    not-scanned four (Wild Bill Davis, The Orioles, Little Jimmy Scott, The Mighty Blue Kings).
-4. **Verify the newer Spotify ids** with `npm run tracks:verify` (everything added after the first 192
+3. **Verify the newer Spotify ids** with `npm run tracks:verify` (everything added after the first 192
    recordings). Cheap when the tracks are cached.
-5. **Tidy `rhythm-and-blues-artists.md`**: move each "(follow-up pass)" section next to the artist's first section.
+4. **Tidy `rhythm-and-blues-artists.md`**: move each "(follow-up pass)" section next to the artist's first section.
 
 ## How long it will take
 

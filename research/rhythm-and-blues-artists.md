@@ -558,8 +558,6 @@ Left out:
 
 - How Long Has This Been Going On (True to Life, Crossover 19142 (1977-10)): Spotify has only the 2006 'Ray Sings, Basie Swings' overdub (6:22) and a True Genius track of 5:21 that does not match the LP length 5:07; not accepted.
 - I Didn't Know What Time It Was (I'm All Yours Baby (1969-02), recorded at RPM LA): candidate: True Genius 6nv1BLpYvXF4u3Z3MVWw4l (4:52) but LP length not verified; undated beyond release (1969-02).
-- Cry Me a River, I Cried for You, Willow Weep for Me (Sweet & Sour Tears, ABC-Paramount 480): not searched: Spotify blocked (QUOTA_EXCEEDED, Retry-After ~16,500 s from 08:54 UTC). recorded 1964-05-08 at United Studios Hollywood (Ray Charles Video Museum); first pass and this pass found no Spotify track.
-- I Want to Talk About You, Without a Song (ABC singles (1965-02 / 1963-07-10)): not searched: Spotify blocked (QUOTA_EXCEEDED, Retry-After ~16,500 s from 08:54 UTC). dated; Singular Genius 2011 compilation not found in PL.
 - Someone to Watch Over Me (single ABC 11251 (1969-11) / Through the Eyes of Love (1972)): searched with album hint, no Spotify result; undated (RPM LA).
 - Gloomy Sunday, Yesterdays (A Portrait of Ray (1968) / I'm All Yours Baby (1969)): recorded February 1968 at RPM International LA; searched, no Spotify result.
 - What'll I Do, Blues in the Night (Ain't It So, Crossover 19251 (1979-09)): searched, no Spotify result (Blues in the Night only a 7:39 'Jazz & Blues' track, likely live); undated RPM LA.
@@ -604,7 +602,6 @@ Left out:
 Left out:
 
 - Yesterday (#619) (MCA/Geffen, Reflections (2003-06-10)): searched twice (with 'B.B. King' and 'BB King'); no Spotify track returned. Reflections 'Yesterday' is not found in the PL search.
-- Auld Lang Syne (#958) (2001 release (MusicBrainz lists one 2001 recording)): not searched: Spotify blocked (QUOTA_EXCEEDED, Retry-After ~16,500 s from 08:54 UTC). album and session date not yet identified; candidate for dateIsRelease 2001. Query: auld | Auld Lang Syne | B.B. King | | 2000
 - Trouble in Mind (2:36, B.B. King Wails 2003 / RPM-Kent box); Lover Man (7:28 Move to the Groove 2005); I Love You (not the Porter song, 'I Love You So'-type RPM side) (various): undated RPM take / live jam / wrong song; not pursued.
 - Walkin', Cottontail, Sophisticated Lady, Take the 'A' Train, Don't Get Around Much Anymore, Blue 'n' Boogie (Crown 1960-62 / 1982): unchanged from first pass: Maxwell Davis-led instrumental Crown LPs, B.B. King's role and dates unverified.
 
@@ -720,7 +717,6 @@ Left out:
 
 Left out:
 
-- Lazy River / Sing, Sing, Sing (1936 New Orleans Gang takes) (Brunswick LA1104 / LA1106): Dated 1936-02-28 Los Angeles (DAHR), different sessions from catalog Witnesses versions; not searched: Spotify blocked (QUOTA_EXCEEDED at 08:54 UTC, retry ~13:30 UTC)
 - Solitude, It's Only a Paper Moon, Imagination, I Love Paris, You're Nobody 'Til Somebody Loves You (Prima with Gia Maione) (Prima Show in the Casbar, Spotify album 6hgJRTsEL9lcLS4P55pYTT (labelled 1963; MusicBrainz 2002 live release)): live album, original release date unclear (Spotify 1963-01-01, MusicBrainz 2002); not added until a dated source is found
 - I'm in the Mood for Love (Don't Worry 'Bout Me medley), Embraceable You/I Got It Bad, Too Marvelous for Words, Them There Eyes/Honeysuckle Rose live medleys (Wild, Cool & Swingin' (live Tahoe/Las Vegas 1957-58 cuts)): overlap catalog tunes already added from the Tahoe/Sahara sets, or medley parts; not duplicated
 - I've Got You Under My Skin, Don't Take Your Love From Me, Just a Gigolo remakes (Capitol 1959): not in catalog (or already in catalog)
@@ -1959,4 +1955,23 @@ Left out:
 - Stormy Weather (Keeps Rainin’ All the Time) (Soul of the Ballad): Soul of the Ballad (1963): only on compilation "Memphis, Ray & A Touch of Moody" (or no match); album/take not confirmed, rejected
 - The Second Time Around (Double Cross / Soul Survivors): recording date ambiguous (Double Cross sessions 1965 and 1967; Soul Survivors 1986 version not found on Spotify)
 - Good Morning Heartache (Wildflower): duplicate of existing catalog entry (good-morning-heartache--hank-crawford-1973)
+
+## Ray Charles, B. B. King, Louis Prima (leftovers)
+
+- Notes: Follow-up search of eight dated-but-unsearched tunes. 6 Spotify queries for Ray Charles/B.B. King, 2 for Prima. Only Sing, Sing, Sing (1936) matched. Ray Charles ABC-era sides are not on Spotify in PL; B.B. King Auld Lang Syne is already in the catalog.
+- Added: 1 recording
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Sing, Sing, Sing | Sing, Sing, Sing | Brunswick (LA1106), 1936 | 1936-02-28 | Swing | `2KkOOLkS8r64TZGx2ZjCoO` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000664671) |
+
+Left out:
+
+- Cry Me a River (Sweet & Sour Tears, ABC-Paramount 480 (1964-05-08)): no Spotify match (searched with album hint; Spotify has no track of this ABC-era recording)
+- I Cried for You (Sweet & Sour Tears, ABC-Paramount 480 (1964-05-08)): no Spotify match (searched with album hint; Spotify has no track of this ABC-era recording)
+- Willow Weep for Me (Sweet & Sour Tears, ABC-Paramount 480 (1964-05-08)): no Spotify match for the 1964 ABC take; the Spotify tracks (4:57-5:02) are the 1950s Atlantic / David Newman Fathead session, a different recording
+- I Want to Talk About You (ABC single (1965-02)): no Spotify match (searched, only unrelated tracks)
+- Without a Song (ABC single (1963-07-10)): no Spotify match (searched, only unrelated tracks)
+- Auld Lang Syne (A Christmas Celebration of Hope, MCA, 2001): duplicate of existing auld-lang-syne--bb-king-2001 (same Spotify track 3k5ja9RLntFO9cfn0PwinU)
+- Lazy River (Brunswick LA1104 (1936-02-28)): no Spotify match (only Bechet/Spanier and unrelated tracks)
 
