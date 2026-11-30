@@ -330,6 +330,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/verve-records/discography-1958/'],
       },
       {
+        id: 'teach-me-tonight--jimmy-mcgriff-1963',
+        spotifyId: '2yfdbH6We7Rx6S4hxCLavy',
+        performer: 'Jimmy McGriff',
+        personnel: 'Jimmy McGriff, organ; Morris Dow, guitar, harmonica; Larry Frazier, guitar; Willie "Saint" Jenkins, drums',
+        recorded: '1963',
+        originalRelease: 'Sue LP 1013 (One of Mine), 1963',
+        genre: 'Soul jazz',
+        style: 'Organ combo',
+        note: 'Wikipedia gives only the recording year for this album; exact session date not found. Spotify: One Of Mine (1963), 5:55.',
+        sources: ['https://en.wikipedia.org/wiki/One_of_Mine'],
+      },
+      {
         id: 'teach-me-tonight--kenny-burrell-1968',
         spotifyId: '5YxyjgLk9BluZVTKHSRRCh',
         performer: 'Kenny Burrell',

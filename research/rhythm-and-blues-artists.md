@@ -1705,3 +1705,243 @@ Left out:
 
 - All of Me (Billie Holiday with Page, 1949-09-10 Art Ford TV show): Searched: Spotify has only Billie Holiday's Columbia/Eddie Heywood All of Me and Carnegie Hall versions; the 1949 TV broadcast is not on Spotify.
 
+## Jimmy McGriff
+
+- MusicBrainz: https://musicbrainz.org/artist/58f23499-f263-4772-9b7a-2f6cd2fe428f
+- Notes: Organist (Philadelphia). Track lists and recording years from Wikipedia album pages (mostly year-only dates; exact days given only where Wikipedia has them) plus MusicBrainz recording list for catalog title matches. Spotify matches by title, artist, album and length; originals only (no remakes). Other McGriff sides (I've Got a Woman, All About My Girl, Kiko, The Worm, etc.): not in catalog. Ambiguous/unfound tracks in rejected. Not covered: McGriff tracks on albums without Wikipedia track lists (After Hours, Flying Home, Cherokee, Mack the Knife, Indiana etc. appear in MusicBrainz without album/date).
+- Added: 44 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Summertime | Summertime | Milestone MCD-9229 (Road Tested), 1997 | 1997-06-30 | Soul jazz | `6f5KLwGpEbOotNAg1PfJPE` | [1](https://en.wikipedia.org/wiki/Road_Tested_Hank_Crawford_and_Jimmy_McGriff_album_) |
+| Stella by Starlight | Stella by Starlight - 2024 Remastered Version | Groove Merchant GM 534 (The Main Squeeze), 1974 | 1974 | Soul jazz | `3pMT5nnV40YX5bUQLSLHuB` | [1](https://en.wikipedia.org/wiki/The_Main_Squeeze_album_) |
+| How High the Moon | How High the Moon - 2024 Remastered Version | Groove Merchant GM 520 (Giants of the Organ Come Together), 1973 | 1973 | Soul jazz | `3zLXdTpbLBw8hwNyhMO6pM` | [1](https://en.wikipedia.org/wiki/Giants_of_the_Organ_Come_Together) |
+| Take the "A" Train | Take The "A" Train | Solid State SS-18045 (The Worm), 1968 | 1968-08 | Soul jazz | `5zR549HzdcrTdPEZrnsWpb` | [1](https://en.wikipedia.org/wiki/The_Worm_Jimmy_McGriff_album_) |
+| The Way You Look Tonight | The Way You Look Tonight | Headfirst 9703 (You Ought to Think About Me), 1990 | 1990-03-01 | Soul jazz | `17NTyhUv08WDQv71GMPm8N` | [1](https://en.wikipedia.org/wiki/You_Ought_to_Think_About_Me) |
+| These Foolish Things | These Foolish Things Remind Me of You - 2024 Remastered Version | Groove Merchant GM 534 (The Main Squeeze), 1974 | 1974 | Soul jazz | `6UI5tU4dqkDQI1nCNNHrqn` | [1](https://en.wikipedia.org/wiki/The_Main_Squeeze_album_) |
+| There Will Never Be Another You | There Will Never Be Another You - 2024 Remastered Version | Groove Merchant GM 503 (Groove Grease), 1971 | 1971 | Soul jazz | `0PK2RWEQFV0eXbIOK5Hda7` | [1](https://en.wikipedia.org/wiki/Groove_Grease) |
+| Georgia on My Mind | Georgia on My Mind - 2024 Remastered Version | Groove Merchant GM 506 (Let's Stay Together), 1972 | 1972-01 | Soul jazz | `4qqqK3YEHBH1M5mafYyqyx` | [1](https://en.wikipedia.org/wiki/Let_s_Stay_Together_Jimmy_McGriff_album_) |
+| Misty | Misty - 2024 Remastered Version | Groove Merchant GM 534 (The Main Squeeze), 1974 | 1974 | Soul jazz | `4gbRVF1WIdMGdzlS1tBYq0` | [1](https://en.wikipedia.org/wiki/The_Main_Squeeze_album_) |
+| Over the Rainbow | Over The Rainbow | Headfirst 9703 (You Ought to Think About Me), 1990 | 1990-03-01 | Soul jazz | `3bQ41DrabJIcoOwTqZ7N3N` | [1](https://en.wikipedia.org/wiki/You_Ought_to_Think_About_Me) |
+| Out of Nowhere | Out of Nowhere - 2024 Remastered Version | Groove Merchant GM 520 (Giants of the Organ Come Together), 1973 | 1973 | Soul jazz | `2I23tgWIUkPIp7o5FkiSgg` | [1](https://en.wikipedia.org/wiki/Giants_of_the_Organ_Come_Together) |
+| Things Ain’t What They Used to Be | Things Ain't What They Used to Be - 2024 Remastered Version | Groove Merchant GM 520 (Giants of the Organ Come Together), 1973 | 1973 | Soul jazz | `3aMNXWQA1KrFjbmS2AHaH2` | [1](https://en.wikipedia.org/wiki/Giants_of_the_Organ_Come_Together) |
+| Don’t Get Around Much Anymore | Don't Get Around Much Anymore | Milestone M-9171 (Blue to the 'Bone), 1988 | 1988-07-19 | Soul jazz | `1aj0WqjVZqyGcj4GBV3OuY` | [1](https://en.wikipedia.org/wiki/Blue_to_the_Bone) |
+| For All We Know | For All We Know | Milestone M-9171 (Blue to the 'Bone), 1988 | 1988-07-19 | Soul jazz | `2c0dcINFPnjwzwLZxbwBRD` | [1](https://en.wikipedia.org/wiki/Blue_to_the_Bone) |
+| April in Paris | April in Paris - 2024 Remastered Version | Groove Merchant GM 506 (Let's Stay Together), 1972 | 1972-01 | Soul jazz | `0UJUKAfLNbPSLlylBcISbB` | [1](https://en.wikipedia.org/wiki/Let_s_Stay_Together_Jimmy_McGriff_album_) |
+| Moonlight in Vermont | Moonlight In Vermont | Sue LP 1013 (One of Mine), 1963 | 1963 | Soul jazz | `5bYo9KvmRhxJFlwr4uJLXQ` | [1](https://en.wikipedia.org/wiki/One_of_Mine) |
+| Gee Baby, Ain’t I Good to You | Gee Baby, Ain't I Good To You | Milestone MCD-9183 (On the Blue Side), 1990 | 1989-04-04 | Soul jazz | `166GVI8Rp8lfhTn6u8kiRV` | [1](https://en.wikipedia.org/wiki/On_the_Blue_Side) |
+| Yardbird Suite | Yardbird Suite | Groove Merchant GM 509 (Fly Dude), 1972 | 1972 | Soul jazz | `3DLHUG6BuhWbT6tDfte80u` | [1](https://en.wikipedia.org/wiki/Fly_Dude) |
+| One O’clock Jump | One O'Clock Jump/C-Jam | Headfirst 9703 (You Ought to Think About Me), 1990 | 1990-03-01 | Soul jazz | `2q2z3NKxH8qzWVU3Q3sTtA` | [1](https://en.wikipedia.org/wiki/You_Ought_to_Think_About_Me) |
+| I Only Have Eyes for You | I Only Have Eyes For You | Milestone MCD-9229 (Road Tested), 1997 | 1997-06-30 | Soul jazz | `3NvnfEKUwDt8xljdNR6RiY` | [1](https://en.wikipedia.org/wiki/Road_Tested_Hank_Crawford_and_Jimmy_McGriff_album_) |
+| When You’re Smiling | When You're Smiling, The Whole World Smiles With You | Sue LP 1020 (Jimmy McGriff at the Organ), 1964 | 1964 | Soul jazz | `2TH31BzYGyxBTThYRNiuFo` | [1](https://en.wikipedia.org/wiki/Jimmy_McGriff_at_the_Organ) |
+| That’s All | That's All | Sue LP 1020 (Jimmy McGriff at the Organ), 1964 | 1964 | Soul jazz | `6rP0zZR6TWexrNbHKMNzIX` | [1](https://en.wikipedia.org/wiki/Jimmy_McGriff_at_the_Organ) |
+| That’s All | That's All | Milestone MCD-9302 (McGriff's House Party), 2000 | 1999-09-28 | Soul jazz | `50Ds6KbnpSK99v942NGiCA` | [1](https://en.wikipedia.org/wiki/McGriff_s_House_Party) |
+| Jingle Bells | Jingle Bells | Sue LP 1018 (Christmas with McGriff), 1963 | 1963 | Soul jazz | `5PdevCoBWDW4BcWYj2pdFC` | [1](https://en.wikipedia.org/wiki/Christmas_with_McGriff) |
+| Li’l Darlin’ | L'il Darlin' | Solid State SS-18001 (The Big Band), 1966 | 1966 | Swing | `1eKLFIKAZoQKyNr3Elgjya` | [1](https://en.wikipedia.org/wiki/The_Big_Band) |
+| Close Your Eyes | Close Your Eyes | Sue LP 1020 (Jimmy McGriff at the Organ), 1964 | 1964 | Soul jazz | `15raeoJ1qujqRDIooTSf2m` | [1](https://en.wikipedia.org/wiki/Jimmy_McGriff_at_the_Organ) |
+| Secret Love | Secret Love - 2024 Remastered Version | Groove Merchant GM 503 (Groove Grease), 1971 | 1971 | Soul jazz | `6SmlKlPVy027LNAAvKf16m` | [1](https://en.wikipedia.org/wiki/Groove_Grease) |
+| Secret Love | Secret Love | Milestone M-9171 (Blue to the 'Bone), 1988 | 1988-07-19 | Soul jazz | `3aRKzRdO346dx4kE5cer2y` | [1](https://en.wikipedia.org/wiki/Blue_to_the_Bone) |
+| Winter Wonderland | Winter Wonderland | Sue LP 1018 (Christmas with McGriff), 1963 | 1963 | Soul jazz | `3ks3mkI1VhYoRKa4rmt7ls` | [1](https://en.wikipedia.org/wiki/Christmas_with_McGriff) |
+| Broadway | Broadway | Sue LP 1013 (One of Mine), 1963 | 1963 | Soul jazz | `4YnzCjgU37LxM4nC731NRc` | [1](https://en.wikipedia.org/wiki/One_of_Mine) |
+| Without a Song | Without A Song | Milestone MCD-9269 (Crunch Time), 1999 | 1998-11-16 | Soul jazz | `30RWdsCwpVtEIF1HUaTH85` | [1](https://en.wikipedia.org/wiki/Crunch_Time_album_) |
+| White Christmas | White Christmas | Sue LP 1018 (Christmas with McGriff), 1963 | 1963 | Soul jazz | `46juxXBMhaWXCtirrFJGjF` | [1](https://en.wikipedia.org/wiki/Christmas_with_McGriff) |
+| Jumpin’ At the Woodside | Jumpin' At The Woodside | Sue LP 1020 (Jimmy McGriff at the Organ), 1964 | 1964 | Soul jazz | `7zWbGYh65N8Y7ZNrhtwXQO` | [1](https://en.wikipedia.org/wiki/Jimmy_McGriff_at_the_Organ) |
+| Teach Me Tonight | Teach Me Tonight | Sue LP 1013 (One of Mine), 1963 | 1963 | Soul jazz | `2yfdbH6We7Rx6S4hxCLavy` | [1](https://en.wikipedia.org/wiki/One_of_Mine) |
+| People | People | Sue LP 1033 (Topkapi), 1964 | 1964 | Soul jazz | `6eCtewakueEx6bx8f57zXQ` | [1](https://en.wikipedia.org/wiki/Topkapi_album_) |
+| Canadian Sunset | Canadian Sunset - 2024 Remastered Version | Groove Merchant GM 503 (Groove Grease), 1971 | 1971 | Soul jazz | `0pXg7rxKduKjfwmRFdF4vB` | [1](https://en.wikipedia.org/wiki/Groove_Grease) |
+| The Preacher | The Preacher | Milestone MCD-9269 (Crunch Time), 1999 | 1998-11-16 | Soul jazz | `3dkk8nDPNzPPlHZz1YLvAL` | [1](https://en.wikipedia.org/wiki/Crunch_Time_album_) |
+| Red Sails in the Sunset | Red Sails in the Sunset | Sue LP 1017 (Jimmy McGriff at the Apollo), 1963 | 1963 | Soul jazz | `7aekCOkltQfePtfG2Am0yV` | [1](https://en.wikipedia.org/wiki/Jimmy_McGriff_at_the_Apollo) |
+| Girl Talk | Girl Talk | Solid State SS-18045 (The Worm), 1968 | 1968-08 | Soul jazz | `21CNXnYKUlldWDPR6oOEK2` | [1](https://en.wikipedia.org/wiki/The_Worm_Jimmy_McGriff_album_) |
+| The Party’s Over | The Party's Over | Sue LP 1039 (Blues for Mister Jimmy), 1965 | 1965 | Soul jazz | `7zksnd4wlKpI4pRWNbT3UB` | [1](https://en.wikipedia.org/wiki/Blues_for_Mister_Jimmy) |
+| Jumpin’ with Symphony Sid | Jumpin' With Symphony Sid | Milestone MCD-9183 (On the Blue Side), 1990 | 1989-04-04 | Soul jazz | `3wIqZXH7f2ld1CiE5MosY4` | [1](https://en.wikipedia.org/wiki/On_the_Blue_Side) |
+| A Taste of Honey | A Taste Of Honey | Sue LP 1033 (Topkapi), 1964 | 1964 | Soul jazz | `2knxelJwLK2P5ckzyefe06` | [1](https://en.wikipedia.org/wiki/Topkapi_album_) |
+| The Glory of Love | The Glory Of Love | Milestone MCD-9183 (On the Blue Side), 1990 | 1989-04-04 | Soul jazz | `1p6E0pa8IhFfptl7L8vwtq` | [1](https://en.wikipedia.org/wiki/On_the_Blue_Side) |
+| Every Day I Have the Blues | Every Day I Have The Blues - Remastered | Solid State SS-18001 (The Big Band), 1966 | 1966 | Swing | `2PsZ8OeQJXQrTqjO1yjA2w` | [1](https://en.wikipedia.org/wiki/The_Big_Band) |
+
+Left out:
+
+- There Will Never Be Another You (Sue LP 1017 (Jimmy McGriff at the Apollo), 1963): there-will-never-be-another-you--jimmy-mcgriff-1963: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Rudolph the Red-Nosed Reindeer (Sue LP 1018 (Christmas with McGriff), 1963): rudolph-the-red-nosed-reindeer--jimmy-mcgriff-1963: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Shiny Stockings (Sue LP 1020 (Jimmy McGriff at the Organ), 1964): shiny-stockings--jimmy-mcgriff-1964: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Georgia on My Mind (Veep VPL 13515 (Where the Action's At!), 1966): georgia-on-my-mind--jimmy-mcgriff-1965: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Goin’ Out of My Head (Veep VPL 13515 (Where the Action's At!), 1966): goin-out-of-my-head--jimmy-mcgriff-1965: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Robbin’s Nest (Veep VPL 13515 (Where the Action's At!), 1966): robbins-nest--jimmy-mcgriff-1965: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- I Cover the Waterfront (Solid State SS-18002 (A Bag Full of Soul), 1966): i-cover-the-waterfront--jimmy-mcgriff-1966: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- See See Rider (Solid State SS-18002 (A Bag Full of Soul), 1966): see-see-rider--jimmy-mcgriff-1966: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Cherry (Solid State SS-18006 (Cherry), 1966): cherry--jimmy-mcgriff-1966: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Watermelon Man (Solid State SS-18006 (Cherry), 1966): watermelon-man--jimmy-mcgriff-1966: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Blue Moon (Solid State SS-18006 (Cherry), 1966): blue-moon--jimmy-mcgriff-1966: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- I Left My Heart in San Francisco (Solid State SS-18006 (Cherry), 1966): i-left-my-heart-in-san-francisco--jimmy-mcgriff-1966: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- The Way You Look Tonight (Solid State SS-18006 (Cherry), 1966): the-way-you-look-tonight--jimmy-mcgriff-1966: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- On the Sunny Side of the Street (Solid State SS-18006 (Cherry), 1966): on-the-sunny-side-of-the-street--jimmy-mcgriff-1966: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Just Friends (Solid State SS-18006 (Cherry), 1966): just-friends--jimmy-mcgriff-1966: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- The Shadow of Your Smile (Solid State SS-18006 (Cherry), 1966): the-shadow-of-your-smile--jimmy-mcgriff-1966: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Days of Wine and Roses (Solid State SS-18030 (I've Got a New Woman), 1967): days-of-wine-and-roses--jimmy-mcgriff-1967: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- You Are My Sunshine (Solid State SS-18030 (I've Got a New Woman), 1967): you-are-my-sunshine--jimmy-mcgriff-1967: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Embraceable You (Solid State SS-18030 (I've Got a New Woman), 1967): embraceable-you--jimmy-mcgriff-1967: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Easter Parade (Solid State SS-18053 (Step 1), 1969): easter-parade--jimmy-mcgriff-1968: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- The Way You Look Tonight (Solid State SS-18063 (The Way You Look Tonight), 1969): the-way-you-look-tonight--jimmy-mcgriff-1969: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Moon River (Solid State SS-18063 (The Way You Look Tonight), 1969): moon-river--jimmy-mcgriff-1969: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- I Want to Talk About You (Solid State SS-18063 (The Way You Look Tonight), 1969): i-want-to-talk-about-you--jimmy-mcgriff-1969: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Laura (Solid State SS-18063 (The Way You Look Tonight), 1969): laura--jimmy-mcgriff-1969: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Satin Doll (Blue Note BST 84375 (Something to Listen To), 1971): satin-doll--jimmy-mcgriff-1970: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Shiny Stockings (Blue Note BST 84375 (Something to Listen To), 1971): shiny-stockings--jimmy-mcgriff-1970: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- C Jam Blues (Blue Note BST 84382 (Black Pearl), 1971): c-jam-blues--jimmy-mcgriff-1971: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Moonglow (Groove Merchant GM 503 (Groove Grease), 1971): moonglow--jimmy-mcgriff-1971: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Red Sails in the Sunset (Groove Merchant GM 503 (Groove Grease), 1971): red-sails-in-the-sunset--jimmy-mcgriff-1971: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Every Day I Have the Blues (Groove Merchant GM 509 (Fly Dude), 1972): every-day-i-have-the-blues--jimmy-mcgriff-1972: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Night Train (JAM 009 (The Groover), 1982): night-train--jimmy-mcgriff-1982: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Since I Fell for You (Milestone M-9116 (Countdown), 1983): since-i-fell-for-you--jimmy-mcgriff-1983: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Shiny Stockings (Milestone M-9116 (Countdown), 1983): shiny-stockings--jimmy-mcgriff-1983: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Jersey Bounce (Milestone M-9126 (Skywalk), 1984): jersey-bounce--jimmy-mcgriff-1984: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- I’m Getting Sentimental Over You (Milestone M-9159 (The Starting Five), 1987): im-getting-sentimental-over-you--jimmy-mcgriff-1986: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Georgia on My Mind (Milestone M-9159 (The Starting Five), 1987): georgia-on-my-mind--jimmy-mcgriff-1986: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Caravan (Milestone MCD-9229 (Road Tested), 1997): caravan--jimmy-mcgriff-1997: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- It Had to Be You (Milestone MCD-9253 (Straight Up), 1998): it-had-to-be-you--jimmy-mcgriff-1998: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Dream (Milestone MCD-9253 (Straight Up), 1998): dream--jimmy-mcgriff-1998: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Oleo (Milestone MCD-9253 (Straight Up), 1998): oleo--jimmy-mcgriff-1998: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- All Blues (Milestone MCD-9312 (Feelin' It), 2001): all-blues--jimmy-mcgriff-2000: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Just in Time (Milestone MCD-9312 (Feelin' It), 2001): just-in-time--jimmy-mcgriff-2000: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Teach Me Tonight (JAM (City Lights), 1981): teach-me-tonight--jimmy-mcgriff-1980: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Moonlight Serenade (JAM (Movin' Upside the Blues), 1982): moonlight-serenade--jimmy-mcgriff-1980: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- The Second Time Around (Milestone M-9146 (Soul Survivors), 1986): the-second-time-around--jimmy-mcgriff-1986: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Stormy Weather (Milestone M-9134 (State of the Art), 1985): stormy-weather-keeps-rainin-all-the-time--jimmy-mcgriff-1985: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- other sides: Other McGriff sides (I've Got a Woman, All About My Girl, Kiko, The Worm, etc.): not in catalog.
+
+## Gene Ammons
+
+- MusicBrainz: https://musicbrainz.org/artist/
+- Notes: Tenor saxophonist (Chicago). Session list from the jazzdisco.org Gene Ammons discography, matched against catalog titles and checked against existing catalog entries (same tune+month skipped). Spotify matched by title, artist and track length; many tracks are on compilations/reissues, with the version chosen by consensus of lengths across Spotify releases. Not in catalog: Ammons' other sessions (Red Top, Blue 'n' Boogie, The Twister, Jug, Hittin' the Jug etc.), Eckstine, Woody Herman and Mingus sideman work, and unissued/broadcast items (Birdland 1951, Ahus Pennies) were skipped. Red Top 1947/1953 skipped: existing catalog entry covers the same Spotify track. Sideman-led Herman/Eckstine sessions excluded. Titles that differ from catalog tunes (Somewhere Along the Way, They Say You're Laughing at Me) rejected. Candidates with no confident session-specific Spotify track are in rejected.
+- Added: 79 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| ’Round Midnight | Round Midnight | Gene Ammons Swinging the Jugg (Deluxe Edition) | 1970-07-23 | Soul jazz | `1xGRafVrra9PWGMgNHF866` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Lover Man (Oh, Where Can You Be?) | Lover Man | In Sweden | 1973-07-14 | Hard bop | `1KkZygGXx5GMckS55u9LWa` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Stella by Starlight | Stella By Starlight | Prestige PRLP 7083 | 1957-01-11 | Hard bop | `3yI7H5kPaVGQvdG51is809` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Autumn Leaves (Les Feuilles Mortes) | Autumn Leaves | We'll Be Together Again | 1961-08-26 | Hard bop | `0WuLJkvh3i25eNgIF9s0TR` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Autumn Leaves (Les Feuilles Mortes) | Autumn Leaves | Boss Tenors: Straight Ahead From Chicago August 1961 | 1961-08-27 | Hard bop | `1SLqQiY2bBUKxRQjYqjNeE` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Willow Weep for Me | Willow Weep For Me | The Gene Ammons Story: Gentle Jug | 1961-01-26 | Soul jazz | `5MqasuevwJ0KdCgdC6IGES` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Willow Weep for Me | Willow Weep For Me | Pacific Jazz PJ-32 (Groovin' with Jug) | 1961-08-15 | Soul jazz | `2Ie749Puk4j41yv5ZQ9qKD` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Sweet Georgia Brown | Sweet Georgia Brown | Live! In Chicago | 1961-08-29 | Soul jazz | `7koooH9hcwfMc3rqYkmSZE` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Lush Life | Lush Life | Prestige P-7862 | 1970-02-02 | Soul jazz | `7EA38UPYUc1yyzSWPOUyHO` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| You Go to My Head | You Go To My Head | Chess LP-1442 | 1950-05-02 | Bebop | `2YhhNVpR3qkUiH9LPuPjRQ` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| You Go to My Head | You Go To My Head | Prestige PR 7369 | 1962-09-05 | Soul jazz | `6fzyklnDJbeMgLh7Fj3NCx` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Satin Doll | Satin Doll | Prestige PRLP 7238 | 1961-11-28 | Soul jazz | `0LzuUGnKSnSG9D24JhqTmW` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Prelude to a Kiss | Prelude To A Kiss | Chess 1450 | 1950-08 | Bebop | `7iWHi4A2wA2gkV0xzoBXZJ` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| There Is No Greater Love | There Is No Greater Love | Boss Tenors: Straight Ahead From Chicago August 1961 | 1961-08-27 | Hard bop | `372QbYnp7oUWhRCplHNlUN` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| But Not for Me | But Not For Me | We'll Be Together Again | 1961-08-26 | Hard bop | `0IW1Fstr9hzjMeRPswwDlc` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Love Is Here to Stay | Love Is Here To Stay | Prestige 916 | 1955-02-08 | Hard bop | `4aVz7XVnoVuqpO2eR2HJhU` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| It Could Happen to You | It Could Happen To You | Live! In Chicago | 1961-08-29 | Soul jazz | `5FhxDhOWFTZOddR84NMKAL` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Skylark | Skylark | The Gene Ammons Story: Gentle Jug | 1962-04-14 | Soul jazz | `59TK4nWOfGaKIHzOi5iavQ` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Someone to Watch Over Me | Someone to Watch over Me | Moodsville MVLP 18 | 1961-01-26 | Soul jazz | `3HSSqRlYLOYA1C8gmTdRXM` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Pennies from Heaven | Pennies From Heaven | Aristocrat 411 | 1950-01-08 | Bebop | `6MYRyf27evqMwyojBivG7y` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Pennies from Heaven | Pennies From Heaven | Prestige LP 7110 | 1957-04-12 | Hard bop | `5Uxum1TJG9t96adQctWRFD` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| It Don’t Mean a Thing (If It Ain’t Got That Swing) | It Don't Mean A Thing (If It Ain't Got That Swing) | Goodbye | 1974-03-18 | Soul jazz | `2v81QrTyvPC553xzeXI6NN` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Things Ain’t What They Used to Be | Things Ain't What They Used To Be | Prestige PRLP 7287 | 1961-06-13 | Mainstream jazz | `0TP7HUBJeG5voTgcvraURR` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Here’s That Rainy Day | Here's That Rainy Day | Prestige PRST 7739 | 1969-11-10 | Soul jazz | `1m0dIj1PvGldkiwJUYzc1l` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| My Foolish Heart | My Foolish Heart | We'll Be Together Again | 1961-08-26 | Hard bop | `1Q0m9sdFfyzh8drcCs58vH` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Undecided | Undecided | Prestige 916 | 1951-11-14 | Bebop | `2fReKCNlVCWEUsUjooTF3W` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Billie’s Bounce | Billie's Bounce | Enja (G) 3093 | 1973-07-14 | Hard bop | `5hzRAm3Cr8JUTt7WUonsIB` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Exactly Like You | Exactly Like You | Prestige 45-189 | 1961-01-27 | Soul jazz | `1WuZWoUTRmWACl01ydXUAi` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Exactly Like You | Exactly Like You | Pacific Jazz CDP 7 92930 2 | 1961-08-15 | Soul jazz | `5b82L1DgCIFIX3SJgQq2Ie` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| It Might As Well Be Spring | It Might As Well Be Spring | Prestige PRLP 7201 | 1958-01-03 | Hard bop | `0vrsVdoPSx6i31eZKruBJK` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Nature Boy | Nature Boy | A Stranger In Town | 1970-02-02 | Soul jazz | `2ZhYSraWLe5DXFhFTNCWln` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| I Remember You | I Remember You | Moodsville MVLP 18 | 1961-01-26 | Soul jazz | `395Ox5RqzISyRlsV7gPa9U` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Goodbye | Goodbye | Chess 1428 | 1950-05-02 | Bebop | `4j07BaLQsVp1XhIVhkY1ir` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Easy to Love | Easy To Love | Prestige PRLP 7192 | 1961-01-27 | Soul jazz | `2zIsG7ehMLGA38fwTnB1iv` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Little Girl Blue | Little Girl Blue | Nice An' Cool | 1961-01-26 | Soul jazz | `2oRA9GzEfSfi8CPjEqoiiZ` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Bye Bye Blackbird | Bye Bye Blackbird | Boss Tenors in Orbit! | 1962-02 | Soul jazz | `4r6LG5QRefokXp57vgzos9` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| But Beautiful | But Beautiful | The Gene Ammons Story: Gentle Jug | 1962-04-14 | Soul jazz | `0o2W8ole71vi8ZOMjocicV` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Old Folks | Old Folks | Young Jug | 1952-03-24 | Bebop | `1vI0LKekwdV23KhWvPGjDT` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Three Little Words | Three Little Words | The Gene Ammons Story: Gentle Jug | 1962-04-14 | Soul jazz | `610VcxK6TGDYO7LpCp2Lrx` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Time on My Hands | Time On My Hands | We'll Be Together Again | 1961-08-26 | Hard bop | `1HWsMyp3ZVHqeFxdvXIzNa` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| The Song Is You | The Song Is You | Prestige PR 7320 | 1961-06-13 | Mainstream jazz | `2BDZCdN2zLYjfbZ3WdqZBC` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| I Can’t Give You Anything but Love | I Can't Give You Anything But Love | Prestige 731 | 1950-06-28 | Bebop | `0myU4TeXLuPxCWlTg79KKs` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Stairway to the Stars (Park Avenue Fantasy) | Stairway To The Stars | United U-164 | 1953-04-15 | Bebop | `5HJ0sQ4lFV4p8j41aSiyRu` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| God Bless the Child | God Bless The Child | Prestige PRST-10058 | 1972-11-01 | Soul jazz | `77ALkZ0veqfUpr93GuHK2p` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| You’d Be So Nice to Come Home To | You'd Be So Nice To Come Home To | The Gene Ammons Story: Gentle Jug | 1962-04-14 | Soul jazz | `7EMis4a0uTQ0pwINwUBgVg` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Makin’ Whoopee | Makin' Whoopee | Late Hour Special | 1961-06-13 | Mainstream jazz | `15h5LUBz1eMHrBxoF4j2Ir` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Where or When | Where Or When | Jug & Dodo | 1962-05-04 | Soul jazz | `1rOaFJO225x8mWkeIq0clx` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Lester Leaps In | Lester Leaps In | Up Tight! | 1961-10-17 | Soul jazz | `5nmB8gJXRTJ98Fa1O3xgPP` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| I’m Beginning to See the Light | I'm Beginning To See The Light | Prestige PR 7445 | 1961-10-17 | Soul jazz | `2pAIITHOMIQIfmBWvgdMwx` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| We’ll Be Together Again | We'll Be Together Again | We'll Be Together Again | 1961-08-26 | Hard bop | `0SEvODofztEUiDC2bgnKRK` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Moten Swing | Moten Swing | Twisting the Jug | 1961-11-28 | Soul jazz | `4jYQl0wDgN6wC8YHYTo4WT` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Lullaby of the Leaves | Lullaby Of The Leaves | Prestige PRLP 7287 | 1961-06-13 | Mainstream jazz | `0Lz0rI8ROEv2KXbhaH0Xlr` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| It’s the Talk of the Town | It's The Talk Of The Town | Prestige PR 7369 | 1962-09-05 | Soul jazz | `4v5db6KeruqfaB05S0k1G8` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| That’s All | That's All | The Big Sound | 1958-01-03 | Hard bop | `4JVgTp4uH33U0liEbuVrqD` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| When the Saints Go Marching In | When The Saints Go Marching In | Prestige 754 | 1951-08-14 | Bebop | `6KVINYEoMzeKyILDNIMHrR` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Falling in Love with Love | Falling In Love With Love | Live! In Chicago | 1961-08-29 | Soul jazz | `5yAT1TPMrAkIXvCG7ISdDs` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Falling in Love with Love | Falling In Love With Love - Take 1 | Jug & Dodo | 1962-05-04 | Soul jazz | `0K9T2NpTkNzaod08fnPX5x` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| The Christmas Song | The Christmas Song - Gene Ammons Cover | The Christmas Collection | 1970-02-02 | Soul jazz | `1OCUkGIAhwI0ZlTWkjtn9z` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Soft Winds | Soft Winds | Late Hour Special | 1962-04-13 | Soul jazz | `7peUzKv8U2W9DwfgqwCXXS` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| This Is Always | This Is Always | Prestige 910 | 1955-02-08 | Hard bop | `1unKALMApR3mYBAiSmUFjZ` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Until the Real Thing Comes Along | Until the Real Thing Comes Along | Prestige 921 | 1951-11-14 | Bebop | `4ILzRW2bOif4fZXdmaLQ8O` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Please Send Me Someone to Love | Please Send Me Someone To Love | Live! In Chicago | 1961-08-29 | Soul jazz | `1wF0Y1MB3VdcMl54V9U6Im` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Born to Be Blue | Born to Be Blue | Prestige PRLP 7238 | 1961-11-28 | Soul jazz | `2xrHxn5LJtpzC1z3ggSgCc` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Blue and Sentimental | Blue And Sentimental | Prestige 741 | 1951-01-16 | Bebop | `6AbmvnoA4wm3mnJ80KowDn` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| When You Wish Upon a Star | When You Wish Upon A Star | Prestige PRLP 7234 | 1962-02-19 | Soul jazz | `4DbvERVyvFHyLPY2JAUIRt` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| It’s You or No One | It's You Or No One | Chess LP-1442 | 1951-05-03 | Bebop | `2xfV6SPooWijSGqK9Jcl9x` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Street of Dreams | Street Of Dreams | United U-137 | 1952-11-18 | Bebop | `7ro4prJsXS1ygCqZQ0xAv0` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Why Was I Born | Why Was I Born? | Boss Tenors In Orbit | 1962-02 | Soul jazz | `0C8AXPHp1w4rTupJbfF05v` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| The Masquerade Is Over | The Masquerade Is Over | Prestige MPP 2514 | 1962-04-27 | Soul jazz | `1kQXlfiDkJ6XawvtrsRh5S` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Blue Room | Blue Room - Remastered | Angel Eyes / Boss Tenor | 1960-06-17 | Soul jazz | `1l7fzhqMqtndjPYAxrTIjc` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| You Better Go Now | You Better Go Now | Prestige MPP 2514 | 1962-04-27 | Soul jazz | `6NEqRTSMZxlku6pjx067k3` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Red Sails in the Sunset | Red Sails In The Sunset | We'll Be Together Again | 1961-08-26 | Hard bop | `3KsyHQXRLWHlPuJ4WhrbZv` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Stuffy | Stuffy | Aristocrat 711 | 1949-02-28 | Bebop | `2Hq9enK1TBbXQ0XfGFm7vO` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| For You | For You | Jug & Dodo | 1962-05-04 | Soul jazz | `0fKIQyTTfhxAfJW2NVAyLI` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| I’ll Walk Alone | I'll Walk Alone | Decca 28094 | 1952-03-24 | Bebop | `4dcaiGiO4Z66FsVCqWN6SZ` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| I Can’t Stop Loving You | I Can't Stop Loving You | Argo 5417 | 1962-05 | Soul jazz | `1HGRZI9LxeBanVwcVxugb2` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Stormy Monday Blues | Stormy Monday Blues | Prestige PRLP 7238 | 1961-11-28 | Soul jazz | `7ckLdqDJoqgJJzZegaTU86` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Fine and Mellow | Fine And Mellow | Fine And Mellow | 1972-10-30 | Soul jazz | `0cLMgLOAaYcjBDFmL7bDEf` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+| Idaho | Idaho | Mercury 8048 | 1947-06-19 | Bebop | `54EVDHbaiQr818vIBsqZ1s` | [1](https://www.jazzdisco.org/gene-ammons/discography/) |
+
+Left out:
+
+- Red Top (Mercury 8048): red-top--gene-ammons-1947: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Red Top (United U-149): red-top--gene-ammons-1953: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- We’ll Be Together Again (Prestige PRLP 7060): well-be-together-again--gene-ammons-1956: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Pennies from Heaven: pennies-from-heaven--gene-ammons-1961: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Canadian Sunset: canadian-sunset--gene-ammons-1961: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Too Marvelous for Words (Prestige PRLP 7275): too-marvelous-for-words--gene-ammons-1961: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Willow Weep for Me (Pacific Jazz PJ-32): willow-weep-for-me--gene-ammons-1961-0815: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Bye Bye Blackbird: bye-bye-blackbird--gene-ammons-sonny-stitt-1961: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- I Can’t Get Started: i-cant-get-started--gene-ammons-1961: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- But Not for Me: but-not-for-me--gene-ammons-1961: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- But Not for Me (Prestige PRLP 7275): but-not-for-me--gene-ammons-1962: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- The Party’s Over: the-partys-over--gene-ammons-1962: duplicate of Spotify track already in catalog
+- Someone to Watch Over Me (Prestige MPP 2514): someone-to-watch-over-me--gene-ammons-1962: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Sweet Lorraine (Prestige P-7862): sweet-lorraine--gene-ammons-1970: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Lover Man: lover-man--gene-ammons-1970: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Polka Dots and Moonbeams (Prestige PRST 10010): polka-dots-and-moonbeams--gene-ammons-dexter-gordon-1970: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Lover Man (Prestige PRCD-24166-2): lover-man--gene-ammons-dexter-gordon-1970: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- I Can’t Get Started: i-cant-get-started--gene-ammons-dexter-gordon-1970: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- My Funny Valentine: my-funny-valentine--gene-ammons-dexter-gordon-1970: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Misty: misty--gene-ammons-dexter-gordon-1970: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Body and Soul (Prestige PRST-10019): body-and-soul--gene-ammons-sonny-stitt-1971: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Just in Time (Prestige PRST-10065): just-in-time--gene-ammons-james-moody-1971: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Work Song: work-song--gene-ammons-james-moody-1971: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Have You Met Miss Jones: have-you-met-miss-jones--gene-ammons-james-moody-1971: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- I’ll Close My Eyes: ill-close-my-eyes--gene-ammons-james-moody-1971: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Strange Fruit (Prestige PRST-10058): strange-fruit--gene-ammons-1972: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- What Are You Doing the Rest of Your Life: what-are-you-doing-the-rest-of-your-life--gene-ammons-1972: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- God Bless the Child: god-bless-the-child--gene-ammons-sonny-stitt-1973: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Autumn in New York: autumn-in-new-york--gene-ammons-sonny-stitt-1973: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Bye Bye Blackbird: bye-bye-blackbird--gene-ammons-sonny-stitt-1973: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Just in Time (Prestige PRCD-11022-2): just-in-time--gene-ammons-sonny-stitt-1973: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- They Can’t Take That Away from Me: they-cant-take-that-away-from-me--gene-ammons-sonny-stitt-1973: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Exactly Like You: exactly-like-you--gene-ammons-sonny-stitt-1973: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Don’t Go to Strangers: dont-go-to-strangers--gene-ammons-sonny-stitt-1973: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Autumn Leaves: autumn-leaves--gene-ammons-sonny-stitt-1973: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Yardbird Suite (Prestige P-10078): yardbird-suite--gene-ammons-1973: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Since I Fell for You: since-i-fell-for-you--gene-ammons-1973: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Sophisticated Lady: sophisticated-lady--gene-ammons-1973: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- There Is No Greater Love: there-is-no-greater-love--gene-ammons-1973: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Polka Dots and Moonbeams: polka-dots-and-moonbeams--gene-ammons-1973: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- Once I Loved: once-i-loved--gene-ammons-1973: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- ’Round Midnight: round-midnight--gene-ammons-1973: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- I’ll Close My Eyes (Prestige P-10100): ill-close-my-eyes--gene-ammons-sonny-stitt-1973: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- For All We Know: for-all-we-know--gene-ammons-sonny-stitt-1973: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- The More I See You: the-more-i-see-you--gene-ammons-sonny-stitt-1973: no confident Spotify match (not found, or only a different session/remake/other artist's version)
+- other sides: Not in catalog: Ammons' other sessions (Red Top, Blue 'n' Boogie, The Twister, Jug, Hittin' the Jug etc.), Eckstine, Woody Herman and Mingus sideman work, and unissued/broadcast items (Birdland 1951, Ahus Pennies) were skipped. Red Top 1947/1953 skipped: existing catalog entry covers the same Spotify track. Sideman-led Herman/Eckstine sessions excluded.
+

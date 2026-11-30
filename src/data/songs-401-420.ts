@@ -432,6 +432,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/A_Jolly_Christmas_from_Frank_Sinatra'],
       },
       {
+        id: 'white-christmas--jimmy-mcgriff-1963',
+        spotifyId: '46juxXBMhaWXCtirrFJGjF',
+        performer: 'Jimmy McGriff',
+        personnel: 'Jimmy McGriff, organ; Rudolph Johnson, tenor sax; Larry Frazier, guitar; Willie "Saint" Jenkins, drums',
+        recorded: '1963',
+        originalRelease: 'Sue LP 1018 (Christmas with McGriff), 1963',
+        genre: 'Soul jazz',
+        style: 'Organ combo, Christmas album',
+        note: 'Wikipedia gives only the recording year for this album; exact session date not found. Spotify: Christmas With McGriff (1963), 3:19.',
+        sources: ['https://en.wikipedia.org/wiki/Christmas_with_McGriff'],
+      },
+      {
         id: 'white-christmas--jimmy-smith-1964',
         spotifyId: '3lWUiy98rt8djwvyDKetm6',
         performer: 'Jimmy Smith with Billy Byers Or Al Cohn Orchestra',

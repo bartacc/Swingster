@@ -667,6 +667,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/oscar-peterson/discography/'],
       },
       {
+        id: 'one-o-clock-jump--jimmy-mcgriff-1990',
+        spotifyId: '2q2z3NKxH8qzWVU3Q3sTtA',
+        performer: 'Jimmy McGriff',
+        personnel: 'Jimmy McGriff, organ',
+        recorded: '1990-03-01',
+        originalRelease: 'Headfirst 9703 (You Ought to Think About Me), 1990',
+        genre: 'Soul jazz',
+        style: 'Organ combo',
+        note: 'Spotify: Down At Sunset Sound (2005), 7:11.',
+        sources: ['https://en.wikipedia.org/wiki/You_Ought_to_Think_About_Me'],
+      },
+      {
         id: 'one-o-clock-jump--solomon-douglas-swingtet-2009',
         spotifyId: '2Py0gxnY9zoLpHPQCpja1H',
         performer: 'The Solomon Douglas Swingtet',

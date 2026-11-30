@@ -770,6 +770,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/People_(Barbra_Streisand_song)'],
       },
       {
+        id: 'people--jimmy-mcgriff-1964',
+        spotifyId: '6eCtewakueEx6bx8f57zXQ',
+        performer: 'Jimmy McGriff',
+        personnel: 'Jimmy McGriff, organ; orchestra arranged by Fred Norman',
+        recorded: '1964',
+        originalRelease: 'Sue LP 1033 (Topkapi), 1964',
+        genre: 'Soul jazz',
+        style: 'Organ with orchestra',
+        note: 'Wikipedia gives only the recording year for this album; exact session date not found. Spotify: Topkapi (1964), 2:32.',
+        sources: ['https://en.wikipedia.org/wiki/Topkapi_album_'],
+      },
+      {
         id: 'people--ella-fitzgerald-1964',
         spotifyId: '4p9n5ztW6TB24Onz7HISUW',
         performer: 'Ella Fitzgerald',

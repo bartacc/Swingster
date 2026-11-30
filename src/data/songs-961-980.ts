@@ -1346,6 +1346,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzstandards.com/compositions-9/everydayihavetheblues.htm'],
       },
       {
+        id: 'every-day-i-have-the-blues--jimmy-mcgriff-1966',
+        spotifyId: '2PsZ8OeQJXQrTqjO1yjA2w',
+        performer: 'Jimmy McGriff',
+        personnel: 'Jimmy McGriff, organ; big band with Jimmy Nottingham, Joe Newman, J.J. Johnson, Jerome Richardson, Frank Wess, Budd Johnson, Frank Foster, Seldon Powell and others',
+        recorded: '1966',
+        originalRelease: 'Solid State SS-18001 (The Big Band), 1966',
+        genre: 'Swing',
+        style: 'Organ with Basie-style big band',
+        note: 'Wikipedia gives only the recording year for this album; exact session date not found. Spotify: The Big Band: A Tribute To Basie (2006), 4:04.',
+        sources: ['https://en.wikipedia.org/wiki/The_Big_Band'],
+      },
+      {
         id: 'every-day-i-have-the-blues--billy-stewart-1967',
         spotifyId: '0meoILCmRNg2fsIv6iGkmR',
         performer: 'Billy Stewart',

@@ -317,6 +317,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzarcheology.com/artists/illinois_jacquet.pdf', 'https://en.wikipedia.org/wiki/Desert_Winds'],
       },
       {
+        id: 'canadian-sunset--jimmy-mcgriff-1971',
+        spotifyId: '0pXg7rxKduKjfwmRFdF4vB',
+        performer: 'Jimmy McGriff',
+        personnel: 'Jimmy McGriff, organ; Murray Watson, trumpet; Cliff Davis, tenor sax, flute; Johnny Beard, baritone sax; Horace Ott, electric piano; Everett Barksdale, Wayne Bennett, guitar; Richard Davis, bass; Marion Booker, drums',
+        recorded: '1971',
+        originalRelease: 'Groove Merchant GM 503 (Groove Grease), 1971',
+        genre: 'Soul jazz',
+        style: 'Funky organ with horns',
+        note: 'Wikipedia gives only the recording year for this album; exact session date not found. Spotify: Groove Grease (2024 Remastered Version) (1971), 3:27.',
+        sources: ['https://en.wikipedia.org/wiki/Groove_Grease'],
+      },
+      {
         id: 'canadian-sunset--cedar-walton-1976',
         spotifyId: '2yiGDMQieeW6tEkEj3X84R',
         performer: 'Cedar Walton',

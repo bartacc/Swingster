@@ -169,6 +169,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/All_of_Me_(Eddie_%22Lockjaw%22_Davis_album)'],
       },
       {
+        id: 'i-only-have-eyes-for-you--jimmy-mcgriff-1997',
+        spotifyId: '3NvnfEKUwDt8xljdNR6RiY',
+        performer: 'Jimmy McGriff and Hank Crawford',
+        personnel: 'Jimmy McGriff, organ; Hank Crawford, alto sax',
+        recorded: '1997-06-30',
+        originalRelease: 'Milestone MCD-9229 (Road Tested), 1997',
+        genre: 'Soul jazz',
+        style: 'Organ and alto sax combo',
+        note: 'Spotify: Road Tested (1997), 4:50.',
+        sources: ['https://en.wikipedia.org/wiki/Road_Tested_Hank_Crawford_and_Jimmy_McGriff_album_'],
+      },
+      {
         id: 'i-only-have-eyes-for-you--rene-marie-2001',
         spotifyId: '6lkuW7MIZv8seH5336CCsj',
         performer: 'René Marie',
