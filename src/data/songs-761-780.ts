@@ -900,6 +900,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Down_Home_(Zoot_Sims_album)'],
       },
       {
+        id: 'jive-at-five--sackville-all-stars-1981',
+        spotifyId: '5776jwsHpFmTSCEzt7xWRp',
+        performer: 'Sackville All Stars (with Jay McShann)',
+        recorded: '1981-06-10',
+        location: 'McClear Place Studios, Toronto',
+        originalRelease: 'Sackville 3028 Saturday Night Function, 1981',
+        genre: 'Mainstream jazz',
+        style: 'All-star mainstream septet date, Sackville house band',
+        note: 'Date from MusicBrainz. Credited to the Sackville All Stars; MusicBrainz also credits Jay McShann, Buddy Tate and Jim Galloway. Individual personnel not checked. Length 6:28 vs 6:25.',
+        sources: ['https://musicbrainz.org/artist/3043ab78-07a1-4a2a-9528-c873ceddba94', 'https://en.wikipedia.org/wiki/Saturday_Night_Function'],
+      },
+      {
         id: 'jive-at-five--swing-shouters-2017',
         spotifyId: '1TgZ58cSdz5Bbg2gdG9vW4',
         performer: 'Swing Shouters',

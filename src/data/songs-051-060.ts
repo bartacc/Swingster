@@ -820,6 +820,18 @@ export const songs: Song[] = [
         sources: [CJS('on-the-sunny-side-of-the-street')],
       },
       {
+        id: 'on-the-sunny-side-of-the-street--jay-mcshann-ralph-sutton-1989',
+        spotifyId: '7o7xea0NUiTvVRVWe47Rpf',
+        performer: 'Ralph Sutton and Jay McShann',
+        personnel: 'Ralph Sutton, piano; Jay McShann, piano',
+        recorded: '1989',
+        originalRelease: 'Chiaroscuro CRD, 1989 (Last of the Whorehouse Piano Players)',
+        genre: 'Mainstream jazz',
+        style: 'Two-piano duet',
+        note: 'Year only (Wikipedia). Length 5:25 equals MusicBrainz.',
+        sources: ['https://en.wikipedia.org/wiki/The_Last_of_the_Whorehouse_Piano_Players', 'https://musicbrainz.org/artist/3043ab78-07a1-4a2a-9528-c873ceddba94'],
+      },
+      {
         id: 'on-the-sunny-side-of-the-street--diana-krall-1992',
         spotifyId: '3FWm6kktV9vHumE31TRkZV',
         performer: 'Diana Krall',

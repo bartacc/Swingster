@@ -623,6 +623,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/My_Kind_of_Blues_(Sam_Cooke_album)'],
       },
       {
+        id: 'dont-get-around-much-anymore--jay-mcshann-1978',
+        spotifyId: '5gCfCYCPOZiZtbdn6ICzgc',
+        performer: 'Jay McShann',
+        personnel: 'Jay McShann, piano; Don Thompson, bass',
+        recorded: '1978',
+        originalRelease: 'Sackville 3021 Kansas City Hustle, 1978 (reissued on Solos & Duets)',
+        genre: 'Mainstream jazz',
+        style: 'Piano with bass, small-group standard',
+        note: 'Spotify credits Don Thompson because the Solos & Duets CD combines the Sackville solo and duo albums. Year only (Wikipedia: recorded 1978). Personnel per Spotify credit. Length 4:49.',
+        sources: ['https://en.wikipedia.org/wiki/Kansas_City_Hustle_(album)', 'https://musicbrainz.org/artist/3043ab78-07a1-4a2a-9528-c873ceddba94'],
+      },
+      {
         id: 'dont-get-around-much-anymore--hot-sugar-2017',
         spotifyId: '3poQwb40nasqen0ASglQzy',
         performer: 'Hot Sugar Band',

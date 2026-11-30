@@ -603,6 +603,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Am_I_Blue_(album)'],
       },
       {
+        id: 'am-i-blue--jay-mcshann-ralph-sutton-1979',
+        spotifyId: '4twe8O67v8eNvXFB9jhO5x',
+        performer: 'Ralph Sutton and Jay McShann',
+        personnel: 'Ralph Sutton, piano; Jay McShann, piano',
+        recorded: '1979',
+        originalRelease: 'Chaz Jazz CJ-103/104, 1979 (Chiaroscuro CD: Last of the Whorehouse Piano Players, The Original Sessions)',
+        genre: 'Mainstream jazz',
+        style: 'Two-piano duet',
+        note: 'Year only (Wikipedia). Spotify album "Last of the Whorehouse Piano Players" (1979); length 6:36 vs 6:30-6:33 on MusicBrainz versions of the Original Sessions.',
+        sources: ['https://en.wikipedia.org/wiki/The_Last_of_the_Whorehouse_Piano_Players', 'https://musicbrainz.org/artist/3043ab78-07a1-4a2a-9528-c873ceddba94'],
+      },
+      {
         id: 'am-i-blue--naomi-2019',
         spotifyId: '0SBxrrQyJOyELI7IG5upZ6',
         performer: 'Naomi & Her Handsome Devils',

@@ -1458,6 +1458,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Now!_(Sonny_Stitt_album)'],
       },
       {
+        id: 'please-dont-talk-about-me-when-im-gone--jay-mcshann-ralph-sutton-1979',
+        spotifyId: '6LYlOrhl77OkAzJh4xjBEY',
+        performer: 'Ralph Sutton and Jay McShann',
+        personnel: 'Ralph Sutton, piano; Jay McShann, piano',
+        recorded: '1979',
+        originalRelease: 'Chaz Jazz CJ-103/104, 1979 (Chiaroscuro CD: Last of the Whorehouse Piano Players, The Original Sessions)',
+        genre: 'Mainstream jazz',
+        style: 'Two-piano duet',
+        note: 'Year only (Wikipedia). Spotify album "Last of the Whorehouse Piano Players" (1979); length 4:31 vs 4:25 on MusicBrainz versions of the Original Sessions.',
+        sources: ['https://en.wikipedia.org/wiki/The_Last_of_the_Whorehouse_Piano_Players', 'https://musicbrainz.org/artist/3043ab78-07a1-4a2a-9528-c873ceddba94'],
+      },
+      {
         id: 'please-dont-talk-about-me-when-im-gone--naomi-2019',
         spotifyId: '4EilaMopUFGtQTTXsjdqEP',
         performer: 'Naomi & Her Handsome Devils',

@@ -1490,6 +1490,18 @@ export const songs: Song[] = [
         note: 'Recorded live in Cologne.',
         sources: [CJS('smoke-gets-in-your-eyes')],
       },
+      {
+        id: 'smoke-gets-in-your-eyes--jay-mcshann-1992',
+        spotifyId: '3UmMzC4lKHX9clM9ocBDfH',
+        performer: 'Jay McShann',
+        recorded: '1992-09-16',
+        location: 'New York City',
+        originalRelease: 'Chiaroscuro CRD-320 Some Blues, 1993',
+        genre: 'Mainstream jazz',
+        style: 'Jazz-blues piano and vocal with small group',
+        note: 'Date and place per Wikipedia track-session listing for Some Blues (the album mixes sessions of 1990 and 1992). Length 5:13 equals MusicBrainz.',
+        sources: ['https://en.wikipedia.org/wiki/Some_Blues_(Jay_McShann_album)', 'https://musicbrainz.org/artist/3043ab78-07a1-4a2a-9528-c873ceddba94'],
+      },
     ],
   },
 
