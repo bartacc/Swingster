@@ -1,42 +1,28 @@
 # R&B / jump blues / soul jazz: remaining work
 
-Status on 2026-11-26, when work was paused for the week (the weekly Claude usage limit was nearly reached).
-See [`rhythm-and-blues-research.md`](rhythm-and-blues-research.md) for the artist list and genre rules, and
-[`rhythm-and-blues-artists.md`](rhythm-and-blues-artists.md) for what was added and what was left out per artist.
+Status on 2026-11-30. See [`rhythm-and-blues-research.md`](rhythm-and-blues-research.md) for the artist list
+and genre rules, and [`rhythm-and-blues-artists.md`](rhythm-and-blues-artists.md) for what was added and what
+was left out per artist. When an artist is complete, its leftover "not searched" notes are removed.
 
 ## Done
 
-About 670 recordings added on branch `claude/clever-johnson-fmmzus` (last commit `dab817e`, all pushed):
-
-- The first 14 artists (Louis Prima, Lloyd Glenn, Sam Cooke, Louis Jordan, Buddy Johnson, Joe Liggins, Sammy
-  Price, Carrie Smith, Ray Charles, Roy Milton, Roy Brown, B. B. King, Earl Bostic, Big Joe Turner): done,
-  including a follow-up pass on the tunes first skipped for the Spotify budget. ~266 recordings.
-- From the 80 further artists:
-  - **Jimmy Smith**: done, 147 recordings.
-  - **Shirley Scott**: done, 93.
-  - **Eddie "Lockjaw" Davis**: done, 130.
-  - **Hot Lips Page**: done, 11 (one tune left unsearched).
-  - **Illinois Jacquet**: partly done, 26 so far.
-  - **Jay McShann**: partly done, 10 so far.
-  - **Arnett Cobb**: researched only, none added yet.
+- The first 14 artists (Louis Prima … Big Joe Turner).
+- From the further artists: Jimmy Smith, Shirley Scott, Eddie "Lockjaw" Davis, Illinois Jacquet, Arnett Cobb,
+  Jay McShann, Hot Lips Page, Jimmy McGriff, Gene Ammons.
 
 ## Left to do
 
-1. **Finish the three partly done artists.** Only the Spotify step is missing: the candidates are already
-   researched and dated. They are saved in [`pending-spotify/`](pending-spotify/):
-   - Jay McShann: ~76 candidates (`jay-mcshann.json`; query lines 27–101 of `jay-mcshann-queries.txt`).
-   - Illinois Jacquet: ~26 unsearched query lines (`illinois-jacquet-queries.txt` minus the keys listed in
-     `illinois-jacquet-queries-done.txt`). These include Bosses of the Ballad, Go Power! and the 1968–69 Prestige tunes.
-   - Arnett Cobb: 16 dated candidates (`arnett-cobb.json`, all "not searched").
-   - Hot Lips Page: one tune (`hot-lips-page.json`).
-2. **The other 73 artists** from "Artists to add next": 19 High, 25 Medium and 30 Low priority (minus those above),
-   plus the not-scanned four (Wild Bill Davis, The Orioles, Little Jimmy Scott, The Mighty Blue Kings).
-   Next in order: Jimmy McGriff, Gene Ammons, Hank Crawford, Willis Jackson, Helen Humes, David "Fathead"
-   Newman, Jack McDuff, Lionel Hampton, Jimmy Rushing, Bill Doggett, Stanley Turrentine, …
-3. **Verify the newer Spotify ids** with `npm run tracks:verify`: everything added after the first 192
-   recordings, i.e. the follow-up passes and all the further artists (~480 recordings). This is cheap when
-   the tracks are cached.
-4. **Tidy `rhythm-and-blues-artists.md`**: move each "(follow-up pass)" section next to the artist's first section.
+1. **A few unsearched tunes of finished artists** (Spotify was blocked; dated, only the search is missing):
+   Ray Charles (Cry Me a River, I Cried for You, Willow Weep for Me, I Want to Talk About You, Without a Song),
+   B. B. King (Auld Lang Syne) and Louis Prima (Lazy River, Sing, Sing, Sing from 1936).
+2. **In progress:** Hank Crawford, David "Fathead" Newman, Willis Jackson, Jack McDuff.
+3. **The remaining further artists** from "Artists to add next", in priority order: Helen Humes, Lionel Hampton,
+   Jimmy Rushing, Bill Doggett, Stanley Turrentine, Tiny Grimes, Sam "The Man" Taylor, Eddie "Cleanhead" Vinson,
+   Nat King Cole Trio, Nellie Lutcher, Ruth Brown, Dinah Washington, then the Medium and Low lists and the
+   not-scanned four (Wild Bill Davis, The Orioles, Little Jimmy Scott, The Mighty Blue Kings).
+4. **Verify the newer Spotify ids** with `npm run tracks:verify` (everything added after the first 192
+   recordings). Cheap when the tracks are cached.
+5. **Tidy `rhythm-and-blues-artists.md`**: move each "(follow-up pass)" section next to the artist's first section.
 
 ## How long it will take
 
@@ -55,7 +41,7 @@ The two limits are Spotify's quota and the Claude usage limit, not wall-clock wo
 
 ## How to resume
 
-- Copies of the agents' brief and helper scripts are in [`pending-spotify/`](pending-spotify/):
+- Copies of the agents' brief and helper scripts are in [`scripts/rnb-research/`](../scripts/rnb-research/):
   - `BRIEF.md`: the agents' instructions.
   - `merge.mjs`: inserts a results file into `src/data` in date order and prints the Markdown section.
   - `existing-for.mts`: lists the catalog recordings that match a performer.
