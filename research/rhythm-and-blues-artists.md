@@ -2496,3 +2496,136 @@ Left out:
 - For You My Love / Can I Come In for a Second (with Nat King Cole, 1950-01-05) (Capitol 847): not in catalog
 - I Want to Be Near You (1951) (Capitol): not in catalog
 
+## Ruth Brown
+
+- MusicBrainz: https://musicbrainz.org/artist/948137e5-783e-4386-bd7c-a56c2666d1e2
+- Notes: Atlantic's R&B hits are mostly not catalog tunes. Candidates came from the MusicBrainz recording list matched to the catalog, plus Wikipedia album pages for Late Date with Ruth Brown (recorded Jan 27, Feb 2 and 5, 1959, personnel from that page), Ruth Brown '65, the Thad Jones/Mel Lewis album and Blues on Broadway. No online Atlantic session discography with per-track dates was found, so the Late Date tracks carry only the year and Blues on Broadway carries its release year (dateIsRelease). Late Date is classed Vocal jazz (pop-jazz standards with orchestra); Blues on Broadway Rhythm and blues. Blues on Broadway track lengths (5:36-9:32) are long, album as released.
+- Added: 13 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| St. Louis Blues | St. Louis Blues | Fantasy, Blues on Broadway, 1989 | 1989 (release) | Rhythm and blues | `6Sdy5a0bePe6OT6iATicNZ` | [1](https://en.wikipedia.org/wiki/Ruth_Brown) [2](https://musicbrainz.org/artist/948137e5-783e-4386-bd7c-a56c2666d1e2) |
+| It Could Happen to You | It Could Happen to You | Atlantic 1308, 1959 | 1959 | Vocal jazz | `4vOfJpJwsTj08oQkx6Quu8` | [1](https://en.wikipedia.org/wiki/Late_Date_with_Ruth_Brown) |
+| You’d Be So Nice to Come Home To | You'd Be So Nice to Come Home To | Atlantic 1308, 1959 | 1959 | Vocal jazz | `4J0MlKd90M2xNuT3tUAmOD` | [1](https://en.wikipedia.org/wiki/Late_Date_with_Ruth_Brown) |
+| I’m Beginning to See the Light | I'm Beginning to See the Light | Atlantic 1308, 1959 | 1959 | Vocal jazz | `49CNw4XwM57VO57jc7BMZQ` | [1](https://en.wikipedia.org/wiki/Late_Date_with_Ruth_Brown) |
+| You and the Night and the Music | You and the Night and the Music | Atlantic 1308, 1959 | 1959 | Vocal jazz | `1K3ryRGW6kEfF1mNnKlAD7` | [1](https://en.wikipedia.org/wiki/Late_Date_with_Ruth_Brown) |
+| We’ll Be Together Again | We'll Be Together Again | Atlantic 1308, 1959 | 1959 | Vocal jazz | `7sFWQ1rt9kovNfMymBxItC` | [1](https://en.wikipedia.org/wiki/Late_Date_with_Ruth_Brown) |
+| I Loves You Porgy | I Loves You, Porgy | Atlantic 1308, 1959 | 1959 | Vocal jazz | `5ldb1kiaZ2Fi7ozi3USgBi` | [1](https://en.wikipedia.org/wiki/Late_Date_with_Ruth_Brown) |
+| Good Morning Heartache | Good Morning, Heartache | Fantasy, Blues on Broadway, 1989 | 1989 (release) | Rhythm and blues | `6Q74vgvJnaE1UjfpZTR5H2` | [1](https://en.wikipedia.org/wiki/Ruth_Brown) [2](https://musicbrainz.org/artist/948137e5-783e-4386-bd7c-a56c2666d1e2) |
+| Bewitched | Bewitched, Bothered and Bewildered | Atlantic 1308, 1959 | 1959 | Vocal jazz | `7GwhhVDsMcSLdq3cPH6fVu` | [1](https://en.wikipedia.org/wiki/Late_Date_with_Ruth_Brown) |
+| I’m Just a Lucky So and So | I'm Just a Lucky so and So | Atlantic 1308, 1959 | 1959 | Vocal jazz | `3XBDOerblcCvFN7nmDFPVm` | [1](https://en.wikipedia.org/wiki/Late_Date_with_Ruth_Brown) |
+| Am I Blue | Am I Blue | Fantasy, Blues on Broadway, 1989 | 1989 (release) | Rhythm and blues | `2Ye9FFCRYm8YQi7zgKjcP1` | [1](https://en.wikipedia.org/wiki/Ruth_Brown) [2](https://musicbrainz.org/artist/948137e5-783e-4386-bd7c-a56c2666d1e2) |
+| Let’s Face the Music and Dance | Let's Face the Music and Dance | Atlantic 1308, 1959 | 1959 | Vocal jazz | `5zmPaBmHIDrYCZoaUZ2zK0` | [1](https://en.wikipedia.org/wiki/Late_Date_with_Ruth_Brown) |
+| Nobody Knows You When You’re Down and Out | Nobody Knows You When You're Down And Out | Fantasy, Blues on Broadway, 1989 | 1989 (release) | Rhythm and blues | `2NxJrGY4FTJXRO6m0HEEff` | [1](https://en.wikipedia.org/wiki/Ruth_Brown) [2](https://musicbrainz.org/artist/948137e5-783e-4386-bd7c-a56c2666d1e2) |
+
+Left out:
+
+- Black Coffee, Bye Bye Blackbird, Sonny Boy, Trouble in Mind (Thad Jones/Mel Lewis feat. Miss Ruth Brown, Solid State, June-July 1968) (Solid State SS-18041): Dated (June-July 1968, Wikipedia) but no Spotify result for the album
+- Here's That Rainy Day (Ruth Brown '65, Mainstream, Dec 1964) (Mainstream 56034): Only a 1972 version found on Spotify; the Mainstream album not found
+- Fine and Mellow / Don't Get Around Much Anymore (Fantasy, 1991) (Fantasy): Not on Spotify under Ruth Brown (search returned other artists)
+- Sentimental Journey (Atlantic, 1950) (Atlantic 876): Not searched: no session date found (undated)
+- I'm Just a Lucky So and So (Blues on Broadway, 1989) (Fantasy): Later remake of a catalog tune she already recorded in 1959; not added (5:49 extended)
+- Later catalog tunes on Songs of My Life (1993), R+B=Ruth Brown (1997), Black Is Brown (1969), Along Comes Ruth (1962) (e.g. Stormy Weather, Skylark, Since I Fell for You, Yesterday, Deep River): Not searched: no session dates found and tokens saved; only album release years known
+- Existing: Happiness Is a Thing Called Joe (1949-09-18) (Atlantic): Already in the catalog
+- Other Atlantic R&B sides (Teardrops from My Eyes, 5-10-15 Hours, Mama He Treats Your Daughter Mean, Lucky Lips, etc.): not in catalog
+
+## Dinah Washington
+
+- MusicBrainz: https://musicbrainz.org/artist/d385947d-c00d-4311-9cf1-a032a1d4040b
+- Notes: Dates are session dates from the jazzdisco.org Mercury discography year pages (1946-1961) cross-checked with Wikipedia album pages (Dinah Jams, For Those in Love, The Swingin' Miss D, Sings Fats Waller, Sings Bessie Smith, What a Diff'rence, Unforgettable, Tears and Laughter). Candidate tunes were found by matching the MusicBrainz recording list and the jazzdisco sessions against the catalog titles, then skipping tunes already in the catalog by Washington (only different sessions of the same tune were added: Ain't Misbehavin', Since I Fell for You, Am I Blue, Blue Skies, Stormy Weather, Trouble in Mind, Time After Time). Genre: 1946-53 Mercury R&B-era sides are Rhythm and blues, the EmArcy/Mercury jazz and orchestra albums Vocal jazz (consistent with the existing catalog, which uses Vocal jazz for her 1951-1963 recordings). Dinah Jams takes are credited 'Live' by Spotify (existing catalog entries use them too); Wikipedia dates the album August 15, 1954, jazzdisco August 14. Mid-1959 and January 1961 sessions are only dated to the month/year as sources agree. Personnel not added in bulk.
+- Added: 76 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Summertime | Summertime - Live In Los Angeles, 1954 | EmArcy MG-36000, 1955 | 1954-08-14 | Vocal jazz | `1Iiinz5EjRkU9TGY74YNLe` | [1](https://www.jazzdisco.org/mercury-records/discography-1954/) [2](https://en.wikipedia.org/wiki/Dinah_Jams) |
+| I Can’t Get Started (with You) | I Can't Get Started With You | Mercury 2052, 1946 | 1946-01-14 | Rhythm and blues | `4OjruGB2QTnbk9Eq5hJuPx` | [1](https://www.jazzdisco.org/mercury-records/discography-1946/) |
+| Star Dust | Stardust | Mercury MG-20601, 1960 | 1960-10 | Vocal jazz | `7auidy63VscuwuqpAt5vap` | [1](https://www.jazzdisco.org/mercury-records/discography-1960/) |
+| Honeysuckle Rose | Honeysuckle Rose | EmArcy MG-36104/MG-36113, 1957 | 1957-10-01 | Vocal jazz | `4T1xNd3MXsaxvgNOW9Rw7q` | [1](https://www.jazzdisco.org/mercury-records/discography-1957/) [2](https://en.wikipedia.org/wiki/Dinah_Washington_Sings_Fats_Waller) |
+| Caravan | Caravan | EmArcy MG-36104, 1957 | 1956-12-04 | Vocal jazz | `36kvHxMuFG0yUaGhRgsTIi` | [1](https://www.jazzdisco.org/mercury-records/discography-1956/) [2](https://en.wikipedia.org/wiki/The_Swingin%27_Miss_%22D%22) |
+| The Man I Love | The Man I Love | Mercury 1946 | 1946-04-06 | Rhythm and blues | `6F49F0JnuCLs0kzJChUCr9` | [1](https://www.jazzdisco.org/mercury-records/discography-1946/) |
+| Embraceable You | Embraceable You | Mercury 2053, 1946 | 1946-01-14 | Rhythm and blues | `62ufGd9XGknZHhpdFmeEP6` | [1](https://www.jazzdisco.org/mercury-records/discography-1946/) [2](https://en.wikipedia.org/wiki/Music_for_a_First_Love) |
+| On Green Dolphin Street | On Green Dolphin Street | Mercury 1961 | 1961-01 | Vocal jazz | `3yhwtjTCCVtFYczeTIjJd6` | [1](https://www.jazzdisco.org/mercury-records/discography-1961/) |
+| I’ll Remember April | I'll Remember April - Live In Los Angeles, 1954 | EmArcy MG-36000, 1955 | 1954-08-14 | Vocal jazz | `3ZhixXazJ98H1HDbqononE` | [1](https://www.jazzdisco.org/mercury-records/discography-1954/) [2](https://en.wikipedia.org/wiki/Dinah_Jams) |
+| Ain’t Misbehavin’ | Ain't Misbehavin' | EmArcy MG-36113, 1957 | 1957-10-01 | Vocal jazz | `3neHnSaBW3wVRBCbUEZnb3` | [1](https://www.jazzdisco.org/mercury-records/discography-1957/) [2](https://en.wikipedia.org/wiki/Dinah_Washington_Sings_Fats_Waller) |
+| Ain’t Misbehavin’ | Ain't Misbehavin' | Mercury 8072, 1947 | 1947-11-13 | Rhythm and blues | `4MxMHGwV4KVAkqtH0JpXhC` | [1](https://www.jazzdisco.org/mercury-records/discography-1947/) |
+| You Go to My Head | You Go To My Head - Live In Los Angeles, 1954 | EmArcy MG-36000 (Dinah Jams), 1955 | 1954-08-14 | Vocal jazz | `3nq2gGU1fHMCLJZUHpWeoJ` | [1](https://www.jazzdisco.org/mercury-records/discography-1954/) [2](https://en.wikipedia.org/wiki/Dinah_Jams) |
+| How Deep Is the Ocean? | How Deep Is The Ocean | Mercury 8192, 1949 | 1949-03-04 | Rhythm and blues | `2C0VRRmI20RYBgMZYYWzoC` | [1](https://www.jazzdisco.org/mercury-records/discography-1949/) [2](https://en.wikipedia.org/wiki/Music_for_a_First_Love) |
+| Come Rain or Come Shine | Come Rain Or Come Shine - Live In Los Angeles, 1954 | EmArcy MG-36000, 1955 | 1954-08-14 | Vocal jazz | `6chFIWizBwFK0AF3cGDkzS` | [1](https://www.jazzdisco.org/mercury-records/discography-1954/) [2](https://en.wikipedia.org/wiki/Dinah_Jams) |
+| But Not for Me | But Not For Me | EmArcy MG-36104, 1957 | 1956-12-05 | Vocal jazz | `0CAPuwf3bqnnazuGcEVNFw` | [1](https://www.jazzdisco.org/mercury-records/discography-1956/) [2](https://en.wikipedia.org/wiki/The_Swingin%27_Miss_%22D%22) |
+| Perdido | Perdido | EmArcy MG-36104, 1957 | 1956-12-04 | Vocal jazz | `6BAfOVVyWzowDb65uk8cTJ` | [1](https://www.jazzdisco.org/mercury-records/discography-1956/) [2](https://en.wikipedia.org/wiki/The_Swingin%27_Miss_%22D%22) |
+| Darn That Dream | Darn That Dream - Live In Los Angeles, 1954 | EmArcy MG-36002/MG-36000, 1955 | 1954-08-14 | Vocal jazz | `6BLqrmuRTePFJEbmSNCilF` | [1](https://www.jazzdisco.org/mercury-records/discography-1954/) [2](https://en.wikipedia.org/wiki/Dinah_Jams) |
+| Easy Living | Easy Living | EmArcy MG-36011, 1955 | 1955-03-16 | Vocal jazz | `2huX3nzw7aXCaaXiO9kbmu` | [1](https://www.jazzdisco.org/mercury-records/discography-1955/) [2](https://en.wikipedia.org/wiki/For_Those_in_Love) |
+| Pennies from Heaven | Pennies From Heaven | EmArcy MG-36028, 1955 | 1953-06-17 | Vocal jazz | `5vcrFjeATrWdz17eS9y5Ni` | [1](https://www.jazzdisco.org/mercury-records/discography-1953/) [2](https://en.wikipedia.org/wiki/After_Hours_with_Miss_%22D%22) |
+| A Foggy Day | A Foggy Day | EmArcy MG-36028, 1955 | 1954-06-15 | Vocal jazz | `3XItwGNUl66rCQIMgfWlud` | [1](https://www.jazzdisco.org/mercury-records/discography-1954/) [2](https://en.wikipedia.org/wiki/After_Hours_with_Miss_%22D%22) |
+| Alone Together | Alone Together - Live In Los Angeles, 1954 | EmArcy MG-36000, 1955 | 1954-08-14 | Vocal jazz | `4HlExD28WJebmaR8KZxOkT` | [1](https://www.jazzdisco.org/mercury-records/discography-1954/) [2](https://en.wikipedia.org/wiki/Dinah_Jams) |
+| Don’t Get Around Much Anymore | Don't Get Around Much Anymore | Mercury 1953 | 1953 | Rhythm and blues | `0GHZbukqldy31Ja3NVYBeF` | [1](https://www.jazzdisco.org/mercury-records/discography-1953/) |
+| Stormy Weather (Keeps Rainin’ All the Time) | Stormy Weather | Mercury 1961 | 1961-01 | Vocal jazz | `28YCU6CiHZbapvmZyjrWpy` | [1](https://www.jazzdisco.org/mercury-records/discography-1961/) |
+| Stormy Weather (Keeps Rainin’ All the Time) | Stormy Weather | Mercury 5906, 1952 | 1952-03-24 | Rhythm and blues | `5UDs61eJo7V0ttLf2Gx7oj` | [1](https://www.jazzdisco.org/mercury-records/discography-1952/) |
+| I Thought About You | I Thought About You | Mercury MG-20479, 1959 | 1959-08 | Vocal jazz | `0Lr4NSIlDOKcZWwMOPcxGT` | [1](https://www.jazzdisco.org/mercury-records/discography-1959/) [2](https://en.wikipedia.org/wiki/What_a_Diff%27rence_a_Day_Makes!) |
+| I Remember You | I Remember You | Mercury MG-20479, 1959 | 1959 | Vocal jazz | `51eHJowrQJk9Xbmdm7PFsL` | [1](https://www.jazzdisco.org/mercury-records/discography-1959/) [2](https://en.wikipedia.org/wiki/What_a_Diff%27rence_a_Day_Makes!) |
+| This Can’t Be Love | This Can't Be Love | EmArcy MG-36011, 1955 | 1955-03-16 | Vocal jazz | `24Pg0uAOcwG0pCEdyOHpN8` | [1](https://www.jazzdisco.org/mercury-records/discography-1955/) [2](https://en.wikipedia.org/wiki/For_Those_in_Love) |
+| Blue Skies | Blue Skies | EmArcy MG-36028, 1955 | 1954-06-15 | Vocal jazz | `39gWXrOVj9wG26BrKJXQl7` | [1](https://www.jazzdisco.org/mercury-records/discography-1954/) [2](https://en.wikipedia.org/wiki/After_Hours_with_Miss_%22D%22) |
+| Blue Skies | Blue Skies | Mercury 1961 | 1961-01 | Vocal jazz | `69y4U91a5aHCaaihq2zKdU` | [1](https://www.jazzdisco.org/mercury-records/discography-1961/) |
+| Time After Time | Time After Time - First Version | Mercury MG-20479 (alternate), 1959 | 1959-02-19 | Vocal jazz | `3yQ9rZmbOy6eEhW0k3Bgzz` | [1](https://www.jazzdisco.org/mercury-records/discography-1959/) [2](https://en.wikipedia.org/wiki/What_a_Diff%27rence_a_Day_Makes!) |
+| When I Fall in Love | When I Fall In Love | Mercury MG-20536, 1961 | 1959-08 | Vocal jazz | `08xWjSAUrxDXsSQzxDLDND` | [1](https://www.jazzdisco.org/mercury-records/discography-1959/) [2](https://en.wikipedia.org/wiki/Unforgettable_(Dinah_Washington_album)) |
+| I Remember Clifford | I Remember Clifford | EmArcy 1957 | 1957-10-04 | Vocal jazz | `7Jb0dDTgGSoGXU9OieuS9u` | [1](https://www.jazzdisco.org/mercury-records/discography-1957/) |
+| Sometimes I’m Happy | Sometimes I'm Happy | EmArcy MG-36065, 1956 | 1956-04-24 | Vocal jazz | `01hns8X5Dl51SMIkxqstf7` | [1](https://www.jazzdisco.org/mercury-records/discography-1956/) [2](https://en.wikipedia.org/wiki/In_the_Land_of_Hi-Fi_(Dinah_Washington_album)) |
+| If I Could Be with You (One Hour Tonight) | If I Could Be With You One Hour Tonight | EmArcy MG-36127 (Dinah Sings Bessie Smith), 1958 | 1958-01-20 | Vocal jazz | `4MQE5SEm4tiqPO7B8WbAlD` | [1](https://www.jazzdisco.org/mercury-records/discography-1958/) [2](https://en.wikipedia.org/wiki/Dinah_Sings_Bessie_Smith) |
+| Mood Indigo | Mood Indigo | Mercury (Tears and Laughter, 1962) | 1961-09 | Vocal jazz | `6YeXSSsVxf6XwuEZTiAKQH` | [1](https://www.jazzdisco.org/mercury-records/discography-1961/) [2](https://en.wikipedia.org/wiki/Tears_and_Laughter_(Dinah_Washington_album)) |
+| I Can’t Believe That You’re in Love with Me | I Can't Believe That You're In Love With Me | Mercury 1961 | 1961-01 | Vocal jazz | `1RcLTd97Z6CGEXuKxyornO` | [1](https://www.jazzdisco.org/mercury-records/discography-1961/) |
+| God Bless the Child | God Bless The Child | Mercury (Tears and Laughter, 1962) | 1961-09 | Vocal jazz | `72huliwKdJeoR8BiltXFsK` | [1](https://www.jazzdisco.org/mercury-records/discography-1961/) |
+| Squeeze Me | Squeeze Me | EmArcy MG-36113, 1957 | 1957-11-20 | Vocal jazz | `4IO1ocjP8kKM0gzllG7xyE` | [1](https://www.jazzdisco.org/mercury-records/discography-1957/) [2](https://en.wikipedia.org/wiki/Dinah_Washington_Sings_Fats_Waller) |
+| Somebody Loves Me | Somebody Loves Me | EmArcy MG-36104, 1957 | 1956-12-04 | Vocal jazz | `71OU2CsajOY4LsFezsFAtJ` | [1](https://www.jazzdisco.org/mercury-records/discography-1956/) [2](https://en.wikipedia.org/wiki/The_Swingin%27_Miss_%22D%22) |
+| If I Should Lose You | If I Should Lose You | Mercury (Tears and Laughter, 1962) | 1961-08-15 | Vocal jazz | `3wAaq8wEhSnWnsgcumg9Vl` | [1](https://www.jazzdisco.org/mercury-records/discography-1961/) |
+| Since I Fell for You | Since I Fell For You | Mercury 1961 | 1961-12 | Rhythm and blues | `5So2SEyXZRMp2VZc7Eq5Dq` | [1](https://www.jazzdisco.org/mercury-records/discography-1961/) |
+| Since I Fell for You | Since I Fell For You | Mercury 8057, 1947 | 1947 | Rhythm and blues | `5uY8P3Hy5hqE9u8jNiN4q5` | [1](https://www.jazzdisco.org/mercury-records/discography-1947/) |
+| Jitterbug Waltz | Jitterbug Waltz | EmArcy MG-36113, 1957 | 1957-11-20 | Vocal jazz | `31QuoatOTmEGWAYm0BExNh` | [1](https://www.jazzdisco.org/mercury-records/discography-1957/) [2](https://en.wikipedia.org/wiki/Dinah_Washington_Sings_Fats_Waller) |
+| Makin’ Whoopee | Makin' Whoopee | EmArcy MG-36104, 1957 | 1956-12-06 | Vocal jazz | `0S6zo8bafLgArv0XmxLGmU` | [1](https://www.jazzdisco.org/mercury-records/discography-1956/) [2](https://en.wikipedia.org/wiki/The_Swingin%27_Miss_%22D%22) |
+| When Your Lover Has Gone | When Your Lover Has Gone | Mercury 1961 | 1961 | Vocal jazz | `26v3r382iRWHUemzuhO14s` | [1](https://www.jazzdisco.org/mercury-records/discography-1961/) |
+| I Cried for You | I Cried For You | Mercury 70046, 1952 | 1952 | Rhythm and blues | `71UEUI4wa1Wh7OiGW9nYPL` | [1](https://www.jazzdisco.org/mercury-records/discography-1952/) |
+| Don’t Explain | Don't Explain | Mercury (Tears and Laughter, 1962) | 1961-08-15 | Vocal jazz | `44Vvi1Vt0m0PwY01QhJNF5` | [1](https://www.jazzdisco.org/mercury-records/discography-1961/) |
+| Love Letters | Love Letters | Mercury 1961 | 1961-01 | Vocal jazz | `16pFbMZizYGQXvZhYYAwQz` | [1](https://www.jazzdisco.org/mercury-records/discography-1961/) |
+| Secret Love | Secret Love | Mercury (Tears and Laughter, 1962) | 1961-08-16 | Vocal jazz | `0eUPGF2CrNfLQwjORevBRc` | [1](https://www.jazzdisco.org/mercury-records/discography-1961/) |
+| Good Morning Heartache | Good Morning Heartache | Mercury MG-20560, 1960 | 1960-02-16 | Vocal jazz | `1qXXuZOUtwyrEGk36mgMrX` | [1](https://www.jazzdisco.org/mercury-records/discography-1960/) |
+| The More I See You | The More I See You - 1989 Version | Mercury/EmArcy 1957 | 1957-11-21 | Vocal jazz | `4vn4M3GyRwnCHFC4OfQPSV` | [1](https://www.jazzdisco.org/mercury-records/discography-1957/) |
+| I’m a Fool to Want You | I'm A Fool To Want You | Mercury (Tears and Laughter, 1962) | 1961-09 | Vocal jazz | `6jxLMCiMQuXY2PW0Jvk9dt` | [1](https://www.jazzdisco.org/mercury-records/discography-1961/) [2](https://en.wikipedia.org/wiki/Tears_and_Laughter_(Dinah_Washington_album)) |
+| Never Let Me Go | Never Let Me Go | EmArcy MG-36104, 1957 | 1956-12-06 | Vocal jazz | `5Fgfo4bfvyGQZyb3ng8KNR` | [1](https://www.jazzdisco.org/mercury-records/discography-1956/) [2](https://en.wikipedia.org/wiki/The_Swingin%27_Miss_%22D%22) |
+| Bewitched | Bewitched | Mercury (Tears and Laughter, 1962) | 1961-08-15 | Vocal jazz | `0ZIhTw9CqLCEeaZ9EoRSTI` | [1](https://www.jazzdisco.org/mercury-records/discography-1961/) [2](https://en.wikipedia.org/wiki/Tears_and_Laughter_(Dinah_Washington_album)) |
+| Without a Song | Without A Song | Mercury 1961 | 1961-01 | Vocal jazz | `5jhdgREM9T4soSfYSEVXrl` | [1](https://www.jazzdisco.org/mercury-records/discography-1961/) |
+| My Ideal | My Ideal | EmArcy MG-36065, 1956 | 1956-04-25 | Vocal jazz | `5yI4U78omN1Cvo9WZfCllQ` | [1](https://www.jazzdisco.org/mercury-records/discography-1956/) [2](https://en.wikipedia.org/wiki/In_the_Land_of_Hi-Fi_(Dinah_Washington_album)) |
+| Trouble in Mind | Trouble In Mind | Mercury 5804/8269, 1952 | 1952-01-18 | Rhythm and blues | `0kSt0BMd5lVoreucPed50s` | [1](https://www.jazzdisco.org/mercury-records/discography-1952/) |
+| Dream | Dream | Mercury 1961 | 1961-12 | Vocal jazz | `3BbFDd3Se7qdGGg3KXrSbg` | [1](https://www.jazzdisco.org/mercury-records/discography-1961/) |
+| Let’s Fall in Love | Let's Fall In Love | Mercury 1961 | 1961-09-13 | Vocal jazz | `4b1OmKH5z61ASIRXaeTVE7` | [1](https://www.jazzdisco.org/mercury-records/discography-1961/) |
+| Am I Blue | Am I Blue | Mercury (Tears and Laughter, 1962) | 1961-08-15 | Vocal jazz | `3T5vgxwLFDMDMJSOMFcskK` | [1](https://www.jazzdisco.org/mercury-records/discography-1961/) |
+| Am I Blue | Am I Blue | EmArcy MG-36028, 1955 | 1953-06-17 | Vocal jazz | `25YKzSRFvgEJ8jXwXYe8A8` | [1](https://www.jazzdisco.org/mercury-records/discography-1953/) [2](https://en.wikipedia.org/wiki/After_Hours_with_Miss_%22D%22) |
+| Manhattan | Manhattan | Mercury MG-20479, 1959 | 1959 | Vocal jazz | `28HXaQiH5DF10ey7yh9Gdu` | [1](https://www.jazzdisco.org/mercury-records/discography-1959/) [2](https://en.wikipedia.org/wiki/What_a_Diff%27rence_a_Day_Makes!) |
+| Bye Bye Blues | Bye Bye Blues | EmArcy MG-36028, 1955 | 1954-06-15 | Vocal jazz | `1qAECQ4WGr5jSXUHVZZXXi` | [1](https://www.jazzdisco.org/mercury-records/discography-1954/) [2](https://en.wikipedia.org/wiki/After_Hours_with_Miss_%22D%22) |
+| With a Song in My Heart | With A Song In My Heart | Mercury 1961 | 1961-01 | Vocal jazz | `3RBjN2cKKfMEgpsdTKQbxK` | [1](https://www.jazzdisco.org/mercury-records/discography-1961/) |
+| Cabin in the Sky | Cabin In The Sky | Mercury 1961 (Dinah Discovered, 1967) | 1961-01 | Vocal jazz | `6ZrYMJ8UIQGC4zSJod6C1i` | [1](https://www.jazzdisco.org/mercury-records/discography-1961/) |
+| Christopher Columbus | Christopher Columbus | EmArcy MG-36113, 1957 | 1957-11-20 | Vocal jazz | `0EETb0TVeqPcUYkUfWvrIg` | [1](https://www.jazzdisco.org/mercury-records/discography-1957/) [2](https://en.wikipedia.org/wiki/Dinah_Washington_Sings_Fats_Waller) |
+| This Love of Mine | This Love Of Mine | Mercury 1959 | 1959 | Vocal jazz | `72ImQsql5gwdWPmmo9oQUQ` | [1](https://www.jazzdisco.org/mercury-records/discography-1959/) [2](https://en.wikipedia.org/wiki/Unforgettable_(Dinah_Washington_album)) |
+| The Song Is Ended | The Song Is Ended (But The Melody Lingers On) | Mercury 1959 | 1959 | Vocal jazz | `0YMHUOYtipI69Gcja5n7es` | [1](https://www.jazzdisco.org/mercury-records/discography-1959/) [2](https://en.wikipedia.org/wiki/Unforgettable_(Dinah_Washington_album)) |
+| I’m Thru with Love | I'm Thru With Love | Mercury MG-20479, 1959 | 1959-08 | Vocal jazz | `6j3cb2AHkOUSPi7AsnTiNK` | [1](https://www.jazzdisco.org/mercury-records/discography-1959/) [2](https://en.wikipedia.org/wiki/What_a_Diff%27rence_a_Day_Makes!) |
+| Unforgettable | Unforgettable | Mercury MG-20536, 1961 | 1959-08 | Vocal jazz | `7anBVIyitaxEZIlMDJPjfb` | [1](https://www.jazzdisco.org/mercury-records/discography-1959/) [2](https://en.wikipedia.org/wiki/Unforgettable_(Dinah_Washington_album)) |
+| You Do Something to Me | You Do Something To Me | Mercury (Tears and Laughter, 1962) | 1961-08-16 | Vocal jazz | `47yFwbzomCIZ3N2SSD3R2T` | [1](https://www.jazzdisco.org/mercury-records/discography-1961/) |
+| Trust in Me | Trust In Me | Mercury 1961 | 1961-12 | Vocal jazz | `5azlUiSEuQeRGUGNzH83VN` | [1](https://www.jazzdisco.org/mercury-records/discography-1961/) |
+| If I Loved You | If I Loved You | Mercury 8206, 1950 | 1950-02-27 | Rhythm and blues | `6fr0Ht1HOckngjGLGIM3tj` | [1](https://www.jazzdisco.org/mercury-records/discography-1950/) [2](https://en.wikipedia.org/wiki/Music_for_a_First_Love) |
+| Don’t Go to Strangers | Don't Go To Strangers | Mercury 1960 | 1960-11-12 | Vocal jazz | `4sO9NTdneliaGF1NoAkM83` | [1](https://www.jazzdisco.org/mercury-records/discography-1960/) |
+| I’ll Close My Eyes | I'll Close My Eyes | EmArcy MG-36104, 1957 | 1956-12-06 | Vocal jazz | `74BMrd3RmsZBhvcg4Mf14V` | [1](https://www.jazzdisco.org/mercury-records/discography-1956/) [2](https://en.wikipedia.org/wiki/The_Swingin%27_Miss_%22D%22) |
+| I’ve Got My Love to Keep Me Warm | I've Got My Love To Keep Me Warm | Mercury 1961 | 1961-01 | Vocal jazz | `1E68YkX5S4CVUELYo37Yot` | [1](https://www.jazzdisco.org/mercury-records/discography-1961/) |
+
+Left out:
+
+- What Is This Thing Called Love (1954-08-14, Dinah Jams session) (EmArcy MG-36002): Spotify only has the 6:45 take from Dinah! (a different session, January 1955); no Dinah Jams track found
+- The Birth of the Blues (1955-11, Dinah!) (EmArcy): Only available as a medley 'Birth Of The Blues / I Don't Hurt Any More' (3:56)
+- What Will I Tell My Heart (1956-04-25, In the Land of Hi-Fi) (EmArcy MG-36065): No Spotify result
+- Trouble in Mind (1958-01-20, Dinah Sings Bessie Smith) (EmArcy MG-36127): Spotify copies (2:26 Eddie Chamblee, 2:54 Jimmy Cobb's Orchestra) have conflicting lengths/credits, so this session could not be matched; the 1952 Ben Webster version was added instead
+- 'Tain't Nobody's Business If I Do (1951-02-27) (Mercury 8231): Only the 1957 Ernie Wilkins remake (3:28) found on Spotify
+- I Thought About You (1952-03-24) (Mercury): No clean match; only 1959 remake and a 2:59-3:02 version of unclear date
+- Invitation (1961-01/04 and 1961-08-17) (Mercury): Two Spotify takes (2:58, 3:05) and two sessions: cannot tell which is which
+- Teach Me Tonight (1961-12-04) (Mercury): Not searched/needed: existing catalog already has the 1954 Teach Me Tonight; 1961 remake left out
+- Existing catalog tunes (Love for Sale, After You've Gone, Lover Come Back, Please Send Me Someone to Love, etc.): Already in the catalog; skipped
+- Move (Dinah Jams, 1954-08-14) (EmArcy MG-36002): Not searched: instrumental feature on Jam Session, not a vocal
+- Newport 1958 live (Lover Come Back to Me, Back Water Blues; 1958-07-06) (EmArcy): Not searched: catalog already has other Washington takes; live Newport versions skipped
+- Other sides (Evil Gal Blues, Salty Papa Blues, Long John Blues, Mad About the Boy, Cold Cold Heart, Drinking Again, etc.): not in catalog
+

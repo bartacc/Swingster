@@ -1450,6 +1450,17 @@ export const songs: Song[] = [
         sources: [CJS('sometimes-i-m-happy')],
       },
       {
+        id: 'sometimes-im-happy--dinah-washington-1956',
+        spotifyId: '01hns8X5Dl51SMIkxqstf7',
+        performer: 'Dinah Washington',
+        recorded: '1956-04-24',
+        location: 'New York City',
+        originalRelease: 'EmArcy MG-36065, 1956',
+        genre: 'Vocal jazz',
+        style: 'Swing vocal with an Ernie Wilkins orchestra',
+        sources: ['https://www.jazzdisco.org/mercury-records/discography-1956/', 'https://en.wikipedia.org/wiki/In_the_Land_of_Hi-Fi_(Dinah_Washington_album)'],
+      },
+      {
         id: 'sometimes-im-happy--jimmy-smith-1958',
         spotifyId: '21PqdyaDlZlrIKHA7lK6oP',
         performer: 'Jimmy Smith Trio',

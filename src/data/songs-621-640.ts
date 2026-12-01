@@ -1764,6 +1764,17 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/I%27m_Thru_with_Love'],
       },
       {
+        id: 'im-thru-with-love--dinah-washington-1959',
+        spotifyId: '6j3cb2AHkOUSPi7AsnTiNK',
+        performer: 'Dinah Washington',
+        recorded: '1959-08',
+        location: 'New York City',
+        originalRelease: 'Mercury MG-20479, 1959',
+        genre: 'Vocal jazz',
+        style: 'Ballad with Belford Hendricks’s orchestra',
+        sources: ['https://www.jazzdisco.org/mercury-records/discography-1959/', 'https://en.wikipedia.org/wiki/What_a_Diff%27rence_a_Day_Makes!'],
+      },
+      {
         id: 'im-thru-with-love--bennett-1959',
         spotifyId: '06D3AKgs3jd36SUGC4BgG7',
         performer: 'Tony Bennett',

@@ -1704,6 +1704,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Nobody_Knows_You_When_You%27re_Down_and_Out'],
       },
       {
+        id: 'nobody-knows-you-when-youre-down-and-out--ruth-brown-1989',
+        spotifyId: '2NxJrGY4FTJXRO6m0HEEff',
+        performer: 'Ruth Brown',
+        recorded: '1989',
+        dateIsRelease: true,
+        originalRelease: 'Fantasy, Blues on Broadway, 1989',
+        genre: 'Rhythm and blues',
+        style: 'Slow blues vocal, Blues on Broadway',
+        note: 'No session date found; 1989 is the album’s release year (MusicBrainz and Wikipedia discography).',
+        sources: ['https://en.wikipedia.org/wiki/Ruth_Brown', 'https://musicbrainz.org/artist/948137e5-783e-4386-bd7c-a56c2666d1e2'],
+      },
+      {
         id: 'nobody-knows-you-when-youre-down-and-out--eric-clapton-1992',
         spotifyId: '7sVxm1I8G8tTznXeirDEXm',
         performer: 'Eric Clapton',

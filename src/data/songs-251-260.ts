@@ -374,6 +374,17 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Trav%27lin%27_Light_(Anita_O%27Day_album)'],
       },
       {
+        id: 'dont-explain--dinah-washington-1961',
+        spotifyId: '44Vvi1Vt0m0PwY01QhJNF5',
+        performer: 'Dinah Washington',
+        recorded: '1961-08-15',
+        location: 'New York City',
+        originalRelease: 'Mercury (Tears and Laughter, 1962)',
+        genre: 'Vocal jazz',
+        style: 'Torch ballad with strings',
+        sources: ['https://www.jazzdisco.org/mercury-records/discography-1961/'],
+      },
+      {
         id: 'dont-explain--dexter-gordon-1962',
         spotifyId: '62QZvTYmdmEZMIIqwa3vHU',
         performer: 'Dexter Gordon',

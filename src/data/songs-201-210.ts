@@ -262,6 +262,17 @@ export const songs: Song[] = [
         sources: ['https://jazzdisco.org/verve-records/discography-1956'],
       },
       {
+        id: 'makin-whoopee--dinah-washington-1956',
+        spotifyId: '0S6zo8bafLgArv0XmxLGmU',
+        performer: 'Dinah Washington',
+        recorded: '1956-12-06',
+        location: 'New York City',
+        originalRelease: 'EmArcy MG-36104, 1957',
+        genre: 'Vocal jazz',
+        style: 'Swing vocal with Quincy Jones’s orchestra',
+        sources: ['https://www.jazzdisco.org/mercury-records/discography-1956/', 'https://en.wikipedia.org/wiki/The_Swingin%27_Miss_%22D%22'],
+      },
+      {
         id: 'makin-whoopee--louis-armstrong-1957',
         spotifyId: '78ojP24fpB9UWsrVTuLk60',
         performer: 'Louis Armstrong',

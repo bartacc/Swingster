@@ -1573,6 +1573,17 @@ export const songs: Song[] = [
         sources: [CJS('easy-living')],
       },
       {
+        id: 'easy-living--dinah-washington-1955',
+        spotifyId: '2huX3nzw7aXCaaXiO9kbmu',
+        performer: 'Dinah Washington',
+        recorded: '1955-03-16',
+        location: 'New York City',
+        originalRelease: 'EmArcy MG-36011, 1955',
+        genre: 'Vocal jazz',
+        style: 'Slow ballad with a small group',
+        sources: ['https://www.jazzdisco.org/mercury-records/discography-1955/', 'https://en.wikipedia.org/wiki/For_Those_in_Love'],
+      },
+      {
         id: 'easy-living--miles-davis-1955',
         spotifyId: '3QHeOALQbMukSiCWQrP2b0',
         performer: 'Miles Davis Quintet',

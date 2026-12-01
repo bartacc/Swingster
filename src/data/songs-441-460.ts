@@ -158,6 +158,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Nice_%27n%27_Easy'],
       },
       {
+        id: 'dream--dinah-washington-1961',
+        spotifyId: '3BbFDd3Se7qdGGg3KXrSbg',
+        performer: 'Dinah Washington',
+        recorded: '1961-12',
+        location: 'Chicago',
+        originalRelease: 'Mercury 1961',
+        genre: 'Vocal jazz',
+        style: 'Ballad with orchestra',
+        note: 'Jazzdisco: Chicago, December 1961.',
+        sources: ['https://www.jazzdisco.org/mercury-records/discography-1961/'],
+      },
+      {
         id: 'dream--rosemary-clooney-1987',
         spotifyId: '60FtYRw85RlSf09SxwmFSG',
         performer: 'Rosemary Clooney',

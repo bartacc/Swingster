@@ -571,6 +571,18 @@ export const songs: Song[] = [
         sources: [CJS('if-i-could-be-with-you-one-hour-tonight')],
       },
       {
+        id: 'if-i-could-be-with-you-one-hour-tonight--dinah-washington-1958',
+        spotifyId: '4MQE5SEm4tiqPO7B8WbAlD',
+        performer: 'Dinah Washington',
+        recorded: '1958-01-20',
+        location: 'Chicago',
+        originalRelease: 'EmArcy MG-36127 (Dinah Sings Bessie Smith), 1958',
+        genre: 'Vocal jazz',
+        style: 'Jazz-band accompaniment on the Bessie Smith album',
+        note: 'Date per jazzdisco (Universal Recording, Chicago).',
+        sources: ['https://www.jazzdisco.org/mercury-records/discography-1958/', 'https://en.wikipedia.org/wiki/Dinah_Sings_Bessie_Smith'],
+      },
+      {
         id: 'if-i-could-be-with-you-one-hour-tonight--benny-carter-1958',
         spotifyId: '6pXiBCCNoRjH0e3PZqWOxs',
         performer: 'Benny Carter Quartet',

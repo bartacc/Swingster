@@ -1173,6 +1173,18 @@ export const songs: Song[] = [
         ],
       },
       {
+        id: 'when-your-lover-has-gone--dinah-washington-1961',
+        spotifyId: '26v3r382iRWHUemzuhO14s',
+        performer: 'Dinah Washington',
+        recorded: '1961',
+        location: 'New York City',
+        originalRelease: 'Mercury 1961',
+        genre: 'Vocal jazz',
+        style: 'Swing vocal with orchestra',
+        note: 'Jazzdisco: ’late 1961’.',
+        sources: ['https://www.jazzdisco.org/mercury-records/discography-1961/'],
+      },
+      {
         id: 'when-your-lover-has-gone--ella-fitzgerald-oscar-peterson-1975',
         spotifyId: '5Pxuzzz1fJ9AdvR8yvaU0L',
         performer: 'Ella Fitzgerald and Oscar Peterson',

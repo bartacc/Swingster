@@ -1004,6 +1004,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Trouble_in_Mind_(song)'],
       },
       {
+        id: 'trouble-in-mind--dinah-washington-1952',
+        spotifyId: '0kSt0BMd5lVoreucPed50s',
+        performer: 'Dinah Washington',
+        recorded: '1952-01-18',
+        location: 'Los Angeles',
+        originalRelease: 'Mercury 5804/8269, 1952',
+        genre: 'Rhythm and blues',
+        style: 'Blues with Ben Webster and Wardell Gray on tenor',
+        note: 'Spotify credits Ben Webster.',
+        sources: ['https://www.jazzdisco.org/mercury-records/discography-1952/'],
+      },
+      {
         id: 'trouble-in-mind--big-joe-turner-1957',
         spotifyId: '1f19tEqSogj6aALDZcbYo3',
         performer: 'Joe Turner with Choker Campbell’s Orchestra',

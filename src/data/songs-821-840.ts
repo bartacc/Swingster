@@ -968,6 +968,17 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Don%27t_Go_to_Strangers'],
       },
       {
+        id: 'dont-go-to-strangers--dinah-washington-1960',
+        spotifyId: '4sO9NTdneliaGF1NoAkM83',
+        performer: 'Dinah Washington',
+        recorded: '1960-11-12',
+        location: 'New York City',
+        originalRelease: 'Mercury 1960',
+        genre: 'Vocal jazz',
+        style: 'Ballad with orchestra',
+        sources: ['https://www.jazzdisco.org/mercury-records/discography-1960/'],
+      },
+      {
         id: 'dont-go-to-strangers--gene-ammons-1961',
         spotifyId: '3S3Ag1QQfXFsrKUzi2iMyG',
         performer: 'Gene Ammons',

@@ -403,6 +403,17 @@ export const songs: Song[] = [
     ],
     recordings: [
       {
+        id: 'ill-close-my-eyes--dinah-washington-1956',
+        spotifyId: '74BMrd3RmsZBhvcg4Mf14V',
+        performer: 'Dinah Washington',
+        recorded: '1956-12-06',
+        location: 'New York City',
+        originalRelease: 'EmArcy MG-36104, 1957',
+        genre: 'Vocal jazz',
+        style: 'Ballad with Quincy Jones’s orchestra',
+        sources: ['https://www.jazzdisco.org/mercury-records/discography-1956/', 'https://en.wikipedia.org/wiki/The_Swingin%27_Miss_%22D%22'],
+      },
+      {
         id: 'ill-close-my-eyes--blue-mitchell-1960',
         spotifyId: '76oiXjka5OXZJ4eqSQIDfY',
         performer: 'Blue Mitchell',

@@ -388,6 +388,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Ella_and_Louis_Again'],
       },
       {
+        id: 'ive-got-my-love-to-keep-me-warm--dinah-washington-1961',
+        spotifyId: '1E68YkX5S4CVUELYo37Yot',
+        performer: 'Dinah Washington',
+        recorded: '1961-01',
+        location: 'Los Angeles',
+        originalRelease: 'Mercury 1961',
+        genre: 'Vocal jazz',
+        style: 'Swing vocal with orchestra',
+        note: 'Jazzdisco: Los Angeles, January 1961.',
+        sources: ['https://www.jazzdisco.org/mercury-records/discography-1961/'],
+      },
+      {
         id: 'ive-got-my-love-to-keep-me-warm--jonathan-stout-2022',
         spotifyId: '4bRB1dcircpvne4uFAIpqp',
         performer: 'Jonathan Stout and his Campus Five',

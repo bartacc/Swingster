@@ -1964,6 +1964,17 @@ export const songs: Song[] = [
         note: 'Album sessions of December 19 and 21, 1960.',
         sources: ['https://en.wikipedia.org/wiki/Ring-a-Ding-Ding!'],
       },
+      {
+        id: 'lets-fall-in-love--dinah-washington-1961',
+        spotifyId: '4b1OmKH5z61ASIRXaeTVE7',
+        performer: 'Dinah Washington',
+        recorded: '1961-09-13',
+        location: 'New York City',
+        originalRelease: 'Mercury 1961',
+        genre: 'Vocal jazz',
+        style: 'Swing vocal with orchestra',
+        sources: ['https://www.jazzdisco.org/mercury-records/discography-1961/'],
+      },
     ],
   },
 ];

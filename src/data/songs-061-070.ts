@@ -1531,6 +1531,18 @@ export const songs: Song[] = [
         sources: [CJS('darn-that-dream')],
       },
       {
+        id: 'darn-that-dream--dinah-washington-1954',
+        spotifyId: '6BLqrmuRTePFJEbmSNCilF',
+        performer: 'Dinah Washington',
+        recorded: '1954-08-14',
+        location: 'Los Angeles',
+        originalRelease: 'EmArcy MG-36002/MG-36000, 1955',
+        genre: 'Vocal jazz',
+        style: 'Ballad with the Clifford Brown-Max Roach tentet',
+        note: 'Date per jazzdisco (Wikipedia says Aug 15 for the album).',
+        sources: ['https://www.jazzdisco.org/mercury-records/discography-1954/', 'https://en.wikipedia.org/wiki/Dinah_Jams'],
+      },
+      {
         id: 'darn-that-dream--thelonious-monk-1956',
         spotifyId: '3MMpoKrpibOQo1J6PYgCpr',
         performer: 'Thelonious Monk Trio',

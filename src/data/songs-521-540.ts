@@ -1444,6 +1444,18 @@ export const songs: Song[] = [
         note: 'The master take, 7:55.',
         sources: ['https://en.wikipedia.org/wiki/Sonny%27s_Crib'],
       },
+      {
+        id: 'with-a-song-in-my-heart--dinah-washington-1961',
+        spotifyId: '3RBjN2cKKfMEgpsdTKQbxK',
+        performer: 'Dinah Washington',
+        recorded: '1961-01',
+        location: 'Los Angeles',
+        originalRelease: 'Mercury 1961',
+        genre: 'Vocal jazz',
+        style: 'Big-ballad vocal with orchestra',
+        note: 'Jazzdisco: Los Angeles, January 1961.',
+        sources: ['https://www.jazzdisco.org/mercury-records/discography-1961/'],
+      },
     ],
   },
   {

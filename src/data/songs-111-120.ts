@@ -1027,6 +1027,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/shirley-scott/discography/'],
       },
       {
+        id: 'i-remember-you--dinah-washington-1959',
+        spotifyId: '51eHJowrQJk9Xbmdm7PFsL',
+        performer: 'Dinah Washington',
+        recorded: '1959',
+        location: 'New York City',
+        originalRelease: 'Mercury MG-20479, 1959',
+        genre: 'Vocal jazz',
+        style: 'Ballad with Belford Hendricks’s orchestra',
+        note: 'Jazzdisco says ’mid 1959’.',
+        sources: ['https://www.jazzdisco.org/mercury-records/discography-1959/', 'https://en.wikipedia.org/wiki/What_a_Diff%27rence_a_Day_Makes!'],
+      },
+      {
         id: 'i-remember-you--gene-ammons-1961',
         spotifyId: '395Ox5RqzISyRlsV7gPa9U',
         performer: 'Gene Ammons Quartet',

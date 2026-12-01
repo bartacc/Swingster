@@ -834,6 +834,18 @@ export const songs: Song[] = [
         sources: ['https://musicfactsdb.com/Recording/Index/5912258'],
       },
       {
+        id: 'cabin-in-the-sky--dinah-washington-1961',
+        spotifyId: '6ZrYMJ8UIQGC4zSJod6C1i',
+        performer: 'Dinah Washington',
+        recorded: '1961-01',
+        location: 'Los Angeles',
+        originalRelease: 'Mercury 1961 (Dinah Discovered, 1967)',
+        genre: 'Vocal jazz',
+        style: 'Swing vocal with orchestra',
+        note: 'Jazzdisco: Los Angeles, January 1961.',
+        sources: ['https://www.jazzdisco.org/mercury-records/discography-1961/'],
+      },
+      {
         id: 'cabin-in-the-sky--curtis-fuller-1962',
         spotifyId: '3WD6X18f6uKkxiTGD04LBm',
         performer: 'Curtis Fuller',
