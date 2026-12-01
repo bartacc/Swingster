@@ -10,11 +10,11 @@ was left out per artist. When an artist is complete, its leftover "not searched"
 - From the further artists: Jimmy Smith, Shirley Scott, Eddie "Lockjaw" Davis, Illinois Jacquet, Arnett Cobb,
   Jay McShann, Hot Lips Page, Jimmy McGriff, Gene Ammons, Willis Jackson, Jack McDuff, Helen Humes, Jimmy Rushing,
   Hank Crawford, David "Fathead" Newman, Lionel Hampton, Bill Doggett, Sam "The Man" Taylor,
-  Eddie "Cleanhead" Vinson, Stanley Turrentine, Tiny Grimes.
+  Eddie "Cleanhead" Vinson, Stanley Turrentine, Tiny Grimes, Nat King Cole Trio, Nellie Lutcher.
 
 ## Left to do
 
-1. **In progress:** Nat King Cole Trio, Nellie Lutcher, Ruth Brown, Dinah Washington.
+1. **In progress:** Ruth Brown, Dinah Washington.
 2. **The remaining further artists** from "Artists to add next", in priority order:
    The Medium and Low lists and the
    not-scanned four (Wild Bill Davis, The Orioles, Little Jimmy Scott, The Mighty Blue Kings).

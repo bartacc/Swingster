@@ -69,6 +69,17 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/800010281'],
       },
       {
+        id: 'birth-of-the-blues--nellie-lutcher-1951',
+        spotifyId: '18HzD9RbfWan9j7iIuBM7b',
+        performer: 'Nellie Lutcher with orchestra',
+        recorded: '1951',
+        originalRelease: 'Capitol, 1951',
+        genre: 'Vocal jazz',
+        style: 'Vocal with orchestra, her first big-orchestra backing at Capitol',
+        note: 'Recorded 1951 with orchestra per Wikipedia; exact date not found. Spotify 2:57 on ’Timeless Jazz: Nellie Lutcher’.',
+        sources: ['https://en.wikipedia.org/wiki/Nellie_Lutcher'],
+      },
+      {
         id: 'birth-of-the-blues--teddy-wilson-trio-1955',
         spotifyId: '5JQG382IMguFWvR4R5wR4h',
         performer: 'Teddy Wilson Trio',

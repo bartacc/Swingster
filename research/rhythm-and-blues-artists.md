@@ -2418,3 +2418,81 @@ Left out:
 - Other Art Tatum Trio 1944 and Ike Quebec Swingtet 1944 tunes, Billie Holiday 1951 other titles, Prestige Blues-Swingers, C Jam Blues (Blue Note Swingtets): sideman sessions, not searched; leaders' own artist files better
 - Annie Laurie, Loch Lomond, Midnight Special, Jealousy, Sidewalks of New York, Rock the House, Jumpin' at Gleason's, Blue Harlem, Profoundly Blue, Tiny's Blues etc. (Atlantic 1947-49): not in catalog
 
+## Nat King Cole Trio
+
+- Notes: Nat King Cole's King Cole Trio era 1940-51 (piano, with Oscar Moore guitar and Wesley Prince / Johnny Miller bass, later Irving Ashby and Joe Comfort). Sessions, dates and personnel come from the jazzdisco.org Nat King Cole discography (Decca 1940, Capitol 1943-51, Capitol Transcription sessions). Capitol 'ET' transcription takes are often a different take from the issued 78 of the same tune, so ids differ by date; each Spotify match was chosen from the issued/transcription label and length. Spotify 'The Complete Capitol Recordings' compilation and 'Vol. 2/3/4' 78-album reissues were treated as original takes. Genre: instrumental/uptempo trio sides = Swing, ballad vocals = Vocal jazz (consistent with the existing catalog). MusicBrainz was unreachable via the proxy so no MBID. Existing same-session catalog entries (e.g. Sweet Georgia Brown 1945, Embraceable You 1943, Route 66 1946) were skipped.
+- Added: 39 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Body and Soul | Body And Soul | Capitol 20010/BD-8 album 'The King Cole Trio', 1944 | 1944-01-17 | Swing | `5mJwUwPJ1jQYexWbLoMfdL` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| Body and Soul | Body And Soul - 1993 Digital Remaster; rec 1946 | Capitol ET B-225 (transcription), 1946 | 1946-04-18 | Swing | `4w8o05davQLt8ekk7guBX4` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| What Is This Thing Called Love? | What Is This Thing Called Love? | Capitol 20011, 1944 | 1944-01-17 | Swing | `6Ma1NybDlA1DSZoyIzMNTO` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| What Is This Thing Called Love? | What Is This Thing Called Love? | Capitol ET B-225 (transcription), 1946 | 1946-04-24 | Swing | `3BnFIVHFKZU9snQ7hjz9Sy` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| Honeysuckle Rose | Honeysuckle Rose | Decca 8535, 1941 | 1940-12-06 | Swing | `1Gv9z2tHCqXBtjWnREEMW1` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| Honeysuckle Rose | Honeysuckle Rose - Remastered 1993 | Capitol ET (transcription), 1946 | 1946-04-11 | Swing | `3grH6xA1mqJb2oQ7Z01zd2` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| Honeysuckle Rose | Honeysuckle Rose | Capitol H-59, 1947 | 1947-07-02 | Swing | `5ekt9YYuq4UFJFyew1Scpb` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| The Man I Love | The Man I Love | Capitol 20010, 1944 | 1944-01-17 | Swing | `1BdKfTXpsU0legPYQoMYJs` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| How High the Moon | How High The Moon - 1993 Digital Remaster; 1946 Version | Capitol ET B-226 (transcription), 1946 | 1946-04-18 | Swing | `4V5wW5NBZZCzBB1M63sPch` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| These Foolish Things | These Foolish Things (Remind Me Of You) | Capitol, 1947-50 | 1947-08-13 | Swing | `1zpcmHFlnd8VAvtdsmZTmZ` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| Sweet Lorraine | Sweet Lorraine | Decca 8520, 1941 | 1940-12-06 | Vocal jazz | `4uoZ9j5mkZPICenrxZLYsQ` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| Sweet Lorraine | Sweet Lorraine | Capitol 20009, 1944 | 1943-12-15 | Vocal jazz | `5S5DrBNFk54Yj7P8lKLgUX` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| Don’t Blame Me | Don't Blame Me - 2003 Digital Remaster | Capitol 15110, 1945 | 1945-05-19 | Vocal jazz | `7x3MArKm3sK8gbbIRUprvr` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| How Deep Is the Ocean? | How Deep Is The Ocean - 1993 Digital Remaster | Capitol ET (transcription), 1946 | 1946-04-25 | Vocal jazz | `07YxPumytA4kVj7bpiOVvP` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| On the Sunny Side of the Street | On the Sunny Side of the Street - 1940, Ammor master take | Ammor 108, 1940 | 1940-04-18 | Swing | `0hqb3Be6MOK8Ysd3RyoiDk` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| On the Sunny Side of the Street | On The Sunny Side Of The Street - 1993 Digital Remaster | Capitol ET B-157 (transcription), 1946 | 1946-04-18 | Swing | `77fcHU89KRyKKRDskWKOoY` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| I Got Rhythm | I Got Rhythm - 1993 Digital Remaster | Capitol ET B-159 (transcription), 1946 | 1946-04-25 | Swing | `1VJ7a23Z8S6tuCKrYIal1N` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| Just You, Just Me | Just You, Just Me | Capitol ET B-157 (transcription), 1946 | 1946-03-20 | Swing | `1L7a8s1alv81PcMc9QjZIR` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| Exactly Like You | Exactly Like You - 2003 Digital Remaster | Capitol ET B-447 (transcription); Capitol 1036, 1950 | 1949-07-26 | Swing | `6neOKIiWneZ6SbSCAbywSz` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| Nature Boy | Nature Boy - 1992 Digital Remaster | Capitol 15054, 1948 | 1947-08-22 | Vocal jazz | `3iskBOsjQL3CgBOJe7PdvN` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| Three Little Words | Three Little Words | Capitol H-156, 1948 | 1947-08-13 | Swing | `7vEBy29rLlygzdtznHIA6i` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| Somebody Loves Me | Somebody Loves Me - Remastered 1993 | Capitol ET B-161 (transcription), 1946 | 1946-04-11 | Swing | `6218kkTe3VWO1QSrEhjuOq` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| One O’clock Jump | One O'Clock Jump - 1993 Digital Remaster | Capitol ET B-159 (transcription), 1946 | 1946-04-25 | Swing | `4WiCVGo2NMV8BObWY6gCND` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| I’ve Got the World on a String | I've Got The World On A String - 1993 Digital Remaster | Capitol ET (transcription), 1946 | 1946-03-20 | Swing | `4f2Afb0OZjJmvA2kaKFGuO` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| I’m in the Mood for Love | I'm In The Mood For Love | Capitol 20063, 1946 | 1946-03-15 | Vocal jazz | `7znNtQwihPqMnb8tSt1x5P` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| Poor Butterfly | Poor Butterfly | Capitol, 1947-50 | 1947-08-13 | Swing | `1hwbx9bouO1iXa2tSgYMMP` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| Makin’ Whoopee | Makin' Whoopee | Capitol, 1947-48 | 1947-08-07 | Swing | `4PpsjTPnkNKaMQc660YHJf` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| I’ll Never Be the Same | I'll Never Be The Same | Capitol, 1947-50 | 1947-08-13 | Swing | `1WiMVeKlTBCXhasPf3t06V` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| Lester Leaps In | Lester Leaps In - 1993 Digital Remaster; Instrumental | Capitol ET B-158 (transcription), 1946 | 1946-03-20 | Swing | `4jXhLkOrgOGMhjPW6iiPIa` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| I Know That You Know | I Know That You Know | Capitol 20062, 1946 | 1945-10-18 | Swing | `6imfMt0k1gp0FpPjIFOzQL` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| ‘Deed I Do | 'Deed I Do - Remastered 1993 | Capitol ET B-467/468 (transcription), 1950 | 1950-03-09 | Swing | `57GSrxX6cbkvs7dVUs2RVv` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| Too Marvelous for Words | Too Marvelous For Words - Recorded April 11, 1946 / Remastered 1993 | Capitol ET B-162 (transcription), 1946 | 1946-04-11 | Vocal jazz | `5kM6XRWthq60wuJRtewFFA` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| I Don’t Know Why (I Just Do) | I Don't Know Why (I Just Do) | Capitol 20062, 1946 | 1946-03-15 | Vocal jazz | `6CwtZPvYAZpy4Uqu61BR8K` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| Then I’ll Be Tired of You | Then I'll Be Tired Of You - Remastered 1993 | Capitol ST-310 (LP), later | 1947-10-28 | Vocal jazz | `7cOTPyUofIp7QamGoHaM0O` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| After I Say I’m Sorry | What Can I Say After I Say I'm Sorry? | Capitol 20061, 1946 | 1946-04-05 | Vocal jazz | `0xGnlOdKMczfP5EG5egVrZ` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| ’Tis Autumn | 'Tis Autumn | Capitol 642, 1949 | 1949-03-29 | Vocal jazz | `3C8OdAVayP0UcoYzg1sOXp` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| I’m Thru with Love | I'm Thru With Love | Capitol 20064, 1946 | 1945-05-19 | Vocal jazz | `5rIzFEWqg4WdGWyCf6TiFj` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| What’ll I Do | What'll I Do? - Remastered | Capitol 15019, 1947 | 1947-08-06 | Vocal jazz | `7pDTuR6FNmfAa1WqWtKxOx` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+| I’ll String Along with You | I'll String Along With You | Capitol H-59, 1947 | 1947-08-08 | Vocal jazz | `7r5mXI8kvHC9HR48cbFLUH` | [1](https://www.jazzdisco.org/nat-king-cole/discography/) |
+
+Left out:
+
+- The Christmas Song (Merry Christmas to You) (Capitol 15201/311): catalog tune #305, but two 1946 trio takes (1946-06-14 and 1946-08-19, the latter with strings per general sources) and Spotify does not say which; undated mapping, rejected
+- It Had to Be You / I Can't Give You Anything but Love (Disc 2010/2011): catalog tunes (#361, #162); jazzdisco gives 'NYC, February 1944 or July 1942', no firm date; rejected as undated
+- For You My Love (with Nellie Lutcher), 1950-01-05 (Capitol 847): not in catalog
+- Sweet Georgia Brown, Embraceable You, Gee Baby Ain't I Good to You, Straighten Up and Fly Right, Route 66, Smoke Gets in Your Eyes, For All We Know, Lush Life, Portrait of Jennie, My Baby Just Cares for Me, Blue and Sentimental, No Moon at All, If I Had You, Moonlight in Vermont, I Want to Be Happy, For Sentimental Reasons, Too Marvelous (1947), How High the Moon (1947), Paper Moon (1943) (various): duplicate of existing catalog recording (same session)
+- Body and Soul / Tea for Two / Embraceable You / How High the Moon / Summertime etc., Zurich 1950-10-19 live (live concert): live concert recordings, not searched (live; not a studio/transcription take)
+- Red Sails in the Sunset, Always You, Unforgettable, Walkin' My Baby Back Home, Make Believe Land (1950-51 with orchestras) (Capitol): orchestral Nat King Cole vocal records, outside the Trio era scope (Unforgettable and Walkin' already in catalog)
+- Candy (It's Like Taking Candy from a Baby), I Love You (For Sentimental Reasons), Dream (several titles), Sugar (When I Take My Sugar to Tea), Always (A Woman Always Understands), 'For You'/'Thanks for You' (various): near-miss titles, different songs from catalog tunes
+- Other 1940-51 sides (Straighten Up..., Frim Fram Sauce, Hit That Jive Jack, This Side Up, Gone with the Draft, Scotchin' with the Soda, Babs, Slow Down, Early Morning Blues, etc.) (Decca/Capitol): not in catalog
+- Sweet Lorraine (Zurich live 1950), Honeysuckle Rose etc. duplicates beyond one alt session per date (various): only one session per distinct date used; alternate takes not added
+
+## Nellie Lutcher
+
+- Notes: Nellie Lutcher (1912-2007), Lake Charles pianist-singer, Capitol hits 1947-51. Sides and dates from the honkingduck 'Nellie Lutcher and Her Rhythm' discography (24 sides, dates probably session dates, single source; matrix numbers fit Capitol's Aug 1947 LA / Dec 1947 Chicago series) and Wikipedia; 45worlds was blocked, MusicBrainz unreachable so no MBID. Only five of her recorded titles are catalog tunes. Spotify matches are original-era compilations.
+- Added: 5 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| I Thought About You | I Thought About You | Capitol 15112, 1947 | 1947-08-17 | Rhythm and blues | `2vflC6nM6NZAiI5nFYs45s` | [1](https://honkingduck.com/discography/artist/nellie_lutcher_and_her_rhythm) |
+| Birth of the Blues | Birth Of The Blues | Capitol, 1951 | 1951 | Vocal jazz | `18HzD9RbfWan9j7iIuBM7b` | [1](https://en.wikipedia.org/wiki/Nellie_Lutcher) |
+| Alexander’s Ragtime Band | Alexander's Ragtime Band | Capitol 15180, 1948 | 1947-12-01 | Jump blues | `6SiTAB7fPDDQgZwrktlndw` | [1](https://honkingduck.com/discography/artist/nellie_lutcher_and_her_rhythm) |
+| The Song Is Ended | The Song Is Ended (But The Melody Lingers On) - Remastered | Capitol 40063, 1947 | 1947-08-26 | Rhythm and blues | `4cMD8A9TwK1ctWMHIz7tsE` | [1](https://honkingduck.com/discography/artist/nellie_lutcher_and_her_rhythm) |
+| Fine and Mellow | Fine and Mellow | Capitol 70026, 1949 | 1947-08-17 | Rhythm and blues | `4Ug3HGNThAOy5Hz1YcNh5w` | [1](https://honkingduck.com/discography/artist/nellie_lutcher_and_her_rhythm) |
+
+Left out:
+
+- Hurry On Down, He's a Real Gone Guy, Fine Brown Frame, Lake Charles Boogie, Do You or Don't You Love Me, Cool Water, Sleepy Lagoon, Come and Get It Honey, Glad Rag Doll, Kiss Me Sweet and other Capitol sides (1947-49) (Capitol): not in catalog
+- For You My Love / Can I Come In for a Second (with Nat King Cole, 1950-01-05) (Capitol 847): not in catalog
+- I Want to Be Near You (1951) (Capitol): not in catalog
+

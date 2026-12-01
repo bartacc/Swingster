@@ -39,6 +39,19 @@ export const songs: Song[] = [
     sources: [{ label: 'JazzStandards.com', url: 'https://www.jazzstandards.com/compositions-9/fineandmellow.htm' }, wiki('Fine_and_Mellow')],
     recordings: [
       {
+        id: 'fine-and-mellow--nellie-lutcher-1947',
+        spotifyId: '4Ug3HGNThAOy5Hz1YcNh5w',
+        performer: 'Nellie Lutcher and Her Rhythm',
+        personnel: 'Nellie Lutcher, piano, vocal; her rhythm group (unlisted)',
+        recorded: '1947-08-17',
+        location: 'Los Angeles',
+        originalRelease: 'Capitol 70026, 1949',
+        genre: 'Rhythm and blues',
+        style: 'Blues in slow tempo, piano and vocal with her rhythm group',
+        note: 'Capitol matrix 2180, Los Angeles; date from honkingduck (single source). Spotify lengths for this recording vary 2:54 to 3:16; 3:14 chosen (appears on several compilations), so match is plausible, not certain.',
+        sources: ['https://honkingduck.com/discography/artist/nellie_lutcher_and_her_rhythm'],
+      },
+      {
         id: 'fine-and-mellow--billie-holiday-sound-of-jazz-1957',
         spotifyId: '4XSJqhC1fDjlGcFkdd1fAP',
         performer: 'Billie Holiday',
