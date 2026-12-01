@@ -1677,6 +1677,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/The_Glory_of_Love_(Benny_Goodman_song)'],
       },
       {
+        id: 'the-glory-of-love--lou-donaldson-1961',
+        spotifyId: '75arcB1pvK8QQ2pFljIlA4',
+        performer: 'Lou Donaldson Quintet',
+        personnel: 'Lou Donaldson, alto sax; Herman Foster, piano; Ben Tucker, bass; Dave Bailey, drums; Alec Dorsey, conga',
+        recorded: '1961-04-27',
+        location: 'Van Gelder Studio, Englewood Cliffs, NJ',
+        originalRelease: 'Blue Note BLP 4079 (Gravy Train), 1962',
+        genre: 'Soul jazz',
+        style: 'Soul-jazz quintet with conga',
+        sources: ['https://www.jazzdisco.org/lou-donaldson/discography/'],
+      },
+      {
         id: 'the-glory-of-love--jimmy-mcgriff-1989',
         spotifyId: '1p6E0pa8IhFfptl7L8vwtq',
         performer: 'Jimmy McGriff and Hank Crawford',

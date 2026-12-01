@@ -2629,3 +2629,123 @@ Left out:
 - Newport 1958 live (Lover Come Back to Me, Back Water Blues; 1958-07-06) (EmArcy): Not searched: catalog already has other Washington takes; live Newport versions skipped
 - Other sides (Evil Gal Blues, Salty Papa Blues, Long John Blues, Mad About the Boy, Cold Cold Heart, Drinking Again, etc.): not in catalog
 
+## Lou Donaldson
+
+- Notes: Alto saxophonist (Blue Note 1952-75, Argo/Cadet 1963-65). Session dates, personnel and original issues are from the jazzdisco.org Lou Donaldson discography (https://www.jazzdisco.org/lou-donaldson/discography/); MusicBrainz was not consulted (not needed, jazzdisco is session-dated). Only Blue Note and Argo/Cadet leader sessions were searched; later Muse/Milestone/Timeless/Cotillion/Lobster sessions (1976-92) and the 1972-75 Blue Note overdub dates were not searched (token budget), see rejected. Sideman dates (Jimmy Smith, Art Blakey, Milt Jackson, Monk, Gene Ammons) are credited to other leaders and were left out. Spotify matches: single/master takes picked by title and length; where the Gravy Train/Midnight Sun versions of Avalon and Candy overlap on the 2002 Complete box, versions were assigned by length (see notes). About 50 Spotify query lines were used for Lou Donaldson; Spotify was never blocked.
+- Added: 43 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Summertime | Summertime | Blue Note BST 84299 (Say It Loud!), 1969 | 1968-11-06 | Soul jazz | `7Cr2f5nRSTZhw1TlQGY9HU` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Stella by Starlight | Stella By Starlight | Blue Note BLP 4053 (Light-Foot) | 1958-12-14 | Hard bop | `4LVl95fdFKHVD6P6bJSxcj` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Star Dust | Stardust | Blue Note 7243 5 21436 2 7 (A Man with a Horn), 1999 | 1961-09-25 | Soul jazz | `6qhWirwzqZTSs0jVzTqw6t` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Star Dust | Stardust - 2006 Digital Remaster | Blue Note (Lush Life, first issued 1980 in Japan as GXF-3068) | 1967-01-20 | Soul jazz | `6f1j7VmzlKEcPwhoUiRNzZ` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Caravan | Caravan | Blue Note BLP 1545 (Wailing with Lou), 1957 | 1957-01-27 | Hard bop | `07KgmgXtd4yf8LJWaM3hR9` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Caravan | Caravan | Blue Note BST 84299 (Say It Loud!), 1969 | 1968-11-06 | Soul jazz | `1C09aNTCErtWtKkijIjdo7` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| The Man I Love | The Man I Love | Blue Note BLP 4036 (Sunny Side Up), 1960 | 1960-02-28 | Hard bop | `2e3JGlRu5ibir03MuL6iBS` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| After You’ve Gone | After You've Gone | Blue Note BLP 5055 (Lou Donaldson Sextet, Vol. 2), 1955 | 1954-08-22 | Hard bop | `6Ooc8cvNjahDPr83o9rx3k` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| You Go to My Head | You Go To My Head | Blue Note 1622, BLP 5030, 1953 | 1953-06-09 | Bebop | `7w606OLfF5bLIOvSPUYJGC` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| There Will Never Be Another You | There Will Never Be Another You | Blue Note BLP 1566 (Swing and Soul), 1957 | 1957-06-09 | Hard bop | `0eS5RWNkmkZzNeNhe05tYO` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| There Is No Greater Love | There Is No Greater Love | Blue Note BLP 1545 (Wailing with Lou), 1957 | 1957-01-27 | Hard bop | `3nVZEmGoRp4uId0LRTdcfm` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Over the Rainbow | Over The Rainbow | Blue Note BST 84337 (Everything I Play Is Funky), 1970 | 1970-01-09 | Soul jazz | `08lUeu1CxXvAoaKkemoEk8` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| The Nearness of You | The Nearness Of You | Blue Note BLP 4025 (The Time Is Right), 1960 | 1959-10-31 | Hard bop | `1VNb6rR2WEAeJxfi65EGOP` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Polka Dots and Moonbeams | Polka Dots And Moonbeams | Blue Note 45-1831, BLP 4079 | 1961-04-27 | Soul jazz | `7o83lDLcJ9uKnRZ1dBmcxN` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Just Friends | Just Friends | Blue Note BLP 4012 (LD+3), 1959 | 1959-02-18 | Hard bop | `13aE6Nyb5eW0RwNH82aLam` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Blue Moon | Blue Moon | Blue Note BLP 4012 (LD+3), 1959 | 1959-02-18 | Hard bop | `5h9ZnV0P00k5I7ryuVvYh9` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Avalon | Avalon | Blue Note LT-1028 (Midnight Sun), 1980 | 1960-07-22 | Soul jazz | `4JEbbR2rhdrdJnqTSvUSio` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Avalon | Avalon | Blue Note 45-1832, BLP 4079 | 1961-04-27 | Soul jazz | `674kzmCPec4HIptYbb9cmk` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Exactly Like You | Exactly Like You | Blue Note LT-1028 (Midnight Sun), 1980 | 1960-07-22 | Soul jazz | `7sZDXc6A8hdHGLVsVUhZpk` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| It Might As Well Be Spring | It Might As Well Be Spring - Rudy Van Gelder Edition | Blue Note (Lush Life, first issued 1980 in Japan as GXF-3068) | 1967-01-20 | Soul jazz | `5z7XRE1cz57ZPnYOhwiwgW` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Time After Time | Time After Time | Argo 5449, LP-724 (Signifyin'), 1963 | 1963-07-17 | Soul jazz | `0phrUJhwmDKjXrQr2mqYcn` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Softly As in a Morning Sunrise | Softly As In A Morning Sunrise | Blue Note BLP 4036 (Sunny Side Up), 1960 | 1960-02-05 | Hard bop | `5rSAYvbSZtPl1niPkpr179` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Days of Wine and Roses | Days Of Wine And Roses | Cadet LP-768 (Rough House Blues), 1965 | 1964-12 | Soul jazz | `6npFTDsz9zpUhiNf4LZCr9` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Old Folks | Old Folks | Blue Note BLP 1545 (Wailing with Lou), 1957 | 1957-01-27 | Hard bop | `6M55CSNeF4H7y0uEdf2TNH` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Three Little Words | Three Little Words | Blue Note BLP 4012 (LD+3), 1959 | 1959-02-18 | Hard bop | `2HXaR6uxQACy8G1IOJV5h2` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| My Melancholy Baby | My Melancholy Baby | Blue Note 7243 5 21436 2 7 (A Man with a Horn), 1999 | 1963-06-07 | Soul jazz | `6nqh5mGiX2kqNhbmUIjDy5` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Cheek to Cheek | Cheek To Cheek | Blue Note 1598, BLP 5021 (Quartet/Quintet/Sextet), 1952 | 1952-06-20 | Bebop | `0shoksPjN2cZXVhTwhYOjK` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Love Walked In | Love Walked In - Remastered 2003/Rudy Van Gelder Edition | Blue Note BLP 4108 (The Natural Soul), 1963 | 1962-05-09 | Soul jazz | `3Weu74m0z3nQQu6R9sVTvS` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Tangerine | Tangerine | Blue Note BLP 4025 (The Time Is Right), 1960 | 1959-10-31 | Hard bop | `27pApEHhWWQ6fQO6mLLzLU` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Confirmation | Confirmation | Blue Note BLP 4012 (LD+3), 1959 | 1959-02-18 | Hard bop | `02td81dodTa3CwtZoogVWE` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| That’s All | That's All - Remastered 2003/Rudy Van Gelder Edition | Blue Note BLP 4108 (The Natural Soul), 1963 | 1962-05-09 | Soul jazz | `4aigYshP6uUGYN0dCaBCg3` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| It’s You or No One | It's You Or No One | Blue Note BLP 4036 (Sunny Side Up), 1960 | 1960-02-28 | Hard bop | `6ufo6xv2j10ydnYfvMMHzb` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| The Good Life | The Good Life - 2006 Digital Remaster | Blue Note (Lush Life, first issued 1980 in Japan as GXF-3068) | 1967-01-20 | Soul jazz | `0GpwbGMZS6TIQsIgTW2aer` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Move | Move | Blue Note BLP 1593 (Blues Walk), 1958 | 1958-07-28 | Hard bop | `2wo3fkK3ZtUZrm9MvElyhv` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Don’t Take Your Love from Me | Don't Take Your Love From Me | Blue Note BLP 4012 (LD+3), 1959 | 1959-02-18 | Hard bop | `3RIQjMP14FCPdj3EHj1Qj6` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Cherry | Cherry | Blue Note BLP 4125 (Good Gracious!), 1964 | 1963-01-24 | Soul jazz | `656R4sTmP1lGPHHixTLbvv` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Prisoner of Love | Prisoner Of Love | Blue Note 7243 5 21436 2 7 (A Man with a Horn), 1999 | 1961-09-25 | Soul jazz | `6XJ4nRruTQXEcECvIlS84J` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Candy | Candy | Blue Note LT-1028 (Midnight Sun), 1980 | 1960-07-22 | Soul jazz | `5Rwn6kCkFOFIXsgjFGPnef` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Candy | Candy | Blue Note BLP 4079 | 1961-04-27 | Soul jazz | `1DfoSo2DQDsgCA2k0l2DLB` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Be My Love | Be My Love | Blue Note BLP 4025 (The Time Is Right), 1960 | 1959-10-31 | Hard bop | `0sO7eFJdU4kP8iVBB5BF1j` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Green Eyes (Aquellos Ojos Verdes) | Green Eyes | Blue Note BLP 4053 (Light-Foot), 1959/1961 | 1958-12-14 | Hard bop | `56z6nKTleua5OBs5dO76aV` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| The Things We Did Last Summer | The Things We Did Last Summer | Blue Note 1599, BLP 5021 | 1952-06-20 | Bebop | `7fG8bXqzkNpArICyyNjxMx` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| The Glory of Love | Glory of Love | Blue Note BLP 4079 (Gravy Train), 1962 | 1961-04-27 | Soul jazz | `75arcB1pvK8QQ2pFljIlA4` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+
+Left out:
+
+- But Not for Me (Blue Note BLP 4025 (1959-11-28)): no Spotify match (only other artists)
+- Day Dreams (Blue Note 45-1806, BLP 4053 (1958-12-14)): not searched: title 'Day Dreams' is likely Lou's own tune, not the Ellington/Strayhorn Day Dream
+- Poinciana (Argo LP-747 (1964-06-19)): only a 1979 'Poinciana' album on Spotify, can't confirm it is the 1964 take
+- There Is No Greater Love (1964) (Argo LP-747 (1964-06-19)): no Cole Slaw track on Spotify; hits are the 1957 recording (already added)
+- Skylark (Argo LP-747 / Cadet 2CA 60007 (1964-06-19)): no Spotify match
+- Midnight Sun (1965) (Argo LP-759 (1965-06-03)): only the existing 1960 Midnight Sun (67gV3k9EfTuzjGYUaBrJPj) found; duplicate of existing
+- Stella by Starlight (1957-01-27) (unissued / Mosaic MD6-215): unissued take, skipped
+- Time on My Hands, It's Only a Paper Moon, People Will Say We're In Love (1961), The Man I Love (1960-02-05) (rejected takes): rejected/unissued takes
+- Cheek to Cheek, Don't Get Around Much Anymore, Stella by Starlight etc. alternate takes (-): alternate takes, skipped
+- Sideman dates: Milt Jackson 1952 (Bags' Groove, Don't Get Around Much Anymore), Art Blakey 1954, Jimmy Smith 1957-63, Horace Silver/Jazz Messengers 1953, Gene Ammons 1955 (-): credited to other leaders (already in catalog under them or out of scope)
+- Not searched (token budget): Argo/Cadet 1964-65 (Secret Love, Frenesi, Laura, Bye Bye Blackbird 'Chicago?, 1964' undated; 1965-06-03 Cherry/Best Things/Stella/Just Friends/Over the Rainbow; 1965-08-06/07 live Buffalo: Summertime, Hello Dolly, Tangerine, Day by Day, Best Things); Blue Note 1970-11-07 Cadillac Club live (Laura, Masquerade, Bye Bye Blackbird); 1971-07-16 When You're Smiling; 1972-12 (Time After Time, You've Changed, What Are You Doing the Rest of Your Life, Autumn in New York, Stella); 1973-04 Good Morning Heartache; 1975 Make Someone Happy/Don't Take Your Love From Me/We'll Be Together Again/Misty; 1976 Cotillion (Night and Day, Temptation, Love for Sale); 1980 Tokyo, 1981-92 Muse/Timeless/Milestone dates (-): not searched: lean research budget (dated candidates listed for a later pass)
+- Other repertoire (Blues Walk, Hog Maw, Funky Mama, Alligator Boogaloo, ...) (-): not in catalog
+
+## Ike Quebec
+
+- Notes: Tenor saxophonist (Blue Note 1944-46 swing sides; 1959-62 soul-jazz/ballad albums). Dates, personnel from jazzdisco's Blue Note session discographies (1939-44, 1945-50, 1959-60, 1961-62 pages, https://www.jazzdisco.org/blue-note-records/). No Ike Quebec leader page exists on jazzdisco, so the Blue Note label pages were used. Only leader/co-leader dates (and the Grant Green/Ike Quebec session credited to Green) were taken; his sideman dates under Duke Pearson, Sonny Clark, Dodo Greene, Three Sounds credits were left out. Existing catalog entry That Old Magic is dated 1961-12-23 as Ike Quebec Quartet but jazzdisco puts That Old Magic/It's All Right With Me/Blue and Sentimental on 1961-12-16 (existing entries say 1961-12); not touched.
+- Added: 32 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Lover Man (Oh, Where Can You Be?) | Lover Man | Blue Note (It Might as Well Be Spring), 1964 | 1961-12-09 | Soul jazz | `6R3HqYYESA3i236nLXLx4D` | [1](https://www.jazzdisco.org/blue-note-records/discography-1961-1962/) |
+| Willow Weep for Me | Willow Weep For Me | Blue Note (It Might as Well Be Spring), 1964 | 1961-12-09 | Soul jazz | `2Ls8zqVOLVTklYojxTdyEC` | [1](https://www.jazzdisco.org/blue-note-records/discography-1961-1962/) |
+| The Man I Love | The Man I Love - Remastered 2004/Rudy Van Gelder Edition | Blue Note (Heavy Soul), 1962 | 1961-11-26 | Soul jazz | `2GxE7Umsf0K0p1CgagvNKj` | [1](https://www.jazzdisco.org/blue-note-records/discography-1961-1962/) |
+| Indiana (Back Home Again in Indiana) | Indiana | Blue Note 78 (BN987-2), 1944 | 1944-07-18 | Swing | `224YNtwV2plaTNyAmBoPE4` | [1](https://www.jazzdisco.org/blue-note-records/discography-1939-1944/) |
+| There Is No Greater Love | There Is No Greater Love - Remastered 2025 | Blue Note, unissued until the 1980s (Complete Blue Note 45 Sessions) | 1962-02-13 | Soul jazz | `65fqwKHXhEjIytoZsslDr9` | [1](https://www.jazzdisco.org/blue-note-records/discography-1961-1962/) |
+| But Not for Me | But Not For Me - Remastered 2025 | Blue Note 45-1840, LT-1052 (All of Me); others unissued until the 1980s | 1962-02-05 | Soul jazz | `78ibDExcXmYK8dFvn1sPGc` | [1](https://www.jazzdisco.org/blue-note-records/discography-1961-1962/) |
+| All of Me | All Of Me - Remastered 2025 | Blue Note 45-1840, LT-1052 (All of Me); others unissued until the 1980s | 1962-02-05 | Soul jazz | `5q2uLa5oYmd3XSnmFfTX4Y` | [1](https://www.jazzdisco.org/blue-note-records/discography-1961-1962/) |
+| Someone to Watch Over Me | Someone To Watch Over Me | Blue Note 78 (BN294-1), 1946 | 1946-09-23 | Swing | `6xigpwFaQCsZNYQbKD4DP8` | [1](https://www.jazzdisco.org/blue-note-records/discography-1945-1950/) |
+| Easy Living | Easy Living | Blue Note, issued 1987 (Easy Living) | 1962-01-20 | Hard bop | `5Pk4q6FNHlO3LL5986PSmO` | [1](https://www.jazzdisco.org/blue-note-records/discography-1961-1962/) |
+| I Surrender Dear | I Surrender Dear | Blue Note 78 (BN247), 1945 | 1945-07-17 | Swing | `19oNaAviZxo54kV6IwV5Km` | [1](https://www.jazzdisco.org/blue-note-records/discography-1945-1950/) |
+| Everything Happens to Me | Everything Happens To Me - Long Version / Remastered 2025 | Blue Note, unissued until 1980s (Complete Blue Note 45 Sessions / Ballads) | 1960-09-25 | Soul jazz | `5HbwzMvhz6bvg08UeRVaby` | [1](https://www.jazzdisco.org/blue-note-records/discography-1959-1960/) |
+| For All We Know | For All We Know - Remastered 2025 | Blue Note, unissued until 1980s (Complete Blue Note 45 Sessions / Ballads) | 1960-09-25 | Soul jazz | `7mGYNxKZXkWLb6OPpzjmka` | [1](https://www.jazzdisco.org/blue-note-records/discography-1959-1960/) |
+| Sweet and Lovely (1931; Charles N. Daniels | Sweet And Lovely - Remastered 2025 | Blue Note, unissued until the 1980s (Complete Blue Note 45 Sessions) | 1959-07-01 | Soul jazz | `7kGLFPebp1H2cQlKtae0hU` | [1](https://www.jazzdisco.org/blue-note-records/discography-1959-1960/) |
+| If I Could Be with You (One Hour Tonight) | If I Could Be With You (One Hour Tonight) - Remastered 2025 | Blue Note, unissued until 1980s (Complete Blue Note 45 Sessions / Ballads) | 1960-09-25 | Soul jazz | `0RUW54JwZo9SJbdWruR3cT` | [1](https://www.jazzdisco.org/blue-note-records/discography-1959-1960/) |
+| Imagination | Imagination - Remastered 2025 | Blue Note, unissued until the 1980s (Complete Blue Note 45 Sessions) | 1962-02-13 | Soul jazz | `5KJovox0kwLODXBY59TmXJ` | [1](https://www.jazzdisco.org/blue-note-records/discography-1961-1962/) |
+| If I Should Lose You | If I Should Lose You | Blue Note (Grant Green: Born to Be Blue), issued 1985 | 1962-03-01 | Soul jazz | `2uZHbzmUWUSLkkjASaoAQP` | [1](https://www.jazzdisco.org/blue-note-records/discography-1961-1962/) |
+| I’ve Got the World on a String | I've Got The World On A String - Remastered 2025 | Blue Note, unissued until 1980s (Complete Blue Note 45 Sessions / Ballads) | 1960-09-25 | Soul jazz | `4aegBiH5M7LPaqyLz8wJYg` | [1](https://www.jazzdisco.org/blue-note-records/discography-1959-1960/) |
+| She’s Funny That Way (1928; Charles N. Daniels | She's Funny That Way | Blue Note 78 (BN986), 1944 | 1944-07-18 | Swing | `1fjB2qGM0iRkdwi8yQh1B5` | [1](https://www.jazzdisco.org/blue-note-records/discography-1939-1944/) |
+| How Long Has This Been Going On? | How Long Has This Been Going On - Remastered 2025 | Blue Note, unissued until the 1980s (Complete Blue Note 45 Sessions) | 1962-02-13 | Soul jazz | `3uJxFHWqE0VEktnw6OY9qa` | [1](https://www.jazzdisco.org/blue-note-records/discography-1961-1962/) |
+| What Is There to Say | What Is There To Say? - Remastered 2025 | Blue Note, unissued until the 1980s (Complete Blue Note 45 Sessions) | 1962-02-13 | Soul jazz | `2jzscbg2QZZtkMQY87f7FQ` | [1](https://www.jazzdisco.org/blue-note-records/discography-1961-1962/) |
+| Ill Wind | Ill Wind - Remastered 2025 | Blue Note, unissued until 1980s (Complete Blue Note 45 Sessions / Ballads) | 1960-09-25 | Soul jazz | `3JYF1q7OWBJObRvhp2iOrB` | [1](https://www.jazzdisco.org/blue-note-records/discography-1959-1960/) |
+| Ol’ Man River | Ol' Man River | Blue Note (It Might as Well Be Spring), 1964 | 1961-12-09 | Soul jazz | `3JCmCB00cc5xiYUZlDByXD` | [1](https://www.jazzdisco.org/blue-note-records/discography-1961-1962/) |
+| Someday My Prince Will Come | Someday My Prince Will Come | Blue Note (Grant Green: Born to Be Blue), issued 1985 | 1962-03-01 | Soul jazz | `6nIUWRg6Tz2U6TlSKnLcAd` | [1](https://www.jazzdisco.org/blue-note-records/discography-1961-1962/) |
+| Topsy | Topsy | Blue Note 78 (BN248-1), 1945 | 1945-07-17 | Swing | `5OaJcMk9luPb390MHcafCS` | [1](https://www.jazzdisco.org/blue-note-records/discography-1945-1950/) |
+| The Masquerade Is Over | The Masquerade Is Over | Blue Note 78 (BN292-4), 1946 | 1946-09-23 | Swing | `7HdrdFXHKiQql1WQNQc5ju` | [1](https://www.jazzdisco.org/blue-note-records/discography-1945-1950/) |
+| See See Rider | See See Rider | Blue Note, issued 1987 (Easy Living) | 1962-01-20 | Hard bop | `4BOr3UtZfADJe3J48lTJxh` | [1](https://www.jazzdisco.org/blue-note-records/discography-1961-1962/) |
+| I’ve Got a Crush on You | I've Got A Crush On You | Blue Note, issued 1987 (Easy Living) | 1962-01-20 | Hard bop | `6jNGuQxRveSK2opupY0FOh` | [1](https://www.jazzdisco.org/blue-note-records/discography-1961-1962/) |
+| With a Song in My Heart | With A Song In My Heart - Remastered 2025 | Blue Note, unissued until the 1980s (Complete Blue Note 45 Sessions) | 1962-02-13 | Soul jazz | `7mEoLA0v2MPPBRomSmJVXD` | [1](https://www.jazzdisco.org/blue-note-records/discography-1961-1962/) |
+| All the Way | All The Way - Remastered 2025 | Blue Note 45-1840, LT-1052 (All of Me); others unissued until the 1980s | 1962-02-05 | Soul jazz | `03blUCOTcr2RkVXqnZ4LVW` | [1](https://www.jazzdisco.org/blue-note-records/discography-1961-1962/) |
+| Nancy (with the Laughing Face) | Nancy (With The Laughing Face) | Blue Note, issued 1987 (Easy Living) | 1962-01-20 | Hard bop | `2NERLlxDW85rXi6VvuH3MG` | [1](https://www.jazzdisco.org/blue-note-records/discography-1961-1962/) |
+| Blue Turning Grey Over You | Blue Turning Grey Over You - Take 1 | Blue Note 78 (BN233), 1945 | 1945-04-10 | Swing | `2KMbE6PP9XgkPmbFmTUlfb` | [1](https://www.jazzdisco.org/blue-note-records/discography-1945-1950/) |
+| Sweethearts on Parade | Sweethearts On Parade | Blue Note 78 (BN236-3), 1945 | 1945-04-10 | Swing | `6Gw7DFZV5HFL42OqA5voQX` | [1](https://www.jazzdisco.org/blue-note-records/discography-1945-1950/) |
+
+Left out:
+
+- I've Found a New Baby (Blue Note 78 (1945-07-17)): no Spotify match for the Ike Quebec Swing Seven take
+- Cry Me a River (Blue Note (1959-07-20)): no Spotify match
+- What a Difference a Day Made (Blue Note (1960-09-25)): no Spotify match (only other artists)
+- Sonny Boy (Blue Note (1962-06-01; 1962-05-25 listing)): no Spotify match; also date listed twice by jazzdisco
+- Born to Be Blue (Grant Green, 1962-03-01) (Blue Note, 1985): duplicate of existing born-to-be-blue--grant-green-1962 (same Spotify track)
+- Back in Your Own Backyard (Blue Note (Grant Green, 1962-03-01)): no Spotify match
+- Gone with the Wind, Be My Love (1962-02-13) (-): rejected takes
+- Moon River, On Green Dolphin Street, What Is This Thing Called Love (Grant Green Quartet + Ike Quebec, 1961-12-23) (-): Ike plays only on Count Every Star; Green sideman date
+- For All We Know, I'll Remember April, I See Your Face Before Me, Midnight Sun (Duke Pearson, 1960-06-26) (-): Ike is a sideman on Duke Pearson's date, credited to Pearson; not added
+- Deep in a Dream, If I Had You, It Might as Well Be Spring, Nature Boy, That Old Black Magic, It's All Right With Me, Blue and Sentimental, I Want a Little Girl, Don't Take Your Love From Me, My One and Only Love (-): duplicate of existing catalog recordings
+- Other tunes (Tiny's Exercise, Blue Harlem, Hard Tack, Facin' the Face, Heavy Soul, Zonky, Loie, Favela, Blue Samba, ...) (-): not in catalog
+

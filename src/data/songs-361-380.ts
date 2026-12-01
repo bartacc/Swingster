@@ -1284,6 +1284,18 @@ export const songs: Song[] = [
         style: 'Hard bop',
         sources: ['https://www.jazzdisco.org/art-blakey/discography/'],
       },
+      {
+        id: 'its-you-or-no-one--lou-donaldson-1960',
+        spotifyId: '6ufo6xv2j10ydnYfvMMHzb',
+        performer: 'Lou Donaldson Quintet',
+        personnel: 'Bill Hardman, trumpet #1,2,4; Lou Donaldson, alto sax; Horace Parlan, piano; Laymon Jackson, bass; Al Harewood, drums',
+        recorded: '1960-02-28',
+        location: 'Van Gelder Studio, Englewood Cliffs, NJ',
+        originalRelease: 'Blue Note BLP 4036 (Sunny Side Up), 1960',
+        genre: 'Hard bop',
+        style: 'Hard bop quintet',
+        sources: ['https://www.jazzdisco.org/lou-donaldson/discography/'],
+      },
     ],
   },
 

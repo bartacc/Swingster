@@ -11,13 +11,13 @@ was left out per artist. When an artist is complete, its leftover "not searched"
   Jay McShann, Hot Lips Page, Jimmy McGriff, Gene Ammons, Willis Jackson, Jack McDuff, Helen Humes, Jimmy Rushing,
   Hank Crawford, David "Fathead" Newman, Lionel Hampton, Bill Doggett, Sam "The Man" Taylor,
   Eddie "Cleanhead" Vinson, Stanley Turrentine, Tiny Grimes, Nat King Cole Trio, Nellie Lutcher,
-  Ruth Brown, Dinah Washington.
+  Ruth Brown, Dinah Washington, Lou Donaldson, Ike Quebec.
 
 ## Left to do
 
-1. **In progress:** Lou Donaldson, Ike Quebec.
+1. **In progress:** none.
 2. **The remaining further artists** from "Artists to add next", in priority order:
-   The Medium list from Cootie Williams on, then the Low list and the
+   The Medium list from Cootie Williams on (Cootie Williams, Cab Calloway, Hadda Brooks, Big Maybelle, …), then the Low list and the
    not-scanned four (Wild Bill Davis, The Orioles, Little Jimmy Scott, The Mighty Blue Kings).
 3. **Verify the newer Spotify ids** with `npm run tracks:verify` (everything added after the first 192
    recordings). Cheap when the tracks are cached.
@@ -51,3 +51,9 @@ Estimate from the pace on 2026-11-30, with two Sonnet agents at a time:
 - Run Spotify searches with `SPOTIFY_DAILY_CAP=100000 npm run tracks:search < file`, in the foreground, at most
   6 lines per call. Stop when Spotify answers QUOTA_EXCEEDED.
 - Run at most two agents at a time, and start no new research agents while others wait for Spotify.
+
+## Later passes worth doing
+
+- Lou Donaldson: Argo/Cadet 1964-65, Cadillac Club 1970, 1971-76 and the Muse/Timeless/Milestone 1980-92 dates were
+  not searched (dated catalog tunes, skipped to save tokens).
+- Stanley Turrentine: 1972-97 sessions and sideman dates not searched.

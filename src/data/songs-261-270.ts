@@ -164,6 +164,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/shirley-scott/discography/'],
       },
       {
+        id: 'thats-all--lou-donaldson-1962',
+        spotifyId: '4aigYshP6uUGYN0dCaBCg3',
+        performer: 'Lou Donaldson Quintet',
+        personnel: 'Tommy Turrentine, trumpet; Lou Donaldson, alto sax; John Patton, organ; Grant Green, guitar; Ben Dixon, drums',
+        recorded: '1962-05-09',
+        location: 'Van Gelder Studio, Englewood Cliffs, NJ',
+        originalRelease: 'Blue Note BLP 4108 (The Natural Soul), 1963',
+        genre: 'Soul jazz',
+        style: 'Organ quintet with John Patton and Grant Green',
+        sources: ['https://www.jazzdisco.org/lou-donaldson/discography/'],
+      },
+      {
         id: 'thats-all--johnny-griffin-1963',
         spotifyId: '2Fq8ngViHY0NCXHaPegcsB',
         performer: 'Johnny Griffin',

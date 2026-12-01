@@ -957,6 +957,18 @@ export const songs: Song[] = [
         sources: [JS('justfriends'), WIKI('Coltrane_Time')],
       },
       {
+        id: 'just-friends--lou-donaldson-1959',
+        spotifyId: '13aE6Nyb5eW0RwNH82aLam',
+        performer: 'Lou Donaldson with The Three Sounds',
+        personnel: 'Lou Donaldson, alto sax; Gene Harris, piano; Andrew Simpkins, bass; Bill Dowdy, drums',
+        recorded: '1959-02-18',
+        location: 'Van Gelder Studio, Hackensack, NJ',
+        originalRelease: 'Blue Note BLP 4012 (LD+3), 1959',
+        genre: 'Hard bop',
+        style: 'Hard bop with the Three Sounds piano trio',
+        sources: ['https://www.jazzdisco.org/lou-donaldson/discography/'],
+      },
+      {
         id: 'just-friends--eddie-lockjaw-davis-1960',
         spotifyId: '3DzoY2MZhVETyL00TNJHFk',
         performer: 'Eddie “Lockjaw” Davis Quintet featuring Shirley Scott',

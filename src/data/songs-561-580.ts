@@ -1006,6 +1006,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Mr._Soul_(Sam_Cooke_album)'],
       },
       {
+        id: 'all-the-way--ike-quebec-1962',
+        spotifyId: '03blUCOTcr2RkVXqnZ4LVW',
+        performer: 'Ike Quebec Quartet',
+        personnel: 'Ike Quebec, tenor sax; Earl Van Dyke (as Earl Vandyke), organ; Willie Jones, guitar; Wilbert Hogan, drums',
+        recorded: '1962-02-05',
+        location: 'Van Gelder Studio, Englewood Cliffs, NJ',
+        originalRelease: 'Blue Note 45-1840, LT-1052 (All of Me); others unissued until the 1980s',
+        genre: 'Soul jazz',
+        style: 'Organ quartet with Earl Van Dyke',
+        sources: ['https://www.jazzdisco.org/blue-note-records/discography-1961-1962/'],
+      },
+      {
         id: 'all-the-way--joe-lovano-1996',
         spotifyId: '3dUnFlfim63Srjx8FCBcTj',
         performer: 'Joe Lovano',

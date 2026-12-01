@@ -605,6 +605,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/contemporary-records/discography-1959-1960/'],
       },
       {
+        id: 'if-i-could-be-with-you-one-hour-tonight--ike-quebec-1960',
+        spotifyId: '0RUW54JwZo9SJbdWruR3cT',
+        performer: 'Ike Quebec Quartet',
+        personnel: 'Ike Quebec, tenor sax; Sir Charles Thompson (as Lord Bentley), organ; Milt Hinton, bass; J.C. Heard, drums',
+        recorded: '1960-09-25',
+        location: 'Van Gelder Studio, Englewood Cliffs, NJ',
+        originalRelease: 'Blue Note, unissued until 1980s (Complete Blue Note 45 Sessions / Ballads)',
+        genre: 'Soul jazz',
+        style: 'Organ-quartet ballad session with Sir Charles Thompson',
+        sources: ['https://www.jazzdisco.org/blue-note-records/discography-1959-1960/'],
+      },
+      {
         id: 'if-i-could-be-with-you-one-hour-tonight--naomi-2014',
         spotifyId: '2snL6ZNhfulcCxGAmfoX3t',
         performer: 'Naomi & Her Handsome Devils',

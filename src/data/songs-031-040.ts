@@ -609,6 +609,18 @@ export const songs: Song[] = [
         sources: [CJS('after-you-ve-gone')],
       },
       {
+        id: 'after-youve-gone--lou-donaldson-1954',
+        spotifyId: '6Ooc8cvNjahDPr83o9rx3k',
+        performer: 'Lou Donaldson Sextet',
+        personnel: 'Kenny Dorham, trumpet; Matthew Gee, trombone; Lou Donaldson, alto sax; Elmo Hope, piano; Percy Heath, bass; Art Taylor, drums',
+        recorded: '1954-08-22',
+        location: 'Van Gelder Studio, Hackensack, NJ',
+        originalRelease: 'Blue Note BLP 5055 (Lou Donaldson Sextet, Vol. 2), 1955',
+        genre: 'Hard bop',
+        style: 'Hard bop sextet',
+        sources: ['https://www.jazzdisco.org/lou-donaldson/discography/'],
+      },
+      {
         id: 'after-youve-gone--sonny-criss-1956',
         spotifyId: '6YK03xP3wgtr29IOGN6yHr',
         performer: 'Sonny Criss Quartet',

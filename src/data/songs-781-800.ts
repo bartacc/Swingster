@@ -524,6 +524,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/The_Things_We_Did_Last_Summer'],
       },
       {
+        id: 'the-things-we-did-last-summer--lou-donaldson-1952',
+        spotifyId: '7fG8bXqzkNpArICyyNjxMx',
+        performer: 'Lou Donaldson Quartet',
+        personnel: 'Lou Donaldson, alto sax; Horace Silver, piano; Gene Ramey, bass; Arthur Taylor, drums',
+        recorded: '1952-06-20',
+        location: 'WOR Studios, NYC',
+        originalRelease: 'Blue Note 1599, BLP 5021',
+        genre: 'Bebop',
+        style: 'Bebop quartet ballad feature',
+        sources: ['https://www.jazzdisco.org/lou-donaldson/discography/'],
+      },
+      {
         id: 'the-things-we-did-last-summer--herbie-mann-1954',
         spotifyId: '2yN8RuGgGxVb8EV7HSp4Au',
         performer: 'Herbie Mann Quartet',

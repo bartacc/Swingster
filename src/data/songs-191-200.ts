@@ -271,6 +271,18 @@ export const songs: Song[] = [
         sources: [JSC('shesfunnythatway').url, wiki('She%27s_Funny_That_Way').url],
       },
       {
+        id: 'shes-funny-that-way--ike-quebec-1944',
+        spotifyId: '1fjB2qGM0iRkdwi8yQh1B5',
+        performer: 'Ike Quebec Quintet',
+        personnel: 'Ike Quebec, tenor sax; Roger Ramirez, piano; Tiny Grimes, guitar; Milton Hinton, bass; J.C. Heard, drums',
+        recorded: '1944-07-18',
+        location: 'WOR Studios, NYC',
+        originalRelease: 'Blue Note 78 (BN986), 1944',
+        genre: 'Swing',
+        style: 'Swing quintet ballad with Tiny Grimes',
+        sources: ['https://www.jazzdisco.org/blue-note-records/discography-1939-1944/'],
+      },
+      {
         id: 'shes-funny-that-way--illinois-jacquet-1946',
         spotifyId: '38eaiQr5Q1OESG1Cfr1cvP',
         performer: 'Illinois Jacquet and His All Stars',

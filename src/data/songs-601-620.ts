@@ -1086,6 +1086,18 @@ export const songs: Song[] = [
         sources: ['https://raycharlesvideomuseum.blogspot.com/2014/11/cherry.html', 'https://en.wikipedia.org/wiki/Dedicated_to_You_(Ray_Charles_album)'],
       },
       {
+        id: 'cherry--lou-donaldson-1963',
+        spotifyId: '656R4sTmP1lGPHHixTLbvv',
+        performer: 'Lou Donaldson Quartet',
+        personnel: 'Lou Donaldson, alto sax; John Patton, organ; Grant Green, guitar; Ben Dixon, drums',
+        recorded: '1963-01-24',
+        location: 'Van Gelder Studio, Englewood Cliffs, NJ',
+        originalRelease: 'Blue Note BLP 4125 (Good Gracious!), 1964',
+        genre: 'Soul jazz',
+        style: 'Organ quartet with John Patton and Grant Green',
+        sources: ['https://www.jazzdisco.org/lou-donaldson/discography/'],
+      },
+      {
         id: 'cherry--jimmy-smith-1963',
         spotifyId: '0OOtVlO4AWXtS9Vj7oV1fH',
         performer: 'Jimmy Smith Trio',

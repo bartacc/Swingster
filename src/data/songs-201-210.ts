@@ -157,6 +157,18 @@ export const songs: Song[] = [
         style: 'Trombone choir',
         sources: ['https://en.wikipedia.org/wiki/The_Incredible_Kai_Winding_Trombones'],
       },
+      {
+        id: 'love-walked-in--lou-donaldson-1962',
+        spotifyId: '3Weu74m0z3nQQu6R9sVTvS',
+        performer: 'Lou Donaldson Quintet',
+        personnel: 'Tommy Turrentine, trumpet; Lou Donaldson, alto sax; John Patton, organ; Grant Green, guitar; Ben Dixon, drums',
+        recorded: '1962-05-09',
+        location: 'Van Gelder Studio, Englewood Cliffs, NJ',
+        originalRelease: 'Blue Note BLP 4108 (The Natural Soul), 1963',
+        genre: 'Soul jazz',
+        style: 'Organ quintet with John Patton and Grant Green',
+        sources: ['https://www.jazzdisco.org/lou-donaldson/discography/'],
+      },
     ],
   },
 
