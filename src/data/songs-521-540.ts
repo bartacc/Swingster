@@ -370,6 +370,17 @@ export const songs: Song[] = [
         note: 'Recorded in March 1995 with John McClain and Jackson producing; the best-known pop cover of the tune (4:56).',
         sources: ['https://en.wikipedia.org/wiki/Smile_(Charlie_Chaplin_song)'],
       },
+      {
+        id: 'smile--david-fathead-newman-2008',
+        spotifyId: '4zRzReLCSetqIRnSxLEtng',
+        performer: 'David "Fathead" Newman',
+        recorded: '2008-12-12',
+        originalRelease: 'The Blessing (HighNote, 2009)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz tenor quartet',
+        note: 'Album recording date per Wikipedia album page; album sessions within the same year/month. Spotify length 6:33.',
+        sources: ['https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman'],
+      },
     ],
   },
   {

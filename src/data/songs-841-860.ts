@@ -1206,6 +1206,17 @@ export const songs: Song[] = [
         style: 'Soul jazz organ',
         sources: ['https://en.wikipedia.org/wiki/Prayer_Meetin%27'],
       },
+      {
+        id: 'red-top--david-fathead-newman-1998',
+        spotifyId: '19BQQUrEdsisKk3220Mzqz',
+        performer: 'David "Fathead" Newman',
+        recorded: '1998-12-16',
+        originalRelease: 'Chillin’ (HighNote, 1999)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz tenor quartet',
+        note: 'Album recording date per Wikipedia album page; album sessions within the same year/month. Spotify length 4:26.',
+        sources: ['https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman'],
+      },
     ],
   },
 

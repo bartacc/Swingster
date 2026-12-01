@@ -245,6 +245,17 @@ export const songs: Song[] = [
         style: 'Piano–bass duo',
         sources: ['https://en.wikipedia.org/wiki/Intuition_(Bill_Evans_album)'],
       },
+      {
+        id: 'invitation--david-fathead-newman-1998',
+        spotifyId: '7jFmIrEYXYMLWUc9jTDX6m',
+        performer: 'David "Fathead" Newman',
+        recorded: '1998-12-16',
+        originalRelease: 'Chillin’ (HighNote, 1999)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz tenor quartet',
+        note: 'Album recording date per Wikipedia album page; album sessions within the same year/month. Spotify length 5:35.',
+        sources: ['https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman'],
+      },
     ],
   },
 

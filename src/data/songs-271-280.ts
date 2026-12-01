@@ -878,6 +878,17 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Brothers-4'],
       },
       {
+        id: 'good-bait--david-fathead-newman-1990',
+        spotifyId: '0Akkx2GzrfEavhLi4JZUm2',
+        performer: 'David "Fathead" Newman, Marchel Ivery and the Rein de Graaff Trio',
+        recorded: '1990-05-01',
+        originalRelease: 'Blue Greens & Beans (Timeless, 1991)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz tenor with Rein de Graaff trio and Marchel Ivery',
+        note: 'Album recording date per Wikipedia album page; album sessions within the same year/month. Spotify length 8:38.',
+        sources: ['https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman'],
+      },
+      {
         id: 'good-bait--hank-crawford-2000',
         spotifyId: '75QDA8cPqMoyrm8DAf8ZqS',
         performer: 'Hank Crawford',

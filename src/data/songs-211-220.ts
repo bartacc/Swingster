@@ -1188,6 +1188,17 @@ export const songs: Song[] = [
         note: 'Spotify 4:33.',
         sources: ['https://en.wikipedia.org/wiki/The_Heavy_Hitter'],
       },
+      {
+        id: 'when-your-lover-has-gone--david-fathead-newman-2004',
+        spotifyId: '6PC4InOD6ME1lGZDOwVNyG',
+        performer: 'David "Fathead" Newman',
+        recorded: '2004-08-14',
+        originalRelease: 'I Remember Brother Ray (HighNote, 2005)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz tribute to Ray Charles',
+        note: 'Album recording date per Wikipedia album page; album sessions within the same year/month. Spotify length 5:05.',
+        sources: ['https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman'],
+      },
     ],
   },
 

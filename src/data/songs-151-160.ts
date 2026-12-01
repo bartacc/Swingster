@@ -121,6 +121,17 @@ export const songs: Song[] = [
         note: 'Date from Wikipedia album page (recording dates: February 8 & 9, 2000); exact track session not confirmed. Spotify length 5:12.',
         sources: ['https://en.wikipedia.org/wiki/The_World_of_Hank_Crawford'],
       },
+      {
+        id: 'come-sunday--david-fathead-newman-2006',
+        spotifyId: '4C96KjLEfq9etWQGb4go2T',
+        performer: 'David "Fathead" Newman',
+        recorded: '2006-09-12',
+        originalRelease: 'Life (HighNote, 2007)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz tenor quartet',
+        note: 'Album recording date per Wikipedia album page; album sessions within the same year/month. Spotify length 6:18.',
+        sources: ['https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman'],
+      },
     ],
   },
 

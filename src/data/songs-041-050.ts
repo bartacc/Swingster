@@ -767,6 +767,17 @@ export const songs: Song[] = [
         sources: [CJS('georgia-on-my-mind')],
       },
       {
+        id: 'georgia-on-my-mind--david-fathead-newman-2004',
+        spotifyId: '5euwRKW0E5o2gDgukt6Oaf',
+        performer: 'David "Fathead" Newman',
+        recorded: '2004-08-14',
+        originalRelease: 'I Remember Brother Ray (HighNote, 2005)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz tribute to Ray Charles',
+        note: 'Album recording date per Wikipedia album page; album sessions within the same year/month. Spotify length 7:20.',
+        sources: ['https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman'],
+      },
+      {
         id: 'georgia-on-my-mind--gordon-webster-2007',
         spotifyId: '3hyK7yxPTPOJvz14HL5MRT',
         performer: 'Gordon Webster',

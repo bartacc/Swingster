@@ -477,6 +477,17 @@ export const songs: Song[] = [
         note: 'Live club recording first issued only in 2012; the month comes from a review of the release.',
         sources: ['https://www.allaboutjazz.com/live-at-art-dlugoffs-top-of-the-gate-bill-evans-resonance-records-review-by-larry-taylor.php'],
       },
+      {
+        id: 'alfie--david-fathead-newman-2006',
+        spotifyId: '0usWabktYg1VQzMAcuRA6R',
+        performer: 'David "Fathead" Newman',
+        recorded: '2006-09-12',
+        originalRelease: 'Life (HighNote, 2007)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz tenor quartet',
+        note: 'Album recording date per Wikipedia album page; album sessions within the same year/month. Spotify length 5:59.',
+        sources: ['https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman'],
+      },
     ],
   },
 

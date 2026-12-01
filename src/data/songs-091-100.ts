@@ -383,6 +383,17 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Indigo_Blue_(album)'],
       },
       {
+        id: 'things-aint-what-they-used-to-be--david-fathead-newman-1990',
+        spotifyId: '4G5pvdFzfhpR6MIVN0Zb74',
+        performer: 'David "Fathead" Newman with Ellis Marsalis and Cornell Dupree',
+        recorded: '1990',
+        originalRelease: 'Return to the Wide Open Spaces (Amazing, 1990)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz tenor with Ellis Marsalis and Cornell Dupree',
+        note: 'Album recording date per Wikipedia album page; album sessions within the same year/month. Spotify length 8:21. Year only.',
+        sources: ['https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman'],
+      },
+      {
         id: 'things-aint-what-they-used-to-be--jimmy-smith-1990',
         spotifyId: '5bWL8DiGXcVNl5Iy95Pj4i',
         performer: 'Jimmy Smith Quartet',

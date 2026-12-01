@@ -1949,11 +1949,6 @@ Left out:
 
 - The Second Time Around (Double Cross / Soul Survivors): recording date ambiguous (Double Cross sessions 1965 and 1967; Soul Survivors 1986 version not found on Spotify)
 - Caravan (Road Tested): no Spotify match for Road Tested track
-- Blueberry Hill (Soul of the Ballad): Soul of the Ballad (1963): only on compilation "Memphis, Ray & A Touch of Moody" (or no match); album/take not confirmed, rejected
-- I Left My Heart in San Francisco (Soul of the Ballad): Soul of the Ballad (1963): only on compilation "Memphis, Ray & A Touch of Moody" (or no match); album/take not confirmed, rejected
-- Star Dust (Soul of the Ballad): no Spotify match
-- Stormy Weather (Keeps Rainin’ All the Time) (Soul of the Ballad): Soul of the Ballad (1963): only on compilation "Memphis, Ray & A Touch of Moody" (or no match); album/take not confirmed, rejected
-- The Second Time Around (Double Cross / Soul Survivors): recording date ambiguous (Double Cross sessions 1965 and 1967; Soul Survivors 1986 version not found on Spotify)
 - Good Morning Heartache (Wildflower): duplicate of existing catalog entry (good-morning-heartache--hank-crawford-1973)
 
 ## Ray Charles, B. B. King, Louis Prima (leftovers)
@@ -2068,4 +2063,110 @@ Left out:
 - Count Basie Orchestra sides (Goin' to Chicago Blues, Harvard Blues, I Can't Believe..., You Can Depend on Me, Exactly Like You, Blue Skies etc.) (Decca/Columbia 1937-41): Basie Orchestra sides; in catalog or skipped per brief
 - Ain't Misbehavin', My Melancholy Baby, There'll Be Some Changes Made, Shine on Harvest Moon (Brubeck 1960); Dinah 1957, I'm Coming Virginia 1958, I Cried for You 1959 (existing catalog): duplicate of existing recordings
 - titles only on compilations (Just Because, Cross Your Heart, Mr. Blues, Take Five, Night Train, Moonglow) (compilations): undated reissue-only; not searched
+
+## David "Fathead" Newman
+
+- Notes: Tenor saxophonist/flutist, Ray Charles band alumnus. Candidates from Wikipedia album track lists (leader albums 1958-2008; sideman albums, McGriff/Mance/Ray Charles sessions excluded). Dates: per-session dates from the jazzdisco.org Atlantic discography for Fathead (1958-11-05), Straight Ahead (1960-12-21) and That's All on The Many Facets of David Newman (1968-12-04); other albums use the Wikipedia recording date (full date if a single session, YYYY-MM or YYYY when sessions fall within one month/year). No Newman album with sessions spanning different years was added. Not on Spotify (original album): Bigger & Better (Yesterday only a compilation), Resurgence!, Mr. Gentle Mr. Cool, Under a Woodstock Moon, Heads Up Makin' Whoopee. MusicBrainz lookup failed (rate limit), so no MBID.
+- Added: 49 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Summertime | Summertime | Straight Ahead (Atlantic 1366, 1961) | 1960-12-21 | Hard bop | `7wSe7urFgamIyZWauMOpnM` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) [2](https://www.jazzdisco.org/atlantic-records/catalog-1300-series/) |
+| I Can’t Get Started (with You) | I Can't Get Started | Life (HighNote, 2007) | 2006-09-12 | Mainstream jazz | `6q09nevsfNFT4gmskS0oRr` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Lover Man (Oh, Where Can You Be?) | Lover Man | Heads Up (Atlantic, 1987) | 1986-09 | Mainstream jazz | `1uiFTqW8mmlqW0O5XUvdHa` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Willow Weep for Me | Willow Weep for Me - Remaster | Ray Charles Presents David "Fathead" Newman (Atlantic 1304, 1960) | 1958-11-05 | Soul jazz | `49zKjPosEQwfltsKP2nEB7` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) [2](https://www.jazzdisco.org/atlantic-records/catalog-1300-series/) |
+| Willow Weep for Me | Willow Weep for Me | Blue Head (Candid, 1990) | 1989-09-03 | Hard bop | `77gMXLo11S7B7ycLHZ6Uob` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Willow Weep for Me | Willow Weep for Me | Keep the Spirits Singing (HighNote, 2001) | 2000-03-21 | Mainstream jazz | `2bqoBK775yBIZcTbudOkk6` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| What’s New? | What's New? | The Sound of the Wide Open Spaces!!!! (Riverside, 1960) | 1960-04-26 | Hard bop | `2JYMFtbihAPhxDir1Fshza` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| What’s New? | What's New | Blue Head (Candid, 1990) | 1989-09-03 | Hard bop | `4orNrl5Ol4QFjIyfqBcQjX` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Caravan | Caravan | Chillin' (HighNote, 1999) | 1998-12-16 | Mainstream jazz | `3OmY1dJAfz0NbxJeLSfIoZ` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| These Foolish Things | These Foolish Things | Return to the Wide Open Spaces (Amazing, 1990) | 1990 | Mainstream jazz | `0Wl0A7TdsRIcwwIBUbMfL6` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| These Foolish Things | These Foolish Things | Chillin' (HighNote, 1999) | 1998-12-16 | Mainstream jazz | `2OU30nrl4yg25zqdg0NDgN` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Ain’t Misbehavin’ | Ain't Misbehavin | Heads Up (Atlantic, 1987) | 1986-09 | Mainstream jazz | `2HqAprLrKFkZcG4mOlfpfH` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Lush Life | Lush Life | Return to the Wide Open Spaces (Amazing, 1990) | 1990 | Mainstream jazz | `60JKMJxxtMvoironNJPeNM` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Georgia on My Mind | Georgia on My Mind | I Remember Brother Ray (HighNote, 2005) | 2004-08-14 | Mainstream jazz | `5euwRKW0E5o2gDgukt6Oaf` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Skylark | Skylark | Straight Ahead (Atlantic 1366, 1961) | 1960-12-21 | Hard bop | `4wFszTkPhNosF9UzImw50Z` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) [2](https://www.jazzdisco.org/atlantic-records/catalog-1300-series/) |
+| Skylark | Skylark | Blue Greens & Beans (Timeless, 1991) | 1990-05-01 | Mainstream jazz | `5ErHhF9HiUH4piOCzLjGao` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Mean to Me | Mean to Me - Remaster | Ray Charles Presents David "Fathead" Newman (Atlantic 1304, 1960) | 1958-11-05 | Soul jazz | `1z2dZkH3Nlq6PET1g08lmn` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) [2](https://www.jazzdisco.org/atlantic-records/catalog-1300-series/) |
+| Someone to Watch Over Me | Someone to Watch over Me | The Blessing (HighNote, 2009) | 2008-12-12 | Mainstream jazz | `75FI8EybAhtUOZKv4tsgl2` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| I Didn’t Know What Time It Was | I Didn't Know What Time It Was | Captain Buckles (Cotillion, 1971) | 1970-11 | Soul jazz | `2wrFMtl44nxMv04yYXtg31` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| They Can’t Take That Away from Me | They Can't Take That Away From Me | The Sound of the Wide Open Spaces!!!! (Riverside, 1960) | 1960-04-26 | Hard bop | `2UcuHVaBBRewr6J5DARSGr` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Things Ain’t What They Used to Be | Things Ain't What They Used To Be | Return to the Wide Open Spaces (Amazing, 1990) | 1990 | Mainstream jazz | `4G5pvdFzfhpR6MIVN0Zb74` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Autumn in New York | Autumn in New York | Life (HighNote, 2007) | 2006-09-12 | Mainstream jazz | `1eEvhwSazKMjWhH0YdEolt` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Time After Time | Time After Time | Song for the New Man (HighNote, 2004) | 2003-10-15 | Mainstream jazz | `6mahmT4Ncy0BuAlRaoeKlC` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| When I Fall in Love | When I Fall in Love | Song for the New Man (HighNote, 2004) | 2003-10-15 | Mainstream jazz | `0LhHjVstheK1w57cp9T5XQ` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Old Folks | Old Folks | Heads Up (Atlantic, 1987) | 1986-09 | Mainstream jazz | `1tLxCeJwbVcyKlN0gOROVW` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Old Folks | Old Folks | Life (HighNote, 2007) | 2006-09-12 | Mainstream jazz | `2LS2Uim3t7AzXuLkQ1jILi` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Come Sunday | Come Sunday | Life (HighNote, 2007) | 2006-09-12 | Mainstream jazz | `4C96KjLEfq9etWQGb4go2T` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| When Your Lover Has Gone | When Your Lover Has Gone | I Remember Brother Ray (HighNote, 2005) | 2004-08-14 | Mainstream jazz | `6PC4InOD6ME1lGZDOwVNyG` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Chelsea Bridge | Chelsea Bridge | The Blessing (HighNote, 2009) | 2008-12-12 | Mainstream jazz | `4HZol6Vo0LP9anb2VwBNS8` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Invitation | Invitation | Chillin' (HighNote, 1999) | 1998-12-16 | Mainstream jazz | `7jFmIrEYXYMLWUc9jTDX6m` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| That’s All | That's All | The Many Facets of David Newman (Atlantic SD 1524, 1969) | 1968-12-04 | Contemporary jazz | `1n6YprE5Iw2UozDAQk1uip` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) [2](https://www.jazzdisco.org/atlantic-records/catalog-1500-series/) |
+| Naima | Naima | Life (HighNote, 2007) | 2006-09-12 | Mainstream jazz | `03a9pQwMQhlYzFaMilwxMf` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| As Time Goes By | As Time Goes By | The Blessing (HighNote, 2009) | 2008-12-12 | Mainstream jazz | `4vNZbEoXw3fINaJ98DVDHL` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Good Bait | Good Bait | Blue Greens & Beans (Timeless, 1991) | 1990-05-01 | Mainstream jazz | `0Akkx2GzrfEavhLi4JZUm2` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| I’ve Grown Accustomed to Her Face | I've Grown Accustomed to Her Face | Blue Greens & Beans (Timeless, 1991) | 1990-05-01 | Mainstream jazz | `7kMlUwYJf5eiR4onW8hWa8` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Strike Up the Band | Strike up the Band | Blue Head (Candid, 1990) | 1989-09-03 | Hard bop | `55aKs0lxQua9e4YxtgZO1A` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| A Child Is Born | A Child Is Born | Davey Blue (HighNote, 2002) | 2001-05-31 | Mainstream jazz | `4yZxxjWZKhKuTlLjkKQ5dl` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| ‘Deed I Do | Deed I Do | I Remember Brother Ray (HighNote, 2005) | 2004-08-14 | Mainstream jazz | `0wQCKfhUiRRC0OUzCd4nov` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| It Had to Be You | It Had to Be You | I Remember Brother Ray (HighNote, 2005) | 2004-08-14 | Mainstream jazz | `3dR2LOTRDTdvupZfJZjnVU` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| A Flower Is a Lovesome Thing | A Flower Is a Lovesome Thing | Cityscape (HighNote, 2006) | 2005-08-17 | Mainstream jazz | `54PMu0RAkRORqn7elVMnCg` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Smile | Smile | The Blessing (HighNote, 2009) | 2008-12-12 | Mainstream jazz | `4zRzReLCSetqIRnSxLEtng` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Alfie | Alfie | Life (HighNote, 2007) | 2006-09-12 | Mainstream jazz | `0usWabktYg1VQzMAcuRA6R` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Sunny | Sunny | Double Barrelled Soul (Atlantic, 1968) | 1967-08 | Soul jazz | `1q8867vOB4b708aFCKogFP` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Girl Talk | Girl Talk | Life (HighNote, 2007) | 2006-09-12 | Mainstream jazz | `1vzSHgE5zcPQM7qr5478sI` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Tin Tin Deo | Tin Tin Deo - Remaster | Ray Charles Presents David "Fathead" Newman (Atlantic 1304, 1960) | 1958-11-05 | Soul jazz | `6JuyTsrSU3J7jCeeeVMBOe` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) [2](https://www.jazzdisco.org/atlantic-records/catalog-1300-series/) |
+| Ruby | Ruby | I Remember Brother Ray (HighNote, 2005) | 2004-08-14 | Mainstream jazz | `4R7vrXg8Roxh5QJTvVJtLw` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Amazing Grace | Amazing Grace | Front Money (Warner Bros., 1977) | 1977 | Contemporary jazz | `1w9f1ngukgAlK15JDj04UU` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| Red Top | Red Top | Chillin' (HighNote, 1999) | 1998-12-16 | Mainstream jazz | `19BQQUrEdsisKk3220Mzqz` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+| What a Wonderful World (1967; Bob Thiele | What a Wonderful World | Life (HighNote, 2007) | 2006-09-12 | Mainstream jazz | `1g3bDehI9aC8aifjAOyMTc` | [1](https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman) |
+
+Left out:
+
+- Yesterday (Bigger & Better): no Spotify match on the original album (or album not on Spotify)
+- Everything Must Change (Resurgence!): no Spotify match on the original album (or album not on Spotify)
+- Makin’ Whoopee (Heads Up): no Spotify match on the original album (or album not on Spotify)
+- Azure (Mr. Gentle Mr. Cool): no Spotify match on the original album (or album not on Spotify)
+- Come Sunday (Mr. Gentle Mr. Cool): no Spotify match on the original album (or album not on Spotify)
+- Don’t Get Around Much Anymore (Mr. Gentle Mr. Cool): no Spotify match on the original album (or album not on Spotify)
+- I Let a Song Go Out of My Heart (Mr. Gentle Mr. Cool): no Spotify match on the original album (or album not on Spotify)
+- Prelude to a Kiss (Mr. Gentle Mr. Cool): no Spotify match on the original album (or album not on Spotify)
+- What Am I Here For (Mr. Gentle Mr. Cool): no Spotify match on the original album (or album not on Spotify)
+- A Nightingale Sang in Berkeley Square (Under a Woodstock Moon): no Spotify match on the original album (or album not on Spotify)
+- Autumn in New York (Under a Woodstock Moon): no Spotify match on the original album (or album not on Spotify)
+- Nature Boy (Under a Woodstock Moon): no Spotify match on the original album (or album not on Spotify)
+- Skylark (Under a Woodstock Moon): no Spotify match on the original album (or album not on Spotify)
+- Spring Can Really Hang You Up the Most (Under a Woodstock Moon): no Spotify match on the original album (or album not on Spotify)
+- Summertime (Under a Woodstock Moon): no Spotify match on the original album (or album not on Spotify)
+
+## Hank Crawford (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/7892bb19-96be-4e3a-b537-208700210a3f
+- Notes: Follow-up. The 11 held-cross-year entries are re-dated to the track sessions found in the jazzdisco.org Atlantic catalog pages (1300/1400 series); their ids changed where the year changed (old id in each note). In the Wee Small Hours (Kudu) has no per-track session date (album sessions Aug 1971 and Jan 1972), so it uses the 1972 release year with dateIsRelease. Also added: After Dark (2), Soul of the Ballad (Atlantic SD 1405, 1963, Marty Paich) four tunes dated from jazzdisco, Angel Eyes from More Soul. Note that earlier-merged Never Let Me Go can be dated 1969-02-12 (jazzdisco).
+- Added: 16 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Star Dust | Stardust | Soul of the Ballad (Atlantic SD 1405, 1963) | 1963-02-16 | Soul jazz | `0OodwhN86RKcRlttGa6SCD` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
+| Angel Eyes | Angel Eyes | More Soul (Atlantic SD 1356, 1961) | 1960-10-07 | Soul jazz | `6fmHnUwt5HyPGOsKKD8JNY` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1300-series/) |
+| Easy Living | Easy Living | The Soul Clinic (Atlantic, 1962) | 1961-02-24 | Soul jazz | `1SeN39Olm4q170j4dpNiqs` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1300-series/) |
+| Don’t Get Around Much Anymore | Don't Get Around Much Anymore | Dig These Blues (Atlantic, 1965) | 1965-02-11 | Soul jazz | `1dE9fwLquz49PcAsGY044X` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
+| Stormy Weather (Keeps Rainin’ All the Time) | Stormy Weather | Soul of the Ballad (Atlantic SD 1405, 1963) | 1963-02-16 | Soul jazz | `5oNbOMDuBsO3eSFwFGVoJ0` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
+| Makin’ Whoopee | Makin' Whoopee | After Hours (Atlantic, 1966) | 1965-11-17 | Soul jazz | `633XKoCgVMpZg6ifTXDCSi` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
+| Baby Won’t You Please Come Home | Baby Won't You Please Come Home | Dig These Blues (Atlantic, 1965) | 1965-02-11 | Soul jazz | `5b9DvkfeeQcK72YBLSyqx4` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
+| That’s All | That's All | After Dark (Milestone, 1998) | 1998-02 | Mainstream jazz | `4BTiEKiXE7elCLMyxLttFf` | [1](https://en.wikipedia.org/wiki/After_Dark_(Hank_Crawford_album)) |
+| Please Send Me Someone to Love | Please Send Me Someone to Love | The Soul Clinic (Atlantic, 1962) | 1961-02-24 | Soul jazz | `7HyF8nLSlhuWRqsrItsOCT` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1300-series/) |
+| In the Wee Small Hours of the Morning | In the Wee Small Hours of the Morning | Help Me Make It Through the Night (Kudu, 1972) | 1972 (release) | Contemporary jazz | `2e8Jb9wfmIpc4of9xdvxzw` | [1](https://en.wikipedia.org/wiki/Help_Me_Make_It_Through_the_Night_(Hank_Crawford_album)) |
+| You’ve Changed | You've Changed | From the Heart (Atlantic, 1962) | 1962-04-13 | Soul jazz | `0EQgNucxvHWfogLbp1sA9M` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1300-series/) |
+| Blueberry Hill | Blueberry Hill | Soul of the Ballad (Atlantic SD 1405, 1963) | 1963-02-16 | Soul jazz | `5Y9Qqs0akyJt5rjEHveama` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
+| Amazing Grace | Amazing Grace | After Dark (Milestone, 1998) | 1998-02 | Mainstream jazz | `2cM7vGR7mH0eS9D5OpVUWe` | [1](https://en.wikipedia.org/wiki/After_Dark_(Hank_Crawford_album)) |
+| After Hours | After Hours | After Hours (Atlantic, 1966) | 1966-01-07 | Soul jazz | `48k38lQKjUgJdt8K4obi0b` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
+| Route 66 | Route 66 | Mr. Blues (Atlantic, 1967) | 1965-11-17 | Soul jazz | `5dbxo1xSG6yXxW0ieLeDRI` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
+| I Left My Heart in San Francisco | I Left My Heart in San Francisco | Soul of the Ballad (Atlantic SD 1405, 1963) | 1963-02-20 | Soul jazz | `1ziCKBhK7lWmi8kaRi1Cun` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
+
+Left out:
+
+- Cherokee / Confirmation / All Blues / Centerpiece (various (MusicBrainz)): no dated source found; not on any album page read
+- The Second Time Around (Double Cross / Soul Survivors): still ambiguous (Double Cross sessions 1965 and 1967; jazzdisco gives no track date)
+- Caravan (Road Tested): no Spotify match
 

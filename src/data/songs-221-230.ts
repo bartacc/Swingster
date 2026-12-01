@@ -167,6 +167,17 @@ export const songs: Song[] = [
         note: 'Recorded on June 2 and 3, 1994; the source does not say which day this track was cut.',
         sources: ['https://en.wikipedia.org/wiki/I_Remember_Duke,_Hoagy_%26_Strayhorn'],
       },
+      {
+        id: 'chelsea-bridge--david-fathead-newman-2008',
+        spotifyId: '4HZol6Vo0LP9anb2VwBNS8',
+        performer: 'David "Fathead" Newman',
+        recorded: '2008-12-12',
+        originalRelease: 'The Blessing (HighNote, 2009)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz tenor quartet',
+        note: 'Album recording date per Wikipedia album page; album sessions within the same year/month. Spotify length 5:59.',
+        sources: ['https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman'],
+      },
     ],
   },
 

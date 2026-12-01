@@ -1,6 +1,6 @@
 # R&B / jump blues / soul jazz: remaining work
 
-Status on 2026-11-30. See [`rhythm-and-blues-research.md`](rhythm-and-blues-research.md) for the artist list
+Status on 2026-12-01. See [`rhythm-and-blues-research.md`](rhythm-and-blues-research.md) for the artist list
 and genre rules, and [`rhythm-and-blues-artists.md`](rhythm-and-blues-artists.md) for what was added and what
 was left out per artist. When an artist is complete, its leftover "not searched" notes are removed.
 
@@ -8,13 +8,14 @@ was left out per artist. When an artist is complete, its leftover "not searched"
 
 - The first 14 artists (Louis Prima … Big Joe Turner).
 - From the further artists: Jimmy Smith, Shirley Scott, Eddie "Lockjaw" Davis, Illinois Jacquet, Arnett Cobb,
-  Jay McShann, Hot Lips Page, Jimmy McGriff, Gene Ammons, Willis Jackson, Jack McDuff, Helen Humes, Jimmy Rushing.
+  Jay McShann, Hot Lips Page, Jimmy McGriff, Gene Ammons, Willis Jackson, Jack McDuff, Helen Humes, Jimmy Rushing,
+  Hank Crawford, David "Fathead" Newman.
 
 ## Left to do
 
-1. **In progress:** Hank Crawford, David "Fathead" Newman.
-2. **The remaining further artists** from "Artists to add next", in priority order: Lionel Hampton,
-   Bill Doggett, Stanley Turrentine, Tiny Grimes, Sam "The Man" Taylor, Eddie "Cleanhead" Vinson,
+1. **In progress:** Lionel Hampton, Bill Doggett.
+2. **The remaining further artists** from "Artists to add next", in priority order:
+   Stanley Turrentine, Tiny Grimes, Sam "The Man" Taylor, Eddie "Cleanhead" Vinson,
    Nat King Cole Trio, Nellie Lutcher, Ruth Brown, Dinah Washington, then the Medium and Low lists and the
    not-scanned four (Wild Bill Davis, The Orioles, Little Jimmy Scott, The Mighty Blue Kings).
 3. **Verify the newer Spotify ids** with `npm run tracks:verify` (everything added after the first 192
@@ -47,5 +48,5 @@ Estimate from the pace on 2026-11-30, with two Sonnet agents at a time:
 
   They point at the old scratchpad path, so update the paths first.
 - Run Spotify searches with `SPOTIFY_DAILY_CAP=100000 npm run tracks:search < file`, in the foreground, at most
-  4 lines per call. Stop when Spotify answers QUOTA_EXCEEDED.
+  6 lines per call. Stop when Spotify answers QUOTA_EXCEEDED.
 - Run at most two agents at a time, and start no new research agents while others wait for Spotify.

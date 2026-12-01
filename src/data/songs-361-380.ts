@@ -163,6 +163,17 @@ export const songs: Song[] = [
         note: 'No session date was found, so the release year is given (same treatment as the catalog’s existing Diane Schuur and B.B. King entry).',
         sources: ['https://en.wikipedia.org/wiki/Heart_to_Heart_(Diane_Schuur_and_B._B._King_album)', 'https://en.wikipedia.org/wiki/Diane_Schuur'],
       },
+      {
+        id: 'it-had-to-be-you--david-fathead-newman-2004',
+        spotifyId: '3dR2LOTRDTdvupZfJZjnVU',
+        performer: 'David "Fathead" Newman',
+        recorded: '2004-08-14',
+        originalRelease: 'I Remember Brother Ray (HighNote, 2005)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz tribute to Ray Charles',
+        note: 'Album recording date per Wikipedia album page; album sessions within the same year/month. Spotify length 5:32.',
+        sources: ['https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman'],
+      },
     ],
   },
 

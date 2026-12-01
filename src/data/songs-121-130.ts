@@ -164,6 +164,17 @@ export const songs: Song[] = [
         note: 'jazzdisco gives only "May, 1958" for this Roost session; Track from the 2004 CD reissue of the Roulette/Roost trio sessions ("Eddie Davis Trio Featuring Shirley Scott"); Spotify 3:15.',
         sources: ['https://www.jazzdisco.org/shirley-scott/discography/'],
       },
+      {
+        id: 'autumn-in-new-york--david-fathead-newman-2006',
+        spotifyId: '1eEvhwSazKMjWhH0YdEolt',
+        performer: 'David "Fathead" Newman',
+        recorded: '2006-09-12',
+        originalRelease: 'Life (HighNote, 2007)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz tenor quartet',
+        note: 'Album recording date per Wikipedia album page; album sessions within the same year/month. Spotify length 6:29.',
+        sources: ['https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman'],
+      },
     ],
   },
 

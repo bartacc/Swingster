@@ -397,6 +397,17 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Reflections_(B._B._King_album)'],
       },
       {
+        id: 'what-a-wonderful-world--david-fathead-newman-2006',
+        spotifyId: '1g3bDehI9aC8aifjAOyMTc',
+        performer: 'David "Fathead" Newman',
+        recorded: '2006-09-12',
+        originalRelease: 'Life (HighNote, 2007)',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz tenor quartet',
+        note: 'Album recording date per Wikipedia album page; album sessions within the same year/month. Spotify length 7:29.',
+        sources: ['https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman'],
+      },
+      {
         id: 'what-a-wonderful-world--stacey-kent-2007',
         spotifyId: '7a4zmOB89TE5AC3nAMwhMN',
         performer: 'Stacey Kent',
