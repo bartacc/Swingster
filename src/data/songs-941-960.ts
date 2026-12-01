@@ -1107,6 +1107,18 @@ export const songs: Song[] = [
         note: 'Spotify track is on a budget 1920s compilation (3:09); provenance is uncertain and Lombardo recorded the tune again later, so treat as doubtful.',
         sources: ['https://www.cshf.ca/?p=2581'],
       },
+      {
+        id: 'sweethearts-on-parade--lionel-hampton-1939',
+        spotifyId: '7KohYVMu2rZ3rgXaGCHgBJ',
+        performer: 'Lionel Hampton and His Orchestra',
+        personnel: 'Chu Berry, tenor sax; Lionel Hampton, vibraphone, piano, vocal; Clyde Hart, piano; Allen Reuss, guitar; Milt Hinton, bass; Cozy Cole, drums',
+        recorded: '1939-04-05',
+        location: 'New York City',
+        originalRelease: 'Victor 78 rpm, 1939',
+        genre: 'Swing',
+        style: 'Victor small-group swing with Chu Berry',
+        sources: ['https://jazzviking.blogspot.com/2025/05/the-complete-lionel-hampton-1937-1941.html'],
+      },
     ],
   },
 

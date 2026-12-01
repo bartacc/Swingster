@@ -623,6 +623,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/jimmy-smith/discography/'],
       },
       {
+        id: 'after-hours--bill-doggett-1959',
+        spotifyId: '557A9FH8QCM2U3bXnnghCr',
+        performer: 'Bill Doggett',
+        recorded: '1959',
+        dateIsRelease: true,
+        originalRelease: 'King single, 1959',
+        genre: 'Rhythm and blues',
+        style: 'Organ-combo slow blues instrumental',
+        note: 'Session date not found; 1959 is the release year of the King single (After Hours b/w Big City Drag) per Wikipedia. Spotify length 2:41 on the 1959 album.',
+        sources: ['https://en.wikipedia.org/wiki/Bill_Doggett'],
+      },
+      {
         id: 'after-hours--mcduff-1962',
         spotifyId: '4u3ifngad16tBhLBvOjC4y',
         performer: 'Brother Jack McDuff Quartet',

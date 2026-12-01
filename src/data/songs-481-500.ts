@@ -1515,6 +1515,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/My_Buddy_(song)'],
       },
       {
+        id: 'my-buddy--lionel-hampton-1939',
+        spotifyId: '5g06pHBTlUco53gY6qPufJ',
+        performer: 'Lionel Hampton and His Orchestra',
+        personnel: 'Benny Carter, trumpet; Edmond Hall, clarinet; Coleman Hawkins, tenor sax; Lionel Hampton, vibraphone; Joe Sullivan, piano; Freddie Green, guitar; Artie Bernstein, bass; Zutty Singleton, drums',
+        recorded: '1939-12-21',
+        location: 'New York City',
+        originalRelease: 'Victor 78 rpm, 1939',
+        genre: 'Swing',
+        style: 'Victor all-star small group with Hawkins and Benny Carter',
+        sources: ['https://jazzviking.blogspot.com/2025/05/the-complete-lionel-hampton-1937-1941.html'],
+      },
+      {
         id: 'my-buddy--bing-crosby-1940',
         spotifyId: '0aHaMGXwhu7imDniBXbZCw',
         performer: 'Bing Crosby (Victor Young, orchestra)',

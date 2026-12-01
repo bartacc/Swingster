@@ -595,6 +595,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Winter_Wonderland'],
       },
       {
+        id: 'winter-wonderland--bill-doggett-1954',
+        spotifyId: '3Zj8RisWl0WPADrEIigRSC',
+        performer: 'Bill Doggett',
+        personnel: 'Bill Doggett, organ',
+        recorded: '1954-05-24',
+        originalRelease: 'King 4742, 1954',
+        genre: 'Rhythm and blues',
+        style: 'Organ-combo Christmas instrumental',
+        note: 'Date 5/24/1954 from the Classics track label and honkingduck.com (King 4742).',
+        sources: ['https://www.honkingduck.com/discography/artist/bill_doggett'],
+      },
+      {
         id: 'winter-wonderland--ella-fitzgerald-1960',
         spotifyId: '0gN97HMy18bg0ULaRIPZx5',
         performer: 'Ella Fitzgerald',

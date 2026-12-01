@@ -1973,7 +1973,7 @@ Left out:
 ## Helen Humes
 
 - MusicBrainz: https://musicbrainz.org/artist/60e492fd-d953-4de0-a6d1-2d5d27f2e0bb
-- Notes: Singer (1913-1981). Catalog candidates came from the MusicBrainz recording list (matched against catalog titles), the Wikipedia discography and the jazzdisco.org Contemporary 1959-60 and 1961-62 session listings (full dates and personnel) plus Mercury 1947. Spotify step done after the block lifted: matched by title, credited artist, album and length to the original LP releases (1959 tracks from the 1990 OJC remaster of 'Tain't Nobody's Biz-ness If I Do; Songs I Like to Sing!; Swingin' with Humes). Bill Bailey exists only on a compilation (2:23). Blue and Sentimental (1947) was not searched. Later 1970s-80s albums (Muse, Black & Blue, Columbia) have no per-track dates found.
+- Notes: Singer (1913-1981). Catalog candidates came from the MusicBrainz recording list (matched against catalog titles), the Wikipedia discography and the jazzdisco.org Contemporary 1959-60 and 1961-62 session listings (full dates and personnel) plus Mercury 1947. Spotify step done after the block lifted: matched by title, credited artist, album and length to the original LP releases (1959 tracks from the 1990 OJC remaster of 'Tain't Nobody's Biz-ness If I Do; Songs I Like to Sing!; Swingin' with Humes). Bill Bailey exists only on a compilation (2:23). Blue and Sentimental (1947) was searched later but rejected (see below). Later 1970s-80s albums (Muse, Black & Blue, Columbia) have no per-track dates found.
 - Added: 24 recordings
 
 | Tune | Track | Original release | Date | Genre | Spotify | Source |
@@ -2005,7 +2005,7 @@ Left out:
 
 Left out:
 
-- Blue and Sentimental (Mercury 8047, 1947): not searched (dated 1947-04-02, Mercury 8047; candidate for a later pass)
+- Blue and Sentimental (Mercury 8047, 1947-04-02): searched; the only Spotify copy is a Classics compilation labelled 1947-06-24, so the take could not be confirmed; rejected
 - Somebody Loves Me (Mercury, 1948): no confirmed date: 1948-05-18 New York comes only from a Fresh Sound CD listing seen in a search snippet; verify before adding. Candidate genre Jump blues.
 - See See Rider (Philo P125 (Aladdin), 1946): session undated (release ~1946-03 per 45worlds), would be dateIsRelease 1946; candidate genre Jump blues.
 - This Love of Mine (Mercury (Chronological Classics 1948-1950)): undated; no session date found; not searched
@@ -2169,4 +2169,89 @@ Left out:
 - Cherokee / Confirmation / All Blues / Centerpiece (various (MusicBrainz)): no dated source found; not on any album page read
 - The Second Time Around (Double Cross / Soul Survivors): still ambiguous (Double Cross sessions 1965 and 1967; jazzdisco gives no track date)
 - Caravan (Road Tested): no Spotify match
+
+## Lionel Hampton
+
+- MusicBrainz: https://musicbrainz.org/artist/17cf2413-99c1-441d-ba92-700e811daf56
+- Notes: Vibraphonist/bandleader. Discography from the Mosaic/Bluebird 'Complete Lionel Hampton 1937-1941' session listing (transcribed on jazzviking blog; two dates cross-checked on DAHR: I Surrender Dear 1937-08-16, Ring Dem Bells 1938-01-18), DAHR search snippets for the Decca sides (Flying Home 1942-05-26, Red Top 1947-11-03, Midnight Sun 1947-11-10, Air Mail Special 1946-01-31), and Wikipedia album pages (Quintet 1954, Hamp and Getz 1955). jazzdisco.org has no Hampton pages, DAHR direct pages returned 403 so only snippets were read. MusicBrainz recordings carry no session dates. Gaps: no dated Decca 1943-46 / Clef-Norgran 1953-57 / Verve data beyond the sessions above; the Spotify 'Complete Victor Sessions' Vol. 1/2 carry the Victor takes. The 1954 Quintet Flying Home (17 min) is not on Spotify under that title.
+- Added: 22 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| I Can’t Get Started (with You) | I Can't Get Started (Foxtrot) | Victor 78 rpm, 1939 | 1939-10-30 | Swing | `5Cg0Vvwh3z8xcnxUuelvn3` | [1](https://jazzviking.blogspot.com/2025/05/the-complete-lionel-hampton-1937-1941.html) |
+| These Foolish Things | These Foolish Things | Clef MGC-628 / MGC-642, 1954 | 1954-04-13 | Mainstream jazz | `7cdcHXlhCMtlDd2zJnPxjE` | [1](https://en.wikipedia.org/wiki/The_Lionel_Hampton_Quintet) [2](https://www.musicweb-international.com/jazz/2001/Nov01/Hampton.htm) |
+| After You’ve Gone | After You've Gone | Victor 78 rpm, 1937 | 1937-09-05 | Swing | `6yhRHuDbflGVuuPx1Blmgj` | [1](https://jazzviking.blogspot.com/2025/05/the-complete-lionel-hampton-1937-1941.html) |
+| On the Sunny Side of the Street | On The Sunny Side Of The Street | Clef MGC-628 / MGC-642, 1954 | 1954-04-13 | Mainstream jazz | `4jN1kFBrk73itWmxSGJfFJ` | [1](https://en.wikipedia.org/wiki/The_Lionel_Hampton_Quintet) [2](https://www.musicweb-international.com/jazz/2001/Nov01/Hampton.htm) |
+| (I Don’t Stand A) Ghost of a Chance | I Don't Stand a Ghost of a Chance With You (with Helen Forrest) | Victor 78 rpm, 1940 | 1940-07-17 | Swing | `3bnj0ZdJj1q2Vr1MQxD7K6` | [1](https://jazzviking.blogspot.com/2025/05/the-complete-lionel-hampton-1937-1941.html) |
+| I’ve Found a New Baby | I've Found a New Baby | Victor 78 rpm, 1939 | 1939-10-30 | Swing | `7JPhC0gChDsaXwQYMenxmD` | [1](https://jazzviking.blogspot.com/2025/05/the-complete-lionel-hampton-1937-1941.html) |
+| It Don’t Mean a Thing (If It Ain’t Got That Swing) | It Don't Mean a Thing (If It Ain't Got That Swing) - 1991 Remastered | Victor 78 rpm, 1939 | 1939-04-03 | Swing | `6rtV7HuLgATWl62uBsv71g` | [1](https://jazzviking.blogspot.com/2025/05/the-complete-lionel-hampton-1937-1941.html) |
+| I Surrender Dear | I Surrender, Dear - 1990 Remastered | Victor 78 rpm, 1937 | 1937-08-16 | Swing | `5V2Tb5E1wsKz9iXRrH8RCn` | [1](https://jazzviking.blogspot.com/2025/05/the-complete-lionel-hampton-1937-1941.html) [2](https://adp.library.ucsb.edu/index.php/matrix/refer/200027613) |
+| April in Paris | April In Paris | Clef MGC-628 / MGC-642, 1954 | 1954-04-12 | Mainstream jazz | `2sTwe8pA0AnegYBPETYl54` | [1](https://en.wikipedia.org/wiki/The_Lionel_Hampton_Quintet) [2](https://www.musicweb-international.com/jazz/2001/Nov01/Hampton.htm) |
+| Dinah | Dinah | Victor 78 rpm, 1939 | 1939-12-21 | Swing | `6PNStds669wZ9530sQ0tYb` | [1](https://jazzviking.blogspot.com/2025/05/the-complete-lionel-hampton-1937-1941.html) |
+| It’s Only a Paper Moon | It's Only A Paper Moon | Clef MGC-628 / MGC-642, 1954 | 1954-04-13 | Mainstream jazz | `2zPDiNJQkZffGGz9clIupM` | [1](https://en.wikipedia.org/wiki/The_Lionel_Hampton_Quintet) [2](https://www.musicweb-international.com/jazz/2001/Nov01/Hampton.htm) |
+| Baby Won’t You Please Come Home | Baby Won't You Please Come Home | Victor 78 rpm, 1937 | 1937-09-05 | Swing | `257sd768fIBGLDX3OM4joz` | [1](https://jazzviking.blogspot.com/2025/05/the-complete-lionel-hampton-1937-1941.html) |
+| Flying Home | Flying Home | Victor 78 rpm, 1940 | 1940-02-26 | Swing | `3iYo539VHNO1HlVny56Cnj` | [1](https://jazzviking.blogspot.com/2025/05/the-complete-lionel-hampton-1937-1941.html) |
+| I’m Confessin’ That I Love You | I'm Confessin' (That I Love You) | Victor 78 rpm, 1937 | 1937-08-16 | Swing | `4rcSibZZ0wYQDUAgnFEHh9` | [1](https://jazzviking.blogspot.com/2025/05/the-complete-lionel-hampton-1937-1941.html) |
+| I Know That You Know | I Know That You Know - 1990 Remastered | Victor 78 rpm, 1937 | 1937-04-26 | Swing | `1GRy2dP7Ij17FlEWkqVLer` | [1](https://jazzviking.blogspot.com/2025/05/the-complete-lionel-hampton-1937-1941.html) |
+| Muskrat Ramble | Muskrat Ramble | Victor 78 rpm, 1938 | 1938-07-21 | Swing | `7yE4g1mBrXFynDvLxVigUS` | [1](https://jazzviking.blogspot.com/2025/05/the-complete-lionel-hampton-1937-1941.html) |
+| 12th Street Rag | Twelfth Street Rag | Victor 78 rpm, 1939 | 1939-06-13 | Swing | `0x6nqEZKjrG2vtnZCRMGrU` | [1](https://jazzviking.blogspot.com/2025/05/the-complete-lionel-hampton-1937-1941.html) |
+| Louise | Louise | Norgran MGN 1037, 1955 | 1955-08-01 | Mainstream jazz | `4z1E9GltZHciLum0ybby9h` | [1](https://en.wikipedia.org/wiki/Hamp_and_Getz) |
+| Air Mail Special | Air Mail Special (2001 - Remaster) | Decca 78 rpm (matrices 73333/73334), 1946 | 1946-01-31 | Swing | `3xuVaFOarbIiR4ki9Aka1b` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000298886) |
+| My Buddy | My Buddy | Victor 78 rpm, 1939 | 1939-12-21 | Swing | `5g06pHBTlUco53gY6qPufJ` | [1](https://jazzviking.blogspot.com/2025/05/the-complete-lionel-hampton-1937-1941.html) |
+| Everybody Loves My Baby | Everybody Loves My Baby | Victor 78 rpm, 1937 | 1937-09-05 | Swing | `0fN3wfyYtG9Ksxh17BPWCr` | [1](https://jazzviking.blogspot.com/2025/05/the-complete-lionel-hampton-1937-1941.html) |
+| Sweethearts on Parade | Sweethearts on Parade | Victor 78 rpm, 1939 | 1939-04-05 | Swing | `7KohYVMu2rZ3rgXaGCHgBJ` | [1](https://jazzviking.blogspot.com/2025/05/the-complete-lionel-hampton-1937-1941.html) |
+
+Left out:
+
+- Ring Dem Bells (1938-01-18), When Lights Are Low (1939-09-11), Flying Home (Decca 1942-05-26), Midnight Sun (1947-11-10), Red Top (1947-11-03) (Victor/Decca): same sessions merged into the catalog by another batch while I worked (duplicate ids); dropped
+- Flying Home (Clef MGC-628, 1954-04-13): no Spotify match for the 17-minute Quintet take (only Decca/Victor versions and 3:15 Peterson-box version of unclear origin)
+- Rhythm, Rhythm (I Got Rhythm) (Victor, 1937-04-26): retitled rhythm-changes original/contrafact, not counted
+- China Stomp (Chinatown, My Chinatown) (Victor, 1937-04-26): retitled version of Chinatown, My Chinatown; not searched, left out to avoid a title mismatch
+- Drum Stomp (Crazy Rhythm) (Victor, 1937-08-16): retitled version of Crazy Rhythm; not searched, left out to avoid a title mismatch
+- Memories of You, Don't Be That Way, On the Sunny Side of the Street (1937) (Victor): already in catalog (same sessions)
+- The Man I Love, Dinah, Avalon, etc. with Benny Goodman Quartet (Victor): Goodman's sides, skipped per brief
+- Stompin' at the Savoy, Moonglow, Stardust, Tea for Two, Honeysuckle Rose and other 1950s Clef/Norgran/Verve and later LP tracks (various): not searched: no reliable session dates found for them
+- Other Victor/Decca sides (Jivin' the Vibes, Hampton Stomp, Central Avenue Breakdown, Hey Ba-Ba-Re-Bop, etc.) (Victor/Decca): not in catalog
+
+## Bill Doggett
+
+- MusicBrainz: https://musicbrainz.org/artist/b6d381bb-3642-455c-ab73-125ba1259b71
+- Notes: Organist/pianist; King Records organ-combo instrumentals 1952-60. Dates from Wikipedia album pages (Dance Awhile with Doggett, Everybody Dance the Honky Tonk, Dame Dreaming, A Salute to Ellington, Doggett Beat for Dancing Feet, which give per-track or per-album session dates), honkingduck.com (King 4711, 4742) and the date labels on the Classics 1952-1953 / 1954 Spotify releases (used for And the Angels Sing, It's a Dream, There's No You, Winter Wonderland). Undated or album-only dates are given as YYYY-MM or release year with dateIsRelease. Genre: pop-standard instrumentals and singles as Rhythm and blues; the Ellington/Strayhorn repertoire (A Salute to Ellington, Chelsea Bridge, Passion Flower) as Soul jazz. 1940s Louis Jordan-era sides not pursued (Jordan's). Not covered: many 1958 LP tracks (Yesterdays, Don't Blame Me, Sweet and Lovely, As Time Goes By etc.) whose album/session could not be dated.
+- Added: 23 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Caravan | Caravan | King LP 533, A Salute to Ellington, 1957 | 1956-12 | Soul jazz | `6JhqcQRxpJ58lFJor0Xhk2` | [1](https://en.wikipedia.org/wiki/A_Salute_to_Ellington) |
+| Laura | Laura | King LP 532, 1957 | 1956-12 | Rhythm and blues | `4quGkVXmU9N6KiS6NgyeXZ` | [1](https://en.wikipedia.org/wiki/Dame_Dreaming) |
+| Sweet Lorraine | Sweet Lorraine | King single, 1954 | 1953-12-16 | Rhythm and blues | `2Bh4isccjqNVGO2Dtp2JAQ` | [1](https://en.wikipedia.org/wiki/Dame_Dreaming) |
+| Satin Doll | Satin Doll | King LP 533, A Salute to Ellington, 1957 | 1956-12 | Soul jazz | `0VYqv6XntrElYtiu8ThnFZ` | [1](https://en.wikipedia.org/wiki/A_Salute_to_Ellington) |
+| On the Sunny Side of the Street | On the Sunny Side of the Street | King LP 531, 1956 | 1956-06-16 | Rhythm and blues | `1jSQJcS8vfm4bljksKngoR` | [1](https://en.wikipedia.org/wiki/Everybody_Dance_the_Honky_Tonk) |
+| Perdido | Perdido | King LP 533, A Salute to Ellington, 1957 | 1956-12 | Soul jazz | `6gXcDVDtdOUC6jMeK0ue2d` | [1](https://en.wikipedia.org/wiki/A_Salute_to_Ellington) |
+| Don’t Get Around Much Anymore | Don't Get Around Much Anymore - Remastered 2025 | King LP 533, A Salute to Ellington, 1957 | 1956-12 | Soul jazz | `23CZ3wEhsSfQEjUf1tsL7x` | [1](https://en.wikipedia.org/wiki/A_Salute_to_Ellington) |
+| Dinah | Dinah | King LP 532, 1957 | 1956-12 | Rhythm and blues | `4qk323VN0uZHhN5r4P2k2l` | [1](https://en.wikipedia.org/wiki/Dame_Dreaming) |
+| C Jam Blues | C Jam Blues | King LP 533, A Salute to Ellington, 1957 | 1956-12 | Soul jazz | `7mLQVCyXZrEAjmt52EfAfh` | [1](https://en.wikipedia.org/wiki/A_Salute_to_Ellington) |
+| Tangerine | Tangerine | King LP 532, 1957 | 1956-12 | Rhythm and blues | `7H74AiOEGFE0IzshCNvZAH` | [1](https://en.wikipedia.org/wiki/Dame_Dreaming) |
+| When Your Lover Has Gone | When Your Lover Has Gone | King LP 531, 1956 | 1956-01-12 | Rhythm and blues | `0u1S3HxLuX5daTobIh7wJ3` | [1](https://en.wikipedia.org/wiki/Everybody_Dance_the_Honky_Tonk) |
+| Chelsea Bridge | Chelsea Bridge | King LP 585, 1958 | 1958-03-04 | Soul jazz | `7qj12chLtDyqibeS2W9r2I` | [1](https://en.wikipedia.org/wiki/Dance_Awhile_with_Doggett) |
+| Flying Home | Flying Home | King LP 585, 1958; single 1958 | 1957-10-07 | Rhythm and blues | `1AqtHejcvk9OLIvivVo3QY` | [1](https://en.wikipedia.org/wiki/Dance_Awhile_with_Doggett) |
+| Winter Wonderland | Winter Wonderland (05-24-54) | King 4742, 1954 | 1954-05-24 | Rhythm and blues | `3Zj8RisWl0WPADrEIigRSC` | [1](https://www.honkingduck.com/discography/artist/bill_doggett) |
+| Passion Flower | Passion Flower | King LP 585, 1958 | 1958-03-04 | Soul jazz | `5ohu5N57XDcB2EjzjUl7Pb` | [1](https://en.wikipedia.org/wiki/Dance_Awhile_with_Doggett) |
+| Chloe | Chloe | King single, 1957 | 1957 (release) | Rhythm and blues | `26zoYdR90ZS28TqTWZd6v2` | [1](https://en.wikipedia.org/wiki/Bill_Doggett) [2](https://en.wikipedia.org/wiki/Doggett_Beat_for_Dancing_Feet) |
+| Dream | It'S A Dream (08-28-53) | King 78, 1954 | 1953-08-28 | Rhythm and blues | `0JOUAMxmKhUFzv7a0kktiA` | [1](https://en.wikipedia.org/wiki/Bill_Doggett) |
+| There’s No You | There's No You | King 4711, 1954 | 1953-12-16 | Rhythm and blues | `1frvkmSMa64oE4zWaIUaaF` | [1](https://www.honkingduck.com/discography/artist/bill_doggett_quartet) [2](https://en.wikipedia.org/wiki/Dance_Awhile_with_Doggett) |
+| The Song Is Ended | The Song Is Ended | King LP 585, 1958 | 1958-03-04 | Rhythm and blues | `0th3f1TDuXTd0CH8HdUR9L` | [1](https://en.wikipedia.org/wiki/Dance_Awhile_with_Doggett) |
+| Cherry | Cherry | King LP 532, 1957 | 1956-12 | Rhythm and blues | `0QPTeI1vimERKTJTvHaMXG` | [1](https://en.wikipedia.org/wiki/Dame_Dreaming) |
+| Nancy (with the Laughing Face) | Nancy | King LP 532, 1957 | 1956-12 | Rhythm and blues | `56nwfmiLOvEArMQSZyivdX` | [1](https://en.wikipedia.org/wiki/Dame_Dreaming) |
+| And the Angels Sing | And The Angels Sing (12-16-53) | King single, 1953-54 | 1953-12-16 | Rhythm and blues | `30XrNLFez9CRDmS2HBCV7g` | [1](https://en.wikipedia.org/wiki/Doggett_Beat_for_Dancing_Feet) |
+| After Hours | After Hours | King single, 1959 | 1959 (release) | Rhythm and blues | `557A9FH8QCM2U3bXnnghCr` | [1](https://en.wikipedia.org/wiki/Bill_Doggett) |
+
+Left out:
+
+- The Christmas Song (King 4742, 1954-05-24): no Spotify match (searched twice)
+- The Nearness of You (King single, 1954): Spotify has it only on undated Moondust reissue/compilations; session date not found
+- What a Diff'rence a Day Made (Candle Glow / Doggett Beat for Dancing Feet): no Spotify match
+- I Got It Bad and That Ain't Good (King LP 533, 1956-12): Spotify track is 4:00 vs 5:04 on the LP, not the same take
+- Prelude to a Kiss, Sophisticated Lady (King LP 533, 1956-12): no Doggett match on Spotify
+- Yesterdays, Don't Blame Me, Sweet and Lovely, As Time Goes By, Dedicated to You, This Love of Mine, I Hadn't Anyone Till You, Fools Rush In, Cottage for Sale, Midnight Sun, Night Train, In a Sentimental Mood, Stella by Starlight, Misty Moon (various King/later): not searched: no session date found or album not identified
+- Honky Tonk, Soft, Ram-Bunk-Shush, Hold It, Smokie, Slow Walk, etc. (King): not in catalog
 

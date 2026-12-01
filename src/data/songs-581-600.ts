@@ -1860,6 +1860,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Ella_Fitzgerald_Sings_the_Irving_Berlin_Song_Book'],
       },
       {
+        id: 'the-song-is-ended--bill-doggett-1958',
+        spotifyId: '0th3f1TDuXTd0CH8HdUR9L',
+        performer: 'Bill Doggett',
+        recorded: '1958-03-04',
+        location: 'Cincinnati',
+        originalRelease: 'King LP 585, 1958',
+        genre: 'Rhythm and blues',
+        style: 'Organ-combo ballad instrumental',
+        note: 'Wikipedia: recorded in Cincinnati on March 4, 1958 (tracks 3, 5, 8, 10). A 1954 single of The Song Is Ended also exists (not this take).',
+        sources: ['https://en.wikipedia.org/wiki/Dance_Awhile_with_Doggett'],
+      },
+      {
         id: 'the-song-is-ended--cooke-1961',
         spotifyId: '1Gut3bRB1wNdxKZOoGt10p',
         performer: 'Sam Cooke',

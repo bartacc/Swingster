@@ -687,6 +687,18 @@ export const songs: Song[] = [
         sources: [wiki('Baby_Won%27t_You_Please_Come_Home').url, DAHR('2000203199')],
       },
       {
+        id: 'baby-wont-you-please-come-home--lionel-hampton-1937',
+        spotifyId: '257sd768fIBGLDX3OM4joz',
+        performer: 'Lionel Hampton and His Orchestra',
+        personnel: 'Ziggy Elman, trumpet; Vido Musso, clarinet; Arthur Rollini, tenor sax; Lionel Hampton, vibraphone, vocal; Jess Stacy, piano; Allen Reuss, guitar; Johnny Miller, bass; Cozy Cole, drums',
+        recorded: '1937-09-05',
+        location: 'Hollywood',
+        originalRelease: 'Victor 78 rpm, 1937',
+        genre: 'Swing',
+        style: 'Victor all-star small-group swing with Hampton vocal',
+        sources: ['https://jazzviking.blogspot.com/2025/05/the-complete-lionel-hampton-1937-1941.html'],
+      },
+      {
         id: 'baby-wont-you-please-come-home--wild-bill-davison-1943',
         spotifyId: '473N5zNQ32w7mvJyrEHoqv',
         performer: 'Wild Bill Davison and His Commodores',

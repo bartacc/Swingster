@@ -58,6 +58,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Chelsea_Bridge_(song)', 'https://adp.library.ucsb.edu/index.php/matrix/refer/200049314'],
       },
       {
+        id: 'chelsea-bridge--bill-doggett-1958',
+        spotifyId: '7qj12chLtDyqibeS2W9r2I',
+        performer: 'Bill Doggett',
+        recorded: '1958-03-04',
+        location: 'Cincinnati',
+        originalRelease: 'King LP 585, 1958',
+        genre: 'Soul jazz',
+        style: 'Organ-combo Strayhorn ballad',
+        note: 'Wikipedia: recorded in Cincinnati on March 4, 1958 (tracks 3, 5, 8, 10). A 1954 single of The Song Is Ended also exists (not this take).',
+        sources: ['https://en.wikipedia.org/wiki/Dance_Awhile_with_Doggett'],
+      },
+      {
         id: 'chelsea-bridge--billy-strayhorn-1961',
         spotifyId: '6Igo9NFu2820FluMR6m9kE',
         performer: 'Billy Strayhorn',

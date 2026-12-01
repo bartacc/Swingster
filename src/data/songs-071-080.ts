@@ -1211,6 +1211,18 @@ export const songs: Song[] = [
         sources: [DAHR('date/browse/1934-09-14')],
       },
       {
+        id: 'ive-found-a-new-baby--lionel-hampton-1939',
+        spotifyId: '7JPhC0gChDsaXwQYMenxmD',
+        performer: 'Lionel Hampton and His Orchestra',
+        personnel: 'Ziggy Elman, trumpet; Toots Mondello, alto sax; Jerry Jerome, Ben Webster, tenor sax; Lionel Hampton, vibraphone, drums, piano, vocal; Clyde Hart, piano; Al Casey, guitar; Artie Bernstein, bass; Slick Jones, drums',
+        recorded: '1939-10-30',
+        location: 'New York City',
+        originalRelease: 'Victor 78 rpm, 1939',
+        genre: 'Swing',
+        style: 'Victor all-star small-group swing with Ben Webster',
+        sources: ['https://jazzviking.blogspot.com/2025/05/the-complete-lionel-hampton-1937-1941.html'],
+      },
+      {
         id: 'ive-found-a-new-baby--jay-mcshann-1940',
         spotifyId: '2akcetwbvtizDK4vQNt45M',
         performer: 'Jay McShann and His Orchestra',

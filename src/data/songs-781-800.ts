@@ -638,6 +638,18 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/objects/refer/58849'],
       },
       {
+        id: 'and-the-angels-sing--bill-doggett-1953',
+        spotifyId: '30XrNLFez9CRDmS2HBCV7g',
+        performer: 'Bill Doggett',
+        recorded: '1953-12-16',
+        location: 'Cincinnati',
+        originalRelease: 'King single, 1953-54',
+        genre: 'Rhythm and blues',
+        style: 'Organ-combo instrumental of the swing standard',
+        note: 'Date from the Classics track label (12-16-53); Wikipedia’s album recording dates for Doggett Beat for Dancing Feet include Dec 16, 1953.',
+        sources: ['https://en.wikipedia.org/wiki/Doggett_Beat_for_Dancing_Feet'],
+      },
+      {
         id: 'and-the-angels-sing--red-garland-1958',
         spotifyId: '3JKHA2fy2zCiGCFtbNRWl9',
         performer: 'The Red Garland Trio',

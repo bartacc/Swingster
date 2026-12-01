@@ -279,6 +279,19 @@ export const songs: Song[] = [
         ],
       },
       {
+        id: 'tangerine--bill-doggett-1956',
+        spotifyId: '7H74AiOEGFE0IzshCNvZAH',
+        performer: 'Bill Doggett',
+        personnel: 'Bill Doggett, organ; Clifford Scott, tenor sax; Billy Butler, guitar; Edwyn Conley, bass; Shep Shepherd, drums',
+        recorded: '1956-12',
+        location: 'Cincinnati',
+        originalRelease: 'King LP 532, 1957',
+        genre: 'Rhythm and blues',
+        style: 'Organ-combo instrumental',
+        note: 'Dame Dreaming tracks 2-12 were recorded in Cincinnati on December 20 and 21, 1956 (Wikipedia); individual day not documented. Spotify (2019 reissue) lengths match LP timings.',
+        sources: ['https://en.wikipedia.org/wiki/Dame_Dreaming'],
+      },
+      {
         id: 'tangerine--coleman-hawkins-ben-webster-1957',
         spotifyId: '5EudeHV7lSPc0n0J8C6yhq',
         performer: 'Coleman Hawkins and Ben Webster',
@@ -1076,6 +1089,18 @@ export const songs: Song[] = [
         sources: [
           'https://en.wikipedia.org/wiki/In_the_Wee_Small_Hours',
         ],
+      },
+      {
+        id: 'when-your-lover-has-gone--bill-doggett-1956',
+        spotifyId: '0u1S3HxLuX5daTobIh7wJ3',
+        performer: 'Bill Doggett',
+        recorded: '1956-01-12',
+        location: 'New York City',
+        originalRelease: 'King LP 531, 1956',
+        genre: 'Rhythm and blues',
+        style: 'Organ-combo instrumental of a standard',
+        note: 'Wikipedia: track 9 recorded in New York on January 12, 1956.',
+        sources: ['https://en.wikipedia.org/wiki/Everybody_Dance_the_Honky_Tonk'],
       },
       {
         id: 'when-your-lover-has-gone--sonny-rollins-1956',

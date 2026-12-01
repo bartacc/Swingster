@@ -723,6 +723,18 @@ export const songs: Song[] = [
         sources: [CJS('it-don-t-mean-a-thing')],
       },
       {
+        id: 'it-dont-mean-a-thing--lionel-hampton-1939',
+        spotifyId: '6rtV7HuLgATWl62uBsv71g',
+        performer: 'Lionel Hampton and His Orchestra',
+        personnel: 'Irving Randolph, trumpet; Hymie Schertzer, Russell Procope, alto sax; Jerry Jerome, Chu Berry, tenor sax; Lionel Hampton, vibraphone, vocal; Clyde Hart, piano; Allen Reuss, guitar; Milt Hinton, bass; Cozy Cole, drums',
+        recorded: '1939-04-03',
+        location: 'New York City',
+        originalRelease: 'Victor 78 rpm, 1939',
+        genre: 'Swing',
+        style: 'Victor all-star swing big-small band with Chu Berry',
+        sources: ['https://jazzviking.blogspot.com/2025/05/the-complete-lionel-hampton-1937-1941.html'],
+      },
+      {
         id: 'it-dont-mean-a-thing--dizzy-gillespie-stan-getz-1953',
         spotifyId: '6nxeNIU4meNfpJe9120CjL',
         performer: 'Dizzy Gillespie–Stan Getz Sextet',

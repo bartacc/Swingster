@@ -9,13 +9,13 @@ was left out per artist. When an artist is complete, its leftover "not searched"
 - The first 14 artists (Louis Prima … Big Joe Turner).
 - From the further artists: Jimmy Smith, Shirley Scott, Eddie "Lockjaw" Davis, Illinois Jacquet, Arnett Cobb,
   Jay McShann, Hot Lips Page, Jimmy McGriff, Gene Ammons, Willis Jackson, Jack McDuff, Helen Humes, Jimmy Rushing,
-  Hank Crawford, David "Fathead" Newman.
+  Hank Crawford, David "Fathead" Newman, Lionel Hampton, Bill Doggett.
 
 ## Left to do
 
-1. **In progress:** Lionel Hampton, Bill Doggett.
+1. **In progress:** Stanley Turrentine, Tiny Grimes.
 2. **The remaining further artists** from "Artists to add next", in priority order:
-   Stanley Turrentine, Tiny Grimes, Sam "The Man" Taylor, Eddie "Cleanhead" Vinson,
+   Sam "The Man" Taylor, Eddie "Cleanhead" Vinson,
    Nat King Cole Trio, Nellie Lutcher, Ruth Brown, Dinah Washington, then the Medium and Low lists and the
    not-scanned four (Wild Bill Davis, The Orioles, Little Jimmy Scott, The Mighty Blue Kings).
 3. **Verify the newer Spotify ids** with `npm run tracks:verify` (everything added after the first 192
