@@ -14,9 +14,9 @@ was left out per artist. When an artist is complete, its leftover "not searched"
 
 ## Left to do
 
-1. **In progress:** Nat King Cole Trio, Nellie Lutcher.
+1. **In progress:** Nat King Cole Trio, Nellie Lutcher, Ruth Brown, Dinah Washington.
 2. **The remaining further artists** from "Artists to add next", in priority order:
-   Ruth Brown, Dinah Washington, then the Medium and Low lists and the
+   The Medium and Low lists and the
    not-scanned four (Wild Bill Davis, The Orioles, Little Jimmy Scott, The Mighty Blue Kings).
 3. **Verify the newer Spotify ids** with `npm run tracks:verify` (everything added after the first 192
    recordings). Cheap when the tracks are cached.
