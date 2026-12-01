@@ -14,9 +14,9 @@ was left out per artist. When an artist is complete, its leftover "not searched"
 
 ## Left to do
 
-1. **In progress:** Ruth Brown, Dinah Washington.
+1. **In progress:** Ruth Brown, Dinah Washington, Lou Donaldson, Ike Quebec.
 2. **The remaining further artists** from "Artists to add next", in priority order:
-   The Medium and Low lists and the
+   The Medium list from Cootie Williams on, then the Low list and the
    not-scanned four (Wild Bill Davis, The Orioles, Little Jimmy Scott, The Mighty Blue Kings).
 3. **Verify the newer Spotify ids** with `npm run tracks:verify` (everything added after the first 192
    recordings). Cheap when the tracks are cached.
