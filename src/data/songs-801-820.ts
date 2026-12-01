@@ -959,6 +959,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/atlantic-records/discography-1951/#510709'],
       },
       {
+        id: 'harlem-nocturne--sam-taylor-1955',
+        spotifyId: '2CHc3VCJ0usypinhDF5s68',
+        performer: 'Sam “The Man” Taylor and His Orchestra',
+        recorded: '1955',
+        dateIsRelease: true,
+        originalRelease: 'MGM, 1955 (Blue Mist)',
+        genre: 'Rhythm and blues',
+        style: 'Tenor sax ballad feature with orchestra and chorus (mood-music R&B)',
+        note: 'Year is the LP release year (Wikipedia discography); session date not found. Track list taken from MusicBrainz’s reissue of Blue Mist, so confirm it matches the 1955 LP.',
+        sources: ['https://en.wikipedia.org/wiki/Sam_%22The_Man%22_Taylor', 'https://musicbrainz.org/release-group/cde07784-f2cc-41eb-b80e-b96226a3c447'],
+      },
+      {
         id: 'harlem-nocturne--illinois-jacquet-1956',
         spotifyId: '6fZsI1PDozJ7AZZ2mRlZ9l',
         performer: 'Illinois Jacquet',

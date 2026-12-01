@@ -1588,6 +1588,18 @@ export const songs: Song[] = [
         sources: [CJS('darn-that-dream')],
       },
       {
+        id: 'darn-that-dream--sam-taylor-1962',
+        spotifyId: '10kCvTe1FRHazgRayXttJg',
+        performer: 'Sam “The Man” Taylor',
+        recorded: '1962',
+        dateIsRelease: true,
+        originalRelease: 'Decca, 1962 (Misty Mood)',
+        genre: 'Mainstream jazz',
+        style: 'Tenor sax standards ballad album with rhythm section',
+        note: 'Year is the LP release year (Wikipedia discography); session date not found.',
+        sources: ['https://en.wikipedia.org/wiki/Sam_%22The_Man%22_Taylor', 'https://musicbrainz.org/release-group/885f2888-c6dc-4719-8a58-72f380e5b11e'],
+      },
+      {
         id: 'darn-that-dream--bill-evans-jim-hall-1962',
         spotifyId: '1qTNMWo0Al8AfAX6aPGo6k',
         performer: 'Bill Evans and Jim Hall',

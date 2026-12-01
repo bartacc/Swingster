@@ -355,6 +355,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman', 'https://www.jazzdisco.org/atlantic-records/catalog-1300-series/'],
       },
       {
+        id: 'tin-tin-deo--stanley-turrentine-1960',
+        spotifyId: '7jvdLbux0HTu395zdbLJZW',
+        performer: 'Stanley Turrentine Quartet',
+        personnel: 'Stanley Turrentine, tenor sax; Horace Parlan, piano; George Tucker, bass; Al Harewood, drums',
+        recorded: '1960-06-18',
+        location: 'Van Gelder Studio, Englewood Cliffs, NJ',
+        originalRelease: 'Blue Note BLP 4039, Look Out!, 1960',
+        genre: 'Hard bop',
+        style: 'Hard bop quartet with piano',
+        sources: ['https://www.jazzdisco.org/stanley-turrentine/discography/'],
+      },
+      {
         id: 'tin-tin-deo--schifrin-1962',
         spotifyId: '5kpiNldOpSspTINSdFjGOE',
         performer: 'Lalo Schifrin Orchestra',

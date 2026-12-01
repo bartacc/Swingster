@@ -2255,3 +2255,166 @@ Left out:
 - Yesterdays, Don't Blame Me, Sweet and Lovely, As Time Goes By, Dedicated to You, This Love of Mine, I Hadn't Anyone Till You, Fools Rush In, Cottage for Sale, Midnight Sun, Night Train, In a Sentimental Mood, Stella by Starlight, Misty Moon (various King/later): not searched: no session date found or album not identified
 - Honky Tonk, Soft, Ram-Bunk-Shush, Hold It, Smokie, Slow Walk, etc. (King): not in catalog
 
+## Sam “The Man” Taylor
+
+- MusicBrainz: https://musicbrainz.org/artist/17380f51-672a-4b9d-927c-431c40eb59a9
+- Notes: Tenor saxophonist and studio man (Atlantic, MGM). Wikipedia discography gives LP years but no session dates, and no online session discography was found, so everything is dated with dateIsRelease true by LP year. Track lists come from MusicBrainz; Spotify matched by title, album and length against MusicBrainz.
+- Added: 19 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Body and Soul | For Coleman Hawkins: Body and Soul | MetroJazz, 1958 (Jazz for Commuters) | 1958 (release) | Mainstream jazz | `5I4WmoV5L6LkF7XGa1JUF9` | [1](https://en.wikipedia.org/wiki/Sam_%22The_Man%22_Taylor) [2](https://musicbrainz.org/release-group/17c40aed-11ac-4908-80ea-49d54599d694) |
+| ’Round Midnight | Round Midnight | Decca, 1962 (Misty Mood) | 1962 (release) | Mainstream jazz | `46mNnGDHeype3zVhW0sQDq` | [1](https://en.wikipedia.org/wiki/Sam_%22The_Man%22_Taylor) [2](https://musicbrainz.org/release-group/885f2888-c6dc-4719-8a58-72f380e5b11e) |
+| Come Rain or Come Shine | Come Rain or Come Shine | Decca, 1962 (Misty Mood) | 1962 (release) | Mainstream jazz | `5lSNmyyBZhIpWMfliPHsot` | [1](https://en.wikipedia.org/wiki/Sam_%22The_Man%22_Taylor) [2](https://musicbrainz.org/release-group/885f2888-c6dc-4719-8a58-72f380e5b11e) |
+| Misty | Misty | Decca, 1962 (Misty Mood) | 1962 (release) | Mainstream jazz | `0TWC66mkAU2awqF8B5XehM` | [1](https://en.wikipedia.org/wiki/Sam_%22The_Man%22_Taylor) [2](https://musicbrainz.org/release-group/885f2888-c6dc-4719-8a58-72f380e5b11e) |
+| Darn That Dream | Darn That Dream | Decca, 1962 (Misty Mood) | 1962 (release) | Mainstream jazz | `10kCvTe1FRHazgRayXttJg` | [1](https://en.wikipedia.org/wiki/Sam_%22The_Man%22_Taylor) [2](https://musicbrainz.org/release-group/885f2888-c6dc-4719-8a58-72f380e5b11e) |
+| September Song | September Song | MGM, 1955 (Blue Mist) | 1955 (release) | Rhythm and blues | `6H5KBybih3G4nBr0v7Gn9t` | [1](https://en.wikipedia.org/wiki/Sam_%22The_Man%22_Taylor) [2](https://musicbrainz.org/release-group/cde07784-f2cc-41eb-b80e-b96226a3c447) |
+| Someone to Watch Over Me | Someone To Watch Over Me | MGM, 1955 (Blue Mist) | 1955 (release) | Rhythm and blues | `2UCbrn6eaj1suxG1jcgKXA` | [1](https://en.wikipedia.org/wiki/Sam_%22The_Man%22_Taylor) [2](https://musicbrainz.org/release-group/cde07784-f2cc-41eb-b80e-b96226a3c447) |
+| Don’t Get Around Much Anymore | Don't Get Around Much Anymore | Decca, 1962 (Misty Mood) | 1962 (release) | Mainstream jazz | `5mj7Xh4oj15bO5iXB2oYjg` | [1](https://en.wikipedia.org/wiki/Sam_%22The_Man%22_Taylor) [2](https://musicbrainz.org/release-group/885f2888-c6dc-4719-8a58-72f380e5b11e) |
+| The Very Thought of You | The Very Thought Of You | MGM, 1955 (Blue Mist) | 1955 (release) | Rhythm and blues | `7hcXKv3qZQeAR6W1Fbrz7c` | [1](https://en.wikipedia.org/wiki/Sam_%22The_Man%22_Taylor) [2](https://musicbrainz.org/release-group/cde07784-f2cc-41eb-b80e-b96226a3c447) |
+| When I Fall in Love | When I Fall in Love | Decca, 1962 (Misty Mood) | 1962 (release) | Mainstream jazz | `1pSPouTtLmiep9BnxVI1Ml` | [1](https://en.wikipedia.org/wiki/Sam_%22The_Man%22_Taylor) [2](https://musicbrainz.org/release-group/885f2888-c6dc-4719-8a58-72f380e5b11e) |
+| Flamingo | Flamingo | Decca, 1962 (Misty Mood) | 1962 (release) | Mainstream jazz | `2uAY3ODsmN7qn7uuB5QTvX` | [1](https://en.wikipedia.org/wiki/Sam_%22The_Man%22_Taylor) [2](https://musicbrainz.org/release-group/885f2888-c6dc-4719-8a58-72f380e5b11e) |
+| Lester Leaps In | For Lester Young: Lester Leaps In | MetroJazz, 1958 (Jazz for Commuters) | 1958 (release) | Mainstream jazz | `3CWvTDWHASVKxMy1O1Qssr` | [1](https://en.wikipedia.org/wiki/Sam_%22The_Man%22_Taylor) [2](https://musicbrainz.org/release-group/17c40aed-11ac-4908-80ea-49d54599d694) |
+| As Time Goes By | As Time Goes By | MGM, 1955 (Blue Mist) | 1955 (release) | Rhythm and blues | `5unWyeIfrRjoIiCLdKxpNX` | [1](https://en.wikipedia.org/wiki/Sam_%22The_Man%22_Taylor) [2](https://musicbrainz.org/release-group/cde07784-f2cc-41eb-b80e-b96226a3c447) |
+| Indian Summer | Indian Summer | MGM, 1955 (Blue Mist) | 1955 (release) | Rhythm and blues | `7nHXvL6gb4IkrRSpYu7oA0` | [1](https://en.wikipedia.org/wiki/Sam_%22The_Man%22_Taylor) [2](https://musicbrainz.org/release-group/cde07784-f2cc-41eb-b80e-b96226a3c447) |
+| Deep Purple | Deep Purple | Decca, 1962 (Misty Mood) | 1962 (release) | Mainstream jazz | `6z6ppbHY8h5t6TSHUIi3rd` | [1](https://en.wikipedia.org/wiki/Sam_%22The_Man%22_Taylor) [2](https://musicbrainz.org/release-group/885f2888-c6dc-4719-8a58-72f380e5b11e) |
+| Air Mail Special | For Georgie Auld: Air Mail Special | MetroJazz, 1958 (Jazz for Commuters) | 1958 (release) | Mainstream jazz | `2xGISqf1cpUC5pa1LTlZIm` | [1](https://en.wikipedia.org/wiki/Sam_%22The_Man%22_Taylor) [2](https://musicbrainz.org/release-group/17c40aed-11ac-4908-80ea-49d54599d694) |
+| All Too Soon | For Ben Webster: All Too Soon | MetroJazz, 1958 (Jazz for Commuters) | 1958 (release) | Mainstream jazz | `0JA045H9VHoql8stbvW4Gg` | [1](https://en.wikipedia.org/wiki/Sam_%22The_Man%22_Taylor) [2](https://musicbrainz.org/release-group/17c40aed-11ac-4908-80ea-49d54599d694) |
+| Don’t Take Your Love from Me | Don't Take Your Love From Me | MGM, 1955 (Blue Mist) | 1955 (release) | Rhythm and blues | `5rQp1ycrdzWXcv5QxY3gsQ` | [1](https://en.wikipedia.org/wiki/Sam_%22The_Man%22_Taylor) [2](https://musicbrainz.org/release-group/cde07784-f2cc-41eb-b80e-b96226a3c447) |
+| Harlem Nocturne | Harlem Nocturne | MGM, 1955 (Blue Mist) | 1955 (release) | Rhythm and blues | `2CHc3VCJ0usypinhDF5s68` | [1](https://en.wikipedia.org/wiki/Sam_%22The_Man%22_Taylor) [2](https://musicbrainz.org/release-group/cde07784-f2cc-41eb-b80e-b96226a3c447) |
+
+Left out:
+
+- Danny Boy, Red Sails in the Sunset, Besame Mucho, Harlem Nocturne (Mist of the Orient / In Japan, MGM 1962): Spotify tracks match but no session date and this is a Japanese-market LP with unverified release year; not added
+- Ruby, Laura (The Bad and the Beautiful, Moodsville 1962): three different Spotify versions with different lengths (Ruby 3:59/4:12/4:22, Laura 5:22/5:37/6:48); original take unclear
+- Just One of Those Things, It's All Right with Me, Begin the Beguine, Night and Day, I Love Paris, My Heart Belongs to Daddy, What Is This Thing Called Love (Happy Over Hoagy / We Dig Cole!): attribution/date of the original LP unclear; not searched
+- Harlem Nocturne (R&B sides etc.): other 1950s R&B/jump sides (Tenor sax with Ruth Brown, Chords, Sh-Boom) are not catalog tunes
+- I Left My Heart in San Francisco, I Can't Stop Loving You, Lover Come Back (Ray Charles tribute LP, 1960s): undated, not searched
+
+## Eddie “Cleanhead” Vinson
+
+- MusicBrainz: https://musicbrainz.org/artist/08d57baf-b8a9-4bc3-ac1c-5fe3b5367bb9
+- Notes: Alto saxophonist and blues shouter. Used MusicBrainz recordings and release lists, Wikipedia discography/album pages (session dates), and jazzdisco Bethlehem 1957 (personnel). 1940s-50s King/Mercury sides in the catalog could not be dated (Time After Time 1951), so the added set is 1957 and 1969-1986 dates. Spotify answers are from the repo script.
+- Added: 13 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| What’s New? | What's New | Pablo, 1987 | 1986-11-12 | Mainstream jazz | `4n5TPSYsdQitBshI6UgkDd` | [1](https://en.wikipedia.org/wiki/Oscar_Peterson_%2B_Harry_Edison_%2B_Eddie_%22Cleanhead%22_Vinson) |
+| Satin Doll | Satin Doll | Pablo, 1987 | 1986-11-12 | Mainstream jazz | `7z7pBMSEJbxCnVvaVdBPr0` | [1](https://en.wikipedia.org/wiki/Oscar_Peterson_%2B_Harry_Edison_%2B_Eddie_%22Cleanhead%22_Vinson) |
+| Things Ain’t What They Used to Be | Things Ain't What They Used to Be | Black & Blue, 1969 (Delmark DS-631 in the US) | 1969-03-28 | Mainstream jazz | `3EWx3Utd22VGKuVINjAjvW` | [1](https://en.wikipedia.org/wiki/Kidney_Stew_Is_Fine) |
+| Everything Happens to Me | Everything Happens To Me | Pablo, 1987 | 1986-11-12 | Mainstream jazz | `2orBjiYhZY6FKhKYOBaHGJ` | [1](https://en.wikipedia.org/wiki/Oscar_Peterson_%2B_Harry_Edison_%2B_Eddie_%22Cleanhead%22_Vinson) |
+| Straight No Chaser | Straight, No Chaser | Pablo 2310-866, 1981 | 1981-02-10 | Mainstream jazz | `3r0KsQ7iWLrdxIG5Qs86me` | [1](https://en.wikipedia.org/wiki/I_Want_a_Little_Girl_(Eddie_%22Cleanhead%22_Vinson_album)) |
+| Please Send Me Someone to Love | Please Send Me Someone to Love | Black & Blue, 1969 (Delmark DS-631 in the US) | 1969-03-28 | Mainstream jazz | `14LL3dXq2eBB1SirhI1v7K` | [1](https://en.wikipedia.org/wiki/Kidney_Stew_Is_Fine) |
+| Now’s the Time | Now's The Time | Black Lion, 1975 | 1974 | Mainstream jazz | `3tc39PvJNAUiJ8i7L5GRuF` | [1](https://en.wikipedia.org/wiki/Eddie_%22Cleanhead%22_Vinson) |
+| I Want a Little Girl | I Want A Little Girl | Pablo 2310-866, 1981 | 1981-02-10 | Mainstream jazz | `6xoCo40OraCk7VJXfHDUj0` | [1](https://en.wikipedia.org/wiki/I_Want_a_Little_Girl_(Eddie_%22Cleanhead%22_Vinson_album)) |
+| Broadway | Broadway | Pablo, 1987 | 1986-11-12 | Mainstream jazz | `5HLBs5IBKvWiJ8InKfjHnt` | [1](https://en.wikipedia.org/wiki/Oscar_Peterson_%2B_Harry_Edison_%2B_Eddie_%22Cleanhead%22_Vinson) |
+| Trouble in Mind | Trouble In Mind | Bethlehem BCP 5005, 1957 | 1957-09 | Rhythm and blues | `4k73dV8ssoyABMvPlRip6X` | [1](https://www.jazzdisco.org/bethlehem-records/discography-1957/) [2](https://en.wikipedia.org/wiki/Clean_Head%27s_Back_in_Town) |
+| It Ain’t Necessarily So | It Ain't Necessarily So | Bethlehem BCP 5005, 1957 | 1957-09 | Rhythm and blues | `7KouY9AMFQlhLfis8d5NsD` | [1](https://www.jazzdisco.org/bethlehem-records/discography-1957/) [2](https://en.wikipedia.org/wiki/Clean_Head%27s_Back_in_Town) |
+| Blues in the Closet | Blues In The Closet | Pablo 2310-866, 1981 | 1981-02-10 | Mainstream jazz | `3J0DDBI3fIMRWQGDFZsNHr` | [1](https://en.wikipedia.org/wiki/I_Want_a_Little_Girl_(Eddie_%22Cleanhead%22_Vinson_album)) |
+| Stuffy | Stuffy | Pablo, 1987 | 1986-11-12 | Mainstream jazz | `70jI3s9x3qnsk900Oa683C` | [1](https://en.wikipedia.org/wiki/Oscar_Peterson_%2B_Harry_Edison_%2B_Eddie_%22Cleanhead%22_Vinson) |
+
+Left out:
+
+- Laura (Jamming the Blues) (Black Lion 1975): Spotify length 2:52 vs MusicBrainz 3:25 for the same LP track; unsure same take
+- C Jam Blues (Jamming the Blues): no Spotify match (only "Roll 'em C Jam Blues" with Jay McShann, a different tune)
+- Straight No Chaser (Montreux 1971, You Can't Make Love Alone): 8:39 medley with Cleanhead Blues; also already covered by the 1981 take
+- Lover, Meditation, It Could Happen to You, From This Moment On, Roll 'em Pete, Broadway (Paris Jazz Concert, Salle Pleyel 1972): no Spotify match under Vinson
+- Lover Man, Misty, Please Send Me Someone to Love (Blues in the Night, 1986 with Etta James): Etta James vocal features; not Vinson sides, skipped
+- Is You Is or Is You Ain't My Baby (1944 Cootie Williams, Honk for Texas): duplicate of existing Cootie Williams 1944 recording
+- Time After Time (King 4456, 1951): no session date found (Brewster discography hints 22 Mar 1951 but sources conflict); not added
+- I Want a Little Girl, Deed I Do, P.S. I Love You, Things Ain't What They Used to Be (1940s-50s, Honk for Texas): could not find session dates
+- Kansas City, Satin Doll, Red Top (Jumpin' the Blues, Black & Blue Paris 1969 outtakes): not searched: no distinct dated source for this reissue set
+- September Song, Summertime, Tenderly, Flying Home, Sugar, Lover (comps): undated compilation/live tracks, not verified
+- Is You Is (Bethlehem 1957): already in catalog
+- Cherry Red, Kidney Stew, Caldonia, Old Maid Boogie, Person to Person etc.: not in catalog
+
+## Stanley Turrentine
+
+- MusicBrainz: https://musicbrainz.org/artist/51e0df97-1fe2-401c-ba92-9f854b7831c3
+- Notes: Tenor saxophonist (1934-2000). Discography from jazzdisco.org (session-level dates, personnel, releases), matched programmatically against the catalog titles; Spotify searched through tracks:search. Many sessions already in the catalog were skipped. Genre follows existing batches (organ/Three Sounds = Soul jazz; Parlan/Minton's/Jubilee = Hard bop). Later-period (1972-1997) sessions and sideman dates were not searched. Where Spotify has only a remaster/expanded CD of an unreleased-then session, the date is the session date.
+- Added: 37 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Summertime | Summertime | Blue Note BLP 4070, Up at Minton's Vol. 2 | 1961-02-23 | Hard bop | `48SQaf4NDRW4mzucrsHaIz` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Yesterdays | Yesterdays - 2007 Digital Remaster/Rudy Van Gelder Edition | Blue Note BLP 4039, Look Out!, 1960 | 1960-06-18 | Hard bop | `52j66NNHXasxzFG9qLYjiF` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Yesterdays | Yesterdays | Blue Note BLP 4069, Up at Minton's Vol. 1 | 1961-02-23 | Hard bop | `3gLaV5WHBMWrH0PrWAcqaV` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Stella by Starlight | Stella By Starlight | Blue Note BST 84336, Another Story, 1970 | 1969-03-03 | Hard bop | `4IT5SlKJTCT33hQeA8StR9` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Willow Weep for Me | Willow Weep for Me | Blue Note BLP 4057, Blue Hour, 1961 (or Complete Blue Hour Sessions, 2000) | 1960-12-16 | Soul jazz | `2pezt1QZnOT7CFXeOEIOom` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| The Way You Look Tonight | The Way You Look Tonight | Blue Note BST 84424, Z.T.'s Blues (issued 1985) | 1961-09-13 | Soul jazz | `5EJW1LpRvsnktJyDaKBSwA` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| The Way You Look Tonight | The Way You Look Tonight | Blue Note BST 84336, Another Story, 1970 | 1969-03-03 | Hard bop | `6oPkW95jN3wF88IQ8i7VQh` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Love for Sale | Love for Sale | Blue Note BLP 4070, Up at Minton's Vol. 2 | 1961-02-23 | Hard bop | `4c2MXY6p5eWz9nw1GuCmAr` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Come Rain or Come Shine | Come Rain Or Come Shine | Blue Note BLP 4070, Up at Minton's Vol. 2 | 1961-02-23 | Hard bop | `3MZZ1uVf8S1n1DOGgdMMQo` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| There Is No Greater Love | There Is No Greater Love | Blue Note BLP 4096, That's Where It's At, 1962 | 1960-06-29 | Soul jazz | `5UACoAPRPJi3eiIrieOBlv` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| More Than You Know | More Than You Know | Blue Note BST 84424, Z.T.'s Blues (issued 1985) | 1961-09-13 | Soul jazz | `5FdnNU58WeQpmHWGi0dWG5` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Someone to Watch Over Me | Someone to Watch Over Me | Blue Note BLP 4065, Comin' Your Way (issued 1987) | 1961-01-20 | Hard bop | `433SsEh3hsyWeZGbFARALl` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| They Can’t Take That Away from Me | They Can't Take That Away From Me - Remastered | Blue Note BLP 4129, Never Let Me Go, 1963 | 1963-01-18 | Soul jazz | `7LFIyjPnZU3fWF6f0ljNbg` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| A Foggy Day | A Foggy Day | Blue Note Easy Walker CD (1997 expanded) | 1967-07-28 | Soul jazz | `5ZKqIyAEBBnDdjP38z0Ny0` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Alone Together | Alone Together | Blue Note Easy Walker CD (1997 expanded) | 1966-07-08 | Soul jazz | `36sWMMVMBq2sb6NyknvxD6` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Here’s That Rainy Day | Here's That Rainy Day - 2007 Digital Remaster | Blue Note LT-993, New Time Shuffle, 1979 / A Bluish Bag (2007) | 1967-02-17 | Soul jazz | `2aJwofaWt2iM5nx951DB1R` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Days of Wine and Roses | Days Of Wine And Roses - 2007 Digital Remaster | Blue Note A Bluish Bag (2007) | 1967-06-09 | Soul jazz | `3Uy4eSb6GEvnb6YGIHoGTT` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Where or When | Where or When | Blue Note BLP 4096, That's Where It's At, 1962 | 1960-06-29 | Soul jazz | `5cu0sDkqkL440yRMccI3fC` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Just in Time | Just In Time - Remastered/2000 | Blue Note BLP 4057, Blue Hour, 1961 (or Complete Blue Hour Sessions, 2000) | 1960-12-16 | Soul jazz | `4KLuCWs0YGx7uW5pmmjKvy` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| My Ship | My Ship | Blue Note BST 84122, Jubilee Shout!!!, 1986 | 1962-10-18 | Hard bop | `3oOfwOXxOGCbrdRqKU7UCN` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Deep Purple | Deep Purple | Impulse! A-9115, Let It Go, 1966 | 1966-04-06 | Soul jazz | `0TRH0bUY8NBFLqEXOgsftZ` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Love Letters | Love Letters - Remastered 2002/Rudy Van Gelder Edition | Blue Note BLP 4162, Hustlin', 1965 | 1964-01-24 | Soul jazz | `3S5zyuvRTMFstF76sQqWC3` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| I Wish I Knew | I Wish I Knew | Blue Note BST 84424, Z.T.'s Blues (issued 1985) | 1961-09-13 | Soul jazz | `6v5lwb6uzP9q7HcDJeTejo` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Never Let Me Go | Never Let Me Go - Remastered 2004 | Blue Note BLP 4129, Never Let Me Go, 1963 | 1963-01-18 | Soul jazz | `71l5WkMCYieKCoTkSxqH3S` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Broadway | Broadway | Blue Note BLP 4069, Up at Minton's Vol. 1 | 1961-02-23 | Hard bop | `6XXWNBmOQj0ViuWj2tmVVI` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Watch What Happens | Watch What Happens | Blue Note, Ain't No Way (1981) / Easy Walker CD | 1969-06-23 | Soul jazz | `4oZqmUojQJnNzEcJJ3MA8P` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Emily | Emily | Blue Note BST 84286, The Look of Love, 1968 | 1968-05-02 | Soul jazz | `6jsvbmFpYTCVStvdIIbJpr` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Smile | Smile | Blue Note BST 84286, The Look of Love, 1968 | 1968-04-15 | Soul jazz | `3mnso5Ga4YPi3MfynExowx` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| The Lamp Is Low | The Lamp is Low | Blue Note BST 84424, Z.T.'s Blues (issued 1985) | 1961-09-13 | Soul jazz | `3KQ7URCULIDDoq0FBF7qL1` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Blues in the Closet | Blues In The Closet - Remastered/2000 | Blue Note BLP 4057, Blue Hour, 1961 (or Complete Blue Hour Sessions, 2000) | 1960-12-16 | Soul jazz | `66rpbHFPi9JhbjdcLS8My5` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Cabin in the Sky | Cabin In The Sky | Blue Note BST 84286, The Look of Love, 1968 | 1968-05-13 | Soul jazz | `51N6ljtsFU9CY7FhT3THl8` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Tin Tin Deo | Tin Tin Deo | Blue Note BLP 4039, Look Out!, 1960 | 1960-06-18 | Hard bop | `7jvdLbux0HTu395zdbLJZW` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Baia | Baia | Blue Note BLP 4081, Dearly Beloved, 1962 | 1961-06-08 | Soul jazz | `2Y0Q79YYbgoFwWoHlKqsgu` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| The Look of Love | The Look Of Love - Remastered 2007 | Blue Note, Return of the Prodigal Son (issued 2008) | 1967-07-28 | Soul jazz | `29cfOfgmyNruRxQ60gaFi4` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Be My Love | Be My Love | Blue Note BST 84424, Z.T.'s Blues (issued 1985) | 1961-09-13 | Soul jazz | `2s09mEVqV2Iy9d6ENxG7Ew` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Yours Is My Heart Alone | Yours Is My Heart Alone | Blue Note BLP 4268, Easy Walker, 1967 | 1966-07-08 | Soul jazz | `2J7K9fB8ZRLrFwpi5zboi5` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Make Someone Happy | Make Someone Happy | Blue Note LT-1037, In Memory Of, 1979 | 1964-06-03 | Hard bop | `6sBQxqPpLYmtDvfT0n423b` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+
+Left out:
+
+- Softly, as in a Morning Sunrise (Up at Minton's 1961-02-23): no Spotify match
+- I'll Remember April (Minton's 1961-02-23 (4th set)): no Spotify match
+- In Your Own Sweet Way / Squeeze Me / This Can't Be Love / By Myself (Minton's) (unissued 1961): unissued / by Myself already in catalog from other session; not searched
+- God Bless the Child (1989-01-12, 1972 Hollywood Bowl), Misty / A Child Is Born (1985), In a Sentimental Mood / Triste / They Can't Take That Away (1992), Caravan (1993), You and the Night and the Music / My Shining Hour / You're My Everything (1994), How Deep Is the Ocean (1997), At Last (1989), I Remember You / The More I See You (1972 CTI), Ain't Misbehavin' / Conception (1982), Georgia / Jordu / Lamp Is Low (1980) (1972-1997 sessions): not searched (time budget); dated on jazzdisco, candidates for a later pass
+- Epistrophy, Tenderly, Tin Tin Deo etc. as sideman (Art Taylor, Dizzy Reece, Horace Parlan, Ike Quebec See See Rider, Max Roach Lausanne 1960 live Bemsha Swing/Night in Tunisia/Lotus Blossom, Jimmy Smith 1960-06-13) (various): not searched: other leaders (sideman dates), lower priority
+- Summertime / Laura (Jimmy Smith Quartet, Fat Tuesday's 1990-11-16/17) (Blue Note): not searched: Jimmy Smith-led; other tracks of the session already in catalog
+- Sugar (CTI 1970): different song (Turrentine original) from "Sugar (That Sugar Baby o' Mine)"
+- Lover Man, Case of the Frightened Lover, I Remember Bill, Cherry Point, Haven't I Loved You Somewhere (various): near-miss titles, different songs
+- Earl Bostic King sides 1953-54 (The Very Thought of You, Deep Purple, Time on My Hands, These Foolish Things, There Is No Greater Love) (King): Turrentine sideman in Bostic band; belongs to Bostic
+- Other catalog tunes already present (Alone Together 1960, Gee Baby, Since I Fell for You, I Want a Little Girl, Strike Up the Band, Then I'll Be Tired of You, My Shining Hour, Dearly Beloved, For Heaven's Sake, God Bless the Child 1963, Without a Song, One O'Clock Jump, Wave, Impressions, More, Cherry, Look of Love 1968, A Taste of Honey, Walk on By, Sunny, When the Sun Comes Out, On a Clear Day, Spring Can Really Hang You Up) (various): duplicate of existing
+
+## Tiny Grimes
+
+- MusicBrainz: https://musicbrainz.org/artist/096d99c3-0b30-4a51-9e7b-ddda275f4216
+- Notes: Tenor-guitarist (1916-1989): Cats and the Fiddle, Art Tatum Trio, own Savoy/Atlantic groups (Rockin' Highlanders era), Prestige 1958-59 dates. No jazzdisco page exists for Grimes; used jazzdisco Atlantic 1947-49 discographies, Wikipedia album pages, MusicBrainz recording list matched against the catalog, and a web search. Black & Blue 1968-74 material left undated, Big Time Guitar (1962) has only a release year.
+- Added: 11 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Ain’t Misbehavin’ | Ain't Misbehavin' | Swingville 2002, Tiny in Swingville, 1959 | 1959-08-13 | Mainstream jazz | `0I746F3gssjgPMqgEmPRBQ` | [1](https://en.wikipedia.org/wiki/Tiny_in_Swingville) |
+| Satin Doll | Satin Doll | United Artists UAL-3232 / UAS-6232, Big Time Guitar With Organ And Rhythm, 1962 | 1962 (release) | Soul jazz | `0wPtGsLZ53PKa3xInry5Gn` | [1](https://www.musicweb-international.com/jazz/2016/Tiny_Grimes.htm) [2](https://en.wikipedia.org/wiki/Tiny_Grimes_discography) |
+| April in Paris | April In Paris | Prestige 7138, Blues Groove, 1958 | 1958-02-28 | Mainstream jazz | `5XvzIlLuu7qdcbTENO979M` | [1](https://en.wikipedia.org/wiki/Blues_Groove) |
+| I’m Getting Sentimental Over You | I'm Getting Sentimental over You | United Artists UAL-3232 / UAS-6232, Big Time Guitar With Organ And Rhythm, 1962 | 1962 (release) | Soul jazz | `1rK0yL2aAvdczjbegQ0cR2` | [1](https://www.musicweb-international.com/jazz/2016/Tiny_Grimes.htm) [2](https://en.wikipedia.org/wiki/Tiny_Grimes_discography) |
+| That Old Black Magic | That Old Black Magic (12-29-47) | Atlantic 858, 1948 | 1947-12-30 | Jump blues | `7gUxYgzoKMBGnWAAmkOvO1` | [1](https://www.jazzdisco.org/atlantic-records/discography-1947/) |
+| I’m Beginning to See the Light | I'm Beginning to See the Light | United Artists UAL-3232 / UAS-6232, Big Time Guitar With Organ And Rhythm, 1962 | 1962 (release) | Soul jazz | `6gbw9QbuOY0LEyeCq6ZRmX` | [1](https://www.musicweb-international.com/jazz/2016/Tiny_Grimes.htm) [2](https://en.wikipedia.org/wiki/Tiny_Grimes_discography) |
+| Lullaby of the Leaves | Lullaby of the Leaves | United Artists UAL-3232 / UAS-6232, Big Time Guitar With Organ And Rhythm, 1962 | 1962 (release) | Soul jazz | `685RhLQb1KrkoqkU0UebfW` | [1](https://www.musicweb-international.com/jazz/2016/Tiny_Grimes.htm) [2](https://en.wikipedia.org/wiki/Tiny_Grimes_discography) |
+| Work Song | Work Song | United Artists UAL-3232 / UAS-6232, Big Time Guitar With Organ And Rhythm, 1962 | 1962 (release) | Soul jazz | `1e8NzbcNOpHSuRoFXY9RCp` | [1](https://www.musicweb-international.com/jazz/2016/Tiny_Grimes.htm) [2](https://en.wikipedia.org/wiki/Tiny_Grimes_discography) |
+| See See Rider | See See Rider (05-01-48) | Atlantic 894, 1949 | 1948-08-01 | Jump blues | `428TmpQKNSYdjLZg8tszeI` | [1](https://www.jazzdisco.org/atlantic-records/discography-1948/) |
+| Frankie and Johnny | Frankie And Johnny | Swingville 2002, Tiny in Swingville, 1959 | 1959-08-13 | Mainstream jazz | `6g5ymtWNQU0zok4vOKdwGf` | [1](https://en.wikipedia.org/wiki/Tiny_in_Swingville) |
+| Happiness Is a Thing Called Joe | Happiness Is Just a Thing Called Joe | United Artists UAL-3232 / UAS-6232, Big Time Guitar With Organ And Rhythm, 1962 | 1962 (release) | Soul jazz | `4VadzhW9Ge4qlx1xJr9usw` | [1](https://www.musicweb-international.com/jazz/2016/Tiny_Grimes.htm) [2](https://en.wikipedia.org/wiki/Tiny_Grimes_discography) |
+
+Left out:
+
+- Dark Eyes, Lady Be Good (Atlantic 1948-08-01): unissued
+- Lester Leaps In, I Found a New Baby, Li'l Darlin' (Some Groovy Fours) (Black & Blue): undated: compilation of 1968-1974 sessions, no per-track date found
+- Frankie and Johnny Boogie (Black & Blue / Atlantic): boogie arrangement, undated or different tune treatment; not added
+- Detour Ahead, Blue Turning Grey Over You (Billie Holiday 1951-04-29): duplicate of existing
+- Red Cross (1944-09-15): duplicate of existing
+- I Got Rhythm (Art Tatum Trio 1944), If I Had You (Ike Quebec 1944): duplicate of existing (Grimes sideman)
+- Other Art Tatum Trio 1944 and Ike Quebec Swingtet 1944 tunes, Billie Holiday 1951 other titles, Prestige Blues-Swingers, C Jam Blues (Blue Note Swingtets): sideman sessions, not searched; leaders' own artist files better
+- Annie Laurie, Loch Lomond, Midnight Special, Jealousy, Sidewalks of New York, Rock the House, Jumpin' at Gleason's, Blue Harlem, Profoundly Blue, Tiny's Blues etc. (Atlantic 1947-49): not in catalog
+

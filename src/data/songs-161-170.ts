@@ -472,6 +472,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/The_Tenor_Scene', 'https://en.wikipedia.org/wiki/The_Midnight_Show_(album)', 'https://en.wikipedia.org/wiki/The_First_Set'],
       },
       {
+        id: 'straight-no-chaser--eddie-vinson-1981',
+        spotifyId: '3r0KsQ7iWLrdxIG5Qs86me',
+        performer: 'Eddie “Cleanhead” Vinson',
+        recorded: '1981-02-10',
+        location: 'Spectrum Studio, Venice, California',
+        originalRelease: 'Pablo 2310-866, 1981',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz quartet-plus Pablo studio date',
+        note: 'Wikipedia album article gives 10 Feb 1981 in the infobox, but its text says 1978.',
+        sources: ['https://en.wikipedia.org/wiki/I_Want_a_Little_Girl_(Eddie_%22Cleanhead%22_Vinson_album)'],
+      },
+      {
         id: 'straight-no-chaser--carmen-mcrae-1988',
         spotifyId: '36DftpX7VLeobFohBgwVhx',
         performer: 'Carmen McRae',

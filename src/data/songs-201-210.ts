@@ -1352,6 +1352,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/jimmy-smith/discography/'],
       },
       {
+        id: 'where-or-when--stanley-turrentine-three-sounds-1960',
+        spotifyId: '5cu0sDkqkL440yRMccI3fC',
+        performer: 'Stanley Turrentine with The Three Sounds',
+        personnel: 'Stanley Turrentine, tenor sax; Gene Harris, piano; Andrew Simpkins, bass; Bill Dowdy, drums',
+        recorded: '1960-06-29',
+        location: 'Van Gelder Studio, Englewood Cliffs, NJ',
+        originalRelease: 'Blue Note BLP 4096, That’s Where It’s At, 1962',
+        genre: 'Soul jazz',
+        style: 'Soul jazz, tenor with piano trio',
+        sources: ['https://www.jazzdisco.org/stanley-turrentine/discography/'],
+      },
+      {
         id: 'where-or-when--gene-ammons-1962',
         spotifyId: '1rOaFJO225x8mWkeIq0clx',
         performer: 'Gene Ammons and Dodo Marmarosa Quartet',

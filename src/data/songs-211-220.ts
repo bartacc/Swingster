@@ -1438,6 +1438,18 @@ export const songs: Song[] = [
         ],
       },
       {
+        id: 'lester-leaps-in--sam-taylor-1958',
+        spotifyId: '3CWvTDWHASVKxMy1O1Qssr',
+        performer: 'Sam “The Man” Taylor and His All Star Jazz Groups',
+        recorded: '1958',
+        dateIsRelease: true,
+        originalRelease: 'MetroJazz, 1958 (Jazz for Commuters)',
+        genre: 'Mainstream jazz',
+        style: 'Small-group tenor sax session; saxophone-tribute LP',
+        note: 'Original LP title "For Lester Young: Lester Leaps In". Year is the LP release year; session date not found. Spotify album is a 1959/2012 reissue.',
+        sources: ['https://en.wikipedia.org/wiki/Sam_%22The_Man%22_Taylor', 'https://musicbrainz.org/release-group/17c40aed-11ac-4908-80ea-49d54599d694'],
+      },
+      {
         id: 'lester-leaps-in--gil-evans-1958',
         spotifyId: '2x753kTbDAZcgh8qZjEr4Q',
         performer: 'Gil Evans and His Orchestra',

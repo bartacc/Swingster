@@ -943,6 +943,18 @@ export const songs: Song[] = [
         note: 'Year from the Wikipedia song article (album Affinity).',
         sources: ['https://en.wikipedia.org/wiki/Yours_Is_My_Heart_Alone'],
       },
+      {
+        id: 'yours-is-my-heart-alone--stanley-turrentine-1966',
+        spotifyId: '2J7K9fB8ZRLrFwpi5zboi5',
+        performer: 'Stanley Turrentine Quartet',
+        personnel: 'Stanley Turrentine, tenor sax; McCoy Tyner, piano; Bob Cranshaw, bass; Mickey Roker, drums',
+        recorded: '1966-07-08',
+        location: 'Van Gelder Studio, Englewood Cliffs, NJ',
+        originalRelease: 'Blue Note BLP 4268, Easy Walker, 1967',
+        genre: 'Soul jazz',
+        style: 'Soul jazz quartet with piano',
+        sources: ['https://www.jazzdisco.org/stanley-turrentine/discography/'],
+      },
     ],
   },
 

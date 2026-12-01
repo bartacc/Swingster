@@ -184,6 +184,18 @@ export const songs: Song[] = [
         sources: ['https://gerrymulligan.com/?p=713'],
       },
       {
+        id: 'baia--stanley-turrentine-1961',
+        spotifyId: '2Y0Q79YYbgoFwWoHlKqsgu',
+        performer: 'Stanley Turrentine Trio',
+        personnel: 'Stanley Turrentine, tenor sax; Shirley Scott (as Little Miss Cott), organ; Roy Brooks, drums',
+        recorded: '1961-06-08',
+        location: 'Van Gelder Studio, Englewood Cliffs, NJ',
+        originalRelease: 'Blue Note BLP 4081, Dearly Beloved, 1962',
+        genre: 'Soul jazz',
+        style: 'Soul jazz organ trio',
+        sources: ['https://www.jazzdisco.org/stanley-turrentine/discography/'],
+      },
+      {
         id: 'baia--getz-byrd-1962',
         spotifyId: '7GXdmvaiFc66NzXmZZi2MJ',
         performer: 'Stan Getz and Charlie Byrd',

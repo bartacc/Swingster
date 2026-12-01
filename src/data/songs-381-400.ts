@@ -1999,6 +1999,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Lena_%26_Gabor'],
       },
       {
+        id: 'watch-what-happens--stanley-turrentine-1969',
+        spotifyId: '4oZqmUojQJnNzEcJJ3MA8P',
+        performer: 'Stanley Turrentine Quartet',
+        personnel: 'Stanley Turrentine, tenor sax; McCoy Tyner, piano, electric piano; Gene Taylor, bass; Billy Cobham, drums',
+        recorded: '1969-06-23',
+        location: 'Van Gelder Studio, Englewood Cliffs, NJ',
+        originalRelease: 'Blue Note, Ain’t No Way (1981) / Easy Walker CD',
+        genre: 'Soul jazz',
+        style: 'Soul jazz quartet with piano',
+        sources: ['https://www.jazzdisco.org/stanley-turrentine/discography/'],
+      },
+      {
         id: 'watch-what-happens--shirley-horn-2003',
         spotifyId: '57XA1PRNh4VF38SeA3ExnK',
         performer: 'Shirley Horn',

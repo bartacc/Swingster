@@ -1503,6 +1503,17 @@ export const songs: Song[] = [
         sources: [CJS('april-in-paris')],
       },
       {
+        id: 'april-in-paris--tiny-grimes-1958',
+        spotifyId: '5XvzIlLuu7qdcbTENO979M',
+        performer: 'Tiny Grimes with Coleman Hawkins',
+        recorded: '1958-02-28',
+        location: 'Van Gelder Studio, Englewood Cliffs, NJ',
+        originalRelease: 'Prestige 7138, Blues Groove, 1958',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz, guitar and tenor sax with rhythm',
+        sources: ['https://en.wikipedia.org/wiki/Blues_Groove'],
+      },
+      {
         id: 'april-in-paris--jimmy-mcgriff-1972',
         spotifyId: '0UJUKAfLNbPSLlylBcISbB',
         performer: 'Jimmy McGriff',

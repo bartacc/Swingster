@@ -265,6 +265,17 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/contemporary-records/discography-1959-1960/'],
       },
       {
+        id: 'aint-misbehavin--tiny-grimes-1959',
+        spotifyId: '0I746F3gssjgPMqgEmPRBQ',
+        performer: 'Tiny Grimes with Jerome Richardson',
+        recorded: '1959-08-13',
+        location: 'Van Gelder Studio, Englewood Cliffs, NJ',
+        originalRelease: 'Swingville 2002, Tiny in Swingville, 1959',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz, guitar and saxophone/flute with rhythm',
+        sources: ['https://en.wikipedia.org/wiki/Tiny_in_Swingville'],
+      },
+      {
         id: 'aint-misbehavin--dave-brubeck-jimmy-rushing-1960',
         spotifyId: '7qSLkPw1viKSMc3YBvyQcH',
         performer: 'Dave Brubeck Quartet with Jimmy Rushing',
