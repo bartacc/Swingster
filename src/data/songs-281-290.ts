@@ -284,6 +284,18 @@ export const songs: Song[] = [
         sources: ['https://musicbrainz.org/release/a12ede89-23d1-450c-824e-1d5c2b9e8081'],
       },
       {
+        id: 'when-the-saints-go-marching-in--helen-humes-1959',
+        spotifyId: '4QDy8eOfQlPWrLcMcNt917',
+        performer: 'Helen Humes',
+        personnel: 'Helen Humes, vocal; Benny Carter, trumpet, leader; Frank Rosolino, trombone; Teddy Edwards, tenor sax; Andre Previn, piano; Leroy Vinnegar, bass; Shelly Manne, drums',
+        recorded: '1959-01-05',
+        location: 'Contemporary’s studio, Los Angeles',
+        originalRelease: 'Contemporary M3571, Helen Humes (’Tain’t Nobody’s Biz-ness If I Do), 1960',
+        genre: 'Vocal jazz',
+        style: 'Vocal with small band',
+        sources: ['https://www.jazzdisco.org/contemporary-records/discography-1959-1960/'],
+      },
+      {
         id: 'when-the-saints-go-marching-in--jimmy-smith-1963',
         spotifyId: '3k7Mmq3kZx4d4N3PukUL17',
         performer: 'Jimmy Smith Quartet',

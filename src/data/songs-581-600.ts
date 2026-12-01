@@ -1304,6 +1304,18 @@ export const songs: Song[] = [
         note: 'Victor matrix BVE-62927, on Complete Jazz Series 1930-1932 (3:04; the track title carries the date 10-31-30).',
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/detail/800032386/BVE-62927-Somebody_stole_my_gal'],
       },
+      {
+        id: 'somebody-stole-my-gal--jimmy-rushing-1958',
+        spotifyId: '2elFdayqKPyyMOqaGjjY7c',
+        performer: 'Jimmy Rushing and His Orchestra',
+        recorded: '1958-02',
+        location: 'New York City',
+        originalRelease: 'Columbia CL 1152, Little Jimmy Rushing and the Big Brass, 1958',
+        genre: 'Vocal jazz',
+        style: 'Blues shouter with big band',
+        note: 'Session February 26-27, 1958 (DAHR matrices CO60476-60483); per-track day unverified. Harvard Blues is a different session from the catalog’s Basie 1941. Spotify length 3:44 matches the LP.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000728120', 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000728117'],
+      },
     ],
   },
 

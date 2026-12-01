@@ -591,6 +591,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/The_Genius_of_Ray_Charles'],
       },
       {
+        id: 'am-i-blue--jimmy-rushing-1960',
+        spotifyId: '4mMrMLVyvT4z6GAcV650sJ',
+        performer: 'The Dave Brubeck Quartet with Jimmy Rushing',
+        personnel: 'Jimmy Rushing, vocals; Dave Brubeck, piano; Paul Desmond, alto sax; Gene Wright, bass; Joe Morello, drums',
+        recorded: '1960',
+        originalRelease: 'Columbia, Brubeck & Rushing, 1960',
+        genre: 'Cool jazz',
+        style: 'Blues vocal with the Dave Brubeck Quartet',
+        note: 'Recorded during album sessions January 29-August 4, 1960; no per-track date found (same treatment as existing Brubeck/Rushing entries).',
+        sources: ['https://en.wikipedia.org/wiki/Brubeck_and_Rushing'],
+      },
+      {
         id: 'am-i-blue--grant-green-1963',
         spotifyId: '2OAKo864q6yh72DLJKWN0F',
         performer: 'Grant Green',

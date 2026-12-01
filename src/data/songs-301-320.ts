@@ -266,6 +266,18 @@ export const songs: Song[] = [
         style: 'Swing-era tenor in a small group',
         sources: ['https://en.wikipedia.org/wiki/Hawk_Eyes_(album)'],
       },
+      {
+        id: 'i-never-knew--jimmy-rushing-1960',
+        spotifyId: '2NhHIZtffB2TvQurfmiXup',
+        performer: 'The Dave Brubeck Quartet with Jimmy Rushing',
+        personnel: 'Jimmy Rushing, vocals; Dave Brubeck, piano; Paul Desmond, alto sax; Gene Wright, bass; Joe Morello, drums',
+        recorded: '1960',
+        originalRelease: 'Columbia, Brubeck & Rushing, 1960',
+        genre: 'Cool jazz',
+        style: 'Blues vocal with the Dave Brubeck Quartet',
+        note: 'Recorded during album sessions January 29-August 4, 1960; no per-track date found (same treatment as existing Brubeck/Rushing entries).',
+        sources: ['https://en.wikipedia.org/wiki/Brubeck_and_Rushing'],
+      },
     ],
   },
 

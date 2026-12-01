@@ -561,6 +561,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Hoagy_Sings_Carmichael'],
       },
       {
+        id: 'new-orleans--jimmy-rushing-1956',
+        spotifyId: '2qPPSwqrfzoIUWqz1dGYYn',
+        performer: 'Jimmy Rushing with Buck Clayton’s Orchestra',
+        recorded: '1956-11',
+        location: 'New York City',
+        originalRelease: 'Columbia CL 963, The Jazz Odyssey of James Rushing Esq., 1957',
+        genre: 'Mainstream jazz',
+        style: 'Blues shouter with Buck Clayton’s orchestra',
+        note: 'Sessions November 6-8, 1956 per DAHR search listings; per-track day and track-to-album assignment (from MusicBrainz) not verified. Spotify length 3:23 matches the LP.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000728107', 'https://en.wikipedia.org/wiki/Jimmy_Rushing'],
+      },
+      {
         id: 'new-orleans--al-hirt-1962',
         spotifyId: '7gzUjo3V8T3yjxHJdvRNqx',
         performer: 'Al Hirt',

@@ -1385,6 +1385,18 @@ export const songs: Song[] = [
         note: 'A Jazz Journal review lists the title among the 1949 Savoy trio recordings; no day found. Matched by title, artist and the compilation, with moderate confidence.',
         sources: ['https://jazzjournal.co.uk/?p=34313'],
       },
+      {
+        id: 'rosalie--jimmy-rushing-1958',
+        spotifyId: '7J2Vfnr80VEZx4X3KelAvN',
+        performer: 'Jimmy Rushing and His Orchestra',
+        recorded: '1958-02',
+        location: 'New York City',
+        originalRelease: 'Columbia CL 1152, Little Jimmy Rushing and the Big Brass, 1958',
+        genre: 'Vocal jazz',
+        style: 'Blues shouter with big band',
+        note: 'Session February 26-27, 1958 (DAHR matrices CO60476-60483); per-track day unverified. Harvard Blues is a different session from the catalog’s Basie 1941. Spotify length 3:44 matches the LP.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000728120', 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000728117'],
+      },
     ],
   },
 

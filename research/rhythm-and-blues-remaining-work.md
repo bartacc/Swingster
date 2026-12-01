@@ -8,11 +8,11 @@ was left out per artist. When an artist is complete, its leftover "not searched"
 
 - The first 14 artists (Louis Prima … Big Joe Turner).
 - From the further artists: Jimmy Smith, Shirley Scott, Eddie "Lockjaw" Davis, Illinois Jacquet, Arnett Cobb,
-  Jay McShann, Hot Lips Page, Jimmy McGriff, Gene Ammons, Willis Jackson, Jack McDuff.
+  Jay McShann, Hot Lips Page, Jimmy McGriff, Gene Ammons, Willis Jackson, Jack McDuff, Helen Humes, Jimmy Rushing.
 
 ## Left to do
 
-1. **In progress (waiting for Spotify):** Hank Crawford, David "Fathead" Newman, Helen Humes, Jimmy Rushing.
+1. **In progress:** Hank Crawford, David "Fathead" Newman.
 2. **The remaining further artists** from "Artists to add next", in priority order: Lionel Hampton,
    Bill Doggett, Stanley Turrentine, Tiny Grimes, Sam "The Man" Taylor, Eddie "Cleanhead" Vinson,
    Nat King Cole Trio, Nellie Lutcher, Ruth Brown, Dinah Washington, then the Medium and Low lists and the

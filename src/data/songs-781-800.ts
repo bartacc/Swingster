@@ -752,6 +752,18 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000296508', 'https://adp.library.ucsb.edu/index.php/objects/refer/315352', 'https://mail.45worlds.com/78rpm/record/7827'],
       },
       {
+        id: 'careless-love--jimmy-rushing-1956',
+        spotifyId: '4gqqx3Qd8fxe0qiqRzcy7u',
+        performer: 'Jimmy Rushing with Buck Clayton’s Orchestra',
+        recorded: '1956-11',
+        location: 'New York City',
+        originalRelease: 'Columbia CL 963, The Jazz Odyssey of James Rushing Esq., 1957',
+        genre: 'Mainstream jazz',
+        style: 'Blues shouter with Buck Clayton’s orchestra',
+        note: 'Sessions November 6-8, 1956 per DAHR search listings; per-track day and track-to-album assignment (from MusicBrainz) not verified. Spotify length 3:33 matches the LP.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000728107', 'https://en.wikipedia.org/wiki/Jimmy_Rushing'],
+      },
+      {
         id: 'careless-love--dinah-washington-1957',
         spotifyId: '3G2ZKiqQ4lv62998cLjk2c',
         performer: 'Dinah Washington with Eddie Chamblee and His Orchestra',

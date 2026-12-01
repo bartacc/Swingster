@@ -557,6 +557,18 @@ export const songs: Song[] = [
         sources: [CJS('if-i-could-be-with-you-one-hour-tonight')],
       },
       {
+        id: 'if-i-could-be-with-you-one-hour-tonight--helen-humes-1960',
+        spotifyId: '4ofsUOLbsCPP6P5IN6NFrS',
+        performer: 'Helen Humes',
+        personnel: 'Helen Humes, vocal; Ben Webster, tenor sax; Andre Previn, piano; Barney Kessel, guitar; Leroy Vinnegar, bass; Shelly Manne, drums; James Getzoff, Joseph Stepansky, violin; Alvin Dinkin, viola; Eleanor Slatkin, cello; Marty Paich, arranger, conductor',
+        recorded: '1960-09-08',
+        location: 'Contemporary Records’ studio, Los Angeles',
+        originalRelease: 'Contemporary M3582, Songs I Like to Sing!, 1961',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz with strings and Ben Webster',
+        sources: ['https://www.jazzdisco.org/contemporary-records/discography-1959-1960/'],
+      },
+      {
         id: 'if-i-could-be-with-you-one-hour-tonight--naomi-2014',
         spotifyId: '2snL6ZNhfulcCxGAmfoX3t',
         performer: 'Naomi & Her Handsome Devils',

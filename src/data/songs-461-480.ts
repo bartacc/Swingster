@@ -866,6 +866,17 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Ella_Fitzgerald_Sings_the_Irving_Berlin_Song_Book'],
       },
       {
+        id: 'russian-lullaby--jimmy-rushing-1959',
+        spotifyId: '0XMCA0WmJOHgUO5V939jyW',
+        performer: 'Jimmy Rushing',
+        recorded: '1959-06-19',
+        location: 'New York City',
+        originalRelease: 'Columbia CL 1401, Rushing Lullabies, 1959',
+        genre: 'Vocal jazz',
+        style: 'Blues shouter with small band',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000728137'],
+      },
+      {
         id: 'russian-lullaby--sackville-all-stars-1981',
         spotifyId: '0UtiJF3Y3ahG14f8M7wsAc',
         performer: 'Sackville All Stars (with Jay McShann)',

@@ -616,6 +616,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/art-pepper/discography/', 'https://en.wikipedia.org/wiki/Modern_Art_(Art_Pepper_album)'],
       },
       {
+        id: 'when-youre-smiling--jimmy-rushing-1958',
+        spotifyId: '17lv4G9sYRKxFQpyHFc1JK',
+        performer: 'Jimmy Rushing and His Orchestra',
+        recorded: '1958-02',
+        location: 'New York City',
+        originalRelease: 'Columbia CL 1152, Little Jimmy Rushing and the Big Brass, 1958',
+        genre: 'Vocal jazz',
+        style: 'Blues shouter with big band',
+        note: 'Session February 26-27, 1958 (DAHR matrices CO60476-60483); per-track day unverified. Harvard Blues is a different session from the catalog’s Basie 1941. Spotify length 2:38 matches the LP.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000728120', 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000728117'],
+      },
+      {
         id: 'when-youre-smiling--frank-sinatra-1960',
         spotifyId: '4v79iygQ4tRn5GDwxDEN45',
         performer: 'Frank Sinatra',

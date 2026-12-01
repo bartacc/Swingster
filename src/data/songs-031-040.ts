@@ -253,6 +253,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Sam_Cooke_(album)'],
       },
       {
+        id: 'aint-misbehavin--helen-humes-1959',
+        spotifyId: '668DPC98Xdc1wxomdcjjrw',
+        performer: 'Helen Humes',
+        personnel: 'Helen Humes, vocal; Benny Carter, trumpet, leader; Frank Rosolino, trombone; Teddy Edwards, tenor sax; Andre Previn, piano; Leroy Vinnegar, bass; Shelly Manne, drums',
+        recorded: '1959-01-05',
+        location: 'Contemporary’s studio, Los Angeles',
+        originalRelease: 'Contemporary M3571, Helen Humes (’Tain’t Nobody’s Biz-ness If I Do), 1960',
+        genre: 'Vocal jazz',
+        style: 'Vocal with small band',
+        sources: ['https://www.jazzdisco.org/contemporary-records/discography-1959-1960/'],
+      },
+      {
         id: 'aint-misbehavin--dave-brubeck-jimmy-rushing-1960',
         spotifyId: '7qSLkPw1viKSMc3YBvyQcH',
         performer: 'Dave Brubeck Quartet with Jimmy Rushing',

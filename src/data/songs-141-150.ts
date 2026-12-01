@@ -1589,6 +1589,17 @@ export const songs: Song[] = [
         sources: [CJS('gee-baby-ain-t-i-good-to-you')],
       },
       {
+        id: 'gee-baby-aint-i-good-to-you--jimmy-rushing-1967',
+        spotifyId: '4V2mTRRy8nOsGD70UWrn4e',
+        performer: 'Jimmy Rushing',
+        recorded: '1967',
+        originalRelease: 'Master Jazz, Gee Baby Ain’t I Been Good to You, 1971',
+        genre: 'Mainstream jazz',
+        style: 'Blues vocal with a small group',
+        note: 'Year per Wikipedia discography; day and personnel not found.',
+        sources: ['https://en.wikipedia.org/wiki/Jimmy_Rushing'],
+      },
+      {
         id: 'gee-baby-aint-i-good-to-you--sammy-price-1975',
         spotifyId: '3KkSgfWz6nSRRIiL2QXyiD',
         performer: 'Sammy Price',

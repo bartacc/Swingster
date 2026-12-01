@@ -91,6 +91,18 @@ export const songs: Song[] = [
         sources: [CJS('i-got-it-bad-and-that-ain-t-good')],
       },
       {
+        id: 'i-got-it-bad-and-that-aint-good--helen-humes-1959',
+        spotifyId: '67mwD7cGLcMHyOn0ljHQXk',
+        performer: 'Helen Humes',
+        personnel: 'Helen Humes, vocal; Benny Carter, trumpet, leader; Frank Rosolino, trombone; Teddy Edwards, tenor sax; Andre Previn, piano; Leroy Vinnegar, bass; Mel Lewis, drums',
+        recorded: '1959-01-27',
+        location: 'Contemporary’s studio, Los Angeles',
+        originalRelease: 'Contemporary M3571, Helen Humes (’Tain’t Nobody’s Biz-ness If I Do), 1960',
+        genre: 'Vocal jazz',
+        style: 'Vocal with small band',
+        sources: ['https://www.jazzdisco.org/contemporary-records/discography-1959-1960/'],
+      },
+      {
         id: 'i-got-it-bad-and-that-aint-good--shirley-scott-1959',
         spotifyId: '0djXfhoHiKvEvdXtTbnMU0',
         performer: 'Shirley Scott Trio',

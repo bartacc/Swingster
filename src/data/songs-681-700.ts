@@ -817,6 +817,17 @@ export const songs: Song[] = [
         note: 'DAHR dates the session to about 17 November 1924 (Banner 1445); on the Henderson and Armstrong 1924-1925 set (1:43).',
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000488792'],
       },
+      {
+        id: 'how-come-you-do-me-like-you-do--jimmy-rushing-1960',
+        spotifyId: '7vbD0G6wEbD025xvHgvzt3',
+        performer: 'Jimmy Rushing',
+        recorded: '1960',
+        originalRelease: 'Columbia CL 1605, Bessie - Clara - Mamie & Trixie (The Songs They Made Famous), 1961',
+        genre: 'Mainstream jazz',
+        style: 'Blues vocal, songs of the classic blues women',
+        note: 'Album year 1960 per Wikipedia discography; session day not found.',
+        sources: ['https://en.wikipedia.org/wiki/Jimmy_Rushing', 'https://adp.library.ucsb.edu/index.php/objects/refer/668008'],
+      },
     ],
   },
 

@@ -1975,3 +1975,97 @@ Left out:
 - Auld Lang Syne (A Christmas Celebration of Hope, MCA, 2001): duplicate of existing auld-lang-syne--bb-king-2001 (same Spotify track 3k5ja9RLntFO9cfn0PwinU)
 - Lazy River (Brunswick LA1104 (1936-02-28)): no Spotify match (only Bechet/Spanier and unrelated tracks)
 
+## Helen Humes
+
+- MusicBrainz: https://musicbrainz.org/artist/60e492fd-d953-4de0-a6d1-2d5d27f2e0bb
+- Notes: Singer (1913-1981). Catalog candidates came from the MusicBrainz recording list (matched against catalog titles), the Wikipedia discography and the jazzdisco.org Contemporary 1959-60 and 1961-62 session listings (full dates and personnel) plus Mercury 1947. Spotify step done after the block lifted: matched by title, credited artist, album and length to the original LP releases (1959 tracks from the 1990 OJC remaster of 'Tain't Nobody's Biz-ness If I Do; Songs I Like to Sing!; Swingin' with Humes). Bill Bailey exists only on a compilation (2:23). Blue and Sentimental (1947) was not searched. Later 1970s-80s albums (Muse, Black & Blue, Columbia) have no per-track dates found.
+- Added: 24 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Star Dust | Stardust | Contemporary M3571, Helen Humes ('Tain't Nobody's Biz-ness If I Do), 1960 | 1959-02-10 | Vocal jazz | `1yYmq9xq1DXoytHTtxB7y2` | [1](https://www.jazzdisco.org/contemporary-records/discography-1959-1960/) |
+| St. Louis Blues | St. Louis Blues | Contemporary M3582, Songs I Like to Sing!, 1961 | 1960-09 | Vocal jazz | `6QSX9QlVGXtalLXySzdYht` | [1](https://www.jazzdisco.org/contemporary-records/discography-1959-1960/) |
+| Ain’t Misbehavin’ | Ain't Misbehavin' | Contemporary M3571, Helen Humes ('Tain't Nobody's Biz-ness If I Do), 1960 | 1959-01-05 | Vocal jazz | `668DPC98Xdc1wxomdcjjrw` | [1](https://www.jazzdisco.org/contemporary-records/discography-1959-1960/) |
+| I Got It Bad (and That Ain’t Good) | I Got It Bad And That Ain't Good | Contemporary M3571, Helen Humes ('Tain't Nobody's Biz-ness If I Do), 1960 | 1959-01-27 | Vocal jazz | `67mwD7cGLcMHyOn0ljHQXk` | [1](https://www.jazzdisco.org/contemporary-records/discography-1959-1960/) |
+| Pennies from Heaven | Pennies from Heaven | Contemporary M3598, Swingin' with Humes, 1961 | 1961-07 | Vocal jazz | `5SW43MrwGAfLYnHFRSqUe8` | [1](https://www.jazzdisco.org/contemporary-records/discography-1961-1962/) |
+| I Surrender Dear | I Surrender Dear | Contemporary M3598, Swingin' with Humes, 1961 | 1961-07 | Vocal jazz | `58HfcJErlK46EodwUSvKp8` | [1](https://www.jazzdisco.org/contemporary-records/discography-1961-1962/) |
+| My Old Flame | My Old Flame | Contemporary M3582, Songs I Like to Sing!, 1961 | 1960-09-08 | Vocal jazz | `3PAabUESnl85TpeNt9Rmts` | [1](https://www.jazzdisco.org/contemporary-records/discography-1959-1960/) |
+| The Very Thought of You | The Very Thought of You | Contemporary M3598, Swingin' with Humes, 1961 | 1961-07 | Vocal jazz | `0ON5PE4t75g82zF8J6yAH2` | [1](https://www.jazzdisco.org/contemporary-records/discography-1961-1962/) |
+| If I Could Be with You (One Hour Tonight) | If I Could Be With You | Contemporary M3582, Songs I Like to Sing!, 1961 | 1960-09-08 | Vocal jazz | `4ofsUOLbsCPP6P5IN6NFrS` | [1](https://www.jazzdisco.org/contemporary-records/discography-1959-1960/) |
+| Don’t Worry ’Bout Me | Don't Worry 'Bout Me | Contemporary M3582, Songs I Like to Sing!, 1961 | 1960-09 | Vocal jazz | `18GfuMdp3qmSBBmc06yi4z` | [1](https://www.jazzdisco.org/contemporary-records/discography-1959-1960/) |
+| Imagination | Imagination | Contemporary M3582, Songs I Like to Sing!, 1961 | 1960-09-08 | Vocal jazz | `3FewhsFhh1LPbb0SGEza5L` | [1](https://www.jazzdisco.org/contemporary-records/discography-1959-1960/) |
+| Baby Won’t You Please Come Home | Baby Won't You Please Come Home | Contemporary M3598, Swingin' with Humes, 1961 | 1961-07 | Vocal jazz | `7AvnZ9Bv445LlL818wm8Qq` | [1](https://www.jazzdisco.org/contemporary-records/discography-1961-1962/) |
+| Love Me or Leave Me | Love Me Or Leave Me | Contemporary M3582, Songs I Like to Sing!, 1961 | 1960-09 | Vocal jazz | `7lJZfqCF85itRYRCzWY2Z8` | [1](https://www.jazzdisco.org/contemporary-records/discography-1959-1960/) |
+| Someday My Prince Will Come | Some Day My Prince Will Come | Contemporary M3598, Swingin' with Humes, 1961 | 1961-07 | Vocal jazz | `3wuEFzkcSF9DYkMDrHxLte` | [1](https://www.jazzdisco.org/contemporary-records/discography-1961-1962/) |
+| You’re Driving Me Crazy (What Did I Do?) | You're Driving Me Crazy | Contemporary M3582, Songs I Like to Sing!, 1961 | 1960-09 | Vocal jazz | `2rN7pl0GyyrD1bOlFzRJth` | [1](https://www.jazzdisco.org/contemporary-records/discography-1959-1960/) |
+| I’m Confessin’ That I Love You | I'm Confessin' | Contemporary M3598, Swingin' with Humes, 1961 | 1961-07 | Vocal jazz | `1YAmzOrrwgufL2wBNoh9vw` | [1](https://www.jazzdisco.org/contemporary-records/discography-1961-1962/) |
+| When the Saints Go Marching In | When The Saints Go Marching In | Contemporary M3571, Helen Humes ('Tain't Nobody's Biz-ness If I Do), 1960 | 1959-01-05 | Vocal jazz | `4QDy8eOfQlPWrLcMcNt917` | [1](https://www.jazzdisco.org/contemporary-records/discography-1959-1960/) |
+| You Can Depend on Me | You Can Depend On Me | Contemporary M3571, Helen Humes ('Tain't Nobody's Biz-ness If I Do), 1960 | 1959-02-10 | Vocal jazz | `7cYzJq9UYAKGnbu1VjKl3T` | [1](https://www.jazzdisco.org/contemporary-records/discography-1959-1960/) |
+| There’ll Be Some Changes Made | There'll Be Some Changes Made | Contemporary M3598, Swingin' with Humes, 1961 | 1961-07 | Vocal jazz | `4s8MlXMTRe1meTM98MUJOo` | [1](https://www.jazzdisco.org/contemporary-records/discography-1961-1962/) |
+| My Blue Heaven | My Blue Heaven | Contemporary M3598, Swingin' with Humes, 1961 | 1961-07 | Vocal jazz | `0ugbdzAugBNZw8eMX3P9Te` | [1](https://www.jazzdisco.org/contemporary-records/discography-1961-1962/) |
+| Trouble in Mind | Trouble In Mind | Contemporary M3571, Helen Humes ('Tain't Nobody's Biz-ness If I Do), 1960 | 1959-02-10 | Vocal jazz | `25RSBzGeeCE7Bt4p2X4L9R` | [1](https://www.jazzdisco.org/contemporary-records/discography-1959-1960/) |
+| Please Don’t Talk About Me When I’m Gone | Please Don't Talk About Me When I'm Gone | Contemporary M3582, Songs I Like to Sing!, 1961 | 1960-09 | Vocal jazz | `2rN6NtEcMXPrcb5COnO2YI` | [1](https://www.jazzdisco.org/contemporary-records/discography-1959-1960/) |
+| When Day Is Done | When Day Is Done | Contemporary M3598, Swingin' with Humes, 1961 | 1961-07 | Vocal jazz | `1GiLf2gvfnMjdVXNrF23XI` | [1](https://www.jazzdisco.org/contemporary-records/discography-1961-1962/) |
+| Bill Bailey, Won’t You Please Come Home | Bill Bailey, Won't You Please Come Home? | Contemporary M3571, Helen Humes ('Tain't Nobody's Biz-ness If I Do), 1960 | 1959-01-05 | Vocal jazz | `7hPbaBK46edJiA4VFVJfva` | [1](https://www.jazzdisco.org/contemporary-records/discography-1959-1960/) |
+
+Left out:
+
+- Blue and Sentimental (Mercury 8047, 1947): not searched (dated 1947-04-02, Mercury 8047; candidate for a later pass)
+- Somebody Loves Me (Mercury, 1948): no confirmed date: 1948-05-18 New York comes only from a Fresh Sound CD listing seen in a search snippet; verify before adding. Candidate genre Jump blues.
+- See See Rider (Philo P125 (Aladdin), 1946): session undated (release ~1946-03 per 45worlds), would be dateIsRelease 1946; candidate genre Jump blues.
+- This Love of Mine (Mercury (Chronological Classics 1948-1950)): undated; no session date found; not searched
+- These Foolish Things, My Old Flame, I've Got a Crush on You (Helen Humes and the Muse All Stars (Muse, 1978/1980)): live 1978 album, per-track date not verified; not searched
+- Exactly Like You, Sometimes I'm Happy (Sneakin' Around, Black & Blue 1974): session date not found; not searched
+- I Hadn't Anyone Till You, It's Wonderful (Midsummer Night's Songs (with Red Norvo, RCA 1974)): session date not found; not searched
+- Just in Time, You've Changed, Blue Turning Grey Over You (The New Year's Eve (MusicBrainz 1991)): undated live issue; not searched
+- 'Deed I Do (live, 1976) (Contemporary 1976 [1994]): live, per-track date not found; not searched
+- All or Nothing at All, It's the Talk of the Town, Don't Worry 'Bout Me alternate take, other later reissue-only tracks (various 1970s-80s): undated; not searched
+- Don't Be That Way, I Ain't Got Nobody (1938), My Heart Belongs to Daddy, Pennies from Heaven etc. with Count Basie (Decca 1938-39): Count Basie Orchestra sides / already in catalog (my-heart-belongs-to-daddy--basie-1939); skipped
+- Mean to Me, Solitude (Contemporary 1960/61) (Songs I Like to Sing / Swingin' with Humes): duplicate of existing mean-to-me--helen-humes-1960, solitude--helen-humes-1961
+- Among My Souvenirs, A Good Man Is Hard to Find, 'Tain't Nobody's Biz-ness, When I Grow Too Old to Dream, S'posin', Be-Baba-Leba and other R&B sides (various): not in catalog
+
+## Jimmy Rushing
+
+- MusicBrainz: https://musicbrainz.org/artist/88c5de60-fa1a-4179-8100-ecd74c4edb73
+- Notes: Blues shouter (1901-1972). Candidates come from the MusicBrainz recording list matched against catalog titles, the Wikipedia discography and album pages, and DAHR matrix listings for the Columbia sessions (Nov 1956 Buck Clayton; Feb 1958 Big Brass; June 1959 Lullabies) seen only through search results because DAHR returns 403 to scripts. Spotify step done after the block lifted: each track was checked against the inferred album and LP length (Jazz Odyssey, Big Brass, Brubeck and Rushing, Every Day I Have the Blues, Master Jazz All Stars all matched; Russian Lullaby 5:40-5:43). Track-to-album assignment for the Columbia sides is inferred from MusicBrainz and should be checked against Spotify album/length at search time.
+- Added: 24 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| These Foolish Things | These Foolish Things | Master Jazz, Gee Baby Ain't I Been Good to You, 1971 | 1967 | Mainstream jazz | `2TbKV9npnsxDiL6sYZSs0c` | [1](https://en.wikipedia.org/wiki/Jimmy_Rushing) |
+| Gee Baby, Ain’t I Good to You | Gee, Baby, Ain't I Good to You | Master Jazz, Gee Baby Ain't I Been Good to You, 1971 | 1967 | Mainstream jazz | `4V2mTRRy8nOsGD70UWrn4e` | [1](https://en.wikipedia.org/wiki/Jimmy_Rushing) |
+| Rosetta | Rosetta | Columbia CL 963, The Jazz Odyssey of James Rushing Esq., 1957 | 1956-11 | Mainstream jazz | `2uVWcgUlznWcwFqij58p0B` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000728107) [2](https://en.wikipedia.org/wiki/Jimmy_Rushing) |
+| Baby Won’t You Please Come Home | Baby Won't You Please Come Home | Columbia CL 963, The Jazz Odyssey of James Rushing Esq., 1957 | 1956-11 | Mainstream jazz | `4wIPCC49rgHTXcadwUj1Lf` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000728107) [2](https://en.wikipedia.org/wiki/Jimmy_Rushing) |
+| When You’re Smiling | When You're Smiling (The Whole World Smiles with You) | Columbia CL 1152, Little Jimmy Rushing and the Big Brass, 1958 | 1958-02 | Vocal jazz | `17lv4G9sYRKxFQpyHFc1JK` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000728120) [2](https://adp.library.ucsb.edu/index.php/matrix/refer/2000728117) |
+| St. James Infirmary | St. James Infirmary | Master Jazz, Gee Baby Ain't I Been Good to You, 1971 | 1967 | Mainstream jazz | `6fB1hsqY8nqXeelhybKDiQ` | [1](https://en.wikipedia.org/wiki/Jimmy_Rushing) |
+| I Never Knew | I Never Knew (I Could Love Anyone Like I'm Loving You) | Columbia, Brubeck & Rushing, 1960 | 1960 | Cool jazz | `2NhHIZtffB2TvQurfmiXup` | [1](https://en.wikipedia.org/wiki/Brubeck_and_Rushing) |
+| Someday Sweetheart | Someday Sweetheart | Columbia CL 1152, Little Jimmy Rushing and the Big Brass, 1958 | 1958-02 | Vocal jazz | `5HXIHAtbwXU6hK4zt8vkd3` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000728120) [2](https://adp.library.ucsb.edu/index.php/matrix/refer/2000728117) |
+| Some of These Days | Some of These Days | Columbia CL 963, The Jazz Odyssey of James Rushing Esq., 1957 | 1956-11 | Mainstream jazz | `3Y5KyaNEcVqFyXudeJBkhx` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000728107) [2](https://en.wikipedia.org/wiki/Jimmy_Rushing) |
+| Trouble in Mind | Trouble In Mind | Columbia CL 1605, Bessie - Clara - Mamie & Trixie (The Songs They Made Famous), 1961 | 1960 | Mainstream jazz | `7fVfkiOHkKAm72BAaBOUHg` | [1](https://en.wikipedia.org/wiki/Jimmy_Rushing) [2](https://adp.library.ucsb.edu/index.php/objects/refer/668008) |
+| Who’s Sorry Now? | Who's Sorry Now? | Master Jazz, Gee Baby Ain't I Been Good to You, 1971 | 1967 | Mainstream jazz | `5HsfkE8keoX6l1QDrbzr7P` | [1](https://en.wikipedia.org/wiki/Jimmy_Rushing) |
+| Russian Lullaby | Russian Lullaby | Columbia CL 1401, Rushing Lullabies, 1959 | 1959-06-19 | Vocal jazz | `0XMCA0WmJOHgUO5V939jyW` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000728137) |
+| Am I Blue | Am I Blue? | Columbia, Brubeck & Rushing, 1960 | 1960 | Cool jazz | `4mMrMLVyvT4z6GAcV650sJ` | [1](https://en.wikipedia.org/wiki/Brubeck_and_Rushing) |
+| Everybody Loves My Baby | Everybody Loves My Baby | Columbia CL 1605, Bessie - Clara - Mamie & Trixie (The Songs They Made Famous), 1961 | 1960 | Mainstream jazz | `2hE2Zp4sQ2yAmxB1Iadgvs` | [1](https://en.wikipedia.org/wiki/Jimmy_Rushing) [2](https://adp.library.ucsb.edu/index.php/objects/refer/668008) |
+| Somebody Stole My Gal | Somebody Stole My Gal | Columbia CL 1152, Little Jimmy Rushing and the Big Brass, 1958 | 1958-02 | Vocal jazz | `2elFdayqKPyyMOqaGjjY7c` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000728120) [2](https://adp.library.ucsb.edu/index.php/matrix/refer/2000728117) |
+| How Come You Do Me Like You Do | How Come You Do Me Like You Do | Columbia CL 1605, Bessie - Clara - Mamie & Trixie (The Songs They Made Famous), 1961 | 1960 | Mainstream jazz | `7vbD0G6wEbD025xvHgvzt3` | [1](https://en.wikipedia.org/wiki/Jimmy_Rushing) [2](https://adp.library.ucsb.edu/index.php/objects/refer/668008) |
+| Careless Love | Careless Love | Columbia CL 963, The Jazz Odyssey of James Rushing Esq., 1957 | 1956-11 | Mainstream jazz | `4gqqx3Qd8fxe0qiqRzcy7u` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000728107) [2](https://en.wikipedia.org/wiki/Jimmy_Rushing) |
+| Sent for You Yesterday | Sent For You Yesterday (Here You Come Today) | Livin' the Blues, BluesWay, 1968 | 1968 | Mainstream jazz | `7r8DpiybTnKwEqmnsVmMuI` | [1](https://en.wikipedia.org/wiki/Livin%27_the_Blues_(Jimmy_Rushing_album)) |
+| New Orleans | New Orleans | Columbia CL 963, The Jazz Odyssey of James Rushing Esq., 1957 | 1956-11 | Mainstream jazz | `2qPPSwqrfzoIUWqz1dGYYn` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000728107) [2](https://en.wikipedia.org/wiki/Jimmy_Rushing) |
+| Rosalie | Rosalie | Columbia CL 1152, Little Jimmy Rushing and the Big Brass, 1958 | 1958-02 | Vocal jazz | `7J2Vfnr80VEZx4X3KelAvN` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000728120) [2](https://adp.library.ucsb.edu/index.php/matrix/refer/2000728117) |
+| Every Day I Have the Blues | Every Day I Have The Blues | Every Day I Have the Blues, BluesWay BL 6005, 1967 | 1967-02 | Mainstream jazz | `7wvl6vdXzbMflet5A0M6tL` | [1](https://en.wikipedia.org/wiki/Every_Day_I_Have_the_Blues_(Jimmy_Rushing_album)) |
+| All By Myself | All By Myself | Columbia, Brubeck & Rushing, 1960 | 1960 | Cool jazz | `1NfdCuiGw2vYRrVXKDVMca` | [1](https://en.wikipedia.org/wiki/Brubeck_and_Rushing) |
+| Lullaby of Broadway | Lullaby of Broadway | Columbia CL 963, The Jazz Odyssey of James Rushing Esq., 1957 | 1956-11 | Mainstream jazz | `2d3DMf0DfHVdW4OLvzJQaw` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000728107) [2](https://en.wikipedia.org/wiki/Jimmy_Rushing) |
+| Harvard Blues | Harvard Blues | Columbia CL 1152, Little Jimmy Rushing and the Big Brass, 1958 | 1958-02 | Vocal jazz | `3Sv7WAvCA0j3tN1PPeE59i` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000728120) [2](https://adp.library.ucsb.edu/index.php/matrix/refer/2000728117) |
+
+Left out:
+
+- 'Deed I Do (SteepleChase, Copenhagen Concert Vol. 2 (Buck Clayton), 1979): Spotify has only the Rushing Lullabies studio take (2:49-2:53), not a verifiable Copenhagen 1959 live track; that studio session (1958-02 or 1959-06) is unassigned
+- I Want a Little Girl (SteepleChase, Copenhagen Concert Vol. 2 (Buck Clayton), 1979): Spotify tracks are from Oh Love / Vanguard compilations (4:20) and a live Oxford Street album, not the Copenhagen 1959 take
+- Summertime (Master Jazz, Blues and Things (Earl Hines), 1968): Spotify's Blues and Things track is credited to Earl Hines only (5:40); Rushing's vocal not confirmed
+- After You've Gone, Gee Baby, Fine and Mellow, Linger Awhile, All God's Chillun, I Surrender Dear, Deed I Do (other issues) (Columbia 1953-62 small-group issues / RCA The You and Me That Used to Be 1971): undated per track; not searched
+- Goin' to Chicago Blues, Sent for You Yesterday, See See Rider, How Long How Long Blues, I Want a Little Girl (Vanguard 1954-57) (Vanguard Goin' to Chicago / Sings the Blues / If This Ain't the Blues): per-track session dates not found (Wikipedia gives album years only); not searched
+- Gee Baby, Ain't I Good to You (Cat Meets Chick, Philips 1956) (Philips 1956): undated; not searched
+- Count Basie Orchestra sides (Goin' to Chicago Blues, Harvard Blues, I Can't Believe..., You Can Depend on Me, Exactly Like You, Blue Skies etc.) (Decca/Columbia 1937-41): Basie Orchestra sides; in catalog or skipped per brief
+- Ain't Misbehavin', My Melancholy Baby, There'll Be Some Changes Made, Shine on Harvest Moon (Brubeck 1960); Dinah 1957, I'm Coming Virginia 1958, I Cried for You 1959 (existing catalog): duplicate of existing recordings
+- titles only on compilations (Just Because, Cross Your Heart, Mr. Blues, Take Five, Night Train, Moonglow) (compilations): undated reissue-only; not searched
+

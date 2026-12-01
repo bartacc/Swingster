@@ -1337,6 +1337,17 @@ export const songs: Song[] = [
         sources: [CJS('these-foolish-things')],
       },
       {
+        id: 'these-foolish-things--jimmy-rushing-1967',
+        spotifyId: '2TbKV9npnsxDiL6sYZSs0c',
+        performer: 'Jimmy Rushing',
+        recorded: '1967',
+        originalRelease: 'Master Jazz, Gee Baby Ain’t I Been Good to You, 1971',
+        genre: 'Mainstream jazz',
+        style: 'Blues vocal with a small group',
+        note: 'Year per Wikipedia discography; day and personnel not found.',
+        sources: ['https://en.wikipedia.org/wiki/Jimmy_Rushing'],
+      },
+      {
         id: 'these-foolish-things--jimmy-mcgriff-1974',
         spotifyId: '6UI5tU4dqkDQI1nCNNHrqn',
         performer: 'Jimmy McGriff',

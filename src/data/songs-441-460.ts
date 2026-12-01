@@ -1332,6 +1332,17 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Who%27s_Sorry_Now%3F_(song)'],
       },
       {
+        id: 'whos-sorry-now--jimmy-rushing-1967',
+        spotifyId: '5HsfkE8keoX6l1QDrbzr7P',
+        performer: 'Jimmy Rushing',
+        recorded: '1967',
+        originalRelease: 'Master Jazz, Gee Baby Ain’t I Been Good to You, 1971',
+        genre: 'Mainstream jazz',
+        style: 'Blues vocal with a small group',
+        note: 'Year per Wikipedia discography; day and personnel not found.',
+        sources: ['https://en.wikipedia.org/wiki/Jimmy_Rushing'],
+      },
+      {
         id: 'whos-sorry-now--hot-swing-sextet-2015',
         spotifyId: '3nUxbCEj1iQIN4l8PkH8EJ',
         performer: 'Hot Swing Sextet',

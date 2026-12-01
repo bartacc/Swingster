@@ -728,6 +728,17 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Dinah_Washington_Sings_Fats_Waller'],
       },
       {
+        id: 'everybody-loves-my-baby--jimmy-rushing-1960',
+        spotifyId: '2hE2Zp4sQ2yAmxB1Iadgvs',
+        performer: 'Jimmy Rushing',
+        recorded: '1960',
+        originalRelease: 'Columbia CL 1605, Bessie - Clara - Mamie & Trixie (The Songs They Made Famous), 1961',
+        genre: 'Mainstream jazz',
+        style: 'Blues vocal, songs of the classic blues women',
+        note: 'Album year 1960 per Wikipedia discography; session day not found.',
+        sources: ['https://en.wikipedia.org/wiki/Jimmy_Rushing', 'https://adp.library.ucsb.edu/index.php/objects/refer/668008'],
+      },
+      {
         id: 'everybody-loves-my-baby--jimmy-smith-1962',
         spotifyId: '6CdVU62HGeHk091Vx3ucRK',
         performer: 'Jimmy Smith Trio',
