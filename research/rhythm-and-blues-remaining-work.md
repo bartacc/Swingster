@@ -1,6 +1,6 @@
 # R&B / jump blues / soul jazz: remaining work
 
-Status on 2026-12-01. See [`rhythm-and-blues-research.md`](rhythm-and-blues-research.md) for the artist list
+Status on 2026-12-02. See [`rhythm-and-blues-research.md`](rhythm-and-blues-research.md) for the artist list
 and genre rules, and [`rhythm-and-blues-artists.md`](rhythm-and-blues-artists.md) for what was added and what
 was left out per artist. When an artist is complete, its leftover "not searched" notes are removed.
 
@@ -15,9 +15,9 @@ was left out per artist. When an artist is complete, its leftover "not searched"
 
 ## Left to do
 
-1. **In progress:** none.
+1. **In progress:** Cootie Williams, Cab Calloway, Hadda Brooks, Big Maybelle.
 2. **The remaining further artists** from "Artists to add next", in priority order:
-   The Medium list from Cootie Williams on (Cootie Williams, Cab Calloway, Hadda Brooks, Big Maybelle, …), then the Low list and the
+   The Medium list from King Curtis on (King Curtis, Jimmy Witherspoon, Charles Brown, Etta James, …), then the Low list and the
    not-scanned four (Wild Bill Davis, The Orioles, Little Jimmy Scott, The Mighty Blue Kings).
 3. **Verify the newer Spotify ids** with `npm run tracks:verify` (everything added after the first 192
    recordings). Cheap when the tracks are cached.
