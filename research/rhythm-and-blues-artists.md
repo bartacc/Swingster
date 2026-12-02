@@ -3781,3 +3781,78 @@ Left out:
 - All Capitol-era catalog titles in MusicBrainz (Blues in the Night, Organ Grinder's Swing, Jersey Bounce, That Old Black Magic, I Can't Get Started, Heart and Soul, My Funny Valentine etc., mostly 1990s-2000s compilations; 1962 Red Norvo Quintet with Mavis Rivers and Ella Mae Morse): no accessible session-date source (45cat/45worlds blocked by Cloudflare, DAHR not fetchable, 78discography Capitol pages list her only for Cow Cow Boogie 1942-05-21, House of Blue Lights/Hey Mr Postman 1946-02-12, etc., which are not catalog tunes); unable to date, not searched on Spotify
 - Cow-Cow Boogie, House of Blue Lights, Hey Mr. Postman, Mr. Five by Five, Shoo Shoo Baby, Blacksmith Blues, Barrelhouse Boogie: not in catalog
 
+## Willie Mabon
+
+- MusicBrainz: https://musicbrainz.org/artist/c7d44e77-aec9-4f98-b8ba-84b8ca4d2447
+- Notes: Chicago R&B singer-pianist (I Don't Know, Seventh Son, Poison Ivy). Checked MusicBrainz recordings against the catalog; wirz.de pages are frame-based and unreadable by curl, DAHR not used. Nothing datable and plausible.
+- Added: 0 recordings
+
+Left out:
+
+- Pinetop's Boogie Woogie (Boogie Woogie for 2 Pianos & in Concert (1992)): undated live session, MB only gives release year; not searched
+- You Rascal You (Cold Chilly Woman (2003)): undated 1970s-era recording, no session date found; not searched
+- Louise (Chicago Blues Session! (1979)): Howlin' Wolf tribute, a different song
+- Blue and Sentimental / Broadway / One O'Clock Jump / Lester Leaps In (Wallace Davenport, Tribute to Count Basie (1974)): Wallace Davenport's album, Mabon only credited as sideman/not his own take
+- Other sides (I'm Mad, I Don't Know, Seventh Son, Poison Ivy, Got to Have Some ...): not in catalog
+
+## Little Willie Littlefield
+
+- MusicBrainz: (not recorded; MB search by name)
+- Notes: Texas/Kansas City boogie-blues pianist (Modern, Federal, Eddie's 1949-52). Kansas City (1952-08-12) already in catalog. Other catalog titles appear on MB only on 1980s-90s compilations (I'm In The Mood 1983, Stars of Rhythm'n Blues 1993, ...Goes Rhythm'n Blues 1992), which are late re-recordings or undated; Wikipedia and wirz.de gave no session dates for them.
+- Added: 0 recordings
+
+Left out:
+
+- Kansas City: duplicate of existing kansas-city--little-willie-littlefield-1952
+- I Want a Little Girl (Best of the Rest (Jasmine 2018)): 2:40 take may be an original early-50s side but no session date found
+- Route 66 / C Jam Blues / Every Day I Have the Blues / As Time Goes By / Jive at Five / See See Rider (1983-1993 compilations): late (1980s-90s) re-recordings or undated; no date source
+- Other sides (It's Midnight, Farewell, Little Willie's Boogie, Happy Pay Day ...): not in catalog
+
+## Memphis Slim
+
+- MusicBrainz: (not recorded; MB search by name)
+- Notes: Chicago/Paris blues pianist. MB lists catalog titles only on 1960s-70s LPs (Montreux 1973, Lausanne 1974, Paris 1963, Folkways) and later compilations; Wikipedia gives only years for his 1940s-50s sessions and nothing on catalog titles. His own Every Day I Have the Blues (Nobody Loves Me, Miracle 1947/49) could not be dated or found as a distinct Spotify take.
+- Added: 0 recordings
+
+Left out:
+
+- Everyday I Have the Blues (Very Much Alive and in Montreux (1973)): Spotify results (Bluesman, I Am the Blues, Sonet Blues Story ~3:00) don't match MB Montreux length 4:00; take unidentifiable, 1973 is release year
+- Bye Bye Blues - Live (Very Much Alive and in Montreux): 3:52 on Spotify vs 3:24 in MB, date only release year 1973; doubtful so rejected
+- Careless Love (Live in Paris 1963): no Spotify match
+- Kansas City, After Hours, Ballin' the Jack, How Come You Do Me Like You Do, Back Water Blues, Memphis Blues, Chicago: undated compilation/LP tracks, not searched
+- Other sides (Beer Drinking Woman, Mother Earth, Messin' Around ...): not in catalog
+
+## Cecil Gant
+
+- MusicBrainz: (not recorded; MB search by name)
+- Notes: Nashville pianist-singer (I Wonder, 1944-51 Gilt-Edge, Bullet, Decca, Imperial, King). MB shows catalog titles only in the Classics/Blue Moon Complete Recordings volumes (year ranges). Wikipedia lacks session dates; DAHR/allaboutjazz unavailable (403).
+- Added: 0 recordings
+
+Left out:
+
+- In a Little Spanish Town (Complete Recordings Vol. 2 - 1945): no Spotify match (searched)
+- Solitude (Complete Recordings Vol. 3 1945-46): date range only
+- Rose Room (Vol. 4 1946-49): date range only
+- All by Myself (Vol. 5 1947-49): date range only
+- Roll 'Em Pete / Yesterday (Vol. 7 1950-51): date range only; Yesterday probably not the catalog song
+- Other sides (I Wonder, Cecil's Boogie, Owl Stew ...): not in catalog
+
+## Sister Rosetta Tharpe
+
+- MusicBrainz: https://musicbrainz.org/artist/d80d642e-5320-4beb-95ac-396491a5ae52
+- Notes: Gospel guitarist-singer. Trouble in Mind (1941-06-27) and Just a Closer Walk (1941-12) already in catalog. Only The Lonesome Road (Decca, 1938-10-31, Wikipedia) was datable and matched. Four or Five Times (Millinder/Tharpe 1941) has no verified session date (one unconfirmed search snippet said 1941-08-22).
+- Added: 1 recording
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Lonesome Road | The Lonesome Road | Decca, 1938 | 1938-10-31 | Other | `71T0iUAPYE5OQsTEDiHKE0` | [1](https://en.wikipedia.org/wiki/Sister_Rosetta_Tharpe) |
+
+Left out:
+
+- Four or Five Times: no verified session date
+- Amazing Grace / Silent Night / Sometimes I Feel Like a Motherless Child / Nobody Knows the Trouble I've Seen / Swing Low (various compilations, 1951 Decca / 1960s live): undated or live with only release year
+- How About You / All Alone (Gospel Train (1956)): gospel songs of same title, probably different from catalog songs; not verified
+- After You've Gone / Cherokee / I Know That You Know / I'll Get By (Lucky Millinder 1942 instrumental/other vocals): Tharpe not the artist on these tracks
+- Trouble in Mind, Just a Closer Walk With Thee: duplicate of existing catalog recordings
+- Other sides (Rock Me, This Train, Down by the Riverside ...): not in catalog
+

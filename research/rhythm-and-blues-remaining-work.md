@@ -17,13 +17,14 @@ was left out per artist. When an artist is complete, its leftover "not searched"
   Johnny Moore's Three Blazers, Big Bad Voodoo Daddy, Royal Crown Revue (none found), Hal Singer, Red Prysock,
   Flip Phillips, Joe Williams, The Mills Brothers, The Ink Spots, Mose Allison, Eddie Durham, Fats Domino, Ernie Freeman, Clarence "Gatemouth" Brown,
   Dave Bartholomew, Clyde McPhatter and Joe Houston (none dated), Johnny Hodges, Eddie Heywood,
-  The Delta Rhythm Boys and Ella Mae Morse (none found).
+  The Delta Rhythm Boys and Ella Mae Morse (none found), Sister Rosetta Tharpe, Willie Mabon, Little Willie
+  Littlefield, Memphis Slim and Cecil Gant (none dated).
 
 ## Left to do
 
-1. **In progress:** Willie Mabon, Little Willie Littlefield, Memphis Slim, Cecil Gant, Sister Rosetta Tharpe.
+1. **In progress:** Floyd Dixon, Paul Gayten, Tiny Bradshaw, Annie Laurie, Jack McVea.
 2. **The remaining further artists** from "Artists to add next", in priority order:
-   The Low list from Floyd Dixon on (Floyd Dixon, Paul Gayten, Tiny Bradshaw, …) and the
+   The rest of the Low list (Johnny Otis, Amos Milburn, Bull Moose Jackson, Ella Johnson) and the
    not-scanned four (Wild Bill Davis, The Orioles, Little Jimmy Scott, The Mighty Blue Kings).
 3. **Verify the newer Spotify ids** with `npm run tracks:verify` (everything added after the first 192
    recordings). Cheap when the tracks are cached.
@@ -82,3 +83,5 @@ Estimate from the pace on 2026-11-30, with two Sonnet agents at a time:
 - Eddie Heywood: the catalog dates his Just You, Just Me to 1944-11-14; DAHR dates the Decca side to 1946-02-07. Check.
 - The Delta Rhythm Boys (1941 Decca dates known, no confirmable Spotify take) and Ella Mae Morse (needs Capitol
   session dates: Bear Family notes or the Online Discographical Project).
+- Little Willie Littlefield's I Want a Little Girl (early 1950s?) and Cecil Gant's Complete Recordings titles need
+  session dates; Sister Rosetta Tharpe's Four or Five Times may be 1941-08-22 (unconfirmed).

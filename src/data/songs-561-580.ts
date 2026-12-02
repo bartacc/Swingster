@@ -1285,6 +1285,17 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/The_Lonesome_Road'],
       },
       {
+        id: 'lonesome-road--sister-rosetta-tharpe-1938',
+        spotifyId: '71T0iUAPYE5OQsTEDiHKE0',
+        performer: 'Sister Rosetta Tharpe',
+        recorded: '1938-10-31',
+        originalRelease: 'Decca, 1938',
+        genre: 'Other',
+        style: 'Gospel vocal with electric guitar',
+        note: 'Tharpe’s first Decca session; other Spotify copies (Decca Singles Vol. 1 2:34, Gospel 1938-1943 2:36) are the same take. Catalog numbers and location not verified.',
+        sources: ['https://en.wikipedia.org/wiki/Sister_Rosetta_Tharpe'],
+      },
+      {
         id: 'lonesome-road--jimmie-lunceford-1939',
         spotifyId: '1xcemeRTy98VaWQWjWkXN1',
         performer: 'Jimmie Lunceford and His Orchestra',
