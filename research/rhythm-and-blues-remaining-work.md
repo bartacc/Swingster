@@ -18,9 +18,10 @@ was left out per artist. When an artist is complete, its leftover "not searched"
 ## Left to do
 
 1. **In progress:** Johnny Moore's Three Blazers,
-   Big Bad Voodoo Daddy, Royal Crown Revue, Hal Singer, Red Prysock.
+   Big Bad Voodoo Daddy, Royal Crown Revue, Hal Singer, Red Prysock, Lucky Millinder, Wynonie Harris, LaVern Baker,
+   T-Bone Walker.
 2. **The remaining further artists** from "Artists to add next", in priority order:
-   The rest of the Medium list (Lucky Millinder, Wynonie Harris, LaVern Baker, T-Bone Walker), then the Low list and the
+   The Low list (Flip Phillips, Joe Williams, Eddie Heywood, Johnny Hodges, …) and the
    not-scanned four (Wild Bill Davis, The Orioles, Little Jimmy Scott, The Mighty Blue Kings).
 3. **Verify the newer Spotify ids** with `npm run tracks:verify` (everything added after the first 192
    recordings). Cheap when the tracks are cached.
