@@ -979,6 +979,17 @@ export const songs: Song[] = [
     ],
     recordings: [
       {
+        id: 'deep-river--jimmy-witherspoon-1959',
+        spotifyId: '4zc4raIxLOD6CDHgE109Km',
+        performer: 'Jimmy Witherspoon with the Randy Van Horn Singers',
+        recorded: '1959',
+        originalRelease: 'Feelin’ the Spirit (HiFi Jazz, 1959)',
+        genre: 'Mainstream jazz',
+        style: 'Spiritual sung with jazz combo and chorus',
+        note: 'Wikipedia gives only 1959; Spotify shows the LP out 1959-06-02, so recorded early 1959. Location is assumed (HiFi Jazz was Los Angeles).',
+        sources: ['https://en.wikipedia.org/wiki/Feelin%27_the_Spirit_(Jimmy_Witherspoon_album)'],
+      },
+      {
         id: 'deep-river--hank-crawford-1982',
         spotifyId: '5WO9g3a1Rn2rtSg07nhHIG',
         performer: 'Hank Crawford',

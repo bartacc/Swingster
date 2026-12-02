@@ -502,6 +502,17 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Louis_and_the_Good_Book'],
       },
       {
+        id: 'sometimes-i-feel-like-a-motherless-child--jimmy-witherspoon-1959',
+        spotifyId: '5ttxmxiFRZ0bMGQcHyCRkq',
+        performer: 'Jimmy Witherspoon with the Randy Van Horn Singers',
+        recorded: '1959',
+        originalRelease: 'Feelin’ the Spirit (HiFi Jazz, 1959)',
+        genre: 'Mainstream jazz',
+        style: 'Spiritual sung with jazz combo and chorus',
+        note: 'Wikipedia gives only 1959; Spotify shows the LP out 1959-06-02, so recorded early 1959. Location is assumed (HiFi Jazz was Los Angeles).',
+        sources: ['https://en.wikipedia.org/wiki/Feelin%27_the_Spirit_(Jimmy_Witherspoon_album)'],
+      },
+      {
         id: 'sometimes-i-feel-like-a-motherless-child--odetta-1960',
         spotifyId: '5wfxKsW5Jg9UcyL2SSs7Hb',
         performer: 'Odetta',

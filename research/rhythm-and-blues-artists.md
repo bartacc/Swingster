@@ -2853,3 +2853,72 @@ Left out:
 - Mood Indigo, Blues in My Heart, Dinah, Somebody Stole My Gal, When You're Smiling, How Come You Do Me Like You Do, Creole Love Song (Brunswick 1931-35): catalog tunes (Creole Love Call counts only if same song) that Cab recorded, but no session date found in the sources reachable (DAHR blocked); not searched.
 - Other 1930s-40s sides (Jitterbug, Kicking the Gong Around, Hi-De-Ho, Jumpin' Jive, Jonah Joins the Cab, Calling All Bars ...) (various): not in catalog
 
+## King Curtis
+
+- MusicBrainz: https://musicbrainz.org/artist/151231cb-fca6-42e0-976a-66b07193d657
+- Notes: Tenor saxophonist (1934-71). Dates from jazzdisco.org's Prestige 1960-62 session pages (Soul Meeting, New Scene, Soul Battle, Old Gold, Doing the Dixie Twist) plus Wikipedia album pages; MusicBrainz recording lists used to find titles. Not covered (dates not found, Spotify not searched): Atco 'Have Tenor Sax, Will Blow' (1959), Everest 'Azure' (1960: Azure, Close Your Eyes, Sweet and Lovely, When I Fall in Love, Misty), Arthur Murray Twist LP (RCA 1961: Honeysuckle Rose?), Capitol 1962-66 and Atco 1966 sides (Moonglow, I Left My Heart in San Francisco, Girl from Ipanema, Shadow of Your Smile, Watermelon Man, Honeysuckle Rose, Jersey Bounce, 12th Street Rag, New Orleans, Birth of the Blues, Sister Sadie). All of those need session dates from a source I could not read.
+- Added: 14 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| What Is This Thing Called Love? | What Is This Thing Called Love | Soul Meeting (Prestige PRLP 7222, 1962) | 1960-09-18 | Soul jazz | `4alkFDfGSGktl87FgrQMLp` | [1](https://www.jazzdisco.org/prestige-records/catalog-7200-series/) [2](https://en.wikipedia.org/wiki/Soul_Meeting_(King_Curtis_album)) |
+| Willow Weep for Me | Willow Weep for Me | The New Scene of King Curtis (New Jazz NJLP 8237, 1960) | 1960-04-21 | Soul jazz | `6lqxdYvv7MnH4OfqxeI27U` | [1](https://www.jazzdisco.org/prestige-records/discography-1960/) [2](https://en.wikipedia.org/wiki/The_New_Scene_of_King_Curtis) |
+| Sweet Georgia Brown | Sweet Georgia Brown | Doing the Dixie Twist (Tru-Sound TRU 15009, 1962) | 1962-02-15 | Soul jazz | `19sPXCm1yBbDzJCr1T5sKA` | [1](https://www.jazzdisco.org/prestige-records/discography-1962/) |
+| St. Louis Blues | St. Louis Blues | Doing the Dixie Twist (Tru-Sound TRU 15009, 1962) | 1962-02-15 | Soul jazz | `1b9Og0f9zewOlU1Ak8CcIo` | [1](https://www.jazzdisco.org/prestige-records/discography-1962/) |
+| Perdido | Perdido | Soul Battle (Prestige PRLP 7223, 1962) | 1960-09-09 | Soul jazz | `5NrwsXhbqfajF2zvbbDUvq` | [1](https://www.jazzdisco.org/prestige-records/catalog-7200-series/) [2](https://en.wikipedia.org/wiki/Soul_Battle) |
+| Basin Street Blues | Basin Street Blues | Doing the Dixie Twist (Tru-Sound TRU 15009, 1962) | 1962-02-15 | Soul jazz | `57QCP80HK3VFGS9Nb1S8ct` | [1](https://www.jazzdisco.org/prestige-records/discography-1962/) |
+| Royal Garden Blues | Royal Garden Blues | Doing the Dixie Twist (Tru-Sound TRU 15009, 1962) | 1962-02-15 | Soul jazz | `4XCihiwTKFm4kmuu4OQtDg` | [1](https://www.jazzdisco.org/prestige-records/discography-1962/) |
+| St. James Infirmary | St. James Infirmary | Doing the Dixie Twist (Tru-Sound TRU 15009, 1962) | 1962-02-15 | Soul jazz | `21ELyukZlURR3XncRjGHY5` | [1](https://www.jazzdisco.org/prestige-records/discography-1962/) |
+| When the Saints Go Marching In | When the Saints Go Marching In | Doing the Dixie Twist (Tru-Sound TRU 15009, 1962) | 1962-02-15 | Soul jazz | `6tJtFItuXU2e593DhWGBiH` | [1](https://www.jazzdisco.org/prestige-records/discography-1962/) |
+| Muskrat Ramble | Muskrat Ramble | Doing the Dixie Twist (Tru-Sound TRU 15009, 1962) | 1962-02-15 | Soul jazz | `0L6qab3LLWGaykNe2hFyue` | [1](https://www.jazzdisco.org/prestige-records/discography-1962/) |
+| Night Train | Night Train | Old Gold (Tru-Sound TRU 15006, 1961) | 1961-09-19 | Soul jazz | `3vbFWZ3NAG7paayyVq9vcU` | [1](https://www.jazzdisco.org/prestige-records/discography-1961/) |
+| Tuxedo Junction | Tuxedo Junction | Old Gold (Tru-Sound TRU 15006, 1961) | 1961-09-19 | Soul jazz | `30PXmBJq7eCaUSIAu56JEm` | [1](https://www.jazzdisco.org/prestige-records/discography-1961/) |
+| Fever (1956; Eddie Cooley, John Davenport | Fever | Old Gold (Tru-Sound TRU 15006, 1961) | 1961-09-19 | Soul jazz | `6umaLvPtH1F16FO8lbpIkh` | [1](https://www.jazzdisco.org/prestige-records/discography-1961/) |
+| So Rare | So Rare | Old Gold (Tru-Sound TRU 15006, 1961) | 1961-09-22 | Soul jazz | `4tylMLgbTjrGRx15WsVkZj` | [1](https://www.jazzdisco.org/prestige-records/discography-1961/) |
+
+Left out:
+
+- All the Way / Harlem Nocturne / Alexander's Ragtime Band: already in catalog
+- Birth of the Blues, Honeysuckle Rose, Jersey Bounce, 12th Street Rag, New Orleans, Moonglow, Sister Sadie, Watermelon Man, Azure, Close Your Eyes, Sweet and Lovely, When I Fall in Love, Misty, I Left My Heart in San Francisco, Somewhere, You Made Me Love You, Moon River, Trouble in Mind, Bill Bailey: catalog tunes by Curtis on other labels/LPs (Atco, Everest, Capitol, RCA); no session date found, not searched
+- Trouble in Mind (Tru-Sound 15001): Arbee Stidham vocal blues session, not found as a King Curtis-led dated take
+- Hot Saxes, Slow Motion, Soft, Honky Tonk, Hucklebuck, etc.: not in catalog
+
+## Jimmy Witherspoon
+
+- MusicBrainz: https://musicbrainz.org/artist/1eaf1688-4f52-49e8-98bc-743828fe3e7e
+- Notes: Blues singer (1920-97). Dates from jazzdisco.org Prestige 1963-65 session pages and Wikipedia (Evenin' Blues, Some of My Best Friends, Feelin' the Spirit); Renaissance month from a web search of album listings. 1940s-50s sides with McShann and the Federal/Chess years were not found as catalog tunes except the two existing 1957 McShann sides (Gee Baby, Until the Real Thing Comes Along). Genre: Prestige blues-with-jazz-combo albums as Rhythm and blues (as the existing 1957 McShann entries), Blues for Easy Livers (standards with a jazz combo) as Vocal jazz, Renaissance/Feelin' the Spirit (HiFi Jazz, jazz all-stars/spirituals) as Mainstream jazz. Gaps: Monterey 1959, Singin' the Blues (World Pacific 1956), Reprise 1961-62, Verve 1966-68 and 1970s albums were not checked for catalog tunes (MusicBrainz titles suggest Lover Come Back to Me, Masquerade Is Over, Lotus Blossom, I Want a Little Girl, Since I Fell for You, Please Send Me Someone to Love, Stormy Monday, Gloomy Sunday may exist but undated).
+- Added: 20 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| St. Louis Blues | St. Louis Blues | At the Renaissance (HiFi Jazz J 426, 1960) | 1959-12 | Mainstream jazz | `6TVSTvYtaEv3LHjzSlc9BQ` | [1](https://www.jazzmusicarchives.com/album/jimmy-witherspoon/at-the-renaissance(live)) [2](https://musicbrainz.org/release-group/6cb6878b-d4d3-41c0-9e0b-d7ba65254b22) |
+| Embraceable You | Embraceable You | Blues for Easy Livers (Prestige PR 7475, 1967) | 1966 (release) | Vocal jazz | `6THHWDwB1p0jgoH6RkNd9w` | [1](https://www.jazzdisco.org/prestige-records/discography-1965/) |
+| I Got It Bad (and That Ain’t Good) | I Got It Bad (And That Ain't Good) | Blues for Easy Livers (Prestige PR 7475, 1967) | 1966 (release) | Vocal jazz | `3kD8oYyj2EEfAXimqwNNQs` | [1](https://www.jazzdisco.org/prestige-records/discography-1965/) |
+| Easy Living | Easy Living | Blues for Easy Livers (Prestige PR 7475, 1967) | 1966 (release) | Vocal jazz | `7jh6g9xfDTNY8r1IWlQueQ` | [1](https://www.jazzdisco.org/prestige-records/discography-1965/) |
+| Blues in the Night | Blues In The Night | Blues for Easy Livers (Prestige PR 7475, 1967) | 1966 (release) | Vocal jazz | `52CkgIwElFPJsVJbRyUMrw` | [1](https://www.jazzdisco.org/prestige-records/discography-1965/) |
+| Trouble in Mind | Trouble In Mind | At the Renaissance (HiFi Jazz J 426, 1960) | 1959-12 | Mainstream jazz | `2CWmcWbUapu4IVN3zFVob9` | [1](https://www.jazzmusicarchives.com/album/jimmy-witherspoon/at-the-renaissance(live)) [2](https://musicbrainz.org/release-group/6cb6878b-d4d3-41c0-9e0b-d7ba65254b22) |
+| Who’s Sorry Now? | Who's Sorry Now | Some of My Best Friends Are the Blues (Prestige PR 7356, 1965) | 1964-07 | Rhythm and blues | `6u8aF37TJgQqRlBFlVeG66` | [1](https://www.jazzdisco.org/prestige-records/discography-1964/) [2](https://en.wikipedia.org/wiki/Some_of_My_Best_Friends_Are_the_Blues) |
+| See See Rider | C. C. Rider | At the Renaissance (HiFi Jazz J 426, 1960) | 1959-12 | Mainstream jazz | `54DBkiY6LfxJakVKNZE0vC` | [1](https://www.jazzmusicarchives.com/album/jimmy-witherspoon/at-the-renaissance(live)) [2](https://musicbrainz.org/release-group/6cb6878b-d4d3-41c0-9e0b-d7ba65254b22) |
+| Sometimes I feel Like a Motherless Child | Sometimes If Feel Like a Motherless Child | Feelin' the Spirit (HiFi Jazz, 1959) | 1959 | Mainstream jazz | `5ttxmxiFRZ0bMGQcHyCRkq` | [1](https://en.wikipedia.org/wiki/Feelin%27_the_Spirit_(Jimmy_Witherspoon_album)) |
+| Nobody Knows the Trouble I’ve Seen | Nobody Knows the Trouble I've Seen | Feelin' the Spirit (HiFi Jazz, 1959) | 1959 | Mainstream jazz | `6HExDgFOF4vwXK6xCwD5yD` | [1](https://en.wikipedia.org/wiki/Feelin%27_the_Spirit_(Jimmy_Witherspoon_album)) |
+| How Long, How Long Blues | How Long - Live | At the Renaissance (HiFi Jazz J 426, 1960) | 1959-12 | Mainstream jazz | `0IC96IDlVPy7w0fOEBh090` | [1](https://www.jazzmusicarchives.com/album/jimmy-witherspoon/at-the-renaissance(live)) [2](https://musicbrainz.org/release-group/6cb6878b-d4d3-41c0-9e0b-d7ba65254b22) |
+| Deep River | Deep River | Feelin' the Spirit (HiFi Jazz, 1959) | 1959 | Mainstream jazz | `4zc4raIxLOD6CDHgE109Km` | [1](https://en.wikipedia.org/wiki/Feelin%27_the_Spirit_(Jimmy_Witherspoon_album)) |
+| P.S. I Love You | P.S. I Love You | Blues for Easy Livers (Prestige PR 7475, 1967) | 1966 (release) | Vocal jazz | `1ul7PHDnzGk4qGUx6YdH7O` | [1](https://www.jazzdisco.org/prestige-records/discography-1965/) |
+| And the Angels Sing | And The Angels Sing | Some of My Best Friends Are the Blues (Prestige PR 7356, 1965) | 1964-07 | Rhythm and blues | `2Vf8TMBnVKwb04CsxOktDD` | [1](https://www.jazzdisco.org/prestige-records/discography-1964/) [2](https://en.wikipedia.org/wiki/Some_of_My_Best_Friends_Are_the_Blues) |
+| Lotus Blossom | Lotus Blossom | Blues for Easy Livers (Prestige PR 7475, 1967) | 1966 (release) | Vocal jazz | `36SpuPs1ibNCZIyZAVpJWW` | [1](https://www.jazzdisco.org/prestige-records/discography-1965/) |
+| Kansas City | Kansas City | Evenin' Blues (Prestige PR 7300, 1964) | 1963-08-15 | Rhythm and blues | `4eREvhFHE6sEgCr84CIye2` | [1](https://www.jazzdisco.org/prestige-records/catalog-7300-series/) [2](https://en.wikipedia.org/wiki/Evenin%27_Blues) |
+| Rocks in My Bed | Rocks In My Bed | Baby, Baby, Baby (Prestige PRLP 7290, 1963) | 1963-05-06 | Rhythm and blues | `4T83VrQVeglC91gZYtDYlu` | [1](https://www.jazzdisco.org/prestige-records/discography-1963/) |
+| You Made Me Love You | You Made Me Love You (I Didn't Want To Do It) | Blues Around the Clock (Prestige PR 7314, 1964) | 1963-11-05 | Rhythm and blues | `6GwuL0v9h6NxAi85lUmVsP` | [1](https://www.jazzdisco.org/prestige-records/catalog-7300-series/) [2](https://en.wikipedia.org/wiki/Jimmy_Witherspoon) |
+| Every Day I Have the Blues | Every Day I Have the Blues | At the Renaissance (HiFi Jazz J 426, 1960) | 1959-12 | Mainstream jazz | `0eViCDATEo7Mw4hdpcwGmy` | [1](https://www.jazzmusicarchives.com/album/jimmy-witherspoon/at-the-renaissance(live)) [2](https://musicbrainz.org/release-group/6cb6878b-d4d3-41c0-9e0b-d7ba65254b22) |
+| Nobody Knows You When You’re Down and Out | Nobody Knows You When You're Down And Out | Blue Spoon (Prestige PR 7327, 1964) | 1964-02-20 | Rhythm and blues | `0Y2mQjQOnueaDxe4A6wmcT` | [1](https://www.jazzdisco.org/prestige-records/discography-1964/) |
+
+Left out:
+
+- Gee Baby, Ain't I Good to You (Blues for Easy Livers): no Spotify match from that album
+- Travelin' Light (Blues for Easy Livers): no Spotify match from that album
+- Trouble in Mind (Blues for Easy Livers, 1965): no Spotify match from that album (other Spotify Trouble in Mind tracks are different sessions)
+- Gee Baby / Until the Real Thing Comes Along (1957 McShann): already in catalog
+- Kansas City (Renaissance, 'Goin' to Kansas City'): possibly a different tune from Leiber-Stoller; not added
+- Amazing Grace, Just a Closer Walk with Thee, Careless Love (MusicBrainz 1957-59 items): no album/session source found, undated
+- Lover Come Back to Me, Masquerade Is Over, Stormy Monday, Since I Fell for You, Please Send Me Someone to Love, I Want a Little Girl, Gloomy Sunday, What a Wonderful World, Everything but You etc.: MusicBrainz titles of uncertain session; not dated, not searched
+
