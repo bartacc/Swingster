@@ -134,6 +134,18 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000214158'],
       },
       {
+        id: 'lazy-river--julia-lee-1951',
+        spotifyId: '6DVzohHyzeAIDHiho2nQX0',
+        performer: 'Julia Lee and Her Boy Friends',
+        personnel: 'Julia Lee, piano, vocal; Claiborne Graves, tenor sax; others',
+        recorded: '1951-07-14',
+        originalRelease: 'Capitol, 1951',
+        genre: 'Jump blues',
+        style: 'Up-tempo jive vocal',
+        note: 'Session of 14 July 1951 (Marv Goldberg). Spotify copies 2:24-2:26; short 78 length plausible.',
+        sources: ['https://www.uncamarvy.com/JuliaLee/julialee.html'],
+      },
+      {
         id: 'lazy-river--louis-prima-1959',
         spotifyId: '26feoXbsEjnLfHirBRDYEp',
         performer: 'Louis Prima, Sam Butera and The Witnesses',

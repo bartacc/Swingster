@@ -211,6 +211,18 @@ export const songs: Song[] = [
         sources: ['https://www.classicjazzstandards.com/songs/basin-street-blues/'],
       },
       {
+        id: 'basin-street-blues--pete-johnson-1954',
+        spotifyId: '1G73ztfmVgaAk6zr1uJUl3',
+        performer: 'Pete Johnson',
+        recorded: '1954',
+        location: 'St. Louis',
+        originalRelease: 'Document DOCD-1017 (1999 first issue of the private party recordings)',
+        genre: 'Mainstream jazz',
+        style: 'Solo boogie-woogie/swing piano, live at private parties (Circus Lounge, Forest Park Hotel, St. Louis)',
+        note: 'Live party recording from the two 1954 parties (30 July and 1 August); the single-track date is not documented, so recorded is 1954. Length 3:11; short, rough-sounding performance.',
+        sources: ['https://thedocumentrecordsstore.com/product/docd-1017/', 'https://musicbrainz.org/artist/017869f9-5103-409d-b6e5-917c0433c68c'],
+      },
+      {
         id: 'basin-street-blues--louis-prima-1956',
         spotifyId: '3jCLGbY1yiTKGyDztuHc2j',
         performer: 'Louis Prima, Keely Smith, Sam Butera and The Witnesses',

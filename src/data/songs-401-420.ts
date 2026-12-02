@@ -1030,6 +1030,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Trouble_in_Mind_(song)'],
       },
       {
+        id: 'trouble-in-mind--julia-lee-1944',
+        spotifyId: '4QLi7oDZ604cbY0WA8QpST',
+        performer: 'Jay McShann’s Kansas City Stompers featuring Julia Lee',
+        personnel: 'Jay McShann, piano; Oliver Todd, trumpet; Tommy Douglas, alto sax; Claiborne Graves, tenor sax; Efferge Ware, guitar; Walter Page, bass; Baby Lovett, drums; Julia Lee, vocal',
+        recorded: '1944-11-01',
+        originalRelease: 'Capitol 10030 (1944/45, History of Jazz album 1945)',
+        genre: 'Rhythm and blues',
+        style: 'Slow blues vocal with a Kansas City swing combo',
+        note: 'Capitol session of 1 November 1944 (Marv Goldberg). Credited to McShann on the original issue. Spotify length 2:55 (other copies 2:48-2:50).',
+        sources: ['https://www.uncamarvy.com/JuliaLee/julialee.html'],
+      },
+      {
         id: 'trouble-in-mind--dinah-washington-1952',
         spotifyId: '0kSt0BMd5lVoreucPed50s',
         performer: 'Dinah Washington',

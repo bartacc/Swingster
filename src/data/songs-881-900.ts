@@ -486,6 +486,18 @@ export const songs: Song[] = [
     sources: [jsrc('lotusblossom')],
     recordings: [
       {
+        id: 'lotus-blossom--julia-lee-1945',
+        spotifyId: '4EWBSgkA244sKrChuapKTY',
+        performer: 'Julia Lee with Tommy Douglas’ Orchestra',
+        personnel: 'Julia Lee, piano, vocal; Tommy Douglas, alto sax, clarinet; Freddie Culliver, tenor sax; Harry Ferguson, tenor sax; Clarence Davis, trumpet; Efferge Ware, guitar; Ben Curtis, bass; Baby Lovett, drums',
+        recorded: '1945',
+        originalRelease: 'Premier, November 1945 (reissued Mercury 1946)',
+        genre: 'Rhythm and blues',
+        style: 'Slow marijuana-themed blues vocal',
+        note: 'Premier session "summer 1945" (St. Louis label), so recorded is just 1945. Her 14 Nov 1947 Capitol remake exists and was not used.',
+        sources: ['https://www.uncamarvy.com/JuliaLee/julialee.html'],
+      },
+      {
         id: 'lotus-blossom--johnny-hodges-1959',
         spotifyId: '1Infcu25nSPTKWehHkH2VF',
         performer: 'Johnny Hodges',
@@ -1667,6 +1679,19 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Big band vocal',
         sources: ['https://en.wikipedia.org/wiki/The_Glory_of_Love_(Benny_Goodman_song)', 'https://adp.library.ucsb.edu/index.php/matrix/refer/200023520'],
+      },
+      {
+        id: 'the-glory-of-love--julia-lee-1947',
+        spotifyId: '0vCI7MIWnfT9TCcbZhDnTL',
+        performer: 'Julia Lee and Her Boy Friends',
+        personnel: 'Julia Lee, piano, vocal; Dave Cavanaugh, tenor sax; Jack Marshall, guitar; Charlie Drayton, bass; Baby Lovett, drums',
+        recorded: '1947-11-14',
+        location: 'Los Angeles',
+        originalRelease: 'Capitol, 1948',
+        genre: 'Rhythm and blues',
+        style: 'Blues-ballad vocal with a small combo',
+        note: 'Session of 14 November 1947 (Marv Goldberg). Spotify length 2:51-2:52.',
+        sources: ['https://www.uncamarvy.com/JuliaLee/julialee.html'],
       },
       {
         id: 'the-glory-of-love--the-five-keys-1951',

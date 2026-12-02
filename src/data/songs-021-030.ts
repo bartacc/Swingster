@@ -1352,6 +1352,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/nat-king-cole/discography/'],
       },
       {
+        id: 'these-foolish-things--tab-smith-1952',
+        spotifyId: '5p4iN3cxKnPiDQ4QUIEMud',
+        performer: 'Tab Smith and His Orchestra',
+        recorded: '1952-06-11',
+        location: 'Chicago',
+        originalRelease: 'United 140 (1953)',
+        genre: 'Rhythm and blues',
+        style: 'R&B alto ballad feature ("His Fabulous Alto")',
+        note: 'Matrix 1120. Date from the United discography.',
+        sources: ['https://campber.people.clemson.edu/unitedstates.html'],
+      },
+      {
         id: 'these-foolish-things--lester-young-oscar-peterson-1952',
         spotifyId: '07l1kkIQkfNlCmVwMC4GD0',
         performer: 'Lester Young with the Oscar Peterson Trio',

@@ -1098,6 +1098,16 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000291246', 'https://www.jazzstandards.com/compositions-2/margie.htm'],
       },
       {
+        id: 'margie--pete-johnson-1947',
+        spotifyId: '53plAPlVHE8Qwm9nqQSG2L',
+        performer: 'Pete Johnson',
+        recorded: '1947-04-18',
+        genre: 'Swing',
+        style: 'Boogie-woogie piano with small combo, Los Angeles 1947',
+        note: 'Date from the Classics label on Spotify (04-18-47). Personnel and original label not verified. Length 3:04 (other copies 3:02-3:05).',
+        sources: ['https://musicbrainz.org/artist/017869f9-5103-409d-b6e5-917c0433c68c'],
+      },
+      {
         id: 'margie--louis-armstrong-1954',
         spotifyId: '2vrryd36bX50tKxdU4jjxg',
         performer: 'Louis Armstrong and His All-Stars',

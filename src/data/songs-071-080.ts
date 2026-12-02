@@ -99,6 +99,18 @@ export const songs: Song[] = [
         sources: [CJS('all-of-me')],
       },
       {
+        id: 'all-of-me--pete-johnson-1954',
+        spotifyId: '2ClUvTjb9u8lcnjW0qSXNs',
+        performer: 'Pete Johnson',
+        recorded: '1954',
+        location: 'St. Louis',
+        originalRelease: 'Document DOCD-1017 (1999 first issue of the private party recordings)',
+        genre: 'Mainstream jazz',
+        style: 'Solo boogie-woogie/swing piano, live at private parties (Circus Lounge, Forest Park Hotel, St. Louis)',
+        note: 'Live party recording from the two 1954 parties (30 July and 1 August); the single-track date is not documented, so recorded is 1954. Length 2:25; short, rough-sounding performance.',
+        sources: ['https://thedocumentrecordsstore.com/product/docd-1017/', 'https://musicbrainz.org/artist/017869f9-5103-409d-b6e5-917c0433c68c'],
+      },
+      {
         id: 'all-of-me--frank-sinatra-1954',
         spotifyId: '1GLA53wyoybkJIQPLJR1Ml',
         performer: 'Frank Sinatra with Nelson Riddle and His Orchestra',

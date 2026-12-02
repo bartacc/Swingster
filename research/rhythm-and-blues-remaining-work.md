@@ -12,12 +12,11 @@ was left out per artist. When an artist is complete, its leftover "not searched"
   Hank Crawford, David "Fathead" Newman, Lionel Hampton, Bill Doggett, Sam "The Man" Taylor,
   Eddie "Cleanhead" Vinson, Stanley Turrentine, Tiny Grimes, Nat King Cole Trio, Nellie Lutcher,
   Ruth Brown, Dinah Washington, Lou Donaldson, Ike Quebec, Hadda Brooks, Big Maybelle,
-  Cootie Williams, Cab Calloway, King Curtis, Jimmy Witherspoon.
+  Cootie Williams, Cab Calloway, King Curtis, Jimmy Witherspoon, Erskine Hawkins, Pete Johnson, Tab Smith, Julia Lee.
 
 ## Left to do
 
-1. **In progress:** Charles Brown, Etta James, Sil Austin, Slim Gaillard, Erskine Hawkins, Pete Johnson, Tab Smith,
-   Julia Lee.
+1. **In progress:** Charles Brown, Etta James, Sil Austin, Slim Gaillard.
 2. **The remaining further artists** from "Artists to add next", in priority order:
    The Medium list from Johnny Moore's Three Blazers on (Three Blazers, Big Bad Voodoo Daddy, Royal Crown Revue, …), then the Low list and the
    not-scanned four (Wild Bill Davis, The Orioles, Little Jimmy Scott, The Mighty Blue Kings).

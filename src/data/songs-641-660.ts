@@ -407,6 +407,19 @@ export const songs: Song[] = [
     ],
     recordings: [
       {
+        id: 'under-a-blanket-of-blue--tab-smith-1951',
+        spotifyId: '6tl8Fnvb97Wy4gxNyCNZxE',
+        performer: 'Tab Smith and His Orchestra',
+        personnel: 'Tab Smith, alto sax; Sonny Cohn, trumpet; Leon Washington, tenor sax; Teddy Brannon, piano; Wilfred Middlebrooks, bass; Walter Johnson, drums',
+        recorded: '1951-10-24',
+        location: 'Chicago',
+        originalRelease: 'United 115 (1951)',
+        genre: 'Rhythm and blues',
+        style: 'R&B alto ballad feature ("His Fabulous Alto")',
+        note: 'Listed as "A Blanket of Blue" (United 115); taken to be the same song as Under a Blanket of Blue. Spotify also has a 3:09 "Under a Blanket of Blues" (Ace High 2014) of uncertain take; the 3:22 copy chosen.',
+        sources: ['https://campber.people.clemson.edu/unitedstates.html'],
+      },
+      {
         id: 'under-a-blanket-of-blue--tatum-carter-bellson-1954',
         spotifyId: '3rIZ4UOMrOTfwhlUH54nmq',
         performer: 'Art Tatum, Benny Carter and Louie Bellson',

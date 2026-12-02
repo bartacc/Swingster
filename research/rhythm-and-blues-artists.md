@@ -2922,3 +2922,106 @@ Left out:
 - Amazing Grace, Just a Closer Walk with Thee, Careless Love (MusicBrainz 1957-59 items): no album/session source found, undated
 - Lover Come Back to Me, Masquerade Is Over, Stormy Monday, Since I Fell for You, Please Send Me Someone to Love, I Want a Little Girl, Gloomy Sunday, What a Wonderful World, Everything but You etc.: MusicBrainz titles of uncertain session; not dated, not searched
 
+## Erskine Hawkins
+
+- MusicBrainz: https://musicbrainz.org/artist/5c2c3f4b-fc35-4851-971b-6baa5c114da0
+- Notes: Trumpeter-bandleader ('Bama State Collegians, Vocalion 1936-38, Bluebird/RCA Victor 1938-50, later King/Coral). Catalog already holds six Hawkins recordings (Wrap Your Troubles in Dreams 1941, Cherry and Tuxedo Junction 1939, I Can't Escape from You 1936, Five O'Clock Whistle and After Hours 1940), not re-added. Used the honkingduck.com discography (59 titles, partial dates) plus Spotify's Classics 'Complete Jazz Series' dated track labels for session dates; DAHR was blocked (403) and jazzdisco has no Hawkins page. Two new dated catalog tunes found and matched. Other Hawkins sides (Tippin' In, Gabriel Meets the Duke, Caldonia, Raid the Joint, ...) are not in the catalog.
+- Added: 2 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Somebody Loves Me | Somebody Loves Me (11-09-46) | RCA Victor 20-2383, 1947 | 1946-11-09 | Swing | `7c8atQEGyfTVNWI2Dlj3np` | [1](http://honkingduck.com/discography/artist/erskine_hawkins) |
+| Weary Blues | Weary Blues (09-12-38) | Bluebird, 1938 | 1938-09-12 | Swing | `2sjI7dJ7shHaVmNTGFKKEx` | [1](http://honkingduck.com/discography/artist/erskine_hawkins) [2](https://adp.library.ucsb.edu/index.php/mastertalent/detail/103922/Hawkins_Erskine) |
+
+Left out:
+
+- The Way You Look Tonight (King 4597 (c. 1951-52)): no session date found and no Hawkins track on Spotify
+- Tuxedo Junction (Coral 60361), Cherry etc. remakes (Coral): remakes; catalog already has the 1939 originals
+- Tippin' In, Caldonia, Raid the Joint, Gabriel Meets the Duke, Down Hole Jump, Bear Mash Blues, Tennessee Waltz, Drifting Along, Feelin' Low, ...: not in catalog
+- Stompin' at the Savoy / Dear Old Southland / Jersey Bounce / Rose Room: no Hawkins recording found in the discographies read
+
+## Pete Johnson
+
+- MusicBrainz: https://musicbrainz.org/artist/017869f9-5103-409d-b6e5-917c0433c68c
+- Notes: Kansas City boogie-woogie pianist (1904-67). Catalog already has Roll 'Em Pete (Johnson/Turner 1938, plus Turner's 1956 sides on which Johnson plays), not re-added. MusicBrainz recordings (many compilation entries) were screened against the catalog, session dates from Classics labels on Spotify (Margie), MusicBrainz recording relationships (St. Louis Blues trio takes) and the Document Records booklet notes (1954 parties). jazzdisco/DAHR had no usable Johnson page. Unresolved: tune-level dates for the 1954 party tracks, and the other Johnson 1947-49 Classics tunes.
+- Added: 9 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Honeysuckle Rose | Honeysuckle Rose | Document DOCD-1017 (1999 first issue of the private party recordings) | 1954 | Mainstream jazz | `5B4vOe2BQTDovkV2r3jvcY` | [1](https://thedocumentrecordsstore.com/product/docd-1017/) [2](https://musicbrainz.org/artist/017869f9-5103-409d-b6e5-917c0433c68c) |
+| St. Louis Blues | St. Louis Blues | Boogie Woogie Trio session (1944) | 1944-05-10 | Swing | `7aSMO4jifKvsnWdVRWfvNy` | [1](https://musicbrainz.org/release/be4f8242-659a-4732-acbc-8904f8e9f626) |
+| St. Louis Blues | St. Louis Blues | Document DOCD-1017 (1999 first issue of the private party recordings) | 1954 | Mainstream jazz | `19fdVcTzVPtG6PwOxq2yOP` | [1](https://thedocumentrecordsstore.com/product/docd-1017/) [2](https://musicbrainz.org/artist/017869f9-5103-409d-b6e5-917c0433c68c) |
+| Perdido | Perdido | Document DOCD-1017 (1999 first issue of the private party recordings) | 1954 | Mainstream jazz | `6s9tdjLlsPJLEftTGc14V1` | [1](https://thedocumentrecordsstore.com/product/docd-1017/) [2](https://musicbrainz.org/artist/017869f9-5103-409d-b6e5-917c0433c68c) |
+| All of Me | All of Me | Document DOCD-1017 (1999 first issue of the private party recordings) | 1954 | Mainstream jazz | `2ClUvTjb9u8lcnjW0qSXNs` | [1](https://thedocumentrecordsstore.com/product/docd-1017/) [2](https://musicbrainz.org/artist/017869f9-5103-409d-b6e5-917c0433c68c) |
+| C Jam Blues | C Jam Blues | Document DOCD-1017 (1999 first issue of the private party recordings) | 1954 | Mainstream jazz | `7rE82bKSx23V9RH2b4QFx0` | [1](https://thedocumentrecordsstore.com/product/docd-1017/) [2](https://musicbrainz.org/artist/017869f9-5103-409d-b6e5-917c0433c68c) |
+| Basin Street Blues | Basin Street Blues | Document DOCD-1017 (1999 first issue of the private party recordings) | 1954 | Mainstream jazz | `1G73ztfmVgaAk6zr1uJUl3` | [1](https://thedocumentrecordsstore.com/product/docd-1017/) [2](https://musicbrainz.org/artist/017869f9-5103-409d-b6e5-917c0433c68c) |
+| Margie | Margie (04-18-47) | 1947 Los Angeles sides (label unconfirmed) | 1947-04-18 | Swing | `53plAPlVHE8Qwm9nqQSG2L` | [1](https://musicbrainz.org/artist/017869f9-5103-409d-b6e5-917c0433c68c) |
+| 12th Street Rag | 12th Street Rag | Document DOCD-1017 (1999 first issue of the private party recordings) | 1954 | Mainstream jazz | `0mp5RU0uIjZ8YpWlG6zBgQ` | [1](https://thedocumentrecordsstore.com/product/docd-1017/) [2](https://musicbrainz.org/artist/017869f9-5103-409d-b6e5-917c0433c68c) |
+
+Left out:
+
+- Stardust (St. Louis Parties 1954): fragment (1:47)
+- Sweet Lorraine (St. Louis Parties 1954): fragment (0:59)
+- Rosetta (St. Louis Parties 1954): fragment (1:30)
+- Roll 'Em Pete: duplicate: 1938-12-30 session already in catalog
+- Body and Soul, Sunny Side of the Street, Stompin' at the Savoy, Wrap Your Troubles in Dreams (MB 1977 live items): undated live/radio items, no confident Spotify match
+- St. Louis Blues (1939-10-21, 1947-12-27, 1953-09-12 takes): other takes of the same tune; only the 1944 trio take was matched by length
+- Boogie-woogie originals (Blues on the Downbeat, Death Ray Boogie, Barrelhouse Boogie, Cherry Red, ...): not in catalog
+
+## Tab Smith
+
+- MusicBrainz: https://musicbrainz.org/artist/322c0da1-fcff-47c3-bf5a-1aef63805173
+- Notes: Alto saxophonist Talmadge 'Tab' Smith (1909-71), Johnny Hodges-style ballad specialist; United Records, Chicago, 1951-57 (the catalog's only existing Smith item is as a sideman on Billie Holiday's 1939 Some Other Spring, not re-added). Dates are exact session dates from the Campbell/Pruter/Kelly United and States labels discography (Parts I and II); Spotify tracks are Delmark reissue copies of the original takes (Jump Time, Ace High, Top 'N' Bottom, Crazy Walk). Because of You, Boogie Joogie, Jump Time, Strange etc. are not in the catalog. Personnel for sessions where the source says 'same lineup' or is unclear is given as far as known; some sessions have no personnel.
+- Added: 16 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Star Dust | Stardust | unissued until Delmark CD DE-555 | 1957-05-23 | Rhythm and blues | `3OFZWYDiMQQKfuGt205T2J` | [1](https://campber.people.clemson.edu/unitedstates2.html) |
+| These Foolish Things | These Foolish Things | United 140 (1953) | 1952-06-11 | Rhythm and blues | `5p4iN3cxKnPiDQ4QUIEMud` | [1](https://campber.people.clemson.edu/unitedstates.html) |
+| On the Sunny Side of the Street | Sunny Side Of The Street | United 124 (1952) | 1952-06-11 | Rhythm and blues | `1IYJlBN1TynZoQQuWbMjV9` | [1](https://campber.people.clemson.edu/unitedstates.html) |
+| Pennies from Heaven | Pennies from Heaven | unissued until Delmark CD DD-455 | 1953-04-23 | Rhythm and blues | `7q3av1ClXwczs8dNmTIhuU` | [1](https://campber.people.clemson.edu/unitedstates.html) |
+| Don’t Get Around Much Anymore | Don't Get Around Much Anymore | unissued until Delmark CD DE-499 (1997) | 1953-11-17 | Rhythm and blues | `5F6m2fEtMRpNKvbKPzjDUf` | [1](https://campber.people.clemson.edu/unitedstates.html) |
+| Imagination | Imagination | unissued until Delmark CD DE-499 (1997) | 1953-11-17 | Rhythm and blues | `7lBeSonpANoCaXeolYUKCN` | [1](https://campber.people.clemson.edu/unitedstates.html) |
+| My Ideal | My Ideal | unissued until Delmark CD DE-499 (1997) | 1954-01-24 | Rhythm and blues | `0NJDeRMK1JleU1DMdxDeFE` | [1](https://campber.people.clemson.edu/unitedstates2.html) |
+| Don’t Take Your Love from Me | Don't Take Your Love From Me | unissued until Delmark CD DE-499 (1997) | 1953-11-17 | Rhythm and blues | `0kS7EdQRXAkcl96xnWGjeL` | [1](https://campber.people.clemson.edu/unitedstates.html) |
+| This Love of Mine | This Love Of Mine | United 162 (1953) | 1952-02-26 | Rhythm and blues | `2aGR8axyheCiaOUqawlmjU` | [1](https://campber.people.clemson.edu/unitedstates.html) |
+| Cherry | Cherry | United 153 (1953) | 1953-04-23 | Rhythm and blues | `4nwA3zniPZs6s4C0PuyvEC` | [1](https://campber.people.clemson.edu/unitedstates.html) |
+| ’Tis Autumn | Tis Autumn | unissued until Delmark CD DD-455 | 1952-02-26 | Rhythm and blues | `4eHfEIqoBejfzD8ZfT2bKy` | [1](https://campber.people.clemson.edu/unitedstates.html) |
+| Under a Blanket of Blue | Under A Blanket Of Blue | United 115 (1951) | 1951-10-24 | Rhythm and blues | `6tl8Fnvb97Wy4gxNyCNZxE` | [1](https://campber.people.clemson.edu/unitedstates.html) |
+| In a Little Spanish Town | In A Little Spanish Town | United 184 (1954) | 1954-08-26 | Rhythm and blues | `5a33IU9A6GvrId8vmwT0CO` | [1](https://campber.people.clemson.edu/unitedstates2.html) |
+| Prisoner of Love | Prisoner Of Love | unissued until Delmark CD DE-499 (1997) | 1954-06-24 | Rhythm and blues | `77IEAC9kmRlE0Om7dlGzqy` | [1](https://campber.people.clemson.edu/unitedstates2.html) |
+| Cottage for Sale | Cottage For Sale | United 187 (1955) | 1952-02-26 | Rhythm and blues | `5BXwTRaipf2Wyh07QarqwD` | [1](https://campber.people.clemson.edu/unitedstates.html) |
+| All My Life | All My Life | United 162 (1953) | 1952-02-26 | Rhythm and blues | `38CQyLP7hY5ZVW6yQPBAa5` | [1](https://campber.people.clemson.edu/unitedstates.html) |
+
+Left out:
+
+- Body and Soul: no dated United session found (MusicBrainz 1975 item is a different recording)
+- Because of You, Hands Across the Table, Boogie Joogie, Cuban Boogie, Seven Up, Jump Time, Strange, Ace High, Red Hot and Blue, ...: not in catalog
+
+## Julia Lee
+
+- MusicBrainz: https://musicbrainz.org/artist/7bda2ee0-b0bc-4a1e-acb0-154a8e80f747
+- Notes: Kansas City singer-pianist (1902-58): Capitol 1944-52 'Americana' series. Dates from Marv Goldberg's R&B Notebooks session list (julialee.html) and Classics date labels on Spotify. Genres: pre-1949 slow blues sides put in Rhythm and blues as blues-based vocals, upbeat/jive sides as Jump blues; judgment calls. Some personnel listings are partial.
+- Added: 10 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| When Your Lover Has Gone | When Your Lover Has Gone | Capitol, 1949 | 1949-04-24 | Jump blues | `79XlbjG42EbxdAmmxv6DN0` | [1](https://www.uncamarvy.com/JuliaLee/julialee.html) |
+| When You’re Smiling | When You'Re Smiling (06-18-47) | Capitol 40049, January 1948 | 1947-06-18 | Jump blues | `3KHp2boJXbRwuCW1e7XfgJ` | [1](https://www.uncamarvy.com/JuliaLee/julialee.html) |
+| Until the Real Thing Comes Along | Until The Real Thing Comes Along | Capitol, June 1948 | 1947-11-13 | Jump blues | `56vpRzUJQbxDCTWGJfkmc8` | [1](https://www.uncamarvy.com/JuliaLee/julialee.html) |
+| Trouble in Mind | Trouble in Mind | Capitol 10030 (1944/45, History of Jazz album 1945) | 1944-11-01 | Rhythm and blues | `4QLi7oDZ604cbY0WA8QpST` | [1](https://www.uncamarvy.com/JuliaLee/julialee.html) |
+| Goin’ to Chicago Blues | Goin' to Chicago Blues - Remastered | Capitol 2203, August 1952 | 1952-07-02 | Rhythm and blues | `3fqkGCWqivAaOcIdOBKcQo` | [1](https://www.uncamarvy.com/JuliaLee/julialee.html) |
+| When a Woman Loves a Man | When A Woman Loves A Man (O8-23-46) | Capitol 276, 1946 | 1946-08-23 | Rhythm and blues | `6W6rrkZpXOAwrntDQ8Ongv` | [1](https://www.uncamarvy.com/JuliaLee/julialee.html) |
+| Lazy River | Lazy River | Capitol, 1951 | 1951-07-14 | Jump blues | `6DVzohHyzeAIDHiho2nQX0` | [1](https://www.uncamarvy.com/JuliaLee/julialee.html) |
+| Lotus Blossom | Lotus Blossom | Premier, November 1945 (reissued Mercury 1946) | 1945 | Rhythm and blues | `4EWBSgkA244sKrChuapKTY` | [1](https://www.uncamarvy.com/JuliaLee/julialee.html) |
+| The Glory of Love | The Glory Of Love | Capitol, 1948 | 1947-11-14 | Rhythm and blues | `0vCI7MIWnfT9TCcbZhDnTL` | [1](https://www.uncamarvy.com/JuliaLee/julialee.html) |
+| Nobody Knows You When You’re Down and Out | Nobody'S Knows You When You'Re Down And Out (06-11-47) | Capitol, 1947 | 1947-06-11 | Rhythm and blues | `1bOzpZdyq2UHdqfgQdjpnU` | [1](https://www.uncamarvy.com/JuliaLee/julialee.html) |
+
+Left out:
+
+- Some of These Days: only an unreleased c. 1946 KC rehearsal; undated
+- St. Louis Blues: only an unreleased KC rehearsal; undated
+- St. James Infirmary: 1929 George E. Lee Orchestra with George Lee vocal, not Julia Lee; not searched
+- Lotus Blossom (Capitol 1947-11-14 remake): Premier 1945 original used instead; Capitol Spotify copies not clearly identifiable (3:15-3:22)
+- Snatch and Grab It, King Size Papa, Gotta Gimme Whatcha Got, Spinach Song, Ugly Papa, Don't Come Too Soon, ...: not in catalog
+

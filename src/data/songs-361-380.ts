@@ -1952,6 +1952,18 @@ export const songs: Song[] = [
         sources: ['https://patsyclinediscography.com/margaretwhiting/margaret-whiting-capitol-1942-1949.php'],
       },
       {
+        id: 'my-ideal--tab-smith-1954',
+        spotifyId: '0NJDeRMK1JleU1DMdxDeFE',
+        performer: 'Tab Smith and His Orchestra',
+        recorded: '1954-01-24',
+        location: 'Chicago',
+        originalRelease: 'unissued until Delmark CD DE-499 (1997)',
+        genre: 'Rhythm and blues',
+        style: 'R&B alto ballad feature ("His Fabulous Alto")',
+        note: 'Unissued at the time (matrix 1425). Date from the 1954-57 United discography.',
+        sources: ['https://campber.people.clemson.edu/unitedstates2.html'],
+      },
+      {
         id: 'my-ideal--dinah-washington-1956',
         spotifyId: '5yI4U78omN1Cvo9WZfCllQ',
         performer: 'Dinah Washington',
