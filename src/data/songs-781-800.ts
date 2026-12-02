@@ -464,6 +464,17 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/riverside-records/discography-1958/#580507'],
       },
       {
+        id: 'trust-in-me--etta-james-1960',
+        spotifyId: '5Zu9mG353GB3p26t7M5AmR',
+        performer: 'Etta James',
+        recorded: '1960',
+        originalRelease: 'Argo, 1960',
+        genre: 'Rhythm and blues',
+        style: 'Orchestral R&B ballad',
+        note: 'Same At Last! sessions as the existing 1960 entries; exact date not found.',
+        sources: ['https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90', 'https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers', 'https://en.wikipedia.org/wiki/Blue_Gardenia_(album)'],
+      },
+      {
         id: 'trust-in-me--dinah-washington-1961',
         spotifyId: '5azlUiSEuQeRGUGNzH83VN',
         performer: 'Dinah Washington',

@@ -1368,6 +1368,18 @@ export const songs: Song[] = [
         note: 'No session date was found, so the album year is given.',
         sources: ['https://en.wikipedia.org/wiki/You%27ll_Never_Know'],
       },
+      {
+        id: 'youll-never-know--charles-brown-1998',
+        spotifyId: '7uFAH6t4xEEY2quI3XqVrM',
+        performer: 'Charles Brown',
+        recorded: '1998',
+        dateIsRelease: true,
+        originalRelease: 'Gitanes/Verve CD, 1998',
+        genre: 'Rhythm and blues',
+        style: 'Late-career R&B / blues ballad with piano and small band',
+        note: 'Session date not found; album release year.',
+        sources: ['https://en.wikipedia.org/wiki/Charles_Brown_(musician)', 'https://bsnpubs.com/aladdin/aladdinsingles.html', 'https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93'],
+      },
     ],
   },
 

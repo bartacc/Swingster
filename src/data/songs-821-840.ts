@@ -991,6 +991,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Boss_Soul!'],
       },
       {
+        id: 'dont-go-to-strangers--etta-james-1995',
+        spotifyId: '33k8NQGdoLsrnH6hur3JQk',
+        performer: 'Etta James',
+        recorded: '1995-05-09',
+        dateIsRelease: true,
+        originalRelease: 'Private Music, 1995',
+        genre: 'Vocal jazz',
+        style: 'Standards with jazz quintet',
+        note: 'Session date not found; release date used.',
+        sources: ['https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90', 'https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers', 'https://en.wikipedia.org/wiki/Blue_Gardenia_(album)'],
+      },
+      {
         id: 'dont-go-to-strangers--gordon-webster-2007',
         spotifyId: '0NVEKL7tPmgs7ZhJsKGCX5',
         performer: 'Gordon Webster',

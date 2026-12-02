@@ -501,6 +501,18 @@ export const songs: Song[] = [
         note: 'Sessions 1980-09-03 and 09-04. On Spotify it is Winter Moon (remastered), 5:49.',
         sources: ['https://en.wikipedia.org/wiki/Winter_Moon_(Art_Pepper_album)'],
       },
+      {
+        id: 'when-the-sun-comes-out--charles-brown-1990',
+        spotifyId: '6UXlwxGDYrZ2aGpKoVUI3J',
+        performer: 'Charles Brown',
+        recorded: '1990',
+        dateIsRelease: true,
+        originalRelease: 'Bullseye Blues CD, 1990',
+        genre: 'Rhythm and blues',
+        style: 'Late-career R&B / blues ballad with piano and small band',
+        note: 'Session date not found; album release year.',
+        sources: ['https://en.wikipedia.org/wiki/Charles_Brown_(musician)', 'https://bsnpubs.com/aladdin/aladdinsingles.html', 'https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93'],
+      },
     ],
   },
 

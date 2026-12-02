@@ -285,6 +285,17 @@ export const songs: Song[] = [
         sources: ['https://musicbrainz.org/work/5e66dc31-15fe-3c1b-a5ae-44ac512673b1'],
       },
       {
+        id: 'chinatown-my-chinatown--slim-and-slam-1938',
+        spotifyId: '3nlzNGbw2Q5Aui87eI6dKE',
+        performer: 'Slim and Slam',
+        recorded: '1938-02-17',
+        originalRelease: 'Vocalion, 1938',
+        genre: 'Swing',
+        style: 'Slim & Slam jive duo with rhythm section',
+        note: 'Date 1938-02-17 is from MusicBrainz recording data (secondary); length 2:38 vs 2:39 original.',
+        sources: ['https://musicbrainz.org/artist/48b82408-3db2-4a96-bd97-129fbdeddfc4', 'https://musicbrainz.org/work/5e66dc31-15fe-3c1b-a5ae-44ac512673b1'],
+      },
+      {
         id: 'chinatown-my-chinatown--ory-1949',
         spotifyId: '4l3IlmBAAFao2gX31cOJA5',
         performer: 'Kid Ory',

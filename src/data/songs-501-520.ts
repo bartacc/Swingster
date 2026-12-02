@@ -548,6 +548,18 @@ export const songs: Song[] = [
         note: 'Nine-minute guitar treatment, 9:01.',
         sources: ['https://en.wikipedia.org/wiki/Feelin%27_the_Spirit'],
       },
+      {
+        id: 'sometimes-i-feel-like-a-motherless-child--charles-brown-1998',
+        spotifyId: '57wfswRf3wTSRIDkIxQKQn',
+        performer: 'Charles Brown',
+        recorded: '1998',
+        dateIsRelease: true,
+        originalRelease: 'Gitanes/Verve CD, 1998',
+        genre: 'Rhythm and blues',
+        style: 'Late-career R&B / blues ballad with piano and small band',
+        note: 'Session date not found; album release year.',
+        sources: ['https://en.wikipedia.org/wiki/Charles_Brown_(musician)', 'https://bsnpubs.com/aladdin/aladdinsingles.html', 'https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93'],
+      },
     ],
   },
 

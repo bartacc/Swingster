@@ -1503,6 +1503,18 @@ export const songs: Song[] = [
         sources: [WIKI('Lush_Life_(John_Coltrane_album)')],
       },
       {
+        id: 'i-love-you--slim-gaillard-1959',
+        spotifyId: '0USlLxChcoZfgbLmydxh22',
+        performer: 'Slim Gaillard',
+        recorded: '1959',
+        dateIsRelease: true,
+        originalRelease: 'LP, 1959',
+        genre: 'Mainstream jazz',
+        style: 'Slim Gaillard quartet with jazz-trio feel',
+        note: 'Session date not found; LP first released 1959 per MusicBrainz (Spotify labels it 1958-01-01, a placeholder).',
+        sources: ['https://musicbrainz.org/artist/48b82408-3db2-4a96-bd97-129fbdeddfc4', 'https://musicbrainz.org/work/5e66dc31-15fe-3c1b-a5ae-44ac512673b1'],
+      },
+      {
         id: 'i-love-you--illinois-jacquet-1964',
         spotifyId: '510VOelKR1D7lulbvZOZgp',
         performer: 'Illinois Jacquet',

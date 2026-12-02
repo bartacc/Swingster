@@ -3025,3 +3025,157 @@ Left out:
 - Lotus Blossom (Capitol 1947-11-14 remake): Premier 1945 original used instead; Capitol Spotify copies not clearly identifiable (3:15-3:22)
 - Snatch and Grab It, King Size Papa, Gotta Gimme Whatcha Got, Spinach Song, Ugly Papa, Don't Come Too Soon, ...: not in catalog
 
+## Charles Brown
+
+- MusicBrainz: https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93
+- Notes: Charles Brown (1922-1999), West Coast R&B/blues pianist and ballad singer. Sources: MusicBrainz release tracklists, Wikipedia discography, bsnpubs Aladdin singles list. No session-date discography for his 1949-53 Aladdin sides or the late Bullseye/Verve albums was reachable, so those are dated by album/single release year (dateIsRelease). Three Blazers sides were left out as instructed. Spotify matched where lengths agree with MB/album listings.
+- Added: 14 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| ’Round Midnight | 'Round Midnight | Muse CD, 1992 | 1992 (release) | Rhythm and blues | `0DKXgTMGC8PElovThjZWnk` | [1](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) [2](https://bsnpubs.com/aladdin/aladdinsingles.html) [3](https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93) |
+| How High the Moon | How High The Moon | Aladdin 3071, 1950 | 1950 (release) | Rhythm and blues | `0B51yRbMlwNL0jWceV2xtb` | [1](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) [2](https://bsnpubs.com/aladdin/aladdinsingles.html) [3](https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93) |
+| There Is No Greater Love | There Is No Greater Love | Gitanes/Verve CD, 1996 | 1996 (release) | Rhythm and blues | `4I6gazVd0FVT9T7BB8jQLN` | [1](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) [2](https://bsnpubs.com/aladdin/aladdinsingles.html) [3](https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93) |
+| I Got It Bad (and That Ain’t Good) | I Got It Bad And That Ain't Good | Gitanes/Verve CD, 1994 | 1994 (release) | Rhythm and blues | `2xF41zQoWMRl5z0N5HzFZv` | [1](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) [2](https://bsnpubs.com/aladdin/aladdinsingles.html) [3](https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93) |
+| If I Had You | If I Had You | Gitanes/Verve CD, 1996 | 1996 (release) | Rhythm and blues | `6zbdtnHutbKxXOnabuG2Il` | [1](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) [2](https://bsnpubs.com/aladdin/aladdinsingles.html) [3](https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93) |
+| The Very Thought of You | The Very Thought Of You | Gitanes/Verve CD, 1996 | 1996 (release) | Rhythm and blues | `3807mrNP2UmsLmX7JCBxX5` | [1](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) [2](https://bsnpubs.com/aladdin/aladdinsingles.html) [3](https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93) |
+| When the Sun Comes Out | When The Sun Comes Out | Bullseye Blues CD, 1990 | 1990 (release) | Rhythm and blues | `6UXlwxGDYrZ2aGpKoVUI3J` | [1](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) [2](https://bsnpubs.com/aladdin/aladdinsingles.html) [3](https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93) |
+| Sometimes I feel Like a Motherless Child | Sometimes I Feel Like A Motherless Child | Gitanes/Verve CD, 1998 | 1998 (release) | Rhythm and blues | `57wfswRf3wTSRIDkIxQKQn` | [1](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) [2](https://bsnpubs.com/aladdin/aladdinsingles.html) [3](https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93) |
+| Nobody Knows the Trouble I’ve Seen | Nobody Knows The Trouble I've Seen | Bullseye Blues CD, 1990 | 1990 (release) | Rhythm and blues | `6oolFIN4tNkmAFmVhQAbIz` | [1](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) [2](https://bsnpubs.com/aladdin/aladdinsingles.html) [3](https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93) |
+| Gloomy Sunday | Gloomy Sunday | Bullseye Blues CD, 1994 | 1994 (release) | Rhythm and blues | `168nqZpl8ihOtDiOiJUKO4` | [1](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) [2](https://bsnpubs.com/aladdin/aladdinsingles.html) [3](https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93) |
+| Amazing Grace | Amazing Grace | Gitanes/Verve CD, 1994 | 1994 (release) | Rhythm and blues | `3vymYHIxAXy776PM1hTnzE` | [1](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) [2](https://bsnpubs.com/aladdin/aladdinsingles.html) [3](https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93) |
+| You’ll Never Know | You'll Never Know | Gitanes/Verve CD, 1998 | 1998 (release) | Rhythm and blues | `7uFAH6t4xEEY2quI3XqVrM` | [1](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) [2](https://bsnpubs.com/aladdin/aladdinsingles.html) [3](https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93) |
+| All My Life | All My Life | Bullseye Blues CD, 1990 | 1990 (release) | Rhythm and blues | `7lt3BXw2nlXZU2ypuUyimM` | [1](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) [2](https://bsnpubs.com/aladdin/aladdinsingles.html) [3](https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93) |
+| Every Day I Have the Blues | Everyday I Have The Blues | Gitanes/Verve CD, 1996 | 1996 (release) | Rhythm and blues | `5XC4iHPxlhErk4D5GR3bic` | [1](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) [2](https://bsnpubs.com/aladdin/aladdinsingles.html) [3](https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93) |
+
+Left out:
+
+- Please Be Kind (Aladdin 3030, 1949): no Spotify match
+- Route 66 / Cottage for Sale / One for My Baby (One More for the Road (1986)): no Spotify match of the album takes (only a different 1960s Cottage for Sale on Boss of the Blues, undated)
+- A Sunday Kind of Love (These Blues (1994)): no Spotify match
+- The Christmas Song / Winter Wonderland (Please Come Home for Christmas): no Spotify match
+- Since I Fell for You / Blueberry Hill (Boss of the Blues): not searched (budget), undated compilation
+- Dedicated to You / Until the Real Thing Comes Along / Good Night My Love / There Is No Greater Love / Rocks in My Bed / How Deep Is the Ocean / If I Had You / It Had to Be You / More Than You Know / When Your Lover Has Gone / I Surrender Dear / I Cried for You / St. Louis Blues / Talk of the Town / My Silent Love / P.S. I Love You (Johnny Moore's Three Blazers (1945-47, 1953) or unreleased Aladdin sides): Three Blazers credits or undated; excluded per brief
+- All My Life (Aladdin RR1649) (Aladdin 3200 (unissued)): unissued, undated
+- other sides (Trouble Blues, Driftin' Blues, Black Night, Merry Christmas Baby...): not in catalog
+
+## Etta James
+
+- MusicBrainz: https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90
+- Notes: Etta James (1938-2012). MusicBrainz release tracklists plus Wikipedia album pages. Dated by session where Wikipedia gives one (Sings for Lovers, June 27-29, 1962); other albums by release year/date (dateIsRelease). Spotify matched on album plus length against MusicBrainz. Compilation copies used where the album itself is not on Spotify (Sings for Lovers tracks come from These Foolish Things 1995, The Essential Etta James and Love Songs; lengths agree with the LP).
+- Added: 46 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Body and Soul | Body And Soul | Private Music, 1994 | 1994-03-15 (release) | Vocal jazz | `2ZXZckgFQKCWrGC5jfRxHR` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| My Funny Valentine | My Funny Valentine | Private Music, 1995 | 1995-05-09 (release) | Vocal jazz | `3oWehpbs7Xa6BjCW1ldtnB` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Lover Man (Oh, Where Can You Be?) | Lover Man (Oh, Where Can You Be?) | Private Music, 1994 | 1994-03-15 (release) | Vocal jazz | `60rdfedFetSMJbCdmAumSj` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Willow Weep for Me | Willow Weep for Me | Private Music, 1995 | 1995-05-09 (release) | Vocal jazz | `7JQJWgDwbhAZmDKltyfkvF` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| The Man I Love | The Man I Love | Private Music, 1994 | 1994-03-15 (release) | Vocal jazz | `0rXZu998CXslEpwhxdHzeu` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Embraceable You | Embraceable You | Private Music, 1994 | 1994-03-15 (release) | Vocal jazz | `3QrX8iWwiFYhs2qzm8wno4` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Tenderly | Tenderly | Private Music, 1999 | 1999 (release) | Vocal jazz | `6Mo7LMSX1jPXiTw5pndp7X` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| These Foolish Things | These Foolish Things (Remind Me Of You) | Argo, 1962 | 1962-06 | Vocal jazz | `50185qbM6fjQL0qOHdFVXM` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| These Foolish Things | These Foolish Things | Private Music, 2001 | 2001-08-21 (release) | Vocal jazz | `2xn7VxfgGkzE1pUp3FjgGx` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Night and Day | Night and Day | Private Music, 1995 | 1995-05-09 (release) | Vocal jazz | `1V1UohdIaiSBGb8h5hFBmF` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Don’t Blame Me | Don't Blame Me | Argo, 1962 | 1962-06 | Vocal jazz | `10yE0tl8IuL7XF5G2NkULf` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Don’t Blame Me | Don't Blame Me | Private Music, 2001 | 2001-08-21 (release) | Vocal jazz | `1rPQnJq6JrUIvTwJvAqLrY` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| You Go to My Head | You Go to My Head | Private Music, 1999 | 1999 (release) | Vocal jazz | `4je35Mcugmg0ArxriQy1us` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| How Deep Is the Ocean? | How Deep Is The Ocean | Private Music, 1994 | 1994-03-15 (release) | Vocal jazz | `7bZ3zm99UcPP8ree9Zu1z6` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Come Rain or Come Shine | Come Rain or Come Shine | Private Music, 2001 | 2001-08-21 (release) | Vocal jazz | `2b8P0I13g46oyi1CdJksrt` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| There Is No Greater Love | There is No Greater Love | Private Music, 2001 | 2001-08-21 (release) | Vocal jazz | `0fNWkr5ULBL5uXZLFqZUTb` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| You Don’t Know What Love Is | You Don't Know What Love Is | Private Music, 1999 | 1999 (release) | Vocal jazz | `0e1PSWKfYoABB2Y2WPxQdG` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Love Is Here to Stay | Love Is Here to Stay | Private Music, 1995 | 1995-05-09 (release) | Vocal jazz | `1Of1JJCziFdlqP027EZygI` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| I Got It Bad (and That Ain’t Good) | I Got It Bad and That Ain't Good | Private Music, 1999 | 1999 (release) | Vocal jazz | `0OuE0MikI7KdnfUjtLPtwS` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| The Nearness of You | The Nearness of You | Private Music, 1995 | 1995-05-09 (release) | Vocal jazz | `5b3VYzRiKHNBUUzVA7UrjE` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Someone to Watch Over Me | Someone To Watch Over Me | Argo, 1962 | 1962-06 | Vocal jazz | `2nynqzxUMVxAlSKrYWXRl1` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Someone to Watch Over Me | Someone to Watch Over Me | Private Music, 1995 | 1995-05-09 (release) | Vocal jazz | `4jB5ylC1nWUVUt9pNH6YG0` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| My Old Flame | My Old Flame | Private Music, 1999 | 1999 (release) | Vocal jazz | `2gxgEZkZvCQUsI386ym995` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Don’t Get Around Much Anymore | Don't Get Around Much Anymore | Argo, 1961 | 1961 | Vocal jazz | `2uwsVhs7pgu8kNcxRT3WqO` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| The Very Thought of You | The Very Thought Of You | Private Music, 1994 | 1994-03-15 (release) | Vocal jazz | `4OJ061f55i854srYFpDsfp` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Time After Time | Time After Time | Private Music, 1995 | 1995-05-09 (release) | Vocal jazz | `3MPimNuhHFqkTJmlLp5VdS` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Don’t Worry ’Bout Me | Don't Worry 'Bout Me | Private Music, 2001 | 2001-08-21 (release) | Vocal jazz | `2MCB5rbCvcmYcNmEji36ge` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Imagination | Imagination | Private Music, 1995 | 1995-05-09 (release) | Vocal jazz | `4cWMFh4aZ7W3rzzSd42OoG` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| I Only Have Eyes for You | I Only Have Eyes for You | Private Music, 1999 | 1999 (release) | Vocal jazz | `36TML8l38K2u9KP5CZ21ER` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Don’t Explain | Don't Explain | Private Music, 1994 | 1994-03-15 (release) | Vocal jazz | `3FJdw04dJElXuydorpWoJ9` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Love Letters | Love Letters | Private Music, 2001 | 2001-08-21 (release) | Vocal jazz | `2DEmcs9d0k8f99xrv9q6xs` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Good Morning Heartache | Good Morning Heartache | Private Music, 1999 | 1999 (release) | Vocal jazz | `3J5vqGakCFlGnPnd7KR7MU` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| You’ve Changed | You've Changed | Private Music, 1994 | 1994-03-15 (release) | Vocal jazz | `3XkSisRatTRuDY9tkwwuOD` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| The Masquerade Is Over | (I'm Afraid) The Masquerade Is Over | Private Music, 1994 | 1994-03-15 (release) | Vocal jazz | `3jxbmuhXNOHbkSyF3RikLm` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Cry Me a River | Cry Me a River | Private Music, 2001 | 2001-08-21 (release) | Vocal jazz | `66HLqyGFdBTZHIGsft21KE` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Dream | Dream | Argo, 1961 | 1961 | Vocal jazz | `1nZucMcT5L8ad0oeIvLPxe` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Teach Me Tonight | Teach Me Tonight | Private Music, 1995 | 1995-05-09 (release) | Vocal jazz | `5ugDiAZAD1fz8ES7RSsQba` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| I’ll Be Seeing You | I'll Be Seeing You | Private Music, 1994 | 1994-03-15 (release) | Vocal jazz | `57VkJ2Z7oELU3udY4iBH0c` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Fools Rush In (Where Angels Fear to Tread) | Fools Rush In - Where Angels Fear to Tread | Argo, 1962 | 1962-06 | Vocal jazz | `5MVlFGoBArEqXaxT9Caock` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| My Man | My Man | Private Music, 2001 | 2001-08-21 (release) | Vocal jazz | `0j9gwBzUlADHWuBG6djpsR` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Don’t Take Your Love from Me | Don't Take Your Love From Me | Argo, 1962 | 1962-06 | Vocal jazz | `4PxnHUNdDnrbuxO2IBmRli` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Say It Isn’t So | Say It Isn't So | Private Music, 1999 | 1999 (release) | Vocal jazz | `2zW8ZeQMvxeh4gCUUNOP0u` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Prisoner of Love | Prisoner Of Love | Argo, 1962 | 1962-06 | Vocal jazz | `3MFDwYavyvqPkFd4s53YuK` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| One for My Baby (And One More for the Road) | One For My Baby (And One More For The Road) | Argo, 1961 | 1961 | Vocal jazz | `6V7aCXF7eO91mAcmOBFByr` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Trust in Me | Trust In Me | Argo, 1960 | 1960 | Rhythm and blues | `5Zu9mG353GB3p26t7M5AmR` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+| Don’t Go to Strangers | Don't Go to Strangers | Private Music, 1995 | 1995-05-09 (release) | Vocal jazz | `33k8NQGdoLsrnH6hur3JQk` | [1](https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90) [2](https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers) [3](https://en.wikipedia.org/wiki/Blue_Gardenia_(album)) |
+
+Left out:
+
+- At Last / A Sunday Kind of Love / Stormy Weather (At Last! 1960): already in catalog (Etta James 1960)
+- It Could Happen to You (Etta James Sings for Lovers 1962): no Spotify match
+- At Last (1999 and 2001 live versions) (Heart of a Woman / Burnin' Down the House): different later versions, not searched
+- That's All / Be My Love / Misty / Lover Man 1986 / The Man I Love 1970 / St. Louis Blues 1974 / Christmas songs 1998 / Try a Little Tenderness / Prelude to a Kiss / My Man 1998 / You Are My Sunshine / For All We Know (1960s-2000 compilations and LPs): undated or not searched (budget); skipped
+- other sides (I'd Rather Go Blind, Tell Mama, Something's Got a Hold on Me...): not in catalog
+
+## Sil Austin
+
+- MusicBrainz: https://musicbrainz.org/artist/f8a10e22-e902-41d8-bc60-39562c4b1427
+- Notes: Sil Austin (1929-2001), Mercury honking-tenor R&B and ballad instrumentalist. MusicBrainz release groups plus Wikipedia; no session-date discography was reachable, so Pretty for the People (1959) is dated by release year. The 1957 singles are not catalog tunes. Danny Boy: LP version 3:52 matches MB 3:50 (the 2:51 singles version was not used).
+- Added: 7 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Summertime | Summertime | Mercury LP, 1959 | 1959 (release) | Rhythm and blues | `52RNZ5CwjQr4NhlyEjRN8h` | [1](https://musicbrainz.org/artist/f8a10e22-e902-41d8-bc60-39562c4b1427) [2](https://en.wikipedia.org/wiki/Sil_Austin) |
+| I Can’t Get Started (with You) | I Can't Get Started with You | Mercury LP, 1959 | 1959 (release) | Rhythm and blues | `1CrECY2P9lT4fLIGJ0Zyla` | [1](https://musicbrainz.org/artist/f8a10e22-e902-41d8-bc60-39562c4b1427) [2](https://en.wikipedia.org/wiki/Sil_Austin) |
+| My Foolish Heart | My Foolish Heart | Mercury LP, 1959 | 1959 (release) | Rhythm and blues | `3ryHsWn22bydJlvkoBBjPd` | [1](https://musicbrainz.org/artist/f8a10e22-e902-41d8-bc60-39562c4b1427) [2](https://en.wikipedia.org/wiki/Sil_Austin) |
+| It’s the Talk of the Town | It's the Talk of the Town | Mercury LP, 1959 | 1959 (release) | Rhythm and blues | `4ZetnYKGHxcLq7ivo9AQ1H` | [1](https://musicbrainz.org/artist/f8a10e22-e902-41d8-bc60-39562c4b1427) [2](https://en.wikipedia.org/wiki/Sil_Austin) |
+| Ruby | Ruby | Mercury LP, 1959 | 1959 (release) | Rhythm and blues | `3TaAAvl8L6kH00K7OHvnVo` | [1](https://musicbrainz.org/artist/f8a10e22-e902-41d8-bc60-39562c4b1427) [2](https://en.wikipedia.org/wiki/Sil_Austin) |
+| Danny Boy | Danny Boy | Mercury LP, 1959 | 1959 (release) | Rhythm and blues | `7JplKksQcOsscm6NveGZ66` | [1](https://musicbrainz.org/artist/f8a10e22-e902-41d8-bc60-39562c4b1427) [2](https://en.wikipedia.org/wiki/Sil_Austin) |
+| Prisoner of Love | Prisoner of Love | Mercury LP, 1959 | 1959 (release) | Rhythm and blues | `1UScumv6SKcudAlq65PIt2` | [1](https://musicbrainz.org/artist/f8a10e22-e902-41d8-bc60-39562c4b1427) [2](https://en.wikipedia.org/wiki/Sil_Austin) |
+
+Left out:
+
+- I'll Walk Alone (Plays Pretty for the People): no Spotify match (not on the reissue search)
+- Stardust (Plays Pretty for the People): no Spotify match
+- Autumn Leaves / Back in Your Own Back Yard / Nature Boy / September Song (Plays Pretty Melodies of the World (Mercury, 1964)): no Spotify match for the 1964 album
+- Red Sails in the Sunset (Plays Pretty Melodies of the World (1964)): only a 2026 compilation track (2:16 vs 2:25 on LP), take uncertain
+- Harlem Nocturne (MB lists it): only on compilations, undated, not searched
+- other sides (Slow Walk, Danny Boy 1950s singles etc.): not in catalog
+
+## Slim Gaillard
+
+- MusicBrainz: https://musicbrainz.org/artist/48b82408-3db2-4a96-bd97-129fbdeddfc4
+- Notes: Slim Gaillard (1911-1991), jive vocalist/guitarist/pianist, Slim & Slam duo with Slam Stewart (1938-42). Sources: MusicBrainz tracklists and the track labels of the Complete Jazz Series reissues on Spotify (which print session dates). No printed discography was reachable, so most dates rest on those reissue labels; the 1938 Slim and Slam sides are Vocalion. The Flat Foot Floogie is already in the catalog.
+- Added: 15 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| St. Louis Blues | St. Louis Blues (01-24-52) | Mercury/Clef, 1952 | 1952-01-24 | Jump blues | `1OafdoH3o48cXweJKQOr5P` | [1](https://musicbrainz.org/artist/48b82408-3db2-4a96-bd97-129fbdeddfc4) [2](https://musicbrainz.org/work/5e66dc31-15fe-3c1b-a5ae-44ac512673b1) |
+| How High the Moon | How High The Moon | LP, 1959 | 1959 (release) | Mainstream jazz | `42TEhlxkOFgLi0Gp0adUbE` | [1](https://musicbrainz.org/artist/48b82408-3db2-4a96-bd97-129fbdeddfc4) [2](https://musicbrainz.org/work/5e66dc31-15fe-3c1b-a5ae-44ac512673b1) |
+| Oh, Lady Be Good! | Oh, Lady Be Good | Vocalion, 1938 | 1938 | Swing | `588O0usSmRAUYlVCxSH7lD` | [1](https://musicbrainz.org/artist/48b82408-3db2-4a96-bd97-129fbdeddfc4) [2](https://musicbrainz.org/work/5e66dc31-15fe-3c1b-a5ae-44ac512673b1) |
+| Don’t Blame Me | Don't Blame Me | Melodisc, 1945 | 1945 | Swing | `2IJOAK2W4KzFFygvlHtDMx` | [1](https://musicbrainz.org/artist/48b82408-3db2-4a96-bd97-129fbdeddfc4) [2](https://musicbrainz.org/work/5e66dc31-15fe-3c1b-a5ae-44ac512673b1) |
+| Don’t Blame Me | Don't Blame Me | LP, 1959 | 1959 (release) | Mainstream jazz | `2TizglFaobMxtk22ZuCCHl` | [1](https://musicbrainz.org/artist/48b82408-3db2-4a96-bd97-129fbdeddfc4) [2](https://musicbrainz.org/work/5e66dc31-15fe-3c1b-a5ae-44ac512673b1) |
+| I Love You | I Love You | LP, 1959 | 1959 (release) | Mainstream jazz | `0USlLxChcoZfgbLmydxh22` | [1](https://musicbrainz.org/artist/48b82408-3db2-4a96-bd97-129fbdeddfc4) [2](https://musicbrainz.org/work/5e66dc31-15fe-3c1b-a5ae-44ac512673b1) |
+| Blue Skies | Blue Skies (10-23-39) | Vocalion, 1939 (unconfirmed) | 1939-10-23 | Swing | `5ckLcMKRiwmG2xFXvFJLSQ` | [1](https://musicbrainz.org/artist/48b82408-3db2-4a96-bd97-129fbdeddfc4) [2](https://musicbrainz.org/work/5e66dc31-15fe-3c1b-a5ae-44ac512673b1) |
+| I Can’t Give You Anything but Love | I Can't Give You Anything But Love (07-?-52) | Mercury/Clef, 1952 | 1952-07 | Jump blues | `30NlpIVQrUDS6j1gbRt850` | [1](https://musicbrainz.org/artist/48b82408-3db2-4a96-bd97-129fbdeddfc4) [2](https://musicbrainz.org/work/5e66dc31-15fe-3c1b-a5ae-44ac512673b1) |
+| I Only Have Eyes for You | I Only Have Eyes For You (01-?-52) | Mercury/Clef, 1952 | 1952-01 | Jump blues | `1EwSBLVK9is3WzFKuTJb1B` | [1](https://musicbrainz.org/artist/48b82408-3db2-4a96-bd97-129fbdeddfc4) [2](https://musicbrainz.org/work/5e66dc31-15fe-3c1b-a5ae-44ac512673b1) |
+| I’m in the Mood for Love | I'm In The Mood for Love (12-?-53) | Mercury/Clef, 1953 | 1953-12 | Jump blues | `1gzejyOSRmIFyLQp51VUwW` | [1](https://musicbrainz.org/artist/48b82408-3db2-4a96-bd97-129fbdeddfc4) [2](https://musicbrainz.org/work/5e66dc31-15fe-3c1b-a5ae-44ac512673b1) |
+| Baby Won’t You Please Come Home | Baby Won't You Please Come Home (12-20-45) | 1945 | 1945-12-20 | Swing | `4nPjRobo1OLwwMD7Qtyt0Y` | [1](https://musicbrainz.org/artist/48b82408-3db2-4a96-bd97-129fbdeddfc4) [2](https://musicbrainz.org/work/5e66dc31-15fe-3c1b-a5ae-44ac512673b1) |
+| My Blue Heaven | My Blue Heaven | LP, 1959 | 1959 (release) | Mainstream jazz | `7Lf0D7NDkAFNHzqEQnq4dw` | [1](https://musicbrainz.org/artist/48b82408-3db2-4a96-bd97-129fbdeddfc4) [2](https://musicbrainz.org/work/5e66dc31-15fe-3c1b-a5ae-44ac512673b1) |
+| I Don’t Know Why (I Just Do) | I Don't Know Why (c. 05-46) | 1946 | 1946-05 | Swing | `2ezVANy4Ow8oirDAfSgklZ` | [1](https://musicbrainz.org/artist/48b82408-3db2-4a96-bd97-129fbdeddfc4) [2](https://musicbrainz.org/work/5e66dc31-15fe-3c1b-a5ae-44ac512673b1) |
+| Chinatown My Chinatown | Chinatown, My Chinatown | Vocalion, 1938 | 1938-02-17 | Swing | `3nlzNGbw2Q5Aui87eI6dKE` | [1](https://musicbrainz.org/artist/48b82408-3db2-4a96-bd97-129fbdeddfc4) [2](https://musicbrainz.org/work/5e66dc31-15fe-3c1b-a5ae-44ac512673b1) |
+| For You | For You (08-?-51) | Mercury/Clef, 1951 | 1951-08 | Jump blues | `0gI0S2hCUfg37u9RMs8L2w` | [1](https://musicbrainz.org/artist/48b82408-3db2-4a96-bd97-129fbdeddfc4) [2](https://musicbrainz.org/work/5e66dc31-15fe-3c1b-a5ae-44ac512673b1) |
+
+Left out:
+
+- The Flat Foot Floogie (Vocalion 1938): already in catalog (Slim and Slam 1938)
+- Dark Eyes / Take the A Train (Ice Cream on Toast 1937-47): conflicting lengths on Spotify and undated
+- Sonny Boy / Bye Bye Blues / Honeysuckle Rose / Satin Doll / I Can't Get Started (1983-89 live albums): live late-career versions, not studio sessions
+- Oh, Lady Be Good (1953, 1959) (Slim Gaillard Cavorts / Rides Again): not searched (different session from the 1938 one)
+- other sides (Cement Mixer, Tutti Frutti, Opera in Vout...): not in catalog
+

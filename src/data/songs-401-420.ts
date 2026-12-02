@@ -675,6 +675,18 @@ export const songs: Song[] = [
         sources: ['https://secondhandsongs.com', 'https://musicbrainz.org/artist/2714bc8c-2755-47e3-803a-27826568f7d8'],
       },
       {
+        id: 'my-blue-heaven--slim-gaillard-1959',
+        spotifyId: '7Lf0D7NDkAFNHzqEQnq4dw',
+        performer: 'Slim Gaillard',
+        recorded: '1959',
+        dateIsRelease: true,
+        originalRelease: 'LP, 1959',
+        genre: 'Mainstream jazz',
+        style: 'Slim Gaillard quartet with jazz-trio feel',
+        note: 'Session date not found; LP first released 1959 per MusicBrainz (Spotify labels it 1958-01-01, a placeholder).',
+        sources: ['https://musicbrainz.org/artist/48b82408-3db2-4a96-bd97-129fbdeddfc4', 'https://musicbrainz.org/work/5e66dc31-15fe-3c1b-a5ae-44ac512673b1'],
+      },
+      {
         id: 'my-blue-heaven--frank-sinatra-1960',
         spotifyId: '3sbNC022WT0P1S2e9JiAV4',
         performer: 'Frank Sinatra (with Nelson Riddle)',

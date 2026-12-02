@@ -808,6 +808,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Sam_Cooke_(album)'],
       },
       {
+        id: 'danny-boy--sil-austin-1959',
+        spotifyId: '7JplKksQcOsscm6NveGZ66',
+        performer: 'Sil Austin',
+        recorded: '1959',
+        dateIsRelease: true,
+        originalRelease: 'Mercury LP, 1959',
+        genre: 'Rhythm and blues',
+        style: 'Honking-tenor R&B ballad feature with rhythm section and strings',
+        note: 'Session date not found; first-release year of the Mercury LP. Spotify copy is the 2001 CD reissue; length matches the original LP.',
+        sources: ['https://musicbrainz.org/artist/f8a10e22-e902-41d8-bc60-39562c4b1427', 'https://en.wikipedia.org/wiki/Sil_Austin'],
+      },
+      {
         id: 'danny-boy--ferguson-1963',
         spotifyId: '3Xch0LabPZa0zlZJRDePI3',
         performer: 'Maynard Ferguson',

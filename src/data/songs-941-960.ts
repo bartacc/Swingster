@@ -757,6 +757,18 @@ export const songs: Song[] = [
         note: 'Spotify credits Don Thompson because the Solos & Duets CD combines the Sackville solo and duo albums. Year only (Wikipedia: recorded 1978). Length 5:11 equals the MusicBrainz length of the LP track.',
         sources: ['https://en.wikipedia.org/wiki/A_Tribute_to_Fats_Waller', 'https://musicbrainz.org/artist/3043ab78-07a1-4a2a-9528-c873ceddba94'],
       },
+      {
+        id: 'all-my-life--charles-brown-1990',
+        spotifyId: '7lt3BXw2nlXZU2ypuUyimM',
+        performer: 'Charles Brown',
+        recorded: '1990',
+        dateIsRelease: true,
+        originalRelease: 'Bullseye Blues CD, 1990',
+        genre: 'Rhythm and blues',
+        style: 'Late-career R&B / blues ballad with piano and small band',
+        note: 'Late-career blues-piano ballad with small band Session date not found; album release year.',
+        sources: ['https://en.wikipedia.org/wiki/Charles_Brown_(musician)', 'https://bsnpubs.com/aladdin/aladdinsingles.html', 'https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93'],
+      },
     ],
   },
 

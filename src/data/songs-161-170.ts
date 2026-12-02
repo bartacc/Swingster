@@ -319,6 +319,17 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/gene-ammons/discography/'],
       },
       {
+        id: 'i-cant-give-you-anything-but-love--slim-gaillard-1952',
+        spotifyId: '30NlpIVQrUDS6j1gbRt850',
+        performer: 'Slim Gaillard',
+        recorded: '1952-07',
+        originalRelease: 'Mercury/Clef, 1952',
+        genre: 'Jump blues',
+        style: 'Slim Gaillard quartet jive novelty',
+        note: 'Date from reissue label only.',
+        sources: ['https://musicbrainz.org/artist/48b82408-3db2-4a96-bd97-129fbdeddfc4', 'https://musicbrainz.org/work/5e66dc31-15fe-3c1b-a5ae-44ac512673b1'],
+      },
+      {
         id: 'i-cant-give-you-anything-but-love--lester-young-1952',
         spotifyId: '4Cwk8YQCXrNn0VcGq7K2eH',
         performer: 'Lester Young with the Oscar Peterson Trio',

@@ -772,6 +772,17 @@ export const songs: Song[] = [
         sources: ['https://search.notebeast.com/recording/ff6fc81f-e520-432d-938d-2f3d7a29e021'],
       },
       {
+        id: 'baby-wont-you-please-come-home--slim-gaillard-1945',
+        spotifyId: '4nPjRobo1OLwwMD7Qtyt0Y',
+        performer: 'Slim Gaillard',
+        recorded: '1945-12-20',
+        originalRelease: '1945',
+        genre: 'Swing',
+        style: 'Slim Gaillard small group with jive vocal',
+        note: 'Date from reissue track label only.',
+        sources: ['https://musicbrainz.org/artist/48b82408-3db2-4a96-bd97-129fbdeddfc4', 'https://musicbrainz.org/work/5e66dc31-15fe-3c1b-a5ae-44ac512673b1'],
+      },
+      {
         id: 'baby-wont-you-please-come-home--ray-charles-1951',
         spotifyId: '6T7MONp2Tkog3sj0xXr8nJ',
         performer: 'Ray Charles',

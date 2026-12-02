@@ -1310,6 +1310,17 @@ export const songs: Song[] = [
         sources: [CJS('blue-skies')],
       },
       {
+        id: 'blue-skies--slim-gaillard-1939',
+        spotifyId: '5ckLcMKRiwmG2xFXvFJLSQ',
+        performer: 'Slim Gaillard',
+        recorded: '1939-10-23',
+        originalRelease: 'Vocalion, 1939 (unconfirmed)',
+        genre: 'Swing',
+        style: 'Slim Gaillard small-group jive vocal',
+        note: 'Date from the track label on the Complete Jazz Series reissue only; Chronological Classics places it in the 1940-42 volume. Uncertain.',
+        sources: ['https://musicbrainz.org/artist/48b82408-3db2-4a96-bd97-129fbdeddfc4', 'https://musicbrainz.org/work/5e66dc31-15fe-3c1b-a5ae-44ac512673b1'],
+      },
+      {
         id: 'blue-skies--tommy-dorsey-frank-sinatra-1941',
         spotifyId: '2LqF2htQqaNwymDwnNeJlO',
         performer: 'Tommy Dorsey and His Orchestra',

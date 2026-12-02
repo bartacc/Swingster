@@ -241,6 +241,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Show_Time_(Arnett_Cobb_album)', 'https://en.wikipedia.org/wiki/Arnett_Cobb', 'https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75'],
       },
       {
+        id: 'time-after-time--etta-james-1995',
+        spotifyId: '3MPimNuhHFqkTJmlLp5VdS',
+        performer: 'Etta James',
+        recorded: '1995-05-09',
+        dateIsRelease: true,
+        originalRelease: 'Private Music, 1995',
+        genre: 'Vocal jazz',
+        style: 'Standards with jazz quintet',
+        note: 'Session date not found; release date used.',
+        sources: ['https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90', 'https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers', 'https://en.wikipedia.org/wiki/Blue_Gardenia_(album)'],
+      },
+      {
         id: 'time-after-time--jane-ira-bloom-1997',
         spotifyId: '3RxJUnXWyKiJCzHroS6ws9',
         performer: 'Jane Ira Bloom Quartet',

@@ -12,11 +12,12 @@ was left out per artist. When an artist is complete, its leftover "not searched"
   Hank Crawford, David "Fathead" Newman, Lionel Hampton, Bill Doggett, Sam "The Man" Taylor,
   Eddie "Cleanhead" Vinson, Stanley Turrentine, Tiny Grimes, Nat King Cole Trio, Nellie Lutcher,
   Ruth Brown, Dinah Washington, Lou Donaldson, Ike Quebec, Hadda Brooks, Big Maybelle,
-  Cootie Williams, Cab Calloway, King Curtis, Jimmy Witherspoon, Erskine Hawkins, Pete Johnson, Tab Smith, Julia Lee.
+  Cootie Williams, Cab Calloway, King Curtis, Jimmy Witherspoon, Erskine Hawkins, Pete Johnson, Tab Smith, Julia Lee,
+  Charles Brown, Etta James, Sil Austin, Slim Gaillard.
 
 ## Left to do
 
-1. **In progress:** Charles Brown, Etta James, Sil Austin, Slim Gaillard, Johnny Moore's Three Blazers,
+1. **In progress:** Johnny Moore's Three Blazers,
    Big Bad Voodoo Daddy, Royal Crown Revue, Hal Singer, Red Prysock.
 2. **The remaining further artists** from "Artists to add next", in priority order:
    The rest of the Medium list (Lucky Millinder, Wynonie Harris, LaVern Baker, T-Bone Walker), then the Low list and the
@@ -64,3 +65,5 @@ Estimate from the pace on 2026-11-30, with two Sonnet agents at a time:
 - King Curtis: Atco, Everest, RCA and Capitol 1959-66 albums not searched (no session dates found).
 - Jimmy Witherspoon: Monterey 1959, World Pacific 1956, Reprise 1961-62 and Verve 1966-68 not checked.
 - Pete Johnson: the 1954 "St. Louis Parties" tracks are dated by year only (sessions 1954-07-30 and 08-01).
+- Etta James: the 1998 Christmas album, That's All, Be My Love, Misty, St. Louis Blues (1974) and the 1999 At Last
+  remake were skipped. Charles Brown: Since I Fell for You and Blueberry Hill not searched.

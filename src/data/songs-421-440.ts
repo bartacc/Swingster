@@ -359,6 +359,18 @@ export const songs: Song[] = [
         style: 'Contemporary jazz vocal with orchestra',
         sources: ['https://radioswissjazz.ch/en/music-database/title/7444aefd619900cf71abd73c18b0452ec925'],
       },
+      {
+        id: 'cry-me-a-river--etta-james-2001',
+        spotifyId: '66HLqyGFdBTZHIGsft21KE',
+        performer: 'Etta James',
+        recorded: '2001-08-21',
+        dateIsRelease: true,
+        originalRelease: 'Private Music, 2001',
+        genre: 'Vocal jazz',
+        style: 'Standards with jazz quintet',
+        note: 'Recorded Nov 30, 2000 - Feb 27, 2001 (Wikipedia), across two years, so release date used.',
+        sources: ['https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90', 'https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers', 'https://en.wikipedia.org/wiki/Blue_Gardenia_(album)'],
+      },
     ],
   },
 

@@ -1470,6 +1470,18 @@ export const songs: Song[] = [
         style: 'Blues shouter with tenor/alto sax and blues guitar',
         sources: ['https://www.jazzdisco.org/pablo-records/discography-1973-1976/'],
       },
+      {
+        id: 'every-day-i-have-the-blues--charles-brown-1996',
+        spotifyId: '5XC4iHPxlhErk4D5GR3bic',
+        performer: 'Charles Brown',
+        recorded: '1996',
+        dateIsRelease: true,
+        originalRelease: 'Gitanes/Verve CD, 1996',
+        genre: 'Rhythm and blues',
+        style: 'Late-career R&B / blues ballad with piano and small band',
+        note: 'Session date not found; album release year.',
+        sources: ['https://en.wikipedia.org/wiki/Charles_Brown_(musician)', 'https://bsnpubs.com/aladdin/aladdinsingles.html', 'https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93'],
+      },
     ],
   },
 
