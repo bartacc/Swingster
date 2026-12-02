@@ -1561,6 +1561,19 @@ export const songs: Song[] = [
     ],
     recordings: [
       {
+        id: 'silent-night-holy-night--big-maybelle-1957',
+        spotifyId: '4yT2GeuIBxO9bRLkMe94OX',
+        performer: 'Big Maybelle with Ernie Wilkins Orchestra',
+        personnel: 'Big Maybelle, vocal; Frank Rehak, trombone; Sahib Shihab, alto sax; Jerome Richardson, tenor sax; George Barrow, baritone sax; Don Abney, piano; Kenny Burrell, guitar; Al Lucas, bass; Bobby Donaldson, drums; Ernie Wilkins, arranger, conductor',
+        recorded: '1957-04-13',
+        location: 'Van Gelder Studio, Hackensack, NJ',
+        originalRelease: 'Savoy 1541 (Silent Night / White Christmas), 1958',
+        genre: 'Rhythm and blues',
+        style: 'R&B Christmas record with the Ernie Wilkins band',
+        note: 'Session date and personnel per jazzdisco.org Savoy-era listing; Spotify track is the Savoy original (lengths vary slightly between reissues).',
+        sources: ['https://www.jazzdisco.org/big-maybelle/discography/'],
+      },
+      {
         id: 'silent-night-holy-night--jimmy-smith-1964',
         spotifyId: '4PorrquGVd7Ku1soqq4BZ4',
         performer: 'Jimmy Smith with Billy Byers Or Al Cohn Orchestra',

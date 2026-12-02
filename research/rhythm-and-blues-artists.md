@@ -2749,3 +2749,51 @@ Left out:
 - Deep in a Dream, If I Had You, It Might as Well Be Spring, Nature Boy, That Old Black Magic, It's All Right With Me, Blue and Sentimental, I Want a Little Girl, Don't Take Your Love From Me, My One and Only Love (-): duplicate of existing catalog recordings
 - Other tunes (Tiny's Exercise, Blue Harlem, Hard Tack, Facin' the Face, Heavy Soul, Zonky, Loie, Favela, Blue Samba, ...) (-): not in catalog
 
+## Hadda Brooks
+
+- MusicBrainz: https://musicbrainz.org/artist/b8fd488f-9c16-4ad9-93bd-d0228263c260
+- Notes: Los Angeles pianist-singer (Modern Records 1945-49, London, OKeh 1952-54, Crown 1956-57, 1990s comeback). Searched MusicBrainz track lists, Ace Records notes, vocalgroupharmony Modern history, SecondHandSongs summary; no source I could read gives per-track session dates for her standards (only 'Modern Recordings 1946-47' ranges). Only The Best Things in Life Are Free has a corroborated year (Modern 158A, 1947; take 1 appears on a 'Late December 1947 Modern Sessions' comp). Boogie originals (Swingin' the Boogie, Jump Back Honey, That's My Desire etc.) not in catalog.
+- Added: 1 recording
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| The Best Things in Life Are Free | The Best Things in Life Are Free | Modern 158A, 1947 | 1947 (release) | Vocal jazz | `0aRgjkLelZyOyQyBu3PSMR` | [1](https://acerecords.co.uk/thats-where-i-came-in-the-modern-recordings-1946-47) [2](https://www.vocalgroupharmony.com/7ROWNEW/ModernRecordsPartOne.htm) |
+
+Left out:
+
+- Why Was I Born; Always; Can't We Be Friends; I Can't Get Started; After You've Gone; I'll Get By; Please Be Kind (Am I Blue) (Modern, on Ace 'That's Where I Came In' 1946-47): only a 1946-47 range, no session or release date; not searched
+- The Thrill Is Gone (Femme Fatale / Out of the Blue comp): conflicting dates (SecondHandSongs 1957 vs 1945-53 comp); not added
+- Moonglow; Stardust; Basin Street Blues; Humoresque Boogie; St. Louis Blues Boogie; Sleepy Time Gal (Queen of the Boogie and More (2014)): undated; boogie arrangements/title variants unclear; Moonglow Spotify found (2:38) but undated
+- Misty, Stairway to the Stars, Them There Eyes, But Not for Me, A Foggy Day, Ol' Man River, My Romance, My Ideal, Dream, Don't Take Your Love From Me (1990s-2000s albums (Virgin/Anytime Anyplace Anywhere 1994, I've Got News for You 1999, Time Was When 1996)): undated late-career or reissue sessions; not searched
+
+## Big Maybelle
+
+- MusicBrainz: https://musicbrainz.org/artist/55a434d9-d3d3-462f-9aa9-749938dcf172
+- Notes: Mabel Louise Smith, R&B shouter/ballad singer (OKeh 1952-55, Savoy 1955-59, Brunswick, Rojac). Dates and personnel from jazzdisco.org Big Maybelle session index (Savoy sessions), cross-checked with MusicBrainz track lists. Savoy sessions with Ernie Wilkins (1957) are standards in a jazz-orchestra setting, classed Vocal jazz; others Rhythm and blues. Gaps: OKeh, Brunswick, Rojac and Newport sides lack session dates in sources I read. Other repertoire (Gabbin' Blues, Candy sibling sides, Ring Dang Dilly, 96 Tears etc.): not in catalog.
+- Added: 12 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| I Got It Bad (and That Ain’t Good) | I Got It Bad and That Ain't Good | Savoy 1583, 1960 | 1959-08-13 | Rhythm and blues | `4S59FjBPM0RHJUUMc6GDJu` | [1](https://www.jazzdisco.org/big-maybelle/discography/) |
+| All of Me | All of Me | Savoy 1512 (I Don't Want To Cry / All Of Me), 1957 | 1957-01-28 | Vocal jazz | `407dmNjX7bR1vkq2yI8R7c` | [1](https://www.jazzdisco.org/big-maybelle/discography/) |
+| Mean to Me | Mean To Me | Savoy 1500 (Mean To Me / Tell Me Who), 1956 | 1956-07-20 | Rhythm and blues | `31Vqq8KJXriZC8V1J1nnRk` | [1](https://www.jazzdisco.org/big-maybelle/discography/) |
+| If I Could Be with You (One Hour Tonight) | If I Could Be With You | Savoy MG-14005, 1957 | 1957-01-07 | Vocal jazz | `25VUSgd5ap1TWrtFO7lknG` | [1](https://www.jazzdisco.org/big-maybelle/discography/) |
+| Baby Won’t You Please Come Home | Baby Won't You Please Come Home | Savoy 1558, 1959 | 1957-01-28 | Vocal jazz | `6fCNM4QPONBB8D1NM55HAU` | [1](https://www.jazzdisco.org/big-maybelle/discography/) |
+| Until the Real Thing Comes Along | Until the Real Thing Comes Along | Savoy 1583, 1960 | 1959-08-13 | Rhythm and blues | `222lFjpmKlRpjWb8OxSRZT` | [1](https://www.jazzdisco.org/big-maybelle/discography/) |
+| White Christmas | White Christmas | Savoy 1541, 1958 | 1957-04-13 | Rhythm and blues | `0mplFflYKsB7NeyfvXa5Qf` | [1](https://www.jazzdisco.org/big-maybelle/discography/) |
+| Some of These Days | Some of These Days | Savoy 1576 (I Understand / Some Of These Days), 1959 | 1959-08-13 | Rhythm and blues | `0Lk6F5dpX69kEeblx65jUW` | [1](https://www.jazzdisco.org/big-maybelle/discography/) |
+| I Ain’t Got Nobody (and Nobody Cares for Me) | I Ain't Got Nobody | Savoy 1595 (I Ain't Got Nobody / Going Home Baby), 1961 | 1959-03-16 | Rhythm and blues | `3JhKc7o27dKE0pa9icXLB6` | [1](https://www.jazzdisco.org/big-maybelle/discography/) |
+| Silent Night, Holy Night | Silent Night | Savoy 1541 (Silent Night / White Christmas), 1958 | 1957-04-13 | Rhythm and blues | `4yT2GeuIBxO9bRLkMe94OX` | [1](https://www.jazzdisco.org/big-maybelle/discography/) |
+| Say It Isn’t So | Say It Isn't So | Savoy 1558 (Baby Won't You Please Come Home / Say It Isn't So), 1959 | 1957-01-28 | Vocal jazz | `6Ul58xIP8DLl57Bd08jAP2` | [1](https://www.jazzdisco.org/big-maybelle/discography/) |
+| Jim | Jim | Savoy 1519 (Jim / Rock House), 1957 | 1957-01-07 | Vocal jazz | `466Ta578fISkPkbrmCNBNv` | [1](https://www.jazzdisco.org/big-maybelle/discography/) |
+
+Left out:
+
+- Candy (Savoy 1195, 1956-05-14): duplicate of existing candy--big-maybelle-1956
+- I Cried for You / In the Still of the Night / That's All (The Soul of Big Maybelle, Brunswick 1965): no session date found; not searched
+- Why Was I Born, The Masquerade Is Over, Careless Love, Gloomy Sunday, See See Rider, What a Difference a Day Makes (Rojac/Paramount, The Last of Big Maybelle 1973): no session date found (jazzdisco gives only 'originally released 1973'; 1960s Rojac era); not searched
+- I Can't Give You Anything but Love, How Deep Is the Ocean, I'll Close My Eyes, Why Was I Born (Brunswick What More Can a Woman Do?, 1962; Half Heaven Half Heartache): no session dates found; not searched
+- You'll Never Know (OKeh 1952-55): no session date found; not searched
+- Cherry (live, Newport 1958); Blues in My Heart, Sugar, St. Louis/Beale Street/Memphis Blues (Candy! compilation): no reliable dates; Candy! compilation tracks unsourced; not searched
+- Mean To Me etc. alternate Spotify versions: duplicates of chosen tracks
+

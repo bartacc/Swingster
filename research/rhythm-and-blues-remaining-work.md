@@ -11,13 +11,13 @@ was left out per artist. When an artist is complete, its leftover "not searched"
   Jay McShann, Hot Lips Page, Jimmy McGriff, Gene Ammons, Willis Jackson, Jack McDuff, Helen Humes, Jimmy Rushing,
   Hank Crawford, David "Fathead" Newman, Lionel Hampton, Bill Doggett, Sam "The Man" Taylor,
   Eddie "Cleanhead" Vinson, Stanley Turrentine, Tiny Grimes, Nat King Cole Trio, Nellie Lutcher,
-  Ruth Brown, Dinah Washington, Lou Donaldson, Ike Quebec.
+  Ruth Brown, Dinah Washington, Lou Donaldson, Ike Quebec, Hadda Brooks, Big Maybelle.
 
 ## Left to do
 
-1. **In progress:** Cootie Williams, Cab Calloway, Hadda Brooks, Big Maybelle.
+1. **In progress:** Cootie Williams, Cab Calloway, King Curtis, Jimmy Witherspoon.
 2. **The remaining further artists** from "Artists to add next", in priority order:
-   The Medium list from King Curtis on (King Curtis, Jimmy Witherspoon, Charles Brown, Etta James, …), then the Low list and the
+   The Medium list from Charles Brown on (Charles Brown, Etta James, Sil Austin, Slim Gaillard, …), then the Low list and the
    not-scanned four (Wild Bill Davis, The Orioles, Little Jimmy Scott, The Mighty Blue Kings).
 3. **Verify the newer Spotify ids** with `npm run tracks:verify` (everything added after the first 192
    recordings). Cheap when the tracks are cached.
@@ -57,3 +57,5 @@ Estimate from the pace on 2026-11-30, with two Sonnet agents at a time:
 - Lou Donaldson: Argo/Cadet 1964-65, Cadillac Club 1970, 1971-76 and the Muse/Timeless/Milestone 1980-92 dates were
   not searched (dated catalog tunes, skipped to save tokens).
 - Stanley Turrentine: 1972-97 sessions and sideman dates not searched.
+- Hadda Brooks: her 1946-47 Modern standards (Why Was I Born, Always, I Can't Get Started, …) could be added if a
+  Modern session discography with per-track dates turns up.
