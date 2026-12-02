@@ -3179,3 +3179,80 @@ Left out:
 - Oh, Lady Be Good (1953, 1959) (Slim Gaillard Cavorts / Rides Again): not searched (different session from the 1938 one)
 - other sides (Cement Mixer, Tutti Frutti, Opera in Vout...): not in catalog
 
+## Lucky Millinder
+
+- MusicBrainz: https://musicbrainz.org/artist/108e3471-2cd5-4a88-939e-0bedf463dfa7
+- Notes: Bandleader of Decca/Victor/King jump and swing big bands. Used MusicBrainz recordings (both Millinder artist entries) matched against the catalog, plus a DAHR matrix page (found via search; direct DAHR fetch is blocked). Only Trouble in Mind (June 1941, vocal Sister Rosetta Tharpe) is a catalog tune with a clear date. His Jan-1943/44 remake-style 'Trouble in Mind (c. 08-43)' and 'Lonesome Road' (undated, 2000 comp) were not pursued. Coverage of his full session list was not available (no jazzdisco/wirz page reachable), so other catalog tunes may exist.
+- Added: 1 recording
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Trouble in Mind | Trouble In Mind (06-27-41) | Decca 4041, 1941 | 1941-06-27 | Swing | `0moQQ0tpBZKrcrQhVmnzQd` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000297550) [2](https://musicbrainz.org/artist/108e3471-2cd5-4a88-939e-0bedf463dfa7) |
+
+Left out:
+
+- Trouble in Mind (c. 08-43 version) (Decca 1943-44): different later session, not researched/dated
+- Lonesome Road (comp 2000): undated, not pursued
+- Ow!: probably a different tune from Gillespie's Ow!; not verified
+- other sides (Shout Sister Shout, Big Fat Mama, Who Threw the Whiskey in the Well, Savoy, ...): not in catalog
+
+## Wynonie Harris
+
+- MusicBrainz: https://musicbrainz.org/artist/8f852f3d-7ebd-4177-9a06-dbde10533563
+- Notes: King-label jump-blues shouter. MusicBrainz recordings matched to the catalog; only Night Train (1952) is a catalog tune. MB also shows Ain't Misbehavin', Flamingo, Moonglow etc. dated 2015 on a compilation (not Harris's own recordings, uncertain/undated, rejected). No session date found (DAHR blocked, no King discography reachable), so release date used. The Spotify 3:02 track is credited both to Harris alone and to Lucky Millinder & His Orchestra with Harris, which suggests the King 4555 side was made with Millinder's band; the shorter 2:27/2:31 Spotify versions were not used because unidentified.
+- Added: 1 recording
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Night Train | Night Train | King 4555, July 1952 | 1952-07 (release) | Jump blues | `36KU66dKUQsB9SSHfg6kyg` | [1](https://www.spontaneouslunacy.net/?p=3419) [2](https://musicbrainz.org/artist/8f852f3d-7ebd-4177-9a06-dbde10533563) |
+
+Left out:
+
+- Ain't Misbehavin' / Flamingo / Moonglow / Linger Awhile / Lover Come Back to Me / I'm Getting Sentimental Over You (2015 comp): undated 2015 compilation entries, probably not by Harris; not verified
+- other sides (Good Rockin' Tonight, Bloodshot Eyes, Lollipop Mama, ...): not in catalog
+
+## LaVern Baker
+
+- MusicBrainz: https://musicbrainz.org/artist/affa0adf-7be7-4944-b30d-a09baeb7dd28
+- Notes: Atlantic R&B singer. Sessions and personnel from jazzdisco.org Atlantic 1958/1959/1962 pages; titles matched against catalog via MusicBrainz. Sings Bessie Smith (Jan 1958) yields three catalog tunes. Not found in jazzdisco: St. Louis Blues (MB 1959) and Trouble in Mind (MB 1962), which are probably from non-Atlantic or undated compilations. The See See Rider track is the 1962 Ray Ellis session.
+- Added: 5 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| After You’ve Gone | After You've Gone | Atlantic LP 1281, 1958 | 1958-01-29 | Rhythm and blues | `6aKcOzyRU4pPwGTzFNcjvN` | [1](https://jazzdisco.org/atlantic-records/discography-1958) |
+| See See Rider | See See Rider | Atlantic 45-2167, 1962 (as 'Sea Sea Rider') | 1962-09-26 | Rhythm and blues | `1MW7hcqDWh0ODZA5hVunaO` | [1](https://jazzdisco.org/atlantic-records/discography-1962) |
+| Just a Closer Walk with Thee | Just a Closer Walk with Thee | Atlantic LP, 1959 (Precious Memories) | 1959-06-04 | Other | `4pzzZBZyvVRNVLXviTmyHj` | [1](https://jazzdisco.org/atlantic-records/discography-1959) |
+| Nobody Knows You When You’re Down and Out | Nobody Knows You When You're Down and Out | Atlantic LP 1281, 1958 | 1958-01-27 | Rhythm and blues | `6tvAN25fpnumSIHqObp73k` | [1](https://jazzdisco.org/atlantic-records/discography-1958) |
+| Back Water Blues | Back Water Blues | Atlantic LP 1281, 1958 | 1958-01-29 | Rhythm and blues | `2ABW9AYFdHh1QTGYNVmurr` | [1](https://jazzdisco.org/atlantic-records/discography-1958) |
+
+Left out:
+
+- St. Louis Blues (1959 per MB): no session found in jazzdisco Atlantic discography; undated
+- Trouble in Mind (1962 per MB): no session found; undated
+- Too Close (Precious Memories 1959): gospel song, not Too Close for Comfort
+- Fly Me to the Moon / Body and Soul / Misty Blue / Jim Dandy: later re-recordings, comps or not catalog tunes; not verified
+- other sides (Tweedlee Dee, Jim Dandy, I Cried a Tear, Gimme a Pigfoot, ...): not in catalog
+
+## T-Bone Walker
+
+- MusicBrainz: https://musicbrainz.org/artist/f1a3fb4a-fff6-4556-a290-3704b109da90
+- Notes: Blues guitarist/vocalist. MusicBrainz recordings matched to catalog. Black & White 1947 side dated from a discography listing; the 1969 Bluestime and 1973 Reprise Very Rare tracks are undated so release years used. Call It Stormy Monday is Walker's own song and not the catalog's Eckstine/Hines 'Stormy Monday Blues'; rejected. Many reissue/compilation dates in MB are unreliable.
+- Added: 5 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Please Send Me Someone to Love | Please Send Me Someone to Love | Reprise 2XS 6483, 1973 | 1973 (release) | Rhythm and blues | `2PIw9zMNfQnPjtXQ6o0seA` | [1](https://sessiondays.com/2026/08/14/1973-t-bone-walker-very-rare/) |
+| I Want a Little Girl | I Want A Little Girl | Black & White 125, 1948 | 1947-12-29 | Jump blues | `7Ieq9e90mntfoQAIXzpzOj` | [1](https://musicbrainz.org/artist/f1a3fb4a-fff6-4556-a290-3704b109da90) |
+| Fever (1956; Eddie Cooley, John Davenport | Fever | Reprise 2XS 6483, 1973 | 1973 (release) | Rhythm and blues | `3inAbM9zuNQWICTsTK04OZ` | [1](https://sessiondays.com/2026/08/14/1973-t-bone-walker-very-rare/) |
+| Kansas City | Kansas City | Reprise 2XS 6483, 1973 | 1973 (release) | Rhythm and blues | `3RccLjXysi50jKFR3q6V67` | [1](https://sessiondays.com/2026/08/14/1973-t-bone-walker-very-rare/) |
+| Every Day I Have the Blues | Every Day I Have the Blues | BluesTime LP, 1969 | 1969 (release) | Rhythm and blues | `2Oq5mjHF1IUzA13rJ00M7D` | [1](https://en.wikipedia.org/wiki/Everyday_I_Have_the_Blues_(T-Bone_Walker_album)) |
+
+Left out:
+
+- Call It Stormy Monday / Stormy Monday (Black & White 1947): different composition from catalog Stormy Monday Blues (Eckstine, Hines)
+- Gee Baby, Ain't I Good to You (Feelin' the Blues 1988 comp): undated source, session unknown
+- I Want a Little Girl (1968-73 Paris/Black & Blue version, 5:08) (Delmark/Black & Blue): later re-recording of the same tune; used the 1947 original
+- Runnin' Wild (New Orleans Guitar 2006): undated comp, unknown
+- Every Day I Have the Blues (Very Rare / live versions): only the 1969 studio album version added
+- other sides (T-Bone Shuffle, Mean Old World, Strollin' With Bones ...): not in catalog
+

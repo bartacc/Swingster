@@ -757,6 +757,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Basie%27s_Beatle_Bag'],
       },
       {
+        id: 'kansas-city--t-bone-walker-1973',
+        spotifyId: '3RccLjXysi50jKFR3q6V67',
+        performer: 'T-Bone Walker',
+        recorded: '1973',
+        dateIsRelease: true,
+        originalRelease: 'Reprise 2XS 6483, 1973',
+        genre: 'Rhythm and blues',
+        style: 'Horn-section R&B/blues shuffle with James Booker piano',
+        note: 'Reprise 2XS 6483 ’Very Rare’, produced by Leiber and Stoller; recording dates not documented, release year 1973 used. Length 2:44.',
+        sources: ['https://sessiondays.com/2026/08/14/1973-t-bone-walker-very-rare/'],
+      },
+      {
         id: 'kansas-city--jay-mcshann-1977',
         spotifyId: '2KN5iLbfcZ8FBzl56c0q1q',
         performer: 'Jay McShann',

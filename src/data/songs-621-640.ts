@@ -2016,6 +2016,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Night_Train_(Jimmy_Forrest_composition)'],
       },
       {
+        id: 'night-train--wynonie-harris-1952',
+        spotifyId: '36KU66dKUQsB9SSHfg6kyg',
+        performer: 'Wynonie Harris (with Lucky Millinder and His Orchestra)',
+        recorded: '1952-07',
+        dateIsRelease: true,
+        originalRelease: 'King 4555, July 1952',
+        genre: 'Jump blues',
+        style: 'Jump blues shouter with big-band horns, Night Train riff',
+        note: 'No session date found; July 1952 is the King 4555 release. Band credit inferred from the 3:02 Spotify track credits (Millinder/Harris); moderate confidence.',
+        sources: ['https://www.spontaneouslunacy.net/?p=3419', 'https://musicbrainz.org/artist/8f852f3d-7ebd-4177-9a06-dbde10533563'],
+      },
+      {
         id: 'night-train--earl-bostic-1958',
         spotifyId: '2GEyHIbIdGMCWkgB4egy3r',
         performer: 'Earl Bostic and His Orchestra',

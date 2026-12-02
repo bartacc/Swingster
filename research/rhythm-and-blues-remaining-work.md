@@ -13,13 +13,12 @@ was left out per artist. When an artist is complete, its leftover "not searched"
   Eddie "Cleanhead" Vinson, Stanley Turrentine, Tiny Grimes, Nat King Cole Trio, Nellie Lutcher,
   Ruth Brown, Dinah Washington, Lou Donaldson, Ike Quebec, Hadda Brooks, Big Maybelle,
   Cootie Williams, Cab Calloway, King Curtis, Jimmy Witherspoon, Erskine Hawkins, Pete Johnson, Tab Smith, Julia Lee,
-  Charles Brown, Etta James, Sil Austin, Slim Gaillard.
+  Charles Brown, Etta James, Sil Austin, Slim Gaillard, Lucky Millinder, Wynonie Harris, LaVern Baker, T-Bone Walker.
 
 ## Left to do
 
 1. **In progress:** Johnny Moore's Three Blazers,
-   Big Bad Voodoo Daddy, Royal Crown Revue, Hal Singer, Red Prysock, Lucky Millinder, Wynonie Harris, LaVern Baker,
-   T-Bone Walker.
+   Big Bad Voodoo Daddy, Royal Crown Revue, Hal Singer, Red Prysock.
 2. **The remaining further artists** from "Artists to add next", in priority order:
    The Low list (Flip Phillips, Joe Williams, Eddie Heywood, Johnny Hodges, …) and the
    not-scanned four (Wild Bill Davis, The Orioles, Little Jimmy Scott, The Mighty Blue Kings).

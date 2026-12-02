@@ -1859,6 +1859,18 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/300005317'],
       },
       {
+        id: 'i-want-a-little-girl--t-bone-walker-1947',
+        spotifyId: '7Ieq9e90mntfoQAIXzpzOj',
+        performer: 'T-Bone Walker and His Band',
+        recorded: '1947-12-29',
+        location: 'Los Angeles',
+        originalRelease: 'Black & White 125, 1948',
+        genre: 'Jump blues',
+        style: 'Jump/jump-blues side with horns, piano and guitar solo',
+        note: 'Session date from a Black & White discography listing (matrix BW 695-2) found via search; Wikipedia says 1948. Length 2:47.',
+        sources: ['https://musicbrainz.org/artist/f1a3fb4a-fff6-4556-a290-3704b109da90'],
+      },
+      {
         id: 'i-want-a-little-girl--big-joe-turner-1956',
         spotifyId: '7tKTiH52ruAtk3uRjSOPki',
         performer: 'Big Joe Turner',

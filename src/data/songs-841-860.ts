@@ -1314,6 +1314,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Cold_Sweat_(album)'],
       },
       {
+        id: 'fever--t-bone-walker-1973',
+        spotifyId: '3inAbM9zuNQWICTsTK04OZ',
+        performer: 'T-Bone Walker',
+        recorded: '1973',
+        dateIsRelease: true,
+        originalRelease: 'Reprise 2XS 6483, 1973',
+        genre: 'Rhythm and blues',
+        style: 'Funky blues-R&B with Sweet Inspirations and Dizzy Gillespie',
+        note: 'Reprise 2XS 6483 ’Very Rare’, produced by Leiber and Stoller; recording dates not documented, release year 1973 used. Length 4:08.',
+        sources: ['https://sessiondays.com/2026/08/14/1973-t-bone-walker-very-rare/'],
+      },
+      {
         id: 'fever--ray-charles-cole-2004',
         spotifyId: '6aJEgZFcPFJ3WuGm6EzqfH',
         performer: 'Ray Charles and Natalie Cole',

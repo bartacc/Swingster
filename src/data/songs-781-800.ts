@@ -113,6 +113,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/contemporary-records/discography-1957-1958/#581124'],
       },
       {
+        id: 'just-a-closer-walk-with-thee--lavern-baker-1959',
+        spotifyId: '4pzzZBZyvVRNVLXviTmyHj',
+        performer: 'LaVern Baker with Reggie Obrecht’s Orchestra and the Alex Bradford Singers',
+        recorded: '1959-06-04',
+        location: 'New York City',
+        originalRelease: 'Atlantic LP, 1959 (Precious Memories)',
+        genre: 'Other',
+        style: 'Gospel with the Alex Bradford Singers and Reggie Obrecht’s orchestra',
+        note: 'Gospel session with the Alex Bradford Singers, 4 Jun 1959 per jazzdisco.',
+        sources: ['https://jazzdisco.org/atlantic-records/discography-1959'],
+      },
+      {
         id: 'just-a-closer-walk-with-thee--patti-page-1959',
         spotifyId: '1zJMx1w8w3ovRg6vDyzRgR',
         performer: 'Patti Page',

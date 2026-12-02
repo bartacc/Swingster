@@ -1042,6 +1042,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Trouble_in_Mind_(song)'],
       },
       {
+        id: 'trouble-in-mind--lucky-millinder-1941',
+        spotifyId: '0moQQ0tpBZKrcrQhVmnzQd',
+        performer: 'Lucky Millinder and His Orchestra (vocal Sister Rosetta Tharpe)',
+        recorded: '1941-06-27',
+        location: 'New York City',
+        originalRelease: 'Decca 4041, 1941',
+        genre: 'Swing',
+        style: 'Big-band swing blues with Sister Rosetta Tharpe vocal',
+        note: 'DAHR matrix 69437 take A, 6/27/1941; Spotify title carries the date. Length 2:33.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000297550', 'https://musicbrainz.org/artist/108e3471-2cd5-4a88-939e-0bedf463dfa7'],
+      },
+      {
         id: 'trouble-in-mind--julia-lee-1944',
         spotifyId: '4QLi7oDZ604cbY0WA8QpST',
         performer: 'Jay McShann’s Kansas City Stompers featuring Julia Lee',

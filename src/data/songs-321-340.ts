@@ -257,6 +257,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Kidney_Stew_Is_Fine'],
       },
       {
+        id: 'please-send-me-someone-to-love--t-bone-walker-1973',
+        spotifyId: '2PIw9zMNfQnPjtXQ6o0seA',
+        performer: 'T-Bone Walker',
+        recorded: '1973',
+        dateIsRelease: true,
+        originalRelease: 'Reprise 2XS 6483, 1973',
+        genre: 'Rhythm and blues',
+        style: 'Blues ballad with horns and strings (Bergen White), Charles Brown on Rhodes',
+        note: 'Reprise 2XS 6483 ’Very Rare’, produced by Leiber and Stoller; recording dates not documented, release year 1973 used. Length 2:46.',
+        sources: ['https://sessiondays.com/2026/08/14/1973-t-bone-walker-very-rare/'],
+      },
+      {
         id: 'please-send-me-someone-to-love--bb-king-hucknall-1997',
         spotifyId: '1NRZsuvO69KzsPfUx3ZNo9',
         performer: 'B.B. King and Mick Hucknall',
