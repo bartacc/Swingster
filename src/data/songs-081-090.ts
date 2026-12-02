@@ -574,6 +574,18 @@ export const songs: Song[] = [
         sources: [CJS('memories-of-you')],
       },
       {
+        id: 'memories-of-you--ink-spots-1939',
+        spotifyId: '4hQz8039EjNsKvsNPQZzdW',
+        performer: 'The Ink Spots',
+        recorded: '1939-10-03',
+        location: 'New York City',
+        originalRelease: 'Decca, 1939',
+        genre: 'Vocal jazz',
+        style: 'Pop vocal quartet in the Ink Spots style, guitar and rhythm',
+        note: 'DAHR Decca matrix 66463, 3 Oct 1939. Other Spotify copies run 3:01-3:03; this one is 2:56.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000294576'],
+      },
+      {
         id: 'memories-of-you--benny-goodman-sextet-1939',
         spotifyId: '7BYVK6V8w2yRCf24uHnCBT',
         performer: 'Benny Goodman Sextet',

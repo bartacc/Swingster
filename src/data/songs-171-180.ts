@@ -517,6 +517,18 @@ export const songs: Song[] = [
     ],
     recordings: [
       {
+        id: 'limehouse-blues--mills-brothers-1934',
+        spotifyId: '0M3SSIJB44909huGpjtnHM',
+        performer: 'The Mills Brothers',
+        recorded: '1934-09-14',
+        location: 'New York City',
+        originalRelease: 'Decca, 1934',
+        genre: 'Vocal jazz',
+        style: 'Vocal quartet with guitar',
+        note: 'DAHR lists Decca matrix 38639 on 14 Sept 1934.',
+        sources: ['https://adp.library.ucsb.edu/index.php/mastertalent/detail/103495/Mills_Brothers?Matrix_page=100000'],
+      },
+      {
         id: 'limehouse-blues--cannonball-adderley-1959',
         spotifyId: '4CkdTvoBBvdSv5aAryGT3i',
         performer: 'Cannonball Adderley Quintet',
@@ -807,6 +819,18 @@ export const songs: Song[] = [
         style: 'Dance band',
         isFirstRecording: true,
         sources: ['https://www.classicjazzstandards.com/songs/i-m-getting-sentimental-over-you/', 'https://www.jazzstandards.com/compositions-1/imgettingsentimentaloveryou.htm', 'https://en.wikipedia.org/wiki/I%27m_Getting_Sentimental_over_You'],
+      },
+      {
+        id: 'im-getting-sentimental-over-you--ink-spots-1939',
+        spotifyId: '6VKMutT1M42aqfGZSmIjQU',
+        performer: 'The Ink Spots',
+        recorded: '1939-10-11',
+        location: 'New York City',
+        originalRelease: 'Decca, 1939',
+        genre: 'Vocal jazz',
+        style: 'Pop vocal quartet in the Ink Spots style',
+        note: 'DAHR Decca matrix 66752 (’I’m gettin’ sentimental over you’), 11 Oct 1939 as shown in a search snippet.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000294865'],
       },
       {
         id: 'im-getting-sentimental-over-you--earl-bostic-1951',

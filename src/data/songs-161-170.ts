@@ -809,6 +809,17 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000312838', 'https://adp.library.ucsb.edu/index.php/matrix/detail/2000312835/84618-St._Louis_blues', 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000312836', 'https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e'],
       },
       {
+        id: 'sheik-of-araby--fats-domino-1958',
+        spotifyId: '1tEd3vYEYxdlmb0esRFRk6',
+        performer: 'Fats Domino',
+        recorded: '1958',
+        originalRelease: 'Imperial LP 9153 ...A Lot of Dominos!, 1960',
+        genre: 'Rhythm and blues',
+        style: 'Up-tempo R&B treatment of the 1921 tune',
+        note: 'Wikipedia’s list gives two versions, 15 Aug 1958 (mono LP) and 30 Oct 1958 (take 6), and its session table says 23 Sept / 4 Nov, so only the year is given.',
+        sources: ['https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Fats_Domino', 'https://en.wikipedia.org/wiki/Let%27s_Play_Fats_Domino'],
+      },
+      {
         id: 'sheik-of-araby--hot-sugar-2011',
         spotifyId: '1YLKuxO4yQKQG6W7cvFq1p',
         performer: 'Hot Sugar Band',

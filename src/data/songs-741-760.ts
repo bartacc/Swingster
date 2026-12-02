@@ -1628,6 +1628,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Joe_Williams_Sings_About_You!'],
       },
       {
+        id: 'youre-a-sweetheart--mose-allison-1960',
+        spotifyId: '2MU1LK3Oxwd7Ra24oe0oMz',
+        performer: 'Mose Allison',
+        personnel: 'Mose Allison, piano, vocal; Henry Grimes, bass; Paul Motian, drums',
+        recorded: '1960-06-30',
+        location: 'New York City',
+        originalRelease: 'Columbia CL 1565, 1960',
+        genre: 'Vocal jazz',
+        style: 'Piano trio with Allison’s vocal',
+        sources: ['https://www.jazzdisco.org/mose-allison/discography/'],
+      },
+      {
         id: 'youre-a-sweetheart--shirley-scott-1967',
         spotifyId: '3AFDSPAhlcUpLoUk5uZw43',
         performer: 'Shirley Scott Trio',

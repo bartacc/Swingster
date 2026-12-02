@@ -3457,3 +3457,124 @@ Left out:
 - Every Day I Have the Blues, Roll 'Em Pete, I Can't Believe, A Fine Romance, There Will Never Be Another You, This Can't Be Love, I'm Beginning to See the Light, Too Close for Comfort, Out of Nowhere, It Don't Mean a Thing, I Only Have Eyes for You: already in catalog
 - Basie-era blues (The Comeback, Alright Okay You Win, In the Evening, My Baby Upsets Me, Smack Dab): not in catalog
 
+## The Mills Brothers
+
+- MusicBrainz: https://musicbrainz.org/artist/fb1080d4-aaf7-430e-b588-6a6ce79e2eb3
+- Notes: Vocal quartet (Brunswick 1931-34, Decca 1934 on). DAHR (adp.library.ucsb.edu) was reachable only through web-search snippets, not directly, so only titles with a matrix date seen in those snippets are included. Spotify tracks sit on chronological compilations; where one title has two sessions, matching is by the compilation's chronological position and length, flagged in each note. Many catalog titles were already in the catalog.
+- Added: 5 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Limehouse Blues | Limehouse Blues | Decca, 1934 | 1934-09-14 | Vocal jazz | `0M3SSIJB44909huGpjtnHM` | [1](https://adp.library.ucsb.edu/index.php/mastertalent/detail/103495/Mills_Brothers?Matrix_page=100000) |
+| Some of These Days | Some of These Days | Decca, 1934 | 1934-09-14 | Vocal jazz | `554g5RvjRCCHp6aFjVwusG` | [1](https://adp.library.ucsb.edu/index.php/mastertalent/detail/103495/Mills_Brothers?Matrix_page=100000) |
+| Rockin’ Chair | Rockin' Chair | Brunswick 6278, 1932 | 1932-03-08 | Vocal jazz | `1OPcYojIMO7z6HtMsLeyTx` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000649502) |
+| Rockin’ Chair | Rockin' Chair | Decca, 1934 | 1934-09-14 | Vocal jazz | `2HCtJtReOHFxBHcULh4UnF` | [1](https://adp.library.ucsb.edu/index.php/matrix/detail/2000286753/38640-Rockin_chair) |
+| Lazy River | Lazy River | Decca, 1941 | 1941-10-22 | Vocal jazz | `0hu3UT8WqWY37OnPXRXmiW` | [1](https://adp.library.ucsb.edu/index.php/matrix/detail/2000297967/69854-Lazy_river) |
+
+Left out:
+
+- Nobody's Sweetheart (Brunswick 6197, 1931): two 1931 takes (TE37231 on 25 Sept, E37288 on 9 Oct) and two Spotify tracks of different lengths on Chronological Vol. 1; could not tell which is which
+- I Can't Give You Anything But Love (Brunswick B12782, 22 Dec 1932): Spotify has a Mills-only track (Vol. 2, 2:51) and one with Duke Ellington; unclear whether the 12-22-1932 session was the Ellington collaboration, so not added
+- Georgia on My Mind, Basin Street Blues, Sweet Lorraine, Bugle Call Rag, Exactly Like You, Bye Bye Blackbird, Whispering and other Mills Brothers standards (Brunswick/Decca): no session date found (DAHR itself not reachable, only partial search snippets); not searched
+- Sweet Georgia Brown, St. Louis Blues, I've Found a New Baby, It Don't Mean a Thing, Dinah, Sweet Sue, Baby Won't You Please Come Home, Tiger Rag, I'll Be Around, Old Folks at Home, Shine, You Rascal You, Lulu's Back in Town, Nagasaki, Chinatown, Flat Foot Floogie (various): duplicate of existing catalog recordings
+- Paper Doll, Glow-Worm, Up a Lazy River (1950s), Be My Life's Companion etc. (Decca): not in catalog
+
+## The Ink Spots
+
+- MusicBrainz: https://musicbrainz.org/artist/75f47650-8a52-494a-8334-c5279bc6db09
+- Notes: Pop vocal quartet (Decca 1939-1950s). DAHR was reachable only through web-search snippets, so only titles with a matrix date seen there were considered; those on Spotify were matched on compilations by length. Genre follows the existing catalog entries (Vocal jazz).
+- Added: 3 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Memories of You | Memories of You | Decca, 1939 | 1939-10-03 | Vocal jazz | `4hQz8039EjNsKvsNPQZzdW` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000294576) |
+| I’m Getting Sentimental Over You | I'm Getting Sentimental Over You | Decca, 1939 | 1939-10-11 | Vocal jazz | `6VKMutT1M42aqfGZSmIjQU` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000294865) |
+| I’ll Never Smile Again | I'll Never Smile Again | Decca, 1940 | 1940-08-08 | Vocal jazz | `5yyQEHPb0BTElUrgeyGZ33` | [1](https://adp.library.ucsb.edu/names/106451) |
+
+Left out:
+
+- Until the Real Thing Comes Along (Decca matrix 69566, 25 Jul 1941): date found, but Spotify copies differ in length (3:20 vs 3:34-3:37 vs 4:53), so the 1941 take could not be confirmed
+- Don't Get Around Much Anymore, I'm Beginning to See the Light (with Ella), Coquette, Prisoner of Love, To Each His Own (Decca): duplicate of existing catalog recordings
+- Maybe (Decca 67863) (Decca 1940): different song with the same title (not Gershwin's)
+- If I Didn't Care, Java Jive, My Prayer, Whispering Grass, Do I Worry, We'll Meet Again, Driftwood, etc. (Decca): not in catalog
+- Deep Purple, My Reverie, Pennies from Heaven, If I Had You and other possible catalog tunes (Decca): no session date found in the searches; not searched on Spotify
+
+## Mose Allison
+
+- MusicBrainz: https://musicbrainz.org/artist/18b76828-4b12-44c1-b8d9-ae82b22557a0
+- Notes: Piano/vocal jazz-blues artist. Dates are session dates from jazzdisco.org's Mose Allison discography (Prestige 1957-59, Columbia 1959-61, Atlantic 1962-70s). Spotify matches by title/album/length against the original issue; Prestige and Columbia reissue albums on Spotify carry the original takes. Genre: Mainstream jazz for trio/instrumental, Vocal jazz where Allison sings (existing catalog uses both). Whether How Long / Everything I Have / The Song Is Ended are sung is unverified.
+- Added: 18 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Love for Sale | Love for Sale | Columbia CL 1444, 1960 | 1960-01-11 | Mainstream jazz | `3uOSzRU4YpZttwl4hK78aA` | [1](https://www.jazzdisco.org/mose-allison/discography/) |
+| Love for Sale | Love for Sale (live) | Atlantic LP 1450, 1966 | 1965-10 | Mainstream jazz | `5QtXFWmLnVrdrhgmguDQXa` | [1](https://www.jazzdisco.org/mose-allison/discography/) |
+| Prelude to a Kiss | Prelude to a Kiss | Prestige PRLP 7152 | 1958-08-15 | Mainstream jazz | `0NQ1Ruvo1y0vWnHFkJZ2Lo` | [1](https://www.jazzdisco.org/mose-allison/discography/) |
+| Don’t Get Around Much Anymore | Don't Get Around Much Anymore | Prestige 45-130, 1958 | 1958-01-24 | Vocal jazz | `4NAghzmu2e1UYUmOw5JbAU` | [1](https://www.jazzdisco.org/mose-allison/discography/) |
+| Since I Fell for You | Since I Fell for You (live) | Atlantic LP 1450, 1966 | 1965-10 | Vocal jazz | `0If9tm4sIyAvavoMtbUR8c` | [1](https://www.jazzdisco.org/mose-allison/discography/) |
+| Blues in the Night | Blues in the Night | Atlantic SD 1550, 1970 | 1970-01-22 | Vocal jazz | `7uhLLG0YFQq8e44bKJaZ5A` | [1](https://www.jazzdisco.org/mose-allison/discography/) |
+| How Long Has This Been Going On? | How Long Has This Been Going On | Prestige PRLP 7137, 1958 | 1958-01-24 | Mainstream jazz | `5Q1cFM6wPQkOWdUA1HERpQ` | [1](https://www.jazzdisco.org/mose-allison/discography/) |
+| Old Devil Moon | Ole Devil Moon | Prestige PRLP 7215 | 1958-04-18 | Mainstream jazz | `6Jivvs4m93zXm73KFhxliX` | [1](https://www.jazzdisco.org/mose-allison/discography/) |
+| I Ain’t Got Nobody (and Nobody Cares for Me) | I Ain't Got Nobody | Columbia CL 1565, 1960 | 1960-09-09 | Vocal jazz | `2eDtC02XZ4jKrJlrBSoYnj` | [1](https://www.jazzdisco.org/mose-allison/discography/) |
+| Bye Bye Blues | Bye Bye Blues | Prestige PRLP 7137, 1958 | 1958-01-24 | Mainstream jazz | `30O602NZPKEFDW8Cx1F5PI` | [1](https://www.jazzdisco.org/mose-allison/discography/) |
+| Cabin in the Sky | Cabin in the Sky | Prestige PRLP 7152 | 1958-08-15 | Mainstream jazz | `3n086ciTsU4WIjmWEd53dU` | [1](https://www.jazzdisco.org/mose-allison/discography/) |
+| Everything I Have Is Yours | Everything I Have Is Yours | Atlantic LP 1398, 1962 | 1962-03-15 | Mainstream jazz | `5yF6Tp13bBByTF2utZYYsx` | [1](https://www.jazzdisco.org/mose-allison/discography/) |
+| The Song Is Ended | The Song Is Ended | Atlantic LP 1398, 1962 | 1962-03-15 | Mainstream jazz | `7kzURAsQ0QeP4Xm6IwwIC7` | [1](https://www.jazzdisco.org/mose-allison/discography/) |
+| Blueberry Hill | Blueberry Hill | Prestige PRLP 7091, 1957 | 1957-03-07 | Mainstream jazz | `0AB2ZAkM1FZujerSBanCMi` | [1](https://www.jazzdisco.org/mose-allison/discography/) |
+| You Turned the Tables on Me | You Turned the Tables on Me | Columbia CL 1565, 1960 | 1960-06-28 | Vocal jazz | `1vS1TvT7InUczY5Qb2DwpL` | [1](https://www.jazzdisco.org/mose-allison/discography/) |
+| You’re a Sweetheart | You're a Sweetheart | Columbia CL 1565, 1960 | 1960-06-30 | Vocal jazz | `2MU1LK3Oxwd7Ra24oe0oMz` | [1](https://www.jazzdisco.org/mose-allison/discography/) |
+| You Are My Sunshine | You Are My Sunshine | Atlantic SD 1511, 1968 | 1968-07-10 | Vocal jazz | `46hAY7KPyhCfJTdPOksYwC` | [1](https://www.jazzdisco.org/mose-allison/discography/) |
+| Stranger in Paradise | Stranger in Paradise | Prestige, c.1960 | 1958-04-18 | Mainstream jazz | `4FT7InLoeRy5MsEM51jkHm` | [1](https://www.jazzdisco.org/mose-allison/discography/) |
+
+Left out:
+
+- Do Nothing 'Till You Hear From Me (Prestige 45-150 / PRLP 7189, 1959-02-13): no Spotify match (only a live 2002 version)
+- Trouble in Mind / I Thought About You / Please Don't Talk About Me / So Rare (various): duplicate of existing catalog recordings
+- Old Devil Moon (1965 live), Don't Get Around Much Anymore (1965 live), You Are My Sunshine (1972 live), Since I Fell For You (1972), Do Nothin' Till You Hear From Me (1971), Blues in the Night alt, St. Louis Blues (1990s), Trouble in Mind (1987), My Ideal (various): not searched / skipped for yield: later or live duplicates of tunes already covered; lower-priority
+- Parchman Farm, Seventh Son, Young Man Blues, Wild Man on the Loose and other originals (various): not in catalog
+
+## Eddie Durham
+
+- MusicBrainz: https://musicbrainz.org/artist/216b558a-3909-4ea5-9364-7c7c1f9e965d
+- Notes: Guitarist, trombonist, arranger and composer (1906-1987). Little under his own name; the documented sessions are the March 1938 Commodore Kansas City Five date (jazzdisco.org, listed as Eddie Durham and His Base Four) and the Sept 1938 Kansas City Six session (Mosaic Lester Young/Basie discography, Durham a sideman). Wikipedia's discography lists only two leader albums (RCA 1974, JSP 1981) with no catalog tunes found. Spotify tracks are on compilations.
+- Added: 3 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Love Me or Leave Me | Love Me or Leave Me | Columbia CG 33566 / Commodore XFL 14937 (not issued on 78 at the time) | 1938-03-18 | Swing | `3mnHgBwP2YLPs4LCYdV6QV` | [1](https://www.jazzdisco.org/kansas-city-five/discography) |
+| Them There Eyes | Them There Eyes | Commodore 511, 1938 | 1938-09-27 | Swing | `6B5F5eoV97k0Kvb0K5akIE` | [1](https://www.mosaicrecords.com/the-lester-young-count-basie-sessions-1936-1947/) |
+| I Know That You Know | I Know That You Know | Commodore 510, 1938 | 1938-03-18 | Swing | `62BNA5osAJbP0xPTyJOJLV` | [1](https://www.jazzdisco.org/kansas-city-five/discography) |
+
+Left out:
+
+- Topsy / Time Out / Wham (Durham compositions) (various): Spotify finds only Basie/Goodman/Tal Farlow/Tatum versions or nothing; no Durham-led recording of these found
+- Moten Swing, I Want a Little Girl, Way Down Yonder in New Orleans (1932 / 1938): duplicate of existing catalog recordings
+- Three Little Words (Kansas City Six, 1944) (Commodore): already in catalog; Durham not in that band
+- Swinging the Blues, Jumpin' at the Woodside, Time Out, Topsy by Basie; Wham, Easter Parade etc. by Lunceford (1937-39): Durham arrangements/compositions but credited to other bandleaders; not Durham-led, skipped
+- Eddie Durham's All-Star Girl Orchestra 1940s, RCA 1974 album, Blue Bone (JSP 1981) (various): no catalog tunes found in available discography sources
+
+## Fats Domino
+
+- MusicBrainz: https://musicbrainz.org/artist/e787de5d-49e2-4b1f-9bde-1fd3a671b971
+- Notes: New Orleans R&B pianist. Session dates from Wikipedia's 'List of songs recorded by Fats Domino' (compiled from Imperial/Rick Coleman sources); the list's session table and song table disagree for several 1958 titles, flagged in notes. The 1950s Imperial singles/LPs on Spotify were matched by album and length. Genre kept as Rhythm and blues throughout.
+- Added: 6 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Sheik of Araby | The Sheik of Araby | Imperial LP 9153 ...A Lot of Dominos!, 1960 | 1958 | Rhythm and blues | `1tEd3vYEYxdlmb0esRFRk6` | [1](https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Fats_Domino) [2](https://en.wikipedia.org/wiki/Let%27s_Play_Fats_Domino) |
+| Margie | Margie | Imperial 5585, 1959 | 1958-10-30 | Rhythm and blues | `1tZJwIbnUsbiTMZA8szfyj` | [1](https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Fats_Domino) [2](https://en.wikipedia.org/wiki/Let%27s_Play_Fats_Domino) |
+| When the Saints Go Marching In | When the Saints Go Marching In | Imperial 5569, 1959 | 1958-11-04 | Rhythm and blues | `595eQM07CBMdZKxsPFUU9o` | [1](https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Fats_Domino) [2](https://en.wikipedia.org/wiki/Let%27s_Play_Fats_Domino) |
+| My Blue Heaven | My Blue Heaven | Imperial 5386, 1956 | 1955-12-23 | Rhythm and blues | `78oKfI349JohexdJUjJWGU` | [1](https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Fats_Domino) [2](https://en.wikipedia.org/wiki/Let%27s_Play_Fats_Domino) |
+| Red Sails in the Sunset | Red Sails in the Sunset | ABC-Paramount 45-10484, 1963 | 1963-05-01 | Rhythm and blues | `64LiTj9DIdsUxnBf2JFuW2` | [1](https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Fats_Domino) |
+| Careless Love | Careless Love | Imperial 5145, 1951 | 1951 | Rhythm and blues | `6klq8HEMzrCwTxwnkX6C4V` | [1](https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Fats_Domino) |
+
+Left out:
+
+- Once in a While (Imperial, Aug/Sept 1958 (I Miss You So)): no Spotify match (only French 'Surboum' budget track credited to an orchestra)
+- Easter Parade (recorded 1959-06-18 (I Miss You So)): no Spotify match (only the French 'Surboum' budget release)
+- Kansas City (ABC-Paramount 10596, 1964-10-08): only Spotify track is on a 1977 Volume II compilation; not confirmed as the 1964 take
+- Rockin' Chair / Trust in Me (Imperial 1951-52): different songs with the same titles (Domino/Young and Domino/Jarrett originals), not the catalog tunes
+- Blueberry Hill, Coquette (Imperial 1956/1958): duplicate of existing catalog recordings
+- Sentimental Journey, When You're Smiling, I'm in the Mood for Love, As Time Goes By etc. (live / 1960s-80s / instrumental sessions): live or late recordings, not searched
+- Ain't That a Shame, I'm Walkin', Blue Monday, Walking to New Orleans, etc. (Imperial): not in catalog
+

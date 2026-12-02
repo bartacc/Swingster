@@ -493,6 +493,18 @@ export const songs: Song[] = [
         ],
       },
       {
+        id: 'how-long-has-this-been-going-on--mose-allison-1958',
+        spotifyId: '5Q1cFM6wPQkOWdUA1HERpQ',
+        performer: 'Mose Allison',
+        personnel: 'Mose Allison, piano, vocal; Addison Farmer, bass; Nick Stabulas, drums',
+        recorded: '1958-01-24',
+        location: 'Van Gelder Studio, Hackensack, NJ',
+        originalRelease: 'Prestige PRLP 7137, 1958',
+        genre: 'Mainstream jazz',
+        style: 'Piano trio',
+        sources: ['https://www.jazzdisco.org/mose-allison/discography/'],
+      },
+      {
         id: 'how-long-has-this-been-going-on--chet-baker-1958',
         spotifyId: '5hWuM4dcj6FxJBKd20KpVW',
         performer: 'Chet Baker',

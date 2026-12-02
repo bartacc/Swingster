@@ -834,6 +834,17 @@ export const songs: Song[] = [
         sources: ['https://musicfactsdb.com/Recording/Index/5912258'],
       },
       {
+        id: 'cabin-in-the-sky--mose-allison-1958',
+        spotifyId: '3n086ciTsU4WIjmWEd53dU',
+        performer: 'Mose Allison',
+        recorded: '1958-08-15',
+        location: 'Van Gelder Studio, Hackensack, NJ',
+        originalRelease: 'Prestige PRLP 7152',
+        genre: 'Mainstream jazz',
+        style: 'Piano trio',
+        sources: ['https://www.jazzdisco.org/mose-allison/discography/'],
+      },
+      {
         id: 'cabin-in-the-sky--dinah-washington-1961',
         spotifyId: '6ZrYMJ8UIQGC4zSJod6C1i',
         performer: 'Dinah Washington',

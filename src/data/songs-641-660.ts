@@ -1824,6 +1824,18 @@ export const songs: Song[] = [
         note: 'Heard on a chronological series whose track title carries the date 08-24-36 (2:55).',
         sources: ['https://en.wikipedia.org/wiki/You_Turned_the_Tables_on_Me'],
       },
+      {
+        id: 'you-turned-the-tables-on-me--mose-allison-1960',
+        spotifyId: '1vS1TvT7InUczY5Qb2DwpL',
+        performer: 'Mose Allison',
+        personnel: 'Mose Allison, piano, vocal; Addison Farmer, bass; Jerry Segal, drums',
+        recorded: '1960-06-28',
+        location: 'New York City',
+        originalRelease: 'Columbia CL 1565, 1960',
+        genre: 'Vocal jazz',
+        style: 'Piano trio with Allison’s vocal',
+        sources: ['https://www.jazzdisco.org/mose-allison/discography/'],
+      },
     ],
   },
 

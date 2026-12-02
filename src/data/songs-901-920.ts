@@ -1854,6 +1854,17 @@ export const songs: Song[] = [
         note: 'No session date was found, so the original release month is given.',
         sources: ['https://en.wikipedia.org/wiki/You_Are_My_Sunshine'],
       },
+      {
+        id: 'you-are-my-sunshine--mose-allison-1968',
+        spotifyId: '46hAY7KPyhCfJTdPOksYwC',
+        performer: 'Mose Allison',
+        recorded: '1968-07-10',
+        location: 'Annex Studios, Los Angeles',
+        originalRelease: 'Atlantic SD 1511, 1968',
+        genre: 'Vocal jazz',
+        style: 'Trio with Allison’s vocal',
+        sources: ['https://www.jazzdisco.org/mose-allison/discography/'],
+      },
     ],
   },
 

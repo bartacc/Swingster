@@ -824,6 +824,17 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000296508', 'https://adp.library.ucsb.edu/index.php/objects/refer/315352', 'https://mail.45worlds.com/78rpm/record/7827'],
       },
       {
+        id: 'careless-love--fats-domino-1951',
+        spotifyId: '6klq8HEMzrCwTxwnkX6C4V',
+        performer: 'Fats Domino',
+        recorded: '1951',
+        originalRelease: 'Imperial 5145, 1951',
+        genre: 'Rhythm and blues',
+        style: 'Early Imperial R&B/blues treatment of the traditional tune',
+        note: 'Wikipedia gives January 1951 in the session table and February 1951 in the song list, so only the year is stated. Traditional tune, which is what the catalog entry (Handy/Williams) covers.',
+        sources: ['https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Fats_Domino'],
+      },
+      {
         id: 'careless-love--jimmy-rushing-1956',
         spotifyId: '4gqqx3Qd8fxe0qiqRzcy7u',
         performer: 'Jimmy Rushing with Buck Clayton’s Orchestra',

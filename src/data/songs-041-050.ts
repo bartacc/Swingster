@@ -1148,6 +1148,17 @@ export const songs: Song[] = [
         sources: [CJS('prelude-to-a-kiss')],
       },
       {
+        id: 'prelude-to-a-kiss--mose-allison-1958',
+        spotifyId: '0NQ1Ruvo1y0vWnHFkJZ2Lo',
+        performer: 'Mose Allison',
+        recorded: '1958-08-15',
+        location: 'Van Gelder Studio, Hackensack, NJ',
+        originalRelease: 'Prestige PRLP 7152',
+        genre: 'Mainstream jazz',
+        style: 'Piano trio',
+        sources: ['https://www.jazzdisco.org/mose-allison/discography/'],
+      },
+      {
         id: 'prelude-to-a-kiss--shirley-scott-1959',
         spotifyId: '30KF2wS54doteNkt96kLTF',
         performer: 'Shirley Scott Trio',

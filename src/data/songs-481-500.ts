@@ -1864,6 +1864,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/mercury-records/discography-1954/', 'https://en.wikipedia.org/wiki/After_Hours_with_Miss_%22D%22'],
       },
       {
+        id: 'bye-bye-blues--mose-allison-1958',
+        spotifyId: '30O602NZPKEFDW8Cx1F5PI',
+        performer: 'Mose Allison',
+        personnel: 'Mose Allison, piano, vocal; Addison Farmer, bass; Nick Stabulas, drums',
+        recorded: '1958-01-24',
+        location: 'Van Gelder Studio, Hackensack, NJ',
+        originalRelease: 'Prestige PRLP 7137, 1958',
+        genre: 'Mainstream jazz',
+        style: 'Piano trio, instrumental',
+        sources: ['https://www.jazzdisco.org/mose-allison/discography/'],
+      },
+      {
         id: 'bye-bye-blues--bing-crosby-louis-armstrong-1960',
         spotifyId: '6bGudoNuRekKQMtdgfMuV8',
         performer: 'Bing Crosby and Louis Armstrong',
