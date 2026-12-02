@@ -16,9 +16,9 @@ was left out per artist. When an artist is complete, its leftover "not searched"
 
 ## Left to do
 
-1. **In progress:** King Curtis, Jimmy Witherspoon, Charles Brown, Etta James.
+1. **In progress:** King Curtis, Jimmy Witherspoon, Charles Brown, Etta James, Sil Austin, Slim Gaillard.
 2. **The remaining further artists** from "Artists to add next", in priority order:
-   The Medium list from Sil Austin on (Sil Austin, Slim Gaillard, Erskine Hawkins, Pete Johnson, …), then the Low list and the
+   The Medium list from Erskine Hawkins on (Erskine Hawkins, Pete Johnson, Tab Smith, Julia Lee, …), then the Low list and the
    not-scanned four (Wild Bill Davis, The Orioles, Little Jimmy Scott, The Mighty Blue Kings).
 3. **Verify the newer Spotify ids** with `npm run tracks:verify` (everything added after the first 192
    recordings). Cheap when the tracks are cached.
