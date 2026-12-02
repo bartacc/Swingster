@@ -16,9 +16,10 @@ was left out per artist. When an artist is complete, its leftover "not searched"
 
 ## Left to do
 
-1. **In progress:** Charles Brown, Etta James, Sil Austin, Slim Gaillard.
+1. **In progress:** Charles Brown, Etta James, Sil Austin, Slim Gaillard, Erskine Hawkins, Pete Johnson, Tab Smith,
+   Julia Lee.
 2. **The remaining further artists** from "Artists to add next", in priority order:
-   The Medium list from Erskine Hawkins on (Erskine Hawkins, Pete Johnson, Tab Smith, Julia Lee, …), then the Low list and the
+   The Medium list from Johnny Moore's Three Blazers on (Three Blazers, Big Bad Voodoo Daddy, Royal Crown Revue, …), then the Low list and the
    not-scanned four (Wild Bill Davis, The Orioles, Little Jimmy Scott, The Mighty Blue Kings).
 3. **Verify the newer Spotify ids** with `npm run tracks:verify` (everything added after the first 192
    recordings). Cheap when the tracks are cached.
@@ -60,3 +61,5 @@ Estimate from the pace on 2026-11-30, with two Sonnet agents at a time:
 - Stanley Turrentine: 1972-97 sessions and sideman dates not searched.
 - Hadda Brooks: her 1946-47 Modern standards (Why Was I Born, Always, I Can't Get Started, …) could be added if a
   Modern session discography with per-track dates turns up.
+- King Curtis: Atco, Everest, RCA and Capitol 1959-66 albums not searched (no session dates found).
+- Jimmy Witherspoon: Monterey 1959, World Pacific 1956, Reprise 1961-62 and Verve 1966-68 not checked.
