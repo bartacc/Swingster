@@ -2080,6 +2080,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Christmas_Songs_(Diana_Krall_album)'],
       },
       {
+        id: 'santa-claus-is-coming-to-town--big-bad-voodoo-daddy-2013',
+        spotifyId: '4GegDzsveT9dCIYY8F7yv4',
+        performer: 'Big Bad Voodoo Daddy',
+        recorded: '2013-10-18',
+        dateIsRelease: true,
+        location: 'Southern California',
+        originalRelease: 'It Feels Like Christmas Time (Savoy, 2013)',
+        genre: 'Swing (modern)',
+        style: 'Revival jump/swing from the Southern California band',
+        sources: ['https://en.wikipedia.org/wiki/Big_Bad_Voodoo_Daddy_discography', 'https://musicbrainz.org/artist/d3118da8-ff3f-4396-9ddd-06168c875d56', 'https://musicbrainz.org/release-group/a4122142-4e53-4d18-afeb-0a62fbf4f3e8'],
+      },
+      {
         id: 'santa-claus-is-coming-to-town--jonathan-stout-2022',
         spotifyId: '7kg7YvrIkz8FNujwLcYm8J',
         performer: 'Jonathan Stout and his Campus Five',

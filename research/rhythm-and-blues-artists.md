@@ -3256,3 +3256,110 @@ Left out:
 - Every Day I Have the Blues (Very Rare / live versions): only the 1969 studio album version added
 - other sides (T-Bone Shuffle, Mean Old World, Strollin' With Bones ...): not in catalog
 
+## Johnny Moore's Three Blazers
+
+- MusicBrainz: https://musicbrainz.org/artist/700b010b-489b-4b86-9ec1-9fbe57afd077
+- Notes: West Coast combo (Johnny Moore guitar, Charles Brown piano/vocal, Eddie Williams bass) 1945-50s on Philo/Aladdin, Exclusive, Modern, RCA Victor. Sources: Wikipedia discography, bsnpubs Aladdin singles list, Ace Be Cool CD page, MusicBrainz. Only a handful of catalog tunes; none has a documented session date in anything I could read, so the 1946 side uses its release year and the 1952-54 Modern/Dolphin sides use 1953 approximately (all dateIsRelease: true). Jazzdisco/ADP pages were not reachable. Genre note: the 1946 Charles Brown trio side predates the README R&B window (~1949) but is a ballad, not jump, so Rhythm and blues was used.
+- Added: 3 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| There Is No Greater Love | There Is No Greater Love | Modern, 1953 | 1953 (release) | Rhythm and blues | `3ABHT9xlA1kBNzZEZYDH5K` | [1](https://acerecords.co.uk/be-cool-the-modern-dolphin-sessions-1952-1954) [2](https://en.wikipedia.org/wiki/Johnny_Moore%27s_Three_Blazers) |
+| Until the Real Thing Comes Along | Till The Real Thing Comes Along | Aladdin 130, 1946 | 1946 (release) | Rhythm and blues | `3a6UTdxz1vVTvcqyvBXehQ` | [1](https://en.wikipedia.org/wiki/Johnny_Moore%27s_Three_Blazers) [2](https://bsnpubs.com/aladdin/aladdinsingles.html) |
+| Blues in My Heart | Blues in My Heart | Modern, 1953 | 1953 (release) | Rhythm and blues | `4156ziI4CUkaQ6eeU8vRXn` | [1](https://acerecords.co.uk/be-cool-the-modern-dolphin-sessions-1952-1954) [2](https://musicbrainz.org/artist/700b010b-489b-4b86-9ec1-9fbe57afd077) |
+
+Left out:
+
+- Rocks in My Bed (Aladdin 130, 1946): no Spotify match (searched; only unrelated tracks)
+- My Silent Love / More Than You Know (Race Track Blues LP 1981 listing) (compilation): not searched: undated, likely Charles Brown/other-artist tracks linked on MusicBrainz
+- MusicBrainz also links I Surrender Dear, St. Louis Blues, How Deep Is the Ocean, It Had to Be You, etc. to the Blazers (Charles Brown compilations (Chronological Classics 1944-46, Cool Blues Singer)): these are Charles Brown solo/other-group tracks; not verified as Three Blazers, not added
+- Drifting Blues, Merry Christmas Baby, New Orleans Blues, Melancholy Madeline, Groovy Movie Blues, Johnny's Boogie and the other 1945-54 sides (various): not in catalog
+
+## Big Bad Voodoo Daddy
+
+- MusicBrainz: https://musicbrainz.org/artist/d3118da8-ff3f-4396-9ddd-06168c875d56
+- Notes: Ventura/Southern California revival jump-swing band (Scotty Morris). Discography from Wikipedia and MusicBrainz release track lists (the Wikipedia page has no track lists). No session dates exist for any album, so album release dates are used with dateIsRelease: true; genre Swing (modern) per README for revival bands. The earlier albums (1994-2009) contain no further catalog tunes per MusicBrainz track lists (the 2009 Cab Calloway album tracks were not matched on MusicBrainz, so could be incomplete).
+- Added: 10 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Dinah | Dinah | Louie Louie Louie (Savoy, 2017) | 2017-06-16 (release) | Swing (modern) | `3h7PrzXGFngwt1Z0veDkiV` | [1](https://en.wikipedia.org/wiki/Big_Bad_Voodoo_Daddy_discography) [2](https://musicbrainz.org/artist/d3118da8-ff3f-4396-9ddd-06168c875d56) [3](https://musicbrainz.org/release-group/a98c9d62-28b0-4021-844b-151305bc4612) |
+| Basin Street Blues | Basin Street Blues | Louie Louie Louie (Savoy, 2017) | 2017-06-16 (release) | Swing (modern) | `14gwjXAfiHOz18pYNp5Ke1` | [1](https://en.wikipedia.org/wiki/Big_Bad_Voodoo_Daddy_discography) [2](https://musicbrainz.org/artist/d3118da8-ff3f-4396-9ddd-06168c875d56) [3](https://musicbrainz.org/release-group/a98c9d62-28b0-4021-844b-151305bc4612) |
+| Jingle Bells | Jingle Bells | It Feels Like Christmas Time (Savoy, 2013) | 2013-10-18 (release) | Swing (modern) | `6PdHqdYYSMcS5UdzoI5NkB` | [1](https://en.wikipedia.org/wiki/Big_Bad_Voodoo_Daddy_discography) [2](https://musicbrainz.org/artist/d3118da8-ff3f-4396-9ddd-06168c875d56) [3](https://musicbrainz.org/release-group/a4122142-4e53-4d18-afeb-0a62fbf4f3e8) |
+| When the Saints Go Marching In | When The Saints Go Marching In | Louie Louie Louie (Savoy, 2017) | 2017-06-16 (release) | Swing (modern) | `11JrGVXDqvIAyH418wsIJb` | [1](https://en.wikipedia.org/wiki/Big_Bad_Voodoo_Daddy_discography) [2](https://musicbrainz.org/artist/d3118da8-ff3f-4396-9ddd-06168c875d56) [3](https://musicbrainz.org/release-group/a98c9d62-28b0-4021-844b-151305bc4612) |
+| Santa Claus Is Coming to Town | Santa Claus Is Coming To Town | It Feels Like Christmas Time (Savoy, 2013) | 2013-10-18 (release) | Swing (modern) | `4GegDzsveT9dCIYY8F7yv4` | [1](https://en.wikipedia.org/wiki/Big_Bad_Voodoo_Daddy_discography) [2](https://musicbrainz.org/artist/d3118da8-ff3f-4396-9ddd-06168c875d56) [3](https://musicbrainz.org/release-group/a4122142-4e53-4d18-afeb-0a62fbf4f3e8) |
+| Struttin’ with Some Barbecue | Struttin' With Some Barbecue | Louie Louie Louie (Savoy, 2017) | 2017-06-16 (release) | Swing (modern) | `6D5kkv0vZyKcfybx8z6DWu` | [1](https://en.wikipedia.org/wiki/Big_Bad_Voodoo_Daddy_discography) [2](https://musicbrainz.org/artist/d3118da8-ff3f-4396-9ddd-06168c875d56) [3](https://musicbrainz.org/release-group/a98c9d62-28b0-4021-844b-151305bc4612) |
+| That’s a Plenty | That's A Plenty | Rattle Them Bones (Savoy, 2012) | 2012-08-31 (release) | Swing (modern) | `36rmTHlhilAzhI6qOhnrSF` | [1](https://en.wikipedia.org/wiki/Big_Bad_Voodoo_Daddy_discography) [2](https://musicbrainz.org/artist/d3118da8-ff3f-4396-9ddd-06168c875d56) [3](https://musicbrainz.org/release-group/97d0ae0a-469c-40e8-8748-45b9dbb83e14) |
+| Is You Is or Is You Ain’t My Baby? | Is You Is, Or Is You Ain't My Baby? | Louie Louie Louie (Savoy, 2017) | 2017-06-16 (release) | Swing (modern) | `2LLXYaWn5boYULNY2ga1j0` | [1](https://en.wikipedia.org/wiki/Big_Bad_Voodoo_Daddy_discography) [2](https://musicbrainz.org/artist/d3118da8-ff3f-4396-9ddd-06168c875d56) [3](https://musicbrainz.org/release-group/a98c9d62-28b0-4021-844b-151305bc4612) |
+| What Are You Doing New Year’s Eve? | What Are You Doing New Year's Eve? | It Feels Like Christmas Time (Savoy, 2013) | 2013-10-18 (release) | Swing (modern) | `39STEhgSeRnaykDpci4ZI4` | [1](https://en.wikipedia.org/wiki/Big_Bad_Voodoo_Daddy_discography) [2](https://musicbrainz.org/artist/d3118da8-ff3f-4396-9ddd-06168c875d56) [3](https://musicbrainz.org/release-group/a4122142-4e53-4d18-afeb-0a62fbf4f3e8) |
+| Rudolph the Red-Nosed Reindeer | Rudolph The Red-Nosed Reindeer | It Feels Like Christmas Time (Savoy, 2013) | 2013-10-18 (release) | Swing (modern) | `088kKu9eFJ7CxFOZ0a35X3` | [1](https://en.wikipedia.org/wiki/Big_Bad_Voodoo_Daddy_discography) [2](https://musicbrainz.org/artist/d3118da8-ff3f-4396-9ddd-06168c875d56) [3](https://musicbrainz.org/release-group/a4122142-4e53-4d18-afeb-0a62fbf4f3e8) |
+
+Left out:
+
+- Jingle Bells (Fast, Salsa Funk) / Jingle Bells (Cha Cha) (Everything You Want for Christmas, 2004): Latin/salsa-funk arrangements, not swing; skipped (Spotify ids 159sGxeo6ZzLTUZLAAHTfC, 7dkgEvIie57ukPPChIWWwp)
+- Hello, Dolly! (Louie Louie Louie, 2017): no Spotify match found (two searches)
+- Minnie the Moocher, Jumpin' Jive etc. (How Big Can You Get? Cab Calloway tribute, 2009), Go Daddy-O, Mr. Pinstripe Suit, You & Me & the Bottle Makes 3 Tonight and other originals (various): not in catalog / originals; MusicBrainz lists no other catalog tunes
+
+## Royal Crown Revue
+
+- MusicBrainz: https://musicbrainz.org/artist/59697478-d3ee-4525-a1f0-228758919094
+- Notes: Los Angeles revival jump/swing band (Eddie Nichols). Discography from MusicBrainz release track lists plus All About Jazz/Wikipedia pages. All catalog candidates not already in the catalog (Stormy Weather x2, Topsy, Salt Peanuts) are on albums Spotify does not carry in PL under this artist: nothing could be matched, so nothing is added. Candidates would have used album release dates (dateIsRelease), genre Swing (modern). Perdido/Bye Bye Blackbird/Fever are on the live album Passport to Australia (2000).
+- Added: 0 recordings
+
+Left out:
+
+- Perdido (Passport to Australia (live), 2000): no Spotify match (searched)
+- Bye Bye Blackbird (Passport to Australia (live), 2000): no Spotify match (searched)
+- Fever (Passport to Australia (live), 2000): no Spotify match (searched)
+- Brazil (El Toro, 2007): no Spotify match (searched)
+- Lover Come Back to Me (Greetings from Hollywood, 2004): no Spotify match (searched)
+- You Go to My Head (Greetings from Hollywood, 2004): no Spotify match (searched)
+- Baby, It's Cold Outside (Don't Be a Grinch This Year, 2010): no Spotify match (searched)
+- White Christmas (Don't Be a Grinch This Year, 2010): no Spotify match (searched)
+- Stormy Weather (1991, 1998), Topsy (1996), Salt Peanuts (1998) (various): already in catalog (existing Royal Crown Revue recordings)
+- Hey Pachuco, Zip Gun Bop, Barflies at the Beach and other originals (various): not in catalog
+
+## Hal Singer
+
+- MusicBrainz: https://musicbrainz.org/artist/25303a3f-4ae4-47a5-8437-92bf357c2671
+- Notes: Tenor saxophonist (b. 1919), R&B hits "Corn Bread" 1948 (Savoy), later Prestige, Black & Blue and Marge albums. Sources: Wikipedia, jazzdisco.org Savoy 1949 page, Wikipedia Blue Stompin' page, MusicBrainz release lists. His 1948-50 R&B sides are originals, so only later albums carry catalog standards; only one could be dated and matched on Spotify.
+- Added: 1 recording
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| With a Song in My Heart | With a Song in My Heart | Prestige PRLP 7153, 1959 | 1959-02-20 | Mainstream jazz | `6ArK6dbUdH1DK6NpI4OiLs` | [1](https://en.wikipedia.org/wiki/Blue_Stompin%27) [2](https://musicbrainz.org/artist/25303a3f-4ae4-47a5-8437-92bf357c2671) |
+
+Left out:
+
+- Kansas City (Paris Soul Food, Polydor 1969): no Spotify match (searched)
+- Everything Happens to Me; Misty; My Foolish Heart; Old Folks; Stella by Starlight; You Don't Know What Love Is (Prints in the Sand (with Bernard Maury, Black & Blue, recorded May and Sept 1997 Paris)): no Spotify match (searched; only 4 of 6 tracks plus 2 re-queried, none found); per-track dates not available
+- Easy Living (Rent Party (1984 Savoy compilation of 1948-56 sides)): undated session; not searched
+- I Thought About You (Challenge (with David Murray, Marge 2010)): undated session, co-led; not searched
+- And the Angels Sing, Blue Monk, Honeysuckle Rose, Love for Sale, Sweet and Lovely, Work Song, You've Changed (Sarah Morrow & The American All Stars in Paris, 2005): Hal Singer is a guest on a Sarah Morrow album, not billed leader; undated; not searched
+- Corn Bread, Beef Stew, Fine as Wine, Rock Around the Clock, Happy Days and other 1948-50 Savoy/Mercury sides (Savoy/Mercury): not in catalog
+
+## Red Prysock
+
+- MusicBrainz: https://musicbrainz.org/artist/1657d900-d7cf-4016-9cdc-2baba1cb037b
+- Notes: Greensboro-born R&B tenor (1926-1993); Mercury 1954-60. Swing Softly, Red is a 12-track ballad/standards LP recorded in NYC in 1958 (jazzdisco Mercury 1958 and microgroove, from Ruppli); no exact session day, so the year is used. MusicBrainz dates it 1961 (promo), Wikipedia 1958; jazzdisco shows MG-20512 (SR-60188, 1961). Spotify album Swing Softly Red (2024-12-13) matched by length. The 1955-57 R&B instrumentals contain no catalog tunes. Genre: Rhythm and blues per the assignment, though the sound is a swing-band ballad LP.
+- Added: 8 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| My Funny Valentine | My Funny Valentine | Mercury MG-20512, 1958 (jazzdisco gives 1961 for SR-60188) | 1958 | Rhythm and blues | `0TEMxzexZFKJAu6iumssyi` | [1](https://microgroove.jp/mercury/SR60188.shtml) [2](https://www.jazzdisco.org/mercury-records/discography-1958) [3](https://musicbrainz.org/artist/1657d900-d7cf-4016-9cdc-2baba1cb037b) |
+| Stella by Starlight | Stella by Starlight | Mercury MG-20512, 1958 (jazzdisco gives 1961 for SR-60188) | 1958 | Rhythm and blues | `5WS8yIfaFE0oMFSSCv4ePz` | [1](https://microgroove.jp/mercury/SR60188.shtml) [2](https://www.jazzdisco.org/mercury-records/discography-1958) [3](https://musicbrainz.org/artist/1657d900-d7cf-4016-9cdc-2baba1cb037b) |
+| Star Dust | Stardust | Mercury MG-20512, 1958 (jazzdisco gives 1961 for SR-60188) | 1958 | Rhythm and blues | `3cndUsIfbClhscllNWz2Xx` | [1](https://microgroove.jp/mercury/SR60188.shtml) [2](https://www.jazzdisco.org/mercury-records/discography-1958) [3](https://musicbrainz.org/artist/1657d900-d7cf-4016-9cdc-2baba1cb037b) |
+| On the Sunny Side of the Street | On the Sunny Side of the Street | Mercury MG-20512, 1958 (jazzdisco gives 1961 for SR-60188) | 1958 | Rhythm and blues | `7qHbLe1Zrap82jIyJ1tzWv` | [1](https://microgroove.jp/mercury/SR60188.shtml) [2](https://www.jazzdisco.org/mercury-records/discography-1958) [3](https://musicbrainz.org/artist/1657d900-d7cf-4016-9cdc-2baba1cb037b) |
+| Moonlight in Vermont | Moonlight in Vermont | Mercury MG-20512, 1958 (jazzdisco gives 1961 for SR-60188) | 1958 | Rhythm and blues | `3StN2awDGABMqbIE5ndejT` | [1](https://microgroove.jp/mercury/SR60188.shtml) [2](https://www.jazzdisco.org/mercury-records/discography-1958) [3](https://musicbrainz.org/artist/1657d900-d7cf-4016-9cdc-2baba1cb037b) |
+| I Let a Song Go Out of My Heart | I Let a Song Go out of My Heart | Mercury MG-20512, 1958 (jazzdisco gives 1961 for SR-60188) | 1958 | Rhythm and blues | `1zYuWlbfCcuZgMwG2Xj5dY` | [1](https://microgroove.jp/mercury/SR60188.shtml) [2](https://www.jazzdisco.org/mercury-records/discography-1958) [3](https://musicbrainz.org/artist/1657d900-d7cf-4016-9cdc-2baba1cb037b) |
+| Spring Is Here | Spring Is Here | Mercury MG-20512, 1958 (jazzdisco gives 1961 for SR-60188) | 1958 | Rhythm and blues | `09ANPcLHOEFBHES1yo3jzH` | [1](https://microgroove.jp/mercury/SR60188.shtml) [2](https://www.jazzdisco.org/mercury-records/discography-1958) [3](https://musicbrainz.org/artist/1657d900-d7cf-4016-9cdc-2baba1cb037b) |
+| Without a Song | Without a Song | Mercury MG-20512, 1958 (jazzdisco gives 1961 for SR-60188) | 1958 | Rhythm and blues | `3x5bPYEDvLl5kYzErvedLP` | [1](https://microgroove.jp/mercury/SR60188.shtml) [2](https://www.jazzdisco.org/mercury-records/discography-1958) [3](https://musicbrainz.org/artist/1657d900-d7cf-4016-9cdc-2baba1cb037b) |
+
+Left out:
+
+- Teach Me Tonight (Swing Softly Red, 1958): length conflict: LP 2:00 vs Spotify 2:40 (Spotify id 1VMldLNXg8b6fgX9OE4CmJ); possibly a different edit or take, rejected
+- Flamingo (Swing Softly Red, 1958): length conflict: LP 2:29 vs Spotify 3:10 (Spotify id 6ZNRWUTUs6jvzYi0dgntIZ); rejected
+- Mr. Wonderful, Shooting High (Swing Softly Red): not in catalog
+- Hand Clappin', Lawdy Miss Clawdy, Pog Wog, Head Snappin', Fruit Boots etc. (1955-57 Mercury R&B sides) (Mercury): not in catalog; jazzdisco 1957 shows no catalog standards in these sessions
+- Willow Weep for Me (NYC 1958-07-29; also Chop Suey, Billie's Blues) (Mercury): no Spotify match (searched); other titles not in catalog
+

@@ -332,6 +332,18 @@ export const songs: Song[] = [
         note: 'Live BBC recording, issued in full on Louis in London (2024).',
         sources: ['https://somethingelsereviews.com/2025/01/17/louis-armstrong-louis-in-london-2024/'],
       },
+      {
+        id: 'when-the-saints-go-marching-in--big-bad-voodoo-daddy-2017',
+        spotifyId: '11JrGVXDqvIAyH418wsIJb',
+        performer: 'Big Bad Voodoo Daddy',
+        recorded: '2017-06-16',
+        dateIsRelease: true,
+        location: 'Southern California',
+        originalRelease: 'Louie Louie Louie (Savoy, 2017)',
+        genre: 'Swing (modern)',
+        style: 'Revival jump/swing from the Southern California band',
+        sources: ['https://en.wikipedia.org/wiki/Big_Bad_Voodoo_Daddy_discography', 'https://musicbrainz.org/artist/d3118da8-ff3f-4396-9ddd-06168c875d56', 'https://musicbrainz.org/release-group/a98c9d62-28b0-4021-844b-151305bc4612'],
+      },
     ],
   },
 

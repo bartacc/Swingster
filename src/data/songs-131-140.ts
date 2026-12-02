@@ -884,6 +884,18 @@ export const songs: Song[] = [
         sources: ['https://musicbrainz.org/release/7d0a6238-3075-4f21-b2b1-15f56090983d'],
       },
       {
+        id: 'dinah--big-bad-voodoo-daddy-2017',
+        spotifyId: '3h7PrzXGFngwt1Z0veDkiV',
+        performer: 'Big Bad Voodoo Daddy',
+        recorded: '2017-06-16',
+        dateIsRelease: true,
+        location: 'Southern California',
+        originalRelease: 'Louie Louie Louie (Savoy, 2017)',
+        genre: 'Swing (modern)',
+        style: 'Revival jump/swing from the Southern California band',
+        sources: ['https://en.wikipedia.org/wiki/Big_Bad_Voodoo_Daddy_discography', 'https://musicbrainz.org/artist/d3118da8-ff3f-4396-9ddd-06168c875d56', 'https://musicbrainz.org/release-group/a98c9d62-28b0-4021-844b-151305bc4612'],
+      },
+      {
         id: 'dinah--brooks-prumo-2017',
         spotifyId: '7CQ7JtcvkDW53HlOiMD7zj',
         performer: 'Brooks Prumo Orchestra',
