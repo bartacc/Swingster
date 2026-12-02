@@ -4808,7 +4808,6 @@ export const songs: Song[] = [
         spotifyId: '1H1cRlLVV3VeLUFQejWu8V',
         performer: 'Annie Laurie with Dallas Bartley and His Band',
         recorded: '1945',
-        location: 'New York City',
         originalRelease: 'Cosmo 484, 1946',
         genre: 'Rhythm and blues',
         style: 'Blues vocal with Dallas Bartley band (her first record)',

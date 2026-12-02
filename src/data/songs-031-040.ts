@@ -638,7 +638,6 @@ export const songs: Song[] = [
         spotifyId: '6pQ0GiInsXnyi81HeqatKZ',
         performer: 'Tiny Bradshaw and His Orchestra',
         recorded: '1944',
-        location: 'New York City',
         originalRelease: 'Regis 1010 (matrix S-1149-S), 1944; reissued Manor 1082',
         genre: 'Swing',
         style: '1944 small-big-band jump-swing instrumental/vocal feature',
