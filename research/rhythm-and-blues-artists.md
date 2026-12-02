@@ -3987,3 +3987,35 @@ Left out:
 - Tickle Toe (Chess-era, 2:23): undated; unconfirmed it is the Lester Young tune
 - Baby, What's New (Regal 3246, 1949, Annie Laurie): probably a different song
 
+## Johnny Hodges (second pass) (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/881d33d8-e86f-42e8-b571-dbde156f6907
+- Notes: Second pass on Johnny Hodges: the dated-but-unsearched Verve sessions left by the first pass. Dates/personnel from jazzdisco.org Verve 8300/8400 series pages already saved in work-heywood-hodges-drb-morse/jd; Con-Soul & Sax and Triple Play dates/tracklists from the Wikipedia album pages (RCA is not on jazzdisco's Verve pages). 15 recordings added (Back to Back/Side by Side 1958-59 and The Eleventh Hour 1962); all matched original Verve album tracks by title, album and length (the 1962 tracks are 2:00-2:59 on the original LP; the 2011 'Not So Dukish' and 2013 Lalo Schifrin 'I'm in Another World' tracks are other sessions). Spotify then returned a 16 h rate limit (QUOTA_EXCEEDED, resumes 2026-12-03 ~08:13 local), so the 1961 Strayhorn session, Con-Soul & Sax, Triple Play and two unreleased 1959/60 sessions are in 'pending' with suggested queries (q/a3-a6.txt in the work dir). Genre: Mainstream jazz for all added.
+- Added: 15 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| In a Sentimental Mood | In A Sentimental Mood | Verve V6-8492 (The Eleventh Hour), 1962 | 1962-08 | Mainstream jazz | `1EL9atMTsq9yX0gmCReH5c` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| St. Louis Blues | St. Louis Blues | Verve MGV-8317 (Back to Back), 1959 | 1959-02-20 | Mainstream jazz | `1Ab0dse7rzYreCZsvryjQ7` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| Don’t Blame Me | Don't Blame Me | Verve V6-8492 (The Eleventh Hour), 1962 | 1962-08 | Mainstream jazz | `1q2hy2lbOAXINJxfS8RXS5` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| Satin Doll | Satin Doll - 1962 Album Version | Verve V6-8492 (The Eleventh Hour), 1962 | 1962-08 | Mainstream jazz | `0ujkNp0fOnnMAPelTHXgOo` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| Prelude to a Kiss | Prelude To A Kiss | Verve V6-8492 (The Eleventh Hour), 1962 | 1962-08 | Mainstream jazz | `28vo1etxxEqQzLFfSmNRsZ` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| Solitude | Solitude - 1962 Album Version | Verve V6-8492 (The Eleventh Hour), 1962 | 1962-08 | Mainstream jazz | `5G2tlr3x3DSkbFPgC3MD1A` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| Squeeze Me | Squeeze Me - 2025 Remaster | Verve MGV-8345 (Side by Side), 1960 | 1959-02-20 | Mainstream jazz | `1DUI3PwPB5dWxJeVHJWRsC` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| Royal Garden Blues | Royal Garden Blues | Verve MGV-8317 (Back to Back), 1959 | 1959-02-20 | Mainstream jazz | `06KmzYr2uq7NuplBMqr6m5` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| Something to Live For | Something To Live For | Verve V6-8492 (The Eleventh Hour), 1962 | 1962-08 | Mainstream jazz | `6KVNgm0pbu7Fu3E6EnLRZ7` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| Beale Street Blues | Beale Street Blues | Verve MGV-8317 (Back to Back), 1959 | 1959-02-20 | Mainstream jazz | `57r6SumHwNRs2WC8x1Fdyr` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| Let’s Fall in Love | Let's Fall In Love | Verve MGV-8345 (Side by Side), 1960 | 1958-08-14 | Mainstream jazz | `1FDYQMyfrGqQy7yiVxfoYZ` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| I Didn’t Know About You | I Didn't Know About You - 1962 Album Version | Verve V6-8492 (The Eleventh Hour), 1962 | 1962-08 | Mainstream jazz | `2weLD5VwhFAN1gMjcuGucH` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| Warm Valley | Warm Valley - 1962 Album Version | Verve V6-8492 (The Eleventh Hour), 1962 | 1962-08 | Mainstream jazz | `2drgbRiS7u8h6JVE47casq` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| Weary Blues | Weary Blues | Verve MGV-8317 (Back to Back), 1959 | 1959-02-20 | Mainstream jazz | `44KCTphC8aZTHm2UJxmC2r` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| Loveless Love | Loveless Love | Verve MGV-8317 (Back to Back), 1959 | 1959-02-20 | Mainstream jazz | `4yZykIG01zgZBHGlzinrz0` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+
+Left out:
+
+- Basin Street Blues (1959-02-20), Day Dream (1961-12), Take the A Train, other tunes already in catalog: already in catalog (existing-for)
+- Star Eyes 1950, A Foggy Day/You Took Advantage of Me/Poinciana/Prisoner of Love 1954-11-12: Benny Carter/Charlie Parker alto-saxes dates, not Hodges-led; not searched
+- Sophisticated Lady (1951), Come Sunday (1952), Solitude (1951), Satin Doll Village Gate 1962: carried over from first pass: no original take / already in catalog
+- There Is No Greater Love (1961-08-24), Wild Bill Davis Verve albums 1963-66, RCA 1966-67 Blue Notes/Subway: carried over from first pass: not found on Spotify in PL
+- Non-catalog titles on these LPs (Guitar Amour, Eleventh Hour Theme, Jeep's Blues, Tailor Made, Juice A-Plenty, Take 'Em Off, Monkey on a Limb, ...): not in catalog
+
