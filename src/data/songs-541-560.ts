@@ -650,6 +650,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/At_the_Darktown_Strutters%27_Ball'],
       },
       {
+        id: 'darktown-strutters-ball--tiny-bradshaw-1934',
+        spotifyId: '60sq7bAPwVvjBvEPooIULC',
+        performer: 'Tiny Bradshaw and His Orchestra',
+        recorded: '1934-09-19',
+        location: 'New York City',
+        originalRelease: 'Decca 194, 1934',
+        genre: 'Swing',
+        style: '1930s Harlem big-band swing',
+        note: 'DAHR (Decca matrix 38695) gives 1934-09-19; the Spotify track title (Classics series) says 09-29-34, so the day is uncertain. Same session as Sheik of Araby.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000286808', 'https://en.wikipedia.org/wiki/Tiny_Bradshaw'],
+      },
+      {
         id: 'darktown-strutters-ball--fats-waller-1939',
         spotifyId: '4haMedTFrRhHLlh1QrLWKf',
         performer: 'Fats Waller and His Rhythm',

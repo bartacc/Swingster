@@ -4804,6 +4804,18 @@ export const songs: Song[] = [
         sources: ['https://musicbrainz.org/release/be4f8242-659a-4732-acbc-8904f8e9f626'],
       },
       {
+        id: 'st-louis-blues--annie-laurie-1945',
+        spotifyId: '1H1cRlLVV3VeLUFQejWu8V',
+        performer: 'Annie Laurie with Dallas Bartley and His Band',
+        recorded: '1945',
+        location: 'New York City',
+        originalRelease: 'Cosmo 484, 1946',
+        genre: 'Rhythm and blues',
+        style: 'Blues vocal with Dallas Bartley band (her first record)',
+        note: 'Recorded 1945 per Wikipedia and 45worlds; released 1946 (45worlds says May 1946).',
+        sources: ['https://mail.45worlds.com/78rpm/record/nc177761us', 'https://en.wikipedia.org/wiki/Annie_Laurie_(musician)'],
+      },
+      {
         id: 'st-louis-blues--slim-gaillard-1952',
         spotifyId: '1OafdoH3o48cXweJKQOr5P',
         performer: 'Slim Gaillard',

@@ -1822,6 +1822,17 @@ export const songs: Song[] = [
     // Prima's medley track moved to #583 Just a Gigolo (doubts pass, Nov 2026).
     recordings: [
       {
+        id: 'i-aint-got-nobody--tiny-bradshaw-1934',
+        spotifyId: '7L0OYK0kh0zBnGZmcCkfym',
+        performer: 'Tiny Bradshaw and His Orchestra',
+        recorded: '1934-10-03',
+        location: 'New York City',
+        originalRelease: 'Decca 456, 1935',
+        genre: 'Swing',
+        style: '1930s Harlem big-band swing',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000286899', 'https://en.wikipedia.org/wiki/Tiny_Bradshaw'],
+      },
+      {
         id: 'i-aint-got-nobody--fats-waller-rhythm-1935',
         spotifyId: '55VQQquHNMkOjCfdfAwDUJ',
         performer: 'Fats Waller and His Rhythm',

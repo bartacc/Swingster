@@ -808,6 +808,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Straighten_Up_and_Fly_Right'],
       },
       {
+        id: 'straighten-up-and-fly-right--tiny-bradshaw-1944',
+        spotifyId: '25dJYnSgKy5KLJ2gIAJJR7',
+        performer: 'Tiny Bradshaw and His Orchestra',
+        recorded: '1944',
+        location: 'New York City',
+        originalRelease: 'Regis, 1944',
+        genre: 'Swing',
+        style: '1944 jump-swing with vocal',
+        note: 'Only the year is documented; Regis catalogue number conflicts between sources.',
+        sources: ['https://mail.45worlds.com/78rpm/record/nc670745us', 'https://en.wikipedia.org/wiki/Tiny_Bradshaw'],
+      },
+      {
         id: 'straighten-up-and-fly-right--oscar-peterson-1965',
         spotifyId: '0QmHu8tTAEXpUw3H3PDdBp',
         performer: 'Oscar Peterson',

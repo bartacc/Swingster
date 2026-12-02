@@ -3909,3 +3909,81 @@ Left out:
 - Since I Fell for You: duplicate of existing 1945 entry
 - Other sides: not in catalog
 
+## Tiny Bradshaw
+
+- MusicBrainz: https://musicbrainz.org/artist/eab6f070-310f-4c8b-98a6-a9fdcedb514e
+- Notes: Bandleader/singer. 1934 Decca sides dated via DAHR matrix pages (seen through search results; the DAHR site itself returns 403); 1944 Regis/Manor from Wikipedia discography and 45worlds (year only). MusicBrainz also lists reissue titles only. Gaps: no exact 1944 dates; Classics Spotify titles give 09-29-34 vs DAHR 09-19-34 for the Darktown/Sheik session. 1949-55 King sides: none by catalog tunes found ('Walkin' the Chalk Line' is a different song from catalog 'Walkin'..'; King 4376 'After You're Gone' 1950 is a remake, 2:33, not added). Personnel not found.
+- Added: 6 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| After You’ve Gone | After You'Ve Gone (1944) | Regis 1010 (matrix S-1149-S), 1944; reissued Manor 1082 | 1944 | Swing | `6pQ0GiInsXnyi81HeqatKZ` | [1](https://mail.45worlds.com/78rpm/record/nc670745us) [2](https://en.wikipedia.org/wiki/Tiny_Bradshaw) |
+| Sheik of Araby | The Sheik Of Araby (09-29-34) | Decca 194, 1934 | 1934-09-19 | Swing | `1MNRz3fyOGUyTBnj5jW3Sc` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000286809) [2](https://en.wikipedia.org/wiki/Tiny_Bradshaw) |
+| Ol’ Man River | Ol' Man River (10-03-34) | Decca 236, 1934 | 1934-10-03 | Swing | `7f212c1cgFUwH8GVGKciuj` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000286898) [2](https://en.wikipedia.org/wiki/Tiny_Bradshaw) |
+| I Ain’t Got Nobody (and Nobody Cares for Me) | I Ain'T Got Nobody (10-03-34) | Decca 456, 1935 | 1934-10-03 | Swing | `7L0OYK0kh0zBnGZmcCkfym` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000286899) [2](https://en.wikipedia.org/wiki/Tiny_Bradshaw) |
+| Darktown Strutters Ball | The Darktown Strutters' Ball (09-29-34) | Decca 194, 1934 | 1934-09-19 | Swing | `60sq7bAPwVvjBvEPooIULC` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000286808) [2](https://en.wikipedia.org/wiki/Tiny_Bradshaw) |
+| Straighten Up and Fly Right | Straighten Up And Fly Right (1944) | Regis, 1944 | 1944 | Swing | `25dJYnSgKy5KLJ2gIAJJR7` | [1](https://mail.45worlds.com/78rpm/record/nc670745us) [2](https://en.wikipedia.org/wiki/Tiny_Bradshaw) |
+
+Left out:
+
+- After You're Gone (King 4376, 1950-02-08): later remake; 1944 version added instead (could be a separate recording if wanted: Spotify 3b1nkXdRgfMtlzXBr03hs6, 2:33, Classics 1949-1951)
+- Walkin' the Chalk Line: different song from catalog 'Walkin'' (title match only)
+- Other sides (Shout Sister Shout, Ding Dong Daddy, Well Oh Well, Soft Winds, Train Kept A-Rollin', ...): not in catalog
+
+## Annie Laurie
+
+- MusicBrainz: https://musicbrainz.org/artist/88f920a4-3004-4a32-b5e5-cbdfff0b614d
+- Notes: New Orleans R&B singer; Since I Fell For You (DeLuxe 1947) is her hit. Sources: Wikipedia, tims.blackcat.nl, 45worlds, MusicBrainz. Exact session dates not found. Other catalog-titled MB entries are 2020 re-recorded/budget versions or different songs.
+- Added: 2 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| St. Louis Blues | St. Louis Blues | Cosmo 484, 1946 | 1945 | Rhythm and blues | `1H1cRlLVV3VeLUFQejWu8V` | [1](https://mail.45worlds.com/78rpm/record/nc177761us) [2](https://en.wikipedia.org/wiki/Annie_Laurie_(musician)) |
+| Since I Fell for You | Since I Fell For You | DeLuxe, 1947 | 1947-06 | Rhythm and blues | `6pbMRh2l7DqgHbocrDF1fq` | [1](https://tims.blackcat.nl/messages/paul_gayten.htm) [2](https://en.wikipedia.org/wiki/Annie_Laurie_(musician)) |
+
+Left out:
+
+- Baby, What's New? (Regal 3246, 1949): likely not the catalog standard 'What's New'; unverified
+- Since I Fell for You (Re-Recorded version) 2020: re-recording
+- It's Been a Long Long Time, Trouble in Mind, Time Out for Tears, I Feel So Right Tonight (2020 Spotify titles): no dated original found (2020 compilation titles only); not searched
+- I'm in the Mood for You, Stop Talkin' and Start Walkin': different songs
+
+## Jack McVea
+
+- MusicBrainz: https://musicbrainz.org/artist/23cb032e-eca4-420f-a006-cf0d4e9ca6fd
+- Notes: Sax/bandleader. Checked MB, Wikipedia, AllMusic via search. Don't Blame Me is the only datable candidate (Apollo 1945). Gone With the Wind (1946-01 per MB, Black & White) , Sunny Side of the Street, Bugle Call Rag undated.
+- Added: 1 recording
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Don’t Blame Me | Don't Blame Me | Apollo 761, 1945 | 1945 | Jump blues | `6NP4UO2YAowTbMD4MCWEIp` | [1](https://www.allmusic.com/album/mcvouties-central-avenue-blues-mw0000220093) [2](https://en.wikipedia.org/wiki/Jack_McVea) |
+
+Left out:
+
+- She's Gone With the Wind: undated beyond MB 1946-01 release; not searched
+- On the Sunny Side of the Street, Bugle Call Rag, We're Together Again/Oh How I Miss You Tonight: no date found; not searched
+
+## Floyd Dixon
+
+- MusicBrainz: https://musicbrainz.org/artist/b41eef63-cd90-4fcd-a34d-363157238a71
+- Notes: R&B pianist/singer. blues-sessions.com and Wikipedia reviewed: no catalog standards in 1949-57 sessions. 'Floyd's After Hours' is an original, not 'After Hours'. MB titles like Blue Skies, Cottontail, I Want a Little Girl are late (1990s+) recordings with no date found.
+- Added: 0 recordings
+
+Left out:
+
+- Floyd's After Hours (1959): original, not the catalog 'After Hours'
+- Walkin' and Talkin' Blues: different song from catalog 'Walkin''
+- Blue Skies, Cottontail, I Want a Little Girl, Blues in My Heart: late-career recordings, undated, not searched
+
+## Paul Gayten
+
+- MusicBrainz: https://musicbrainz.org/artist/b335b9bd-52c1-4650-bb2a-0fb57f5c1391
+- Notes: Pianist/bandleader (DeLuxe, Regal, OKeh, Chess). His Annie Laurie accompaniments are under Annie Laurie. No datable catalog standards of his own found.
+- Added: 0 recordings
+
+Left out:
+
+- Body and Soul, All of Me, Flying Home, When Your Lover Has Gone: only on 1991 'Regal Records: Live in New Orleans' (live, undated)
+- Tickle Toe (Chess-era, 2:23): undated; unconfirmed it is the Lester Young tune
+- Baby, What's New (Regal 3246, 1949, Annie Laurie): probably a different song
+

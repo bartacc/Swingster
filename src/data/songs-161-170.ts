@@ -739,6 +739,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzstandards.com/compositions-1/sheikofaraby.htm', WIKI('The_Sheik_of_Araby')],
       },
       {
+        id: 'sheik-of-araby--tiny-bradshaw-1934',
+        spotifyId: '1MNRz3fyOGUyTBnj5jW3Sc',
+        performer: 'Tiny Bradshaw and His Orchestra',
+        recorded: '1934-09-19',
+        location: 'New York City',
+        originalRelease: 'Decca 194, 1934',
+        genre: 'Swing',
+        style: '1930s Harlem big-band swing',
+        note: 'DAHR (matrix 38696) gives 1934-09-19; Spotify title says 09-29-34, day uncertain.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000286809', 'https://en.wikipedia.org/wiki/Tiny_Bradshaw'],
+      },
+      {
         id: 'sheik-of-araby--django-reinhardt-1937',
         spotifyId: '337tv90w2eWTMfoJ0SZpY4',
         performer: 'Django Reinhardt and the Quintette du Hot Club de France',

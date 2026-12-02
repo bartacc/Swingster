@@ -939,6 +939,17 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000358784', 'https://www.jazzstandards.com/compositions-2/olmanriver.htm'],
       },
       {
+        id: 'ol-man-river--tiny-bradshaw-1934',
+        spotifyId: '7f212c1cgFUwH8GVGKciuj',
+        performer: 'Tiny Bradshaw and His Orchestra',
+        recorded: '1934-10-03',
+        location: 'New York City',
+        originalRelease: 'Decca 236, 1934',
+        genre: 'Swing',
+        style: '1930s Harlem big-band swing, Bradshaw vocal',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000286898', 'https://en.wikipedia.org/wiki/Tiny_Bradshaw'],
+      },
+      {
         id: 'ol-man-river--cootie-williams-1938',
         spotifyId: '0SXl0lPw96FbBzCWUIZIJT',
         performer: 'Cootie Williams and His Rug Cutters',
