@@ -19,9 +19,10 @@ was left out per artist. When an artist is complete, its leftover "not searched"
 
 ## Left to do
 
-1. **In progress:** Eddie Heywood, Johnny Hodges, The Delta Rhythm Boys, Ella Mae Morse.
+1. **In progress:** Eddie Heywood, Johnny Hodges, The Delta Rhythm Boys, Ella Mae Morse, The Mills Brothers,
+   The Ink Spots, Mose Allison, Eddie Durham, Fats Domino.
 2. **The remaining further artists** from "Artists to add next", in priority order:
-   The Low list from The Mills Brothers on (Mills Brothers, Ink Spots, Mose Allison, Eddie Durham, …) and the
+   The Low list from Dave Bartholomew on (Dave Bartholomew, Clyde McPhatter, Joe Houston, …) and the
    not-scanned four (Wild Bill Davis, The Orioles, Little Jimmy Scott, The Mighty Blue Kings).
 3. **Verify the newer Spotify ids** with `npm run tracks:verify` (everything added after the first 192
    recordings). Cheap when the tracks are cached.
