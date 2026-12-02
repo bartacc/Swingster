@@ -15,14 +15,15 @@ was left out per artist. When an artist is complete, its leftover "not searched"
   Cootie Williams, Cab Calloway, King Curtis, Jimmy Witherspoon, Erskine Hawkins, Pete Johnson, Tab Smith, Julia Lee,
   Charles Brown, Etta James, Sil Austin, Slim Gaillard, Lucky Millinder, Wynonie Harris, LaVern Baker, T-Bone Walker,
   Johnny Moore's Three Blazers, Big Bad Voodoo Daddy, Royal Crown Revue (none found), Hal Singer, Red Prysock,
-  Flip Phillips, Joe Williams, The Mills Brothers, The Ink Spots, Mose Allison, Eddie Durham, Fats Domino.
+  Flip Phillips, Joe Williams, The Mills Brothers, The Ink Spots, Mose Allison, Eddie Durham, Fats Domino, Ernie Freeman, Clarence "Gatemouth" Brown,
+  Dave Bartholomew, Clyde McPhatter and Joe Houston (none dated).
 
 ## Left to do
 
-1. **In progress:** Eddie Heywood, Johnny Hodges, The Delta Rhythm Boys, Ella Mae Morse, Dave Bartholomew,
-   Clyde McPhatter, Joe Houston, Clarence "Gatemouth" Brown, Ernie Freeman.
+1. **In progress:** Eddie Heywood, Johnny Hodges, The Delta Rhythm Boys, Ella Mae Morse, Willie Mabon,
+   Little Willie Littlefield, Memphis Slim, Cecil Gant, Sister Rosetta Tharpe.
 2. **The remaining further artists** from "Artists to add next", in priority order:
-   The Low list from Willie Mabon on (Willie Mabon, Little Willie Littlefield, Memphis Slim, …) and the
+   The Low list from Floyd Dixon on (Floyd Dixon, Paul Gayten, Tiny Bradshaw, …) and the
    not-scanned four (Wild Bill Davis, The Orioles, Little Jimmy Scott, The Mighty Blue Kings).
 3. **Verify the newer Spotify ids** with `npm run tracks:verify` (everything added after the first 192
    recordings). Cheap when the tracks are cached.
@@ -73,3 +74,6 @@ Estimate from the pace on 2026-11-30, with two Sonnet agents at a time:
   (1958) and the 1960-65 albums not added.
 - The Mills Brothers' Georgia on My Mind, Basin Street Blues, Sweet Lorraine and Bugle Call Rag, and the Ink Spots'
   Deep Purple and My Reverie: undated because DAHR could not be fetched directly.
+- Undated candidates (need Ruppli, DAHR or an artist discography): Dave Bartholomew's I'll Never Be the Same, Flamingo,
+  A Sunday Kind of Love; Clyde McPhatter's Glory of Love, How Deep Is the Ocean, These Foolish Things (MGM/Mercury
+  1959-61); Joe Houston's Flying Home, Sentimental Journey, Lester Leaps In, I Cover the Waterfront (about 1952-55).

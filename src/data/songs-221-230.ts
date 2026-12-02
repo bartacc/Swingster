@@ -1315,6 +1315,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Prelude_to_a_Kiss:_The_Duke_Ellington_Album'],
       },
       {
+        id: 'im-beginning-to-see-the-light--gatemouth-brown-1999',
+        spotifyId: '0FYrgkZwvS1P1xfLFlcZfn',
+        performer: 'Clarence "Gatemouth" Brown',
+        recorded: '1999-01',
+        location: 'Bogalusa, Louisiana',
+        originalRelease: 'Blue Thumb, American Music, Texas Style, 1999',
+        genre: 'Swing',
+        style: 'Jazz-standard treatment with Brown’s band, late career',
+        note: 'Session Jan 1999 per MusicBrainz release (Studio in the Country, Bogalusa); Radio Swiss Jazz gives 4.1.1999 New Orleans, a conflict.',
+        sources: ['https://mb.videolan.org/track/b655ea8b-cdd0-37b2-a08c-dbd2d774566f'],
+      },
+      {
         id: 'im-beginning-to-see-the-light--jonathan-stout-2007',
         spotifyId: '5sFhHsE2uBbNSStwJuxhhv',
         performer: 'Jonathan Stout and his Campus Five',

@@ -3578,3 +3578,84 @@ Left out:
 - Sentimental Journey, When You're Smiling, I'm in the Mood for Love, As Time Goes By etc. (live / 1960s-80s / instrumental sessions): live or late recordings, not searched
 - Ain't That a Shame, I'm Walkin', Blue Monday, Walking to New Orleans, etc. (Imperial): not in catalog
 
+## Dave Bartholomew
+
+- MusicBrainz: https://musicbrainz.org/artist/9ad119e3-8a03-41a9-9ba8-fa754390b81d
+- Notes: Existing catalog: none. MusicBrainz intersect found I'll Never Be the Same (Imperial ~1950-52, Chronological Classics 1950-52 and other comps), Flamingo (1:30 on 2019 Ace comp), A Sunday Kind of Love (Jump Children Imperial comp), plus 1999 festival live Blueberry Hill/Red Sails in the Sunset. DAHR was blocked (403) and no session dates found, so nothing added.
+- Added: 0 recordings
+
+Left out:
+
+- I'll Never Be the Same: no session date found (circa 1950-52 Imperial); not searched on Spotify
+- Flamingo: undated, 2019 comp
+- A Sunday Kind of Love: undated Imperial single, unverified
+- Blueberry Hill / Red Sails in the Sunset: 1999 festival live
+- Night Train / Sentimental Journey: later or undated
+
+## Clyde McPhatter
+
+- MusicBrainz: https://musicbrainz.org/artist/3c562ee6-4855-4a11-8411-5e9e6c10586a
+- Notes: Existing catalog: White Christmas (Drifters 1954). Candidates found on MGM/Mercury 1959-61 comps (The Glory of Love, I Never Knew, How Deep Is the Ocean, These Foolish Things) but no session dates found and the I Never Knew composition and Maybe identity are unverified, so nothing added.
+- Added: 0 recordings
+
+Left out:
+
+- The Glory of Love: MGM c.1960, session date not found; not searched
+- I Never Knew: Mercury 1961 single; composition unverified; not searched
+- How Deep Is the Ocean: undated; only on 1999 comp
+- These Foolish Things: undated
+- Maybe: Chantels song likely, not Gershwin
+- White Christmas: duplicate of existing
+
+## Joe Houston
+
+- MusicBrainz: https://musicbrainz.org/artist/892e5f2e-af97-42cc-a525-e1b62b951b7a
+- Notes: Candidates on Cornbread and Cabbage Greens (Ace 1992; Cash/Money 1952-55 masters per AllMusic range 1952-12-30 to 1955): Flying Home (2:29 and 3:37), Sentimental Journey 2:35, Lester Leaps In 2:24, I Cover the Waterfront 2:43; Route 66 and C Jam Blues on a 1993 comp. No per-track session dates found (discography sites unreachable), nothing added.
+- Added: 0 recordings
+
+Left out:
+
+- Flying Home: undated 1952-55, not searched
+- Sentimental Journey: undated
+- Lester Leaps In: undated
+- I Cover the Waterfront: undated
+- Route 66 / C Jam Blues / I Want a Little Girl: 1993 comp, undated
+
+## Clarence "Gatemouth" Brown
+
+- MusicBrainz: https://musicbrainz.org/artist/039e3952-2f73-49f4-86fe-7aaee4a89a17
+- Notes: MusicBrainz recording list intersected with catalog titles. No 1940s-50s Peacock sides of catalog tunes found. Only the late albums matched. Dates conflict between sources (see notes); dates are approximate to the month.
+- Added: 2 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Don’t Get Around Much Anymore | Don't Get Around Much Anymore | Blue Thumb, American Music, Texas Style, 1999 | 1999-01 | Swing | `5OWouBJH59eEWVDoXAL5yN` | [1](https://mb.videolan.org/track/b655ea8b-cdd0-37b2-a08c-dbd2d774566f) |
+| I’m Beginning to See the Light | I'm Beginning To See The Light | Blue Thumb, American Music, Texas Style, 1999 | 1999-01 | Swing | `0FYrgkZwvS1P1xfLFlcZfn` | [1](https://mb.videolan.org/track/b655ea8b-cdd0-37b2-a08c-dbd2d774566f) |
+
+Left out:
+
+- Flying Home (Gate Swings): no Spotify match for Gate Swings (Verve, rec. 1996-11-18/20 New Orleans)
+- C Jam Blues (No Looking Back): only Spotify track is the 1992 No Looking Back album (Alligator); session date not verified, not added
+- Don't Get Around Much Anymore (Bogalusa Boogie Man 1:12): fragment, 2006 comp
+- Heat Wave: 2005 album of same name is Brown's own tune, not Berlin's (unverified)
+- Gate Swings other tracks: not checked
+
+## Ernie Freeman
+
+- MusicBrainz: https://musicbrainz.org/artist/572a75b8-1a66-4705-98a3-f8ee8b337130
+- Notes: Pianist/arranger. Only MusicBrainz and web search used; DAHR was blocked. Five standards from the 1958 Imperial album Dreaming With Freeman, dated by album release (dateIsRelease). Genre is a judgement call (instrumental pop/R&B combo; could be argued Swing/Mainstream). Only catalog overlap: Sarah Vaughan Midnight Sun (existing) is not his. More (1967 Hit Maker) and A Taste of Honey (2014 comp) not searched.
+- Added: 5 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| September Song | September Song | Imperial LP, Dreaming With Freeman, 1958 | 1958 (release) | Rhythm and blues | `5YCSs8DBgAyiYSmC2jf6t6` | [1](https://musicbrainz.org/artist/572a75b8-1a66-4705-98a3-f8ee8b337130) |
+| Poinciana | Poinciana | Imperial LP, Dreaming With Freeman, 1958 | 1958 (release) | Rhythm and blues | `60TZREfg3GDydvB8LHWvYG` | [1](https://musicbrainz.org/artist/572a75b8-1a66-4705-98a3-f8ee8b337130) |
+| Street of Dreams | Street of Dreams | Imperial LP, Dreaming With Freeman, 1958 | 1958 (release) | Rhythm and blues | `11tSkrsUswi1y9bnSg8oL2` | [1](https://musicbrainz.org/artist/572a75b8-1a66-4705-98a3-f8ee8b337130) |
+| I’ll See You in My Dreams | I'll See You in My Dreams | Imperial LP, Dreaming With Freeman, 1958 | 1958 (release) | Rhythm and blues | `4hHO1qSthp3dFvaIBK1oZ7` | [1](https://musicbrainz.org/artist/572a75b8-1a66-4705-98a3-f8ee8b337130) |
+| The Glory of Love | The Glory of Love | Imperial LP, Dreaming With Freeman, 1958 | 1958 (release) | Rhythm and blues | `6qLER1fDlJCPyXbQD3EVdS` | [1](https://musicbrainz.org/artist/572a75b8-1a66-4705-98a3-f8ee8b337130) |
+
+Left out:
+
+- More (Theme from Mondo Cane) (Hit Maker): not searched: 1967 album Hit Maker, undated session, unlikely a standard take
+- A Taste of Honey: 2014 release, no original session date found
+

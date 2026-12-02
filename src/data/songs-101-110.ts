@@ -832,6 +832,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Blue_to_the_Bone'],
       },
       {
+        id: 'dont-get-around-much-anymore--gatemouth-brown-1999',
+        spotifyId: '5OWouBJH59eEWVDoXAL5yN',
+        performer: 'Clarence "Gatemouth" Brown',
+        recorded: '1999-01',
+        location: 'Bogalusa, Louisiana',
+        originalRelease: 'Blue Thumb, American Music, Texas Style, 1999',
+        genre: 'Swing',
+        style: 'Jazz-standard treatment with Brown’s band, late career',
+        note: 'Session Jan 1999 per MusicBrainz release (Studio in the Country, Bogalusa); Radio Swiss Jazz gives 4.1.1999 New Orleans, a conflict.',
+        sources: ['https://mb.videolan.org/track/b655ea8b-cdd0-37b2-a08c-dbd2d774566f'],
+      },
+      {
         id: 'dont-get-around-much-anymore--hot-sugar-2017',
         spotifyId: '3poQwb40nasqen0ASglQzy',
         performer: 'Hot Sugar Band',

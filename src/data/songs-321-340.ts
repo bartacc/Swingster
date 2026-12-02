@@ -1412,6 +1412,19 @@ export const songs: Song[] = [
     // Bing Crosby's 1943 first recording was not found on Spotify.
     recordings: [
       {
+        id: 'poinciana--ernie-freeman-1958',
+        spotifyId: '60TZREfg3GDydvB8LHWvYG',
+        performer: 'Ernie Freeman',
+        recorded: '1958',
+        dateIsRelease: true,
+        location: 'Los Angeles',
+        originalRelease: 'Imperial LP, Dreaming With Freeman, 1958',
+        genre: 'Rhythm and blues',
+        style: 'Piano-led R&B/pop instrumental combo ballad',
+        note: 'Session date not found (related 1958 Imperial single sessions were in LA, April 1958); year is the MusicBrainz 1958 release date of the album. Spotify release date 2000 is a reissue.',
+        sources: ['https://musicbrainz.org/artist/572a75b8-1a66-4705-98a3-f8ee8b337130'],
+      },
+      {
         id: 'poinciana--ahmad-jamal-1958',
         spotifyId: '19CKYnx17KtyWRtmCa5tMf',
         performer: 'Ahmad Jamal Trio',
