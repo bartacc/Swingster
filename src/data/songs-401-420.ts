@@ -1101,6 +1101,17 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/mercury-records/discography-1952/'],
       },
       {
+        id: 'trouble-in-mind--amos-milburn-1952',
+        spotifyId: '5gX8spcLmaAI8ELnC6F4Dh',
+        performer: 'Amos Milburn',
+        recorded: '1952-01-29',
+        originalRelease: 'Aladdin 3124, 1952',
+        genre: 'Rhythm and blues',
+        style: 'R&B blues ballad, vocal with piano and small band',
+        note: 'Matrix RR1834 take 2. Length 2:34 matches the original (MB 2:35).',
+        sources: ['https://honkingduck.com/discography/artist/amos_milburn', 'https://www.spontaneouslunacy.net/aladdin-records/'],
+      },
+      {
         id: 'trouble-in-mind--big-joe-turner-1957',
         spotifyId: '1f19tEqSogj6aALDZcbYo3',
         performer: 'Joe Turner with Choker Campbell’s Orchestra',

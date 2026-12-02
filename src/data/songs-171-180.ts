@@ -688,6 +688,17 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/nat-king-cole/discography/'],
       },
       {
+        id: 'one-o-clock-jump--johnny-otis-1951',
+        spotifyId: '7D0HvUmmBZf2crk84nehzp',
+        performer: 'Johnny Otis and His Orchestra',
+        recorded: '1951-12-26',
+        location: 'Los Angeles',
+        genre: 'Rhythm and blues',
+        style: 'Big-band R&B/swing treatment of the Basie riff with Ben Webster on tenor',
+        note: 'UNCERTAIN: Spotify 2:57 matches MB 2:58 (master). The EmArcy set has master 3:04 under Ben Webster’s name (different Spotify track, not used).',
+        sources: ['https://musicbrainz.org/recording/0590104f-4b30-4a79-a356-d215367f912a', 'https://www.blues-sessions.com/johnnyotis.php'],
+      },
+      {
         id: 'one-o-clock-jump--count-basie-1957',
         spotifyId: '2luDJz0rbWjGV5J5mxSbZD',
         performer: 'Count Basie and His Orchestra',

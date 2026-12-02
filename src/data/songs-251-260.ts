@@ -780,6 +780,17 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000301283'],
       },
       {
+        id: 'flying-home--amos-milburn-1952',
+        spotifyId: '0JKmOL0SLahX6PHSZgQHcD',
+        performer: 'Amos Milburn',
+        recorded: '1952-01-30',
+        originalRelease: 'Aladdin 3125, 1952',
+        genre: 'Jump blues',
+        style: 'Jump blues treatment of the Goodman/Hampton riff tune, vocal with sax-led band',
+        note: 'Matrix RR1839. UNCERTAIN: composer not listed in the discography, identity with the standard assumed; also verify it is not a different song of the same title.',
+        sources: ['https://honkingduck.com/discography/artist/amos_milburn', 'https://www.spontaneouslunacy.net/aladdin-records/'],
+      },
+      {
         id: 'flying-home--bill-doggett-1957',
         spotifyId: '1AqtHejcvk9OLIvivVo3QY',
         performer: 'Bill Doggett',

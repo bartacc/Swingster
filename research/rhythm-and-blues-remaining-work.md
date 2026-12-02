@@ -18,14 +18,15 @@ was left out per artist. When an artist is complete, its leftover "not searched"
   Flip Phillips, Joe Williams, The Mills Brothers, The Ink Spots, Mose Allison, Eddie Durham, Fats Domino, Ernie Freeman, Clarence "Gatemouth" Brown,
   Dave Bartholomew, Clyde McPhatter and Joe Houston (none dated), Johnny Hodges, Eddie Heywood,
   The Delta Rhythm Boys and Ella Mae Morse (none found), Sister Rosetta Tharpe, Willie Mabon, Little Willie
-  Littlefield, Memphis Slim and Cecil Gant (none dated).
+  Littlefield, Memphis Slim and Cecil Gant (none dated), Amos Milburn, Johnny Otis, Bull Moose Jackson
+  (none found) and Ella Johnson (none found).
 
 ## Left to do
 
-1. **In progress:** Floyd Dixon, Paul Gayten, Tiny Bradshaw, Annie Laurie, Jack McVea.
-2. **The remaining further artists** from "Artists to add next", in priority order:
-   The rest of the Low list (Johnny Otis, Amos Milburn, Bull Moose Jackson, Ella Johnson) and the
-   not-scanned four (Wild Bill Davis, The Orioles, Little Jimmy Scott, The Mighty Blue Kings).
+1. **In progress:** Floyd Dixon, Paul Gayten, Tiny Bradshaw, Annie Laurie, Jack McVea, Wild Bill Davis,
+   The Orioles, Little Jimmy Scott, The Mighty Blue Kings.
+2. **The remaining further artists:** none beyond the in-progress batches; after them only the
+   "Later passes worth doing" below remain.
 3. **Verify the newer Spotify ids** with `npm run tracks:verify` (everything added after the first 192
    recordings). Cheap when the tracks are cached.
 4. **Tidy `rhythm-and-blues-artists.md`**: move each "(follow-up pass)" section next to the artist's first section.

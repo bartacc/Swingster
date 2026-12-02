@@ -3856,3 +3856,56 @@ Left out:
 - Trouble in Mind, Just a Closer Walk With Thee: duplicate of existing catalog recordings
 - Other sides (Rock Me, This Train, Down by the Riverside ...): not in catalog
 
+## Johnny Otis
+
+- MusicBrainz: https://musicbrainz.org/artist/8ca2e10a-7a93-4065-aa77-8f277bfb1c84
+- Notes: Checked MusicBrainz recordings, Wikipedia and blues-sessions.com. Harlem Nocturne (1945) already in catalog. Only new catalog tune found: One O'Clock Jump (Mercury, Los Angeles, with Ben Webster), dated 1951-12-26 per MusicBrainz and Presto/Copacetic listings of the Ben Webster EmArcy set (found via search snippets; MB recording page not fetched in detail). Organ Grinder's Swing appears on Otis's Dig/Ultra compilation but no session date found. Personnel not verified.
+- Added: 1 recording
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| One O’clock Jump | One O'clock Jump | Mercury 78, c.1952 | 1951-12-26 | Rhythm and blues | `7D0HvUmmBZf2crk84nehzp` | [1](https://musicbrainz.org/recording/0590104f-4b30-4a79-a356-d215367f912a) [2](https://www.blues-sessions.com/johnnyotis.php) |
+
+Left out:
+
+- Organ Grinder's Swing (Dig/Ultra, 1950s): undated
+- Harlem Nocturne: duplicate of existing 1945 entry
+- Other sides (Preston's Love Mansion, Omaha Flash, Hand Jive, ...): not in catalog
+
+## Amos Milburn
+
+- MusicBrainz: https://musicbrainz.org/artist/dfa41f72-2f98-4f16-95ea-440cad19db77
+- Notes: Texas-born R&B pianist/singer, Aladdin Records. Checked MusicBrainz recordings (1008 entries) and the Wikipedia article against the catalog; only Trouble in Mind and Flying Home matched. Session dates from the Honkingduck Aladdin-based discography (RR1834 Trouble in Mind 1952-01-29; RR1839 Flying Home 1952-01-30); Spontaneous Lunacy confirms Aladdin 3124 (Feb 1952) and 3125 (Mar 1952) releases. Honkingduck lists no composer for Flying Home, so it is assumed (not verified) to be the Goodman/Hampton tune; the 2:53 length suits a vocal/riff treatment. Location not stated in sources read, so omitted. 'If I Could Be With You' and 'I Love You Anyway' appear on MB only on compilations with no dated session found.
+- Added: 2 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Flying Home | Flying Home | Aladdin 3125, 1952 | 1952-01-30 | Jump blues | `0JKmOL0SLahX6PHSZgQHcD` | [1](https://honkingduck.com/discography/artist/amos_milburn) [2](https://www.spontaneouslunacy.net/aladdin-records/) |
+| Trouble in Mind | Trouble In Mind - Remastered 1996 | Aladdin 3124, 1952 | 1952-01-29 | Rhythm and blues | `5gX8spcLmaAI8ELnC6F4Dh` | [1](https://honkingduck.com/discography/artist/amos_milburn) [2](https://www.spontaneouslunacy.net/aladdin-records/) |
+
+Left out:
+
+- If I Could Be With You (compilation only): no dated session found
+- Other sides (Bad Bad Whiskey, One Scotch One Bourbon One Beer, Chicken Shack Boogie, ...): not in catalog
+
+## Bull Moose Jackson
+
+- MusicBrainz: https://musicbrainz.org/artist/47f8bda1-f1f1-48d1-a02e-473aac07d418
+- Notes: MusicBrainz recordings and Wikipedia checked against the catalog; no catalog tunes found (repertoire: I Love You Yes I Do, Big Ten Inch Record, All My Love Belongs to You etc.).
+- Added: 0 recordings
+
+Left out:
+
+- All sides: not in catalog
+
+## Ella Johnson
+
+- MusicBrainz: https://musicbrainz.org/artist/c951bc1a-72bc-4efe-a013-c1a8c5b9e76b
+- Notes: MusicBrainz and Wikipedia checked. Her only catalog tune, Since I Fell for You (1945-11-07), is already in the catalog under Buddy Johnson and His Orchestra. No other catalog tunes found.
+- Added: 0 recordings
+
+Left out:
+
+- Since I Fell for You: duplicate of existing 1945 entry
+- Other sides: not in catalog
+
