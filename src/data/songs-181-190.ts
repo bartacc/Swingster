@@ -164,6 +164,18 @@ export const songs: Song[] = [
         sources: ['https://www.classicjazzstandards.com/songs/basin-street-blues/', 'https://www.jazzstandards.com/compositions-1/basinstreetblues.htm'],
       },
       {
+        id: 'basin-street-blues--cab-calloway-1931',
+        spotifyId: '7FSNLMc7yssrU4c2gyVAeF',
+        performer: 'Cab Calloway and His Orchestra',
+        recorded: '1931-07-09',
+        location: 'New York City',
+        originalRelease: 'ARC / Brunswick, 1931',
+        genre: 'Swing',
+        style: 'Hot dance-band swing, Calloway vocal',
+        note: 'DAHR snippet: matrix 10728 first recorded 1931-07-09 (alongside Sweet Georgia Brown).',
+        sources: ['https://adp.library.ucsb.edu/index.php/mastertalent/detail/112476/Cab_Calloway_Orchestra?Matrix_page=100000'],
+      },
+      {
         id: 'basin-street-blues--bing-crosby-connee-boswell-1937',
         spotifyId: '4A1RZn81YqI2SS8XLlyAuM',
         performer: 'Bing Crosby and Connee Boswell',

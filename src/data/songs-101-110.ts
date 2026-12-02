@@ -79,6 +79,18 @@ export const songs: Song[] = [
         sources: [CJS('my-old-flame')],
       },
       {
+        id: 'my-old-flame--cootie-williams-1944',
+        spotifyId: '0irvnTpUJkPY0v4XRHvm3a',
+        performer: 'Cootie Williams and His Sextet',
+        recorded: '1944-01-06',
+        location: 'New York City',
+        originalRelease: 'Hit, 1944',
+        genre: 'Swing',
+        style: 'Swing/early-bop small group with Eddie ’Lockjaw’ Davis, Eddie ’Cleanhead’ Vinson and Bud Powell',
+        note: 'Wikipedia’s Classics track listing puts this track in the January 6, 1944 New York session (tracks 13-20; the page’s header is ambiguous between Jan 4 and Jan 6 for tracks 9-16). Spotify label also reads 01-06-44.',
+        sources: ['https://en.wikipedia.org/wiki/Cootie_Williams_and_His_Orchestra_1941%E2%80%931944', 'https://philschaapjazz.com/essays/1940s-recordings-of-the-cootie-williams-orchestra'],
+      },
+      {
         id: 'my-old-flame--billie-holiday-1944',
         spotifyId: '6sga7TA9koSjbYvnWLn9r1',
         performer: 'Billie Holiday and Her Orchestra',

@@ -1920,6 +1920,18 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000282900', 'https://www.songfacts.com/facts/bob-crosby/deep-in-a-dream'],
       },
       {
+        id: 'deep-in-a-dream--cab-calloway-1938',
+        spotifyId: '5YdnnF6NHwsp7WVbBNJyFO',
+        performer: 'Cab Calloway and His Orchestra',
+        recorded: '1938-11-02',
+        location: 'New York City',
+        originalRelease: 'Vocalion, 1938-39',
+        genre: 'Swing',
+        style: 'Swing ballad, male vocal',
+        note: 'DAHR snippet: matrix M909 first recorded 1938-11-02.',
+        sources: ['https://adp.library.ucsb.edu/index.php/mastertalent/detail/112476/Cab_Calloway_Orchestra?Matrix_page=100000'],
+      },
+      {
         id: 'deep-in-a-dream--shaw-1938',
         spotifyId: '5T0I4hotWZGEQnQYqD4gwr',
         performer: 'Artie Shaw and His Orchestra (Helen Forrest, vocal)',

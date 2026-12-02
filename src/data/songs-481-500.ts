@@ -1818,6 +1818,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Bye_Bye_Blues_(song)'],
       },
       {
+        id: 'bye-bye-blues--cab-calloway-1940',
+        spotifyId: '2BK8yt9wXn4NBPIeenZbF2',
+        performer: 'Cab Calloway and His Orchestra',
+        recorded: '1940-06-27',
+        location: 'Chicago',
+        originalRelease: 'OKeh 6084, 1940',
+        genre: 'Swing',
+        style: 'Swing, Calloway band feature',
+        note: 'jazzdisco: Chicago, 27 June 1940, matrix WC-3164 (same session as Ghost of a Chance already in catalog); Classics 614.',
+        sources: ['https://www.jazzdisco.org/cab-calloway/discography/'],
+      },
+      {
         id: 'bye-bye-blues--peggy-lee-1947',
         spotifyId: '7FDFloaGblqMPPrkFCumpP',
         performer: 'Peggy Lee',

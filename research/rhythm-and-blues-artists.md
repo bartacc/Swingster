@@ -2797,3 +2797,59 @@ Left out:
 - Cherry (live, Newport 1958); Blues in My Heart, Sugar, St. Louis/Beale Street/Memphis Blues (Candy! compilation): no reliable dates; Candy! compilation tracks unsourced; not searched
 - Mean To Me etc. alternate Spotify versions: duplicates of chosen tracks
 
+## Cootie Williams
+
+- MusicBrainz: https://musicbrainz.org/artist/754ed78e-d5c5-4a5f-846d-224ffa1c263c
+- Notes: Trumpeter (Ellington 1929-40, Goodman 1940-41, own bands 1941-48 plus later R&B-leaning combos). Discography from the Classics chronological CDs (MusicBrainz tracklists), the Wikipedia page for Classics 827 (session dates/personnel), Phil Schaap's 1940s essay, and Spotify's 'Complete Jazz Series' tracks, which carry session dates in the track names. Session-date caveats: the Jan 4 vs Jan 6 1944 split on Wikipedia is ambiguous for the sextet sides (used Jan 6, consistent with Spotify labels); I'm Beginning to See the Light is month only; I Can't Get Started year only. Everything but You 1945-07-19 location left blank. DAHR was not reachable (403). Cootie's 1950s-60s albums (Cootie Williams in Hi-Fi etc.) and 1937-40 Rug Cutters sides were not researched beyond what is already in the catalog; Ellington-sideman work skipped. Genres: all Swing: even the 1947 Mercury sides read as swing/small-band jazz, and no Jump blues/R&B-flavoured catalog tune turned up (R&B-leaning sides like 'Floogie Boo', 'Somebody's Gotta Go' are not catalog tunes).
+- Added: 11 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| I Can’t Get Started (with You) | I Can't Get Started (1947) | Mercury | 1947 | Swing | `6UGXEOv5JsacGkCOWeF0hN` | [1](https://philschaapjazz.com/essays/1940s-recordings-of-the-cootie-williams-orchestra) |
+| Honeysuckle Rose | Honeysuckle Rose (01-06-44) | Hit, 1944 | 1944-01-06 | Swing | `5V1BZ069PtCRiGLKojYzEN` | [1](https://en.wikipedia.org/wiki/Cootie_Williams_and_His_Orchestra_1941%E2%80%931944) [2](https://philschaapjazz.com/essays/1940s-recordings-of-the-cootie-williams-orchestra) |
+| Ain’t Misbehavin’ | Ain't Misbehavin' (05-07-41) | OKeh, 1941 | 1941-05-07 | Swing | `1BVowc4l7IQXWw4r8aQQIB` | [1](https://en.wikipedia.org/wiki/Cootie_Williams_and_His_Orchestra_1941%E2%80%931944) |
+| Sweet Lorraine | Sweet Lorraine (01-06-44) | Hit, 1944 | 1944-01-06 | Swing | `6TowG1SNmPOSyjV0c58yA3` | [1](https://en.wikipedia.org/wiki/Cootie_Williams_and_His_Orchestra_1941%E2%80%931944) [2](https://philschaapjazz.com/essays/1940s-recordings-of-the-cootie-williams-orchestra) |
+| Things Ain’t What They Used to Be | Things Ain't What They Used To Be (01-06-44) | Hit, 1944 | 1944-01-06 | Swing | `2ZvKFqLdnteaPdBmv896Rb` | [1](https://en.wikipedia.org/wiki/Cootie_Williams_and_His_Orchestra_1941%E2%80%931944) [2](https://philschaapjazz.com/essays/1940s-recordings-of-the-cootie-williams-orchestra) |
+| My Old Flame | My Old Flame (01-06-44) | Hit, 1944 | 1944-01-06 | Swing | `0irvnTpUJkPY0v4XRHvm3a` | [1](https://en.wikipedia.org/wiki/Cootie_Williams_and_His_Orchestra_1941%E2%80%931944) [2](https://philschaapjazz.com/essays/1940s-recordings-of-the-cootie-williams-orchestra) |
+| Royal Garden Blues | Blue Garden Blues (Royal Garden Blues) (08-22-44) | Hit, 1944 | 1944-08-22 | Swing | `3YyUJhNcrKMljGW9HI46EQ` | [1](https://en.wikipedia.org/wiki/Cootie_Williams_and_His_Orchestra_1941%E2%80%931944) |
+| I’m Beginning to See the Light | I'm Beginning To See The Light (02-46-45) | 1945 | 1945-02 | Swing | `29ATcLFCskKilreu5tfhKC` | [1](https://musicbrainz.org/ws/2/release/261acbf6-36b9-47cb-85f4-7475daf96edb) |
+| West End Blues | West End Blues (05-07-41) | OKeh, 1941 | 1941-05-07 | Swing | `6KbetodJ0ceoqhPDB5gqzN` | [1](https://en.wikipedia.org/wiki/Cootie_Williams_and_His_Orchestra_1941%E2%80%931944) |
+| Everything but You | Everything But You (07-19-45) | Capitol, 1945 | 1945-07-19 | Swing | `5UJlu55aK4pkhp7piI8fvs` | [1](https://philschaapjazz.com/essays/1940s-recordings-of-the-cootie-williams-orchestra) |
+| Smooth Sailing | Smooth Sailing (12-27-47) | Mercury, 1948 | 1947-12-27 | Swing | `1ttN0LhKt9l9RAqRCdIdlO` | [1](https://philschaapjazz.com/essays/1940s-recordings-of-the-cootie-williams-orchestra) |
+
+Left out:
+
+- Echoes of Harlem (Hit 1944 / Capitol 1945 / Rug Cutters 1938): Cootie recorded it at least twice in the 1940s (Classics 1941-44 and 1945-46) plus 1938 Rug Cutters; Spotify has several 3:01-3:07 tracks with no date label, so which take is which is uncertain. Not added.
+- 'Round Midnight, Is You Is, Epistrophy, Ol' Man River, Sugar Blues (various): already in catalog
+- Other sides (Floogie Boo, Do Some War Work Baby, Gator Tail, Typhoon, Saturday Night, Juice Head Baby, ...) (various): not in catalog
+
+## Cab Calloway
+
+- MusicBrainz: https://musicbrainz.org/artist/315bd083-892b-4e76-a9f0-91a7408168fc
+- Notes: Calloway's band sides 1930-41. 1939+ sessions from jazzdisco.org (Cab Calloway discography, matrix and Classics numbers); 1930-38 dates from DAHR search-result snippets (the site itself returned 403/202, so pages were not read in full) and MusicBrainz; Classics CD tracklists from MusicBrainz. All sides are Swing (hot dance band/swing era); the 1940s ones are not jump-blues in style. 1942-47 Columbia/OKeh sides (Classics 1942-47: Honeydripper, Calloway Boogie, Everybody Eats...) are not catalog tunes. Several DAHR dates are 'first recording date' of the matrix.
+- Added: 13 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Star Dust | Stardust | Brunswick / ARC, 1931 | 1931-10-12 | Swing | `72pdMkxtcJ8YTDDzG73PYM` | [1](https://adp.library.ucsb.edu/index.php/mastertalent/detail/112476/Cab_Calloway_Orchestra?Matrix_page=100000) |
+| Willow Weep for Me | Willow, Weep For Me | OKeh 6109, 1941 | 1941-01-16 | Swing | `2igVQGw1Lehcoo4lvNVABw` | [1](https://www.jazzdisco.org/cab-calloway/discography/) |
+| Sweet Georgia Brown | Sweet Georgia Brown | ARC / Brunswick, 1931 | 1931-07-09 | Swing | `2yjwBGmLQpa5SMxZDulQSG` | [1](https://adp.library.ucsb.edu/index.php/mastertalent/detail/112476/Cab_Calloway_Orchestra?Matrix_page=100000) |
+| St. Louis Blues | St. Louis Blues | Brunswick 4936, 1930 | 1930-07-24 | Swing | `53OVLAj8uvaiQHE9Clc7om` | [1](https://adp.library.ucsb.edu/index.php/mastertalent/detail/112476/Cab_Calloway_Orchestra?Matrix_page=100000) |
+| Take the "A" Train | Take the 'A' Train | OKeh 6305, 1941 | 1941-07-03 | Swing | `0ApVI5GUtxzrGDPdGDXmUM` | [1](https://www.jazzdisco.org/cab-calloway/discography/) |
+| Basin Street Blues | Basin Street Blues | ARC / Brunswick, 1931 | 1931-07-09 | Swing | `7FSNLMc7yssrU4c2gyVAeF` | [1](https://adp.library.ucsb.edu/index.php/mastertalent/detail/112476/Cab_Calloway_Orchestra?Matrix_page=100000) |
+| Bugle Call Rag | Bugle Call Rag | Brunswick, 1931 | 1931-09-23 | Swing | `3TtvyPe6Lqmt7OqiSWDoaM` | [1](https://adp.library.ucsb.edu/index.php/mastertalent/detail/112476/Cab_Calloway_Orchestra?Matrix_page=100000) |
+| St. James Infirmary | St. James Infirmary | Brunswick, 1931 | 1930-12-23 | Swing | `3BGZXUUxe7SKRbraA6GWrZ` | [1](https://adp.library.ucsb.edu/index.php/mastertalent/detail/112476/Cab_Calloway_Orchestra?Matrix_page=100000) |
+| Farewell Blues | Farewell Blues | ARC / Brunswick, 1931 | 1931-03-09 | Swing | `4Jg8rJlIHYTIyAVbsZYhBv` | [1](https://adp.library.ucsb.edu/index.php/mastertalent/detail/112476/Cab_Calloway_Orchestra?Matrix_page=100000) |
+| I Ain’t Got Nobody (and Nobody Cares for Me) | I Ain't Got Nobody | Brunswick, 1935 | 1935-07-02 | Swing | `6dDI0kIgiWoUOF5Duu5vk4` | [1](https://musicbrainz.org/artist/315bd083-892b-4e76-a9f0-91a7408168fc) |
+| Bye Bye Blues | Bye Bye Blues | OKeh 6084, 1940 | 1940-06-27 | Swing | `2BK8yt9wXn4NBPIeenZbF2` | [1](https://www.jazzdisco.org/cab-calloway/discography/) |
+| Azure | Azure | Vocalion, 1938 | 1938-03-23 | Swing | `5CX0nqxI5msdp7eWx4iDJP` | [1](https://adp.library.ucsb.edu/index.php/mastertalent/detail/112476/Cab_Calloway_Orchestra?Matrix_page=100000) |
+| Deep in a Dream | Deep in a Dream | Vocalion, 1938-39 | 1938-11-02 | Swing | `5YdnnF6NHwsp7WVbBNJyFO` | [1](https://adp.library.ucsb.edu/index.php/mastertalent/detail/112476/Cab_Calloway_Orchestra?Matrix_page=100000) |
+
+Left out:
+
+- St. James Infirmary (1941 OKeh remake, takes 1/4) (OKeh 6391): No Spotify track distinguishable from the 1930 side (all 3:03-3:05); not added.
+- Minnie the Moocher, Nobody's Sweetheart, Some of These Days etc. (various): not in catalog, or already in catalog (Some of These Days, Moonglow, Avalon, Nagasaki, Between the Devil, I'm Crazy, You Rascal, World on a String, Blues in the Night, I'll Be Around, Ghost of a Chance, Chattanooga Choo-Choo)
+- Margie (Victor BS-81094) (Victor): date conflict 1934-01-23 (DAHR/MB) vs June 1934 (SecondHandSongs); not searched.
+- Mood Indigo, Blues in My Heart, Dinah, Somebody Stole My Gal, When You're Smiling, How Come You Do Me Like You Do, Creole Love Song (Brunswick 1931-35): catalog tunes (Creole Love Call counts only if same song) that Cab recorded, but no session date found in the sources reachable (DAHR blocked); not searched.
+- Other 1930s-40s sides (Jitterbug, Kicking the Gong Around, Hi-De-Ho, Jumpin' Jive, Jonah Joins the Cab, Calling All Bars ...) (various): not in catalog
+

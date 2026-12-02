@@ -234,6 +234,18 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000299213', WIKI('Things_Ain%27t_What_They_Used_to_Be')],
       },
       {
+        id: 'things-aint-what-they-used-to-be--cootie-williams-1944',
+        spotifyId: '2ZvKFqLdnteaPdBmv896Rb',
+        performer: 'Cootie Williams and His Sextet',
+        recorded: '1944-01-06',
+        location: 'New York City',
+        originalRelease: 'Hit, 1944',
+        genre: 'Swing',
+        style: 'Swing/early-bop small group with Eddie ’Lockjaw’ Davis, Eddie ’Cleanhead’ Vinson and Bud Powell',
+        note: 'Wikipedia’s Classics track listing puts this track in the January 6, 1944 New York session (tracks 13-20; the page’s header is ambiguous between Jan 4 and Jan 6 for tracks 9-16). Spotify label also reads 01-06-44.',
+        sources: ['https://en.wikipedia.org/wiki/Cootie_Williams_and_His_Orchestra_1941%E2%80%931944', 'https://philschaapjazz.com/essays/1940s-recordings-of-the-cootie-williams-orchestra'],
+      },
+      {
         id: 'things-aint-what-they-used-to-be--duke-ellington-1953',
         spotifyId: '7H9Ks5C9Yxn5MO5YLP7HNp',
         performer: 'Duke Ellington',

@@ -1449,6 +1449,17 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/300002165'],
       },
       {
+        id: 'everything-but-you--cootie-williams-1945',
+        spotifyId: '5UJlu55aK4pkhp7piI8fvs',
+        performer: 'Cootie Williams and His Orchestra',
+        recorded: '1945-07-19',
+        originalRelease: 'Capitol, 1945',
+        genre: 'Swing',
+        style: 'Big-band swing, Vinson vocal',
+        note: 'Phil Schaap: Capitol sessions on May 29 and July 19, 1945 incl. Everything But You; Spotify label 07-19-45.',
+        sources: ['https://philschaapjazz.com/essays/1940s-recordings-of-the-cootie-williams-orchestra'],
+      },
+      {
         id: 'everything-but-you--duke-ellington-1956',
         spotifyId: '2sQIebGHcMIQhpB0kIwUss',
         performer: 'Duke Ellington and His Orchestra',

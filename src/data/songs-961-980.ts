@@ -42,6 +42,17 @@ export const songs: Song[] = [
     ],
     recordings: [
       {
+        id: 'smooth-sailing--cootie-williams-1947',
+        spotifyId: '1ttN0LhKt9l9RAqRCdIdlO',
+        performer: 'Cootie Williams and His Orchestra',
+        recorded: '1947-12-27',
+        originalRelease: 'Mercury, 1948',
+        genre: 'Swing',
+        style: 'Octet instrumental, Weasel Parker tenor solo',
+        note: 'Spotify label 12-27-47; Phil Schaap places the Mercury session in late 1947. Arnett Cobb’s tune, Williams’s version predates Cobb’s.',
+        sources: ['https://philschaapjazz.com/essays/1940s-recordings-of-the-cootie-williams-orchestra'],
+      },
+      {
         id: 'smooth-sailing--ella-fitzgerald-1951',
         spotifyId: '6vubuLvaXL1bO4hQbAzG2E',
         performer: 'Ella Fitzgerald with the Ray Charles Singers',

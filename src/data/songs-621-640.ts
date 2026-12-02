@@ -937,6 +937,18 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000667941', 'https://ellingtonlive.blogspot.com/2024/07/discography-ellington-in-order-volume-8.html'],
       },
       {
+        id: 'azure--cab-calloway-1938',
+        spotifyId: '5CX0nqxI5msdp7eWx4iDJP',
+        performer: 'Cab Calloway and His Orchestra',
+        recorded: '1938-03-23',
+        location: 'New York City',
+        originalRelease: 'Vocalion, 1938',
+        genre: 'Swing',
+        style: 'Swing instrumental (Ellington tune)',
+        note: 'DAHR snippet: matrix M787 first recorded 1938-03-23. Per snippet; not read in full.',
+        sources: ['https://adp.library.ucsb.edu/index.php/mastertalent/detail/112476/Cab_Calloway_Orchestra?Matrix_page=100000'],
+      },
+      {
         id: 'azure--taylor-1956',
         spotifyId: '1Za4wg7HgCEdPqnjdFmUde',
         performer: 'Cecil Taylor',

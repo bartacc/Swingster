@@ -1358,6 +1358,18 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000211047', 'https://www.jazzstandards.com/compositions-2/stjamesinfirmary.htm'],
       },
       {
+        id: 'st-james-infirmary--cab-calloway-1930',
+        spotifyId: '3BGZXUUxe7SKRbraA6GWrZ',
+        performer: 'Cab Calloway and His Orchestra',
+        recorded: '1930-12-23',
+        location: 'New York City',
+        originalRelease: 'Brunswick, 1931',
+        genre: 'Swing',
+        style: 'Hot dance-band swing, Calloway vocal',
+        note: 'DAHR Brunswick session of Dec 23, 1930 (799 Seventh Ave, NYC) per search snippet. The 1941 OKeh remake exists but Spotify’s 3:03-3:05 tracks match the 1930 side.',
+        sources: ['https://adp.library.ucsb.edu/index.php/mastertalent/detail/112476/Cab_Calloway_Orchestra?Matrix_page=100000'],
+      },
+      {
         id: 'st-james-infirmary--artie-shaw-hot-lips-page-1941',
         spotifyId: '1rOBFBhLBMQn614vYKx6vy',
         performer: 'Artie Shaw and His Orchestra (Hot Lips Page, vocal)',

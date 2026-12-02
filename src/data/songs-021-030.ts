@@ -390,6 +390,18 @@ export const songs: Song[] = [
         sources: [CJS('take-the-a-train')],
       },
       {
+        id: 'take-the-a-train--cab-calloway-1941',
+        spotifyId: '0ApVI5GUtxzrGDPdGDXmUM',
+        performer: 'Cab Calloway and His Orchestra',
+        recorded: '1941-07-03',
+        location: 'New York City',
+        originalRelease: 'OKeh 6305, 1941',
+        genre: 'Swing',
+        style: 'Swing, Calloway band (Strayhorn tune)',
+        note: 'jazzdisco: NYC, 3 July 1941, matrix 30835-1 (same session as Chattanooga Choo-Choo, whose catalog entry is only dated 1941). Spotify lengths 3:01-3:06 across comps; picked a 3:01 compilation track.',
+        sources: ['https://www.jazzdisco.org/cab-calloway/discography/'],
+      },
+      {
         id: 'take-the-a-train--oscar-peterson-1952',
         spotifyId: '0qfplf6E2npAu3MHmtaPNo',
         performer: 'Oscar Peterson Trio',
