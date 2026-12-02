@@ -111,6 +111,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Satchmo_at_Pasadena'],
       },
       {
+        id: 'indiana--flip-phillips-1951',
+        spotifyId: '1dteQcUryL3ytAFDXaATTY',
+        performer: 'Flip Phillips',
+        personnel: 'Bill Harris, trombone; Flip Phillips, tenor sax; Dick Hyman, piano; Gene Ramey, bass; Jo Jones, drums',
+        recorded: '1951-03-08',
+        location: 'New York City',
+        originalRelease: 'Mercury MGC-109 / MGC-133, 1951-53; Clef MGC-691 (Flip Wails), 1956',
+        genre: 'Swing',
+        style: 'Swing-era small band (tenor and trombone front line)',
+        sources: ['https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/'],
+      },
+      {
         id: 'indiana--jimmy-smith-1957',
         spotifyId: '59vJDPlz6vctdJM1A2Uk14',
         performer: 'Jimmy Smith Trio',

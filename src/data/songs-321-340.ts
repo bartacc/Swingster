@@ -158,6 +158,18 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000533925', 'https://www.jazzdisco.org/mercury-records/discography-1951/'],
       },
       {
+        id: 'please-send-me-someone-to-love--count-basie-joe-williams-1955',
+        spotifyId: '7ue3OaBexePSikHfmXTud3',
+        performer: 'Count Basie and His Orchestra with Joe Williams',
+        personnel: 'Joe Williams, vocal; Count Basie and His Orchestra',
+        recorded: '1955-07-26',
+        location: 'New York City',
+        originalRelease: 'Clef MGC-678 (Count Basie Swings, Joe Williams Sings), 1955',
+        genre: 'Swing',
+        style: 'Basie big band with blues-ballad vocal',
+        sources: ['https://en.wikipedia.org/wiki/Count_Basie_Swings,_Joe_Williams_Sings'],
+      },
+      {
         id: 'please-send-me-someone-to-love--shirley-scott-1958',
         spotifyId: '5VcKBWs1yx9y70sSJ0q7JW',
         performer: 'Shirley Scott Trio',

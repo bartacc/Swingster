@@ -1365,6 +1365,18 @@ export const songs: Song[] = [
         sources: [CJS('s-wonderful')],
       },
       {
+        id: 's-wonderful--count-basie-joe-williams-1956',
+        spotifyId: '6ADCOy79jgTTSqVxmrajbb',
+        performer: 'Count Basie and His Orchestra with Joe Williams',
+        personnel: 'Joe Williams, vocal; Count Basie, piano; Charlie Fowlkes, baritone sax; Freddie Green, guitar; Eddie Jones, bass; Sonny Payne, drums; Buddy Bregman, arranger, conductor',
+        recorded: '1956-05-01',
+        location: 'Capitol Studios, Hollywood',
+        originalRelease: 'Verve (The Greatest!! Count Basie Plays, Joe Williams Sings Standards), 1956',
+        genre: 'Swing',
+        style: 'Standards with Basie band, Buddy Bregman arrangements',
+        sources: ['https://en.wikipedia.org/wiki/The_Greatest!!_Count_Basie_Plays,_Joe_Williams_Sings_Standards'],
+      },
+      {
         id: 's-wonderful--jimmy-smith-1957',
         spotifyId: '1MzHxnQqToRdIr6Ak3R5Vc',
         performer: 'Jimmy Smith with Lee Morgan, Curtis Fuller and George Coleman',

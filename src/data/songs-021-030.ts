@@ -447,6 +447,18 @@ export const songs: Song[] = [
         sources: [CJS('take-the-a-train')],
       },
       {
+        id: 'take-the-a-train--flip-phillips-1952',
+        spotifyId: '65cWbKw9HVVytzvXa4vdJB',
+        performer: 'Flip Phillips',
+        personnel: 'Flip Phillips, tenor sax; Hank Jones, piano; Buddy Rich, drums',
+        recorded: '1952-12-14',
+        location: 'New York City',
+        originalRelease: 'Clef MGC-634 (The Flip Phillips-Buddy Rich Trio), 1956',
+        genre: 'Mainstream jazz',
+        style: 'Swinging tenor trio with Hank Jones and Buddy Rich',
+        sources: ['https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/'],
+      },
+      {
         id: 'take-the-a-train--clifford-brownmax-roach-1955',
         spotifyId: '2yclkgCz6boR9JYvIVQDZl',
         performer: 'Clifford Brown–Max Roach Quintet',

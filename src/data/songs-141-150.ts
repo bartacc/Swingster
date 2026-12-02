@@ -827,6 +827,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/nat-king-cole/discography/'],
       },
       {
+        id: 'three-little-words--flip-phillips-1952',
+        spotifyId: '0G4D8WjVlhOgWXwMvm6xSU',
+        performer: 'Flip Phillips',
+        personnel: 'Flip Phillips, tenor sax; Hank Jones, piano; Buddy Rich, drums',
+        recorded: '1952-12-14',
+        location: 'New York City',
+        originalRelease: 'Clef MGC-634 (The Flip Phillips-Buddy Rich Trio), 1956',
+        genre: 'Mainstream jazz',
+        style: 'Swinging tenor trio with Hank Jones and Buddy Rich',
+        sources: ['https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/'],
+      },
+      {
         id: 'three-little-words--stan-getz-oscar-peterson-1957',
         spotifyId: '4LKwzGqqvil6tyM70FeTQ5',
         performer: 'Stan Getz with the Oscar Peterson Trio',

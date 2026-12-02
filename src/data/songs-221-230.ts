@@ -570,6 +570,18 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000359270'],
       },
       {
+        id: 'bugle-call-rag--flip-phillips-1952',
+        spotifyId: '5TSaLhTiE9SSzDtrodHLaP',
+        performer: 'Flip Phillips',
+        personnel: 'Flip Phillips, tenor sax; Hank Jones, piano; Buddy Rich, drums',
+        recorded: '1952-12-14',
+        location: 'New York City',
+        originalRelease: 'Clef MGC-634 (The Flip Phillips-Buddy Rich Trio), 1956',
+        genre: 'Mainstream jazz',
+        style: 'Swinging tenor trio with Hank Jones and Buddy Rich',
+        sources: ['https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/'],
+      },
+      {
         id: 'bugle-call-rag--jonathan-stout-2007',
         spotifyId: '2B5eRP0KvGMw9IdNUqVWIw',
         performer: 'Jonathan Stout and his Campus Five',

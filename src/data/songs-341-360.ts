@@ -1180,6 +1180,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Where_Are_You%3F_(Frank_Sinatra_album)'],
       },
       {
+        id: 'where-are-you--joe-williams-1957',
+        spotifyId: '2nkcAF6jrVyIEbH9nLlMIQ',
+        performer: 'Joe Williams',
+        recorded: '1957-10',
+        location: 'New York City',
+        originalRelease: 'Roulette (A Man Ain’t Supposed to Cry), 1958',
+        genre: 'Vocal jazz',
+        style: 'Ballad album with Jimmy Jones orchestra',
+        note: 'Album session dated Oct 11-21, 1957; per-track day not known.',
+        sources: ['https://en.wikipedia.org/wiki/A_Man_Ain%27t_Supposed_to_Cry'],
+      },
+      {
         id: 'where-are-you--ben-webster-1957',
         spotifyId: '5FAPkwnUPiixLPZ9V3EncC',
         performer: 'Ben Webster Quintet',

@@ -3363,3 +3363,97 @@ Left out:
 - Hand Clappin', Lawdy Miss Clawdy, Pog Wog, Head Snappin', Fruit Boots etc. (1955-57 Mercury R&B sides) (Mercury): not in catalog; jazzdisco 1957 shows no catalog standards in these sessions
 - Willow Weep for Me (NYC 1958-07-29; also Chop Suey, Billie's Blues) (Mercury): no Spotify match (searched); other titles not in catalog
 
+## Flip Phillips
+
+- MusicBrainz: https://musicbrainz.org/artist/6bd29ee5-9609-426c-b110-e77e75b12178
+- Notes: Tenor saxophonist (1915-2001), Woody Herman and JATP star. Sessions, personnel and dates come from the jazzdisco.org Clef/Mercury 600-series and Verve year pages (Clef catalogue, https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/); Spotify matches were chosen by title, credit and length (3:00-5:30 for LP cuts, 2:30-3:30 for the 78-era ones). Genred as the music is (Swing or Mainstream jazz), not R&B. Only the best documented Clef/Mercury leader sessions were covered; later Concord/Chiaroscuro albums and JATP concert tracks were not searched. Existing catalog had no Flip Phillips-led entries.
+- Added: 30 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| What Is This Thing Called Love? | What Is This Thing Called Love | Clef MGC-158 (Jumping Moods By Flip Phillips), 1954 | 1952-03 | Swing | `5f69ccFPBSntSgYuqV4Lku` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| Star Dust | Stardust | Mercury MGC-133, 1953; Clef MGC-691 (Flip Wails), 1956 | 1951-08-09 | Swing | `62fjNVB1RDtmUXYUlMYTzk` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| Take the "A" Train | Take The A Train | Clef MGC-634 (The Flip Phillips-Buddy Rich Trio), 1956 | 1952-12-14 | Mainstream jazz | `65cWbKw9HVVytzvXa4vdJB` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| Indiana (Back Home Again in Indiana) | Indiana | Mercury MGC-109 / MGC-133, 1951-53; Clef MGC-691 (Flip Wails), 1956 | 1951-03-08 | Swing | `1dteQcUryL3ytAFDXaATTY` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| If I Had You | If I Had You | Clef MGC-158 (Jumping Moods By Flip Phillips), 1954 | 1952-03 | Swing | `0f4aU9ktmYe28QtcQrqeyE` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| Lover Come Back to Me | Lover Come Back To Me | Mercury MG-25023 / MGC-105, 1950 | 1950-03 | Mainstream jazz | `2FX6nikBlAgbyTFIAoUUJE` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| All of Me | All Of Me | Clef MGC-637 (The Flip Phillips Quintet), 1954 | 1954-09-13 | Mainstream jazz | `43Ij9ACBWf51tXhkE6bHOX` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| Someone to Watch Over Me | Someone To Watch Over Me | Clef MGC-158 (Jumping Moods By Flip Phillips), 1954 | 1952-03-21 | Swing | `45m7jskOXTlbNsho2xssH2` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| I Didn’t Know What Time It Was | I Didn't Know What Time It Was | Clef MGC-634 (The Flip Phillips-Buddy Rich Trio), 1956 | 1952-12-14 | Mainstream jazz | `55IRv8tRBtcONegoEOgI10` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| My Old Flame | My Old Flame | Clef MGC-109 (Flip Phillips Collates), 1952 (originally Mercury, 1951) | 1947 | Mainstream jazz | `2oe3fYkrROvBiB6M053QLO` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| Lover | Lover | Mercury MG-25023 / MGC-105, 1950 | 1950-03 | Mainstream jazz | `7xcpgSc4WLlMTgWXon1cfR` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| This Can’t Be Love | This Can't Be Love | Mercury MGC-109 (Flip Phillips Collates), 1951 | 1949-08-29 | Swing | `3uQXYm4Hm1DUGSQ2IEQPAs` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| But Beautiful | But Beautiful | Mercury MGC-133 (Flip Phillips Collates No. 2), 1953 | 1949-12-05 | Mainstream jazz | `6ezwv54gh9nULMxx5NdViA` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| Three Little Words | Three Little Words | Clef MGC-634 (The Flip Phillips-Buddy Rich Trio), 1956 | 1952-12-14 | Mainstream jazz | `0G4D8WjVlhOgWXwMvm6xSU` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| I’ve Got the World on a String | I've Got The World On A String | Clef MGC-637 (The Flip Phillips Quintet), 1954 | 1954-09-13 | Mainstream jazz | `6qrxnkWsWe5qKvY8TRrB77` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| Cheek to Cheek | Cheek To Cheek | Mercury MGC-109 / MGC-133, 1951-53; Clef MGC-691 (Flip Wails), 1956 | 1951-03-08 | Swing | `5Q0aHmpHDLwOP7vnGd902s` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| Wrap Your Troubles in Dreams | Wrap Your Troubles In Dreams | Mercury MGC-133, 1953; Clef MGC-691 (Flip Wails), 1956 | 1951-08-09 | Swing | `1I6rOGEDjHdvh2Xb8hOPTO` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| I’ll Never Be the Same | I'll Never Be The Same | Clef MGC-637 (The Flip Phillips Quintet), 1954 | 1954-09-13 | Mainstream jazz | `2BiTediJvBfhqbfbSkdMVA` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| Bugle Call Rag | Bugle Call Rag | Clef MGC-634 (The Flip Phillips-Buddy Rich Trio), 1956 | 1952-12-14 | Mainstream jazz | `5TSaLhTiE9SSzDtrodHLaP` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| Cottontail | Cottontail | Clef MGC-158 (Jumping Moods By Flip Phillips), 1954 | 1952-03 | Swing | `1OCHPtYtRTzCfOal0AkcT0` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| Almost Like Being in Love | Almost Like Being In Love | Clef MGC-637 (The Flip Phillips Quintet), 1954 | 1954-09-13 | Mainstream jazz | `4gaMdnscveojo6GVMqmrMs` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| Broadway | Broadway | Mercury MGC-133, 1953; Clef MGC-691 (Flip Wails), 1956 | 1951-08-09 | Swing | `7x5LentiCn2FeAFtdQwRlF` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| Blue Room | Blue Room | Mercury MG-25023 / MGC-105, 1950 | 1950-03 | Mainstream jazz | `48BixPMkiessCXizm1kiRr` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| Birth of the Blues | Birth Of The Blues | Clef MGC-637 (The Flip Phillips Quintet), 1954 | 1954-09-13 | Mainstream jazz | `3X68QBcHKEGUhpooXpZYrf` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| Carioca | Carioca | Clef MGC-634 (The Flip Phillips-Buddy Rich Trio), 1956 | 1952-12-14 | Mainstream jazz | `6homhSfGPQASVoHRmZKNex` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| Don’t Take Your Love from Me | Don't Take Your Love From Me | Mercury MG-25023 / MGC-105, 1950 | 1950-03 | Mainstream jazz | `56nLAGSV54rjiQ1ksT6jku` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| The Lady’s in Love with You | The Lady's In Love With You | Clef MGC-637 (The Flip Phillips Quintet), 1954 | 1954-09-13 | Mainstream jazz | `1v19RzLkVB3HWddJZh1LvP` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| I’m Putting All My Eggs in One Basket | I'm Putting All My Eggs In One Basket | Clef MGC-158 (Jumping Moods By Flip Phillips), 1954 | 1952-03-21 | Swing | `1yBbLeHxcXtcBpRcMtnWFV` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| I’ve Got My Love to Keep Me Warm | I've Got My Love To Keep Me Warm | Mercury MGC-109 / MGC-133, 1951-53; Clef MGC-691 (Flip Wails), 1956 | 1951-03-08 | Swing | `0XrZED3tBt0BQhZHUsa5c5` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+| Singin’ in the Rain | Singin' In The Rain | Clef MGC-158 (Jumping Moods By Flip Phillips), 1954 | 1952-03-21 | Swing | `4KMG8smP4ISXZzEeMNgk6W` | [1](https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/) |
+
+Left out:
+
+- Hallelujah (Clef 1953-2): matrix 1953 is not part of the Flip Phillips Quintet session as listed; unverified
+- Sweet Lorraine (581-3, 1951): session attribution unclear in the jazzdisco year page; not added
+- Buddy Rich Quartet Miami 1957 (Lover Come Back, Topsy, Undecided, Broadway, Jumpin' at the Woodside): Buddy Rich-led session; not searched
+- JATP concert sides (Flying Home, Perdido, etc.), later Concord/Chiaroscuro albums: not searched (time/yield)
+- Other sides (Flip's Boogie, Znarg Blues, Vortex, Apple Honey, Goodbye, Salute to Pres, etc.): not in catalog
+
+## Joe Williams
+
+- MusicBrainz: https://musicbrainz.org/artist/de09faf8-c78b-4c3a-9c0d-76b1de15f40e
+- Notes: Vocalist (1918-1999), Count Basie's singer from 1954 and later a solo Roulette/RCA star. Track lists and session dates come from the Wikipedia album pages (which cite Clef/Roulette discographies); album-level dates only, so several are YYYY-MM. Catalog already held some Basie/Williams sides (Every Day, Roll 'Em Pete, A Fine Romance etc.); those were skipped. Basie-band sides are genred Swing (consistent with the existing entries) and Williams-led ballad albums Vocal jazz; no clear blues-shouter sides in catalog beyond those already present.
+- Added: 22 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| What’s New? | What's New | Roulette (A Man Ain't Supposed to Cry), 1958 | 1957-10 | Vocal jazz | `6RK0stAJUmaJtGwbh6NV3W` | [1](https://en.wikipedia.org/wiki/A_Man_Ain't_Supposed_to_Cry) |
+| Come Rain or Come Shine | Come Rain Or Come Shine | Verve (The Greatest!! Count Basie Plays, Joe Williams Sings Standards), 1956 | 1956-05-01 | Swing | `4AvWfyvNlGbeuPou4ybxQZ` | [1](https://en.wikipedia.org/wiki/The_Greatest!!_Count_Basie_Plays,_Joe_Williams_Sings_Standards) |
+| Love Is Here to Stay | Our Love Is Here To Stay | Verve (The Greatest!! Count Basie Plays, Joe Williams Sings Standards), 1956 | 1956-04-28 | Swing | `7EroiZMZDKVp70G0fhYPti` | [1](https://en.wikipedia.org/wiki/The_Greatest!!_Count_Basie_Plays,_Joe_Williams_Sings_Standards) |
+| ’S Wonderful! | 'S Wonderful | Verve (The Greatest!! Count Basie Plays, Joe Williams Sings Standards), 1956 | 1956-05-01 | Swing | `6ADCOy79jgTTSqVxmrajbb` | [1](https://en.wikipedia.org/wiki/The_Greatest!!_Count_Basie_Plays,_Joe_Williams_Sings_Standards) |
+| The Very Thought of You | The Very Thought Of You | Roulette (Joe Williams Sings About You!), 1959 | 1959-07 | Vocal jazz | `0lhE6WISSlKIDdtrTELTvK` | [1](https://en.wikipedia.org/wiki/Joe_Williams_Sings_About_You!) |
+| If I Should Lose You | If I Should Lose You | Roulette (Joe Williams Sings About You!), 1959 | 1959-07 | Vocal jazz | `4JUaRxqLTEvWmw8w6r4RQS` | [1](https://en.wikipedia.org/wiki/Joe_Williams_Sings_About_You!) |
+| Wrap Your Troubles in Dreams | Wrap Your Troubles in Dreams (And Dream Your Troubles Away) | RCA Victor (Jump for Joy), 1963 | 1963 | Vocal jazz | `1o5kOad6hSIigufePAoeup` | [1](https://en.wikipedia.org/wiki/Jump_for_Joy_(Joe_Williams_album)) |
+| It’s the Talk of the Town | It's the Talk of the Town | Roulette (A Man Ain't Supposed to Cry), 1958 | 1957-10 | Vocal jazz | `4Lk4wq96cXtfUlpWm8R4f3` | [1](https://en.wikipedia.org/wiki/A_Man_Ain't_Supposed_to_Cry) |
+| Thou Swell | Thou Swell | Verve (The Greatest!! Count Basie Plays, Joe Williams Sings Standards), 1956 | 1956-05-01 | Swing | `5I1ZYqKeL8PektdhOYwyuB` | [1](https://en.wikipedia.org/wiki/The_Greatest!!_Count_Basie_Plays,_Joe_Williams_Sings_Standards) |
+| Please Send Me Someone to Love | Please Send Me Someone To Love | Clef MGC-678 (Count Basie Swings, Joe Williams Sings), 1955 | 1955-07-26 | Swing | `7ue3OaBexePSikHfmXTud3` | [1](https://en.wikipedia.org/wiki/Count_Basie_Swings,_Joe_Williams_Sings) |
+| Where Are You | Where Are You ('Top of the Town') | Roulette (A Man Ain't Supposed to Cry), 1958 | 1957-10 | Vocal jazz | `2nkcAF6jrVyIEbH9nLlMIQ` | [1](https://en.wikipedia.org/wiki/A_Man_Ain't_Supposed_to_Cry) |
+| I’ll Never Smile Again | I'll Never Smile Again | Roulette (A Man Ain't Supposed to Cry), 1958 | 1957-10 | Vocal jazz | `0cu3RqAoetYYzBLp3DL173` | [1](https://en.wikipedia.org/wiki/A_Man_Ain't_Supposed_to_Cry) |
+| Teach Me Tonight | Teach Me Tonight | Clef MGC-678 (Count Basie Swings, Joe Williams Sings), 1955 | 1955-07-26 | Swing | `1pDC3iEuDRNedRODlsNUAi` | [1](https://en.wikipedia.org/wiki/Count_Basie_Swings,_Joe_Williams_Sings) |
+| You Are Too Beautiful | You Are Too Beautiful | Roulette (Joe Williams Sings About You!), 1959 | 1959-07 | Vocal jazz | `3WH0NkxwFmOBPZH3FA3KYW` | [1](https://en.wikipedia.org/wiki/Joe_Williams_Sings_About_You!) |
+| Just A-Sittin’ and A-Rockin’ | Just a-Sittin' and a-Rockin' | RCA Victor (Jump for Joy), 1963 | 1963 | Vocal jazz | `3S6QSIx3TsWfzYBQphAX91` | [1](https://en.wikipedia.org/wiki/Jump_for_Joy_(Joe_Williams_album)) |
+| You’re Mine You | You're Mine | Roulette (Joe Williams Sings About You!), 1959 | 1959-07 | Vocal jazz | `4q48eyNAXVZELRX5Ey3bRt` | [1](https://en.wikipedia.org/wiki/Joe_Williams_Sings_About_You!) |
+| Say It Isn’t So | Say It Isn't So | Roulette (A Man Ain't Supposed to Cry), 1958 | 1957-10 | Vocal jazz | `7CP2pB4SSZFrju5h0gsyg9` | [1](https://en.wikipedia.org/wiki/A_Man_Ain't_Supposed_to_Cry) |
+| You’re a Sweetheart | You're A Sweetheart | Roulette (Joe Williams Sings About You!), 1959 | 1959-07 | Vocal jazz | `5sm9LxISbS5JfWEJVr29gz` | [1](https://en.wikipedia.org/wiki/Joe_Williams_Sings_About_You!) |
+| What Will I Tell My Heart | What Will I Tell My Heart | Roulette (A Man Ain't Supposed to Cry), 1958 | 1957-10 | Vocal jazz | `0CtEmNI9g7TGdjyRf1Httl` | [1](https://en.wikipedia.org/wiki/A_Man_Ain't_Supposed_to_Cry) |
+| My Baby Just Cares for Me | My Baby Just Cares For Me | Verve (The Greatest!! Count Basie Plays, Joe Williams Sings Standards), 1956 | 1956-05-01 | Swing | `6ltFgQD4lEuLPb8H2FVb76` | [1](https://en.wikipedia.org/wiki/The_Greatest!!_Count_Basie_Plays,_Joe_Williams_Sings_Standards) |
+| Jump for Joy | Jump for Joy | RCA Victor (Jump for Joy), 1963 | 1963 | Vocal jazz | `1SRCw0lLNaMsOeqktccwDo` | [1](https://en.wikipedia.org/wiki/Jump_for_Joy_(Joe_Williams_album)) |
+| Singin’ in the Rain | Singin' In The Rain | Verve (The Greatest!! Count Basie Plays, Joe Williams Sings Standards), 1956 | 1956-04-28 | Swing | `4F5JOEGX5ddwdM1prirK0m` | [1](https://en.wikipedia.org/wiki/The_Greatest!!_Count_Basie_Plays,_Joe_Williams_Sings_Standards) |
+
+Left out:
+
+- Dinah: Memories Ad-Lib (Roulette, Oct 16-18 1958): only found on a 2014 'All Legacy Masters' compilation with no album credit; original take not verified
+- Sometimes I'm Happy: Memories Ad-Lib (Roulette, Oct 16-18 1958): only found on a 2014 'All Legacy Masters' compilation with no album credit; original take not verified
+- Sweet Sue, Just You: Memories Ad-Lib (Roulette, Oct 16-18 1958): only found on a 2014 'All Legacy Masters' compilation with no album credit; original take not verified
+- Ain't Misbehavin': Memories Ad-Lib (Roulette, Oct 16-18 1958): only found on a 2014 'All Legacy Masters' compilation with no album credit; original take not verified
+- All of Me: Memories Ad-Lib (Roulette, Oct 16-18 1958): only found on a 2014 'All Legacy Masters' compilation with no album credit; original take not verified
+- The One I Love: Memories Ad-Lib (Roulette, Oct 16-18 1958): only found on a 2014 'All Legacy Masters' compilation with no album credit; original take not verified
+- Memories of You: Memories Ad-Lib (Roulette, Oct 16-18 1958): only found on a 2014 'All Legacy Masters' compilation with no album credit; original take not verified
+- Honeysuckle Rose (Memories Ad-Lib): no Spotify match for the 1958 take (other versions are later/Basie remasters)
+- If I Could Be With You (Memories Ad-Lib): no Spotify result
+- Baby, Won't You Please Come Home (Memories Ad-Lib): Spotify tracks are from the 1959 Basie 'Every Day I Have the Blues' album (1:58), a different session/arrangement
+- That Kind of Woman, Sentimental & Melancholy, Have a Good Time, Me and the Blues, The Song Is You (1960-65 albums): no session dates found (only release years); not searched
+- Every Day I Have the Blues, Roll 'Em Pete, I Can't Believe, A Fine Romance, There Will Never Be Another You, This Can't Be Love, I'm Beginning to See the Light, Too Close for Comfort, Out of Nowhere, It Don't Mean a Thing, I Only Have Eyes for You: already in catalog
+- Basie-era blues (The Comeback, Alright Okay You Win, In the Evening, My Baby Upsets Me, Smack Dab): not in catalog
+

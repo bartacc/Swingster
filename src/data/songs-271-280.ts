@@ -981,6 +981,18 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000209391'],
       },
       {
+        id: 'thou-swell--count-basie-joe-williams-1956',
+        spotifyId: '5I1ZYqKeL8PektdhOYwyuB',
+        performer: 'Count Basie and His Orchestra with Joe Williams',
+        personnel: 'Joe Williams, vocal; Count Basie, piano; Charlie Fowlkes, baritone sax; Freddie Green, guitar; Eddie Jones, bass; Sonny Payne, drums; Buddy Bregman, arranger, conductor',
+        recorded: '1956-05-01',
+        location: 'Capitol Studios, Hollywood',
+        originalRelease: 'Verve (The Greatest!! Count Basie Plays, Joe Williams Sings Standards), 1956',
+        genre: 'Swing',
+        style: 'Standards with Basie band, Buddy Bregman arrangements',
+        sources: ['https://en.wikipedia.org/wiki/The_Greatest!!_Count_Basie_Plays,_Joe_Williams_Sings_Standards'],
+      },
+      {
         id: 'thou-swell--ella-fitzgerald-1956',
         spotifyId: '2WmISO0PoXKQQqbhO7DqxF',
         performer: 'Ella Fitzgerald',

@@ -2267,6 +2267,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Buddy_Johnson', 'https://www.soulfulkindamusic.net/aprysock.htm'],
       },
       {
+        id: 'what-will-i-tell-my-heart--joe-williams-1957',
+        spotifyId: '0CtEmNI9g7TGdjyRf1Httl',
+        performer: 'Joe Williams',
+        recorded: '1957-10',
+        location: 'New York City',
+        originalRelease: 'Roulette (A Man Ain’t Supposed to Cry), 1958',
+        genre: 'Vocal jazz',
+        style: 'Ballad album with Jimmy Jones orchestra',
+        note: 'Album session dated Oct 11-21, 1957; per-track day not known.',
+        sources: ['https://en.wikipedia.org/wiki/A_Man_Ain%27t_Supposed_to_Cry'],
+      },
+      {
         id: 'what-will-i-tell-my-heart--ella-fitzgerald-1957',
         spotifyId: '08kHpj5FOW7LjNyVBz5Zvs',
         performer: 'Ella Fitzgerald with Frank DeVol and His Orchestra',

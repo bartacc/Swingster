@@ -542,6 +542,18 @@ export const songs: Song[] = [
         sources: [CJS('but-beautiful')],
       },
       {
+        id: 'but-beautiful--flip-phillips-1949',
+        spotifyId: '6ezwv54gh9nULMxx5NdViA',
+        performer: 'Flip Phillips',
+        personnel: 'Flip Phillips, tenor sax; Mickey Crane, piano; Ray Brown, bass; Jo Jones, drums',
+        recorded: '1949-12-05',
+        location: 'New York City',
+        originalRelease: 'Mercury MGC-133 (Flip Phillips Collates No. 2), 1953',
+        genre: 'Mainstream jazz',
+        style: 'Tenor ballad with rhythm section',
+        sources: ['https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/'],
+      },
+      {
         id: 'but-beautiful--kenny-dorham-1957',
         spotifyId: '16sM9RdM3vydug3dKqiJe7',
         performer: 'Kenny Dorham',

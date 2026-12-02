@@ -377,6 +377,18 @@ export const songs: Song[] = [
         sources: [CJS('this-can-t-be-love')],
       },
       {
+        id: 'this-cant-be-love--flip-phillips-1949',
+        spotifyId: '3uQXYm4Hm1DUGSQ2IEQPAs',
+        performer: 'Flip Phillips',
+        personnel: 'Billy Butterfield, trumpet; Benny Green, trombone; Pete Mondello, alto sax; Flip Phillips, tenor sax; Mickey Crane, piano; Sam Bruno, bass; Max Roach, drums',
+        recorded: '1949-08-29',
+        location: 'New York City',
+        originalRelease: 'Mercury MGC-109 (Flip Phillips Collates), 1951',
+        genre: 'Swing',
+        style: 'Swing/bop small band',
+        sources: ['https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/'],
+      },
+      {
         id: 'this-cant-be-love--cal-tjader-1954',
         spotifyId: '34kavtu9U3iRYogX5mdD8a',
         performer: 'Cal Tjader’s Modern Mambo Quintet',

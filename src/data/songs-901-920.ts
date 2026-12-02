@@ -344,6 +344,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/I%27ve_Got_My_Love_to_Keep_Me_Warm', 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000472143'],
       },
       {
+        id: 'ive-got-my-love-to-keep-me-warm--flip-phillips-1951',
+        spotifyId: '0XrZED3tBt0BQhZHUsa5c5',
+        performer: 'Flip Phillips',
+        personnel: 'Bill Harris, trombone; Flip Phillips, tenor sax; Dick Hyman, piano; Gene Ramey, bass; Jo Jones, drums',
+        recorded: '1951-03-08',
+        location: 'New York City',
+        originalRelease: 'Mercury MGC-109 / MGC-133, 1951-53; Clef MGC-691 (Flip Wails), 1956',
+        genre: 'Swing',
+        style: 'Swing-era small band (tenor and trombone front line)',
+        sources: ['https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/'],
+      },
+      {
         id: 'ive-got-my-love-to-keep-me-warm--ella-fitzgerald-1958',
         spotifyId: '2fRNfqgDudpC2WD0E4Zm28',
         performer: 'Ella Fitzgerald',

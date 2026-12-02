@@ -2227,6 +2227,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/big-maybelle/discography/'],
       },
       {
+        id: 'say-it-isnt-so--joe-williams-1957',
+        spotifyId: '7CP2pB4SSZFrju5h0gsyg9',
+        performer: 'Joe Williams',
+        recorded: '1957-10',
+        location: 'New York City',
+        originalRelease: 'Roulette (A Man Ain’t Supposed to Cry), 1958',
+        genre: 'Vocal jazz',
+        style: 'Ballad album with Jimmy Jones orchestra',
+        note: 'Album session dated Oct 11-21, 1957; per-track day not known.',
+        sources: ['https://en.wikipedia.org/wiki/A_Man_Ain%27t_Supposed_to_Cry'],
+      },
+      {
         id: 'say-it-isnt-so--kenton-1961',
         spotifyId: '6zXWT81mABneeLfwxd9rt2',
         performer: 'Stan Kenton and His Orchestra',

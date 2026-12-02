@@ -649,6 +649,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/verve-records/discography-1955/'],
       },
       {
+        id: 'its-the-talk-of-the-town--joe-williams-1957',
+        spotifyId: '4Lk4wq96cXtfUlpWm8R4f3',
+        performer: 'Joe Williams',
+        recorded: '1957-10',
+        location: 'New York City',
+        originalRelease: 'Roulette (A Man Ain’t Supposed to Cry), 1958',
+        genre: 'Vocal jazz',
+        style: 'Ballad album with Jimmy Jones orchestra',
+        note: 'Album session dated Oct 11-21, 1957; per-track day not known.',
+        sources: ['https://en.wikipedia.org/wiki/A_Man_Ain%27t_Supposed_to_Cry'],
+      },
+      {
         id: 'its-the-talk-of-the-town--cooke-1958',
         spotifyId: '6tcXC2x7AZe1ZpAfal7Y95',
         performer: 'Sam Cooke',

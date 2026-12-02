@@ -1334,6 +1334,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/wynton-kelly/discography/', 'https://www.jazzstandards.com/compositions-1/ifishouldloseyou.htm'],
       },
       {
+        id: 'if-i-should-lose-you--joe-williams-1959-07',
+        spotifyId: '4JUaRxqLTEvWmw8w6r4RQS',
+        performer: 'Joe Williams',
+        recorded: '1959-07',
+        location: 'New York City',
+        originalRelease: 'Roulette (Joe Williams Sings About You!), 1959',
+        genre: 'Vocal jazz',
+        style: 'Ballad album with Jimmy Jones orchestra',
+        note: 'Session dated July 14 & 16, 1959; per-track day not known. Same album as the existing I Only Have Eyes for You.',
+        sources: ['https://en.wikipedia.org/wiki/Joe_Williams_Sings_About_You!'],
+      },
+      {
         id: 'if-i-should-lose-you--jimmy-smith-1960',
         spotifyId: '3QRdUFbHnf3GWsFqWkRPPq',
         performer: 'Jimmy Smith Trio',

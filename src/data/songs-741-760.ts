@@ -1616,6 +1616,18 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200030460'],
       },
       {
+        id: 'youre-a-sweetheart--joe-williams-1959-07',
+        spotifyId: '5sm9LxISbS5JfWEJVr29gz',
+        performer: 'Joe Williams',
+        recorded: '1959-07',
+        location: 'New York City',
+        originalRelease: 'Roulette (Joe Williams Sings About You!), 1959',
+        genre: 'Vocal jazz',
+        style: 'Ballad album with Jimmy Jones orchestra',
+        note: 'Session dated July 14 & 16, 1959; per-track day not known. Same album as the existing I Only Have Eyes for You.',
+        sources: ['https://en.wikipedia.org/wiki/Joe_Williams_Sings_About_You!'],
+      },
+      {
         id: 'youre-a-sweetheart--shirley-scott-1967',
         spotifyId: '3AFDSPAhlcUpLoUk5uZw43',
         performer: 'Shirley Scott Trio',

@@ -14,11 +14,12 @@ was left out per artist. When an artist is complete, its leftover "not searched"
   Ruth Brown, Dinah Washington, Lou Donaldson, Ike Quebec, Hadda Brooks, Big Maybelle,
   Cootie Williams, Cab Calloway, King Curtis, Jimmy Witherspoon, Erskine Hawkins, Pete Johnson, Tab Smith, Julia Lee,
   Charles Brown, Etta James, Sil Austin, Slim Gaillard, Lucky Millinder, Wynonie Harris, LaVern Baker, T-Bone Walker,
-  Johnny Moore's Three Blazers, Big Bad Voodoo Daddy, Royal Crown Revue (none found), Hal Singer, Red Prysock.
+  Johnny Moore's Three Blazers, Big Bad Voodoo Daddy, Royal Crown Revue (none found), Hal Singer, Red Prysock,
+  Flip Phillips, Joe Williams.
 
 ## Left to do
 
-1. **In progress:** Flip Phillips, Joe Williams, Eddie Heywood, Johnny Hodges, The Delta Rhythm Boys, Ella Mae Morse.
+1. **In progress:** Eddie Heywood, Johnny Hodges, The Delta Rhythm Boys, Ella Mae Morse.
 2. **The remaining further artists** from "Artists to add next", in priority order:
    The Low list from The Mills Brothers on (Mills Brothers, Ink Spots, Mose Allison, Eddie Durham, …) and the
    not-scanned four (Wild Bill Davis, The Orioles, Little Jimmy Scott, The Mighty Blue Kings).
@@ -67,3 +68,5 @@ Estimate from the pace on 2026-11-30, with two Sonnet agents at a time:
 - Pete Johnson: the 1954 "St. Louis Parties" tracks are dated by year only (sessions 1954-07-30 and 08-01).
 - Etta James: the 1998 Christmas album, That's All, Be My Love, Misty, St. Louis Blues (1974) and the 1999 At Last
   remake were skipped. Charles Brown: Since I Fell for You and Blueberry Hill not searched.
+- Flip Phillips: JATP studio sides and later Concord/Chiaroscuro albums not searched. Joe Williams: Memories Ad-Lib
+  (1958) and the 1960-65 albums not added.

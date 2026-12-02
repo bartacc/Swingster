@@ -672,6 +672,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Broadway_(1940_song)'],
       },
       {
+        id: 'broadway--flip-phillips-1951',
+        spotifyId: '7x5LentiCn2FeAFtdQwRlF',
+        performer: 'Flip Phillips',
+        personnel: 'Bill Harris, trombone; Flip Phillips, tenor sax; Lou Levy, piano; Jimmy Woode, bass; Joe McDonald, drums',
+        recorded: '1951-08-09',
+        location: 'Los Angeles',
+        originalRelease: 'Mercury MGC-133, 1953; Clef MGC-691 (Flip Wails), 1956',
+        genre: 'Swing',
+        style: 'Swing-era small band (tenor and trombone front line)',
+        sources: ['https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/'],
+      },
+      {
         id: 'broadway--art-pepper-1956',
         spotifyId: '4w4Kgt8CIw2gPHzb3hbyWD',
         performer: 'Art Pepper',

@@ -379,6 +379,18 @@ export const songs: Song[] = [
         sources: [CJS('i-didn-t-know-what-time-it-was'), WIKI('Charlie_Parker_with_Strings')],
       },
       {
+        id: 'i-didnt-know-what-time-it-was--flip-phillips-1952',
+        spotifyId: '55IRv8tRBtcONegoEOgI10',
+        performer: 'Flip Phillips',
+        personnel: 'Flip Phillips, tenor sax; Hank Jones, piano; Buddy Rich, drums',
+        recorded: '1952-12-14',
+        location: 'New York City',
+        originalRelease: 'Clef MGC-634 (The Flip Phillips-Buddy Rich Trio), 1956',
+        genre: 'Mainstream jazz',
+        style: 'Swinging tenor trio with Hank Jones and Buddy Rich',
+        sources: ['https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/'],
+      },
+      {
         id: 'i-didnt-know-what-time-it-was--anita-oday-1954',
         spotifyId: '7nEAQqnhrlSA50yCt1eoCD',
         performer: 'Anita O’Day',

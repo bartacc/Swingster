@@ -121,6 +121,17 @@ export const songs: Song[] = [
         note: 'Spotify 3:38.',
         sources: ['https://www.jazzdisco.org/shirley-scott/discography/'],
       },
+      {
+        id: 'just-a-sittin-and-a-rockin--joe-williams-1963',
+        spotifyId: '3S6QSIx3TsWfzYBQphAX91',
+        performer: 'Joe Williams',
+        recorded: '1963',
+        originalRelease: 'RCA Victor (Jump for Joy), 1963',
+        genre: 'Vocal jazz',
+        style: 'Swinging big band with Jimmy Jones arrangements (RCA)',
+        note: 'Wikipedia gives recording Feb 4-Mar 13, 1963; per-track day unknown.',
+        sources: ['https://en.wikipedia.org/wiki/Jump_for_Joy_(Joe_Williams_album)'],
+      },
     ],
   },
 
