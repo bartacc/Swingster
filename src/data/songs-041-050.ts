@@ -1819,6 +1819,18 @@ export const songs: Song[] = [
         sources: [CJS('i-cover-the-waterfront')],
       },
       {
+        id: 'i-cover-the-waterfront--the-orioles-1948',
+        spotifyId: '7kh0snUUPJso6Kf7QHoXy2',
+        performer: 'The Orioles',
+        recorded: '1948-07',
+        location: 'New York City',
+        originalRelease: 'Jubilee 5120, June 1953',
+        genre: 'Rhythm and blues',
+        style: 'Vocal group ballad with Sonny Til lead',
+        note: 'Recorded at the group’s first session (July 1948, master JR154), shelved and issued in June 1953. Several Spotify copies 3:20-3:28 (speed varies between transfers); MusicBrainz lists the 1953 single at 3:11 and compilations at 3:22-3:29, so this is an UNCERTAIN pick of the same take.',
+        sources: ['https://www.uncamarvy.com/Orioles/orioles1.html', 'https://www.uncamarvy.com/Orioles/orioles2.html', 'https://www.45cat.com/78rpm/artist/the-orioles'],
+      },
+      {
         id: 'i-cover-the-waterfront--erroll-garner-1949',
         spotifyId: '5h7pvXoCVkxahPYIeznde2',
         performer: 'Erroll Garner Trio',

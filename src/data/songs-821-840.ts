@@ -957,6 +957,18 @@ export const songs: Song[] = [
     ],
     recordings: [
       {
+        id: 'dont-go-to-strangers--the-orioles-1954',
+        spotifyId: '0A441A2p4rUdM2duEGFCMk',
+        performer: 'The Orioles',
+        recorded: '1954-01-29',
+        location: 'New York City',
+        originalRelease: 'Jubilee 5137 (Don’t Go to Strangers / Secret Love), February 1954',
+        genre: 'Rhythm and blues',
+        style: 'Vocal group ballad with Sonny Til lead',
+        note: '2:24 matches MusicBrainz (2:22-2:24) for the Jubilee side.',
+        sources: ['https://www.uncamarvy.com/Orioles/orioles2.html', 'https://www.45cat.com/78rpm/artist/the-orioles'],
+      },
+      {
         id: 'dont-go-to-strangers--etta-jones-1960',
         spotifyId: '2k8nNJfIuOuT3RPVFmA9UG',
         performer: 'Etta Jones',

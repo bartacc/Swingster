@@ -1099,6 +1099,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Secret_Love_(Doris_Day_song)'],
       },
       {
+        id: 'secret-love--the-orioles-1954',
+        spotifyId: '6zSpsSqWX3g9C76f1ZEe0K',
+        performer: 'The Orioles',
+        recorded: '1954-01-29',
+        location: 'New York City',
+        originalRelease: 'Jubilee 5137 (Don’t Go to Strangers / Secret Love), February 1954',
+        genre: 'Rhythm and blues',
+        style: 'Vocal group pop-ballad cover of the Doris Day hit',
+        note: 'UNCERTAIN: the 2:21 Spotify copies (Modern Sounds of the Orioles Greatest Hits, 1962) are probably the 1962 Vee-Jay remake; the Jubilee original is 2:35-2:37 on MusicBrainz, nearest Spotify copy is this 2:40 one.',
+        sources: ['https://www.uncamarvy.com/Orioles/orioles2.html'],
+      },
+      {
         id: 'secret-love--ahmad-jamal-1958',
         spotifyId: '6Si4ruKPJTJpVD4Ze7oIW6',
         performer: 'Ahmad Jamal Trio',

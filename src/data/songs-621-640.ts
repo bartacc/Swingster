@@ -663,6 +663,17 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/I_May_Be_Wrong_(But_I_Think_You%27re_Wonderful)'],
       },
       {
+        id: 'i-may-be-wrong--the-orioles-1951',
+        spotifyId: '6T4RpGBXZ6yIcAu0370aGy',
+        performer: 'The Orioles',
+        recorded: '1951-09-06',
+        location: 'New York City',
+        genre: 'Rhythm and blues',
+        style: 'Vocal group ballad',
+        note: 'Session of 6 Sept 1951 (with Baby Please Don’t Go). Spotify 2:15 matches MusicBrainz 2:12-2:16 for the studio take; UNCERTAIN: the group also sang the song live at the 1949 Blue Note, but a 2:15 studio length fits the 1951 side.',
+        sources: ['https://www.uncamarvy.com/Orioles/orioles1.html'],
+      },
+      {
         id: 'i-may-be-wrong--fitzgerald-pass-1983',
         spotifyId: '66TylfpkHoZceERMl1PWEP',
         performer: 'Ella Fitzgerald and Joe Pass',

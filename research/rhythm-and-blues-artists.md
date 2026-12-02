@@ -4019,3 +4019,24 @@ Left out:
 - There Is No Greater Love (1961-08-24), Wild Bill Davis Verve albums 1963-66, RCA 1966-67 Blue Notes/Subway: carried over from first pass: not found on Spotify in PL
 - Non-catalog titles on these LPs (Guitar Amour, Eleventh Hour Theme, Jeep's Blues, Tailor Made, Juice A-Plenty, Take 'Em Off, Monkey on a Limb, ...): not in catalog
 
+## The Orioles
+
+- MusicBrainz: https://musicbrainz.org/artist/08b6fb14-1e9a-4ea8-bbd4-3b3f969f64f3
+- Notes: Baltimore/NYC vocal group led by Sonny Til (Jubilee label). Session dates from Marv Goldberg's R&B Notebooks (uncamarvy.com Orioles pages 1-2) plus 45cat/MusicBrainz for releases; Spotify lengths checked against MusicBrainz lengths of the Jubilee sides. Already in catalog: What Are You Doing New Year's Eve (1949). Not added: For All We Know (Sonny Til solo, Jubilee 5066, 1951, session date not found; Vee-Jay 1956 remake is a different session), I Only Have Eyes for You / Once in a While (1952-06-11 Sonny Til and Edna McGriff duets, not the group), Exactly Like You (July 1948, lost/unissued per Goldberg's session listing). Spotify blocked (QUOTA_EXCEEDED ~16 h) after the 5 searches below.
+- Added: 5 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| I Cover the Waterfront | I Cover the Waterfront | Jubilee 5120, June 1953 | 1948-07 | Rhythm and blues | `7kh0snUUPJso6Kf7QHoXy2` | [1](https://www.uncamarvy.com/Orioles/orioles1.html) [2](https://www.uncamarvy.com/Orioles/orioles2.html) [3](https://www.45cat.com/78rpm/artist/the-orioles) |
+| Secret Love | Secret Love | Jubilee 5137 (Don't Go to Strangers / Secret Love), February 1954 | 1954-01-29 | Rhythm and blues | `6zSpsSqWX3g9C76f1ZEe0K` | [1](https://www.uncamarvy.com/Orioles/orioles2.html) |
+| I May Be Wrong | I May Be Wrong | unissued at the time; later Jubilee reissues (The Jubilee Recordings, 1992) | 1951-09-06 | Rhythm and blues | `6T4RpGBXZ6yIcAu0370aGy` | [1](https://www.uncamarvy.com/Orioles/orioles1.html) |
+| Trust in Me | Trust in Me | Jubilee 5074 (Shrimp Boats / Trust in Me), February 1952 | 1952-01-10 | Rhythm and blues | `3qCnag15gzayqJHU2Kkcvt` | [1](https://www.uncamarvy.com/Orioles/orioles1.html) |
+| Don’t Go to Strangers | Don't Go to Strangers | Jubilee 5137 (Don't Go to Strangers / Secret Love), February 1954 | 1954-01-29 | Rhythm and blues | `0A441A2p4rUdM2duEGFCMk` | [1](https://www.uncamarvy.com/Orioles/orioles2.html) [2](https://www.45cat.com/78rpm/artist/the-orioles) |
+
+Left out:
+
+- For All We Know (Sonny Til solo) (Jubilee 5066, 1951): solo by Sonny Til, session date not found; 1956 Vee-Jay version is another session
+- I Only Have Eyes for You / Once in a While (Jubilee 5090, 1952): Sonny Til and Edna McGriff duets (1952-06-11), not The Orioles
+- Exactly Like You (1948 first session): lost/unissued per Goldberg (JR152)
+- Non-catalog repertoire: It's Too Soon to Know, Tell Me So, Crying in the Chapel, Baby Please Don't Go, See See Rider, etc.: not in catalog
+

@@ -440,6 +440,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Trust_in_Me_(1937_song)'],
       },
       {
+        id: 'trust-in-me--the-orioles-1952',
+        spotifyId: '3qCnag15gzayqJHU2Kkcvt',
+        performer: 'The Orioles',
+        recorded: '1952-01-10',
+        location: 'New York City',
+        originalRelease: 'Jubilee 5074 (Shrimp Boats / Trust in Me), February 1952',
+        genre: 'Rhythm and blues',
+        style: 'Vocal group ballad',
+        note: 'Alternative Spotify copy on Deacon Jones (2005) runs 2:36; either is a transfer of the 1952 Jubilee side. UNCERTAIN which transfer is closer to original speed.',
+        sources: ['https://www.uncamarvy.com/Orioles/orioles1.html'],
+      },
+      {
         id: 'trust-in-me--chris-connor-1956',
         spotifyId: '7qFMN0tQZJErM4UWcVNB02',
         performer: 'Chris Connor',
