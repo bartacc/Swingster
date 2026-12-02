@@ -982,6 +982,18 @@ export const songs: Song[] = [
         sources: ['https://campber.people.clemson.edu/unitedstates.html'],
       },
       {
+        id: 'this-love-of-mine--johnny-hodges-1952',
+        spotifyId: '3bwflhQcsADlS0OSUNof26',
+        performer: 'Johnny Hodges and His Orchestra',
+        recorded: '1952-07-22',
+        location: 'Los Angeles',
+        originalRelease: 'Norgran Perdido LP (Verve MGV-8179, 1957)',
+        genre: 'Swing',
+        style: 'Small-group swing, Johnny Hodges and His Orchestra',
+        note: 'Session had Ben Webster, Flip Phillips-era horns and Al Hibbler on some titles; personnel for this title not verified, so omitted. Complete Jazz Series version labelled 07-22-52 is 3:08; pick 3:10.',
+        sources: ['https://www.jazzdisco.org/verve-records/catalog-8100-series/'],
+      },
+      {
         id: 'this-love-of-mine--sinatra-1955',
         spotifyId: '50nTFflqRL8dchBcvHC5rh',
         performer: 'Frank Sinatra',

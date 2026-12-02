@@ -963,6 +963,17 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/verve-records/clef-records-catalog-600-series/'],
       },
       {
+        id: 'cheek-to-cheek--eddie-heywood-1951',
+        spotifyId: '6GuYmL300WXbJf9BWJcHbm',
+        performer: 'Eddie Heywood Trio',
+        recorded: '1951-12',
+        originalRelease: 'Mercury/Decca 78 (1951-52)',
+        genre: 'Mainstream jazz',
+        style: 'Piano trio, Eddie Heywood',
+        note: 'Date from MusicBrainz relationship and Complete Jazz Series label (12-28-51 or 12-?-51). Label and personnel not verified.',
+        sources: ['https://musicbrainz.org/artist/8e696cb7-cf20-4c66-ac25-dac7774df07b'],
+      },
+      {
         id: 'cheek-to-cheek--lou-donaldson-1952',
         spotifyId: '0shoksPjN2cZXVhTwhYOjK',
         performer: 'Lou Donaldson Quartet',

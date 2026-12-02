@@ -1110,6 +1110,18 @@ export const songs: Song[] = [
     ],
     recordings: [
       {
+        id: 'johnny-come-lately--johnny-hodges-1957',
+        spotifyId: '3ms0IWJ0GEyEtwPitxKnLd',
+        performer: 'Johnny Hodges and the Ellington Men',
+        recorded: '1957-06-26',
+        location: 'New York City',
+        originalRelease: 'Verve MGV-8271 The Big Sound, 1958',
+        genre: 'Mainstream jazz',
+        style: 'Johnny Hodges and the Ellington Men (small group)',
+        note: 'Personnel not read.',
+        sources: ['https://www.jazzdisco.org/verve-records/catalog-8200-series/'],
+      },
+      {
         id: 'johnny-come-lately--cecil-taylor-1957',
         spotifyId: '1M84x9dmeD3ZhRG1dKjeJX',
         performer: 'Cecil Taylor Quartet',
@@ -1389,6 +1401,18 @@ export const songs: Song[] = [
         style: 'Modern piano trio',
         note: 'Sessions were July 21 and 27, 1955.',
         sources: ['https://en.wikipedia.org/wiki/Thelonious_Monk_Plays_Duke_Ellington'],
+      },
+      {
+        id: 'black-and-tan-fantasy--johnny-hodges-1956',
+        spotifyId: '1catkf1CzRuytuhmGmq1EO',
+        performer: 'Johnny Hodges and the Ellington All-Stars',
+        personnel: 'Clark Terry, trumpet; Ray Nance, trumpet, violin; Quentin Jackson, trombone; Jimmy Hamilton, clarinet, tenor saxophone; Johnny Hodges, alto saxophone; Harry Carney, baritone saxophone; Billy Strayhorn, piano; Jimmy Woode, bass; Sam Woodyard, drums',
+        recorded: '1956-09-01',
+        location: 'New York City',
+        originalRelease: 'Verve MGV-8203 Duke’s in Bed, 1957',
+        genre: 'Mainstream jazz',
+        style: 'Johnny Hodges and the Ellington All-Stars without Duke (small band)',
+        sources: ['https://www.jazzdisco.org/verve-records/catalog-8200-series/', 'https://en.wikipedia.org/wiki/Duke%27s_in_Bed'],
       },
       {
         id: 'black-and-tan-fantasy--armstrong-ellington-1961',

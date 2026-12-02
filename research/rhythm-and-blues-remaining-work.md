@@ -16,12 +16,12 @@ was left out per artist. When an artist is complete, its leftover "not searched"
   Charles Brown, Etta James, Sil Austin, Slim Gaillard, Lucky Millinder, Wynonie Harris, LaVern Baker, T-Bone Walker,
   Johnny Moore's Three Blazers, Big Bad Voodoo Daddy, Royal Crown Revue (none found), Hal Singer, Red Prysock,
   Flip Phillips, Joe Williams, The Mills Brothers, The Ink Spots, Mose Allison, Eddie Durham, Fats Domino, Ernie Freeman, Clarence "Gatemouth" Brown,
-  Dave Bartholomew, Clyde McPhatter and Joe Houston (none dated).
+  Dave Bartholomew, Clyde McPhatter and Joe Houston (none dated), Johnny Hodges, Eddie Heywood,
+  The Delta Rhythm Boys and Ella Mae Morse (none found).
 
 ## Left to do
 
-1. **In progress:** Eddie Heywood, Johnny Hodges, The Delta Rhythm Boys, Ella Mae Morse, Willie Mabon,
-   Little Willie Littlefield, Memphis Slim, Cecil Gant, Sister Rosetta Tharpe.
+1. **In progress:** Willie Mabon, Little Willie Littlefield, Memphis Slim, Cecil Gant, Sister Rosetta Tharpe.
 2. **The remaining further artists** from "Artists to add next", in priority order:
    The Low list from Floyd Dixon on (Floyd Dixon, Paul Gayten, Tiny Bradshaw, …) and the
    not-scanned four (Wild Bill Davis, The Orioles, Little Jimmy Scott, The Mighty Blue Kings).
@@ -77,3 +77,8 @@ Estimate from the pace on 2026-11-30, with two Sonnet agents at a time:
 - Undated candidates (need Ruppli, DAHR or an artist discography): Dave Bartholomew's I'll Never Be the Same, Flamingo,
   A Sunday Kind of Love; Clyde McPhatter's Glory of Love, How Deep Is the Ocean, These Foolish Things (MGM/Mercury
   1959-61); Joe Houston's Flying Home, Sentimental Journey, Lester Leaps In, I Cover the Waterfront (about 1952-55).
+- Johnny Hodges: dated but unsearched Back to Back sides, the 1962 Eleventh Hour tunes, the 1961 Strayhorn session
+  and the RCA Con-Soul & Sax / Triple Play titles. The Wild Bill Davis Verve albums are not on Spotify (PL).
+- Eddie Heywood: the catalog dates his Just You, Just Me to 1944-11-14; DAHR dates the Decca side to 1946-02-07. Check.
+- The Delta Rhythm Boys (1941 Decca dates known, no confirmable Spotify take) and Ella Mae Morse (needs Capitol
+  session dates: Bear Family notes or the Online Discographical Project).

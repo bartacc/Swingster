@@ -74,6 +74,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Miles:_The_New_Miles_Davis_Quintet'],
       },
       {
+        id: 'just-squeeze-me-but-dont-tease-me--johnny-hodges-1956',
+        spotifyId: '6JCUViVbYIYWC2UYdH8ZRd',
+        performer: 'Johnny Hodges and the Ellington All-Stars',
+        personnel: 'Clark Terry, trumpet; Ray Nance, trumpet, violin; Quentin Jackson, trombone; Jimmy Hamilton, clarinet, tenor saxophone; Johnny Hodges, alto saxophone; Harry Carney, baritone saxophone; Billy Strayhorn, piano; Jimmy Woode, bass; Sam Woodyard, drums',
+        recorded: '1956-09-01',
+        location: 'New York City',
+        originalRelease: 'Verve MGV-8203 Duke’s in Bed, 1957',
+        genre: 'Mainstream jazz',
+        style: 'Johnny Hodges and the Ellington All-Stars without Duke (small band)',
+        sources: ['https://www.jazzdisco.org/verve-records/catalog-8200-series/', 'https://en.wikipedia.org/wiki/Duke%27s_in_Bed'],
+      },
+      {
         id: 'just-squeeze-me--clark-terry-1957',
         spotifyId: '4rNt1iuO0F9J5qAl4pD56z',
         performer: 'Clark Terry',

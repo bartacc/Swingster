@@ -778,6 +778,18 @@ export const songs: Song[] = [
         sources: [CJS('laura')],
       },
       {
+        id: 'laura--eddie-heywood-1946',
+        spotifyId: '7xQzW7kV6yCaYjB2BLo4SU',
+        performer: 'Eddie Heywood and His Orchestra',
+        recorded: '1946-05-29',
+        location: 'New York City',
+        originalRelease: 'Decca (1946)',
+        genre: 'Swing',
+        style: 'Small-group swing, Eddie Heywood and His Orchestra',
+        note: 'DAHR matrix 73610; date matches the label on the Complete Jazz Series track.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000301827'],
+      },
+      {
         id: 'laura--charlie-parker-with-strings-1950',
         spotifyId: '0C9rWpQ6wygZ5oDspfB4f5',
         performer: 'Charlie Parker with Strings',

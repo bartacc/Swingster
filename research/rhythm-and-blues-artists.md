@@ -3659,3 +3659,125 @@ Left out:
 - More (Theme from Mondo Cane) (Hit Maker): not searched: 1967 album Hit Maker, undated session, unlikely a standard take
 - A Taste of Honey: 2014 release, no original session date found
 
+## Johnny Hodges
+
+- MusicBrainz: https://musicbrainz.org/artist/881d33d8-e86f-42e8-b571-dbde156f6907
+- Notes: Johnny Hodges' own small-group dates only. Dates and per-track groupings come from jazzdisco.org's Verve/Norgran/Clef catalog pages (8100-8800 series; per-session dates, matrix numbers), cross-checked with Wikipedia album pages (e.g. Stride Right, Everybody Knows Johnny Hodges, Blues A-Plenty). Spotify picks prefer the original Norgran/Verve album track; where only Complete Jazz Series issues carried a date label equal to the session date (04-09-54) that issue was used. The Verve Wild Bill Davis/Hodges albums (1963-66) are not on Spotify and were rejected. 1951-56 Norgran dates genre Swing (Ellingtonian small band, R&B-tinged only on some blues titles), 1956+ Mainstream jazz. Heavy overlap in the 1958-11-18 Gershwin strings LP (12 tunes, Stuttgart per jazzdisco). Unsearched dated candidates are listed in rejected.
+- Added: 40 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Summertime | Summertime | Verve MGV-8314 Johnny Hodges and His Strings Play the Prettiest Gershwin, 1959 | 1958-11-18 | Mainstream jazz | `08v4mlt9hWDkejh7kP7YS4` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| Sweet Georgia Brown | Sweet Georgia Brown | Norgran MGN-1059 In a Tender Mood, 1956 | 1952-03-25 | Swing | `7mr3RzznsgCJqgjtpDH6N4` | [1](https://www.jazzdisco.org/verve-records/catalog-8100-series/) |
+| The Man I Love | The Man I Love | Verve MGV-8314 Johnny Hodges and His Strings Play the Prettiest Gershwin, 1959 | 1958-11-18 | Mainstream jazz | `2XjwQ6tg0sCE73x2n7Y3qr` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| Oh, Lady Be Good! | Oh, Lady Be Good | Verve MGV-8314 Johnny Hodges and His Strings Play the Prettiest Gershwin, 1959 | 1958-11-18 | Mainstream jazz | `1yNkXttFI1qbvPfoP7MVmi` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| Take the "A" Train | Take The "A" Train | Verve MGV-8203 Duke's in Bed, 1957 | 1956-09-01 | Mainstream jazz | `3eVQbEPggRRV1d2mc65s3M` | [1](https://www.jazzdisco.org/verve-records/catalog-8200-series/) [2](https://en.wikipedia.org/wiki/Duke%27s_in_Bed) |
+| Tenderly | Tenderly | Norgran MGN-1059 In a Tender Mood, 1956 | 1952-03-25 | Swing | `6X5MQ2uBhHIvz90XM71gRP` | [1](https://www.jazzdisco.org/verve-records/catalog-8100-series/) |
+| Indiana (Back Home Again in Indiana) | Indiana | Norgran MGN-1061 The Blues, 1956 | 1953-09-17 | Swing | `5pdvknrTLOLhxDBNXgG0hH` | [1](https://www.jazzdisco.org/verve-records/catalog-8100-series/) |
+| Satin Doll | Satin Doll | Verve MGV-8358 Blues-A-Plenty, 1960 | 1958-04-05 | Mainstream jazz | `4pBk0rIzVgAFvVxnM9WQoH` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) [2](https://en.wikipedia.org/wiki/Blues_A-Plenty) |
+| But Not for Me | But Not for Me | Verve MGV-8314 Johnny Hodges and His Strings Play the Prettiest Gershwin, 1959 | 1958-11-18 | Mainstream jazz | `2MAVtJE4twOCRcbYXYoNc5` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| On the Sunny Side of the Street | On The Sunny Side Of The Street | Norgran MGN-1060 Used to Be Duke, 1956 | 1954-07-02 | Swing | `3FAweDLYCPCPac82221ULG` | [1](https://www.jazzdisco.org/verve-records/catalog-8100-series/) |
+| Love Is Here to Stay | Love Is Here to Stay | Verve MGV-8314 Johnny Hodges and His Strings Play the Prettiest Gershwin, 1959 | 1958-11-18 | Mainstream jazz | `2v9RdgArIR7oRD7d3JdS4j` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| Perdido | Perdido | Norgran Perdido LP (Verve MGV-8179, 1957) | 1955-01-07 | Swing | `4JRzgio92aITTvooAWAEV4` | [1](https://www.jazzdisco.org/verve-records/catalog-8100-series/) |
+| Perdido | Perdido | Verve V-8647 Stride Right, 1966 | 1966-01-14 | Mainstream jazz | `7neOD04WYeoxhnFvijFM1E` | [1](https://www.jazzdisco.org/verve-records/catalog-8600-series/) [2](https://en.wikipedia.org/wiki/Stride_Right) |
+| Tea for Two | Tea for Two | Norgran MGN-1059 In a Tender Mood, 1956 | 1952-03-25 | Swing | `63taTCgIk0mBSdLVeRZutb` | [1](https://www.jazzdisco.org/verve-records/catalog-8100-series/) |
+| Someone to Watch Over Me | Someone to Watch over Me | Verve MGV-8314 Johnny Hodges and His Strings Play the Prettiest Gershwin, 1959 | 1958-11-18 | Mainstream jazz | `3WJgoqPaTXX0hbDasdPFqJ` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| They Can’t Take That Away from Me | They Can't Take That Away from Me | Verve MGV-8314 Johnny Hodges and His Strings Play the Prettiest Gershwin, 1959 | 1958-11-18 | Mainstream jazz | `55Cqqt4uCPJ0MhNIKUejkC` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| ’S Wonderful! | S Wonderful | Verve MGV-8314 Johnny Hodges and His Strings Play the Prettiest Gershwin, 1959 | 1958-11-18 | Mainstream jazz | `4cqej7m5qmxSBfaMlAwCEn` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| Don’t Get Around Much Anymore | Don't Get Around Much Anymore (04-09-54) | Norgran, issued on In a Mellow Tone (Verve MGV-8180, 1957) | 1954-04-09 | Swing | `7vPJ5om33RVXW096jLKmQ4` | [1](https://www.jazzdisco.org/verve-records/catalog-8100-series/) |
+| Gone with the Wind | Gone With The Wind | Verve MGV-8358 Blues-A-Plenty, 1960 | 1958-04-05 | Mainstream jazz | `328DcmekpxrhOL4SYI6t9V` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) [2](https://en.wikipedia.org/wiki/Blues_A-Plenty) |
+| C Jam Blues | C Jam Blues | Verve V-8647 Stride Right, 1966 | 1966-01-14 | Mainstream jazz | `6UNnSFhRI0SQdKnWBXDB54` | [1](https://www.jazzdisco.org/verve-records/catalog-8600-series/) [2](https://en.wikipedia.org/wiki/Stride_Right) |
+| I Let a Song Go Out of My Heart | I Let A Song Go Out Of My Heart (04-09-54) | Norgran, issued on In a Mellow Tone (Verve MGV-8180, 1957) | 1954-04-09 | Swing | `32cgM2xL8z2AL8GFSsjMMa` | [1](https://www.jazzdisco.org/verve-records/catalog-8100-series/) |
+| Nice Work If You Can Get It | Nice Work If You Can Get It | Verve MGV-8314 Johnny Hodges and His Strings Play the Prettiest Gershwin, 1959 | 1958-11-18 | Mainstream jazz | `6W7xi2AOoFNkHFEBZmNJDM` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| Mood Indigo | Mood Indigo | Norgran Perdido LP (Verve MGV-8179, 1957) | 1955-01-07 | Swing | `3TlFPZOxqPpUqtEbIBbYmZ` | [1](https://www.jazzdisco.org/verve-records/catalog-8100-series/) |
+| Sheik of Araby | Sheik of Araby | Norgran MGN-1061 The Blues, 1956 | 1952-12-11 | Swing | `6v3YSUd0DnSDNk62MdlvOq` | [1](https://www.jazzdisco.org/verve-records/catalog-8100-series/) |
+| Somebody Loves Me | Somebody Loves Me | Verve MGV-8314 Johnny Hodges and His Strings Play the Prettiest Gershwin, 1959 | 1958-11-18 | Mainstream jazz | `1nkbxUIoRkRXoAtibevPer` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| Rose Room | Rose Room | Norgran Perdido LP (Verve MGV-8179, 1957) | 1955-01-07 | Swing | `6Y1jU72I46rPHoknKCRiy0` | [1](https://www.jazzdisco.org/verve-records/catalog-8100-series/) |
+| Rosetta | Rosetta | Verve V-8647 Stride Right, 1966 | 1966-01-14 | Mainstream jazz | `7fmCM5RSbQkecajfS8rTdy` | [1](https://www.jazzdisco.org/verve-records/catalog-8600-series/) [2](https://en.wikipedia.org/wiki/Stride_Right) |
+| I’m Beginning to See the Light | I'm Beginning To See The Light | Verve V-8647 Stride Right, 1966 | 1966-01-14 | Mainstream jazz | `5Wq3bvnoA9K5l6SQZRt1Xh` | [1](https://www.jazzdisco.org/verve-records/catalog-8600-series/) [2](https://en.wikipedia.org/wiki/Stride_Right) |
+| Just Squeeze Me (But Don’t Tease Me) | Just Squeeze Me | Verve MGV-8203 Duke's in Bed, 1957 | 1956-09-01 | Mainstream jazz | `6JCUViVbYIYWC2UYdH8ZRd` | [1](https://www.jazzdisco.org/verve-records/catalog-8200-series/) [2](https://en.wikipedia.org/wiki/Duke%27s_in_Bed) |
+| It Had to Be You | It Had To Be You | Verve MGV-8203 Duke's in Bed, 1957 | 1956-09-01 | Mainstream jazz | `0wZbQ18RGZWDrR67oS7Be6` | [1](https://www.jazzdisco.org/verve-records/catalog-8200-series/) [2](https://en.wikipedia.org/wiki/Duke%27s_in_Bed) |
+| Soon | Soon | Verve MGV-8314 Johnny Hodges and His Strings Play the Prettiest Gershwin, 1959 | 1958-11-18 | Mainstream jazz | `3odQB1ePyFRYbHb1cwcdw8` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| A Flower Is a Lovesome Thing | A Flower Is A Lovesome Thing | Impulse! Everybody Knows Johnny Hodges, 1964 | 1964-02-06 | Mainstream jazz | `3dblN4E9Dy4cum70D0Fy2L` | [1](https://en.wikipedia.org/wiki/Everybody_Knows_Johnny_Hodges) |
+| I Didn’t Know About You | I Didn't Know About You | Verve MGV-8358 Blues-A-Plenty, 1960 | 1958-04-05 | Mainstream jazz | `3NvkLcH5iq8rXkDtp5QGkm` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) [2](https://en.wikipedia.org/wiki/Blues_A-Plenty) |
+| Don’t Take Your Love from Me | Don't Take Your Love From Me | Verve MGV-8358 Blues-A-Plenty, 1960 | 1958-04-05 | Mainstream jazz | `0yMntBQvB8hIcsrt5YSVIE` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) [2](https://en.wikipedia.org/wiki/Blues_A-Plenty) |
+| Warm Valley | Warm Valley | Norgran MGN-1060 Used to Be Duke, 1956 | 1954-08-05 | Swing | `373cEVkcZ8HpP5WtgjSGq8` | [1](https://www.jazzdisco.org/verve-records/catalog-8100-series/) |
+| This Love of Mine | This Love of Mine | Norgran Perdido LP (Verve MGV-8179, 1957) | 1952-07-22 | Swing | `3bwflhQcsADlS0OSUNof26` | [1](https://www.jazzdisco.org/verve-records/catalog-8100-series/) |
+| Johnny Come Lately | Johnny Come Lately | Verve MGV-8271 The Big Sound, 1958 | 1957-06-26 | Mainstream jazz | `3ms0IWJ0GEyEtwPitxKnLd` | [1](https://www.jazzdisco.org/verve-records/catalog-8200-series/) |
+| Black and Tan Fantasy | Black And Tan Fantasy | Verve MGV-8203 Duke's in Bed, 1957 | 1956-09-01 | Mainstream jazz | `1catkf1CzRuytuhmGmq1EO` | [1](https://www.jazzdisco.org/verve-records/catalog-8200-series/) [2](https://en.wikipedia.org/wiki/Duke%27s_in_Bed) |
+| They All Laughed | They All Laughed | Verve MGV-8314 Johnny Hodges and His Strings Play the Prettiest Gershwin, 1959 | 1958-11-18 | Mainstream jazz | `58OmCzSKYGqPC28wi86LYB` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| Wham | Wham | Norgran MGN-1048 Castle Rock, 1955 | 1952-01-13 | Swing | `0dYj2DKpPFlAO5pzkcI4BW` | [1](https://www.jazzdisco.org/verve-records/catalog-8100-series/) |
+
+Left out:
+
+- Solitude (1951-02-28) and Sophisticated Lady (1951-03-03), Norgran/Clef: no original-take Spotify match (only 1961 concert or undated compilation versions)
+- Day Dream (1952-01-17) and Come Sunday (1952-12-11): only undated compilation tracks on Spotify (BD Music / 64 Masterpieces / Not So Dukish bonus); could not confirm same take
+- All of Me (1954-08-05, Used to Be Duke): no matching track length/album on Spotify
+- What Is There to Say (Gerry Mulligan Meets Johnny Hodges, 1959-11-17): Spotify only has Mulligan's other recordings (Columbia, concert); album not found
+- There Is No Greater Love (Blue Hodge, 1961-08-24): only a different Wild Bill Davis/Les Spann compilation track found
+- Tangerine, I Let a Song Go Out of My Heart (1963-05-15); Satin Doll (1964-04-28); I Cried for You, Love You Madly (Mess of Blues, 1963-09): Blue Rabbit / Mess of Blues not on Spotify in PL (searched with album and with Wild Bill Davis credit)
+- Warm Valley, Solitude, I'll Walk Alone, Somebody Loves Me (Joe's Blues 1965-01-06/07); Take the A Train, Nearness of You, Peg o' My Heart (Wings & Things 1965-07); Stormy Weather (Blue Pyramid 1966-01-17): Wild Bill Davis/Hodges Verve albums not found on Spotify (only the RCA Con-Soul and Sax appears); no match
+- Mean to Me, Over the Rainbow (Swing's Our Thing, 1967-11-14/15); You've Changed (Don't Sleep in the Subway, 1967-08-17); Sometimes I'm Happy, I Can't Believe That You're in Love With Me (Blue Notes, 1966): not found on Spotify (album or credited-as-Hodges); Blue Notes I Can't Believe only appears as different 1956-61/1963 sessions
+- Dated sessions not searched: Sandy's Gone (Deep Purple 1963-09-03), Eleventh Hour 1962-08 (In a Sentimental Mood, Solitude, Prelude to a Kiss, Satin Doll, Don't Blame Me, Warm Valley, Something to Live For), Back to Back 1959-02-20 (Beale Street Blues, St. Louis Blues, Royal Garden Blues, Loveless Love, Weary Blues), Side by Side (Let's Fall in Love 1958-08-14, Squeeze Me 1959-02-20), Strayhorn 1961-12 (Star Dust, I Got It Bad, Don't Get Around Much Anymore, Azure, Lucky So and So), Hawkins/Eldridge/Hodges Village Gate Perdido 1962-08-15, Con-Soul and Sax (RCA, 1965-01), Triple Play (RCA, 1967-01), Stride Right/other: dated candidates left unsearched to keep the batch short (not Spotify-blocked); worth a second pass
+- Existing in catalog, skipped: Jeep Is Jumpin 1938, Day Dream 1940, Things Ain't What They Used to Be / Passion Flower / Squatty Roo 1941, Lotus Blossom 1959-04-07, Main Stem 1964, Day Dream with Strayhorn 1961, Basin Street Blues 1959 (Ellington-Hodges)
+- Caravan (Castle Rock/Prestige 1951), Satin Doll (Hawkins-Eldridge-Hodges 1962): Caravan date/session unverified; Satin Doll Village Gate already in catalog
+- Other repertoire (Wham-like originals, blues, Ellington/Strayhorn tunes outside the catalog): not in catalog
+
+## Eddie Heywood
+
+- MusicBrainz: https://musicbrainz.org/artist/8e696cb7-cf20-4c66-ac25-dac7774df07b
+- Notes: Pianist-leader; sextet sides for Commodore 1944 and Decca 1944-47, trio sides ~1951. Dates from the Discography of American Historical Recordings (Decca matrices, via search snippets; DAHR itself was not directly fetchable), MusicBrainz recording relationships (Commodore session 1944-02-19 personnel, 1947-04-19, 1951-12-28), and Spotify 'Complete Jazz Series' tracks carrying the session date in the title, which were used as the dated take. Did not find a Commodore discography page; the personnel of the 1944 Commodore group is from MusicBrainz. Billie Holiday / Ella Fitzgerald / Hawkins dates with Heywood are already in the catalog.
+- Added: 14 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Laura | Laura (05-29-46) | Decca (1946) | 1946-05-29 | Swing | `7xQzW7kV6yCaYjB2BLo4SU` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000301827) |
+| Indiana (Back Home Again in Indiana) | Indiana (02-19-44) | Commodore, 1944 | 1944-02-19 | Swing | `3uAYD0j5YAfkaEgkw2rvZX` | [1](https://musicbrainz.org/recording/20c9ae11-933d-465f-a317-0eca188c917e) |
+| Stompin’ at the Savoy | Stompin' At The Savoy (12-?-51) | Mercury/Decca 78 (1951-52) | 1951-12 | Mainstream jazz | `0ACjEcplU9f1fRJwg1LOKy` | [1](https://musicbrainz.org/artist/8e696cb7-cf20-4c66-ac25-dac7774df07b) |
+| Perdido | Perdido (12-28-51) | Mercury/Decca 78 (1951-52) | 1951-12-28 | Mainstream jazz | `7mNgw1qvE7nHne6IXcl3rW` | [1](https://musicbrainz.org/artist/8e696cb7-cf20-4c66-ac25-dac7774df07b) |
+| Memories of You | Memories Of You (12-?-51) | Mercury/Decca 78 (1951-52) | 1951-12 | Mainstream jazz | `4xL2nFgei4IcmB8SsvOFIB` | [1](https://musicbrainz.org/artist/8e696cb7-cf20-4c66-ac25-dac7774df07b) |
+| Stormy Weather (Keeps Rainin’ All the Time) | Stormy Weather (12-28-51) | Mercury/Decca 78 (1951-52) | 1951-12-28 | Mainstream jazz | `4MyAjs8kpvspSZQwqdrn3a` | [1](https://musicbrainz.org/artist/8e696cb7-cf20-4c66-ac25-dac7774df07b) |
+| Sweet and Lovely (1931; Charles N. Daniels | Sweet And Lovely (04-19-47) | Decca (1947) | 1947-04-19 | Swing | `6TGVqsH8kzSOexTuLp3Duk` | [1](https://musicbrainz.org/artist/8e696cb7-cf20-4c66-ac25-dac7774df07b) |
+| Cheek to Cheek | Cheek To Cheek (12-?-51) | Mercury/Decca 78 (1951-52) | 1951-12 | Mainstream jazz | `6GuYmL300WXbJf9BWJcHbm` | [1](https://musicbrainz.org/artist/8e696cb7-cf20-4c66-ac25-dac7774df07b) |
+| Blue Lou | Blue Lou (12-15-44) | Decca (1945) | 1944-12-15 | Swing | `49LId5ACOhJ00Bcf7NvaiI` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000300853) |
+| Jitterbug Waltz | Jitterbug Waltz (04-19-47) | Decca (1947) | 1947-04-19 | Swing | `36IRrVipr8htyuaiJoVeBc` | [1](https://musicbrainz.org/artist/8e696cb7-cf20-4c66-ac25-dac7774df07b) |
+| Begin the Beguine | Begin The Beguine (12-15-44) | Decca (1945) | 1944-12-15 | Swing | `4BUgiH7k3i6UGWjuGMQHFQ` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000300852) |
+| If Dreams Come True | If Dreams Come True (12-28-51) | Mercury/Decca 78 (1951-52) | 1951-12-28 | Mainstream jazz | `5nzmMvjkkFIUlGmdP5RJtD` | [1](https://musicbrainz.org/artist/8e696cb7-cf20-4c66-ac25-dac7774df07b) |
+| I Didn’t Know About You | I Didn't Know About You (02-07-46) | Decca (1946) | 1946-02-07 | Swing | `4jwGf30MNSTyjVtQ4QWiHc` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000301569) |
+| It’s Easy to Remember | It's Easy To Remember (12-28-51) | Mercury/Decca 78 (1951-52) | 1951-12-28 | Mainstream jazz | `4claqlZ6xfyIaumMZMbmC8` | [1](https://musicbrainz.org/artist/8e696cb7-cf20-4c66-ac25-dac7774df07b) |
+
+Left out:
+
+- Love Me or Leave Me (Commodore 1944): date conflict: MusicBrainz 1944-02-19 vs Complete Jazz Series label 02-26-44; Spotify 3:00/3:02 matches both
+- Lover Man, I Can't Believe That You're in Love With Me (Commodore 1944): takes split across 1944-02-19, 02-26, 03-11; no single dated take identified
+- Sweet and Lovely (Decca 1946-03-29): no dated Spotify track found (only 1947 version dated)
+- Just You, Just Me (Decca 1946-02-07): catalog already holds Eddie Heywood Just You Just Me dated 1944-11-14 - possible date error, not duplicated
+- Chloe (1951-12): no Spotify match for the Complete Jazz Series track
+- Peg o' My Heart (Decca 73926), You Go to My Head (1951), Summertime (1950), The Man I Love (Hawkins/Heywood), Canadian Sunset etc.: undated / month-less or already in catalog (Flamingo 1944, I Don't Know Why 1946, Canadian Sunset 1956, Just You Just Me 1944)
+- 1950s LP repertoire (Lightly and Politely, Soft Summer Breeze era): mostly not in catalog / not dated
+
+## The Delta Rhythm Boys
+
+- MusicBrainz: https://musicbrainz.org/artist/3ca5f78e-9eb0-4f59-aa4f-4d53f5cb8e78
+- Notes: Vocal quartet; Decca 1940-50s. Dates from DAHR snippets (Take the A Train 1941-08-21, Stardust/My Blue Heaven 1941-02-14, Just A-Sittin' 1946-04-11 LA). Nothing could be matched to an identifiable original take on Spotify (compilations without dates, 1950s Victor remakes), so none added.
+- Added: 0 recordings
+
+Left out:
+
+- Star Dust and My Blue Heaven (Decca 68708/68710, 1941-02-14 New York): dated via DAHR, but Spotify has no matching Stardust and the My Blue Heaven tracks (2:32/2:33) are on undated reissues/1956 Presenting album - could not confirm the 1941 take
+- Take the 'A' Train (Decca 69668, 1941-08-21): Spotify tracks are undated reissues or 1950s Victor remakes (Presenting..., Victor D7VB-0520), not confirmable
+- Just A-Sittin' and A-Rockin' (Decca L 4116, 1946-04-11 Los Angeles): several versions (fast/slow, Decca 72969 vs L 4116) on compilations; which one is the 4/11/46 take not identifiable
+- For Sentimental Reasons (1946), It's Only a Paper Moon (1945): already in catalog (with Ella Fitzgerald)
+- Dry Bones, Gimme Some Skin, spirituals and other DRB hits: not in catalog; many catalog titles in MusicBrainz are guest credits or compilations of other artists
+
+## Ella Mae Morse
+
+- MusicBrainz: https://musicbrainz.org/artist/b529c440-d7cf-44d2-bf3c-4261f57c113e
+- Notes: Capitol 1942-57 jump/swing/pop vocalist. MusicBrainz lists compilation tracks of catalog tunes but without recording dates; no Capitol session listing for those titles could be read (45worlds/45cat blocked, DAHR not fetchable), so no dated candidates; none added and no Spotify searches made. Needs a Capitol session source (Bear Family 'Ella Mae Morse Rocks' notes, BYU Capitol archive, Online Discographical Project Capitol page) for a later pass.
+- Added: 0 recordings
+
+Left out:
+
+- All Capitol-era catalog titles in MusicBrainz (Blues in the Night, Organ Grinder's Swing, Jersey Bounce, That Old Black Magic, I Can't Get Started, Heart and Soul, My Funny Valentine etc., mostly 1990s-2000s compilations; 1962 Red Norvo Quintet with Mavis Rivers and Ella Mae Morse): no accessible session-date source (45cat/45worlds blocked by Cloudflare, DAHR not fetchable, 78discography Capitol pages list her only for Cow Cow Boogie 1942-05-21, House of Blue Lights/Hey Mr Postman 1946-02-12, etc., which are not catalog tunes); unable to date, not searched on Spotify
+- Cow-Cow Boogie, House of Blue Lights, Hey Mr. Postman, Mr. Five by Five, Shoo Shoo Baby, Blacksmith Blues, Barrelhouse Boogie: not in catalog
+

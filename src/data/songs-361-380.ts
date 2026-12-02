@@ -98,6 +98,18 @@ export const songs: Song[] = [
         sources: [cjs('it-had-to-be-you').url],
       },
       {
+        id: 'it-had-to-be-you--johnny-hodges-1956',
+        spotifyId: '0wZbQ18RGZWDrR67oS7Be6',
+        performer: 'Johnny Hodges and the Ellington All-Stars',
+        personnel: 'Clark Terry, trumpet; Ray Nance, trumpet, violin; Quentin Jackson, trombone; Jimmy Hamilton, clarinet, tenor saxophone; Johnny Hodges, alto saxophone; Harry Carney, baritone saxophone; Billy Strayhorn, piano; Jimmy Woode, bass; Sam Woodyard, drums',
+        recorded: '1956-09-01',
+        location: 'New York City',
+        originalRelease: 'Verve MGV-8203 Duke’s in Bed, 1957',
+        genre: 'Mainstream jazz',
+        style: 'Johnny Hodges and the Ellington All-Stars without Duke (small band)',
+        sources: ['https://www.jazzdisco.org/verve-records/catalog-8200-series/', 'https://en.wikipedia.org/wiki/Duke%27s_in_Bed'],
+      },
+      {
         id: 'it-had-to-be-you--tony-bennett-1956',
         spotifyId: '3gzfmyqE5IoiB7jTpObNAa',
         performer: 'Tony Bennett (Ray Conniff, director)',

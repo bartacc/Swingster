@@ -108,6 +108,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Sam_%22The_Man%22_Taylor', 'https://musicbrainz.org/release-group/cde07784-f2cc-41eb-b80e-b96226a3c447'],
       },
       {
+        id: 'dont-take-your-love-from-me--johnny-hodges-1958',
+        spotifyId: '0yMntBQvB8hIcsrt5YSVIE',
+        performer: 'Johnny Hodges and His Orchestra',
+        recorded: '1958-04-05',
+        location: 'New York City',
+        originalRelease: 'Verve MGV-8358 Blues-A-Plenty, 1960',
+        genre: 'Mainstream jazz',
+        style: 'Small-group mainstream jazz, Johnny Hodges and His Orchestra',
+        note: 'Personnel not read; genre style wording kept generic.',
+        sources: ['https://www.jazzdisco.org/verve-records/catalog-8300-series/', 'https://en.wikipedia.org/wiki/Blues_A-Plenty'],
+      },
+      {
         id: 'dont-take-your-love-from-me--john-coltrane-1958',
         spotifyId: '3M00YjxlMIPveCXrVuLb4c',
         performer: 'John Coltrane',
@@ -662,6 +674,17 @@ export const songs: Song[] = [
     ],
     sources: [JSU('itseasytoremember'), wiki('It%27s_Easy_to_Remember')],
     recordings: [
+      {
+        id: 'its-easy-to-remember--eddie-heywood-1951',
+        spotifyId: '4claqlZ6xfyIaumMZMbmC8',
+        performer: 'Eddie Heywood Trio',
+        recorded: '1951-12-28',
+        originalRelease: 'Mercury/Decca 78 (1951-52)',
+        genre: 'Mainstream jazz',
+        style: 'Piano trio, Eddie Heywood',
+        note: 'Date from MusicBrainz relationship and Complete Jazz Series label (12-28-51 or 12-?-51). Label and personnel not verified.',
+        sources: ['https://musicbrainz.org/artist/8e696cb7-cf20-4c66-ac25-dac7774df07b'],
+      },
       {
         id: 'its-easy-to-remember--frank-sinatra-1956',
         spotifyId: '1iJnMdz02rKLeE4IesxLM1',
