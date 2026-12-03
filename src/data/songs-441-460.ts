@@ -192,6 +192,18 @@ export const songs: Song[] = [
         note: 'Sung as a medley with “Hit the Road to Dreamland” (5:50). Session date from a search-result snippet of the Wikipedia album page.',
         sources: ['https://en.wikipedia.org/wiki/Rosemary_Clooney_Sings_the_Lyrics_of_Johnny_Mercer'],
       },
+      {
+        id: 'dream--jimmy-scott-1994',
+        spotifyId: '23J3umuupSUwS7QF0eovnt',
+        performer: 'Jimmy Scott',
+        recorded: '1994-02',
+        location: 'RPM Studios, New York City',
+        originalRelease: 'Dream (Sire, 1994)',
+        genre: 'Vocal jazz',
+        style: 'Slow vocal ballad with small group',
+        note: 'Date from a Discogs snippet seen only via search (RPM Studios, Feb 14-16, 1994; page itself returned 403) - UNVERIFIED; fall back to 1994.',
+        sources: ['https://www.discogs.com/Jimmy-Scott-Dream/release/433232'],
+      },
     ],
   },
 

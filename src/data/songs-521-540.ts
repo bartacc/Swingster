@@ -178,6 +178,18 @@ export const songs: Song[] = [
         note: 'Recorded June 27-29, 1962 (Wikipedia).',
         sources: ['https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90', 'https://en.wikipedia.org/wiki/Etta_James_Sings_for_Lovers', 'https://en.wikipedia.org/wiki/Blue_Gardenia_(album)'],
       },
+      {
+        id: 'dont-take-your-love-from-me--jimmy-scott-1994',
+        spotifyId: '2qFfhl5CYLBjXRWVV53J8w',
+        performer: 'Jimmy Scott',
+        recorded: '1994-02',
+        location: 'RPM Studios, New York City',
+        originalRelease: 'Dream (Sire, 1994)',
+        genre: 'Vocal jazz',
+        style: 'Slow vocal ballad with small group',
+        note: 'Date from a Discogs snippet seen only via search (RPM Studios, Feb 14-16, 1994; page itself returned 403) - UNVERIFIED; fall back to 1994.',
+        sources: ['https://www.discogs.com/Jimmy-Scott-Dream/release/433232'],
+      },
     ],
   },
   {
@@ -410,6 +422,18 @@ export const songs: Song[] = [
     ],
     sources: [JSU('smile'), wiki('Smile_(Charlie_Chaplin_song)')],
     recordings: [
+      {
+        id: 'smile--jimmy-scott-1960',
+        spotifyId: '1IcFlqWJ1ojGgXkxAmZVYy',
+        performer: 'Jimmy Scott',
+        personnel: 'Jimmy Scott, vocal; Charles May, piano; Lloyd Trotman, bass; Bobby Donaldson, drums; strings',
+        recorded: '1960-11-30',
+        location: 'New York City',
+        originalRelease: 'Savoy, unissued until later reissue (MB 2:30)',
+        genre: 'Vocal jazz',
+        style: 'Vocal ballad',
+        sources: ['https://www.jazzdisco.org/savoy-records/discography-1960/'],
+      },
       {
         id: 'smile--tony-bennett-1965',
         spotifyId: '4VVW7zufMomMHQ3gg6VljG',

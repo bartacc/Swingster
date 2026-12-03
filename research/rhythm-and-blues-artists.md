@@ -4070,3 +4070,89 @@ Left out:
 - You Stepped Out of a Dream and I'll Remember April (1960-07-26, unissued MGV-8391): no Hodges tracks on Spotify
 - Day Dream 1961-12-12: already in catalog
 
+## Little Jimmy Scott
+
+- MusicBrainz: https://musicbrainz.org/artist/37868418-e2f2-4a1b-9517-165abac8b02b
+- Notes: Savoy 1955-60 and Atlantic 1969 sessions dated from jazzdisco.org (Savoy 1955/1956/1959/1960 and Atlantic 1969 discography pages); MusicBrainz title scan used for what Spotify likely has (all lengths below are MB). Already in catalog: Time on My Hands 1960-01-13, I Wish I Knew 1969-03-03, Please Be Kind 1956-10-03. The Lionel Hampton Decca 1949-50 vocals are uncredited and Everybody's Somebody's Fool is not a catalog tune. 1962 Tangerine LP, Heaven (1996), Milestone albums (2000-2003) and Holding Back the Years (1998) had no session dates found and were skipped (a short look only). Spotify quota exceeded (~16 h) before any Scott search; all candidates are in 'pending' with queries. Dream (1994) date is unverified; All the Way (1992) is a release date. FINAL: Spotify searched after the quota reset (Dec 3).
+- Added: 29 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Embraceable You | Embraceable You | All the Way (Sire, 1992) | 1992 (release) | Vocal jazz | `3pI7Ki1PaGSEpjZy5WcrZH` | [1](https://www.austinchronicle.com/music/jimmy-scott-always-all-the-way-12092247/) [2](https://musicbrainz.org/release-group/864d87ac-538c-33a0-89df-850ea1e1df7b) |
+| The Way You Look Tonight | The Way You Look Tonight | Savoy MG-12150 (The Fabulous Songs of Jimmy Scott) | 1960-01-13 | Vocal jazz | `5I2UzZQ9oX8j7v7EvLno2y` | [1](https://www.jazzdisco.org/savoy-records/discography-1960/) |
+| Angel Eyes | Angel Eyes | All the Way (Sire, 1992) | 1992 (release) | Vocal jazz | `4cSygQoTK8ixA5a8hoqaPS` | [1](https://www.austinchronicle.com/music/jimmy-scott-always-all-the-way-12092247/) [2](https://musicbrainz.org/release-group/864d87ac-538c-33a0-89df-850ea1e1df7b) |
+| Someone to Watch Over Me | Someone To Watch Over Me | Savoy MG 12027 (Very Truly Yours) | 1955-06-23 | Vocal jazz | `1JDVzWqJiFL50nOdzrZZR1` | [1](https://www.jazzdisco.org/savoy-records/discography-1955/) |
+| Someone to Watch Over Me | Someone to Watch over Me | All the Way (Sire, 1992) | 1992 (release) | Vocal jazz | `414Iu5oAHry3lGblk9fGwv` | [1](https://www.austinchronicle.com/music/jimmy-scott-always-all-the-way-12092247/) [2](https://musicbrainz.org/release-group/864d87ac-538c-33a0-89df-850ea1e1df7b) |
+| My Romance | My Romance | Savoy 1593 | 1960-11-30 | Vocal jazz | `0lNmyv88sytZkMe4JkdYTB` | [1](https://www.jazzdisco.org/savoy-records/discography-1960/) |
+| My Foolish Heart | My Foolish Heart | All the Way (Sire, 1992) | 1992 (release) | Vocal jazz | `4ZV0ZYAnjigt2jiGSCqg9q` | [1](https://www.austinchronicle.com/music/jimmy-scott-always-all-the-way-12092247/) [2](https://musicbrainz.org/release-group/864d87ac-538c-33a0-89df-850ea1e1df7b) |
+| Time on My Hands | Time On My Hands | Savoy MG 12027 (Very Truly Yours) | 1955-04-22 | Vocal jazz | `2ufKlMD0Yw3nsOR64f25KQ` | [1](https://www.jazzdisco.org/savoy-records/discography-1955/) |
+| I’m Getting Sentimental Over You | I'm Getting Sentimental over You | All the Way (Sire, 1992) | 1992 (release) | Vocal jazz | `4KyEBJWkE6nRSJkxnElXuM` | [1](https://www.austinchronicle.com/music/jimmy-scott-always-all-the-way-12092247/) [2](https://musicbrainz.org/release-group/864d87ac-538c-33a0-89df-850ea1e1df7b) |
+| Imagination | Imagination | Savoy 1174 / Very Truly Yours (MG 12027) | 1955-04-22 | Vocal jazz | `4bNhiluun3DyfVhGsEtH4J` | [1](https://www.jazzdisco.org/savoy-records/discography-1955/) |
+| Ev’ry Time We Say Goodbye | Every Time We Say Goodbye | All the Way (Sire, 1992) | 1992 (release) | Vocal jazz | `7eOOhdfJtt0xhqBxRKbrON` | [1](https://www.austinchronicle.com/music/jimmy-scott-always-all-the-way-12092247/) [2](https://musicbrainz.org/release-group/864d87ac-538c-33a0-89df-850ea1e1df7b) |
+| I Cried for You | I Cried for You | Dream (Sire, 1994) | 1994-02 | Vocal jazz | `6ErBoJaVJIArvifYKmuH1v` | [1](https://www.discogs.com/Jimmy-Scott-Dream/release/433232) |
+| It’s the Talk of the Town | It's the Talk of the Town | Dream (Sire, 1994) | 1994-02 | Vocal jazz | `5A7CkF96LM9BJDhFamciLF` | [1](https://www.discogs.com/Jimmy-Scott-Dream/release/433232) |
+| I’ll Be Around | I'll Be Around | All the Way (Sire, 1992) | 1992 (release) | Vocal jazz | `4jnm7w8hWuqlL4rloctKr2` | [1](https://www.austinchronicle.com/music/jimmy-scott-always-all-the-way-12092247/) [2](https://musicbrainz.org/release-group/864d87ac-538c-33a0-89df-850ea1e1df7b) |
+| When You Wish Upon a Star | When You Wish Upon A Star | Savoy, unissued until The Savoy Years and More (MB 2:56) | 1960-11-30 | Vocal jazz | `3pnlC2n3dowhLpMCDp01fd` | [1](https://www.jazzdisco.org/savoy-records/discography-1960/) |
+| Street of Dreams | Street of Dreams | Savoy MG 12027 (Very Truly Yours) | 1955-06-23 | Vocal jazz | `7ft8F5Dk22t9WmTRc27Z3k` | [1](https://www.jazzdisco.org/savoy-records/discography-1955/) |
+| All or Nothing At All | All Or Nothing At All | Savoy, unissued until reissue (The Savoy Years and More); MB 2:07 | 1956-10-18 | Vocal jazz | `7m8RkciyTreTAUh4bH6slu` | [1](https://www.jazzdisco.org/savoy-records/discography-1956/) |
+| The Masquerade Is Over | I'm Afraid The Masquerade Is Over | Sharp 45-100 / The Fabulous Songs of Jimmy Scott (MG-12150) | 1959-12-01 | Vocal jazz | `0t8PJwbbHlm4bgKYjKvmNl` | [1](https://www.jazzdisco.org/savoy-records/discography-1959/) |
+| Dream | Dream | Dream (Sire, 1994) | 1994-02 | Vocal jazz | `23J3umuupSUwS7QF0eovnt` | [1](https://www.discogs.com/Jimmy-Scott-Dream/release/433232) |
+| Sometimes I feel Like a Motherless Child | Sometimes I Feel Like A Motherless Child | Sharp 45-109 / MG-12150 | 1960-04-07 | Vocal jazz | `4gme3wFYsDGZzHaqRKN3vB` | [1](https://www.jazzdisco.org/savoy-records/discography-1960/) |
+| Sometimes I feel Like a Motherless Child | Sometimes I Feel Like a Motherless Child | The Source (Atlantic SD 8242) | 1969-03-03 | Vocal jazz | `7K2KpvkQhrNaJnseqFJzYg` | [1](https://www.jazzdisco.org/atlantic-records/discography-1969/) |
+| Don’t Take Your Love from Me | Don't Take Your Love from Me | Dream (Sire, 1994) | 1994-02 | Vocal jazz | `2qFfhl5CYLBjXRWVV53J8w` | [1](https://www.discogs.com/Jimmy-Scott-Dream/release/433232) |
+| Smile | Smile | Savoy, unissued until later reissue (MB 2:30) | 1960-11-30 | Vocal jazz | `1IcFlqWJ1ojGgXkxAmZVYy` | [1](https://www.jazzdisco.org/savoy-records/discography-1960/) |
+| This Love of Mine | This Love of Mine | The Source (Atlantic SD 8242) | 1969-03-03 | Vocal jazz | `3jUcvTsQeSny9Buts8hse3` | [1](https://www.jazzdisco.org/atlantic-records/discography-1969/) |
+| I’m Thru with Love | I'm Thru with Love | Savoy, unissued until reissue (The Savoy Years and More); MB 2:30 | 1956-10-18 | Vocal jazz | `755AQZfSqY2Ie3ALImg7CM` | [1](https://www.jazzdisco.org/savoy-records/discography-1956/) |
+| I’m Thru with Love | I'm Through with Love | Dream (Sire, 1994) | 1994-02 | Vocal jazz | `0yMUOh6rkkXcPB41hV4asp` | [1](https://www.discogs.com/Jimmy-Scott-Dream/release/433232) |
+| Day by Day | Day by Day | The Source (Atlantic SD 8242) | 1969-03-04 | Vocal jazz | `5BJ16l2Ry6fgSYpaCtgddY` | [1](https://www.jazzdisco.org/atlantic-records/discography-1969/) |
+| Exodus | Exodus | The Source (Atlantic SD 8242) | 1969-03-04 | Vocal jazz | `0nodszXXrNEsJHkkSUVGHN` | [1](https://www.jazzdisco.org/atlantic-records/discography-1969/) |
+| At Last | At Last | All the Way (Sire, 1992) | 1992 (release) | Vocal jazz | `3kiyybGZTMEzYWpXaQalNl` | [1](https://www.austinchronicle.com/music/jimmy-scott-always-all-the-way-12092247/) [2](https://musicbrainz.org/release-group/864d87ac-538c-33a0-89df-850ea1e1df7b) |
+
+Left out:
+
+- Everybody's Somebody's Fool / other Hampton Decca sides: not in catalog, uncredited
+- There Will Never Be Another You (Savoy 1959-12-01): unissued Savoy take; Spotify copy unverified, MusicBrainz 2:21 appears to be a different (Milestone 2000) recording
+- Falling in Love Is Wonderful (Tangerine 1962) tracks, Milestone 2000-03 albums, Heaven, Holding Back the Years: no session dates found
+- Please Be Kind (Savoy 1956-10-03): already in catalog
+- Yesterday (unissued in 1969; later on The Source reissue (2004)): 1969-03-05 take unissued; only Spotify Yesterday is a different 2003 Moon Glow recording
+
+## The Mighty Blue Kings
+
+- MusicBrainz: https://musicbrainz.org/artist/66ec0923-46dd-4dde-b39b-ceda81a9692b
+- Notes: Chicago swing revival band (albums Meet Me in Uptown 1997, Come One Come All 1998, Live from Chicago 1999, Christmas Album 2000, Alive in the City 2001). MusicBrainz title scan finds only two catalog tunes, both on the 2000 Christmas Album; no session dates found, so release date 2000-11-21 (MB) used with dateIsRelease. Spotify quota exceeded before the search; queries listed in pending. FINAL: Spotify searched after the quota reset (Dec 3).
+- Added: 1 recording
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| I’ve Got My Love to Keep Me Warm | I've Got My Love To Keep Me Warm | The Mighty Blue Kings Christmas Album (2000) | 2000-11-21 (release) | Swing (modern) | `2BrF9wSEtUgKNJCc9bcMYJ` | [1](https://musicbrainz.org/artist/66ec0923-46dd-4dde-b39b-ceda81a9692b) [2](https://en.wikipedia.org/wiki/The_Mighty_Blue_Kings) |
+
+Left out:
+
+- Other Blue Kings originals/covers: not in catalog (per MusicBrainz scan, 67 recordings)
+- White Christmas (The Mighty Blue Kings Christmas Album (2000)): no Blue Kings White Christmas on Spotify
+
+## Wild Bill Davis
+
+- MusicBrainz: https://musicbrainz.org/artist/6b4a5233-1989-4f11-b1b3-78143e0db45d
+- Notes: Organist. Dates from jazzdisco.org Verve discography pages 1961-1966 (Hodges/Davis co-led sessions), Fresh Sound Organology Vol. 2 notes, MusicBrainz title scan. Already in catalog: only Basie/Davison entries (no Davis-led). Spotify quota exceeded (~16 h) before any Davis search: all candidates below are dated but unsearched. The Hodges/Davis sessions are credited 'Johnny Hodges, Wild Bill Davis' on Verve; Hodges' own earlier batch did not include them. Epic 1953-55 trio sides (Indian Summer, Come Rain or Come Shine, Nice Work If You Can Get It, East of the Sun, Don't Get Around Much Anymore, Don't Worry 'Bout Me, Caravan, Danny Boy, Laura) are dated only by a session list (NY 1953-03-11, 1953-09-02, 1954-05-16, 1955-11-15/17; LA 1953-11-21, 1955-03-21) not mapped to tracks, so left out as undated. 1973 Black & Blue Jacquet/Davis sides (Blue and Sentimental, Hello Dolly, Sugar etc.) are Jacquet-led and left to that artist. FINAL: Hodges/Davis Verve sides not on Spotify; Canadian Sunset on Spotify is a different (short) recording.
+- Added: 0 recordings
+
+Left out:
+
+- Deep Purple (Hodges orchestra, Sandy's Gone) (Verve 1963-09-03): Hodges-led orchestra date with Davis as sideman; not a Davis co-lead session
+- Epic 1953-55 trio sides (see notes): undated within a multi-session set
+- Sometimes I Feel Like a Motherless Child (Brown/Jackson with Marion Williams 1964-01-13): Davis sideman on a Jackson-led session
+- Non-catalog repertoire: Azure-Te, Blue Rabbit, Joe's Blues, Eyesight to the Blind, etc.: not in catalog
+- There Is No Greater Love (Verve V6-8406 (Blue Hodge)): Verve Hodges/Davis albums not on Spotify PL (checked with Love You Madly search: zero results; earlier Hodges pass agrees)
+- I Cried for You (Verve V6-8570 (Mess of Blues)): Verve Hodges/Davis albums not on Spotify PL (checked with Love You Madly search: zero results; earlier Hodges pass agrees)
+- Love You Madly (Verve V6-8570 (Mess of Blues)): Verve Hodges/Davis albums not on Spotify PL (checked with Love You Madly search: zero results; earlier Hodges pass agrees)
+- Things Ain't What They Used to Be (Verve V6-8599 (Blue Rabbit)): Verve Hodges/Davis albums not on Spotify PL (checked with Love You Madly search: zero results; earlier Hodges pass agrees)
+- Satin Doll (Verve V6-8599 (Blue Rabbit)): Verve Hodges/Davis albums not on Spotify PL (checked with Love You Madly search: zero results; earlier Hodges pass agrees)
+- Solitude (Verve V6-8617 (Joe's Blues)): Verve Hodges/Davis albums not on Spotify PL (checked with Love You Madly search: zero results; earlier Hodges pass agrees)
+- Warm Valley (Verve V6-8617 (Joe's Blues)): Verve Hodges/Davis albums not on Spotify PL (checked with Love You Madly search: zero results; earlier Hodges pass agrees)
+- Somebody Loves Me (Verve V6-8617 (Joe's Blues)): Verve Hodges/Davis albums not on Spotify PL (checked with Love You Madly search: zero results; earlier Hodges pass agrees)
+- I'll Walk Alone (Verve V6-8617 (Joe's Blues)): Verve Hodges/Davis albums not on Spotify PL (checked with Love You Madly search: zero results; earlier Hodges pass agrees)
+- Peg O' My Heart (Verve V6-8630 (Wings & Things)): Verve Hodges/Davis albums not on Spotify PL (checked with Love You Madly search: zero results; earlier Hodges pass agrees)
+- Stormy Weather (Verve V6-8635 (Blue Pyramid)): Verve Hodges/Davis albums not on Spotify PL (checked with Love You Madly search: zero results; earlier Hodges pass agrees)
+- Canadian Sunset (unissued until Organology Vol. 2 (Ocium, 2005)): Spotify has only the 2:38-2:41 Davis recording (One More Time/Midnight in Moscow), not the unissued ~6:00 1972 Vallauris take
+

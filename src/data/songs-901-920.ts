@@ -412,6 +412,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/mercury-records/discography-1961/'],
       },
       {
+        id: 'ive-got-my-love-to-keep-me-warm--mighty-blue-kings-2000',
+        spotifyId: '2BrF9wSEtUgKNJCc9bcMYJ',
+        performer: 'The Mighty Blue Kings',
+        recorded: '2000-11-21',
+        dateIsRelease: true,
+        originalRelease: 'The Mighty Blue Kings Christmas Album (2000)',
+        genre: 'Swing (modern)',
+        style: 'Modern swing / jump revival',
+        note: 'MB length 3:45',
+        sources: ['https://musicbrainz.org/artist/66ec0923-46dd-4dde-b39b-ceda81a9692b', 'https://en.wikipedia.org/wiki/The_Mighty_Blue_Kings'],
+      },
+      {
         id: 'ive-got-my-love-to-keep-me-warm--jonathan-stout-2022',
         spotifyId: '4bRB1dcircpvne4uFAIpqp',
         performer: 'Jonathan Stout and his Campus Five',

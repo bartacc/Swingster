@@ -1041,6 +1041,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/shirley-scott/discography/'],
       },
       {
+        id: 'this-love-of-mine--jimmy-scott-1969',
+        spotifyId: '3jUcvTsQeSny9Buts8hse3',
+        performer: 'Jimmy Scott',
+        personnel: 'Jimmy Scott, vocal; David Newman, tenor sax, flute; Junior Mance, piano; Ron Carter, bass; Bruno Carr, drums; strings; Arif Mardin, arranger',
+        recorded: '1969-03-03',
+        location: 'New York City',
+        originalRelease: 'The Source (Atlantic SD 8242)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz ballad with strings',
+        sources: ['https://www.jazzdisco.org/atlantic-records/discography-1969/'],
+      },
+      {
         id: 'this-love-of-mine--frank-morgan-1989',
         spotifyId: '01FRbrQoKkx9Sm98Qrymmi',
         performer: 'Frank Morgan',

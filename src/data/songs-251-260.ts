@@ -697,6 +697,18 @@ export const songs: Song[] = [
         note: 'jazzdisco session date; originalRelease from its listing. Spotify: Angel Eyes (1965), 4:14.',
         sources: ['https://www.jazzdisco.org/gene-ammons/discography/'],
       },
+      {
+        id: 'its-the-talk-of-the-town--jimmy-scott-1994',
+        spotifyId: '5A7CkF96LM9BJDhFamciLF',
+        performer: 'Jimmy Scott',
+        recorded: '1994-02',
+        location: 'RPM Studios, New York City',
+        originalRelease: 'Dream (Sire, 1994)',
+        genre: 'Vocal jazz',
+        style: 'Slow vocal ballad with small group',
+        note: 'Date from a Discogs snippet seen only via search (RPM Studios, Feb 14-16, 1994; page itself returned 403) - UNVERIFIED; fall back to 1994.',
+        sources: ['https://www.discogs.com/Jimmy-Scott-Dream/release/433232'],
+      },
     ],
   },
 

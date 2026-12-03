@@ -149,6 +149,18 @@ export const songs: Song[] = [
         note: 'Wikipedia’s album sessions fall between January 12 and February 12, 1962 and its own dates disagree, so only the year is given.',
         sources: ['https://en.wikipedia.org/wiki/Jazz_Goes_to_the_Movies'],
       },
+      {
+        id: 'exodus--jimmy-scott-1969',
+        spotifyId: '0nodszXXrNEsJHkkSUVGHN',
+        performer: 'Jimmy Scott',
+        personnel: 'Jimmy Scott, vocal; David Newman, tenor sax, flute; Junior Mance, piano; Ron Carter, bass; Bruno Carr, drums; strings; Arif Mardin, arranger',
+        recorded: '1969-03-04',
+        location: 'New York City',
+        originalRelease: 'The Source (Atlantic SD 8242)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz ballad with strings',
+        sources: ['https://www.jazzdisco.org/atlantic-records/discography-1969/'],
+      },
     ],
   },
 

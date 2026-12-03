@@ -1669,6 +1669,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/gene-ammons/discography/'],
       },
       {
+        id: 'street-of-dreams--jimmy-scott-1955',
+        spotifyId: '7ft8F5Dk22t9WmTRc27Z3k',
+        performer: 'Jimmy Scott',
+        personnel: 'Jimmy Scott, vocal; George Berg, tenor sax; Phil Kraus, vibes; Howard Biggs, piano, arranger; Sal Salvador, guitar; Jack Lesberg, bass; Cliff Leeman, drums',
+        recorded: '1955-06-23',
+        location: 'Beltone Studios, New York City',
+        originalRelease: 'Savoy MG 12027 (Very Truly Yours)',
+        genre: 'Vocal jazz',
+        style: 'Vocal ballad',
+        sources: ['https://www.jazzdisco.org/savoy-records/discography-1955/'],
+      },
+      {
         id: 'street-of-dreams--peggy-lee-1956',
         spotifyId: '3qub9DBtVXfOPMBeUkXJC6',
         performer: 'Peggy Lee',

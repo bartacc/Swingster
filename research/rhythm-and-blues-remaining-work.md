@@ -20,12 +20,11 @@ was left out per artist. When an artist is complete, its leftover "not searched"
   The Delta Rhythm Boys and Ella Mae Morse (none found), Sister Rosetta Tharpe, Willie Mabon, Little Willie
   Littlefield, Memphis Slim and Cecil Gant (none dated), Amos Milburn, Johnny Otis, Bull Moose Jackson
   (none found), Ella Johnson (none found), Tiny Bradshaw, Annie Laurie, Jack McVea, Floyd Dixon (none found),
-  Paul Gayten (none dated), The Orioles.
+  Paul Gayten (none dated), The Orioles, Little Jimmy Scott, The Mighty Blue Kings, Wild Bill Davis (none on Spotify).
 
 ## Left to do
 
-1. **In progress:** Spotify searches for Wild Bill Davis, Little Jimmy Scott and The Mighty Blue Kings; a later
-   pass on Lou Donaldson.
+1. **In progress:** a later pass on Lou Donaldson.
 2. **The remaining further artists:** none beyond the in-progress batches; after them only the
    "Later passes worth doing" below remain.
 3. **Verify the newer Spotify ids** with `npm run tracks:verify` (everything added after the first 192

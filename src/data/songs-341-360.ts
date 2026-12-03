@@ -746,6 +746,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Dave_Digs_Disney'],
       },
       {
+        id: 'when-you-wish-upon-a-star--jimmy-scott-1960',
+        spotifyId: '3pnlC2n3dowhLpMCDp01fd',
+        performer: 'Jimmy Scott',
+        personnel: 'Jimmy Scott, vocal; Charles May, piano; Lloyd Trotman, bass; Bobby Donaldson, drums; strings',
+        recorded: '1960-11-30',
+        location: 'New York City',
+        originalRelease: 'Savoy, unissued until The Savoy Years and More (MB 2:56)',
+        genre: 'Vocal jazz',
+        style: 'Vocal ballad',
+        sources: ['https://www.jazzdisco.org/savoy-records/discography-1960/'],
+      },
+      {
         id: 'when-you-wish-upon-a-star--gene-ammons-sonny-stitt-1962',
         spotifyId: '4DbvERVyvFHyLPY2JAUIRt',
         performer: 'Gene Ammons and Sonny Stitt',

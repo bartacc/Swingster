@@ -836,6 +836,18 @@ export const songs: Song[] = [
         note: 'No session date found; 1993 is the year the album came out.',
         sources: ['https://en.wikipedia.org/wiki/Naturally_(John_Pizzarelli_album)'],
       },
+      {
+        id: 'i-cried-for-you--jimmy-scott-1994',
+        spotifyId: '6ErBoJaVJIArvifYKmuH1v',
+        performer: 'Jimmy Scott',
+        recorded: '1994-02',
+        location: 'RPM Studios, New York City',
+        originalRelease: 'Dream (Sire, 1994)',
+        genre: 'Vocal jazz',
+        style: 'Slow vocal ballad with small group',
+        note: 'Date from a Discogs snippet seen only via search (RPM Studios, Feb 14-16, 1994; page itself returned 403) - UNVERIFIED; fall back to 1994.',
+        sources: ['https://www.discogs.com/Jimmy-Scott-Dream/release/433232'],
+      },
     ],
   },
 
