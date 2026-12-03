@@ -33,20 +33,14 @@ was left out per artist. When an artist is complete, its leftover "not searched"
 
 ## How long it will take
 
-Estimate from the pace on 2026-11-30, with two Sonnet agents at a time:
+Updated 2026-12-03. Every artist on the research list has been researched, searched and merged, and the big later
+passes (Hodges, Donaldson, Turrentine, King Curtis, Witherspoon, Etta James, Charles Brown, Flip Phillips) are done.
+What is left is small:
 
-- **Spotify quota:** about 700 searches a day. On 11-30 the 698th search, at 15:26 UTC, got QUOTA_EXCEEDED
-  with a ~16.6 h wait. The previous window, 11-25 14:00 to 11-26 08:31, allowed 724.
-- **Searches per artist:** the eight new artists researched on 11-30 needed about 50 searches each on average.
-  - The big ones need more: McGriff + Ammons ~210.
-  - The small ones need fewer: Jackson + McDuff 35.
-- **Remaining searches:** about 160 for the artists that are already researched (Newman, Humes, Rushing and
-  Crawford's leftovers). The 69 untouched artists need about 3,500. That is **about 5–6 days of Spotify quota**.
-- **Claude:** a pair of artists cost about 140–250 k Sonnet subagent tokens, roughly 110 k per artist. On 11-30
-  the two agents researched about 8 artists in a day and hit the 5-hour limit once. At that rate the 69
-  untouched artists need about **9 working days**. Research, not Spotify, is then the bottleneck.
-- **Overall:** about **9–10 more working days, or about two calendar weeks**, if the weekly Claude limit
-  allows. A third agent could make it faster but would use the weekly Claude limit sooner.
+- **Spotify id check** (`tracks:verify`): running; most tracks are cached, so it costs little quota.
+- **Remaining "later passes"**: mostly blocked on session dates (DAHR, Ruppli or label discographies that could not
+  be fetched). Expect a few recordings each, if any; less than one day of Spotify quota in total.
+- **Tidying `rhythm-and-blues-artists.md`**: no Spotify or web work needed.
 
 ## How to resume
 
