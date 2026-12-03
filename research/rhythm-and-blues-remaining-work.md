@@ -58,13 +58,12 @@ What is left is small:
 - Lou Donaldson: second pass done (27 added). Left: Tokyo 1980 dates, Cotillion 1976 (Night and Day, Love for Sale),
   and the Muse 1981-82 titles that have no Spotify match.
 - Stanley Turrentine: second pass done (13 added). Ray Brown's God Bless the Child (1995-96) is undated per track.
-- Hadda Brooks: her 1946-47 Modern standards (Why Was I Born, Always, I Can't Get Started, …) could be added if a
-  Modern session discography with per-track dates turns up.
+- Hadda Brooks: still no per-track dates for the 1946-47 Modern standards (only a 1947-12 range for two takes).
 - King Curtis: second pass done (13 added). Watermelon Man (Capitol 1964), 12th Street Twist and the 1966 live
   Small's Paradise / Village Gate titles remain undated or unconfirmed.
 - Jimmy Witherspoon: second pass done (10 added). The 1967 Jazz Workshop titles with Ben Webster are dated but not
   on Spotify; the Crown and Spoon Sings 'n' Swings sets are undated.
-- Pete Johnson: the 1954 "St. Louis Parties" tracks are dated by year only (sessions 1954-07-30 and 08-01).
+- Pete Johnson: the 1954 party tracks stay year-only; no source maps tracks to the 07-30 or 08-01 sessions.
 - Etta James, Charles Brown, Joe Williams, Flip Phillips: second passes done (17 added). Left: Etta's Misty (1967-68
   Muscle Shoals, undated per track); Charles Brown's undated compilation copies; Joe Williams's Memories Ad-Lib and
   1960-65 albums (no session dates); Flip Phillips's JATP sides and undated Concord/Chiaroscuro albums.
@@ -75,8 +74,8 @@ What is left is small:
   1959-61); Joe Houston's Flying Home, Sentimental Journey, Lester Leaps In, I Cover the Waterfront (about 1952-55).
 - Johnny Hodges: Triple Play (1967-01) not on Spotify apart from two unlabelled compilation copies of The Very
   Thought of You. The Wild Bill Davis Verve albums are not on Spotify (PL).
-- Eddie Heywood: the catalog dates his Just You, Just Me to 1944-11-14; DAHR dates the Decca side to 1946-02-07. Check.
+- Eddie Heywood's Just You, Just Me: resolved; the catalog track is a November 1944 V-Disc/NBC performance, now dated 1944-11.
 - The Delta Rhythm Boys (1941 Decca dates known, no confirmable Spotify take) and Ella Mae Morse (needs Capitol
   session dates: Bear Family notes or the Online Discographical Project).
 - Little Willie Littlefield's I Want a Little Girl (early 1950s?) and Cecil Gant's Complete Recordings titles need
-  session dates; Sister Rosetta Tharpe's Four or Five Times may be 1941-08-22 (unconfirmed).
+  session dates; Sister Rosetta Tharpe's Four or Five Times was added, dated 1941.

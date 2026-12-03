@@ -133,6 +133,17 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200040540'],
       },
       {
+        id: 'four-or-five-times--sister-rosetta-tharpe-1941',
+        spotifyId: '0WfQZNbgrctmZZu8MjXcaT',
+        performer: 'Sister Rosetta Tharpe with Lucky Millinder and His Orchestra',
+        recorded: '1941',
+        originalRelease: '1941',
+        genre: 'Swing',
+        style: 'Big-band swing with gospel-blues vocal and guitar',
+        note: 'Recorded with Lucky Millinder in 1941. Sources disagree on the take: one dates the Soundie soundtrack about 1941-08-22, the Spotify compilation title says 1941-09-05, so only the year is given.',
+        sources: ['https://copaceticcomics.com/cds/the-original-soul-sister-by-sister-rosetta-tharpe', 'https://secondhandsongs.com/performance/541392/all'],
+      },
+      {
         id: 'four-or-five-times--herman-1942',
         spotifyId: '4jItmEkaUZ8n7qE7JsSSyG',
         performer: 'Woody Herman and His Orchestra',

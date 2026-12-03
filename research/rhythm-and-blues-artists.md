@@ -4155,6 +4155,21 @@ Left out:
 - Trouble in Mind, Just a Closer Walk With Thee: duplicate of existing catalog recordings
 - Other sides (Rock Me, This Train, Down by the Riverside ...): not in catalog
 
+
+## Sister Rosetta Tharpe (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/d80d642e-5320-4beb-95ac-396491a5ae52
+- Notes: Second pass for Four or Five Times only. Copacetic Comics' Tharpe discography gives New York, circa 1941-08-22, Soundie 3608 (Tharpe vocal and guitar with Lucky Millinder's orchestra); SecondHandSongs says first recorded August 1941. A Spotify title elsewhere says 'Soundie (New York, September 5 1941)', so the day is uncertain: recorded set to 1941-08. Spotify track is the Document/Complete Vol.1 transcription of the Soundie soundtrack (2:32). 2 Spotify requests.
+- Added: 1 recording
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Four or Five Times | Four or Five Times | 1941 | 1941 | Swing | `0WfQZNbgrctmZZu8MjXcaT` | [1](https://copaceticcomics.com/cds/the-original-soul-sister-by-sister-rosetta-tharpe) [2](https://secondhandsongs.com/performance/541392/all) |
+
+Left out:
+
+- Other Tharpe sides: covered in first pass (sister-rosetta-tharpe.json)
+
 ## Johnny Otis
 
 - MusicBrainz: https://musicbrainz.org/artist/8ca2e10a-7a93-4065-aa77-8f277bfb1c84
