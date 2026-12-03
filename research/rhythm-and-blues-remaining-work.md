@@ -24,7 +24,7 @@ was left out per artist. When an artist is complete, its leftover "not searched"
 
 ## Left to do
 
-1. **In progress:** later passes on Etta James, Charles Brown, Joe Williams and Flip Phillips.
+1. **In progress:** checking the newer Spotify ids with `tracks:verify`.
 2. **The remaining further artists:** none beyond the in-progress batches; after them only the
    "Later passes worth doing" below remain.
 3. **Verify the newer Spotify ids** with `npm run tracks:verify` (everything added after the first 192
@@ -72,10 +72,9 @@ Estimate from the pace on 2026-11-30, with two Sonnet agents at a time:
 - Jimmy Witherspoon: second pass done (10 added). The 1967 Jazz Workshop titles with Ben Webster are dated but not
   on Spotify; the Crown and Spoon Sings 'n' Swings sets are undated.
 - Pete Johnson: the 1954 "St. Louis Parties" tracks are dated by year only (sessions 1954-07-30 and 08-01).
-- Etta James: the 1998 Christmas album, That's All, Be My Love, Misty, St. Louis Blues (1974) and the 1999 At Last
-  remake were skipped. Charles Brown: Since I Fell for You and Blueberry Hill not searched.
-- Flip Phillips: JATP studio sides and later Concord/Chiaroscuro albums not searched. Joe Williams: Memories Ad-Lib
-  (1958) and the 1960-65 albums not added.
+- Etta James, Charles Brown, Joe Williams, Flip Phillips: second passes done (17 added). Left: Etta's Misty (1967-68
+  Muscle Shoals, undated per track); Charles Brown's undated compilation copies; Joe Williams's Memories Ad-Lib and
+  1960-65 albums (no session dates); Flip Phillips's JATP sides and undated Concord/Chiaroscuro albums.
 - The Mills Brothers' Georgia on My Mind, Basin Street Blues, Sweet Lorraine and Bugle Call Rag, and the Ink Spots'
   Deep Purple and My Reverie: undated because DAHR could not be fetched directly.
 - Undated candidates (need Ruppli, DAHR or an artist discography): Dave Bartholomew's I'll Never Be the Same, Flamingo,

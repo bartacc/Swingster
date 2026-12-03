@@ -1159,6 +1159,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/ray-bryant/discography/'],
       },
       {
+        id: 'since-i-fell-for-you--charles-brown-1964',
+        spotifyId: '5ssT98JOzudfzHfHD89zPC',
+        performer: 'Charles Brown',
+        recorded: '1964',
+        dateIsRelease: true,
+        originalRelease: 'Mainstream 56007 LP, 1964',
+        genre: 'Rhythm and blues',
+        style: 'R&B blues ballad with piano trio/band for Mainstream',
+        note: 'No session date in the Mainstream discography (bsnpubs); dated by LP release (1964). Spotify copy is the 1991 Mainstream CD reissue; 4:11 matches the LP/MusicBrainz.',
+        sources: ['https://www.bsnpubs.com/new/mainstream.pdf', 'https://en.wikipedia.org/wiki/Charles_Brown_(musician)'],
+      },
+      {
         id: 'since-i-fell-for-you--mose-allison-1965',
         spotifyId: '0If9tm4sIyAvavoMtbUR8c',
         performer: 'Mose Allison Trio',

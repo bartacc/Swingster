@@ -728,6 +728,18 @@ export const songs: Song[] = [
         sources: ['https://raycharlesvideomuseum.blogspot.com/2014/10/winter-wonderland.html'],
       },
       {
+        id: 'winter-wonderland--etta-james-1998',
+        spotifyId: '35O1WsDB5dudbGuidDcV05',
+        performer: 'Etta James',
+        recorded: '1998',
+        dateIsRelease: true,
+        originalRelease: 'Private Music, 1998-10-13',
+        genre: 'Rhythm and blues',
+        style: 'Bluesy soul-jazz Christmas ballad with Etta James’s band (Private Music album)',
+        note: 'No session date found; album released 1998-10-13 (MusicBrainz), taken as recorded 1998. Spotify length 4:23 vs MB 4:2x-6:2x lengths agree within seconds.',
+        sources: ['https://musicbrainz.org/release/d8bde220-e3b2-4d89-8230-b542fd07bf66', 'https://en.wikipedia.org/wiki/Etta_James_discography'],
+      },
+      {
         id: 'winter-wonderland--diana-krall-2005',
         spotifyId: '6fdJPqS50ZnxNnGk7O4wee',
         performer: 'Diana Krall with the Clayton-Hamilton Jazz Orchestra',

@@ -5099,6 +5099,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzarcheology.com/artists/illinois_jacquet.pdf'],
       },
       {
+        id: 'st-louis-blues--etta-james-1974',
+        spotifyId: '5VO7DVgGvlWaqD4HAIsrpV',
+        performer: 'Etta James',
+        recorded: '1974',
+        dateIsRelease: true,
+        originalRelease: 'Chess, 1974',
+        genre: 'Rhythm and blues',
+        style: 'Slow blues-soul reading of Handy’s tune, Chess LP',
+        note: 'No session date found; dated by LP release year (Chess, 1974). Spotify length 4:32 matches MB 4:32.',
+        sources: ['https://musicbrainz.org/release-group/8f2a458d-9f68-3dd8-a79a-9a9555fc09db'],
+      },
+      {
         id: 'st-louis-blues--carrie-smith-1977',
         spotifyId: '4anPTQtUjzWVFpoZXB7oMI',
         performer: 'Carrie Smith',

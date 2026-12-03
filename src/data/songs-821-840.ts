@@ -1693,6 +1693,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Think_Well_of_Me'],
       },
       {
+        id: 'cottage-for-sale--charles-brown-1965',
+        spotifyId: '1aokG1YmoulSgie5G46zFW',
+        performer: 'Charles Brown',
+        recorded: '1965',
+        dateIsRelease: true,
+        originalRelease: 'Mainstream 56035 LP, 1965',
+        genre: 'Rhythm and blues',
+        style: 'R&B ballad treatment for Mainstream',
+        note: 'No session date; dated by Ballads My Way LP release (1965). Not the 1986 One More for the Road version. Spotify copy on the 1991 Boss of the Blues compilation; 3:17.',
+        sources: ['https://www.bsnpubs.com/new/mainstream.pdf', 'https://en.wikipedia.org/wiki/Charles_Brown_(musician)'],
+      },
+      {
         id: 'cottage-for-sale--jackie-mclean-1996',
         spotifyId: '2l9371opJ7LbsC80LLW8nQ',
         performer: 'Jackie McLean',

@@ -223,6 +223,18 @@ export const songs: Song[] = [
         note: 'Orchestra personnel: see jazzdisco.org session listing.',
         sources: ['https://www.jazzdisco.org/jimmy-smith/discography/'],
       },
+      {
+        id: 'blueberry-hill--charles-brown-1965',
+        spotifyId: '0vAvwZgexKGO3VOtmZjdAh',
+        performer: 'Charles Brown',
+        recorded: '1965',
+        dateIsRelease: true,
+        originalRelease: 'Mainstream 56035 LP, 1965',
+        genre: 'Rhythm and blues',
+        style: 'R&B ballad treatment for Mainstream',
+        note: 'No session date; dated by Ballads My Way LP release (1965, per Mainstream discography). Spotify has it on the 1991 Boss of the Blues compilation (2:52, same as MusicBrainz 2:51).',
+        sources: ['https://www.bsnpubs.com/new/mainstream.pdf', 'https://en.wikipedia.org/wiki/Charles_Brown_(musician)'],
+      },
     ],
   },
 

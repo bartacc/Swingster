@@ -793,6 +793,18 @@ export const songs: Song[] = [
         note: 'No session date was found, so the release year is given (same treatment as the catalog’s existing Diane Schuur and B.B. King entry).',
         sources: ['https://en.wikipedia.org/wiki/Heart_to_Heart_(Diane_Schuur_and_B._B._King_album)', 'https://en.wikipedia.org/wiki/Diane_Schuur'],
       },
+      {
+        id: 'at-last--etta-james-1999',
+        spotifyId: '4DiGcf7Gi5A2cFE8FB1l4B',
+        performer: 'Etta James',
+        recorded: '1999',
+        dateIsRelease: true,
+        originalRelease: 'Private Music, 1999-06-28',
+        genre: 'Vocal jazz',
+        style: 'Slow remake of her 1960 hit in the jazz-ballad setting of The Heart of a Woman',
+        note: 'Later remake (4:40), different from the 1960 Argo single (2:59) already in the catalog. Dated by release year like the other Heart of a Woman tracks.',
+        sources: ['https://musicbrainz.org/release/cc50ebbc-b224-406e-aa31-54d860630891'],
+      },
     ],
   },
 

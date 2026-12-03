@@ -1793,6 +1793,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/pablo-records/discography-1987-present/'],
       },
       {
+        id: 'have-yourself-a-merry-little-christmas--etta-james-1998',
+        spotifyId: '07aXjW0L307xKgaw35mXqd',
+        performer: 'Etta James',
+        recorded: '1998',
+        dateIsRelease: true,
+        originalRelease: 'Private Music, 1998-10-13',
+        genre: 'Rhythm and blues',
+        style: 'Bluesy soul-jazz Christmas ballad with Etta James’s band (Private Music album)',
+        note: 'No session date found; album released 1998-10-13 (MusicBrainz), taken as recorded 1998. Spotify length 4:41 vs MB 4:2x-6:2x lengths agree within seconds.',
+        sources: ['https://musicbrainz.org/release/d8bde220-e3b2-4d89-8230-b542fd07bf66', 'https://en.wikipedia.org/wiki/Etta_James_discography'],
+      },
+      {
         id: 'have-yourself-a-merry-little-christmas--diana-krall-2005',
         spotifyId: '5S3iGo2eTRvLkIMYFWQQV2',
         performer: 'Diana Krall',

@@ -4313,3 +4313,82 @@ Left out:
 - Ain't Misbehavin', We'll Be Together Again, Just One More Chance, Music Maestro Please, Don't Worry 'Bout Me, I'll Always Be in Love With You (Spoon (Reprise)): not in catalog
 - Lover Come Back to Me, Do Nothin', Beginning to See the Light, Just A-Sittin' (alternate Spotify ids) ('Spoon (Collectables 2005)): duplicate Spotify copies of the same takes; the Fresh Sound ids were used
 
+## Etta James (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90
+- Notes: Follow-up pass. Sources: MusicBrainz release tracklists (12 Songs of Christmas, The Heart of a Woman, Come a Little Closer recording search), Wikipedia (Etta James discography, Tell Mama). Added six catalog Christmas songs from the 1998 Private Music album (dated by release, no session dates found), the 1999 At Last remake and the 1974 Chess St. Louis Blues. Misty and That's All/Be My Love rejected. Genre: Christmas album and St. Louis Blues as Rhythm and blues, At Last remake as Vocal jazz like the other Heart of a Woman tracks.
+- Added: 8 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| St. Louis Blues | St. Louis Blues | Chess, 1974 | 1974 | Rhythm and blues | `5VO7DVgGvlWaqD4HAIsrpV` | [1](https://musicbrainz.org/release-group/8f2a458d-9f68-3dd8-a79a-9a9555fc09db) |
+| The Christmas Song | The Christmas Song (Chestnuts Roasting On An Open Fire) | Private Music, 1998-10-13 | 1998 (release) | Rhythm and blues | `1ZQYSW7SF25RKogzXqf3tY` | [1](https://musicbrainz.org/release/d8bde220-e3b2-4d89-8230-b542fd07bf66) [2](https://en.wikipedia.org/wiki/Etta_James_discography) |
+| Winter Wonderland | Winter Wonderland | Private Music, 1998-10-13 | 1998 (release) | Rhythm and blues | `35O1WsDB5dudbGuidDcV05` | [1](https://musicbrainz.org/release/d8bde220-e3b2-4d89-8230-b542fd07bf66) [2](https://en.wikipedia.org/wiki/Etta_James_discography) |
+| White Christmas | White Christmas | Private Music, 1998-10-13 | 1998 (release) | Rhythm and blues | `6BzBCLFUzwVcis4YLbvq2v` | [1](https://musicbrainz.org/release/d8bde220-e3b2-4d89-8230-b542fd07bf66) [2](https://en.wikipedia.org/wiki/Etta_James_discography) |
+| Santa Claus Is Coming to Town | Santa Claus Is Coming To Town | Private Music, 1998-10-13 | 1998 (release) | Rhythm and blues | `7F4ofEQJIYuWsKSCZNfbbd` | [1](https://musicbrainz.org/release/d8bde220-e3b2-4d89-8230-b542fd07bf66) [2](https://en.wikipedia.org/wiki/Etta_James_discography) |
+| Have Yourself a Merry Little Christmas | Have Yourself A Merry Little Christmas | Private Music, 1998-10-13 | 1998 (release) | Rhythm and blues | `07aXjW0L307xKgaw35mXqd` | [1](https://musicbrainz.org/release/d8bde220-e3b2-4d89-8230-b542fd07bf66) [2](https://en.wikipedia.org/wiki/Etta_James_discography) |
+| Silent Night, Holy Night | Silent Night | Private Music, 1998-10-13 | 1998 (release) | Rhythm and blues | `40tvi2yrb54JijxTMeek01` | [1](https://musicbrainz.org/release/d8bde220-e3b2-4d89-8230-b542fd07bf66) [2](https://en.wikipedia.org/wiki/Etta_James_discography) |
+| At Last | At Last | Private Music, 1999-06-28 | 1999 | Vocal jazz | `4DiGcf7Gi5A2cFE8FB1l4B` | [1](https://musicbrainz.org/release/cc50ebbc-b224-406e-aa31-54d860630891) |
+
+Left out:
+
+- Misty (Tell Mama: The Complete Muscle Shoals Sessions (2001)): Spotify match exists (51um6xFoz1ZaUxuyabHXKX, 3:15) but the Muscle Shoals sessions span Aug 1967-Aug 1968 and no date for this track was found (undated)
+- That's All (Modern/Kent 1955-62): different song with the same title (Etta's own R&B number, 2:13), not Brandt/Haymes standard
+- Be My Love (?): no Etta James recording found in MusicBrainz
+- Christmas tracks not in catalog (Jingle Bells, Merry Christmas Baby, Little Drummer Boy, Joy to the World, O Holy Night) (12 Songs of Christmas): not in catalog
+
+## Charles Brown (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93
+- Notes: Follow-up pass. Mainstream label discography (bsnpubs PDF) gives Boss of the Blues (56007, 1964: Since I Fell for You, Days of Wine and Roses, More, My Secret/Silent Love) and Ballads My Way (56035, 1965: Blueberry Hill, Cottage for Sale, Don't Take Your Love from Me, Glory of Love). No session dates exist, so release years with dateIsRelease. Spotify has the 1991 Mainstream CD Boss of the Blues (compilation of both LPs) with lengths matching. Since I Fell for You/Blueberry Hill/Cottage for Sale/Silent Night added; the rest not on Spotify.
+- Added: 4 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Since I Fell for You | Since I Fell For You | Mainstream 56007 LP, 1964 | 1964 | Rhythm and blues | `5ssT98JOzudfzHfHD89zPC` | [1](https://www.bsnpubs.com/new/mainstream.pdf) [2](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) |
+| Silent Night, Holy Night | Silent Night | Bullseye Blues, 1994 | 1994 | Rhythm and blues | `4VIiTeQmZ5WZMQVhQMsITT` | [1](https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93) [2](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) |
+| Blueberry Hill | Blueberry Hill | Mainstream 56035 LP, 1965 | 1965 | Rhythm and blues | `0vAvwZgexKGO3VOtmZjdAh` | [1](https://www.bsnpubs.com/new/mainstream.pdf) [2](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) |
+| Cottage for Sale | Cottage For Sale | Mainstream 56035 LP, 1965 | 1965 | Rhythm and blues | `1aokG1YmoulSgie5G46zFW` | [1](https://www.bsnpubs.com/new/mainstream.pdf) [2](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) |
+
+Left out:
+
+- Days of Wine and Roses (Boss of the Blues, Mainstream 1964): no Spotify match (searched 1964)
+- More (Boss of the Blues, Mainstream 1964): no Spotify match (only More Than You Know)
+- Don't Take Your Love from Me (Ballads My Way, Mainstream 1965): no Spotify match
+- The Glory of Love (Ballads My Way, Mainstream 1965): not found on Spotify (query returned nothing)
+- My Silent Love (1964) (Boss of the Blues): Mainstream discography says "My Secret Love"; title uncertain, and the Spotify match is the 1940s Three Blazers side; not searched
+- Willow Weep for Me, Never Let Me Go, Gee Baby Ain't I Good to You, For You, P.S. I Love You, That Old Feeling, It Had to Be You, More Than You Know, I Cried for You etc. (1990s-2000s compilation copies) (various): undated compilation copies (some Three Blazers-era), not searched
+
+## Joe Williams (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/de09faf8-c78b-4c3a-9c0d-76b1de15f40e
+- Notes: Follow-up pass. Memories Ad-Lib re-checked on Spotify: still only a 2014 compilation copy of Dinah, so nothing added. jazzdisco.org has no leader page for Joe Williams and Wikipedia/other sources give no session dates for the 1960-65 Roulette/RCA albums, so none were searched. Nothing new added.
+- Added: 0 recordings
+
+Left out:
+
+- Dinah, Sometimes I'm Happy, Sweet Sue Just You, Ain't Misbehavin', All of Me, The One I Love, Memories of You, Honeysuckle Rose, If I Could Be with You, Baby Won't You Please Come Home (Memories Ad-Lib (Roulette, Oct 1958)): Spotify has no original album; re-searched Dinah: only the 2014 All Legacy Masters compilation (3:16) with no album credit
+- 1960-65 Roulette/RCA albums (Just the Blues, That Kind of Woman, Sentimental and Melancholy, Have a Good Time, Swingin' Night at Birdland, One Is a Lonesome Number, Me and the Blues) (Roulette/RCA): no session dates found (jazzdisco.org has no Joe Williams page; Wikipedia pages give release years only); not searched
+
+## Flip Phillips (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/6bd29ee5-9609-426c-b110-e77e75b12178
+- Notes: Follow-up pass. The Chiaroscuro catalog page for John & Joe (CR 199) gives a precise studio date (Downtown Sound, 23 Oct 1977) and personnel; five tracks matched Spotify by title and length. Other later albums (Concord A Real Swinger/A Sound Investment, Chiaroscuro Floating Jazz) lack session dates or Spotify copies, and JATP concert sides were not searched.
+- Added: 5 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Sweet Lorraine | Sweet Lorraine | Chiaroscuro CR 199, 1977 | 1977-10-23 | Mainstream jazz | `47JqbMIntKKZ3nKunNAcBl` | [1](https://chiaroscurojazz.org/catalog/john-joe/) [2](https://musicbrainz.org/artist/6bd29ee5-9609-426c-b110-e77e75b12178) |
+| Mood Indigo | Mood Indigo | Chiaroscuro CR 199, 1977 | 1977-10-23 | Mainstream jazz | `1q3D2nWqktEcEvTHSDqV92` | [1](https://chiaroscurojazz.org/catalog/john-joe/) [2](https://musicbrainz.org/artist/6bd29ee5-9609-426c-b110-e77e75b12178) |
+| Squeeze Me | Squeeze Me | Chiaroscuro CR 199, 1977 | 1977-10-23 | Mainstream jazz | `5OHTDX26woz1eycctlnuVm` | [1](https://chiaroscurojazz.org/catalog/john-joe/) [2](https://musicbrainz.org/artist/6bd29ee5-9609-426c-b110-e77e75b12178) |
+| If Dreams Come True | If Dreams Come True | Chiaroscuro CR 199, 1977 | 1977-10-23 | Mainstream jazz | `3xosej2dxlj6smBFjEBy85` | [1](https://chiaroscurojazz.org/catalog/john-joe/) [2](https://musicbrainz.org/artist/6bd29ee5-9609-426c-b110-e77e75b12178) |
+| Candy | Candy | Chiaroscuro CR 199, 1977 | 1977-10-23 | Mainstream jazz | `46jRyQ2D1JWQUy9H3Jr1EO` | [1](https://chiaroscurojazz.org/catalog/john-joe/) [2](https://musicbrainz.org/artist/6bd29ee5-9609-426c-b110-e77e75b12178) |
+
+Left out:
+
+- Cottontail (John & Joe) (Chiaroscuro CR 199, 1977-10-23): Spotify track 7DYGItzHHTHFMCa2dWZKxl is 7:45 vs 6:13 on the label listing; not the same take/edit
+- Cottontail, Poor Butterfly, I Want to Be Happy etc. (A Real Swinger, Concord 1988, recorded Penny Lane Studios May-June 1988) (Concord CJ-358): album not on Spotify (only Clef 1952-56 Cottontail copies and a 10:52 Poor Butterfly from At the Helm); tracklist unverified
+- Please Don't Talk About Me, Royal Garden Blues, All of Me, Lover Come Back to Me (John & Joe disc 2) (Floating Jazz Festival, SS Norway, 5-9 Nov 1995): live cruise-ship recordings; not on Spotify in searched album and not searched individually
+- Later Concord/Chiaroscuro/Floating Jazz albums (A Sound Investment 1987, Try a Little Tenderness 1992, At the Helm 1993, Swing Is the Thing 2000, 1963-65 and 1997 sets) (various): no session dates found; not searched
+- JATP concert sides (various): not searched (live, undated by catalog tune)
+
