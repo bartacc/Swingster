@@ -2,11 +2,13 @@
 // SPOTIFY_CLIENT_SECRET in .env); the secret never leaves this script.
 //
 //   npm run tracks:find   [-- <recordingId substring>]  search Spotify for recordings without a spotifyId
-//   npm run tracks:verify [-- 21-30]                    check every spotifyId (optionally only ranks 21-30)
+//   npm run tracks:verify [-- 21-30 | -- @ids.txt]      check every spotifyId (optionally only ranks 21-30,
+//                                                       or only the ids listed in ids.txt)
 //
 // Spotify's release_date is the date of the (re)issue on Spotify, not the recording date, so it's only
 // used as a sanity check: a track can't have been released before it was recorded.
 
+import { readFileSync } from 'node:fs';
 import { writeFile } from 'node:fs/promises';
 import { cachedTrack, clientCredentials, spotifyGet } from './spotify-throttle.mjs';
 import { songs } from '../src/data/songs.ts';
@@ -56,6 +58,28 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'my-romance--jimmy-smith-1993': 'Japanese release (ザ・マスターII); title in katakana.',
+  'a-child-is-born--jimmy-smith-1993': 'Japanese release (ザ・マスターII); title in katakana.',
+  'stormy-monday-blues--jimmy-smith-1993': 'Japanese release (ザ・マスターII); title in katakana.',
+  'how-high-the-moon--slim-gaillard-1959': "Spotify's 1958-01-01 album date is a placeholder; LP first released 1959 (MusicBrainz).",
+  'dont-blame-me--slim-gaillard-1959': "Spotify's 1958-01-01 album date is a placeholder; LP first released 1959 (MusicBrainz).",
+  'i-love-you--slim-gaillard-1959': "Spotify's 1958-01-01 album date is a placeholder; LP first released 1959 (MusicBrainz).",
+  'my-blue-heaven--slim-gaillard-1959': "Spotify's 1958-01-01 album date is a placeholder; LP first released 1959 (MusicBrainz).",
+  'embraceable-you--jimmy-witherspoon-1966': "Spotify's 1964-11-30 album date is a placeholder; Blues for Easy Livers was recorded 1965-66.",
+  'i-got-it-bad-and-that-aint-good--jimmy-witherspoon-1966': "Spotify's 1964-11-30 album date is a placeholder; Blues for Easy Livers was recorded 1965-66.",
+  'easy-living--jimmy-witherspoon-1966': "Spotify's 1964-11-30 album date is a placeholder; Blues for Easy Livers was recorded 1965-66.",
+  'blues-in-the-night--jimmy-witherspoon-1966': "Spotify's 1964-11-30 album date is a placeholder; Blues for Easy Livers was recorded 1965-66.",
+  'ps-i-love-you--jimmy-witherspoon-1966': "Spotify's 1964-11-30 album date is a placeholder; Blues for Easy Livers was recorded 1965-66.",
+  'lotus-blossom--jimmy-witherspoon-1966': "Spotify's 1964-11-30 album date is a placeholder; Blues for Easy Livers was recorded 1965-66.",
+  'travelin-light--jimmy-witherspoon-1966': "Spotify's 1964-11-30 album date is a placeholder; Blues for Easy Livers was recorded 1965-66.",
+  'aint-misbehavin--jay-mcshann-1978': 'Spotify dates The Big Apple Bash 1971; it was recorded 1978 and issued 1979 (Atlantic SD-8804).',
+  'georgia-on-my-mind--jay-mcshann-1978': 'Spotify dates The Big Apple Bash 1971; it was recorded 1978 and issued 1979 (Atlantic SD-8804).',
+  'in-the-still-of-the-night--shirley-scott-1963': "Spotify's 1962-11-25 date is a placeholder; Soul Shoutin' was recorded 1963-10-15.",
+  'serenata--shirley-scott-1963': "Spotify's 1962-11-25 date is a placeholder; Soul Shoutin' was recorded 1963-10-15.",
+  'secret-love--shirley-scott-1963': "Spotify's 1962-11-25 date is a placeholder; The Soul Is Willing was recorded 1963-01-10.",
+  'remember--shirley-scott-1963': "Spotify's 1962-11-25 date is a placeholder; The Soul Is Willing was recorded 1963-01-10.",
+  'its-you-or-no-one--gene-ammons-1951': "Spotify's 1950-01-01 album date is a placeholder; recorded 1951-05-03 (jazzdisco).",
+  'how-am-i-to-know--shirley-scott-1992': "Spotify's 1991-01-01 date is a placeholder; A Walkin' Thing was recorded 1992-11-17.",
   'goodbye--frank-sinatra-1958': 'Spelled "Good-Bye" on the album (1958 mono mix of the original master).',
   'i-wish-you-love--charles-trenet-1943': 'French original title "Que reste-t-il de nos amours ?".',
   'i-wish-you-love--lucienne-boyer-1944': 'French original title "Que reste-t-il de nos amours ?".',
@@ -150,11 +174,24 @@ const KNOWN_OK = {
   'confirmation--charlie-parker-1953': 'Spotify misdates the 1956 LP Now\'s the Time to 1952; title, artist and length fit the 1953 session.',
   'pennies-from-heaven--jj-johnson-1955':
     'Spotify dates the album to the 1954 10-inch LP; this 1955 track was added on the 12-inch edition.',
+  'sweet-sue-just-you--big-joe-turner-1958': 'Spotify titles it "Sweet Sue", without "Just You".',
+  'i-gotta-right-to-sing-the-blues--cooke-1959': 'Spotify spells it "I\'ve Got a Right to Sing the Blues".',
+  'taint-nobodys-business-if-i-do--cooke-1959': 'Spotify spells it "T\'aint Nobody\'s Bizness (If I Do)".',
+  'pinetops-boogie-woogie--lloyd-glenn-1952': 'Spotify spells it "Pine Top Boogie Woogie".',
 };
 // Other spellings Spotify uses for a whole tune's title (song id → title), checked like the catalog title.
 const TITLE_ALIASES = {
   'in-a-mellotone': 'In a Mellow Tone',
   cottontail: 'Cotton Tail',
+  'silent-night-holy-night': 'Silent Night',
+  'until-the-real-thing-comes-along': 'Till the Real Thing Comes Along',
+  '12th-street-rag': 'Twelfth Street Rag',
+  'someday-my-prince-will-come': 'Some Day My Prince Will Come',
+  'see-see-rider': 'C. C. Rider',
+  'how-long-how-long-blues': 'How Long',
+  'im-thru-with-love': 'Through with Love',
+  'im-confessin-that-i-love-you': 'Confessin',
+  'travelin-light': 'Travlin Light',
 };
 const mode = process.argv[2];
 const filter = process.argv[3];
@@ -184,7 +221,11 @@ if (mode === 'find') {
   const seen = new Map();
   const issues0 = [];
   const ids = new Set();
-  const [lo, hi] = (filter ?? '1-1000').split('-').map(Number);
+  // "@file" checks only the spotifyIds listed in that file (one per line), across all ranks.
+  const only = filter?.startsWith('@')
+    ? new Set(readFileSync(filter.slice(1), 'utf8').split(/\s+/).filter(Boolean))
+    : undefined;
+  const [lo, hi] = (only ? '1-100000' : (filter ?? '1-1000')).split('-').map(Number);
   const inRange = catalog.songs.filter((x) => x.rank >= lo && x.rank <= hi);
   // One request per track: Spotify answers the multi-track lookup (/tracks?ids=…) with 403 for this app.
   for (const song of inRange) {
@@ -195,6 +236,7 @@ if (mode === 'find') {
     for (const r of song.recordings) {
       if (ids.has(r.id)) issues0.push(`duplicate recording id ${r.id}`);
       ids.add(r.id);
+      if (only && !only.has(r.spotifyId)) continue;
       if (!r.spotifyId) {
         console.log(`MISSING  ${r.id}`);
         problems++;

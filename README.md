@@ -146,6 +146,12 @@ Every recording has a `genre`, which must be one of the `GENRES` listed in `src/
 - Today's swing-dance bands, which play 1920s–1940s style for Lindy hop and balboa dancers (Gordon Webster,
   Jonathan Stout and his Campus Five, Naomi & Her Handsome Devils and others), are Swing (modern), unless an
   arrangement is clearly in another genre, such as a Latin-rhythm one.
+- Small-band jump from the late 1930s to the mid-1950s (shuffle or boogie beat, riffing horns, shouted or
+  jive vocals: Louis Jordan and his Tympany Five, Roy Milton, Louis Prima with The Witnesses) is Jump blues.
+  Big-band jump stays Swing. R&B from about 1950 on that isn't jump (R&B ballads and vocal groups, B. B. King,
+  Earl Bostic's alto features, Etta James) is Rhythm and blues. A jazz-solo groove over organ or a funky
+  combo after 1955 is Soul jazz. Each recording is classified on its own, so Ray Charles appears under
+  Rhythm and blues, Soul jazz and Vocal jazz. See [`research/rhythm-and-blues-research.md`](research/rhythm-and-blues-research.md).
 - Afro-Cuban, mambo, bossa nova and other Latin-rhythm jazz is Latin jazz; bossa nova sung by a singer
   is Vocal jazz.
 - When a style names two genres ("Bebop / hard bop"), the first one wins.
