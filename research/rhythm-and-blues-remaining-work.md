@@ -24,7 +24,7 @@ was left out per artist. When an artist is complete, its leftover "not searched"
 
 ## Left to do
 
-1. **In progress:** a later pass on Lou Donaldson.
+1. **In progress:** later passes on Lou Donaldson and King Curtis.
 2. **The remaining further artists:** none beyond the in-progress batches; after them only the
    "Later passes worth doing" below remain.
 3. **Verify the newer Spotify ids** with `npm run tracks:verify` (everything added after the first 192
@@ -64,7 +64,7 @@ Estimate from the pace on 2026-11-30, with two Sonnet agents at a time:
 
 - Lou Donaldson: Argo/Cadet 1964-65, Cadillac Club 1970, 1971-76 and the Muse/Timeless/Milestone 1980-92 dates were
   not searched (dated catalog tunes, skipped to save tokens).
-- Stanley Turrentine: 1972-97 sessions and sideman dates not searched.
+- Stanley Turrentine: second pass done (13 added). Ray Brown's God Bless the Child (1995-96) is undated per track.
 - Hadda Brooks: her 1946-47 Modern standards (Why Was I Born, Always, I Can't Get Started, …) could be added if a
   Modern session discography with per-track dates turns up.
 - King Curtis: Atco, Everest, RCA and Capitol 1959-66 albums not searched (no session dates found).

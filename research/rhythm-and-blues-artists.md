@@ -4156,3 +4156,35 @@ Left out:
 - Stormy Weather (Verve V6-8635 (Blue Pyramid)): Verve Hodges/Davis albums not on Spotify PL (checked with Love You Madly search: zero results; earlier Hodges pass agrees)
 - Canadian Sunset (unissued until Organology Vol. 2 (Ocium, 2005)): Spotify has only the 2:38-2:41 Davis recording (One More Time/Midnight in Moscow), not the unissued ~6:00 1972 Vallauris take
 
+## Stanley Turrentine (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/51e0df97-1fe2-401c-ba92-9f854b7831c3
+- Notes: Follow-up to stanley-turrentine.json covering 1971-2001 from the jazzdisco.org discography (session dates, personnel) only; Wikipedia album pages not consulted to save tokens. Most CTI/Fantasy/Elektra output is originals or pop covers outside the catalog. Existing catalog entries were not re-added. Genres: 1980 orchestral Fantasy date as Mainstream jazz (not fusion-pop), organ dates Soul jazz, piano-trio/quintet dates Hard bop/Mainstream. Spotify run at the default daily cap (the SPOTIFY_DAILY_CAP override was refused by the permission system).
+- Added: 13 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Georgia on My Mind | Georgia On My Mind | Fantasy F-9604 (Tomorrow), 1980 | 1980 | Mainstream jazz | `5yEdCjmuweQsD90bnHB1Ze` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Misty | Misty - Live | Concord Jazz CJ-303, 1986 | 1985 | Mainstream jazz | `2kDnpPWvjqXIZT2oPIQXbe` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Things Ain’t What They Used to Be | Things Ain't What They Used To Be - Live | Concord Jazz CJ-303, 1986 | 1985 | Mainstream jazz | `46Zl4HYzZ0xcQ7HGKbViLH` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| You and the Night and the Music | You and the Night and the Music | Minor Music MM 801043, 1994 | 1994 (release) | Hard bop | `5FL2I4pGUSweZBKU2FQOEV` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| My Shining Hour | My Shining Hour | Minor Music MM 801043, 1994 | 1994 (release) | Hard bop | `59DbJIjUzSp5Uq25dSYZEa` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| A Child Is Born | A Child Is Born | Blue Note BT 85105 (Straight Ahead), 1985 | 1984-12-07 | Soul jazz | `2ol9kTKxx5XgGIIthcE3un` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| A Child Is Born | A Child Is Born - Live At Town Hall, New York/1985 | Blue Note BT 85115 (One Night With Blue Note Volume 3), 1985 | 1985-02-22 | Soul jazz | `3j1opJRMQoDEWjCgduail9` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| You’re My Everything | You're My Everything | Minor Music MM 801043, 1994 | 1994 (release) | Hard bop | `2CrZj6vETMd88j5Y1O8PzQ` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| The Lamp Is Low | The Lamp Is Low | Fantasy F-9604 (Tomorrow), 1980 | 1980 | Mainstream jazz | `1A4htkydaCjad7flQ6sIe4` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| On the Trail | On the Trail | Minor Music MM 801043, 1994 | 1994 (release) | Hard bop | `2yv4nfuXCDNX1C7gvSLnnF` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Jordu | Jordu | Fantasy F-9604 (Tomorrow), 1980 | 1980 | Mainstream jazz | `01kCMqv4aGD8qVSyFTfN3W` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Impressions | Impressions | MusicMasters 01612-65124-2, 1995 | 1995 (release) | Hard bop | `0UVEoxfs4OFp5uHF4s3ZDy` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Yours Is My Heart Alone | Yours Is My Heart Alone - Live | Concord Jazz CJ-303, 1986 | 1985 | Mainstream jazz | `00oECl0Nk8Tz3ooP4iKLnf` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+
+Left out:
+
+- The More I See You (CTI 6017, Cherry sessions, 1972-05): no Spotify match (2 searches)
+- Billie's Bounce (Oscar Brown Jr. feat. Turrentine, 1998): no Spotify match; date only 'released 1998'
+- God Bless The Child (Ray Brown Trio with Sax Players, Telarc): not searched: sessions span Nov 1995 and Feb 1996, track date unknown; Turrentine one of several guests
+- Lover Man / It Don't Mean A Thing / You Don't Know What Love Is (Select Live Saxophone Workshop, 1989-07-29): not searched: multi-saxophonist all-star date, Turrentine not leader/co-billed, Spotify unlikely
+- At Last (Lou Rawls), Is You Is Or Is You Ain't My Baby (Diana Krall 1994), How Deep Is The Ocean (Marlena Shaw 1997), In The Wee Small Hours (Annette Lowman), Maybe/How Long/Jumpin' With Symphony Sid/I Ain't Got Nothin' But The Blues (Georgie Fame 2001), Ain't Misbehavin' (Jimmy Smith 1982), God Bless The Child (CTI All-Stars 1972, Esther Phillips): sideman dates where Turrentine is not co-billed; not searched
+- Misty/Things Ain't/Yours Is My Heart Alone/Impressions 1990 etc. (Jimmy Smith 1990): already in catalog
+- More (1971), Cherry (1972), Sugar-era CTI, Fantasy/Elektra 1974-82 originals and pop covers, Blue Note 1986-89, MusicMasters/Concord originals: not in catalog or already in catalog (More); 'Pieces Of Dreams', 'Sugar', 'Walkin''/'Birdland'/'On A Misty Night' are different songs from catalog tunes with similar names (Dream, Sugar (That Sugar Baby O' Mine), Lullaby of Birdland)
+
