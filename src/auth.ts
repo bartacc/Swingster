@@ -9,7 +9,8 @@ const SCOPES = [
   'streaming', // Web Playback SDK
   'user-read-email', // required by the SDK
   'user-read-private', // required by the SDK (Premium check)
-  'user-modify-playback-state', // start a track on our SDK device
+  'user-modify-playback-state', // start a track on our SDK device, or control a Spotify Connect device
+  'user-read-playback-state', // list Spotify Connect devices and follow their playback (remote mode)
 ];
 
 const TOKEN_KEY = 'swingster.token';
@@ -20,6 +21,8 @@ interface StoredToken {
   access_token: string;
   refresh_token: string;
   expires_at: number; // epoch ms
+  /** Space-separated scopes Spotify granted (missing on logins from before it was stored). */
+  scope?: string;
 }
 
 export function hasClientId(): boolean {
@@ -64,11 +67,15 @@ export function logout(): void {
   localStorage.removeItem(TOKEN_KEY);
 }
 
-function saveToken(json: { access_token: string; refresh_token?: string; expires_in: number }, previousRefresh?: string): StoredToken {
+function saveToken(
+  json: { access_token: string; refresh_token?: string; expires_in: number; scope?: string },
+  previous?: StoredToken,
+): StoredToken {
   const token: StoredToken = {
     access_token: json.access_token,
-    refresh_token: json.refresh_token ?? previousRefresh ?? '',
+    refresh_token: json.refresh_token ?? previous?.refresh_token ?? '',
     expires_at: Date.now() + json.expires_in * 1000,
+    scope: json.scope ?? previous?.scope,
   };
   localStorage.setItem(TOKEN_KEY, JSON.stringify(token));
   return token;
@@ -119,6 +126,11 @@ export function isLoggedIn(): boolean {
   return readToken() !== null;
 }
 
+/** Did the current login grant this scope? Logins from before Swingster asked for it didn't. */
+export function hasScope(scope: string): boolean {
+  return readToken()?.scope?.split(' ').includes(scope) ?? false;
+}
+
 /** Returns a valid access token, refreshing it when it's about to expire. */
 export async function getAccessToken(): Promise<string> {
   const token = readToken();
@@ -127,7 +139,7 @@ export async function getAccessToken(): Promise<string> {
   try {
     const refreshed = saveToken(
       await tokenRequest({ grant_type: 'refresh_token', refresh_token: token.refresh_token }),
-      token.refresh_token,
+      token,
     );
     return refreshed.access_token;
   } catch (e) {

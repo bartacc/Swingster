@@ -40,7 +40,20 @@ Open <http://127.0.0.1:5173>, click **Connect Spotify**, then **Drop the needle*
 Keyboard: `Space` play/pause · `R` reveal · `N` next tune and `I` more about the tune & band (after reveal).
 
 Dev-only layout preview without Spotify: `http://127.0.0.1:5173/?preview&song=caravan&rec=0&reveal`,
-or `http://127.0.0.1:5173/?preview=start` for the start screen with the genre and year pickers.
+or `http://127.0.0.1:5173/?preview=start` for the start screen with the genre and year pickers,
+or `http://127.0.0.1:5173/?preview=devices` for the remote mode's device screen with made-up devices.
+
+### iPhone and iPad: remote mode
+
+The Web Playback SDK needs Widevine DRM, and no browser on iPhone or iPad has it (they all run Safari's engine,
+which only has Apple's FairPlay). In a browser without Widevine, Swingster switches to **remote mode**: it plays
+through the Spotify app on the phone, or any other Spotify Connect device (a computer running Spotify, a speaker),
+and works as the remote. Open the Spotify app and play anything for a second so it shows up, then pick it on the
+device screen. Be aware that the Spotify app shows each tune's name and cover, on the lock screen too.
+
+Remote mode needs the `user-read-playback-state` permission, so a login from before it existed is asked to connect
+Spotify again. Add `?remote` to the address to use remote mode in a browser that could play by itself
+(`?remote=0` turns it off again for the tab).
 
 ### Hosting on GitHub Pages
 
