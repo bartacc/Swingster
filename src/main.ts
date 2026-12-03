@@ -1,14 +1,21 @@
 import './style.css';
-import { handleCallback, hasClientId, isLoggedIn, login, logout } from './auth';
+import { handleCallback, hasClientId, hasScope, isLoggedIn, login, logout } from './auth';
 import { formatDate, genreStats, isPlayable, recordingYear, Session, songs, yearBounds, type Pick } from './catalog';
 import { iconImg } from './icons';
 import { parseLineup } from './lineup';
-import { SwingPlayer, type PlaybackInfo } from './player';
+import { DeviceGoneError, hasWidevine, listDevices, RemotePlayer, SwingPlayer, type Device, type PlaybackInfo, type Player } from './player';
 import { contrast, extractPalette, fetchCover, type Palette } from './theme';
 
 const app = document.querySelector<HTMLDivElement>('#app')!;
 const session = new Session();
-const player = new SwingPlayer();
+/** Plays in this tab, or (remote mode) on a Spotify app or speaker; chosen in boot(). */
+let player: Player = new SwingPlayer();
+/** This browser has no Widevine, so it can't play Spotify itself (every browser on iPhone and iPad). */
+let noDrm = false;
+/** `?remote` forces remote mode in a browser that could play itself, e.g. to play through the desktop app. */
+const REMOTE_KEY = 'swingster.remote';
+/** The Spotify Connect device picked last, chosen again automatically while Spotify still lists it. */
+const DEVICE_KEY = 'swingster.device';
 
 let current: Pick | null = null;
 let revealed = false;
@@ -148,16 +155,24 @@ function pack(cover: string | null, small = false): string {
   return `<div class="pack ${small ? 'small' : ''}" aria-hidden="true"><div class="disc" id="disc"><div class="label">${label}</div></div>${front}</div>`;
 }
 
-function showError(msg: string): void {
+/** `chooseDevice`: in remote mode, offer the device screen (the device went to sleep or vanished). */
+function showError(msg: string, chooseDevice = false): void {
   const el = document.querySelector('#error');
+  const deviceBtn = chooseDevice ? ' <button class="link-btn" id="error-device">Choose a device</button>' : '';
   if (el) {
-    el.textContent = msg;
+    el.innerHTML = esc(msg) + deviceBtn;
     el.removeAttribute('hidden');
   } else {
-    shell(`<div class="panel center"><h1 class="display">Hmm.</h1><p class="error">${esc(msg)}</p>
+    shell(`<div class="panel center"><h1 class="display">Hmm.</h1><p class="error">${esc(msg)}${deviceBtn}</p>
       <button class="big" id="retry">Try again</button></div>`);
     document.querySelector('#retry')!.addEventListener('click', () => location.reload());
   }
+  document.querySelector('#error-device')?.addEventListener('click', () => deviceScreen());
+}
+
+/** Errors from the play/pause/seek controls; in remote mode the device may have gone to sleep. */
+function controlError(e: unknown): void {
+  showError((e as Error).message, e instanceof DeviceGoneError);
 }
 
 // ---------- screens ----------
@@ -176,16 +191,88 @@ function setupScreen(): void {
     </div>`);
 }
 
-function loginScreen(): void {
+/** `again`: logged in, but from before Swingster asked for the permission remote mode needs. */
+function loginScreen(again = false): void {
   shell(`
     <div class="panel center">
       ${pack(null, true)}
       <h1 class="display">Name that standard.</h1>
       <p class="lede">A random jazz standard starts playing. No title, no artist, no hints. Listen, guess, then reveal the story behind the recording.</p>
+      ${
+        again
+          ? '<p>This browser can’t play Spotify itself, so Swingster will play through your Spotify app instead. Connect Spotify once more to let it see your devices.</p>'
+          : ''
+      }
       <button class="big" id="login">Connect Spotify</button>
       <p class="fine">Requires Spotify Premium. ${songs.length} standards · ${genreStats().reduce((n, g) => n + g.recordings, 0)} recordings.</p>
     </div>`);
   document.querySelector('#login')!.addEventListener('click', () => login());
+}
+
+function deviceLabel(d: Device): string {
+  const type = d.type === 'Smartphone' ? 'phone' : d.type === 'Computer' ? 'computer' : d.type.toLowerCase();
+  return `<span class="device-name">${esc(d.name)}</span><span class="device-type">${esc(type)}${d.is_active ? ' · active' : ''}</span>`;
+}
+
+/**
+ * Remote mode: pick the Spotify app or speaker to play on. With `auto`, the device picked last time is chosen
+ * straight away when Spotify still lists it.
+ */
+async function deviceScreen(auto = false, fetchDevices = listDevices): Promise<void> {
+  const remote = player as RemotePlayer;
+  await player.pause().catch(() => {});
+  shell(`
+    <div class="panel center">
+      <h1 class="display">Where should it play?</h1>
+      <p class="lede">${
+        noDrm
+          ? 'This browser can’t play Spotify itself: it has no Widevine DRM, like every browser on iPhone and iPad. '
+          : ''
+      }Swingster can play the tunes through a Spotify app or speaker and be the remote.</p>
+      <ol class="steps">
+        <li>Open the Spotify app on this phone, or on the computer or speaker you want to hear it on.</li>
+        <li>On a phone, play any song for a second so the app stays awake, then come back here.</li>
+        <li>Pick it below. Not listed? Tap Refresh.</li>
+      </ol>
+      <p class="warn"><b>Spoiler alert:</b> the Spotify app shows each tune’s name and cover, on the lock screen too.
+        Put the phone face down, or play through a speaker.</p>
+      <div class="devices" id="devices"><p class="fine">Looking for your devices…</p></div>
+      <button class="more" id="refresh">Refresh</button>
+      <p class="error" id="error" hidden></p>
+    </div>`);
+  renderTopRight();
+  const listEl = document.querySelector<HTMLElement>('#devices')!;
+  const choose = (d: Device) => {
+    remote.useDevice(d);
+    localStorage.setItem(DEVICE_KEY, d.id);
+    if (!current) return startScreen();
+    // Back to the tune that was playing, now on the new device (from the start: Spotify can't hand over a
+    // single-track play reliably).
+    playingScreen();
+    player.play(current.recording.spotifyId).catch(controlError);
+  };
+  const load = async () => {
+    listEl.setAttribute('aria-busy', 'true');
+    try {
+      const devices = (await fetchDevices()).sort((a, b) => Number(b.is_active) - Number(a.is_active));
+      const last = devices.find((d) => d.id === localStorage.getItem(DEVICE_KEY));
+      if (auto && last) return choose(last);
+      auto = false;
+      listEl.innerHTML = devices.length
+        ? devices.map((d, i) => `<button class="device" data-i="${i}">${deviceLabel(d)}</button>`).join('')
+        : '<p class="fine">No Spotify devices found yet. Open the Spotify app, play something, then tap Refresh.</p>';
+      listEl.querySelectorAll<HTMLButtonElement>('.device').forEach((b) =>
+        b.addEventListener('click', () => choose(devices[Number(b.dataset.i)])),
+      );
+    } catch (e) {
+      listEl.innerHTML = '';
+      showError((e as Error).message);
+    } finally {
+      listEl.removeAttribute('aria-busy');
+    }
+  };
+  document.querySelector('#refresh')!.addEventListener('click', load);
+  await load();
 }
 
 function genrePicker(): string {
@@ -344,10 +431,16 @@ function doneScreen(): void {
 function renderTopRight(): void {
   const el = document.querySelector('#top-right');
   if (!el) return;
-  el.innerHTML = `<span class="counter">${session.playedSelectedCount} / ${session.totalCount} heard</span>
+  const remote = player instanceof RemotePlayer ? player : null;
+  el.innerHTML = `${
+    remote?.deviceId
+      ? `<button class="link-btn" id="device" title="Playing on ${esc(remote.deviceName)}. Choose where the music plays">♪ ${esc(remote.deviceName)}</button>`
+      : ''
+  }<span class="counter">${session.playedSelectedCount} / ${session.totalCount} heard</span>
     <button class="link-btn" id="reset-session" ${session.playedCount === 0 ? 'disabled' : ''}
       title="Forget which recordings you've heard and start a fresh session">Reset session</button>
     <button class="link-btn" id="logout">Log out</button>`;
+  el.querySelector('#device')?.addEventListener('click', () => deviceScreen());
   el.querySelector('#reset-session')!.addEventListener('click', resetSession);
   el.querySelector('#logout')!.addEventListener('click', async () => {
     await player.pause().catch(() => {});
@@ -380,7 +473,8 @@ function playingScreen(): void {
     <div class="transport">
       <button class="round" id="toggle" aria-label="Play/pause"></button>
       <input type="range" id="seek" class="seek" min="0" max="1000" value="0" aria-label="Seek" />
-      <input type="range" id="volume" class="volume" min="0" max="100" value="80" aria-label="Volume" />
+      <input type="range" id="volume" class="volume" min="0" max="100" value="${Math.round(player.volume * 100)}" aria-label="Volume"
+        ${player.supportsVolume ? '' : 'hidden'} />
       <div class="times"><span id="pos">0:00</span><span id="dur">0:00</span></div>
     </div>
     <p class="error" id="error" hidden></p>`;
@@ -439,7 +533,7 @@ function playingScreen(): void {
   const seek = document.querySelector<HTMLInputElement>('#seek')!;
   seek.addEventListener('change', () => {
     const info = player.info();
-    player.seek((Number(seek.value) / 1000) * info.duration);
+    player.seek((Number(seek.value) / 1000) * info.duration).catch(controlError);
   });
   const vol = document.querySelector<HTMLInputElement>('#volume')!;
   vol.addEventListener('input', () => player.setVolume(Number(vol.value) / 100));
@@ -568,7 +662,7 @@ function togglePlay(): void {
   if (preview) {
     previewPaused = !previewPaused;
     updateTransport(playbackInfo());
-  } else player.togglePlay();
+  } else player.togglePlay().catch(controlError);
 }
 
 async function resetSession(): Promise<void> {
@@ -618,7 +712,7 @@ async function nextTune(): Promise<void> {
     }
     showError('Spotify could not play several recordings in a row. Check your connection and try again.');
   } catch (e) {
-    showError((e as Error).message);
+    controlError(e);
   } finally {
     busy = false;
   }
@@ -649,7 +743,15 @@ async function boot(): Promise<void> {
   document.title = 'Swingster';
   // Dev-only layout preview without Spotify: /?preview (optionally &song=<id>&rec=<n>&reveal), or /?preview=start
   const params = new URLSearchParams(location.search);
+  if (params.has('remote')) sessionStorage.setItem(REMOTE_KEY, params.get('remote') === '0' ? '0' : '1');
   if (import.meta.env.DEV && params.get('preview') === 'start') return startScreen();
+  if (import.meta.env.DEV && params.get('preview') === 'devices') {
+    player = new RemotePlayer();
+    noDrm = true;
+    const fake = (id: string, name: string, type: string, is_active = false): Device =>
+      ({ id, name, type, is_active, supports_volume: false, volume_percent: null });
+    return deviceScreen(false, async () => [fake('a', 'Kitchen speaker', 'Speaker'), fake('b', 'iPhone', 'Smartphone', true), fake('c', 'MacBook Pro', 'Computer')]);
+  }
   if (import.meta.env.DEV && params.has('preview')) {
     preview = true;
     // A tune with no playable recording yet falls back to a random pick instead of crashing.
@@ -664,6 +766,15 @@ async function boot(): Promise<void> {
   const err = await handleCallback();
   if (err) return showError(err);
   if (!isLoggedIn()) return loginScreen();
+
+  noDrm = !(await hasWidevine());
+  if (noDrm || sessionStorage.getItem(REMOTE_KEY) === '1') {
+    if (!hasScope('user-read-playback-state')) return loginScreen(true);
+    player = new RemotePlayer();
+    player.onChange(updateTransport);
+    setInterval(() => current && updateTransport(player.info()), 500);
+    return deviceScreen(true);
+  }
 
   shell(`<div class="panel center">${pack(null, true)}<p>Warming up the turntable…</p></div>`);
   player.onChange(updateTransport);
