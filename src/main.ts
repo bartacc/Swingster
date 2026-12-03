@@ -127,6 +127,8 @@ function shell(inner: string, fit = false): void {
       Song facts from <a href="https://www.jazzstandards.com/" target="_blank" rel="noopener">JazzStandards.com</a>.
       Playback by Spotify.
     </footer>`;
+  // Every screen starts at the top, not where the previous one was scrolled to.
+  window.scrollTo(0, 0);
 }
 
 /** The blank record label: a band across it, the name, a ring of small text and a big "?". */
