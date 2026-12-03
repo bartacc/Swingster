@@ -24,7 +24,11 @@ a { color: var(--c-accent); }
 #app { max-width: 1040px; margin: 0 auto; padding: 0 24px; min-height: 100vh; display: flex; flex-direction: column; }
 /* The playing screen fits the window exactly and never scrolls. */
 .fit, .fit body { height: 100%; overflow: hidden; }
-.fit #app { height: 100svh; min-height: 0; }
+/* Pinned to the viewport rather than sized with svh: phone browsers keep a scroll offset carried over from
+   the (scrolling) start screen and move their toolbars, which pushed the header off the top. If the deck is
+   taller than a small phone's screen, the stage scrolls under the header instead of the page. */
+.fit #app { position: fixed; inset: 0; margin: 0 auto; height: auto; min-height: 0; }
+.fit .stage { overflow-y: auto; overscroll-behavior: contain; }
 
 .top { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; gap: 12px; }
 .brand { font: 400 22px/1 'Archivo Black', sans-serif; letter-spacing: -0.02em; display: flex; align-items: center; gap: 10px; }
