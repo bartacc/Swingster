@@ -24,7 +24,7 @@ was left out per artist. When an artist is complete, its leftover "not searched"
 
 ## Left to do
 
-1. **In progress:** later passes on Jimmy Witherspoon, and on Etta James, Charles Brown, Joe Williams and Flip Phillips.
+1. **In progress:** later passes on Etta James, Charles Brown, Joe Williams and Flip Phillips.
 2. **The remaining further artists:** none beyond the in-progress batches; after them only the
    "Later passes worth doing" below remain.
 3. **Verify the newer Spotify ids** with `npm run tracks:verify` (everything added after the first 192
@@ -69,7 +69,8 @@ Estimate from the pace on 2026-11-30, with two Sonnet agents at a time:
   Modern session discography with per-track dates turns up.
 - King Curtis: second pass done (13 added). Watermelon Man (Capitol 1964), 12th Street Twist and the 1966 live
   Small's Paradise / Village Gate titles remain undated or unconfirmed.
-- Jimmy Witherspoon: Monterey 1959, World Pacific 1956, Reprise 1961-62 and Verve 1966-68 not checked.
+- Jimmy Witherspoon: second pass done (10 added). The 1967 Jazz Workshop titles with Ben Webster are dated but not
+  on Spotify; the Crown and Spoon Sings 'n' Swings sets are undated.
 - Pete Johnson: the 1954 "St. Louis Parties" tracks are dated by year only (sessions 1954-07-30 and 08-01).
 - Etta James: the 1998 Christmas album, That's All, Be My Love, Misty, St. Louis Blues (1974) and the 1999 At Last
   remake were skipped. Charles Brown: Since I Fell for You and Blueberry Hill not searched.

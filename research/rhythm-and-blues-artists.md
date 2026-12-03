@@ -4277,3 +4277,39 @@ Left out:
 - The Masquerade Is Over (Milestone 1990-12) (Play the Right Thing): no Spotify match for the 1990 album (only 1958 and 1970 live takes)
 - Other 1964-92 repertoire (Possum Head, Cole Slaw, Ha' Mercy, Pot Belly, Caterpillar, Sanford and Son, etc.) (various): not in catalog
 
+## Jimmy Witherspoon (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/1eaf1688-4f52-49e8-98bc-743828fe3e7e
+- Notes: Follow-up to the first pass. Checked MusicBrainz track lists for Singin' the Blues, At the Monterey Jazz Festival, 'Spoon, Hey Mrs. Jones, Roots, Sings the Blues (Crown), Spoon Sings 'n' Swings, The Blues Is Now and Blues for Easy Livers, plus jazzdisco's Atlantic, Prestige and Verve (8800 series, 45s) pages and the Fresh Sound Spoon + Hey Mrs. Jones liner notes for session dates. Monterey 1959 and Singin' the Blues contain no catalog tunes. The 1959-12 Renaissance live album (existing entries with Mulligan and Webster) is already covered. Added 'Spoon (Dec 1959, Reprise 1961, Vocal jazz as with the other studio-orchestra standards), Hey Mrs. Jones (1961), the remaining catalog tune on Blues for Easy Livers (Travelin' Light, dated like the existing entries), and four Wilbur De Paris Atlantic 1956 sides (Mainstream jazz, matching the other Webster/Mulligan blues-and-jazz entries). Genre judgement calls: Wilbur De Paris sides as Mainstream jazz rather than Early jazz. Gaps: Verve 1967 Jazz Workshop set not on Spotify; Crown Sings the Blues sessions undated; the Spoon Sings 'n' Swings live set undated.
+- Added: 10 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| St. Louis Blues | St. Louis Blues | Atlantic 1261, 1957 | 1956-10-23 | Mainstream jazz | `5laYoGDY7aVs3cPiCQYpwF` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1200-series/) |
+| Lover Come Back to Me | Lover Come Back to Me | Reprise R9-2008, 1961 | 1959-12 | Vocal jazz | `2hZnYk1732gsnD2bByCTep` | [1](https://www.freshsoundrecords.com/jimmy-witherspoon-albums/6251-spoon-hey-mrs-jones-2-lps-on-1-cd.html) |
+| Do Nothin’ Till You Hear from Me | Do Nothin' Till You Hear from Me | Reprise R9-2008, 1961 | 1959-12 | Vocal jazz | `4TWvS0VySl3FwPJFzBgM8n` | [1](https://www.freshsoundrecords.com/jimmy-witherspoon-albums/6251-spoon-hey-mrs-jones-2-lps-on-1-cd.html) |
+| I’m Beginning to See the Light | I'm Beginning to See the Light | Reprise R9-2008, 1961 | 1959-12 | Vocal jazz | `7n3SgQPLJlnxflFnXQ5Dff` | [1](https://www.freshsoundrecords.com/jimmy-witherspoon-albums/6251-spoon-hey-mrs-jones-2-lps-on-1-cd.html) |
+| The Masquerade Is Over | The Masquerade Is Over | Reprise RS-6012, 1961 | 1961 | Vocal jazz | `6AxWlN7vbx0gRiS6QagLgm` | [1](https://www.freshsoundrecords.com/jimmy-witherspoon-albums/6251-spoon-hey-mrs-jones-2-lps-on-1-cd.html) |
+| Trouble in Mind | Trouble in Mind | Atlantic 1261, 1957 | 1956-11-19 | Mainstream jazz | `2JYXEQmMhVouEtxXvxXdk3` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1200-series/) |
+| Travelin’ Light | Trav'lin' Light | Prestige PRLP 7475, 1967 | 1966 (release) | Vocal jazz | `0yh2P7XCwsD7XjAsPWxKjB` | [1](https://www.jazzdisco.org/prestige-records/catalog-7400-series/) [2](https://en.wikipedia.org/wiki/Blues_for_Easy_Livers) |
+| Just A-Sittin’ and A-Rockin’ | Just a Sittin' and a Rockin' | Reprise R9-2008, 1961 | 1959-12 | Vocal jazz | `0gwVROamUoqwt5ga1TSW87` | [1](https://www.freshsoundrecords.com/jimmy-witherspoon-albums/6251-spoon-hey-mrs-jones-2-lps-on-1-cd.html) |
+| See See Rider | See See Rider | Atlantic 1261, 1957 | 1956-11-19 | Mainstream jazz | `2z7bmKLwvY1v7VuUYDtAjY` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1200-series/) |
+| Careless Love | Careless Love | Atlantic 1261, 1957 | 1956-11-19 | Mainstream jazz | `22qGPbCyyGUEGqPWbmftZG` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1200-series/) |
+
+Left out:
+
+- Lotus Blossom (Wilbur De Paris session, 1956-11-19) (Atlantic 1261): Spotify has it (3:57-4:00) but the tune is almost certainly the De Paris band's own number, not Strayhorn's 1947 'Lotus Blossom'; composer not confirmed, so left out
+- Every Day I Have the Blues / See See Rider / How Long, How Long Blues / St. Louis Blues (Jazz Workshop, San Francisco, 1967, with Ben Webster) (Verve V6-8835 'Previously Unreleased Recordings' (1973)): dated 1967 by jazzdisco, but not found on Spotify (searched Every Day and See See Rider; no result)
+- How Long, How Long Blues (Verve 1967) (Verve 1973): not searched further after the first Spotify query returned only the Wilbur De Paris 'How Long Blues' (a different song) and others; no Verve track
+- St. Louis Blues / Kansas City / Trouble in Mind / Send Me Someone to Love / Lotus Blossom on Spoon Sings 'n' Swings (1966) (UK live album with Dick Morrissey's quartet (MusicBrainz 1966)): live, undated beyond c. 1965-66; no session date found
+- Stormy Monday Blues (Sings the Blues (Crown CLP-5192, 1960)): Modern session only dated 'tail end of the 50s' (Ace notes); no session date found
+- Gee Baby, Ain't I Good to You (Modern/Crown Sings the Blues sessions) (Ace CDCHD 896): undated Modern session, same problem
+- Gee Baby, Ain't I Good to You; Until the Real Thing Comes Along (Goin' to Kansas City Blues (RCA, 1957)): same 1957-12-05 McShann session already in the catalog
+- Confessin' the Blues (Roots (Reprise, 1962)): Jay McShann's blues, not 'I'm Confessin' That I Love You'
+- Nobody Knows You When You're Down and Out (Roots (Reprise, 1962)): 1964 version already in catalog
+- Good Rockin' Tonight, Big Fine Girl, Ain't Nobody's Business, No Rollin' Blues, When I Been Drinkin' (At the Monterey Jazz Festival (HiFi Jazz, 1959-10-02)): none in catalog (whole Monterey set checked: no catalog tunes)
+- Singin' the Blues (World Pacific / Rip, 1956-58) tracks (World Pacific WP-1252): no catalog tunes (S.K. Blues, Spoon's Blues, Good Rockin' Tonight etc.)
+- The Blues Is Now (Verve, 1967-06-01) and Hey, Mrs. Jones other tracks (Verve V6-5030X / Reprise RS-6012): no catalog tunes except The Masquerade Is Over (added)
+- Ain't Misbehavin', We'll Be Together Again, Just One More Chance, Music Maestro Please, Don't Worry 'Bout Me, I'll Always Be in Love With You (Spoon (Reprise)): not in catalog
+- Lover Come Back to Me, Do Nothin', Beginning to See the Light, Just A-Sittin' (alternate Spotify ids) ('Spoon (Collectables 2005)): duplicate Spotify copies of the same takes; the Fresh Sound ids were used
+
