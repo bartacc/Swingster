@@ -4221,3 +4221,59 @@ Left out:
 - Other Atlantic/Atco sessions 1958-66 (Peter Gunn, Heavenly Blues, Honeydripper, Soul Twist, Spanish Harlem, Dancing in the Street, etc.): not in catalog
 - Capitol Country Soul (1962) and Plays Sam Cooke (1965) tracks: no catalog tunes identified / no session dates
 
+## Lou Donaldson (follow-up pass) (follow-up pass)
+
+- Notes: Follow-up to lou-donaldson.json, covering Argo/Cadet 1964-65, Cadillac Club 1970, Blue Note 1972-73 and Timeless/Milestone 1981-92. Dates and personnel from jazzdisco.org's Lou Donaldson discography (fetched earlier in work-donaldson-quebec/ld.txt). Existing catalog entries checked first with existing-for.mts; none re-added. Where a Spotify album was a differently titled reissue (Timeless 'Forgotten Man' 1981 Milan session) it is noted. Only exact-session matches by album/track length were added; the Muse 1981/1982 albums, Cotillion 1976 and Tokyo 1980 were not found or not in scope.
+- Added: 27 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Summertime | Summertime - Live At Bon Ton Club, Buffalo/1965 | Cadet LPS-842, 1970 | 1965-08 | Soul jazz | `578yQ1aCYLiP0LcygRtNZ0` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Summertime | Summertime - Live | Timeless SJP 202, 1986 | 1984-01 | Hard bop | `0MjGRobFILE4v7Ej6WKRn2` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Stella by Starlight | Stella By Starlight | Blue Note BN-LA024-F, 1973 | 1972-12-11 | Soul jazz | `7MTKx64gIP3kIXakJCKcaB` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Stella by Starlight | Stella By Starlight - Live | Timeless SJP 202, 1986 | 1984-01 | Hard bop | `6DBhvg7A7X71k73Dg6DC9m` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Laura | Laura | Argo LP-734, 1964 | 1964 | Soul jazz | `3rwy6VeN1iJ0uwVAzZxe4A` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Laura | Laura - Live At The Cadillac Club/1970 | Blue Note B1-31876, 1995 | 1970-11-07 | Soul jazz | `3zG1mx2AWScY0u7tHP08fq` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Don’t Blame Me | Don't Blame Me | Timeless SJP 153, 1982 | 1981-07-02 | Hard bop | `2alJMR3iV5cRj4MZro6X9S` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Pennies from Heaven | Pennies From Heaven | Milestone MCD-9198-2, 1992 | 1992-04 | Soul jazz | `5e9NwqrGdj586upwCHmhPt` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Star Eyes | Star Eyes - Live | Timeless SJP 202, 1986 | 1984-01 | Hard bop | `7lKEh7hBvXbGtwrj5lOhPa` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Exactly Like You | Exactly Like You | Timeless SJP 153, 1982 | 1981-07-02 | Hard bop | `1LfzIVEV5Qp98K3g5n9pdu` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Autumn in New York | Autumn In New York | Blue Note BN-LA024-F, 1973 | 1972-12-08 | Soul jazz | `0ucS8YIztdxrjRQMc6rjZG` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Bye Bye Blackbird | Bye Bye Blackbird | Argo LP-734, 1964 | 1964 | Soul jazz | `4ghj7frjFmKRQFvv5qAEfz` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Time After Time | Time After Time | Blue Note BN-LA024-F, 1973 | 1972-12-08 | Soul jazz | `0eYPZ4J8o2JCe90sOeXiSA` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| My Melancholy Baby | Melancholy Baby | Timeless SJP 153, 1982 | 1981-07-02 | Hard bop | `3i0JTYeWUfzMorGm4HomiO` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Groovin’ High | Groovin' High - Live | Timeless SJP 202, 1986 | 1984-01 | Hard bop | `6Tkn8BBmQY7hsvG1zCcWQD` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Confirmation | Confirmation | Timeless SJP 153, 1982 | 1981-07-02 | Hard bop | `1ZbaMW8BuLaLt8Bbce3hVi` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Secret Love | Secret Love | Argo LP-734, 1964 | 1964 | Soul jazz | `7t7haF2d2cLuEYa0CbEDKx` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Good Morning Heartache | Good Morning Heartache | Blue Note BN-XW381-W / BN-LA109-F, 1973 | 1973-04-18 | Soul jazz | `6ZvnOw7EHLOXzdvfaFUmsE` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| St. Thomas | St. Thomas - Live | Timeless SJP 202, 1986 | 1984-01 | Hard bop | `2FZHXxgKKdNK7SgXICqay2` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| You’ve Changed | You've Changed | Blue Note BN-LA024-F, 1973 | 1972-12-08 | Soul jazz | `3VTkBFSM7IdaZ6RrnPuLVG` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| The Masquerade Is Over | The Masquerade Is Over - Live At The Cadillac Club/1970 | Blue Note B1-31876, 1995 | 1970-11-07 | Soul jazz | `3n9bRbCM1uTrHZdGVdQLyX` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Frenesi | Frenesi | Argo LP-734, 1964 | 1964 | Soul jazz | `07NSwBGsKeWKeWZknHPc8n` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Cherry | Cherry | Milestone MCD-9198-2, 1992 | 1992-04 | Soul jazz | `0803V6R8IjBNJzDUTHbxBH` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| What Are You Doing the Rest of Your Life | What Are You Doing The Rest Of Your Life? | Blue Note BN-LA024-F, 1973 | 1972-12-08 | Soul jazz | `6shRGjfi3lraXr7cpzBkmf` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Hello Dolly | Hello, Dolly! | Cadet LP-789, 1967 | 1966-08-30 | Soul jazz | `4IuJ5TaCuVRpxyJm208HqP` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| The Best Things in Life Are Free | The Best Things In Life Are Free - Live At Bon Ton Club, Buffalo/1965 | Cadet LPS-842, 1970 | 1965-08 | Soul jazz | `3O0p14iIoFA5wA0qLQceBp` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Red Top | Red Top | Milestone MCD-9198-2, 1992 | 1992-04 | Soul jazz | `0C4PrK7rVvjiZIwjUawGoP` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+
+Left out:
+
+- Skylark (Argo LP-747 Cole Slaw, 1964-06-19) (Argo LP-747): no Spotify match (searched twice)
+- Poinciana (Cole Slaw, 1964-06-19) (Argo LP-747): only on a 1979 'Poinciana' compilation (5:29); unclear it is the 1964 take, rejected as uncertain
+- There Is No Greater Love (1964-06-19) (Argo LP-747): Spotify only has the 1957 Blue Note version (already in catalog)
+- People Will Say We're In Love (1964-06-19) (Argo LP-747): unissued-dash track; Spotify only has 1962 Natural Soul version (already in catalog)
+- Days of Wine and Roses (1964-12) (Cadet LP-768): duplicate of existing days-of-wine-and-roses--lou-donaldson-1964
+- Midnight Sun (1965-06-03 Musty Rusty) (Argo LP-759): Spotify only has the 1960 Blue Note take (already in catalog)
+- Tangerine (1966-08-30) (Cadet LPS-815): Spotify only has the 1959/60 Blue Note take
+- Day By Day (1966-08-30) (Cadet LPS-815): only on 1979 'Poinciana' compilation at 7:20; can't confirm same take
+- Bye Bye Blackbird / This Is Happiness (Cadillac Club 1970-11-07) (Blue Note): unissued/rejected takes, not on Spotify
+- Make Someone Happy, Don't Take Your Love From Me, We'll Be Together Again, Misty (1975-02-04/05) (Blue Note (rejected session)): unissued, not searched
+- Time After Time / You've Changed etc. 1973 Orchestra other titles (Blue Note): not in catalog
+- Night and Day, Love for Sale (Cotillion 1976) (Cotillion SD 9905/9915): outside the requested labels; not searched
+- Moonlight in Vermont, Street of Dreams, Stella, Best Things, Misty, Fine and Dandy, I Got It Bad, Lover Man (Tokyo 1980-02-05/06 with Red Garland) (FullHouse/Lobster (J)): Japanese imports, outside requested labels; not searched
+- Mambo Inn, If I Should Lose You, Don't Take Your Love From Me (Muse MR 5247, 1981-01-07) (Sweet Poppa Lou): no Spotify match (Mambo Inn / If I Should Lose You searched twice; Don't Take Your Love only 1959 version)
+- Be My Love, Now's the Time, Exactly Like You, Confirmation (Paris 1982, Muse MR 5292) (Back Street): no Spotify match for the Muse album; Spotify only has other sessions
+- Harlem Nocturne (Milestone 1990-12) (Play the Right Thing): no Spotify match
+- The Masquerade Is Over (Milestone 1990-12) (Play the Right Thing): no Spotify match for the 1990 album (only 1958 and 1970 live takes)
+- Other 1964-92 repertoire (Possum Head, Cole Slaw, Ha' Mercy, Pot Belly, Caterpillar, Sanford and Son, etc.) (various): not in catalog
+

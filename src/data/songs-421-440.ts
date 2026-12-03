@@ -2080,6 +2080,18 @@ export const songs: Song[] = [
         note: 'Spotify\'s title says May 28, the discography site May 29, so only the month is given.',
         sources: ['https://raycharles.cydstumpel.nl/?p=764'],
       },
+      {
+        id: 'frenesi--lou-donaldson-1964',
+        spotifyId: '07NSwBGsKeWKeWZknHPc8n',
+        performer: 'Lou Donaldson Sextet',
+        personnel: 'Bill Hardman, trumpet; Lou Donaldson, alto sax; John Patton, organ; Ray Crawford, guitar; Ben Dixon, drums; Cleopas Morris, percussion',
+        recorded: '1964',
+        originalRelease: 'Argo LP-734, 1964',
+        genre: 'Soul jazz',
+        style: 'Organ-guitar soul jazz sextet with Bill Hardman and conga/percussion',
+        note: 'Jazzdisco gives only ’Chicago, IL?, 1964’ (location uncertain, omitted).',
+        sources: ['https://www.jazzdisco.org/lou-donaldson/discography/'],
+      },
     ],
   },
 

@@ -1843,6 +1843,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/It_Might_as_Well_Be_Swing'],
       },
       {
+        id: 'hello-dolly--lou-donaldson-1966',
+        spotifyId: '4IuJ5TaCuVRpxyJm208HqP',
+        performer: 'Lou Donaldson Quintet',
+        personnel: 'Lou Donaldson, alto sax; Herman Foster, piano; Sam Jones, bass; Leo Morris, drums; Richard Landrum, conga',
+        recorded: '1966-08-30',
+        originalRelease: 'Cadet LP-789, 1967',
+        genre: 'Soul jazz',
+        style: 'Soul jazz quintet with piano and conga playing a pop show tune',
+        note: 'Spotify album title is ’Blowing In The Wind’ (Cadet LP-789).',
+        sources: ['https://www.jazzdisco.org/lou-donaldson/discography/'],
+      },
+      {
         id: 'hello-dolly--connick-2006',
         spotifyId: '3SzZja0uLVg1i86ap64umb',
         performer: 'Harry Connick Jr.',
