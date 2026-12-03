@@ -998,6 +998,18 @@ export const songs: Song[] = [
         sources: ['https://en.wikipedia.org/wiki/Ella_Fitzgerald_Sings_the_Duke_Ellington_Song_Book'],
       },
       {
+        id: 'azure--king-curtis-1960',
+        spotifyId: '4IOfG05RQc7hIp43K38nhl',
+        performer: 'King Curtis',
+        recorded: '1960',
+        dateIsRelease: true,
+        originalRelease: 'Everest LPBR-5121 (mono) / SDBR-1121, 1960',
+        genre: 'Rhythm and blues',
+        style: 'Easy-listening R&B tenor sax feature with orchestra and chorus (lush ballad treatment)',
+        note: 'Date is the LP release year: Everest LPBR-5121 Azure (1960, arr. Sammy Lowe, with Malcolm Dodds Singers per Discogs) was issued in 1960 and no session date was found; Bear Family lists the Acrobat CD as 1959-62 material, so the exact year is an assumption. Genre is a judgment call (R&B tenor ballad album).',
+        sources: ['https://en.wikipedia.org/wiki/King_Curtis', 'https://www.bear-family.com/curtis-king-azure-the-everest-sessions-cd.html'],
+      },
+      {
         id: 'azure--hodges-1961',
         spotifyId: '3ymGb0khyUQrb0JtmBOJjb',
         performer: 'Johnny Hodges with Billy Strayhorn and the Orchestra',

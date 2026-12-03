@@ -1302,6 +1302,18 @@ export const songs: Song[] = [
         sources: ['https://www.jazzdisco.org/shirley-scott/discography/', 'https://en.wikipedia.org/wiki/Misty_(Eddie_%22Lockjaw%22_Davis_album)'],
       },
       {
+        id: 'misty--king-curtis-1960',
+        spotifyId: '3cK847JWweBGwwJK7aghTu',
+        performer: 'King Curtis',
+        recorded: '1960',
+        dateIsRelease: true,
+        originalRelease: 'Everest LPBR-5121 (mono) / SDBR-1121, 1960',
+        genre: 'Rhythm and blues',
+        style: 'Easy-listening R&B tenor sax feature with orchestra and chorus (lush ballad treatment)',
+        note: 'Date is the LP release year: Everest LPBR-5121 Azure (1960, arr. Sammy Lowe, with Malcolm Dodds Singers per Discogs) was issued in 1960 and no session date was found; Bear Family lists the Acrobat CD as 1959-62 material, so the exact year is an assumption. Genre is a judgment call (R&B tenor ballad album).',
+        sources: ['https://en.wikipedia.org/wiki/King_Curtis', 'https://www.bear-family.com/curtis-king-azure-the-everest-sessions-cd.html'],
+      },
+      {
         id: 'misty--lou-donaldson-1961',
         spotifyId: '0c4vD67qRzpmis4ss0Xkj1',
         performer: 'Lou Donaldson',

@@ -4188,3 +4188,36 @@ Left out:
 - Misty/Things Ain't/Yours Is My Heart Alone/Impressions 1990 etc. (Jimmy Smith 1990): already in catalog
 - More (1971), Cherry (1972), Sugar-era CTI, Fantasy/Elektra 1974-82 originals and pop covers, Blue Note 1986-89, MusicMasters/Concord originals: not in catalog or already in catalog (More); 'Pieces Of Dreams', 'Sugar', 'Walkin''/'Birdland'/'On A Misty Night' are different songs from catalog tunes with similar names (Dream, Sugar (That Sugar Baby O' Mine), Lullaby of Birdland)
 
+## King Curtis (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/151231cb-fca6-42e0-976a-66b07193d657
+- Notes: Follow-up to king-curtis.json. Session dates from the Atlantic Records discography pages on jazzdisco.org (1958, 1959, 1966 pages, Ruppli-based): Birth of the Blues 1958-02-05, You Made Me Love You 1958-07-01, and the Atco LP That Lovin' Feelin' sessions of 1966-03-04 and 1966-08-03. Everest Azure (1960) and the RCA Arthur Murray twist LP (1961) have no findable session dates, so release year with dateIsRelease true. Capitol 1962-65 albums had no dates and are rejected/skipped. Genre set to Rhythm and blues (R&B instrumental), differing from the first pass's Soul jazz which was for Prestige organ-groove dates. Doubtful: Azure genre and the exact recording year of Azure and the Twist LP.
+- Added: 13 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Honeysuckle Rose | Honeysuckle Rose | RCA Victor LSP-2494, 1961 | 1961 (release) | Rhythm and blues | `0Q5Lg8CGpEcDLX8oPgoVek` | [1](https://en.wikipedia.org/wiki/King_Curtis) |
+| Misty | Misty | Everest LPBR-5121 (mono) / SDBR-1121, 1960 | 1960 (release) | Rhythm and blues | `3cK847JWweBGwwJK7aghTu` | [1](https://en.wikipedia.org/wiki/King_Curtis) [2](https://www.bear-family.com/curtis-king-azure-the-everest-sessions-cd.html) |
+| Moonglow | Moonglow | LP Atco 33-189, 1966 | 1966-08-03 | Rhythm and blues | `3zqT6QPrmEDoy1QRpjCkHz` | [1](https://www.jazzdisco.org/atlantic-records/discography-1966/) |
+| When I Fall in Love | When I Fall in Love | Everest LPBR-5121 (mono) / SDBR-1121, 1960 | 1960 (release) | Rhythm and blues | `59Xqe8GCRvkGuQIYbF71Dj` | [1](https://en.wikipedia.org/wiki/King_Curtis) [2](https://www.bear-family.com/curtis-king-azure-the-everest-sessions-cd.html) |
+| Sweet and Lovely (1931; Charles N. Daniels | Sweet and Lovely | Everest LPBR-5121 (mono) / SDBR-1121, 1960 | 1960 (release) | Rhythm and blues | `7lUn4GLNMZQ7CuM3cuz7TW` | [1](https://en.wikipedia.org/wiki/King_Curtis) [2](https://www.bear-family.com/curtis-king-azure-the-everest-sessions-cd.html) |
+| The Shadow of Your Smile | The Shadow of Your Smile | LP Atco 33-189, 1966 | 1966-03-04 | Rhythm and blues | `3THim06ohJXYrJXNZFxstd` | [1](https://www.jazzdisco.org/atlantic-records/discography-1966/) |
+| Close Your Eyes | Close Your Eyes | Everest LPBR-5121 (mono) / SDBR-1121, 1960 | 1960 (release) | Rhythm and blues | `2RoU7unS7o78Bp45UlY0za` | [1](https://en.wikipedia.org/wiki/King_Curtis) [2](https://www.bear-family.com/curtis-king-azure-the-everest-sessions-cd.html) |
+| The Girl from Ipanema | The Girl from Ipanema | LP Atco 33-189, 1966 | 1966-08-03 | Rhythm and blues | `0aiGffR5rXrWAvMTbG7DOd` | [1](https://www.jazzdisco.org/atlantic-records/discography-1966/) |
+| Birth of the Blues | Birth of the Blues | Atco 6114, 1958; LP Atco 33-113, 1959 | 1958-02-05 | Rhythm and blues | `4QjqYkitA468IVh3h8ZTmJ` | [1](https://www.jazzdisco.org/atlantic-records/discography-1958/) |
+| Azure | Azure | Everest LPBR-5121 (mono) / SDBR-1121, 1960 | 1960 (release) | Rhythm and blues | `4IOfG05RQc7hIp43K38nhl` | [1](https://en.wikipedia.org/wiki/King_Curtis) [2](https://www.bear-family.com/curtis-king-azure-the-everest-sessions-cd.html) |
+| Jersey Bounce | Jersey Bounce - Twist | RCA Victor LSP-2494, 1961 | 1961 (release) | Rhythm and blues | `3OTSW1vz5QkiIcMQFyNuB6` | [1](https://en.wikipedia.org/wiki/King_Curtis) |
+| You Made Me Love You | You Made Me Love You | Atco 6124, 1958 | 1958-07-01 | Rhythm and blues | `17fvWEPof9mDNdqgHCDDyL` | [1](https://www.jazzdisco.org/atlantic-records/discography-1958/) |
+| I Left My Heart in San Francisco | I Left My Heart in San Francisco | LP Atco 33-189, 1966 | 1966-03-04 | Rhythm and blues | `7iaLvpe0qbSkethVaS2ECy` | [1](https://www.jazzdisco.org/atlantic-records/discography-1966/) |
+
+Left out:
+
+- Watermelon Man (Capitol ST-2095 Soul Serenade (1964)): Spotify match exists (4STsHxm0msfA9gZuvpmoab 2:33) but no session date and year ambiguous (Hancock tune out late 1962/63, LP 1964); not added
+- 12th Street Twist (Arthur Murray Twist LP (RCA LSP-2494, 1961)): Spotify track exists (7yA13s5F56WjMAs3D0svpP 2:31) but retitled twist piece; cannot confirm it is 12th Street Rag rather than a contrafact
+- Trouble in Mind (Tru-Sound 15001 (1961)): Arbee Stidham vocal blues date, not a King Curtis-led take of the standard
+- New Orleans (Shirelles & King Curtis Twist Party (Scepter 1962)): Gary U.S. Bonds' 'New Orleans', not Hoagy Carmichael's catalog song
+- Misty (Atlantic unissued, Small's Paradise 1966-07-22), The Shadow of Your Smile (live, same date), Sister Sadie (Village Gate 1966-10-11): live/unissued-at-the-time sessions on jazzdisco; not searched (live versions, no studio take)
+- Moon River, Somewhere, Bill Bailey, Sister Sadie (1990s compilations): no dated source or Spotify match found (Moon River search found nothing by Curtis)
+- Other Atlantic/Atco sessions 1958-66 (Peter Gunn, Heavenly Blues, Honeydripper, Soul Twist, Spanish Harlem, Dancing in the Street, etc.): not in catalog
+- Capitol Country Soul (1962) and Plays Sam Cooke (1965) tracks: no catalog tunes identified / no session dates
+

@@ -124,6 +124,18 @@ export const songs: Song[] = [
         sources: ['https://musicbrainz.org/release-group/65c7a741-dfde-4330-8804-44ec4c1a5959', 'https://en.wikipedia.org/wiki/Earl_Bostic'],
       },
       {
+        id: 'jersey-bounce--king-curtis-1961',
+        spotifyId: '3OTSW1vz5QkiIcMQFyNuB6',
+        performer: 'King Curtis',
+        recorded: '1961',
+        dateIsRelease: true,
+        originalRelease: 'RCA Victor LSP-2494, 1961',
+        genre: 'Rhythm and blues',
+        style: 'Twist-dance R&B instrumental with the King Curtis Combo',
+        note: 'Date is the LP release year (1961, a twist-craze dance LP, so recorded in 1961 but no session date found). Twist-rhythm arrangement of the standard.',
+        sources: ['https://en.wikipedia.org/wiki/King_Curtis'],
+      },
+      {
         id: 'jersey-bounce--ella-fitzgerald-1961',
         spotifyId: '6oM7OrLeTlTqz7m7Q6tFvr',
         performer: 'Ella Fitzgerald',
