@@ -2,11 +2,13 @@
 // SPOTIFY_CLIENT_SECRET in .env); the secret never leaves this script.
 //
 //   npm run tracks:find   [-- <recordingId substring>]  search Spotify for recordings without a spotifyId
-//   npm run tracks:verify [-- 21-30]                    check every spotifyId (optionally only ranks 21-30)
+//   npm run tracks:verify [-- 21-30 | -- @ids.txt]      check every spotifyId (optionally only ranks 21-30,
+//                                                       or only the ids listed in ids.txt)
 //
 // Spotify's release_date is the date of the (re)issue on Spotify, not the recording date, so it's only
 // used as a sanity check: a track can't have been released before it was recorded.
 
+import { readFileSync } from 'node:fs';
 import { writeFile } from 'node:fs/promises';
 import { cachedTrack, clientCredentials, spotifyGet } from './spotify-throttle.mjs';
 import { songs } from '../src/data/songs.ts';
@@ -188,7 +190,11 @@ if (mode === 'find') {
   const seen = new Map();
   const issues0 = [];
   const ids = new Set();
-  const [lo, hi] = (filter ?? '1-1000').split('-').map(Number);
+  // "@file" checks only the spotifyIds listed in that file (one per line), across all ranks.
+  const only = filter?.startsWith('@')
+    ? new Set(readFileSync(filter.slice(1), 'utf8').split(/\s+/).filter(Boolean))
+    : undefined;
+  const [lo, hi] = (only ? '1-100000' : (filter ?? '1-1000')).split('-').map(Number);
   const inRange = catalog.songs.filter((x) => x.rank >= lo && x.rank <= hi);
   // One request per track: Spotify answers the multi-track lookup (/tracks?ids=…) with 403 for this app.
   for (const song of inRange) {
@@ -199,6 +205,7 @@ if (mode === 'find') {
     for (const r of song.recordings) {
       if (ids.has(r.id)) issues0.push(`duplicate recording id ${r.id}`);
       ids.add(r.id);
+      if (only && !only.has(r.spotifyId)) continue;
       if (!r.spotifyId) {
         console.log(`MISSING  ${r.id}`);
         problems++;
