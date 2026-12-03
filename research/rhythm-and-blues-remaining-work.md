@@ -24,7 +24,7 @@ was left out per artist. When an artist is complete, its leftover "not searched"
 
 ## Left to do
 
-1. **In progress:** later passes on Jimmy Witherspoon and Etta James / Charles Brown.
+1. **In progress:** later passes on Jimmy Witherspoon, and on Etta James, Charles Brown, Joe Williams and Flip Phillips.
 2. **The remaining further artists:** none beyond the in-progress batches; after them only the
    "Later passes worth doing" below remain.
 3. **Verify the newer Spotify ids** with `npm run tracks:verify` (everything added after the first 192
