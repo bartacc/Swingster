@@ -1,7 +1,10 @@
 // Spotify Authorization Code flow with PKCE: no client secret in the browser.
 
 const CLIENT_ID = __SPOTIFY_CLIENT_ID__;
-const REDIRECT_URI = `${window.location.origin}/callback`;
+// Spotify sends the user back to the app's own start page (static hosts such as GitHub Pages can't serve a
+// separate /callback route), so the login is recognised by its query parameters rather than its path.
+const APP_URL = `${window.location.origin}${import.meta.env.BASE_URL}`;
+const REDIRECT_URI = APP_URL;
 const SCOPES = [
   'streaming', // Web Playback SDK
   'user-read-email', // required by the SDK
@@ -84,11 +87,11 @@ async function tokenRequest(body: Record<string, string>) {
 /** If we're on the OAuth callback, exchange the code. Returns an error message, if any. */
 export async function handleCallback(): Promise<string | null> {
   const url = new URL(window.location.href);
-  if (url.pathname !== '/callback') return null;
   const code = url.searchParams.get('code');
   const error = url.searchParams.get('error');
   const state = url.searchParams.get('state');
-  window.history.replaceState({}, '', '/');
+  if (!state || (!code && !error)) return null;
+  window.history.replaceState({}, '', import.meta.env.BASE_URL);
   if (error) return `Spotify login was cancelled or failed: ${error}`;
   if (!code) return null;
   if (state !== sessionStorage.getItem(STATE_KEY)) return 'Spotify login failed: state mismatch. Please try again.';

@@ -3,6 +3,7 @@
   "configurations": [
     { "name": "swingster", "runtimeExecutable": "bash", "runtimeArgs": ["-lc", "export NVM_DIR=$HOME/.nvm; . $NVM_DIR/nvm.sh; npm run dev"], "port": 5173, "url": "http://127.0.0.1:5173" },
     { "name": "swingster-alt", "runtimeExecutable": "bash", "runtimeArgs": ["-lc", "export NVM_DIR=$HOME/.nvm; . $NVM_DIR/nvm.sh; npm run dev -- --port 5174"], "port": 5174, "url": "http://127.0.0.1:5174" },
-    { "name": "swingster-admin", "runtimeExecutable": "bash", "runtimeArgs": ["-lc", "export NVM_DIR=$HOME/.nvm; . $NVM_DIR/nvm.sh; npm run admin"], "port": 5175, "url": "http://127.0.0.1:5175" }
+    { "name": "swingster-admin", "runtimeExecutable": "bash", "runtimeArgs": ["-lc", "export NVM_DIR=$HOME/.nvm; . $NVM_DIR/nvm.sh; npm run admin"], "port": 5175, "url": "http://127.0.0.1:5175" },
+    { "name": "swingster-pages", "runtimeExecutable": "bash", "runtimeArgs": ["-lc", "export NVM_DIR=$HOME/.nvm; . $NVM_DIR/nvm.sh; BASE_PATH=/Swingster/ npx vite preview --port 5176"], "port": 5176, "url": "http://127.0.0.1:5176" }
   ]
 }

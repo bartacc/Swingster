@@ -20,6 +20,8 @@ const hideAdmin: Plugin = {
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, '.', '');
   return {
+    // GitHub Pages serves a project site under /<repo>/; the deploy workflow passes that path in BASE_PATH.
+    base: env.BASE_PATH || '/',
     plugins: [hideAdmin],
     server: { host: '127.0.0.1', port: 5173, strictPort: true },
     preview: { host: '127.0.0.1', port: 5173, strictPort: true },

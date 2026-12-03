@@ -21,7 +21,7 @@ Premium users. The catalog scripts (`npm run tracks:*`) need Node 22.21+. They r
 otherwise the credentials already set in the environment.
 
 1. Create an app at <https://developer.spotify.com/dashboard>, enable **Web Playback SDK** and
-   **Web API**, and add the redirect URI `http://127.0.0.1:5173/callback`. Spotify no longer accepts
+   **Web API**, and add the redirect URI `http://127.0.0.1:5173/` (the app's start page). Spotify no longer accepts
    `localhost`.
 2. Copy `.env.example` to `.env` and fill in `SPOTIFY_CLIENT_ID`. `SPOTIFY_CLIENT_SECRET` is only
    needed by the catalog script; it is never bundled into the web app.
@@ -41,6 +41,34 @@ Keyboard: `Space` play/pause · `R` reveal · `N` next tune and `I` more about t
 
 Dev-only layout preview without Spotify: `http://127.0.0.1:5173/?preview&song=caravan&rec=0&reveal`,
 or `http://127.0.0.1:5173/?preview=start` for the start screen with the genre and year pickers.
+
+### Hosting on GitHub Pages
+
+`.github/workflows/deploy-pages.yml` builds the player and publishes it on every push to `main` (or by hand from the
+Actions tab). It publishes only `dist/`, so the admin dashboard never goes online, and the job fails if it finds
+the admin dashboard in the build. One-time setup:
+
+1. In the repository settings, set **Pages → Source** to **GitHub Actions**.
+2. Under **Secrets and variables → Actions → Variables**, add `SPOTIFY_CLIENT_ID`. It is a variable, not a secret,
+   because the Client ID ships in the page anyway.
+3. In the Spotify dashboard, add the site's address as a redirect URI, with the trailing slash:
+   `https://bartacc.github.io/Swingster/`.
+
+The workflow reads the base path (`/Swingster/`, or `/` with a custom domain) from the Pages settings and passes it
+to Vite as `BASE_PATH`. To try a production build locally under the same path:
+
+```bash
+BASE_PATH=/Swingster/ npm run build
+```
+
+```bash
+BASE_PATH=/Swingster/ npx vite preview --port 5176
+```
+
+Then open <http://127.0.0.1:5176/Swingster/> (add that URL as a redirect URI too if you want to log in there).
+
+While the Spotify app is in Development Mode, only the users added under **User Management** in the Spotify
+dashboard can log in, and each of them needs Premium.
 
 ### Admin dashboard
 

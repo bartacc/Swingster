@@ -168,7 +168,7 @@ function setupScreen(): void {
       <ol class="steps">
         <li>Create an app at <a href="https://developer.spotify.com/dashboard" target="_blank" rel="noopener">developer.spotify.com/dashboard</a>
           with <b>Web Playback SDK</b> and <b>Web API</b>.</li>
-        <li>Add the redirect URI <code>${esc(location.origin)}/callback</code>.</li>
+        <li>Add the redirect URI <code>${esc(location.origin + import.meta.env.BASE_URL)}</code>.</li>
         <li>Put <code>SPOTIFY_CLIENT_ID=…</code> in <code>.env</code> and restart <code>npm run dev</code>.</li>
       </ol>
     </div>`);
