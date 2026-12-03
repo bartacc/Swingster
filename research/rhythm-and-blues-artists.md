@@ -100,6 +100,22 @@ Left out:
 - Is You Is... / other Louis Jordan songs (Caldonia, Choo Choo Ch'Boogie, Ain't Nobody Here but Us Chickens, Saturday Night Fish Fry, Early in the Mornin', Buzz Me, Knock Me a Kiss, Let the Good Times Roll, Jack You're Dead) (Let the Good Times Roll (1999)): not in catalog (Is You Is and Nobody Knows You were added).
 - Hold On / Sweet Sixteen / Three O'Clock Blues / Rock Me Baby / Sweet Little Angel / Please Love Me / Worried Life Blues / Help the Poor etc. (RPM, Kent, ABC, MCA): not in catalog
 
+## B.B. King (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/dcb03ce3-67a5-4eb3-b2d1-2a12d93a38f3
+- Notes: Second pass. Re-matched the 2291-title MusicBrainz list against the catalog and existing entries. Only Auld Lang Syne (2001 Christmas album) was new and found; Yesterday from Reflections was not found on Spotify. Other candidates (Trouble in Mind, Lover Man, Crown Ellington/instrumental items) are undated RPM takes, live jams or unverifiable. Spotify requests this pass: 3 for B.B. King.
+- Added: 1 recording
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Auld Lang Syne | Auld Lang Syne | MCA, 2001 | 2001 (release) | Rhythm and blues | `3k5ja9RLntFO9cfn0PwinU` | [1](https://musicbrainz.org/artist/dcb03ce3-67a5-4eb3-b2d1-2a12d93a38f3) |
+
+Left out:
+
+- Yesterday (#619) (MCA/Geffen, Reflections (2003-06-10)): searched twice (with 'B.B. King' and 'BB King'); no Spotify track returned. Reflections 'Yesterday' is not found in the PL search.
+- Trouble in Mind (2:36, B.B. King Wails 2003 / RPM-Kent box); Lover Man (7:28 Move to the Groove 2005); I Love You (not the Porter song, 'I Love You So'-type RPM side) (various): undated RPM take / live jam / wrong song; not pursued.
+- Walkin', Cottontail, Sophisticated Lady, Take the 'A' Train, Don't Get Around Much Anymore, Blue 'n' Boogie (Crown 1960-62 / 1982): unchanged from first pass: Maxwell Davis-led instrumental Crown LPs, B.B. King's role and dates unverified.
+
 ## Big Joe Turner
 
 - MusicBrainz: https://musicbrainz.org/artist/b123ba15-c4a5-4281-8117-2e57f8f02496
@@ -144,6 +160,34 @@ Left out:
 - How Long, How Long Blues (National 1945-47; Savoy) (Atomic Boogie): Remake era National session; not dated or searched (a 1948 single exists).
 - Kansas City Blues / Corrine, Corrina / Honey Hush / Shake, Rattle and Roll / Flip, Flop and Fly / Wee Baby Blues / Cherry Red / Piney Brown Blues / Chains of Love / Midnight Special Train and other sides (Decca, National, Atlantic): Not in catalog. (Kansas City Blues is a different song from the catalog's Kansas City, #929; no Joe Turner recording of that was found.)
 
+## Big Joe Turner (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/b123ba15-c4a5-4281-8117-2e57f8f02496
+- Notes: Second pass. Re-reading the jazzdisco Pablo listing (https://www.jazzdisco.org/pablo-records/) showed the first pass was wrong to treat Pablo 2310-776 'In the Evening' (RCA Studios LA, 1976-03-10, Joe Turner vocal with a blues band) as the stride pianist's album; four tunes from it, four from The Midnight Special (1976-05-27), Red Sails in the Sunset (Nobody in Mind, 1975-08-27) and St. Louis Blues / Time After Time (1977-02-08) were matched and added (11 additions). Only the Pablo I Want a Little Girl was not on Spotify. Spotify requests this pass: about 15 searches for Joe Turner.
+- Added: 11 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Summertime | Summertime | Pablo 2310-776 | 1976-03-10 | Mainstream jazz | `3bOsn9FoYfJ0nPW8onduPv` | [1](https://www.jazzdisco.org/pablo-records/) |
+| St. Louis Blues | St. Louis Blues | Pablo 2310-800, 1977 | 1977-02-08 | Mainstream jazz | `7gSATPhDl8RlqEUM8Mo40Y` | [1](https://www.jazzdisco.org/pablo-records/) |
+| Sweet Lorraine | Sweet Lorraine | Pablo 2310-776 | 1976-03-10 | Mainstream jazz | `4IPhjwtWLXPFtxI12FVwvn` | [1](https://www.jazzdisco.org/pablo-records/) |
+| Pennies from Heaven | Pennies From Heaven | Pablo 2310-776 | 1976-03-10 | Mainstream jazz | `7mPXPNNNk6fltDmIQlprYL` | [1](https://www.jazzdisco.org/pablo-records/) |
+| Time After Time | Time After Time | Pablo 2310-943, 1991 (recorded for 2310-800) | 1977-02-08 | Mainstream jazz | `4RWQufzlsXnJG8qMBTdisq` | [1](https://www.jazzdisco.org/pablo-records/) |
+| I Can’t Give You Anything but Love | I Can't Give You Anything But Love | Pablo 2310-844, 1980 | 1976-05-27 | Mainstream jazz | `5zSTShXHT6oFheRg4pYkbg` | [1](https://www.jazzdisco.org/pablo-records/) |
+| I’ve Got the World on a String | I've Got The World On A String | Pablo 2310-776 | 1976-03-10 | Mainstream jazz | `2ub6bqUfTL4ao6h2t4DUzQ` | [1](https://www.jazzdisco.org/pablo-records/) |
+| You’re Driving Me Crazy (What Did I Do?) | You're Driving Me Crazy | Pablo 2310-844 | 1976-05-27 | Mainstream jazz | `0gazLqN1uKgJLpYWMI8OFh` | [1](https://www.jazzdisco.org/pablo-records/) |
+| I’m Gonna Sit Right Down and Write Myself a Letter | I'm Gonna Sit Right Down And Write Myself A Letter | Pablo 2310-844, 1980 | 1976-05-27 | Mainstream jazz | `6DhHlugT4yYfF94UrbQQUk` | [1](https://www.jazzdisco.org/pablo-records/) |
+| Red Sails in the Sunset | Red Sails In The Sunset | Pablo 2310-760, 1976 | 1975-08-27 | Mainstream jazz | `5O2eTZA2P0Lvzs2DyWQm1P` | [1](https://www.jazzdisco.org/pablo-records/) |
+| I Left My Heart in San Francisco | I Left My Heart In San Francisco | Pablo 2310-844 | 1976-05-27 | Mainstream jazz | `569Fshh8fZVx32mOU3ZKku` | [1](https://www.jazzdisco.org/pablo-records/) |
+
+Left out:
+
+- Somebody Loves Me / Rocks in My Bed (Pablo 2310-863 (1978-06-22)): Somebody Loves Me already in catalog; Rocks in My Bed 1978 is a remake of his own 1941 hit.
+- Pennies from Heaven (Atlantic, Big Joe Rides Again) (Atlantic 1332): still undated (4:19); the 1976 Pablo take was added instead.
+- Every Day I Have the Blues (Bluesway 1967-70), How Long (National 1945-47), Honeysuckle Rose/Perdido (Feel So Fine 1965) (various): undated or doubtful vocal; unchanged from first pass. Summertime etc. from the stride pianist's 'Another Epoch' (1976, Pablo 2310-763, solo piano) are NOT Big Joe; 'In the Evening' is.
+- Stormy Monday, Jump for Joy (Turner original), Roll 'Em Pete / Rocks in My Bed / Careless Love remakes (various): wrong song or remake of own earlier hit; unchanged from first pass.
+- I Want a Little Girl (#360) (Pablo 2310-760, Nobody in Mind (1975-08-27)): no Pablo track found on Spotify in two searches (only the 1956 Atlantic take and Roomful of Blues remakes).
+
 ## Earl Bostic
 
 - MusicBrainz: https://musicbrainz.org/artist/4fa43047-75f2-4590-b7a9-4c66dba0099d
@@ -184,6 +228,46 @@ Left out:
 - Cherokee, Flamingo: already in catalog
 - other Bostic sides (Sleep, Steam Heat, Flamingo variants, etc.): not in catalog
 
+## Earl Bostic (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/4fa43047-75f2-4590-b7a9-4c66dba0099d
+- Notes: Second pass. Original LP years from Wikipedia (Earl Bostic) and MusicBrainz release groups; Spotify tracklists of Bostic Rocks, Roaring 20's, Fantastic 50's, Alto Magic, Dance Music, Blows a Fuse read and checked against the catalog by title; lengths compared with MusicBrainz where available (Jersey Bounce, Woodside, Air Mail, Night Train, Honeysuckle, Stairway matched within 2 s). All additions are dated by LP/single release (dateIsRelease), as no session dates were found for the later King sides. Spotify requests used: about 19.
+- Added: 21 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Autumn Leaves (Les Feuilles Mortes) | Autumn Leaves | King 602, 1958 | 1958 (release) | Rhythm and blues | `0YywumE19GuvhKcbX0ITL7` | [1](https://en.wikipedia.org/wiki/Earl_Bostic) |
+| Honeysuckle Rose | Honeysuckle Rose | King 571, 1958 | 1958 (release) | Rhythm and blues | `27npPi3zbz9laBt96EKgU9` | [1](https://musicbrainz.org/release-group/65c7a741-dfde-4330-8804-44ec4c1a5959) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
+| Stompin’ at the Savoy | Stompin' at The Savoy | King 571, 1958 | 1958 (release) | Rhythm and blues | `3zT6m60DtSwUJ37zIYZ0YS` | [1](https://musicbrainz.org/release-group/65c7a741-dfde-4330-8804-44ec4c1a5959) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
+| More Than You Know | More Than You Know | King 620, 1959 | 1959 (release) | Rhythm and blues | `7sTjxfIiaVXSwOfsiPBUse` | [1](https://musicbrainz.org/release-group/be9d1947-fbd1-4c00-bd81-8146e6a688df) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
+| Softly As in a Morning Sunrise | Softly As In A Morning Sunrise | King 620, 1959 | 1959 (release) | Rhythm and blues | `61DHptuU4zPMlGop98vISF` | [1](https://musicbrainz.org/release-group/be9d1947-fbd1-4c00-bd81-8146e6a688df) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
+| C Jam Blues | C Jam Blues | King 597, 1958 | 1958 (release) | Rhythm and blues | `4vgYT3VAfGHIo6jVp4OFEB` | [1](https://en.wikipedia.org/wiki/Earl_Bostic) |
+| Stairway to the Stars (Park Avenue Fantasy) | Stairway to the Stars | King 597, 1958 | 1958 (release) | Rhythm and blues | `7dh5kuVIPrC4LbFDDw7Pfc` | [1](https://en.wikipedia.org/wiki/Earl_Bostic) |
+| My Heart Stood Still | My Heart Stood Still | King 620, 1959 | 1959 (release) | Rhythm and blues | `2Rp9ptJhkfnBiLUwueilxJ` | [1](https://musicbrainz.org/release-group/be9d1947-fbd1-4c00-bd81-8146e6a688df) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
+| Who Cares? (So Long As You Care for Me) | Who Cares | King 613, 1959 | 1959 (release) | Rhythm and blues | `1kFpnvtrCS3zj1VbEqm1JK` | [1](https://en.wikipedia.org/wiki/Earl_Bostic) [2](https://musicbrainz.org/release-group/4f5e0465-a31e-4a40-9277-ec1e62631d9b) |
+| Jumpin’ At the Woodside | Jumpin' at the Woodside | King 571, 1958 | 1958 (release) | Rhythm and blues | `6BIRgK1rpfinXC8GV3DPIa` | [1](https://musicbrainz.org/release-group/65c7a741-dfde-4330-8804-44ec4c1a5959) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
+| Air Mail Special | Air Mail Special | King 571, 1958 | 1958 (release) | Rhythm and blues | `53sUJhuPakjusSDIC0156r` | [1](https://musicbrainz.org/release-group/65c7a741-dfde-4330-8804-44ec4c1a5959) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
+| Manhattan | Manhattan | King 620, 1959 | 1959 (release) | Rhythm and blues | `5yfi0ETdGUEaSqjWcKGMzD` | [1](https://musicbrainz.org/release-group/be9d1947-fbd1-4c00-bd81-8146e6a688df) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
+| Canadian Sunset | Canadian Sunset | King 602, 1958 | 1958 (release) | Rhythm and blues | `1Xa7JkwfJvJ2DbXqxihQTJ` | [1](https://en.wikipedia.org/wiki/Earl_Bostic) |
+| Night Train | Night Train | King 571, 1958 | 1958 (release) | Rhythm and blues | `2GEyHIbIdGMCWkgB4egy3r` | [1](https://musicbrainz.org/release-group/65c7a741-dfde-4330-8804-44ec4c1a5959) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
+| Tuxedo Junction | Tuxedo Junction | King 571, 1958 | 1958 (release) | Rhythm and blues | `6XsOlNaC2EAjf1YC8dvNy0` | [1](https://musicbrainz.org/release-group/65c7a741-dfde-4330-8804-44ec4c1a5959) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
+| Be My Love | Be My Love | King 597, 1958 | 1958 (release) | Rhythm and blues | `4ZOL6qdMkbnPjnIPaXzlfA` | [1](https://en.wikipedia.org/wiki/Earl_Bostic) |
+| Sentimental Journey | Sentimental Journey | King 613, 1959 | 1959 (release) | Rhythm and blues | `486EEBZNLDI7gSppTlQY3F` | [1](https://en.wikipedia.org/wiki/Earl_Bostic) [2](https://musicbrainz.org/release-group/4f5e0465-a31e-4a40-9277-ec1e62631d9b) |
+| Jersey Bounce | Jersey Bounce | King 571, 1958 | 1958 (release) | Rhythm and blues | `2H8aj1GJaQ29ZL1wS8XNpn` | [1](https://musicbrainz.org/release-group/65c7a741-dfde-4330-8804-44ec4c1a5959) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
+| Harlem Nocturne | Harlem Nocturne | King single, 1957 (later LP Harlem Nocturne, King 1048, 1969) | 1957 (release) | Rhythm and blues | `1icsw9oyMdHiheWWJjXiWU` | [1](https://musicbrainz.org/release-group/cbd58f14-1db7-37d4-b009-6c6e266cc2cf) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
+| Stranger in Paradise | Stranger in Paradise | King 602, 1958 | 1958 (release) | Rhythm and blues | `4zy8yl2sXIKtD9yvV6gfyZ` | [1](https://en.wikipedia.org/wiki/Earl_Bostic) |
+| When Day Is Done | When Day Is Done | King 620, 1959 | 1959 (release) | Rhythm and blues | `660O2HRQeArDePHlYpR1hK` | [1](https://musicbrainz.org/release-group/be9d1947-fbd1-4c00-bd81-8146e6a688df) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
+
+Left out:
+
+- I Can't Give You Anything but Love (King session 1951-01-10): Spotify 'Dance To The Best Of Bostic' track is 3:18 vs 2:51-2:52 for the King 78 (MusicBrainz): different length, not confirmed as the original take
+- Embraceable You (Bostic for You, 2:50), Linger Awhile/Moonglow/Cherokee/Night and Day etc. on 'Bostic for You' (King LP 503, 1956): same sides as 1950s singles already in catalog, or Embraceable You undated single reissued on the LP (a release-date label would be wrong)
+- Always (3:20), Deep Purple, I'm Getting Sentimental Over You on 'Dance To The Best Of Bostic' (King 500, 1956) (King): already in catalog from the 1951/1953 sessions
+- Temptation; Where or When; Liza, The Man I Love, Tiger Rag (Gotham 1945-47): only year-level dates (mid/late 1947; copaceticcomics.com/artists/Earl Bostic); Spotify album 'Early Earl: Gotham' not found in searches; no confirmed original take
+- Plays the Old Standards (King 295-95, 1955), Dance Time (525, 1956), Alto-Tude (515, 1956), Invitation to Dance (547, 1957), Sweet Tunes of the Swinging '30s (632, 1959), Sentimental '40s (640, 1959), Big Broadway Shows (705, 1960) (King LPs): not on Spotify under album searches (only Roaring 20's, Fantastic 50's, Bostic Rocks, Bostic for You, Alto Magic, Dance Music, Dance To The Best Of Bostic, Blows a Fuse, Harlem Nocturne 2007 found)
+- Love Letters in the Sand, Cherry Pink and Apple Blossom White, Because of You, Tammy, Unchained Melody, Ebb Tide, Be My Love dupe (King): not catalog tunes (Love Letters in the Sand is not the catalog's 'Love Letters')
+- Alto Magic tunes Twilight Time, Goodnight Sweetheart (King 597): not in catalog
+
 ## Lloyd Glenn
 
 - MusicBrainz: https://musicbrainz.org/artist/deff83b6-99fc-4e17-b08a-ffc22797c2b6
@@ -200,6 +284,19 @@ Left out:
 - After Hours Part 1 / Part 2 (Lloyd Glenn After Hours, 2001; Expanded Edition, 3:13): alternate/later versions; the 1951 side is added
 - later remakes (Aladdin, 1970s-80s): re-recordings
 - Every Day I Have the Blues, Love for Sale, Muskrat Ramble, Heat Wave, Liza, Sunny Side, Sheik of Araby, St. Louis Blues, Strollin': MusicBrainz title hits from 1960s-2000s reissue/LP material, undated, not searched
+
+## Lloyd Glenn (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/deff83b6-99fc-4e17-b08a-ffc22797c2b6
+- Notes: Second pass. Scanned the Classics '1951-1952' Spotify album (4B6ReOwK3JWprAlsPLe8WU): added Boogie Woogie on St. Louis Blues (month-level date from the track title). Spotify requests used: 2.
+- Added: 0 recordings
+
+Left out:
+
+- The Sheik of Araby, True Blue Lou, On the Sunny Side of the Street, Liza (Spotify '1951-1952' (Classics) tracks 17-20, titles tagged (11-18-36)): title date 11-18-36 is implausible for Glenn's 1951-52 Aladdin sides (probably a different session or a mis-tag); no corroboration, so not added
+- Tickle Toe Two Step (10-26-52) (Classics): different tune from Lester Young's Tickle Toe
+- Every Day I Have the Blues, Love for Sale, Muskrat Ramble, Heat Wave, Liza, Strollin' etc. (1960s-80s LPs): undated; no Glenn album found beyond the Classics 1951-52 set
+- Boogie Woogie On St. Louis Blues (06-?-51) (Aladdin, Boogie Woogie on St. Louis Blues, 1951): only date is a Spotify reissue track title, and the same reissue set carries clearly wrong date tags; left out
 
 ## Sammy Price
 
@@ -232,6 +329,30 @@ Left out:
 - Jazz Me Blues (Sidney Bechet with Sammy Price, 1956): already in catalog (Bechet recording)
 - Spotify 'Piano Solo (Remastered Edition) (1956-05-19)' / Blues Legend duplicates: same takes as the chosen Play George Gershwin tracks; Spotify date is not a recording date
 
+## Sammy Price (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/a5eaa73b-62e7-4a6e-9723-2437dcb43ed5
+- Notes: Second pass. Found Black & Blue sessions on Spotify: 'Boogie & jazz classics (Bern 1975)' (date 1975-05-25 per Jazz Music Archives via search) and 'Fire' (May 1975, AllMusic/Radio Swiss Jazz). Added 9 catalog tunes. Spotify requests used: about 10.
+- Added: 9 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Indiana (Back Home Again in Indiana) | Indiana | Black & Blue (France), 1975 | 1975-05 | Mainstream jazz | `6EZQ5qTEhHFToZsh8MvGUp` | [1](https://www.allmusic.com/album/fire-mw0000654034) [2](https://www.jazzmusicarchives.com/album/sammy-price/fire) [3](https://www.radioswissjazz.ch/en/music-database/title/651412113b77be445fbc27cf86e9941d9baf) |
+| Stormy Weather (Keeps Rainin’ All the Time) | Stormy Weather | Black & Blue 33.111 (France); Summit 1976 | 1975-05-25 | Mainstream jazz | `7KXJBsAvOPAmVeVc0fmn77` | [1](https://www.jazzmusicarchives.com/album/sammy-price/boogie-and-jazz-classics) [2](https://www.allaboutjazz.com/album/boogie-and-jazz-classics-sammy-price) |
+| Gee Baby, Ain’t I Good to You | Gee Baby, Ain't I Good To You | Black & Blue 33.111 (France); Summit 1976 | 1975-05-25 | Mainstream jazz | `3KkSgfWz6nSRRIiL2QXyiD` | [1](https://www.jazzmusicarchives.com/album/sammy-price/boogie-and-jazz-classics) [2](https://www.allaboutjazz.com/album/boogie-and-jazz-classics-sammy-price) |
+| St. James Infirmary | Saint James Infirmary | Black & Blue 33.111 (France); Summit 1976 | 1975-05-25 | Mainstream jazz | `5zdjZswc7fGnlXMNKYyWVA` | [1](https://www.jazzmusicarchives.com/album/sammy-price/boogie-and-jazz-classics) [2](https://www.allaboutjazz.com/album/boogie-and-jazz-classics-sammy-price) |
+| Begin the Beguine | Begin The Beguine | Black & Blue (France), 1975 | 1975-05 | Mainstream jazz | `4u8C7S1Cws5S4OAd95194o` | [1](https://www.allmusic.com/album/fire-mw0000654034) [2](https://www.jazzmusicarchives.com/album/sammy-price/fire) [3](https://www.radioswissjazz.ch/en/music-database/title/651412113b77be445fbc27cf86e9941d9baf) |
+| Sunday | Sunday | Black & Blue 33.111 (France); Summit 1976 | 1975-05-25 | Mainstream jazz | `0k7Gje7NRHdmn5URm9d3bt` | [1](https://www.jazzmusicarchives.com/album/sammy-price/boogie-and-jazz-classics) [2](https://www.allaboutjazz.com/album/boogie-and-jazz-classics-sammy-price) |
+| My Blue Heaven | My Blue Heaven | Black & Blue 33.111 (France); Summit 1976 | 1975-05-25 | Mainstream jazz | `3yYWFTCyphE0YU7VSW0N5P` | [1](https://www.jazzmusicarchives.com/album/sammy-price/boogie-and-jazz-classics) [2](https://www.allaboutjazz.com/album/boogie-and-jazz-classics-sammy-price) |
+| Ain’t She Sweet | Ain't She Sweet | Black & Blue (France), 1975 | 1975-05 | Mainstream jazz | `4XrT9CNEss0KoczNfrAqhp` | [1](https://www.allmusic.com/album/fire-mw0000654034) [2](https://www.jazzmusicarchives.com/album/sammy-price/fire) [3](https://www.radioswissjazz.ch/en/music-database/title/651412113b77be445fbc27cf86e9941d9baf) |
+| Tain’t Nobody’s Business If I Do | Tain't Nobody's Business If I Do | Black & Blue (France), 1975 | 1975-05 | Mainstream jazz | `25awo0cJ6s6WdsFkxqA4NL` | [1](https://www.allmusic.com/album/fire-mw0000654034) [2](https://www.jazzmusicarchives.com/album/sammy-price/fire) [3](https://www.radioswissjazz.ch/en/music-database/title/651412113b77be445fbc27cf86e9941d9baf) |
+
+Left out:
+
+- Don't Blame Me; Ain't Misbehavin' (Boogie & Jazz Classics CD bonus tracks (Spotify 7oZVlhb90ZWXhByLy5Qeng, 7oZVlhb90ZWXhByLy5Qeng/1W306wKxCaBaZEXtrnDFPX)): CD bonus tracks; session date not confirmed to be the 1975-05-25 Bern date
+- Black And Blue Blues, Walkin' Down Pigalle, Swingin' Kansas City Style, Back Home Again To France (Fire / Good Paree): different songs from the catalog titles with similar names
+- After You've Gone, Body and Soul, Honeysuckle Rose, Royal Garden Blues, Sweet Georgia Brown, Please Don't Talk About Me, Trouble in Mind, Kansas City, Roll 'Em, Avalon, Love for Sale etc. (other Black & Blue / Sackville LPs; 'Blues Legend' (73-track comp 290sCyFV2VAjy04vcsjGKk), 'Good Paree' (2007)): Blues Legend and the other albums not scanned (budget/time); Good Paree scanned: no catalog tunes with a dated source
+
 ## Carrie Smith
 
 - MusicBrainz: https://musicbrainz.org/artist/0ee6f0bd-60ab-478c-9a5f-98d1af110102
@@ -252,6 +373,17 @@ Left out:
 - Deep Purple; Mean to Me (Jazz & Blues on Marians' Records, 1997); Am I Blue; Body and Soul: undated and not searched
 - other repertoire (Do Your Duty, Country Man, etc.): not in catalog
 
+## Carrie Smith (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/0ee6f0bd-60ab-478c-9a5f-98d1af110102
+- Notes: Second pass: no additions. Four track queries and one album search found nothing by Carrie Smith besides the tracks already in the catalog. Spotify requests used: 5.
+- Added: 0 recordings
+
+Left out:
+
+- Nobody Knows You When You're Down and Out; Careless Love; Everybody Loves My Baby; Yesterdays (Black & Blue / Evidence): retried 2026-11-25 with track:/artist: queries under 'Carrie Smith': Spotify returned no tracks at all
+- Deep Purple; Mean to Me; Am I Blue; Body and Soul (Marians' / Evidence): undated and Spotify has no Carrie Smith album (album search 'Carrie Smith blues singer' found nothing)
+
 ## Roy Milton
 
 - MusicBrainz: https://musicbrainz.org/artist/2714bc8c-2755-47e3-803a-27826568f7d8
@@ -269,6 +401,18 @@ Left out:
 - Night and Day (I Miss You So): different song
 - One O'Clock Jump, Blue Skies, Coquette, Marie, Bye Bye Blues, Blues in My Heart, I Want a Little Girl, Blue Turning Grey Over You, Sometimes I'm Happy, The Song Is Ended: undated (later LP/ reissue material or unclear)
 - other Milton hits (R.M. Blues, Milton's Boogie, Information Blues, etc.): not in catalog
+
+## Roy Milton (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/2714bc8c-2755-47e3-803a-27826568f7d8
+- Notes: Second pass: scanned Spotify 'Hop, Skip and Jump' (48 tracks) and 'Roy Milton And His Solid Senders' (25); four catalog tunes found but undated. Spotify requests used: 3.
+- Added: 0 recordings
+
+Left out:
+
+- I Want a Little Girl (23tuQeGrtpC3wHYGQJ7snZ, 2:46), One O'Clock Jump (7dXLcxn3prWWsLCuxNmVem, 1:56), Marie / Oh Marie (3dwVbvuWn2Xy7mB0tCCvO0 2:08 / 7bamUR5Gs0D0MGoljLObaY 2:21), Blue Turning Grey Over You (3f5C9l6ZhMykXQo3x9NMJk, 2:21) (Specialty (Spotify 'Hop, Skip and Jump' 2023, 'Roy Milton And His Solid Senders' 1992)): Spotify matches exist but no readable source gives a session or release date (Wikipedia, honkingduck, DAHR snippets read; 45cat blocked, 45worlds not reachable); could be added with release years once Specialty single dates are found
+- Night and Day (I Miss You So) (Specialty): different song
+- Other Milton hits (Specialty): not in catalog
 
 ## Louis Jordan
 
@@ -296,6 +440,18 @@ Left out:
 - Is You Is or Is You Ain't My Baby / Pinetop's Boogie Woogie / Baby It's Cold Outside (Decca 1941-49): already in catalog
 - Other sides (Caldonia, Choo Choo Ch'Boogie, Saturday Night Fish Fry, Ain't Nobody Here But Us Chickens, G.I. Jive, Five Guys Named Moe ...) (Decca): not in catalog
 - I Hadn't Anyone Till You, I Cried for You, September Song (Tangerine 1964), Black and Tan Fantasy (with Chris Barber), Take the A Train, Smooth Sailing, How Deep Is the Ocean, Georgia on My Mind (various Mercury/Tangerine/compilation): not searched on Spotify (budget) or no dated source; I Hadn't Anyone Till You is not a catalog tune
+
+## Louis Jordan (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/b8b30699-7814-4fd1-ab75-6f22f5da0fac
+- Notes: Second pass. Spotify album searches for Classics 1950-51/1953-54 volumes found nothing (only Disc A/B 2001 set, Presenting Louis Jordan 116-track set and a 2020 compilation). Scanned all 116 tracks of 'Presenting Louis Jordan & His Tympany Five' (6VIAwVout3Ks3QVegzsOZN) against the catalog: only Is You Is, Baby It's Cold Outside, Honeysuckle Rose (all already in catalog) match; no I Can't Give You Anything but Love, Trust in Me, Perdido, I Didn't Know What Time It Was. Somebody Up There Digs Me (Mercury 1956/57, 3Oi4pLtW9GbwTX1Oycdjvt) tracklist was read and contains only remakes. Spotify requests used: 6. Spotify requests used: about 8.
+- Added: 0 recordings
+
+Left out:
+
+- I Can't Give You Anything but Love, Baby; Trust in Me; Perdido; I Didn't Know What Time It Was (Decca 27620 (rec. 1951-03-01), 27784 (1951-06-05), 29424 (1954-01-04), 29166 (1953)): still no Spotify match: not on the 116-track Presenting Louis Jordan set; Classics volumes not on Spotify under album searches. Remaining ideas: 'Jazz & Blues Collection 18', 'Jivin' With Jordan', 'One Guy Named Louis' (Aladdin), 'Rockin' & Jivin' 1956/57' (MusicBrainz release groups in p2/rg-jordan.txt). retried after the block lifted: no further sets found
+- Somebody Up There Digs Me (Mercury MG 20196, 1956/57) tracklist; Hallelujah! Louis Jordan Is Back (Tangerine 1964: September Song etc.); Louis Jordan & Chris Barber 1977 (Black and Tan Fantasy etc.); 1970s albums (Mercury/Tangerine/Black & Blue): Somebody Up There Digs Me (Mercury, 3Oi4pLtW9GbwTX1Oycdjvt) tracklist read: Caldonia, Is You Is, Run Joe, Early in the Morning, Choo Choo Ch'Boogie, etc. - these are the 1956 Mercury remakes of Decca hits; only Is You Is is a catalog tune and it is a remake (rejected). Hallelujah! Louis Jordan Is Back (Tangerine 1964) and the 1970s albums are not on Spotify under album searches.
+- I've Found a New Baby (V-Disc 175, 1943) (V-Disc): undated session; not searched
 
 ## Louis Prima
 
@@ -336,6 +492,35 @@ Left out:
 - Stardust, Dinah (1933-34), Lazy River/Basin Street with Wingy Manone 1934-35 (Brunswick/Bluebird): Stardust/Dinah not found on Spotify under Prima's own name; Manone Brunswick sides on Spotify have no dated source
 - Dot 1960-61 albums (Prima Plays Pretty for the People etc.) and later Capitol albums: many are re-recordings of Capitol material, not searched
 
+## Louis Prima (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/b5997eef-2516-491a-a10e-5cee842bbcdc
+- Notes: Second pass. Read Spotify album tracklists (Wonderland By Night, Wild Cool & Swingin', Capitol Collectors Series, Breaking It Up!, The Call of the Wildest and The Wildest! Expanded, Hey Boy! Hey Girl!, Strictly Prima!, Prima Show in the Casbar) and matched titles to the catalog automatically. Added 3 Capitol 1957 tracks and the 5 catalog tunes of the Dot album Wonderland by Night, all dated by original LP/single release (no readable session dates). The 1936 Brunswick Dinah/Lazy River/Sing Sing Sing takes are dated 1936-02-28 (DAHR matrix pages via search) but the Spotify check was blocked by Spotify's quota. Resumed after the block: Dinah (New Orleans Gang) added with the DAHR date. Spotify requests used this pass: about 24.
+- Added: 9 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Polka Dots and Moonbeams | Polka Dots And Moonbeams | Dot, Wonderland by Night, 1960 | 1960 (release) | Other | `2bqYSnEFUQBTHNsAdHzhj3` | [1](https://musicbrainz.org/release-group/f5258ff3-9eb6-3251-a56d-d5fffbb2a48a) |
+| Dinah | Dinah - Mono | Brunswick (LA1103), 1936 | 1936-02-28 | Swing | `4ckqyxSVLyuQpVLjTMaBrH` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000664671) |
+| Moonlight in Vermont | Moonlight In Vermont | Dot, Wonderland by Night, 1960 | 1960 (release) | Other | `3Cy6iIjI1Bq54jUOi48v78` | [1](https://musicbrainz.org/release-group/f5258ff3-9eb6-3251-a56d-d5fffbb2a48a) |
+| Baby Won’t You Please Come Home | Baby, Won't You Please Come Home | Capitol single, 1957-03-07 | 1957-03-07 (release) | Jump blues | `43nAwASZ7AZMWzfGyCnY48` | [1](https://musicbrainz.org/release/a12ede89-23d1-450c-824e-1d5c2b9e8081) [2](https://musicbrainz.org/release-group/f3674257-e8f3-45ba-8eed-696833592306) |
+| When You’re Smiling | When You're Smiling/The Sheik Of Araby | Capitol T-836, 1957 | 1957 (release) | Jump blues | `5D4yBkYPvTRQXNhOPtS6QR` | [1](https://musicbrainz.org/release/a12ede89-23d1-450c-824e-1d5c2b9e8081) |
+| You and the Night and the Music | You And The Night And The Music | Dot, Wonderland by Night, 1960 | 1960 (release) | Other | `5xmWLeP1Y8utvCIdXSk2f7` | [1](https://musicbrainz.org/release-group/f5258ff3-9eb6-3251-a56d-d5fffbb2a48a) |
+| Birth of the Blues | The Birth Of The Blues | Capitol T-836, 1957 | 1957 (release) | Jump blues | `4ve245VkthFHUZwhirvlO0` | [1](https://musicbrainz.org/release/a12ede89-23d1-450c-824e-1d5c2b9e8081) |
+| Goodnight My Love | Goodnight My Love | Dot, Wonderland by Night, 1960 | 1960 (release) | Other | `1dTUV52ZYa8i3xikQUnRjO` | [1](https://musicbrainz.org/release-group/f5258ff3-9eb6-3251-a56d-d5fffbb2a48a) |
+| I Could Have Danced All Night | I Could Have Danced All Night | Dot, Wonderland by Night, 1960 | 1960 (release) | Other | `70YYlpTf6xky5Lb9b8LXha` | [1](https://musicbrainz.org/release-group/f5258ff3-9eb6-3251-a56d-d5fffbb2a48a) |
+
+Left out:
+
+- Solitude, It's Only a Paper Moon, Imagination, I Love Paris, You're Nobody 'Til Somebody Loves You (Prima with Gia Maione) (Prima Show in the Casbar, Spotify album 6hgJRTsEL9lcLS4P55pYTT (labelled 1963; MusicBrainz 2002 live release)): live album, original release date unclear (Spotify 1963-01-01, MusicBrainz 2002); not added until a dated source is found
+- I'm in the Mood for Love (Don't Worry 'Bout Me medley), Embraceable You/I Got It Bad, Too Marvelous for Words, Them There Eyes/Honeysuckle Rose live medleys (Wild, Cool & Swingin' (live Tahoe/Las Vegas 1957-58 cuts)): overlap catalog tunes already added from the Tahoe/Sahara sets, or medley parts; not duplicated
+- I've Got You Under My Skin, Don't Take Your Love From Me, Just a Gigolo remakes (Capitol 1959): not in catalog (or already in catalog)
+- Louis and Keely! (Dot 1959): Night and Day, Tea for Two, And the Angels Sing, Cheek to Cheek (Dot DLP 3210): Only Spotify copy found credited 'Various Artists'; the original LP is not under Prima/Smith in searches; confirmed again 2026-11-25 (album search)
+- Dot albums Pretty Music Prima Style (1960), Return of the Wildest (1961), The Wildest Comes Home (1962), Together (1960) (Dot): Spotify album search found no original issue (only 2012 Louis Prima Jr. 'Return of the Wildest!' and 2024 'Together'); Pretty Music not found
+- Strictly Prima! (1959), Hey Boy! Hey Girl! (1959) (Capitol): tracklists checked: no further catalog tunes (Autumn Leaves, Lazy River, Saints, Moonglow, Sing Sing Sing already in catalog)
+- Stardust (Prima 1930s sides): no Spotify track under Prima (only a Venuti/Norvo/Prima 1965 'Performance' track, 4:02)
+- Just One of Those Things (The Wildest Comes Home! (Capitol T-1723, released 1962-06-04, per 45worlds snippet) / Wild, Cool & Swingin' comp.): Spotify has Witnesses 2:38 (Expanded Edition of The Wildest Comes Home) and 2:37 (1999 comp); I could not confirm the tune is on the original 1962 LP (it may be a bonus/single), so not added. A third, 'Louis Prima with Orchestra' 2:34 on a 2016 'Pennies From Heaven' album is undated.
+
 ## Buddy Johnson
 
 - MusicBrainz: https://musicbrainz.org/artist/62924f76-6c13-4e81-8c07-387acd278829
@@ -356,6 +541,18 @@ Left out:
 - Since I Fell for You (Decca 48016, 1945): already in catalog
 - Other sides (Because, Jet, Satisfy My Soul, Root Man Blues, When My Man Comes Home, They All Say I'm the Biggest Fool ...) (Decca): not in catalog
 
+## Buddy Johnson (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/62924f76-6c13-4e81-8c07-387acd278829
+- Notes: Second pass: scanned four Spotify Buddy Johnson albums (2pVXgtrk2bzcFq45vx2ulO, 4BZGz34IiJHnbwKJRkthOM, 0JLPEXkix83CRRVH2Et7YP, 2HkDvVJTtoyxYwLHX9bbiW) against the catalog; nothing new. Spotify requests used: 5.
+- Added: 0 recordings
+
+Left out:
+
+- Stormy Weather (3:18, 1946-1952 comp.), Since I Fell for You (other copies), Baby You're Always on My Mind etc. (Decca): same sessions as already-catalogued Stormy Weather 1951 and Since I Fell for You 1945, or not catalog tunes
+- Further tunes on 'Presenting Buddy Johnson' (39 tracks), 'Buddy Johnson & His Orchestra' (56 tracks), 'Buddy Johnson and His Orchestra' (16) (Spotify): scanned with automatic catalog matching: no further catalog tunes (hits were When My Man Comes Home, No More Love, I Don't Care Who Knows: not catalog)
+- Mercury LPs Walk 'Em, Rockin' and Rollin' (Mercury 1950s): not found on Spotify in album searches
+
 ## Joe Liggins
 
 - MusicBrainz: https://musicbrainz.org/artist/0f466952-be31-4c2e-a74c-daf799d89ab3
@@ -371,6 +568,19 @@ Left out:
 - Caravan (Exclusive 216): Spotify matches exist (e.g. 0tmBHaV7rSX5aRMQIcOFD6, 2:58) but no readable source dates the session or the Exclusive 216 release; the only date was in a Spotify track title
 - Tenderly (MusicBrainz 1992 comp): could not confirm it is a Liggins recording
 - Other sides (The Honeydripper, Pink Champagne, ...): not in catalog
+
+## Joe Liggins (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/0f466952-be31-4c2e-a74c-daf799d89ab3
+- Notes: Second pass: scanned four Spotify albums (Joe Liggins & The Honeydrippers 1989, The Honeydripper 1996, After Hours at the Honeydripper, plus a search for others). The only catalog tune with a Spotify copy is I Cover the Waterfront, undated. Spotify requests used: 5.
+- Added: 0 recordings
+
+Left out:
+
+- Caravan (Exclusive 216): undated: Wikipedia only says the 1948 LP (EX-1004) was recorded 1945-47; Spotify match from pass one stays unused
+- I Cover the Waterfront (Exclusive, 'Fascination' coupling) (Exclusive): Spotify match exists (1rD598jb1khIIzZhgUjcaR, 2:39, album 'The Honeydripper' 1996) but no source dates the session or the release
+- Walkin' (Exclusive): a different tune from Richard Carpenter's Walkin'
+- Sugar Lump, Going Back to New Orleans, Honeydripper etc. (Exclusive/Specialty): not catalog tunes
 
 ## Ray Charles
 
@@ -440,6 +650,33 @@ Left out:
 - Cry, Don't Cry Baby, Teardrops..., 'Born to Lose', 'Hit the Road Jack', 'What'd I Say', 'I Got a Woman', 'Hallelujah I Love Her So' etc.: not in catalog (Cry as a different song from Cry Me a River; 'Hallelujah I Love Her So' is not the Youmans 'Hallelujah')
 - Hardhearted Hannah, Diane, Josephine, Let the Good Times Roll, Just for a Thrill, Two Years of Torture, Doodlin', Sweet Sixteen Bars, Hornful Soul, Alabamy Bound, California Here I Come, Mississippi Mud, Blue Hawaii, Deep in the Heart of Texas, Carry Me Back to Old Virginny, Moon Over Miami (Genius Hits the Road), One Mint Julep, I'm Gonna Move to the Outskirts of Town, Stompin' Room Only (Dedicated to You; The Genius of Ray Charles; Genius + Soul = Jazz; The Great Ray Charles; Genius Hits the Road): not in catalog (Chattanooga Choo Choo is #914 but is on Genius Hits the Road as a country-ish remake; not searched)
 
+## Ray Charles (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/2ce02909-598b-44ef-a456-151ba0a3bd70
+- Notes: Second pass. Dates re-read from the Ray Charles Video Museum blog (one entry per tune) and Wikipedia album pages. About 25 Spotify searches in total across both attempts; the ABC/Tangerine 1964-72 and Crossover 1974-79 albums are mostly absent from the PL catalog. Four additions: Louise (1974, dateIsRelease), Winter Wonderland (1984 sessions), and the Genius Loves Company duets Fever (Natalie Cole) and Over the Rainbow (Johnny Mathis), both dated by release. How Long Has This Been Going On and I Didn't Know What Time It Was remain rejected for length/date mismatch.
+- Added: 4 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Over the Rainbow | Over The Rainbow | Concord, 2004 | 2004-08-31 (release) | Vocal jazz | `31llHJejDfaxqbv7I8Ecnf` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/over-rainbow-with-johnny-mathis.html) |
+| Winter Wonderland | Winter Wonderland - Remastered | Columbia 39415 | 1984 | Vocal jazz | `3wjffQonihCzjoM3MoBt71` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/winter-wonderland.html) |
+| Louise | Louise - 2025 Remaster | Crossover 9000, 1974 | 1974-01 (release) | Rhythm and blues | `2zmxJW2k43m0ofBeOkYcJS` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/louise.html) |
+| Fever (1956; Eddie Cooley, John Davenport | Fever | Concord, 2004 | 2004-08-31 (release) | Vocal jazz | `6aJEgZFcPFJ3WuGm6EzqfH` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/the-fever.html) [2](https://raycharlesvideomuseum.blogspot.com/2014/11/fever.html) |
+
+Left out:
+
+- How Long Has This Been Going On (True to Life, Crossover 19142 (1977-10)): Spotify has only the 2006 'Ray Sings, Basie Swings' overdub (6:22) and a True Genius track of 5:21 that does not match the LP length 5:07; not accepted.
+- I Didn't Know What Time It Was (I'm All Yours Baby (1969-02), recorded at RPM LA): candidate: True Genius 6nv1BLpYvXF4u3Z3MVWw4l (4:52) but LP length not verified; undated beyond release (1969-02).
+- Someone to Watch Over Me (single ABC 11251 (1969-11) / Through the Eyes of Love (1972)): searched with album hint, no Spotify result; undated (RPM LA).
+- Gloomy Sunday, Yesterdays (A Portrait of Ray (1968) / I'm All Yours Baby (1969)): recorded February 1968 at RPM International LA; searched, no Spotify result.
+- What'll I Do, Blues in the Night (Ain't It So, Crossover 19251 (1979-09)): searched, no Spotify result (Blues in the Night only a 7:39 'Jazz & Blues' track, likely live); undated RPM LA.
+- Be My Love (True to Life (1977-10)): searched twice (with album hint): no Spotify result.
+- Love Is Here to Stay, Memories of You (I'm All Yours Baby, ABC/Tangerine 675 (1969-02)): searched with and without album hint: only Ray Charles Singers.
+- You Leave Me Breathless, I May Be Wrong (Through the Eyes of Love (1972-08); Volcanic Action of My Soul (1971-04)): searched with album hints: no results.
+- Let's Call the Whole Thing Off (Just Between Us, Columbia 40703 (1988-09)): searched with album hint: no result (already in catalog by Sam Cooke only).
+- Bess, You Is My Woman Now; It Ain't Necessarily So (Porgy and Bess, RCA (1976-04)): searched again with 'Ray Charles, Cleo Laine': only classical/Ella-Louis versions.
+- You Are My Sunshine (2005 duet, Genius & Friends) (2005): searched: only the 1962 versions on Spotify.
+
 ## Sam Cooke
 
 - MusicBrainz: https://musicbrainz.org/artist/6c8fd0be-d961-454c-aee0-4366a6dbc993
@@ -505,6 +742,27 @@ Left out:
 
 Artists from the "Artists to add next" list in [`rhythm-and-blues-research.md`](rhythm-and-blues-research.md), same method.
 
+## Sam Cooke (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/6c8fd0be-d961-454c-aee0-4366a6dbc993
+- Notes: Second pass. Wikipedia album pages were matched against the catalog; the first pass missed Cry Me a River (Mr. Soul), Canadian Sunset (1958 LP), Blue Moon (Keen single) and Basin Street Blues (1964 single), and rejected Frankie and Johnny, which exists as a live Copa track (1964-07-07/08). Five additions. Genre calls: Vocal jazz for the orchestral pop standards (as existing entries), Rhythm and blues for the 1964 band tracks. Spotify requests this pass: 8 for Sam Cooke.
+- Added: 5 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Blue Moon | Blue Moon - Mono | Keen single, 1958 | 1958 (release) | Vocal jazz | `4GkG3eq0ry0El9lfARgqqB` | [1](https://en.wikipedia.org/wiki/Sam_Cooke_discography) |
+| Basin Street Blues | Basin Street Blues | RCA Victor single, 1964 | 1964 (release) | Vocal jazz | `1mePtzDteUn8PLk3YW5WDf` | [1](https://en.wikipedia.org/wiki/Sam_Cooke_discography) |
+| Cry Me a River | Cry Me a River | RCA Victor LPM-2625, 1963 | 1962 | Vocal jazz | `1hnmifV30f0m8YPIZIqnCF` | [1](https://en.wikipedia.org/wiki/Mr._Soul_(Sam_Cooke_album)) |
+| Frankie and Johnny | Frankie And Johnny - Live | RCA Victor, 1964 | 1964-07 | Vocal jazz | `7lCkX8C2en1tHHvryx1ywx` | [1](https://en.wikipedia.org/wiki/Sam_Cooke_at_the_Copa) |
+| Canadian Sunset | Canadian Sunset - Mono | Keen, 1958 | 1958 (release) | Vocal jazz | `45QzzfPhnzjW8aXJ4DTb3W` | [1](https://en.wikipedia.org/wiki/Sam_Cooke_(album)) |
+
+Left out:
+
+- Crazy He Calls Me (#388) (Tribute to the Lady (1959)): searched with album hint 'Tribute to the Lady': no Spotify result (twice in total).
+- Bill Bailey, Won't You Please Come Home (#975), Try a Little Tenderness (#663) (Sam Cooke at the Copa (recorded 1964-07-07/08)): Bill Bailey searched twice (second with Copa hint) with no result; Try a Little Tenderness is only inside a Copa medley (not searched separately). Frankie and Johnny was found and added.
+- Deep River (#651) (Swing Low (1960)): Cooke's Tour / Swing Low track lists in w/ did not show Deep River for Cooke; unverified, not pursued.
+- Mona Lisa, Too Young, Unchained Melody, Tammy, Hey There, The Great Pretender, Around the World (Hits of the 50's) (Keen/RCA 1960): not in catalog; only Secret Love matched (already added).
+
 ## Illinois Jacquet
 
 - MusicBrainz: https://musicbrainz.org/artist/15ab8bb8-7348-4377-ab73-b7acdad1459c
@@ -541,263 +799,70 @@ Left out:
 - Jazz at the Philharmonic items (Body and Soul, Perdido, How High the Moon, etc.): Granz-led JATP, not credited to Jacquet
 - Other non-catalog repertoire (Jacquet Mood, Bottoms Up, Black Velvet, Port of Rico, Uptown Boogie, Destination Moon, Jet Propulsion, etc.): not in catalog
 
-## Ray Charles (follow-up pass)
+## Illinois Jacquet (follow-up pass)
 
-- MusicBrainz: https://musicbrainz.org/artist/2ce02909-598b-44ef-a456-151ba0a3bd70
-- Notes: Second pass. Dates re-read from the Ray Charles Video Museum blog (one entry per tune) and Wikipedia album pages. About 25 Spotify searches in total across both attempts; the ABC/Tangerine 1964-72 and Crossover 1974-79 albums are mostly absent from the PL catalog. Four additions: Louise (1974, dateIsRelease), Winter Wonderland (1984 sessions), and the Genius Loves Company duets Fever (Natalie Cole) and Over the Rainbow (Johnny Mathis), both dated by release. How Long Has This Been Going On and I Didn't Know What Time It Was remain rejected for length/date mismatch.
-- Added: 4 recordings
-
-| Tune | Track | Original release | Date | Genre | Spotify | Source |
-|---|---|---|---|---|---|---|
-| Over the Rainbow | Over The Rainbow | Concord, 2004 | 2004-08-31 (release) | Vocal jazz | `31llHJejDfaxqbv7I8Ecnf` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/over-rainbow-with-johnny-mathis.html) |
-| Winter Wonderland | Winter Wonderland - Remastered | Columbia 39415 | 1984 | Vocal jazz | `3wjffQonihCzjoM3MoBt71` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/winter-wonderland.html) |
-| Louise | Louise - 2025 Remaster | Crossover 9000, 1974 | 1974-01 (release) | Rhythm and blues | `2zmxJW2k43m0ofBeOkYcJS` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/louise.html) |
-| Fever (1956; Eddie Cooley, John Davenport | Fever | Concord, 2004 | 2004-08-31 (release) | Vocal jazz | `6aJEgZFcPFJ3WuGm6EzqfH` | [1](https://raycharlesvideomuseum.blogspot.com/2014/10/the-fever.html) [2](https://raycharlesvideomuseum.blogspot.com/2014/11/fever.html) |
-
-Left out:
-
-- How Long Has This Been Going On (True to Life, Crossover 19142 (1977-10)): Spotify has only the 2006 'Ray Sings, Basie Swings' overdub (6:22) and a True Genius track of 5:21 that does not match the LP length 5:07; not accepted.
-- I Didn't Know What Time It Was (I'm All Yours Baby (1969-02), recorded at RPM LA): candidate: True Genius 6nv1BLpYvXF4u3Z3MVWw4l (4:52) but LP length not verified; undated beyond release (1969-02).
-- Someone to Watch Over Me (single ABC 11251 (1969-11) / Through the Eyes of Love (1972)): searched with album hint, no Spotify result; undated (RPM LA).
-- Gloomy Sunday, Yesterdays (A Portrait of Ray (1968) / I'm All Yours Baby (1969)): recorded February 1968 at RPM International LA; searched, no Spotify result.
-- What'll I Do, Blues in the Night (Ain't It So, Crossover 19251 (1979-09)): searched, no Spotify result (Blues in the Night only a 7:39 'Jazz & Blues' track, likely live); undated RPM LA.
-- Be My Love (True to Life (1977-10)): searched twice (with album hint): no Spotify result.
-- Love Is Here to Stay, Memories of You (I'm All Yours Baby, ABC/Tangerine 675 (1969-02)): searched with and without album hint: only Ray Charles Singers.
-- You Leave Me Breathless, I May Be Wrong (Through the Eyes of Love (1972-08); Volcanic Action of My Soul (1971-04)): searched with album hints: no results.
-- Let's Call the Whole Thing Off (Just Between Us, Columbia 40703 (1988-09)): searched with album hint: no result (already in catalog by Sam Cooke only).
-- Bess, You Is My Woman Now; It Ain't Necessarily So (Porgy and Bess, RCA (1976-04)): searched again with 'Ray Charles, Cleo Laine': only classical/Ella-Louis versions.
-- You Are My Sunshine (2005 duet, Genius & Friends) (2005): searched: only the 1962 versions on Spotify.
-
-## Sam Cooke (follow-up pass)
-
-- MusicBrainz: https://musicbrainz.org/artist/6c8fd0be-d961-454c-aee0-4366a6dbc993
-- Notes: Second pass. Wikipedia album pages were matched against the catalog; the first pass missed Cry Me a River (Mr. Soul), Canadian Sunset (1958 LP), Blue Moon (Keen single) and Basin Street Blues (1964 single), and rejected Frankie and Johnny, which exists as a live Copa track (1964-07-07/08). Five additions. Genre calls: Vocal jazz for the orchestral pop standards (as existing entries), Rhythm and blues for the 1964 band tracks. Spotify requests this pass: 8 for Sam Cooke.
-- Added: 5 recordings
+- MusicBrainz: https://musicbrainz.org/artist/15ab8bb8-7348-4377-ab73-b7acdad1459c
+- Notes: Second pass, continuing results/illinois-jacquet.json (14 recordings already merged). Dates and personnel from Jan Evensmo's Jacquet solography (jazzarcheology.com), jazzdisco.org Verve/Clef year pages and Wikipedia album pages; matches are by title, credited artist, album and track length against MusicBrainz track lengths of the original releases. Searched this pass: 20 tune queries; 12 matched. Spotify then returned QUOTA_EXCEEDED with a ~5.6 hour wait (until about 14:05 on 2026-11-26), so the rest of the queue is listed as not searched. Genre for all: Mainstream jazz (1955-64 small-group dates).
+- Added: 12 recordings
 
 | Tune | Track | Original release | Date | Genre | Spotify | Source |
 |---|---|---|---|---|---|---|
-| Blue Moon | Blue Moon - Mono | Keen single, 1958 | 1958 (release) | Vocal jazz | `4GkG3eq0ry0El9lfARgqqB` | [1](https://en.wikipedia.org/wiki/Sam_Cooke_discography) |
-| Basin Street Blues | Basin Street Blues | RCA Victor single, 1964 | 1964 (release) | Vocal jazz | `1mePtzDteUn8PLk3YW5WDf` | [1](https://en.wikipedia.org/wiki/Sam_Cooke_discography) |
-| Cry Me a River | Cry Me a River | RCA Victor LPM-2625, 1963 | 1962 | Vocal jazz | `1hnmifV30f0m8YPIZIqnCF` | [1](https://en.wikipedia.org/wiki/Mr._Soul_(Sam_Cooke_album)) |
-| Frankie and Johnny | Frankie And Johnny - Live | RCA Victor, 1964 | 1964-07 | Vocal jazz | `7lCkX8C2en1tHHvryx1ywx` | [1](https://en.wikipedia.org/wiki/Sam_Cooke_at_the_Copa) |
-| Canadian Sunset | Canadian Sunset - Mono | Keen, 1958 | 1958 (release) | Vocal jazz | `45QzzfPhnzjW8aXJ4DTb3W` | [1](https://en.wikipedia.org/wiki/Sam_Cooke_(album)) |
+| Stella by Starlight | Stella By Starlight | Epic BA 17033, 1962 | 1962-05-21 | Mainstream jazz | `0hdJ2KslW0sX8YcCLMLulY` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| Honeysuckle Rose | Honeysuckle Rose | Clef 89164 / MGC-676, 1956 | 1955-11-03 | Mainstream jazz | `7EzvezcvVSZWSe00sI3lVf` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) [2](https://www.jazzdisco.org/verve-records/discography-1955/) |
+| Indiana (Back Home Again in Indiana) | Indiana | Epic BA 17033, 1962 | 1962-03-28 | Mainstream jazz | `4L7xbsyMFHR9unmESpO9re` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| Satin Doll | Satin Doll | Epic BA 17033, 1962 | 1962-02-05 | Mainstream jazz | `27Wm6aovgWQaAh4hXrOrD1` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| Love Is Here to Stay | Love Is Here to Stay (11-03-55) | Clef MGC-676, 1955 | 1955-11-03 | Mainstream jazz | `3FE9m9aKHMEykp7Yh8F37J` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) [2](https://www.jazzdisco.org/verve-records/discography-1955/) |
+| Star Eyes | Star Eyes | Argo LPS-735, 1964 | 1964-02-13 | Mainstream jazz | `32k0EneWITMli1uqyhFzlr` | [1](https://en.wikipedia.org/wiki/Desert_Winds) [2](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| East of the Sun (and West of the Moon) | East Of The Sun (11-03-55) | Clef MGC-676, 1955 | 1955-11-03 | Mainstream jazz | `4AtnWAFYhsm84rGnT33x9b` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) [2](https://www.jazzdisco.org/verve-records/discography-1955/) |
+| Imagination | Imagination | Epic BA 17033, 1962 | 1962-05-21 | Mainstream jazz | `7sPsZJ2qdXYONODiSbipxM` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| Lester Leaps In | Lester Leaps In | Argo LPS-735, 1964 | 1964-02-13 | Mainstream jazz | `7I4a4qeYHd0P2Bt69aghzG` | [1](https://en.wikipedia.org/wiki/Desert_Winds) [2](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| Have You Met Miss Jones | Have You Met Miss Jones? | Clef MGC-750 / Verve MGV-8023, 1956-57 | 1956-10-16 | Mainstream jazz | `6KO87DQYGK9J6D7FEgM4Rh` | [1](https://en.wikipedia.org/wiki/Swing%27s_the_Thing_(Illinois_Jacquet_album)) [2](https://www.jazzdisco.org/verve-records/discography-1956/) [3](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| Can’t We Be Friends | Can't We Be Friends? | Clef MGC-750 / Verve MGV-8023, 1956-57 | 1956-10-16 | Mainstream jazz | `4rc6WCoDUe430F5aQqydZ1` | [1](https://en.wikipedia.org/wiki/Swing%27s_the_Thing_(Illinois_Jacquet_album)) [2](https://www.jazzdisco.org/verve-records/discography-1956/) [3](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| Harlem Nocturne | Harlem Nocturne | Clef MGC-750 / Verve MGV-8023, 1956-57 | 1956-10-16 | Mainstream jazz | `6fZsI1PDozJ7AZZ2mRlZ9l` | [1](https://en.wikipedia.org/wiki/Swing%27s_the_Thing_(Illinois_Jacquet_album)) [2](https://www.jazzdisco.org/verve-records/discography-1956/) [3](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
 
 Left out:
 
-- Crazy He Calls Me (#388) (Tribute to the Lady (1959)): searched with album hint 'Tribute to the Lady': no Spotify result (twice in total).
-- Bill Bailey, Won't You Please Come Home (#975), Try a Little Tenderness (#663) (Sam Cooke at the Copa (recorded 1964-07-07/08)): Bill Bailey searched twice (second with Copa hint) with no result; Try a Little Tenderness is only inside a Copa medley (not searched separately). Frankie and Johnny was found and added.
-- Deep River (#651) (Swing Low (1960)): Cooke's Tour / Swing Low track lists in w/ did not show Deep River for Cooke; unverified, not pursued.
-- Mona Lisa, Too Young, Unchained Melody, Tammy, Hey There, The Great Pretender, Around the World (Hits of the 50's) (Keen/RCA 1960): not in catalog; only Secret Love matched (already added).
+- Robbins' Nest (Roulette 1959-11-09): Spotify search found only the 1947 Apollo takes (already in catalog) and a 1966 live Go Power! take; no 1959 Roulette version
 
-## B.B. King (follow-up pass)
+## Illinois Jacquet (follow-up pass 2)
 
-- MusicBrainz: https://musicbrainz.org/artist/dcb03ce3-67a5-4eb3-b2d1-2a12d93a38f3
-- Notes: Second pass. Re-matched the 2291-title MusicBrainz list against the catalog and existing entries. Only Auld Lang Syne (2001 Christmas album) was new and found; Yesterday from Reflections was not found on Spotify. Other candidates (Trouble in Mind, Lover Man, Crown Ellington/instrumental items) are undated RPM takes, live jams or unverifiable. Spotify requests this pass: 3 for B.B. King.
-- Added: 1 recording
+- MusicBrainz: https://musicbrainz.org/artist/15ab8bb8-7348-4377-ab73-b7acdad1459c
+- Notes: Third pass: Spotify step for the sessions left unsearched in illinois-jacquet-2.json. Dates, personnel and locations are from Jan Evensmo's Jacquet solography (jazzarcheology.com); matches by title, credited artist and album. The Argo/Prestige albums on Spotify (Bosses of the Ballad, Bottoms Up, The King!, The Soul Explosion, Desert Winds, The Blues That's Me!) carry the original takes; the 2010 100 Jazz Classics copies of the Bosses tracks run about 3 s longer and were not used. Go Power! is not on Spotify.
+- Added: 22 recordings
 
 | Tune | Track | Original release | Date | Genre | Spotify | Source |
 |---|---|---|---|---|---|---|
-| Auld Lang Syne | Auld Lang Syne | MCA, 2001 | 2001 (release) | Rhythm and blues | `3k5ja9RLntFO9cfn0PwinU` | [1](https://musicbrainz.org/artist/dcb03ce3-67a5-4eb3-b2d1-2a12d93a38f3) |
+| ’Round Midnight | 'Round Midnight | Prestige LP, The Blues, That's Me!, 1970 | 1969-09-16 | Mainstream jazz | `6yMTIv1d0MYvE9WE7MaitM` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| Caravan | Caravan | Prestige LP, The King!, 1968 | 1968-08-20 | Mainstream jazz | `0Ix7RbXc7WrtM3jqoSmgv6` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| St. Louis Blues | St. Louis Blues | Prestige LP, The Soul Explosion, 1969 | 1969-03-25 | Mainstream jazz | `7gjT0xHPti96jrpthUMFIU` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| How High the Moon | How High The Moon | Prestige LP, The King!, 1968 | 1968-08-20 | Mainstream jazz | `2Y6Gy2BUR777OFjrfjhfzM` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| Don’t Blame Me | Don't Blame Me | Prestige LP, Bottoms Up, 1968 | 1968-03-26 | Mainstream jazz | `5DTRo0EH3Bm0Qvj3cAMmOr` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) [2](https://en.wikipedia.org/wiki/Bottoms_Up_(Illinois_Jacquet_album)) |
+| All of Me | All Of Me (01-18-51) | Clef (Verve) session, 1951 | 1951-01-18 | Mainstream jazz | `4Pd1syMUuirZRGlU6nCFue` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) [2](https://www.jazzdisco.org/illinois-jacquet/discography/) |
+| I Love You | I Love You | Argo LP, Bosses of the Ballad: Illinois Jacquet Plays Cole Porter, 1964 | 1964-10-29 | Mainstream jazz | `510VOelKR1D7lulbvZOZgp` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| I’ve Got You Under My Skin | I've Got You Under My Skin | Argo LP, Bosses of the Ballad: Illinois Jacquet Plays Cole Porter, 1964 | 1964-10-29 | Mainstream jazz | `0QoC9vg6GAfnih7eIJvur8` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| Begin the Beguine | Begin The Beguine | Argo LP, Bosses of the Ballad: Illinois Jacquet Plays Cole Porter, 1964 | 1964-10-29 | Mainstream jazz | `6vd5wNQrW4e63yBUY9vDcn` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| It’s All Right with Me | It's All Right With Me | Argo LP, Bosses of the Ballad: Illinois Jacquet Plays Cole Porter, 1964 | 1964-10-29 | Mainstream jazz | `2Z1tHdtAj5tiYmMKbooXE2` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| I Concentrate on You | I Concentrate On You | Argo LP, Bosses of the Ballad: Illinois Jacquet Plays Cole Porter, 1964 | 1964-10-29 | Mainstream jazz | `6HuI7ULSyLBVCbjBxzBIGH` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| I’m a Fool to Want You | I'm A Fool To Want You | Prestige LP, The Soul Explosion, 1969 | 1969-03-25 | Mainstream jazz | `4JiByDHtAFaFWWYQMv63qd` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| Blue and Sentimental | Blue And Sentimental | Prestige LP, The King!, 1968 | 1968-08-20 | Mainstream jazz | `4n0fJFk2OPkbmZUR8wjEYc` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| You’re My Thrill | You're My Thrill | Argo LPS-735 Desert Winds, 1964 | 1964-02-13 | Mainstream jazz | `3xsXUNgx7NWIdsuHQ5oqcn` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) [2](https://en.wikipedia.org/wiki/Desert_Winds) |
+| Get Out of Town | Get Out Of Town | Argo LP, Bosses of the Ballad: Illinois Jacquet Plays Cole Porter, 1964 | 1964-10-29 | Mainstream jazz | `2HuMcURTCeJ2JPzhrLjYPs` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| So in Love (Am I) | So In Love | Argo LP, Bosses of the Ballad: Illinois Jacquet Plays Cole Porter, 1964 | 1964-10-29 | Mainstream jazz | `7hRqljWG6Q2NSSljlGqhRa` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| Our Delight | Our Delight | Prestige LP, Bottoms Up, 1968 | 1968-03-26 | Mainstream jazz | `41rOXRVdCD8uHOPqMwm8e4` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) [2](https://en.wikipedia.org/wiki/Bottoms_Up_(Illinois_Jacquet_album)) |
+| All Through the Night | All Through The Night | Argo LP, Bosses of the Ballad: Illinois Jacquet Plays Cole Porter, 1964 | 1964-10-29 | Mainstream jazz | `2vWKlJMfBcb0mmebs6P70r` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| Canadian Sunset | Canadian Sunset | Argo LPS-735 Desert Winds, 1964 | 1964-02-13 | Mainstream jazz | `5Q0WvVRSjjSOmdTxPDifSt` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) [2](https://en.wikipedia.org/wiki/Desert_Winds) |
+| You Do Something to Me | You Do Something To Me | Argo LP, Bosses of the Ballad: Illinois Jacquet Plays Cole Porter, 1964 | 1964-10-29 | Mainstream jazz | `55m7owpeT5llwZtYfNSJA7` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| After Hours | After Hours | Prestige LP, The Soul Explosion, 1969 | 1969-03-25 | Mainstream jazz | `49cMvBAZLlW3ZOyndzMeNT` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| Goin’ Out of My Head | Going' Out Of My Head | Cadet/Argo LP Spectrum, 1965 | 1965-04-30 | Mainstream jazz | `6jEYHJR5oV4J0kzCsAsySW` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
 
 Left out:
 
-- Yesterday (#619) (MCA/Geffen, Reflections (2003-06-10)): searched twice (with 'B.B. King' and 'BB King'); no Spotify track returned. Reflections 'Yesterday' is not found in the PL search.
-- Trouble in Mind (2:36, B.B. King Wails 2003 / RPM-Kent box); Lover Man (7:28 Move to the Groove 2005); I Love You (not the Porter song, 'I Love You So'-type RPM side) (various): undated RPM take / live jam / wrong song; not pursued.
-- Walkin', Cottontail, Sophisticated Lady, Take the 'A' Train, Don't Get Around Much Anymore, Blue 'n' Boogie (Crown 1960-62 / 1982): unchanged from first pass: Maxwell Davis-led instrumental Crown LPs, B.B. King's role and dates unverified.
-
-## Big Joe Turner (follow-up pass)
-
-- MusicBrainz: https://musicbrainz.org/artist/b123ba15-c4a5-4281-8117-2e57f8f02496
-- Notes: Second pass. Re-reading the jazzdisco Pablo listing (https://www.jazzdisco.org/pablo-records/) showed the first pass was wrong to treat Pablo 2310-776 'In the Evening' (RCA Studios LA, 1976-03-10, Joe Turner vocal with a blues band) as the stride pianist's album; four tunes from it, four from The Midnight Special (1976-05-27), Red Sails in the Sunset (Nobody in Mind, 1975-08-27) and St. Louis Blues / Time After Time (1977-02-08) were matched and added (11 additions). Only the Pablo I Want a Little Girl was not on Spotify. Spotify requests this pass: about 15 searches for Joe Turner.
-- Added: 11 recordings
-
-| Tune | Track | Original release | Date | Genre | Spotify | Source |
-|---|---|---|---|---|---|---|
-| Summertime | Summertime | Pablo 2310-776 | 1976-03-10 | Mainstream jazz | `3bOsn9FoYfJ0nPW8onduPv` | [1](https://www.jazzdisco.org/pablo-records/) |
-| St. Louis Blues | St. Louis Blues | Pablo 2310-800, 1977 | 1977-02-08 | Mainstream jazz | `7gSATPhDl8RlqEUM8Mo40Y` | [1](https://www.jazzdisco.org/pablo-records/) |
-| Sweet Lorraine | Sweet Lorraine | Pablo 2310-776 | 1976-03-10 | Mainstream jazz | `4IPhjwtWLXPFtxI12FVwvn` | [1](https://www.jazzdisco.org/pablo-records/) |
-| Pennies from Heaven | Pennies From Heaven | Pablo 2310-776 | 1976-03-10 | Mainstream jazz | `7mPXPNNNk6fltDmIQlprYL` | [1](https://www.jazzdisco.org/pablo-records/) |
-| Time After Time | Time After Time | Pablo 2310-943, 1991 (recorded for 2310-800) | 1977-02-08 | Mainstream jazz | `4RWQufzlsXnJG8qMBTdisq` | [1](https://www.jazzdisco.org/pablo-records/) |
-| I Can’t Give You Anything but Love | I Can't Give You Anything But Love | Pablo 2310-844, 1980 | 1976-05-27 | Mainstream jazz | `5zSTShXHT6oFheRg4pYkbg` | [1](https://www.jazzdisco.org/pablo-records/) |
-| I’ve Got the World on a String | I've Got The World On A String | Pablo 2310-776 | 1976-03-10 | Mainstream jazz | `2ub6bqUfTL4ao6h2t4DUzQ` | [1](https://www.jazzdisco.org/pablo-records/) |
-| You’re Driving Me Crazy (What Did I Do?) | You're Driving Me Crazy | Pablo 2310-844 | 1976-05-27 | Mainstream jazz | `0gazLqN1uKgJLpYWMI8OFh` | [1](https://www.jazzdisco.org/pablo-records/) |
-| I’m Gonna Sit Right Down and Write Myself a Letter | I'm Gonna Sit Right Down And Write Myself A Letter | Pablo 2310-844, 1980 | 1976-05-27 | Mainstream jazz | `6DhHlugT4yYfF94UrbQQUk` | [1](https://www.jazzdisco.org/pablo-records/) |
-| Red Sails in the Sunset | Red Sails In The Sunset | Pablo 2310-760, 1976 | 1975-08-27 | Mainstream jazz | `5O2eTZA2P0Lvzs2DyWQm1P` | [1](https://www.jazzdisco.org/pablo-records/) |
-| I Left My Heart in San Francisco | I Left My Heart In San Francisco | Pablo 2310-844 | 1976-05-27 | Mainstream jazz | `569Fshh8fZVx32mOU3ZKku` | [1](https://www.jazzdisco.org/pablo-records/) |
-
-Left out:
-
-- Somebody Loves Me / Rocks in My Bed (Pablo 2310-863 (1978-06-22)): Somebody Loves Me already in catalog; Rocks in My Bed 1978 is a remake of his own 1941 hit.
-- Pennies from Heaven (Atlantic, Big Joe Rides Again) (Atlantic 1332): still undated (4:19); the 1976 Pablo take was added instead.
-- Every Day I Have the Blues (Bluesway 1967-70), How Long (National 1945-47), Honeysuckle Rose/Perdido (Feel So Fine 1965) (various): undated or doubtful vocal; unchanged from first pass. Summertime etc. from the stride pianist's 'Another Epoch' (1976, Pablo 2310-763, solo piano) are NOT Big Joe; 'In the Evening' is.
-- Stormy Monday, Jump for Joy (Turner original), Roll 'Em Pete / Rocks in My Bed / Careless Love remakes (various): wrong song or remake of own earlier hit; unchanged from first pass.
-- I Want a Little Girl (#360) (Pablo 2310-760, Nobody in Mind (1975-08-27)): no Pablo track found on Spotify in two searches (only the 1956 Atlantic take and Roomful of Blues remakes).
-
-## Earl Bostic (follow-up pass)
-
-- MusicBrainz: https://musicbrainz.org/artist/4fa43047-75f2-4590-b7a9-4c66dba0099d
-- Notes: Second pass. Original LP years from Wikipedia (Earl Bostic) and MusicBrainz release groups; Spotify tracklists of Bostic Rocks, Roaring 20's, Fantastic 50's, Alto Magic, Dance Music, Blows a Fuse read and checked against the catalog by title; lengths compared with MusicBrainz where available (Jersey Bounce, Woodside, Air Mail, Night Train, Honeysuckle, Stairway matched within 2 s). All additions are dated by LP/single release (dateIsRelease), as no session dates were found for the later King sides. Spotify requests used: about 19.
-- Added: 21 recordings
-
-| Tune | Track | Original release | Date | Genre | Spotify | Source |
-|---|---|---|---|---|---|---|
-| Autumn Leaves (Les Feuilles Mortes) | Autumn Leaves | King 602, 1958 | 1958 (release) | Rhythm and blues | `0YywumE19GuvhKcbX0ITL7` | [1](https://en.wikipedia.org/wiki/Earl_Bostic) |
-| Honeysuckle Rose | Honeysuckle Rose | King 571, 1958 | 1958 (release) | Rhythm and blues | `27npPi3zbz9laBt96EKgU9` | [1](https://musicbrainz.org/release-group/65c7a741-dfde-4330-8804-44ec4c1a5959) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
-| Stompin’ at the Savoy | Stompin' at The Savoy | King 571, 1958 | 1958 (release) | Rhythm and blues | `3zT6m60DtSwUJ37zIYZ0YS` | [1](https://musicbrainz.org/release-group/65c7a741-dfde-4330-8804-44ec4c1a5959) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
-| More Than You Know | More Than You Know | King 620, 1959 | 1959 (release) | Rhythm and blues | `7sTjxfIiaVXSwOfsiPBUse` | [1](https://musicbrainz.org/release-group/be9d1947-fbd1-4c00-bd81-8146e6a688df) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
-| Softly As in a Morning Sunrise | Softly As In A Morning Sunrise | King 620, 1959 | 1959 (release) | Rhythm and blues | `61DHptuU4zPMlGop98vISF` | [1](https://musicbrainz.org/release-group/be9d1947-fbd1-4c00-bd81-8146e6a688df) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
-| C Jam Blues | C Jam Blues | King 597, 1958 | 1958 (release) | Rhythm and blues | `4vgYT3VAfGHIo6jVp4OFEB` | [1](https://en.wikipedia.org/wiki/Earl_Bostic) |
-| Stairway to the Stars (Park Avenue Fantasy) | Stairway to the Stars | King 597, 1958 | 1958 (release) | Rhythm and blues | `7dh5kuVIPrC4LbFDDw7Pfc` | [1](https://en.wikipedia.org/wiki/Earl_Bostic) |
-| My Heart Stood Still | My Heart Stood Still | King 620, 1959 | 1959 (release) | Rhythm and blues | `2Rp9ptJhkfnBiLUwueilxJ` | [1](https://musicbrainz.org/release-group/be9d1947-fbd1-4c00-bd81-8146e6a688df) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
-| Who Cares? (So Long As You Care for Me) | Who Cares | King 613, 1959 | 1959 (release) | Rhythm and blues | `1kFpnvtrCS3zj1VbEqm1JK` | [1](https://en.wikipedia.org/wiki/Earl_Bostic) [2](https://musicbrainz.org/release-group/4f5e0465-a31e-4a40-9277-ec1e62631d9b) |
-| Jumpin’ At the Woodside | Jumpin' at the Woodside | King 571, 1958 | 1958 (release) | Rhythm and blues | `6BIRgK1rpfinXC8GV3DPIa` | [1](https://musicbrainz.org/release-group/65c7a741-dfde-4330-8804-44ec4c1a5959) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
-| Air Mail Special | Air Mail Special | King 571, 1958 | 1958 (release) | Rhythm and blues | `53sUJhuPakjusSDIC0156r` | [1](https://musicbrainz.org/release-group/65c7a741-dfde-4330-8804-44ec4c1a5959) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
-| Manhattan | Manhattan | King 620, 1959 | 1959 (release) | Rhythm and blues | `5yfi0ETdGUEaSqjWcKGMzD` | [1](https://musicbrainz.org/release-group/be9d1947-fbd1-4c00-bd81-8146e6a688df) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
-| Canadian Sunset | Canadian Sunset | King 602, 1958 | 1958 (release) | Rhythm and blues | `1Xa7JkwfJvJ2DbXqxihQTJ` | [1](https://en.wikipedia.org/wiki/Earl_Bostic) |
-| Night Train | Night Train | King 571, 1958 | 1958 (release) | Rhythm and blues | `2GEyHIbIdGMCWkgB4egy3r` | [1](https://musicbrainz.org/release-group/65c7a741-dfde-4330-8804-44ec4c1a5959) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
-| Tuxedo Junction | Tuxedo Junction | King 571, 1958 | 1958 (release) | Rhythm and blues | `6XsOlNaC2EAjf1YC8dvNy0` | [1](https://musicbrainz.org/release-group/65c7a741-dfde-4330-8804-44ec4c1a5959) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
-| Be My Love | Be My Love | King 597, 1958 | 1958 (release) | Rhythm and blues | `4ZOL6qdMkbnPjnIPaXzlfA` | [1](https://en.wikipedia.org/wiki/Earl_Bostic) |
-| Sentimental Journey | Sentimental Journey | King 613, 1959 | 1959 (release) | Rhythm and blues | `486EEBZNLDI7gSppTlQY3F` | [1](https://en.wikipedia.org/wiki/Earl_Bostic) [2](https://musicbrainz.org/release-group/4f5e0465-a31e-4a40-9277-ec1e62631d9b) |
-| Jersey Bounce | Jersey Bounce | King 571, 1958 | 1958 (release) | Rhythm and blues | `2H8aj1GJaQ29ZL1wS8XNpn` | [1](https://musicbrainz.org/release-group/65c7a741-dfde-4330-8804-44ec4c1a5959) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
-| Harlem Nocturne | Harlem Nocturne | King single, 1957 (later LP Harlem Nocturne, King 1048, 1969) | 1957 (release) | Rhythm and blues | `1icsw9oyMdHiheWWJjXiWU` | [1](https://musicbrainz.org/release-group/cbd58f14-1db7-37d4-b009-6c6e266cc2cf) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
-| Stranger in Paradise | Stranger in Paradise | King 602, 1958 | 1958 (release) | Rhythm and blues | `4zy8yl2sXIKtD9yvV6gfyZ` | [1](https://en.wikipedia.org/wiki/Earl_Bostic) |
-| When Day Is Done | When Day Is Done | King 620, 1959 | 1959 (release) | Rhythm and blues | `660O2HRQeArDePHlYpR1hK` | [1](https://musicbrainz.org/release-group/be9d1947-fbd1-4c00-bd81-8146e6a688df) [2](https://en.wikipedia.org/wiki/Earl_Bostic) |
-
-Left out:
-
-- I Can't Give You Anything but Love (King session 1951-01-10): Spotify 'Dance To The Best Of Bostic' track is 3:18 vs 2:51-2:52 for the King 78 (MusicBrainz): different length, not confirmed as the original take
-- Embraceable You (Bostic for You, 2:50), Linger Awhile/Moonglow/Cherokee/Night and Day etc. on 'Bostic for You' (King LP 503, 1956): same sides as 1950s singles already in catalog, or Embraceable You undated single reissued on the LP (a release-date label would be wrong)
-- Always (3:20), Deep Purple, I'm Getting Sentimental Over You on 'Dance To The Best Of Bostic' (King 500, 1956) (King): already in catalog from the 1951/1953 sessions
-- Temptation; Where or When; Liza, The Man I Love, Tiger Rag (Gotham 1945-47): only year-level dates (mid/late 1947; copaceticcomics.com/artists/Earl Bostic); Spotify album 'Early Earl: Gotham' not found in searches; no confirmed original take
-- Plays the Old Standards (King 295-95, 1955), Dance Time (525, 1956), Alto-Tude (515, 1956), Invitation to Dance (547, 1957), Sweet Tunes of the Swinging '30s (632, 1959), Sentimental '40s (640, 1959), Big Broadway Shows (705, 1960) (King LPs): not on Spotify under album searches (only Roaring 20's, Fantastic 50's, Bostic Rocks, Bostic for You, Alto Magic, Dance Music, Dance To The Best Of Bostic, Blows a Fuse, Harlem Nocturne 2007 found)
-- Love Letters in the Sand, Cherry Pink and Apple Blossom White, Because of You, Tammy, Unchained Melody, Ebb Tide, Be My Love dupe (King): not catalog tunes (Love Letters in the Sand is not the catalog's 'Love Letters')
-- Alto Magic tunes Twilight Time, Goodnight Sweetheart (King 597): not in catalog
-
-## Sammy Price (follow-up pass)
-
-- MusicBrainz: https://musicbrainz.org/artist/a5eaa73b-62e7-4a6e-9723-2437dcb43ed5
-- Notes: Second pass. Found Black & Blue sessions on Spotify: 'Boogie & jazz classics (Bern 1975)' (date 1975-05-25 per Jazz Music Archives via search) and 'Fire' (May 1975, AllMusic/Radio Swiss Jazz). Added 9 catalog tunes. Spotify requests used: about 10.
-- Added: 9 recordings
-
-| Tune | Track | Original release | Date | Genre | Spotify | Source |
-|---|---|---|---|---|---|---|
-| Indiana (Back Home Again in Indiana) | Indiana | Black & Blue (France), 1975 | 1975-05 | Mainstream jazz | `6EZQ5qTEhHFToZsh8MvGUp` | [1](https://www.allmusic.com/album/fire-mw0000654034) [2](https://www.jazzmusicarchives.com/album/sammy-price/fire) [3](https://www.radioswissjazz.ch/en/music-database/title/651412113b77be445fbc27cf86e9941d9baf) |
-| Stormy Weather (Keeps Rainin’ All the Time) | Stormy Weather | Black & Blue 33.111 (France); Summit 1976 | 1975-05-25 | Mainstream jazz | `7KXJBsAvOPAmVeVc0fmn77` | [1](https://www.jazzmusicarchives.com/album/sammy-price/boogie-and-jazz-classics) [2](https://www.allaboutjazz.com/album/boogie-and-jazz-classics-sammy-price) |
-| Gee Baby, Ain’t I Good to You | Gee Baby, Ain't I Good To You | Black & Blue 33.111 (France); Summit 1976 | 1975-05-25 | Mainstream jazz | `3KkSgfWz6nSRRIiL2QXyiD` | [1](https://www.jazzmusicarchives.com/album/sammy-price/boogie-and-jazz-classics) [2](https://www.allaboutjazz.com/album/boogie-and-jazz-classics-sammy-price) |
-| St. James Infirmary | Saint James Infirmary | Black & Blue 33.111 (France); Summit 1976 | 1975-05-25 | Mainstream jazz | `5zdjZswc7fGnlXMNKYyWVA` | [1](https://www.jazzmusicarchives.com/album/sammy-price/boogie-and-jazz-classics) [2](https://www.allaboutjazz.com/album/boogie-and-jazz-classics-sammy-price) |
-| Begin the Beguine | Begin The Beguine | Black & Blue (France), 1975 | 1975-05 | Mainstream jazz | `4u8C7S1Cws5S4OAd95194o` | [1](https://www.allmusic.com/album/fire-mw0000654034) [2](https://www.jazzmusicarchives.com/album/sammy-price/fire) [3](https://www.radioswissjazz.ch/en/music-database/title/651412113b77be445fbc27cf86e9941d9baf) |
-| Sunday | Sunday | Black & Blue 33.111 (France); Summit 1976 | 1975-05-25 | Mainstream jazz | `0k7Gje7NRHdmn5URm9d3bt` | [1](https://www.jazzmusicarchives.com/album/sammy-price/boogie-and-jazz-classics) [2](https://www.allaboutjazz.com/album/boogie-and-jazz-classics-sammy-price) |
-| My Blue Heaven | My Blue Heaven | Black & Blue 33.111 (France); Summit 1976 | 1975-05-25 | Mainstream jazz | `3yYWFTCyphE0YU7VSW0N5P` | [1](https://www.jazzmusicarchives.com/album/sammy-price/boogie-and-jazz-classics) [2](https://www.allaboutjazz.com/album/boogie-and-jazz-classics-sammy-price) |
-| Ain’t She Sweet | Ain't She Sweet | Black & Blue (France), 1975 | 1975-05 | Mainstream jazz | `4XrT9CNEss0KoczNfrAqhp` | [1](https://www.allmusic.com/album/fire-mw0000654034) [2](https://www.jazzmusicarchives.com/album/sammy-price/fire) [3](https://www.radioswissjazz.ch/en/music-database/title/651412113b77be445fbc27cf86e9941d9baf) |
-| Tain’t Nobody’s Business If I Do | Tain't Nobody's Business If I Do | Black & Blue (France), 1975 | 1975-05 | Mainstream jazz | `25awo0cJ6s6WdsFkxqA4NL` | [1](https://www.allmusic.com/album/fire-mw0000654034) [2](https://www.jazzmusicarchives.com/album/sammy-price/fire) [3](https://www.radioswissjazz.ch/en/music-database/title/651412113b77be445fbc27cf86e9941d9baf) |
-
-Left out:
-
-- Don't Blame Me; Ain't Misbehavin' (Boogie & Jazz Classics CD bonus tracks (Spotify 7oZVlhb90ZWXhByLy5Qeng, 7oZVlhb90ZWXhByLy5Qeng/1W306wKxCaBaZEXtrnDFPX)): CD bonus tracks; session date not confirmed to be the 1975-05-25 Bern date
-- Black And Blue Blues, Walkin' Down Pigalle, Swingin' Kansas City Style, Back Home Again To France (Fire / Good Paree): different songs from the catalog titles with similar names
-- After You've Gone, Body and Soul, Honeysuckle Rose, Royal Garden Blues, Sweet Georgia Brown, Please Don't Talk About Me, Trouble in Mind, Kansas City, Roll 'Em, Avalon, Love for Sale etc. (other Black & Blue / Sackville LPs; 'Blues Legend' (73-track comp 290sCyFV2VAjy04vcsjGKk), 'Good Paree' (2007)): Blues Legend and the other albums not scanned (budget/time); Good Paree scanned: no catalog tunes with a dated source
-
-## Louis Prima (follow-up pass)
-
-- MusicBrainz: https://musicbrainz.org/artist/b5997eef-2516-491a-a10e-5cee842bbcdc
-- Notes: Second pass. Read Spotify album tracklists (Wonderland By Night, Wild Cool & Swingin', Capitol Collectors Series, Breaking It Up!, The Call of the Wildest and The Wildest! Expanded, Hey Boy! Hey Girl!, Strictly Prima!, Prima Show in the Casbar) and matched titles to the catalog automatically. Added 3 Capitol 1957 tracks and the 5 catalog tunes of the Dot album Wonderland by Night, all dated by original LP/single release (no readable session dates). The 1936 Brunswick Dinah/Lazy River/Sing Sing Sing takes are dated 1936-02-28 (DAHR matrix pages via search) but the Spotify check was blocked by Spotify's quota. Resumed after the block: Dinah (New Orleans Gang) added with the DAHR date. Spotify requests used this pass: about 24.
-- Added: 9 recordings
-
-| Tune | Track | Original release | Date | Genre | Spotify | Source |
-|---|---|---|---|---|---|---|
-| Polka Dots and Moonbeams | Polka Dots And Moonbeams | Dot, Wonderland by Night, 1960 | 1960 (release) | Other | `2bqYSnEFUQBTHNsAdHzhj3` | [1](https://musicbrainz.org/release-group/f5258ff3-9eb6-3251-a56d-d5fffbb2a48a) |
-| Dinah | Dinah - Mono | Brunswick (LA1103), 1936 | 1936-02-28 | Swing | `4ckqyxSVLyuQpVLjTMaBrH` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000664671) |
-| Moonlight in Vermont | Moonlight In Vermont | Dot, Wonderland by Night, 1960 | 1960 (release) | Other | `3Cy6iIjI1Bq54jUOi48v78` | [1](https://musicbrainz.org/release-group/f5258ff3-9eb6-3251-a56d-d5fffbb2a48a) |
-| Baby Won’t You Please Come Home | Baby, Won't You Please Come Home | Capitol single, 1957-03-07 | 1957-03-07 (release) | Jump blues | `43nAwASZ7AZMWzfGyCnY48` | [1](https://musicbrainz.org/release/a12ede89-23d1-450c-824e-1d5c2b9e8081) [2](https://musicbrainz.org/release-group/f3674257-e8f3-45ba-8eed-696833592306) |
-| When You’re Smiling | When You're Smiling/The Sheik Of Araby | Capitol T-836, 1957 | 1957 (release) | Jump blues | `5D4yBkYPvTRQXNhOPtS6QR` | [1](https://musicbrainz.org/release/a12ede89-23d1-450c-824e-1d5c2b9e8081) |
-| You and the Night and the Music | You And The Night And The Music | Dot, Wonderland by Night, 1960 | 1960 (release) | Other | `5xmWLeP1Y8utvCIdXSk2f7` | [1](https://musicbrainz.org/release-group/f5258ff3-9eb6-3251-a56d-d5fffbb2a48a) |
-| Birth of the Blues | The Birth Of The Blues | Capitol T-836, 1957 | 1957 (release) | Jump blues | `4ve245VkthFHUZwhirvlO0` | [1](https://musicbrainz.org/release/a12ede89-23d1-450c-824e-1d5c2b9e8081) |
-| Goodnight My Love | Goodnight My Love | Dot, Wonderland by Night, 1960 | 1960 (release) | Other | `1dTUV52ZYa8i3xikQUnRjO` | [1](https://musicbrainz.org/release-group/f5258ff3-9eb6-3251-a56d-d5fffbb2a48a) |
-| I Could Have Danced All Night | I Could Have Danced All Night | Dot, Wonderland by Night, 1960 | 1960 (release) | Other | `70YYlpTf6xky5Lb9b8LXha` | [1](https://musicbrainz.org/release-group/f5258ff3-9eb6-3251-a56d-d5fffbb2a48a) |
-
-Left out:
-
-- Solitude, It's Only a Paper Moon, Imagination, I Love Paris, You're Nobody 'Til Somebody Loves You (Prima with Gia Maione) (Prima Show in the Casbar, Spotify album 6hgJRTsEL9lcLS4P55pYTT (labelled 1963; MusicBrainz 2002 live release)): live album, original release date unclear (Spotify 1963-01-01, MusicBrainz 2002); not added until a dated source is found
-- I'm in the Mood for Love (Don't Worry 'Bout Me medley), Embraceable You/I Got It Bad, Too Marvelous for Words, Them There Eyes/Honeysuckle Rose live medleys (Wild, Cool & Swingin' (live Tahoe/Las Vegas 1957-58 cuts)): overlap catalog tunes already added from the Tahoe/Sahara sets, or medley parts; not duplicated
-- I've Got You Under My Skin, Don't Take Your Love From Me, Just a Gigolo remakes (Capitol 1959): not in catalog (or already in catalog)
-- Louis and Keely! (Dot 1959): Night and Day, Tea for Two, And the Angels Sing, Cheek to Cheek (Dot DLP 3210): Only Spotify copy found credited 'Various Artists'; the original LP is not under Prima/Smith in searches; confirmed again 2026-11-25 (album search)
-- Dot albums Pretty Music Prima Style (1960), Return of the Wildest (1961), The Wildest Comes Home (1962), Together (1960) (Dot): Spotify album search found no original issue (only 2012 Louis Prima Jr. 'Return of the Wildest!' and 2024 'Together'); Pretty Music not found
-- Strictly Prima! (1959), Hey Boy! Hey Girl! (1959) (Capitol): tracklists checked: no further catalog tunes (Autumn Leaves, Lazy River, Saints, Moonglow, Sing Sing Sing already in catalog)
-- Stardust (Prima 1930s sides): no Spotify track under Prima (only a Venuti/Norvo/Prima 1965 'Performance' track, 4:02)
-- Just One of Those Things (The Wildest Comes Home! (Capitol T-1723, released 1962-06-04, per 45worlds snippet) / Wild, Cool & Swingin' comp.): Spotify has Witnesses 2:38 (Expanded Edition of The Wildest Comes Home) and 2:37 (1999 comp); I could not confirm the tune is on the original 1962 LP (it may be a bonus/single), so not added. A third, 'Louis Prima with Orchestra' 2:34 on a 2016 'Pennies From Heaven' album is undated.
-
-## Lloyd Glenn (follow-up pass)
-
-- MusicBrainz: https://musicbrainz.org/artist/deff83b6-99fc-4e17-b08a-ffc22797c2b6
-- Notes: Second pass. Scanned the Classics '1951-1952' Spotify album (4B6ReOwK3JWprAlsPLe8WU): added Boogie Woogie on St. Louis Blues (month-level date from the track title). Spotify requests used: 2.
-- Added: 0 recordings
-
-Left out:
-
-- The Sheik of Araby, True Blue Lou, On the Sunny Side of the Street, Liza (Spotify '1951-1952' (Classics) tracks 17-20, titles tagged (11-18-36)): title date 11-18-36 is implausible for Glenn's 1951-52 Aladdin sides (probably a different session or a mis-tag); no corroboration, so not added
-- Tickle Toe Two Step (10-26-52) (Classics): different tune from Lester Young's Tickle Toe
-- Every Day I Have the Blues, Love for Sale, Muskrat Ramble, Heat Wave, Liza, Strollin' etc. (1960s-80s LPs): undated; no Glenn album found beyond the Classics 1951-52 set
-- Boogie Woogie On St. Louis Blues (06-?-51) (Aladdin, Boogie Woogie on St. Louis Blues, 1951): only date is a Spotify reissue track title, and the same reissue set carries clearly wrong date tags; left out
-
-## Louis Jordan (follow-up pass)
-
-- MusicBrainz: https://musicbrainz.org/artist/b8b30699-7814-4fd1-ab75-6f22f5da0fac
-- Notes: Second pass. Spotify album searches for Classics 1950-51/1953-54 volumes found nothing (only Disc A/B 2001 set, Presenting Louis Jordan 116-track set and a 2020 compilation). Scanned all 116 tracks of 'Presenting Louis Jordan & His Tympany Five' (6VIAwVout3Ks3QVegzsOZN) against the catalog: only Is You Is, Baby It's Cold Outside, Honeysuckle Rose (all already in catalog) match; no I Can't Give You Anything but Love, Trust in Me, Perdido, I Didn't Know What Time It Was. Somebody Up There Digs Me (Mercury 1956/57, 3Oi4pLtW9GbwTX1Oycdjvt) tracklist was read and contains only remakes. Spotify requests used: 6. Spotify requests used: about 8.
-- Added: 0 recordings
-
-Left out:
-
-- I Can't Give You Anything but Love, Baby; Trust in Me; Perdido; I Didn't Know What Time It Was (Decca 27620 (rec. 1951-03-01), 27784 (1951-06-05), 29424 (1954-01-04), 29166 (1953)): still no Spotify match: not on the 116-track Presenting Louis Jordan set; Classics volumes not on Spotify under album searches. Remaining ideas: 'Jazz & Blues Collection 18', 'Jivin' With Jordan', 'One Guy Named Louis' (Aladdin), 'Rockin' & Jivin' 1956/57' (MusicBrainz release groups in p2/rg-jordan.txt). retried after the block lifted: no further sets found
-- Somebody Up There Digs Me (Mercury MG 20196, 1956/57) tracklist; Hallelujah! Louis Jordan Is Back (Tangerine 1964: September Song etc.); Louis Jordan & Chris Barber 1977 (Black and Tan Fantasy etc.); 1970s albums (Mercury/Tangerine/Black & Blue): Somebody Up There Digs Me (Mercury, 3Oi4pLtW9GbwTX1Oycdjvt) tracklist read: Caldonia, Is You Is, Run Joe, Early in the Morning, Choo Choo Ch'Boogie, etc. - these are the 1956 Mercury remakes of Decca hits; only Is You Is is a catalog tune and it is a remake (rejected). Hallelujah! Louis Jordan Is Back (Tangerine 1964) and the 1970s albums are not on Spotify under album searches.
-- I've Found a New Baby (V-Disc 175, 1943) (V-Disc): undated session; not searched
-
-## Buddy Johnson (follow-up pass)
-
-- MusicBrainz: https://musicbrainz.org/artist/62924f76-6c13-4e81-8c07-387acd278829
-- Notes: Second pass: scanned four Spotify Buddy Johnson albums (2pVXgtrk2bzcFq45vx2ulO, 4BZGz34IiJHnbwKJRkthOM, 0JLPEXkix83CRRVH2Et7YP, 2HkDvVJTtoyxYwLHX9bbiW) against the catalog; nothing new. Spotify requests used: 5.
-- Added: 0 recordings
-
-Left out:
-
-- Stormy Weather (3:18, 1946-1952 comp.), Since I Fell for You (other copies), Baby You're Always on My Mind etc. (Decca): same sessions as already-catalogued Stormy Weather 1951 and Since I Fell for You 1945, or not catalog tunes
-- Further tunes on 'Presenting Buddy Johnson' (39 tracks), 'Buddy Johnson & His Orchestra' (56 tracks), 'Buddy Johnson and His Orchestra' (16) (Spotify): scanned with automatic catalog matching: no further catalog tunes (hits were When My Man Comes Home, No More Love, I Don't Care Who Knows: not catalog)
-- Mercury LPs Walk 'Em, Rockin' and Rollin' (Mercury 1950s): not found on Spotify in album searches
-
-## Joe Liggins (follow-up pass)
-
-- MusicBrainz: https://musicbrainz.org/artist/0f466952-be31-4c2e-a74c-daf799d89ab3
-- Notes: Second pass: scanned four Spotify albums (Joe Liggins & The Honeydrippers 1989, The Honeydripper 1996, After Hours at the Honeydripper, plus a search for others). The only catalog tune with a Spotify copy is I Cover the Waterfront, undated. Spotify requests used: 5.
-- Added: 0 recordings
-
-Left out:
-
-- Caravan (Exclusive 216): undated: Wikipedia only says the 1948 LP (EX-1004) was recorded 1945-47; Spotify match from pass one stays unused
-- I Cover the Waterfront (Exclusive, 'Fascination' coupling) (Exclusive): Spotify match exists (1rD598jb1khIIzZhgUjcaR, 2:39, album 'The Honeydripper' 1996) but no source dates the session or the release
-- Walkin' (Exclusive): a different tune from Richard Carpenter's Walkin'
-- Sugar Lump, Going Back to New Orleans, Honeydripper etc. (Exclusive/Specialty): not catalog tunes
-
-## Roy Milton (follow-up pass)
-
-- MusicBrainz: https://musicbrainz.org/artist/2714bc8c-2755-47e3-803a-27826568f7d8
-- Notes: Second pass: scanned Spotify 'Hop, Skip and Jump' (48 tracks) and 'Roy Milton And His Solid Senders' (25); four catalog tunes found but undated. Spotify requests used: 3.
-- Added: 0 recordings
-
-Left out:
-
-- I Want a Little Girl (23tuQeGrtpC3wHYGQJ7snZ, 2:46), One O'Clock Jump (7dXLcxn3prWWsLCuxNmVem, 1:56), Marie / Oh Marie (3dwVbvuWn2Xy7mB0tCCvO0 2:08 / 7bamUR5Gs0D0MGoljLObaY 2:21), Blue Turning Grey Over You (3f5C9l6ZhMykXQo3x9NMJk, 2:21) (Specialty (Spotify 'Hop, Skip and Jump' 2023, 'Roy Milton And His Solid Senders' 1992)): Spotify matches exist but no readable source gives a session or release date (Wikipedia, honkingduck, DAHR snippets read; 45cat blocked, 45worlds not reachable); could be added with release years once Specialty single dates are found
-- Night and Day (I Miss You So) (Specialty): different song
-- Other Milton hits (Specialty): not in catalog
-
-## Carrie Smith (follow-up pass)
-
-- MusicBrainz: https://musicbrainz.org/artist/0ee6f0bd-60ab-478c-9a5f-98d1af110102
-- Notes: Second pass: no additions. Four track queries and one album search found nothing by Carrie Smith besides the tracks already in the catalog. Spotify requests used: 5.
-- Added: 0 recordings
-
-Left out:
-
-- Nobody Knows You When You're Down and Out; Careless Love; Everybody Loves My Baby; Yesterdays (Black & Blue / Evidence): retried 2026-11-25 with track:/artist: queries under 'Carrie Smith': Spotify returned no tracks at all
-- Deep Purple; Mean to Me; Am I Blue; Body and Soul (Marians' / Evidence): undated and Spotify has no Carrie Smith album (album search 'Carrie Smith blues singer' found nothing)
+- I Wish I Knew (The King!, 1968-08-20) (Prestige The King!): Spotify's only track is 'I Wish I Knew How It Would Feel to Be Free' (6:38), Billy Taylor's different song, not Harry Warren's 'I Wish I Knew'.
+- On a Clear Day; Watermelon Man; I Want a Little Girl (Go Power!, 1966-03) (Cadet/Argo Go Power!): Searched (also with a longer title): Go Power! is not on Spotify; no Jacquet track found.
+- Do I Love You?; Use Your Imagination; Everytime We Say Goodbye (Bosses of the Ballad): not in catalog (Do I Love You? is a different song from catalog 'I Love You' and 'Why Do I Love You?')
+- Lover Come Back to Me, On the Sunny Side of the Street, Flying Home (leader versions): already searched in the earlier pass (see illinois-jacquet-2); not repeated here
+- Ghost of a Chance (Bottoms Up, 1968-03-26) (Prestige Bottoms Up): not searched: not in this pass's query list (the 1968 Bottoms Up take; a 1945 Apollo version is already in the catalog)
+- Other 1964-69 sides (Desert Winds, Bottoms Up, The King!, Soul Explosion, Blues That's Me originals, Spectrum originals): not in catalog
 
 ## Jimmy Smith
 
@@ -1353,119 +1418,6 @@ Left out:
 - 1940s/50s McShann sides of catalog tunes (On the Sunny Side of the Street, I Want a Little Girl, Trouble in Mind, Moten Swing on Classics 1944-46 / Kansas City Blues 1944-49; Sutton/Stride Piano Summit; Paris All-Star Blues 1991; Marian McPartland Piano Jazz; Best of Friends; Goin' to Kansas City 2003; Hootie Blues 2001; My Baby with the Black Dress On 1998; Slim Gaillard 1982; I Giganti del Jazz): no session date found in a readable source (DAHR blocked, jazzmusicarchives/Discogs blocked) or sideman/compilation; not searched
 - After Hours (Copenhagen 1977): duplicate of existing after-hours--jay-mcshann-1977
 
-## Hot Lips Page
-
-- MusicBrainz: https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e
-- Notes: Trumpeter/vocalist (1908-1954). Sources: MusicBrainz release data, Wikipedia, inabluemood blog (Newman acetates 1940-41), billieholiday.be, DAHR session dates seen via search results (DAHR pages blocked). 11 added: 3 Decca 1953-05-27 sides, 7 Newman Harlem acetates (year-level dates), Ain't She Sweet with Pearl Bailey (1949). St. James Infirmary 1953 had no 4:34 Spotify copy; the Minton's Trumpet Battle album is not on Spotify. Existing catalog already had Page on Gee Baby (Chu Berry 1941), I Would Do Anything, Artie Shaw sides and Baby It's Cold Outside (Pearl Bailey 1949). Spotify requests used: see McShann note for the combined total.
-- Added: 11 recordings
-
-| Tune | Track | Original release | Date | Genre | Spotify | Source |
-|---|---|---|---|---|---|---|
-| Sweet Georgia Brown | Sweet Georgia Brown - Recorded Live in New York, 1940-41 | Private Jerry Newman acetates; first issued on Onyx, After Hours in Harlem (1973) | 1941 | Swing | `3Qu5FJL8VFn9RwJPiSwARc` | [1](https://inabluemood.blogspot.com/2011/02/after-hours-in-harlem-with-hot-lips.html) [2](https://en.wikipedia.org/wiki/Hot_Lips_Page) [3](https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e) |
-| St. Louis Blues | St. Louis Blues (05-27-53) | Decca matrices 84618-84621, 1953 (Brunswick BL-54002) | 1953-05-27 | Mainstream jazz | `2TIJQeosIo79N371Tpl9Ry` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000312838) [2](https://adp.library.ucsb.edu/index.php/matrix/detail/2000312835/84618-St._Louis_blues) [3](https://adp.library.ucsb.edu/index.php/matrix/refer/2000312836) [4](https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e) |
-| On the Sunny Side of the Street | On The Sunny Side Of The Street (05-27-53) | Decca matrices 84618-84621, 1953 (Brunswick BL-54002) | 1953-05-27 | Mainstream jazz | `6ja1F2Rp5ghWUkvW6BGejy` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000312838) [2](https://adp.library.ucsb.edu/index.php/matrix/detail/2000312835/84618-St._Louis_blues) [3](https://adp.library.ucsb.edu/index.php/matrix/refer/2000312836) [4](https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e) |
-| Tea for Two | Tea for Two - Recorded Live in New York, 1940-41 | Private Jerry Newman acetates; first issued on Onyx, After Hours in Harlem (1973) | 1940 | Swing | `3uoIGL71UUDRFOErFfY2xQ` | [1](https://inabluemood.blogspot.com/2011/02/after-hours-in-harlem-with-hot-lips.html) [2](https://en.wikipedia.org/wiki/Hot_Lips_Page) [3](https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e) |
-| I Got Rhythm | I Got Rhythm - Recorded Live in New York, 1940-41 | Private Jerry Newman acetates; first issued on Onyx, After Hours in Harlem (1973) | 1940 | Swing | `42ZZYj7liBCOIH0xkA9ebJ` | [1](https://inabluemood.blogspot.com/2011/02/after-hours-in-harlem-with-hot-lips.html) [2](https://en.wikipedia.org/wiki/Hot_Lips_Page) [3](https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e) |
-| I’ve Found a New Baby | I've Found a New Baby - Recorded Live in New York, 1940-41 | Private Jerry Newman acetates; first issued on Onyx, After Hours in Harlem (1973) | 1941 | Swing | `3ORd3TcRDRxcbKMoWRLHGL` | [1](https://inabluemood.blogspot.com/2011/02/after-hours-in-harlem-with-hot-lips.html) [2](https://en.wikipedia.org/wiki/Hot_Lips_Page) [3](https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e) |
-| Dinah | Dinah - Recorded Live in New York, 1940-41 | Private Jerry Newman acetates; first issued on Onyx, After Hours in Harlem (1973) | 1940 | Swing | `1KbfVMNVTkLLrMDy4Qorxu` | [1](https://inabluemood.blogspot.com/2011/02/after-hours-in-harlem-with-hot-lips.html) [2](https://en.wikipedia.org/wiki/Hot_Lips_Page) [3](https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e) |
-| Sheik of Araby | The Sheik of Araby | Decca matrices 84618-84621, 1953 (Brunswick BL-54002) | 1953-05-27 | Mainstream jazz | `3MkOsc496cGYHoRNZEBAGZ` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000312838) [2](https://adp.library.ucsb.edu/index.php/matrix/detail/2000312835/84618-St._Louis_blues) [3](https://adp.library.ucsb.edu/index.php/matrix/refer/2000312836) [4](https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e) |
-| I’m in the Mood for Love | I'm in the Mood for Love - Recorded Live in New York, 1940-41 | Private Jerry Newman acetates; first issued on Onyx, After Hours in Harlem (1973) | 1940 | Swing | `524LAl5t00NtDrELhlfvLZ` | [1](https://inabluemood.blogspot.com/2011/02/after-hours-in-harlem-with-hot-lips.html) [2](https://en.wikipedia.org/wiki/Hot_Lips_Page) [3](https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e) |
-| Topsy | Topsy - Recorded Live in New York, 1940-41 | Private Jerry Newman acetates; first issued on Onyx, After Hours in Harlem (1973) | 1941 | Swing | `5QyjdMnjwVULKJoxHMu599` | [1](https://inabluemood.blogspot.com/2011/02/after-hours-in-harlem-with-hot-lips.html) [2](https://en.wikipedia.org/wiki/Hot_Lips_Page) [3](https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e) |
-| Ain’t She Sweet | Ain't She Sweet? | Columbia/Harmony, 1949 | 1949 | Swing | `6ONjguM8selVtVCEepD5JL` | [1](https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e) [2](https://www.discogs.com/Hot-Lips-Page-1946-1950/release/14436533) |
-
-Left out:
-
-- St. James Infirmary (Decca 84620, 1953-05-27): Dated (DAHR 5/27/1953) and searched, but Spotify only has 6:17-6:22 Hot Lips Page versions (a different, longer recording, or the 1941 Shaw-era take); no 4:34 track found.
-- Moten Swing / other McShann 1940 Wichita (Early Bird) tracks Cherokee, Sweet Georgia Brown, Wrap Your Troubles in Dreams: Moten Swing: only Spotify copies are 3:00 (1940s Decca-era) or 6:28 (1987), not the 2:47 KFBI acetate. Cherokee/SGB/Wrap Your Troubles are later 1941-43 radio items, undated here.
-- My Melancholy Baby (my-melancholy-baby--page-1941): searched on Spotify, no match: "Trumpet Battle at Minton's" (Minton's 1941) is not on Spotify. 1941 Minton's Playhouse (MB recording rels). Query line saved in work-mcshann-page/q-page.txt.
-- Sweet Lorraine (sweet-lorraine--page-1941): searched on Spotify, no match: "Trumpet Battle at Minton's" (Minton's 1941) is not on Spotify. 1941 Minton's Playhouse (MB). Query line saved in work-mcshann-page/q-page.txt.
-- Rhythm-a-ning (rhythm-a-ning--page-1941): searched on Spotify, no match: "Trumpet Battle at Minton's" (Minton's 1941) is not on Spotify. 1941 Minton's Playhouse (MB; Monk tune). Query line saved in work-mcshann-page/q-page.txt.
-- Stompin' at the Savoy (stompin-at-the-savoy--page-1941): searched on Spotify (title + Charlie Christian/Page), no match; not retried with other album names. 1941-05 Clark Monroe's Uptown House with Charlie Christian (MB title "live, 1941-05"). Query line saved in work-mcshann-page/q-page.txt.
-- On the Sunny Side of the Street (on-the-sunny-side-of-the-street--chu-berry-1941): searched: Spotify has Chu Berry Sunny Side at 3:58-4:08, but the session date is uncertain (Spotify labels it "09-?-41", not the 28 Aug 1941 date of the existing Gee Baby entry) and the Page credit could not be verified; rejected.
-- Fine and Mellow (fine-and-mellow--billie-holiday-page-1945): searched on Spotify, no match: only Billie Holiday Carnegie Hall 1946/1956 live versions, not the 1945-12-15 Apollo broadcast with Page.
-- Honeysuckle Rose, Sweet Georgia Brown, South, Runnin' Wild, Exactly Like You, Baby Won't You Please Come Home, St. Louis Blues etc. (Easy Does It, 2005): undated (no session date in any readable source)
-- Limehouse Blues, Indiana, When You're Smiling, I Can't Believe That You're in Love with Me, St. James Infirmary 3:12 (Jump for Joy compilation): undated (DAHR blocked; could not read session dates)
-- Baby, It's Cold Outside (Pearl Bailey and Hot Lips Page): duplicate of existing catalog entry baby-its-cold-outside--pearl-bailey-hot-lips-page-1949
-- Gee Baby Ain't I Good to You; Blues in the Night; St. James Infirmary (1941): duplicates of existing catalog entries (Chu Berry 1941-08-28; Artie Shaw 1941)
-- All of Me (Billie Holiday with Page, 1949-09-10 Art Ford TV show): TV broadcast, Billie Holiday date; not searched
-- These Foolish Things; Moten Swing; Somebody Stole My Gal; Muskrat Ramble; Honeysuckle Rose (Sweets, Lips and Lots of Jazz); Body and Soul; Indiana (Harry Edison/Roy Eldridge albums): undated or sideman/various-artists compilations; not pursued
-- Other sides (Uncle Sam Blues, Pagin' Mr. Page, Just Another Woman, Harlem Rhumbain' the Blues, La Danse, Huckle Buck, etc.): not in catalog
-
-## Illinois Jacquet (follow-up pass)
-
-- MusicBrainz: https://musicbrainz.org/artist/15ab8bb8-7348-4377-ab73-b7acdad1459c
-- Notes: Second pass, continuing results/illinois-jacquet.json (14 recordings already merged). Dates and personnel from Jan Evensmo's Jacquet solography (jazzarcheology.com), jazzdisco.org Verve/Clef year pages and Wikipedia album pages; matches are by title, credited artist, album and track length against MusicBrainz track lengths of the original releases. Searched this pass: 20 tune queries; 12 matched. Spotify then returned QUOTA_EXCEEDED with a ~5.6 hour wait (until about 14:05 on 2026-11-26), so the rest of the queue is listed as not searched. Genre for all: Mainstream jazz (1955-64 small-group dates).
-- Added: 12 recordings
-
-| Tune | Track | Original release | Date | Genre | Spotify | Source |
-|---|---|---|---|---|---|---|
-| Stella by Starlight | Stella By Starlight | Epic BA 17033, 1962 | 1962-05-21 | Mainstream jazz | `0hdJ2KslW0sX8YcCLMLulY` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-| Honeysuckle Rose | Honeysuckle Rose | Clef 89164 / MGC-676, 1956 | 1955-11-03 | Mainstream jazz | `7EzvezcvVSZWSe00sI3lVf` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) [2](https://www.jazzdisco.org/verve-records/discography-1955/) |
-| Indiana (Back Home Again in Indiana) | Indiana | Epic BA 17033, 1962 | 1962-03-28 | Mainstream jazz | `4L7xbsyMFHR9unmESpO9re` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-| Satin Doll | Satin Doll | Epic BA 17033, 1962 | 1962-02-05 | Mainstream jazz | `27Wm6aovgWQaAh4hXrOrD1` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-| Love Is Here to Stay | Love Is Here to Stay (11-03-55) | Clef MGC-676, 1955 | 1955-11-03 | Mainstream jazz | `3FE9m9aKHMEykp7Yh8F37J` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) [2](https://www.jazzdisco.org/verve-records/discography-1955/) |
-| Star Eyes | Star Eyes | Argo LPS-735, 1964 | 1964-02-13 | Mainstream jazz | `32k0EneWITMli1uqyhFzlr` | [1](https://en.wikipedia.org/wiki/Desert_Winds) [2](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-| East of the Sun (and West of the Moon) | East Of The Sun (11-03-55) | Clef MGC-676, 1955 | 1955-11-03 | Mainstream jazz | `4AtnWAFYhsm84rGnT33x9b` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) [2](https://www.jazzdisco.org/verve-records/discography-1955/) |
-| Imagination | Imagination | Epic BA 17033, 1962 | 1962-05-21 | Mainstream jazz | `7sPsZJ2qdXYONODiSbipxM` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-| Lester Leaps In | Lester Leaps In | Argo LPS-735, 1964 | 1964-02-13 | Mainstream jazz | `7I4a4qeYHd0P2Bt69aghzG` | [1](https://en.wikipedia.org/wiki/Desert_Winds) [2](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-| Have You Met Miss Jones | Have You Met Miss Jones? | Clef MGC-750 / Verve MGV-8023, 1956-57 | 1956-10-16 | Mainstream jazz | `6KO87DQYGK9J6D7FEgM4Rh` | [1](https://en.wikipedia.org/wiki/Swing%27s_the_Thing_(Illinois_Jacquet_album)) [2](https://www.jazzdisco.org/verve-records/discography-1956/) [3](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-| Can’t We Be Friends | Can't We Be Friends? | Clef MGC-750 / Verve MGV-8023, 1956-57 | 1956-10-16 | Mainstream jazz | `4rc6WCoDUe430F5aQqydZ1` | [1](https://en.wikipedia.org/wiki/Swing%27s_the_Thing_(Illinois_Jacquet_album)) [2](https://www.jazzdisco.org/verve-records/discography-1956/) [3](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-| Harlem Nocturne | Harlem Nocturne | Clef MGC-750 / Verve MGV-8023, 1956-57 | 1956-10-16 | Mainstream jazz | `6fZsI1PDozJ7AZZ2mRlZ9l` | [1](https://en.wikipedia.org/wiki/Swing%27s_the_Thing_(Illinois_Jacquet_album)) [2](https://www.jazzdisco.org/verve-records/discography-1956/) [3](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-
-Left out:
-
-- Robbins' Nest (Roulette 1959-11-09): Spotify search found only the 1947 Apollo takes (already in catalog) and a 1966 live Go Power! take; no 1959 Roulette version
-
-## Arnett Cobb
-
-- MusicBrainz: https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75
-- Notes: Houston tenor saxophonist (1918-1989). Candidates were found by matching the MusicBrainz release track lists against the catalog and by reading the Wikipedia discography; session dates for the Prestige/Moodsville/Progressive/Muse/Timeless/Fantasy albums come from the 'recorded' fields of the Wikipedia album pages (Arnett_Cobb and the individual album articles). Spotify step done: 26 sides matched from the Prestige 1959-60 sessions (Party Time, Smooth Sailing, Movin' Right Along, More Party Time, Sizzlin', Ballads by Cobb), Arnett Cobb Is Back 1978, Funky Butt 1980 and Show Time 1987, by title, credited artist, album and length against MusicBrainz. The album year on Spotify (e.g. 1960) is the LP release; recording dates are from the Wikipedia album pages.
-- Added: 26 recordings
-
-| Tune | Track | Original release | Date | Genre | Spotify | Source |
-|---|---|---|---|---|---|---|
-| Willow Weep for Me | Willow Weep for Me | Moodsville 11 Ballads by Cobb, 1960 | 1960-11-01 | Mainstream jazz | `6o4BOMSDVFXYUpzYQBCDw5` | [1](https://en.wikipedia.org/wiki/Ballads_by_Cobb) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| Sweet Georgia Brown | Sweet Georgia Brown | Prestige 7226 Sizzlin', 1960 | 1960-11-30 | Mainstream jazz | `2RcdVQMPSNR46fjB6CEcHB` | [1](https://en.wikipedia.org/wiki/Sizzlin%27) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| Sweet Georgia Brown | Sweet Georgia Brown | Progressive PRO 7037 Arnett Cobb Is Back, 1978 | 1978-06-27 | Mainstream jazz | `6Ys3MdGJV5nSgAeI0QMRbb` | [1](https://en.wikipedia.org/wiki/Arnett_Cobb_Is_Back) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| The Way You Look Tonight | The Way You Look Tonight | Prestige 7226 Sizzlin', 1960 | 1960-11-30 | Mainstream jazz | `7D2n4kBnXZHKFFIdEo7SWC` | [1](https://en.wikipedia.org/wiki/Sizzlin%27) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| Georgia on My Mind | Georgia on My Mind | Prestige 7226 Sizzlin', 1960 | 1960-11-30 | Mainstream jazz | `5LzxTYWJIAE20R13MEXEhw` | [1](https://en.wikipedia.org/wiki/Sizzlin%27) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| Georgia on My Mind | Georgia on My Mind | Progressive Funky Butt, 1980 | 1980-01-22 | Mainstream jazz | `13LccrLtCAwxCx1AZrL02P` | [1](https://en.wikipedia.org/wiki/Funky_Butt_(album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| Satin Doll | Satin Doll | Progressive Funky Butt, 1980 | 1980-01-22 | Mainstream jazz | `3REzgSbbQ3Peyd3SSGGkQj` | [1](https://en.wikipedia.org/wiki/Funky_Butt_(album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| (I Don’t Stand A) Ghost of a Chance | (I Don't Stand) A Ghost Of A Chance | Prestige 7188 Movin' Right Along, 1960 | 1960-02-16 | Mainstream jazz | `2FFNGbEZU40id9QevFDHxW` | [1](https://en.wikipedia.org/wiki/Movin%27_Right_Along_(album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| Lover Come Back to Me | Lover Come Back to Me | Prestige 7209 More Party Time, 1960 | 1960-02-16 | Mainstream jazz | `4nomFXtcbyPeBgBuzGSDJS` | [1](https://en.wikipedia.org/wiki/More_Party_Time) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| Darn That Dream | Darn That Dream | Moodsville 11 Ballads by Cobb, 1960 | 1960-11-01 | Mainstream jazz | `2KeXEehf5TjNypcdew541H` | [1](https://en.wikipedia.org/wiki/Ballads_by_Cobb) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| I Got Rhythm | I Got Rhythm | Progressive Funky Butt, 1980 | 1980-01-22 | Mainstream jazz | `2jbg0yUAt87rWpHC95aSko` | [1](https://en.wikipedia.org/wiki/Funky_Butt_(album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| Exactly Like You | Exactly Like You | Prestige 7188 Movin' Right Along, 1960 | 1960-02-16 | Mainstream jazz | `18ngpPdZFepHY9V2rMeTu1` | [1](https://en.wikipedia.org/wiki/Movin%27_Right_Along_(album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| Time After Time | Time After Time - Live-Vocal | Fantasy Show Time, 1988 | 1987-08-10 | Mainstream jazz | `6zTqu0q2UeJJicXA3HVFAf` | [1](https://en.wikipedia.org/wiki/Show_Time_(Arnett_Cobb_album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| Softly As in a Morning Sunrise | Softly, As In A Morning Sunrise | Prestige 7188 Movin' Right Along, 1960 | 1960-02-16 | Mainstream jazz | `6FsZtInpWL8com6LIw6nuD` | [1](https://en.wikipedia.org/wiki/Movin%27_Right_Along_(album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| Sometimes I’m Happy | Sometimes I'm Happy | Prestige 7209 More Party Time, 1960 | 1960-02-16 | Mainstream jazz | `3nkTkWz5UEOTAanlfyqiVf` | [1](https://en.wikipedia.org/wiki/More_Party_Time) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| Flying Home | Flying Home | Prestige 7167 Party Time, 1959 | 1959-05-14 | Mainstream jazz | `0AWk96IwtHxOMG6HGzCVQJ` | [1](https://en.wikipedia.org/wiki/Party_Time_(Arnett_Cobb_album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| Flying Home | Flying Home | Progressive PRO 7037 Arnett Cobb Is Back, 1978 | 1978-06-27 | Mainstream jazz | `3OTYeNtrlniUKppAdupPzJ` | [1](https://en.wikipedia.org/wiki/Arnett_Cobb_Is_Back) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| September in the Rain | September in the Rain | Progressive Funky Butt, 1980 | 1980-01-22 | Mainstream jazz | `4Fvl0HxSRVuEgKiH089fv8` | [1](https://en.wikipedia.org/wiki/Funky_Butt_(album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| Blue and Sentimental | Blue and Sentimental | Moodsville 11 Ballads by Cobb, 1960 | 1960-11-01 | Mainstream jazz | `2YXjAkoDlJ9N0xqs0NGhDL` | [1](https://en.wikipedia.org/wiki/Ballads_by_Cobb) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| Walkin’ | Walkin' | Prestige 7188 Movin' Right Along, 1960 | 1960-02-16 | Mainstream jazz | `3ETrzlcZwEODpmM4Jdadru` | [1](https://en.wikipedia.org/wiki/Movin%27_Right_Along_(album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| Jumpin’ At the Woodside | Jumpin' at the Woodside | Progressive Funky Butt, 1980 | 1980-01-22 | Mainstream jazz | `0agFC1U3hYMRZPwmyLZV1p` | [1](https://en.wikipedia.org/wiki/Funky_Butt_(album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| Blues in the Closet | Blues in the Closet | Prestige 7167 Party Time, 1959 | 1959-05-14 | Mainstream jazz | `0vkqJwyEUcf8ZBUYQk4oMd` | [1](https://en.wikipedia.org/wiki/Party_Time_(Arnett_Cobb_album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| Lonesome Road | Lonesome Road | Prestige 7167 Party Time, 1959 | 1959-05-14 | Mainstream jazz | `6QYQiYCkTi0m5CEQ66sB4p` | [1](https://en.wikipedia.org/wiki/Party_Time_(Arnett_Cobb_album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| Cocktails for Two | Cocktails for Two | Prestige 7167 Party Time, 1959 | 1959-05-14 | Mainstream jazz | `2RRWdjpAt1pAY3DfXEwiMv` | [1](https://en.wikipedia.org/wiki/Party_Time_(Arnett_Cobb_album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| Blues in My Heart | (I'm Left With The) Blues In My Heart | Prestige 7149 Smooth Sailing, 1959 | 1959-02-27 | Mainstream jazz | `74OiIRpPf1IPRy2WLZknC1` | [1](https://en.wikipedia.org/wiki/Smooth_Sailing_(Arnett_Cobb_album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-| Cherry | Cherry | Progressive PRO 7037 Arnett Cobb Is Back, 1978 | 1978-06-27 | Mainstream jazz | `6zCbrSvPVPqlxYQKrYY36s` | [1](https://en.wikipedia.org/wiki/Arnett_Cobb_Is_Back) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
-
-Left out:
-
-- On the Sunny Side of the Street; September Song; Blue and Sentimental (Live at Sandy's!, 1978-08-25/26) (Muse Live at Sandy's!): Searched: Live at Sandy's! is not on Spotify (hits were a 1974 Woodside album and another Blue and Sentimental session).
-- Take the A Train (Arnett Cobb Is Back, 1978-06-27): not in catalog
-- Body and Soul; Sweet Georgia Brown; I Got Rhythm (Arnett Cobb Live, Groningen, 1982-11-13) (Timeless Arnett Cobb Live): Searched: only the 1989 Groningen live set (different recording) and other sessions; the 1982 album is not on Spotify.
-- Indiana (Keep on Pushin', 1984) (Bee Hive Keep on Pushin'): Searched: not on Spotify; also session date not checked.
-- A Night in Tunisia (Show Time, 1987-08-10) (Fantasy Show Time): Searched: no Spotify result for the track (only Time After Time was found on the album).
-- Black & Blue Paris sessions 1973-80 (Willow Weep for Me, Deep Purple, Body and Soul, etc.) (Black & Blue): session dates not checked; not searched
-- Chittlin' Shout / Al Grey and Jimmy Forrest sets / Cobb and His Mob / Wild Man from Texas (You Stepped Out of a Dream; Old Folks; Doxy; I Got It Bad; On the Trail; Someone to Watch Over Me; Cocktails for Two; It's Magic) (Prestige/Muse 1970s-90s): dates not checked; not searched
-- Jumpin' at the Woodside; I Want a Little Girl (Apollo 1947) (Apollo): session date not checked; not searched (the 1980 Funky Butt Woodside was added instead)
-- Lester Leaps In (Very Saxy, 1959-04-29) (Prestige Very Saxy): already in catalog as lester-leaps-in--eddie-lockjaw-davis-1959
-- Smooth Sailing (1959), Blue Lou (1960), P.S. I Love You (1960), Isfahan (1980): already in catalog
-- Jazz at Town Hall (Flying Home, Smooth Sailing, On a Clear Day): Granz/Town Hall various-artists live set, not Cobb-led; not checked
-- Non-catalog repertoire (Go Red Go, Blow Arnett Blow, Party Time originals, Funky Butt, etc.): not in catalog
-
 ## Jay McShann (follow-up pass)
 
 - MusicBrainz: https://musicbrainz.org/artist/3043ab78-07a1-4a2a-9528-c873ceddba94
@@ -1553,45 +1505,43 @@ Left out:
 - I Cover the Waterfront (i-cover-the-waterfront--jay-mcshann-1983): Searched: no result on Spotify (album/release not available).
 - But Not for Me (but-not-for-me--jay-mcshann-1983): Searched: no result on Spotify (album/release not available).
 
-## Illinois Jacquet (follow-up pass)
+## Hot Lips Page
 
-- MusicBrainz: https://musicbrainz.org/artist/15ab8bb8-7348-4377-ab73-b7acdad1459c
-- Notes: Third pass: Spotify step for the sessions left unsearched in illinois-jacquet-2.json. Dates, personnel and locations are from Jan Evensmo's Jacquet solography (jazzarcheology.com); matches by title, credited artist and album. The Argo/Prestige albums on Spotify (Bosses of the Ballad, Bottoms Up, The King!, The Soul Explosion, Desert Winds, The Blues That's Me!) carry the original takes; the 2010 100 Jazz Classics copies of the Bosses tracks run about 3 s longer and were not used. Go Power! is not on Spotify.
-- Added: 22 recordings
+- MusicBrainz: https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e
+- Notes: Trumpeter/vocalist (1908-1954). Sources: MusicBrainz release data, Wikipedia, inabluemood blog (Newman acetates 1940-41), billieholiday.be, DAHR session dates seen via search results (DAHR pages blocked). 11 added: 3 Decca 1953-05-27 sides, 7 Newman Harlem acetates (year-level dates), Ain't She Sweet with Pearl Bailey (1949). St. James Infirmary 1953 had no 4:34 Spotify copy; the Minton's Trumpet Battle album is not on Spotify. Existing catalog already had Page on Gee Baby (Chu Berry 1941), I Would Do Anything, Artie Shaw sides and Baby It's Cold Outside (Pearl Bailey 1949). Spotify requests used: see McShann note for the combined total.
+- Added: 11 recordings
 
 | Tune | Track | Original release | Date | Genre | Spotify | Source |
 |---|---|---|---|---|---|---|
-| ’Round Midnight | 'Round Midnight | Prestige LP, The Blues, That's Me!, 1970 | 1969-09-16 | Mainstream jazz | `6yMTIv1d0MYvE9WE7MaitM` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-| Caravan | Caravan | Prestige LP, The King!, 1968 | 1968-08-20 | Mainstream jazz | `0Ix7RbXc7WrtM3jqoSmgv6` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-| St. Louis Blues | St. Louis Blues | Prestige LP, The Soul Explosion, 1969 | 1969-03-25 | Mainstream jazz | `7gjT0xHPti96jrpthUMFIU` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-| How High the Moon | How High The Moon | Prestige LP, The King!, 1968 | 1968-08-20 | Mainstream jazz | `2Y6Gy2BUR777OFjrfjhfzM` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-| Don’t Blame Me | Don't Blame Me | Prestige LP, Bottoms Up, 1968 | 1968-03-26 | Mainstream jazz | `5DTRo0EH3Bm0Qvj3cAMmOr` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) [2](https://en.wikipedia.org/wiki/Bottoms_Up_(Illinois_Jacquet_album)) |
-| All of Me | All Of Me (01-18-51) | Clef (Verve) session, 1951 | 1951-01-18 | Mainstream jazz | `4Pd1syMUuirZRGlU6nCFue` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) [2](https://www.jazzdisco.org/illinois-jacquet/discography/) |
-| I Love You | I Love You | Argo LP, Bosses of the Ballad: Illinois Jacquet Plays Cole Porter, 1964 | 1964-10-29 | Mainstream jazz | `510VOelKR1D7lulbvZOZgp` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-| I’ve Got You Under My Skin | I've Got You Under My Skin | Argo LP, Bosses of the Ballad: Illinois Jacquet Plays Cole Porter, 1964 | 1964-10-29 | Mainstream jazz | `0QoC9vg6GAfnih7eIJvur8` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-| Begin the Beguine | Begin The Beguine | Argo LP, Bosses of the Ballad: Illinois Jacquet Plays Cole Porter, 1964 | 1964-10-29 | Mainstream jazz | `6vd5wNQrW4e63yBUY9vDcn` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-| It’s All Right with Me | It's All Right With Me | Argo LP, Bosses of the Ballad: Illinois Jacquet Plays Cole Porter, 1964 | 1964-10-29 | Mainstream jazz | `2Z1tHdtAj5tiYmMKbooXE2` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-| I Concentrate on You | I Concentrate On You | Argo LP, Bosses of the Ballad: Illinois Jacquet Plays Cole Porter, 1964 | 1964-10-29 | Mainstream jazz | `6HuI7ULSyLBVCbjBxzBIGH` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-| I’m a Fool to Want You | I'm A Fool To Want You | Prestige LP, The Soul Explosion, 1969 | 1969-03-25 | Mainstream jazz | `4JiByDHtAFaFWWYQMv63qd` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-| Blue and Sentimental | Blue And Sentimental | Prestige LP, The King!, 1968 | 1968-08-20 | Mainstream jazz | `4n0fJFk2OPkbmZUR8wjEYc` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-| You’re My Thrill | You're My Thrill | Argo LPS-735 Desert Winds, 1964 | 1964-02-13 | Mainstream jazz | `3xsXUNgx7NWIdsuHQ5oqcn` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) [2](https://en.wikipedia.org/wiki/Desert_Winds) |
-| Get Out of Town | Get Out Of Town | Argo LP, Bosses of the Ballad: Illinois Jacquet Plays Cole Porter, 1964 | 1964-10-29 | Mainstream jazz | `2HuMcURTCeJ2JPzhrLjYPs` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-| So in Love (Am I) | So In Love | Argo LP, Bosses of the Ballad: Illinois Jacquet Plays Cole Porter, 1964 | 1964-10-29 | Mainstream jazz | `7hRqljWG6Q2NSSljlGqhRa` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-| Our Delight | Our Delight | Prestige LP, Bottoms Up, 1968 | 1968-03-26 | Mainstream jazz | `41rOXRVdCD8uHOPqMwm8e4` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) [2](https://en.wikipedia.org/wiki/Bottoms_Up_(Illinois_Jacquet_album)) |
-| All Through the Night | All Through The Night | Argo LP, Bosses of the Ballad: Illinois Jacquet Plays Cole Porter, 1964 | 1964-10-29 | Mainstream jazz | `2vWKlJMfBcb0mmebs6P70r` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-| Canadian Sunset | Canadian Sunset | Argo LPS-735 Desert Winds, 1964 | 1964-02-13 | Mainstream jazz | `5Q0WvVRSjjSOmdTxPDifSt` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) [2](https://en.wikipedia.org/wiki/Desert_Winds) |
-| You Do Something to Me | You Do Something To Me | Argo LP, Bosses of the Ballad: Illinois Jacquet Plays Cole Porter, 1964 | 1964-10-29 | Mainstream jazz | `55m7owpeT5llwZtYfNSJA7` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-| After Hours | After Hours | Prestige LP, The Soul Explosion, 1969 | 1969-03-25 | Mainstream jazz | `49cMvBAZLlW3ZOyndzMeNT` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
-| Goin’ Out of My Head | Going' Out Of My Head | Cadet/Argo LP Spectrum, 1965 | 1965-04-30 | Mainstream jazz | `6jEYHJR5oV4J0kzCsAsySW` | [1](https://www.jazzarcheology.com/artists/illinois_jacquet.pdf) |
+| Sweet Georgia Brown | Sweet Georgia Brown - Recorded Live in New York, 1940-41 | Private Jerry Newman acetates; first issued on Onyx, After Hours in Harlem (1973) | 1941 | Swing | `3Qu5FJL8VFn9RwJPiSwARc` | [1](https://inabluemood.blogspot.com/2011/02/after-hours-in-harlem-with-hot-lips.html) [2](https://en.wikipedia.org/wiki/Hot_Lips_Page) [3](https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e) |
+| St. Louis Blues | St. Louis Blues (05-27-53) | Decca matrices 84618-84621, 1953 (Brunswick BL-54002) | 1953-05-27 | Mainstream jazz | `2TIJQeosIo79N371Tpl9Ry` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000312838) [2](https://adp.library.ucsb.edu/index.php/matrix/detail/2000312835/84618-St._Louis_blues) [3](https://adp.library.ucsb.edu/index.php/matrix/refer/2000312836) [4](https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e) |
+| On the Sunny Side of the Street | On The Sunny Side Of The Street (05-27-53) | Decca matrices 84618-84621, 1953 (Brunswick BL-54002) | 1953-05-27 | Mainstream jazz | `6ja1F2Rp5ghWUkvW6BGejy` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000312838) [2](https://adp.library.ucsb.edu/index.php/matrix/detail/2000312835/84618-St._Louis_blues) [3](https://adp.library.ucsb.edu/index.php/matrix/refer/2000312836) [4](https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e) |
+| Tea for Two | Tea for Two - Recorded Live in New York, 1940-41 | Private Jerry Newman acetates; first issued on Onyx, After Hours in Harlem (1973) | 1940 | Swing | `3uoIGL71UUDRFOErFfY2xQ` | [1](https://inabluemood.blogspot.com/2011/02/after-hours-in-harlem-with-hot-lips.html) [2](https://en.wikipedia.org/wiki/Hot_Lips_Page) [3](https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e) |
+| I Got Rhythm | I Got Rhythm - Recorded Live in New York, 1940-41 | Private Jerry Newman acetates; first issued on Onyx, After Hours in Harlem (1973) | 1940 | Swing | `42ZZYj7liBCOIH0xkA9ebJ` | [1](https://inabluemood.blogspot.com/2011/02/after-hours-in-harlem-with-hot-lips.html) [2](https://en.wikipedia.org/wiki/Hot_Lips_Page) [3](https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e) |
+| I’ve Found a New Baby | I've Found a New Baby - Recorded Live in New York, 1940-41 | Private Jerry Newman acetates; first issued on Onyx, After Hours in Harlem (1973) | 1941 | Swing | `3ORd3TcRDRxcbKMoWRLHGL` | [1](https://inabluemood.blogspot.com/2011/02/after-hours-in-harlem-with-hot-lips.html) [2](https://en.wikipedia.org/wiki/Hot_Lips_Page) [3](https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e) |
+| Dinah | Dinah - Recorded Live in New York, 1940-41 | Private Jerry Newman acetates; first issued on Onyx, After Hours in Harlem (1973) | 1940 | Swing | `1KbfVMNVTkLLrMDy4Qorxu` | [1](https://inabluemood.blogspot.com/2011/02/after-hours-in-harlem-with-hot-lips.html) [2](https://en.wikipedia.org/wiki/Hot_Lips_Page) [3](https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e) |
+| Sheik of Araby | The Sheik of Araby | Decca matrices 84618-84621, 1953 (Brunswick BL-54002) | 1953-05-27 | Mainstream jazz | `3MkOsc496cGYHoRNZEBAGZ` | [1](https://adp.library.ucsb.edu/index.php/matrix/refer/2000312838) [2](https://adp.library.ucsb.edu/index.php/matrix/detail/2000312835/84618-St._Louis_blues) [3](https://adp.library.ucsb.edu/index.php/matrix/refer/2000312836) [4](https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e) |
+| I’m in the Mood for Love | I'm in the Mood for Love - Recorded Live in New York, 1940-41 | Private Jerry Newman acetates; first issued on Onyx, After Hours in Harlem (1973) | 1940 | Swing | `524LAl5t00NtDrELhlfvLZ` | [1](https://inabluemood.blogspot.com/2011/02/after-hours-in-harlem-with-hot-lips.html) [2](https://en.wikipedia.org/wiki/Hot_Lips_Page) [3](https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e) |
+| Topsy | Topsy - Recorded Live in New York, 1940-41 | Private Jerry Newman acetates; first issued on Onyx, After Hours in Harlem (1973) | 1941 | Swing | `5QyjdMnjwVULKJoxHMu599` | [1](https://inabluemood.blogspot.com/2011/02/after-hours-in-harlem-with-hot-lips.html) [2](https://en.wikipedia.org/wiki/Hot_Lips_Page) [3](https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e) |
+| Ain’t She Sweet | Ain't She Sweet? | Columbia/Harmony, 1949 | 1949 | Swing | `6ONjguM8selVtVCEepD5JL` | [1](https://musicbrainz.org/artist/10e5004d-c636-4f6f-8cf6-deefe007764e) [2](https://www.discogs.com/Hot-Lips-Page-1946-1950/release/14436533) |
 
 Left out:
 
-- I Wish I Knew (The King!, 1968-08-20) (Prestige The King!): Spotify's only track is 'I Wish I Knew How It Would Feel to Be Free' (6:38), Billy Taylor's different song, not Harry Warren's 'I Wish I Knew'.
-- On a Clear Day; Watermelon Man; I Want a Little Girl (Go Power!, 1966-03) (Cadet/Argo Go Power!): Searched (also with a longer title): Go Power! is not on Spotify; no Jacquet track found.
-- Do I Love You?; Use Your Imagination; Everytime We Say Goodbye (Bosses of the Ballad): not in catalog (Do I Love You? is a different song from catalog 'I Love You' and 'Why Do I Love You?')
-- Lover Come Back to Me, On the Sunny Side of the Street, Flying Home (leader versions): already searched in the earlier pass (see illinois-jacquet-2); not repeated here
-- Ghost of a Chance (Bottoms Up, 1968-03-26) (Prestige Bottoms Up): not searched: not in this pass's query list (the 1968 Bottoms Up take; a 1945 Apollo version is already in the catalog)
-- Other 1964-69 sides (Desert Winds, Bottoms Up, The King!, Soul Explosion, Blues That's Me originals, Spectrum originals): not in catalog
+- St. James Infirmary (Decca 84620, 1953-05-27): Dated (DAHR 5/27/1953) and searched, but Spotify only has 6:17-6:22 Hot Lips Page versions (a different, longer recording, or the 1941 Shaw-era take); no 4:34 track found.
+- Moten Swing / other McShann 1940 Wichita (Early Bird) tracks Cherokee, Sweet Georgia Brown, Wrap Your Troubles in Dreams: Moten Swing: only Spotify copies are 3:00 (1940s Decca-era) or 6:28 (1987), not the 2:47 KFBI acetate. Cherokee/SGB/Wrap Your Troubles are later 1941-43 radio items, undated here.
+- My Melancholy Baby (my-melancholy-baby--page-1941): searched on Spotify, no match: "Trumpet Battle at Minton's" (Minton's 1941) is not on Spotify. 1941 Minton's Playhouse (MB recording rels). Query line saved in work-mcshann-page/q-page.txt.
+- Sweet Lorraine (sweet-lorraine--page-1941): searched on Spotify, no match: "Trumpet Battle at Minton's" (Minton's 1941) is not on Spotify. 1941 Minton's Playhouse (MB). Query line saved in work-mcshann-page/q-page.txt.
+- Rhythm-a-ning (rhythm-a-ning--page-1941): searched on Spotify, no match: "Trumpet Battle at Minton's" (Minton's 1941) is not on Spotify. 1941 Minton's Playhouse (MB; Monk tune). Query line saved in work-mcshann-page/q-page.txt.
+- Stompin' at the Savoy (stompin-at-the-savoy--page-1941): searched on Spotify (title + Charlie Christian/Page), no match; not retried with other album names. 1941-05 Clark Monroe's Uptown House with Charlie Christian (MB title "live, 1941-05"). Query line saved in work-mcshann-page/q-page.txt.
+- On the Sunny Side of the Street (on-the-sunny-side-of-the-street--chu-berry-1941): searched: Spotify has Chu Berry Sunny Side at 3:58-4:08, but the session date is uncertain (Spotify labels it "09-?-41", not the 28 Aug 1941 date of the existing Gee Baby entry) and the Page credit could not be verified; rejected.
+- Fine and Mellow (fine-and-mellow--billie-holiday-page-1945): searched on Spotify, no match: only Billie Holiday Carnegie Hall 1946/1956 live versions, not the 1945-12-15 Apollo broadcast with Page.
+- Honeysuckle Rose, Sweet Georgia Brown, South, Runnin' Wild, Exactly Like You, Baby Won't You Please Come Home, St. Louis Blues etc. (Easy Does It, 2005): undated (no session date in any readable source)
+- Limehouse Blues, Indiana, When You're Smiling, I Can't Believe That You're in Love with Me, St. James Infirmary 3:12 (Jump for Joy compilation): undated (DAHR blocked; could not read session dates)
+- Baby, It's Cold Outside (Pearl Bailey and Hot Lips Page): duplicate of existing catalog entry baby-its-cold-outside--pearl-bailey-hot-lips-page-1949
+- Gee Baby Ain't I Good to You; Blues in the Night; St. James Infirmary (1941): duplicates of existing catalog entries (Chu Berry 1941-08-28; Artie Shaw 1941)
+- All of Me (Billie Holiday with Page, 1949-09-10 Art Ford TV show): TV broadcast, Billie Holiday date; not searched
+- These Foolish Things; Moten Swing; Somebody Stole My Gal; Muskrat Ramble; Honeysuckle Rose (Sweets, Lips and Lots of Jazz); Body and Soul; Indiana (Harry Edison/Roy Eldridge albums): undated or sideman/various-artists compilations; not pursued
+- Other sides (Uncle Sam Blues, Pagin' Mr. Page, Just Another Woman, Harlem Rhumbain' the Blues, La Danse, Huckle Buck, etc.): not in catalog
 
 ## Hot Lips Page (follow-up pass)
 
@@ -1602,6 +1552,56 @@ Left out:
 Left out:
 
 - All of Me (Billie Holiday with Page, 1949-09-10 Art Ford TV show): Searched: Spotify has only Billie Holiday's Columbia/Eddie Heywood All of Me and Carnegie Hall versions; the 1949 TV broadcast is not on Spotify.
+
+## Arnett Cobb
+
+- MusicBrainz: https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75
+- Notes: Houston tenor saxophonist (1918-1989). Candidates were found by matching the MusicBrainz release track lists against the catalog and by reading the Wikipedia discography; session dates for the Prestige/Moodsville/Progressive/Muse/Timeless/Fantasy albums come from the 'recorded' fields of the Wikipedia album pages (Arnett_Cobb and the individual album articles). Spotify step done: 26 sides matched from the Prestige 1959-60 sessions (Party Time, Smooth Sailing, Movin' Right Along, More Party Time, Sizzlin', Ballads by Cobb), Arnett Cobb Is Back 1978, Funky Butt 1980 and Show Time 1987, by title, credited artist, album and length against MusicBrainz. The album year on Spotify (e.g. 1960) is the LP release; recording dates are from the Wikipedia album pages.
+- Added: 26 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Willow Weep for Me | Willow Weep for Me | Moodsville 11 Ballads by Cobb, 1960 | 1960-11-01 | Mainstream jazz | `6o4BOMSDVFXYUpzYQBCDw5` | [1](https://en.wikipedia.org/wiki/Ballads_by_Cobb) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| Sweet Georgia Brown | Sweet Georgia Brown | Prestige 7226 Sizzlin', 1960 | 1960-11-30 | Mainstream jazz | `2RcdVQMPSNR46fjB6CEcHB` | [1](https://en.wikipedia.org/wiki/Sizzlin%27) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| Sweet Georgia Brown | Sweet Georgia Brown | Progressive PRO 7037 Arnett Cobb Is Back, 1978 | 1978-06-27 | Mainstream jazz | `6Ys3MdGJV5nSgAeI0QMRbb` | [1](https://en.wikipedia.org/wiki/Arnett_Cobb_Is_Back) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| The Way You Look Tonight | The Way You Look Tonight | Prestige 7226 Sizzlin', 1960 | 1960-11-30 | Mainstream jazz | `7D2n4kBnXZHKFFIdEo7SWC` | [1](https://en.wikipedia.org/wiki/Sizzlin%27) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| Georgia on My Mind | Georgia on My Mind | Prestige 7226 Sizzlin', 1960 | 1960-11-30 | Mainstream jazz | `5LzxTYWJIAE20R13MEXEhw` | [1](https://en.wikipedia.org/wiki/Sizzlin%27) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| Georgia on My Mind | Georgia on My Mind | Progressive Funky Butt, 1980 | 1980-01-22 | Mainstream jazz | `13LccrLtCAwxCx1AZrL02P` | [1](https://en.wikipedia.org/wiki/Funky_Butt_(album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| Satin Doll | Satin Doll | Progressive Funky Butt, 1980 | 1980-01-22 | Mainstream jazz | `3REzgSbbQ3Peyd3SSGGkQj` | [1](https://en.wikipedia.org/wiki/Funky_Butt_(album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| (I Don’t Stand A) Ghost of a Chance | (I Don't Stand) A Ghost Of A Chance | Prestige 7188 Movin' Right Along, 1960 | 1960-02-16 | Mainstream jazz | `2FFNGbEZU40id9QevFDHxW` | [1](https://en.wikipedia.org/wiki/Movin%27_Right_Along_(album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| Lover Come Back to Me | Lover Come Back to Me | Prestige 7209 More Party Time, 1960 | 1960-02-16 | Mainstream jazz | `4nomFXtcbyPeBgBuzGSDJS` | [1](https://en.wikipedia.org/wiki/More_Party_Time) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| Darn That Dream | Darn That Dream | Moodsville 11 Ballads by Cobb, 1960 | 1960-11-01 | Mainstream jazz | `2KeXEehf5TjNypcdew541H` | [1](https://en.wikipedia.org/wiki/Ballads_by_Cobb) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| I Got Rhythm | I Got Rhythm | Progressive Funky Butt, 1980 | 1980-01-22 | Mainstream jazz | `2jbg0yUAt87rWpHC95aSko` | [1](https://en.wikipedia.org/wiki/Funky_Butt_(album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| Exactly Like You | Exactly Like You | Prestige 7188 Movin' Right Along, 1960 | 1960-02-16 | Mainstream jazz | `18ngpPdZFepHY9V2rMeTu1` | [1](https://en.wikipedia.org/wiki/Movin%27_Right_Along_(album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| Time After Time | Time After Time - Live-Vocal | Fantasy Show Time, 1988 | 1987-08-10 | Mainstream jazz | `6zTqu0q2UeJJicXA3HVFAf` | [1](https://en.wikipedia.org/wiki/Show_Time_(Arnett_Cobb_album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| Softly As in a Morning Sunrise | Softly, As In A Morning Sunrise | Prestige 7188 Movin' Right Along, 1960 | 1960-02-16 | Mainstream jazz | `6FsZtInpWL8com6LIw6nuD` | [1](https://en.wikipedia.org/wiki/Movin%27_Right_Along_(album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| Sometimes I’m Happy | Sometimes I'm Happy | Prestige 7209 More Party Time, 1960 | 1960-02-16 | Mainstream jazz | `3nkTkWz5UEOTAanlfyqiVf` | [1](https://en.wikipedia.org/wiki/More_Party_Time) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| Flying Home | Flying Home | Prestige 7167 Party Time, 1959 | 1959-05-14 | Mainstream jazz | `0AWk96IwtHxOMG6HGzCVQJ` | [1](https://en.wikipedia.org/wiki/Party_Time_(Arnett_Cobb_album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| Flying Home | Flying Home | Progressive PRO 7037 Arnett Cobb Is Back, 1978 | 1978-06-27 | Mainstream jazz | `3OTYeNtrlniUKppAdupPzJ` | [1](https://en.wikipedia.org/wiki/Arnett_Cobb_Is_Back) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| September in the Rain | September in the Rain | Progressive Funky Butt, 1980 | 1980-01-22 | Mainstream jazz | `4Fvl0HxSRVuEgKiH089fv8` | [1](https://en.wikipedia.org/wiki/Funky_Butt_(album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| Blue and Sentimental | Blue and Sentimental | Moodsville 11 Ballads by Cobb, 1960 | 1960-11-01 | Mainstream jazz | `2YXjAkoDlJ9N0xqs0NGhDL` | [1](https://en.wikipedia.org/wiki/Ballads_by_Cobb) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| Walkin’ | Walkin' | Prestige 7188 Movin' Right Along, 1960 | 1960-02-16 | Mainstream jazz | `3ETrzlcZwEODpmM4Jdadru` | [1](https://en.wikipedia.org/wiki/Movin%27_Right_Along_(album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| Jumpin’ At the Woodside | Jumpin' at the Woodside | Progressive Funky Butt, 1980 | 1980-01-22 | Mainstream jazz | `0agFC1U3hYMRZPwmyLZV1p` | [1](https://en.wikipedia.org/wiki/Funky_Butt_(album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| Blues in the Closet | Blues in the Closet | Prestige 7167 Party Time, 1959 | 1959-05-14 | Mainstream jazz | `0vkqJwyEUcf8ZBUYQk4oMd` | [1](https://en.wikipedia.org/wiki/Party_Time_(Arnett_Cobb_album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| Lonesome Road | Lonesome Road | Prestige 7167 Party Time, 1959 | 1959-05-14 | Mainstream jazz | `6QYQiYCkTi0m5CEQ66sB4p` | [1](https://en.wikipedia.org/wiki/Party_Time_(Arnett_Cobb_album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| Cocktails for Two | Cocktails for Two | Prestige 7167 Party Time, 1959 | 1959-05-14 | Mainstream jazz | `2RRWdjpAt1pAY3DfXEwiMv` | [1](https://en.wikipedia.org/wiki/Party_Time_(Arnett_Cobb_album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| Blues in My Heart | (I'm Left With The) Blues In My Heart | Prestige 7149 Smooth Sailing, 1959 | 1959-02-27 | Mainstream jazz | `74OiIRpPf1IPRy2WLZknC1` | [1](https://en.wikipedia.org/wiki/Smooth_Sailing_(Arnett_Cobb_album)) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+| Cherry | Cherry | Progressive PRO 7037 Arnett Cobb Is Back, 1978 | 1978-06-27 | Mainstream jazz | `6zCbrSvPVPqlxYQKrYY36s` | [1](https://en.wikipedia.org/wiki/Arnett_Cobb_Is_Back) [2](https://en.wikipedia.org/wiki/Arnett_Cobb) [3](https://musicbrainz.org/artist/648cb346-c77e-4787-a822-549815b69b75) |
+
+Left out:
+
+- On the Sunny Side of the Street; September Song; Blue and Sentimental (Live at Sandy's!, 1978-08-25/26) (Muse Live at Sandy's!): Searched: Live at Sandy's! is not on Spotify (hits were a 1974 Woodside album and another Blue and Sentimental session).
+- Take the A Train (Arnett Cobb Is Back, 1978-06-27): not in catalog
+- Body and Soul; Sweet Georgia Brown; I Got Rhythm (Arnett Cobb Live, Groningen, 1982-11-13) (Timeless Arnett Cobb Live): Searched: only the 1989 Groningen live set (different recording) and other sessions; the 1982 album is not on Spotify.
+- Indiana (Keep on Pushin', 1984) (Bee Hive Keep on Pushin'): Searched: not on Spotify; also session date not checked.
+- A Night in Tunisia (Show Time, 1987-08-10) (Fantasy Show Time): Searched: no Spotify result for the track (only Time After Time was found on the album).
+- Black & Blue Paris sessions 1973-80 (Willow Weep for Me, Deep Purple, Body and Soul, etc.) (Black & Blue): session dates not checked; not searched
+- Chittlin' Shout / Al Grey and Jimmy Forrest sets / Cobb and His Mob / Wild Man from Texas (You Stepped Out of a Dream; Old Folks; Doxy; I Got It Bad; On the Trail; Someone to Watch Over Me; Cocktails for Two; It's Magic) (Prestige/Muse 1970s-90s): dates not checked; not searched
+- Jumpin' at the Woodside; I Want a Little Girl (Apollo 1947) (Apollo): session date not checked; not searched (the 1980 Funky Butt Woodside was added instead)
+- Lester Leaps In (Very Saxy, 1959-04-29) (Prestige Very Saxy): already in catalog as lester-leaps-in--eddie-lockjaw-davis-1959
+- Smooth Sailing (1959), Blue Lou (1960), P.S. I Love You (1960), Isfahan (1980): already in catalog
+- Jazz at Town Hall (Flying Home, Smooth Sailing, On a Clear Day): Granz/Town Hall various-artists live set, not Cobb-led; not checked
+- Non-catalog repertoire (Go Red Go, Blow Arnett Blow, Party Time originals, Funky Butt, etc.): not in catalog
 
 ## Jimmy McGriff
 
@@ -1951,6 +1951,37 @@ Left out:
 - Caravan (Road Tested): no Spotify match for Road Tested track
 - Good Morning Heartache (Wildflower): duplicate of existing catalog entry (good-morning-heartache--hank-crawford-1973)
 
+## Hank Crawford (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/7892bb19-96be-4e3a-b537-208700210a3f
+- Notes: Follow-up. The 11 held-cross-year entries are re-dated to the track sessions found in the jazzdisco.org Atlantic catalog pages (1300/1400 series); their ids changed where the year changed (old id in each note). In the Wee Small Hours (Kudu) has no per-track session date (album sessions Aug 1971 and Jan 1972), so it uses the 1972 release year with dateIsRelease. Also added: After Dark (2), Soul of the Ballad (Atlantic SD 1405, 1963, Marty Paich) four tunes dated from jazzdisco, Angel Eyes from More Soul. Note that earlier-merged Never Let Me Go can be dated 1969-02-12 (jazzdisco).
+- Added: 16 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Star Dust | Stardust | Soul of the Ballad (Atlantic SD 1405, 1963) | 1963-02-16 | Soul jazz | `0OodwhN86RKcRlttGa6SCD` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
+| Angel Eyes | Angel Eyes | More Soul (Atlantic SD 1356, 1961) | 1960-10-07 | Soul jazz | `6fmHnUwt5HyPGOsKKD8JNY` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1300-series/) |
+| Easy Living | Easy Living | The Soul Clinic (Atlantic, 1962) | 1961-02-24 | Soul jazz | `1SeN39Olm4q170j4dpNiqs` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1300-series/) |
+| Don’t Get Around Much Anymore | Don't Get Around Much Anymore | Dig These Blues (Atlantic, 1965) | 1965-02-11 | Soul jazz | `1dE9fwLquz49PcAsGY044X` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
+| Stormy Weather (Keeps Rainin’ All the Time) | Stormy Weather | Soul of the Ballad (Atlantic SD 1405, 1963) | 1963-02-16 | Soul jazz | `5oNbOMDuBsO3eSFwFGVoJ0` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
+| Makin’ Whoopee | Makin' Whoopee | After Hours (Atlantic, 1966) | 1965-11-17 | Soul jazz | `633XKoCgVMpZg6ifTXDCSi` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
+| Baby Won’t You Please Come Home | Baby Won't You Please Come Home | Dig These Blues (Atlantic, 1965) | 1965-02-11 | Soul jazz | `5b9DvkfeeQcK72YBLSyqx4` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
+| That’s All | That's All | After Dark (Milestone, 1998) | 1998-02 | Mainstream jazz | `4BTiEKiXE7elCLMyxLttFf` | [1](https://en.wikipedia.org/wiki/After_Dark_(Hank_Crawford_album)) |
+| Please Send Me Someone to Love | Please Send Me Someone to Love | The Soul Clinic (Atlantic, 1962) | 1961-02-24 | Soul jazz | `7HyF8nLSlhuWRqsrItsOCT` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1300-series/) |
+| In the Wee Small Hours of the Morning | In the Wee Small Hours of the Morning | Help Me Make It Through the Night (Kudu, 1972) | 1972 (release) | Contemporary jazz | `2e8Jb9wfmIpc4of9xdvxzw` | [1](https://en.wikipedia.org/wiki/Help_Me_Make_It_Through_the_Night_(Hank_Crawford_album)) |
+| You’ve Changed | You've Changed | From the Heart (Atlantic, 1962) | 1962-04-13 | Soul jazz | `0EQgNucxvHWfogLbp1sA9M` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1300-series/) |
+| Blueberry Hill | Blueberry Hill | Soul of the Ballad (Atlantic SD 1405, 1963) | 1963-02-16 | Soul jazz | `5Y9Qqs0akyJt5rjEHveama` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
+| Amazing Grace | Amazing Grace | After Dark (Milestone, 1998) | 1998-02 | Mainstream jazz | `2cM7vGR7mH0eS9D5OpVUWe` | [1](https://en.wikipedia.org/wiki/After_Dark_(Hank_Crawford_album)) |
+| After Hours | After Hours | After Hours (Atlantic, 1966) | 1966-01-07 | Soul jazz | `48k38lQKjUgJdt8K4obi0b` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
+| Route 66 | Route 66 | Mr. Blues (Atlantic, 1967) | 1965-11-17 | Soul jazz | `5dbxo1xSG6yXxW0ieLeDRI` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
+| I Left My Heart in San Francisco | I Left My Heart in San Francisco | Soul of the Ballad (Atlantic SD 1405, 1963) | 1963-02-20 | Soul jazz | `1ziCKBhK7lWmi8kaRi1Cun` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
+
+Left out:
+
+- Cherokee / Confirmation / All Blues / Centerpiece (various (MusicBrainz)): no dated source found; not on any album page read
+- The Second Time Around (Double Cross / Soul Survivors): still ambiguous (Double Cross sessions 1965 and 1967; jazzdisco gives no track date)
+- Caravan (Road Tested): no Spotify match
+
 ## Ray Charles, B. B. King, Louis Prima (leftovers)
 
 - Notes: Follow-up search of eight dated-but-unsearched tunes. 6 Spotify queries for Ray Charles/B.B. King, 2 for Prima. Only Sing, Sing, Sing (1936) matched. Ray Charles ABC-era sides are not on Spotify in PL; B.B. King Auld Lang Syne is already in the catalog.
@@ -2138,37 +2169,6 @@ Left out:
 - Skylark (Under a Woodstock Moon): no Spotify match on the original album (or album not on Spotify)
 - Spring Can Really Hang You Up the Most (Under a Woodstock Moon): no Spotify match on the original album (or album not on Spotify)
 - Summertime (Under a Woodstock Moon): no Spotify match on the original album (or album not on Spotify)
-
-## Hank Crawford (follow-up pass)
-
-- MusicBrainz: https://musicbrainz.org/artist/7892bb19-96be-4e3a-b537-208700210a3f
-- Notes: Follow-up. The 11 held-cross-year entries are re-dated to the track sessions found in the jazzdisco.org Atlantic catalog pages (1300/1400 series); their ids changed where the year changed (old id in each note). In the Wee Small Hours (Kudu) has no per-track session date (album sessions Aug 1971 and Jan 1972), so it uses the 1972 release year with dateIsRelease. Also added: After Dark (2), Soul of the Ballad (Atlantic SD 1405, 1963, Marty Paich) four tunes dated from jazzdisco, Angel Eyes from More Soul. Note that earlier-merged Never Let Me Go can be dated 1969-02-12 (jazzdisco).
-- Added: 16 recordings
-
-| Tune | Track | Original release | Date | Genre | Spotify | Source |
-|---|---|---|---|---|---|---|
-| Star Dust | Stardust | Soul of the Ballad (Atlantic SD 1405, 1963) | 1963-02-16 | Soul jazz | `0OodwhN86RKcRlttGa6SCD` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
-| Angel Eyes | Angel Eyes | More Soul (Atlantic SD 1356, 1961) | 1960-10-07 | Soul jazz | `6fmHnUwt5HyPGOsKKD8JNY` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1300-series/) |
-| Easy Living | Easy Living | The Soul Clinic (Atlantic, 1962) | 1961-02-24 | Soul jazz | `1SeN39Olm4q170j4dpNiqs` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1300-series/) |
-| Don’t Get Around Much Anymore | Don't Get Around Much Anymore | Dig These Blues (Atlantic, 1965) | 1965-02-11 | Soul jazz | `1dE9fwLquz49PcAsGY044X` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
-| Stormy Weather (Keeps Rainin’ All the Time) | Stormy Weather | Soul of the Ballad (Atlantic SD 1405, 1963) | 1963-02-16 | Soul jazz | `5oNbOMDuBsO3eSFwFGVoJ0` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
-| Makin’ Whoopee | Makin' Whoopee | After Hours (Atlantic, 1966) | 1965-11-17 | Soul jazz | `633XKoCgVMpZg6ifTXDCSi` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
-| Baby Won’t You Please Come Home | Baby Won't You Please Come Home | Dig These Blues (Atlantic, 1965) | 1965-02-11 | Soul jazz | `5b9DvkfeeQcK72YBLSyqx4` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
-| That’s All | That's All | After Dark (Milestone, 1998) | 1998-02 | Mainstream jazz | `4BTiEKiXE7elCLMyxLttFf` | [1](https://en.wikipedia.org/wiki/After_Dark_(Hank_Crawford_album)) |
-| Please Send Me Someone to Love | Please Send Me Someone to Love | The Soul Clinic (Atlantic, 1962) | 1961-02-24 | Soul jazz | `7HyF8nLSlhuWRqsrItsOCT` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1300-series/) |
-| In the Wee Small Hours of the Morning | In the Wee Small Hours of the Morning | Help Me Make It Through the Night (Kudu, 1972) | 1972 (release) | Contemporary jazz | `2e8Jb9wfmIpc4of9xdvxzw` | [1](https://en.wikipedia.org/wiki/Help_Me_Make_It_Through_the_Night_(Hank_Crawford_album)) |
-| You’ve Changed | You've Changed | From the Heart (Atlantic, 1962) | 1962-04-13 | Soul jazz | `0EQgNucxvHWfogLbp1sA9M` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1300-series/) |
-| Blueberry Hill | Blueberry Hill | Soul of the Ballad (Atlantic SD 1405, 1963) | 1963-02-16 | Soul jazz | `5Y9Qqs0akyJt5rjEHveama` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
-| Amazing Grace | Amazing Grace | After Dark (Milestone, 1998) | 1998-02 | Mainstream jazz | `2cM7vGR7mH0eS9D5OpVUWe` | [1](https://en.wikipedia.org/wiki/After_Dark_(Hank_Crawford_album)) |
-| After Hours | After Hours | After Hours (Atlantic, 1966) | 1966-01-07 | Soul jazz | `48k38lQKjUgJdt8K4obi0b` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
-| Route 66 | Route 66 | Mr. Blues (Atlantic, 1967) | 1965-11-17 | Soul jazz | `5dbxo1xSG6yXxW0ieLeDRI` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
-| I Left My Heart in San Francisco | I Left My Heart in San Francisco | Soul of the Ballad (Atlantic SD 1405, 1963) | 1963-02-20 | Soul jazz | `1ziCKBhK7lWmi8kaRi1Cun` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1400-series/) |
-
-Left out:
-
-- Cherokee / Confirmation / All Blues / Centerpiece (various (MusicBrainz)): no dated source found; not on any album page read
-- The Second Time Around (Double Cross / Soul Survivors): still ambiguous (Double Cross sessions 1965 and 1967; jazzdisco gives no track date)
-- Caravan (Road Tested): no Spotify match
 
 ## Lionel Hampton
 
@@ -2386,6 +2386,38 @@ Left out:
 - Lover Man, Case of the Frightened Lover, I Remember Bill, Cherry Point, Haven't I Loved You Somewhere (various): near-miss titles, different songs
 - Earl Bostic King sides 1953-54 (The Very Thought of You, Deep Purple, Time on My Hands, These Foolish Things, There Is No Greater Love) (King): Turrentine sideman in Bostic band; belongs to Bostic
 - Other catalog tunes already present (Alone Together 1960, Gee Baby, Since I Fell for You, I Want a Little Girl, Strike Up the Band, Then I'll Be Tired of You, My Shining Hour, Dearly Beloved, For Heaven's Sake, God Bless the Child 1963, Without a Song, One O'Clock Jump, Wave, Impressions, More, Cherry, Look of Love 1968, A Taste of Honey, Walk on By, Sunny, When the Sun Comes Out, On a Clear Day, Spring Can Really Hang You Up) (various): duplicate of existing
+
+## Stanley Turrentine (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/51e0df97-1fe2-401c-ba92-9f854b7831c3
+- Notes: Follow-up to stanley-turrentine.json covering 1971-2001 from the jazzdisco.org discography (session dates, personnel) only; Wikipedia album pages not consulted to save tokens. Most CTI/Fantasy/Elektra output is originals or pop covers outside the catalog. Existing catalog entries were not re-added. Genres: 1980 orchestral Fantasy date as Mainstream jazz (not fusion-pop), organ dates Soul jazz, piano-trio/quintet dates Hard bop/Mainstream. Spotify run at the default daily cap (the SPOTIFY_DAILY_CAP override was refused by the permission system).
+- Added: 13 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Georgia on My Mind | Georgia On My Mind | Fantasy F-9604 (Tomorrow), 1980 | 1980 | Mainstream jazz | `5yEdCjmuweQsD90bnHB1Ze` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Misty | Misty - Live | Concord Jazz CJ-303, 1986 | 1985 | Mainstream jazz | `2kDnpPWvjqXIZT2oPIQXbe` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Things Ain’t What They Used to Be | Things Ain't What They Used To Be - Live | Concord Jazz CJ-303, 1986 | 1985 | Mainstream jazz | `46Zl4HYzZ0xcQ7HGKbViLH` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| You and the Night and the Music | You and the Night and the Music | Minor Music MM 801043, 1994 | 1994 (release) | Hard bop | `5FL2I4pGUSweZBKU2FQOEV` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| My Shining Hour | My Shining Hour | Minor Music MM 801043, 1994 | 1994 (release) | Hard bop | `59DbJIjUzSp5Uq25dSYZEa` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| A Child Is Born | A Child Is Born | Blue Note BT 85105 (Straight Ahead), 1985 | 1984-12-07 | Soul jazz | `2ol9kTKxx5XgGIIthcE3un` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| A Child Is Born | A Child Is Born - Live At Town Hall, New York/1985 | Blue Note BT 85115 (One Night With Blue Note Volume 3), 1985 | 1985-02-22 | Soul jazz | `3j1opJRMQoDEWjCgduail9` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| You’re My Everything | You're My Everything | Minor Music MM 801043, 1994 | 1994 (release) | Hard bop | `2CrZj6vETMd88j5Y1O8PzQ` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| The Lamp Is Low | The Lamp Is Low | Fantasy F-9604 (Tomorrow), 1980 | 1980 | Mainstream jazz | `1A4htkydaCjad7flQ6sIe4` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| On the Trail | On the Trail | Minor Music MM 801043, 1994 | 1994 (release) | Hard bop | `2yv4nfuXCDNX1C7gvSLnnF` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Jordu | Jordu | Fantasy F-9604 (Tomorrow), 1980 | 1980 | Mainstream jazz | `01kCMqv4aGD8qVSyFTfN3W` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Impressions | Impressions | MusicMasters 01612-65124-2, 1995 | 1995 (release) | Hard bop | `0UVEoxfs4OFp5uHF4s3ZDy` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+| Yours Is My Heart Alone | Yours Is My Heart Alone - Live | Concord Jazz CJ-303, 1986 | 1985 | Mainstream jazz | `00oECl0Nk8Tz3ooP4iKLnf` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
+
+Left out:
+
+- The More I See You (CTI 6017, Cherry sessions, 1972-05): no Spotify match (2 searches)
+- Billie's Bounce (Oscar Brown Jr. feat. Turrentine, 1998): no Spotify match; date only 'released 1998'
+- God Bless The Child (Ray Brown Trio with Sax Players, Telarc): not searched: sessions span Nov 1995 and Feb 1996, track date unknown; Turrentine one of several guests
+- Lover Man / It Don't Mean A Thing / You Don't Know What Love Is (Select Live Saxophone Workshop, 1989-07-29): not searched: multi-saxophonist all-star date, Turrentine not leader/co-billed, Spotify unlikely
+- At Last (Lou Rawls), Is You Is Or Is You Ain't My Baby (Diana Krall 1994), How Deep Is The Ocean (Marlena Shaw 1997), In The Wee Small Hours (Annette Lowman), Maybe/How Long/Jumpin' With Symphony Sid/I Ain't Got Nothin' But The Blues (Georgie Fame 2001), Ain't Misbehavin' (Jimmy Smith 1982), God Bless The Child (CTI All-Stars 1972, Esther Phillips): sideman dates where Turrentine is not co-billed; not searched
+- Misty/Things Ain't/Yours Is My Heart Alone/Impressions 1990 etc. (Jimmy Smith 1990): already in catalog
+- More (1971), Cherry (1972), Sugar-era CTI, Fantasy/Elektra 1974-82 originals and pop covers, Blue Note 1986-89, MusicMasters/Concord originals: not in catalog or already in catalog (More); 'Pieces Of Dreams', 'Sugar', 'Walkin''/'Birdland'/'On A Misty Night' are different songs from catalog tunes with similar names (Dream, Sugar (That Sugar Baby O' Mine), Lullaby of Birdland)
 
 ## Tiny Grimes
 
@@ -2695,6 +2727,62 @@ Left out:
 - Not searched (token budget): Argo/Cadet 1964-65 (Secret Love, Frenesi, Laura, Bye Bye Blackbird 'Chicago?, 1964' undated; 1965-06-03 Cherry/Best Things/Stella/Just Friends/Over the Rainbow; 1965-08-06/07 live Buffalo: Summertime, Hello Dolly, Tangerine, Day by Day, Best Things); Blue Note 1970-11-07 Cadillac Club live (Laura, Masquerade, Bye Bye Blackbird); 1971-07-16 When You're Smiling; 1972-12 (Time After Time, You've Changed, What Are You Doing the Rest of Your Life, Autumn in New York, Stella); 1973-04 Good Morning Heartache; 1975 Make Someone Happy/Don't Take Your Love From Me/We'll Be Together Again/Misty; 1976 Cotillion (Night and Day, Temptation, Love for Sale); 1980 Tokyo, 1981-92 Muse/Timeless/Milestone dates (-): not searched: lean research budget (dated candidates listed for a later pass)
 - Other repertoire (Blues Walk, Hog Maw, Funky Mama, Alligator Boogaloo, ...) (-): not in catalog
 
+## Lou Donaldson (follow-up pass)
+
+- Notes: Follow-up to lou-donaldson.json, covering Argo/Cadet 1964-65, Cadillac Club 1970, Blue Note 1972-73 and Timeless/Milestone 1981-92. Dates and personnel from jazzdisco.org's Lou Donaldson discography (fetched earlier in work-donaldson-quebec/ld.txt). Existing catalog entries checked first with existing-for.mts; none re-added. Where a Spotify album was a differently titled reissue (Timeless 'Forgotten Man' 1981 Milan session) it is noted. Only exact-session matches by album/track length were added; the Muse 1981/1982 albums, Cotillion 1976 and Tokyo 1980 were not found or not in scope.
+- Added: 27 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Summertime | Summertime - Live At Bon Ton Club, Buffalo/1965 | Cadet LPS-842, 1970 | 1965-08 | Soul jazz | `578yQ1aCYLiP0LcygRtNZ0` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Summertime | Summertime - Live | Timeless SJP 202, 1986 | 1984-01 | Hard bop | `0MjGRobFILE4v7Ej6WKRn2` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Stella by Starlight | Stella By Starlight | Blue Note BN-LA024-F, 1973 | 1972-12-11 | Soul jazz | `7MTKx64gIP3kIXakJCKcaB` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Stella by Starlight | Stella By Starlight - Live | Timeless SJP 202, 1986 | 1984-01 | Hard bop | `6DBhvg7A7X71k73Dg6DC9m` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Laura | Laura | Argo LP-734, 1964 | 1964 | Soul jazz | `3rwy6VeN1iJ0uwVAzZxe4A` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Laura | Laura - Live At The Cadillac Club/1970 | Blue Note B1-31876, 1995 | 1970-11-07 | Soul jazz | `3zG1mx2AWScY0u7tHP08fq` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Don’t Blame Me | Don't Blame Me | Timeless SJP 153, 1982 | 1981-07-02 | Hard bop | `2alJMR3iV5cRj4MZro6X9S` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Pennies from Heaven | Pennies From Heaven | Milestone MCD-9198-2, 1992 | 1992-04 | Soul jazz | `5e9NwqrGdj586upwCHmhPt` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Star Eyes | Star Eyes - Live | Timeless SJP 202, 1986 | 1984-01 | Hard bop | `7lKEh7hBvXbGtwrj5lOhPa` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Exactly Like You | Exactly Like You | Timeless SJP 153, 1982 | 1981-07-02 | Hard bop | `1LfzIVEV5Qp98K3g5n9pdu` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Autumn in New York | Autumn In New York | Blue Note BN-LA024-F, 1973 | 1972-12-08 | Soul jazz | `0ucS8YIztdxrjRQMc6rjZG` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Bye Bye Blackbird | Bye Bye Blackbird | Argo LP-734, 1964 | 1964 | Soul jazz | `4ghj7frjFmKRQFvv5qAEfz` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Time After Time | Time After Time | Blue Note BN-LA024-F, 1973 | 1972-12-08 | Soul jazz | `0eYPZ4J8o2JCe90sOeXiSA` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| My Melancholy Baby | Melancholy Baby | Timeless SJP 153, 1982 | 1981-07-02 | Hard bop | `3i0JTYeWUfzMorGm4HomiO` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Groovin’ High | Groovin' High - Live | Timeless SJP 202, 1986 | 1984-01 | Hard bop | `6Tkn8BBmQY7hsvG1zCcWQD` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Confirmation | Confirmation | Timeless SJP 153, 1982 | 1981-07-02 | Hard bop | `1ZbaMW8BuLaLt8Bbce3hVi` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Secret Love | Secret Love | Argo LP-734, 1964 | 1964 | Soul jazz | `7t7haF2d2cLuEYa0CbEDKx` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Good Morning Heartache | Good Morning Heartache | Blue Note BN-XW381-W / BN-LA109-F, 1973 | 1973-04-18 | Soul jazz | `6ZvnOw7EHLOXzdvfaFUmsE` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| St. Thomas | St. Thomas - Live | Timeless SJP 202, 1986 | 1984-01 | Hard bop | `2FZHXxgKKdNK7SgXICqay2` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| You’ve Changed | You've Changed | Blue Note BN-LA024-F, 1973 | 1972-12-08 | Soul jazz | `3VTkBFSM7IdaZ6RrnPuLVG` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| The Masquerade Is Over | The Masquerade Is Over - Live At The Cadillac Club/1970 | Blue Note B1-31876, 1995 | 1970-11-07 | Soul jazz | `3n9bRbCM1uTrHZdGVdQLyX` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Frenesi | Frenesi | Argo LP-734, 1964 | 1964 | Soul jazz | `07NSwBGsKeWKeWZknHPc8n` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Cherry | Cherry | Milestone MCD-9198-2, 1992 | 1992-04 | Soul jazz | `0803V6R8IjBNJzDUTHbxBH` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| What Are You Doing the Rest of Your Life | What Are You Doing The Rest Of Your Life? | Blue Note BN-LA024-F, 1973 | 1972-12-08 | Soul jazz | `6shRGjfi3lraXr7cpzBkmf` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Hello Dolly | Hello, Dolly! | Cadet LP-789, 1967 | 1966-08-30 | Soul jazz | `4IuJ5TaCuVRpxyJm208HqP` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| The Best Things in Life Are Free | The Best Things In Life Are Free - Live At Bon Ton Club, Buffalo/1965 | Cadet LPS-842, 1970 | 1965-08 | Soul jazz | `3O0p14iIoFA5wA0qLQceBp` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+| Red Top | Red Top | Milestone MCD-9198-2, 1992 | 1992-04 | Soul jazz | `0C4PrK7rVvjiZIwjUawGoP` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
+
+Left out:
+
+- Skylark (Argo LP-747 Cole Slaw, 1964-06-19) (Argo LP-747): no Spotify match (searched twice)
+- Poinciana (Cole Slaw, 1964-06-19) (Argo LP-747): only on a 1979 'Poinciana' compilation (5:29); unclear it is the 1964 take, rejected as uncertain
+- There Is No Greater Love (1964-06-19) (Argo LP-747): Spotify only has the 1957 Blue Note version (already in catalog)
+- People Will Say We're In Love (1964-06-19) (Argo LP-747): unissued-dash track; Spotify only has 1962 Natural Soul version (already in catalog)
+- Days of Wine and Roses (1964-12) (Cadet LP-768): duplicate of existing days-of-wine-and-roses--lou-donaldson-1964
+- Midnight Sun (1965-06-03 Musty Rusty) (Argo LP-759): Spotify only has the 1960 Blue Note take (already in catalog)
+- Tangerine (1966-08-30) (Cadet LPS-815): Spotify only has the 1959/60 Blue Note take
+- Day By Day (1966-08-30) (Cadet LPS-815): only on 1979 'Poinciana' compilation at 7:20; can't confirm same take
+- Bye Bye Blackbird / This Is Happiness (Cadillac Club 1970-11-07) (Blue Note): unissued/rejected takes, not on Spotify
+- Make Someone Happy, Don't Take Your Love From Me, We'll Be Together Again, Misty (1975-02-04/05) (Blue Note (rejected session)): unissued, not searched
+- Time After Time / You've Changed etc. 1973 Orchestra other titles (Blue Note): not in catalog
+- Night and Day, Love for Sale (Cotillion 1976) (Cotillion SD 9905/9915): outside the requested labels; not searched
+- Moonlight in Vermont, Street of Dreams, Stella, Best Things, Misty, Fine and Dandy, I Got It Bad, Lover Man (Tokyo 1980-02-05/06 with Red Garland) (FullHouse/Lobster (J)): Japanese imports, outside requested labels; not searched
+- Mambo Inn, If I Should Lose You, Don't Take Your Love From Me (Muse MR 5247, 1981-01-07) (Sweet Poppa Lou): no Spotify match (Mambo Inn / If I Should Lose You searched twice; Don't Take Your Love only 1959 version)
+- Be My Love, Now's the Time, Exactly Like You, Confirmation (Paris 1982, Muse MR 5292) (Back Street): no Spotify match for the Muse album; Spotify only has other sessions
+- Harlem Nocturne (Milestone 1990-12) (Play the Right Thing): no Spotify match
+- The Masquerade Is Over (Milestone 1990-12) (Play the Right Thing): no Spotify match for the 1990 album (only 1958 and 1970 live takes)
+- Other 1964-92 repertoire (Possum Head, Cole Slaw, Ha' Mercy, Pot Belly, Caterpillar, Sanford and Son, etc.) (various): not in catalog
+
 ## Ike Quebec
 
 - Notes: Tenor saxophonist (Blue Note 1944-46 swing sides; 1959-62 soul-jazz/ballad albums). Dates, personnel from jazzdisco's Blue Note session discographies (1939-44, 1945-50, 1959-60, 1961-62 pages, https://www.jazzdisco.org/blue-note-records/). No Ike Quebec leader page exists on jazzdisco, so the Blue Note label pages were used. Only leader/co-leader dates (and the Grant Green/Ike Quebec session credited to Green) were taken; his sideman dates under Duke Pearson, Sonny Clark, Dodo Greene, Three Sounds credits were left out. Existing catalog entry That Old Magic is dated 1961-12-23 as Ike Quebec Quartet but jazzdisco puts That Old Magic/It's All Right With Me/Blue and Sentimental on 1961-12-16 (existing entries say 1961-12); not touched.
@@ -2883,6 +2971,39 @@ Left out:
 - Trouble in Mind (Tru-Sound 15001): Arbee Stidham vocal blues session, not found as a King Curtis-led dated take
 - Hot Saxes, Slow Motion, Soft, Honky Tonk, Hucklebuck, etc.: not in catalog
 
+## King Curtis (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/151231cb-fca6-42e0-976a-66b07193d657
+- Notes: Follow-up to king-curtis.json. Session dates from the Atlantic Records discography pages on jazzdisco.org (1958, 1959, 1966 pages, Ruppli-based): Birth of the Blues 1958-02-05, You Made Me Love You 1958-07-01, and the Atco LP That Lovin' Feelin' sessions of 1966-03-04 and 1966-08-03. Everest Azure (1960) and the RCA Arthur Murray twist LP (1961) have no findable session dates, so release year with dateIsRelease true. Capitol 1962-65 albums had no dates and are rejected/skipped. Genre set to Rhythm and blues (R&B instrumental), differing from the first pass's Soul jazz which was for Prestige organ-groove dates. Doubtful: Azure genre and the exact recording year of Azure and the Twist LP.
+- Added: 13 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Honeysuckle Rose | Honeysuckle Rose | RCA Victor LSP-2494, 1961 | 1961 (release) | Rhythm and blues | `0Q5Lg8CGpEcDLX8oPgoVek` | [1](https://en.wikipedia.org/wiki/King_Curtis) |
+| Misty | Misty | Everest LPBR-5121 (mono) / SDBR-1121, 1960 | 1960 (release) | Rhythm and blues | `3cK847JWweBGwwJK7aghTu` | [1](https://en.wikipedia.org/wiki/King_Curtis) [2](https://www.bear-family.com/curtis-king-azure-the-everest-sessions-cd.html) |
+| Moonglow | Moonglow | LP Atco 33-189, 1966 | 1966-08-03 | Rhythm and blues | `3zqT6QPrmEDoy1QRpjCkHz` | [1](https://www.jazzdisco.org/atlantic-records/discography-1966/) |
+| When I Fall in Love | When I Fall in Love | Everest LPBR-5121 (mono) / SDBR-1121, 1960 | 1960 (release) | Rhythm and blues | `59Xqe8GCRvkGuQIYbF71Dj` | [1](https://en.wikipedia.org/wiki/King_Curtis) [2](https://www.bear-family.com/curtis-king-azure-the-everest-sessions-cd.html) |
+| Sweet and Lovely (1931; Charles N. Daniels | Sweet and Lovely | Everest LPBR-5121 (mono) / SDBR-1121, 1960 | 1960 (release) | Rhythm and blues | `7lUn4GLNMZQ7CuM3cuz7TW` | [1](https://en.wikipedia.org/wiki/King_Curtis) [2](https://www.bear-family.com/curtis-king-azure-the-everest-sessions-cd.html) |
+| The Shadow of Your Smile | The Shadow of Your Smile | LP Atco 33-189, 1966 | 1966-03-04 | Rhythm and blues | `3THim06ohJXYrJXNZFxstd` | [1](https://www.jazzdisco.org/atlantic-records/discography-1966/) |
+| Close Your Eyes | Close Your Eyes | Everest LPBR-5121 (mono) / SDBR-1121, 1960 | 1960 (release) | Rhythm and blues | `2RoU7unS7o78Bp45UlY0za` | [1](https://en.wikipedia.org/wiki/King_Curtis) [2](https://www.bear-family.com/curtis-king-azure-the-everest-sessions-cd.html) |
+| The Girl from Ipanema | The Girl from Ipanema | LP Atco 33-189, 1966 | 1966-08-03 | Rhythm and blues | `0aiGffR5rXrWAvMTbG7DOd` | [1](https://www.jazzdisco.org/atlantic-records/discography-1966/) |
+| Birth of the Blues | Birth of the Blues | Atco 6114, 1958; LP Atco 33-113, 1959 | 1958-02-05 | Rhythm and blues | `4QjqYkitA468IVh3h8ZTmJ` | [1](https://www.jazzdisco.org/atlantic-records/discography-1958/) |
+| Azure | Azure | Everest LPBR-5121 (mono) / SDBR-1121, 1960 | 1960 (release) | Rhythm and blues | `4IOfG05RQc7hIp43K38nhl` | [1](https://en.wikipedia.org/wiki/King_Curtis) [2](https://www.bear-family.com/curtis-king-azure-the-everest-sessions-cd.html) |
+| Jersey Bounce | Jersey Bounce - Twist | RCA Victor LSP-2494, 1961 | 1961 (release) | Rhythm and blues | `3OTSW1vz5QkiIcMQFyNuB6` | [1](https://en.wikipedia.org/wiki/King_Curtis) |
+| You Made Me Love You | You Made Me Love You | Atco 6124, 1958 | 1958-07-01 | Rhythm and blues | `17fvWEPof9mDNdqgHCDDyL` | [1](https://www.jazzdisco.org/atlantic-records/discography-1958/) |
+| I Left My Heart in San Francisco | I Left My Heart in San Francisco | LP Atco 33-189, 1966 | 1966-03-04 | Rhythm and blues | `7iaLvpe0qbSkethVaS2ECy` | [1](https://www.jazzdisco.org/atlantic-records/discography-1966/) |
+
+Left out:
+
+- Watermelon Man (Capitol ST-2095 Soul Serenade (1964)): Spotify match exists (4STsHxm0msfA9gZuvpmoab 2:33) but no session date and year ambiguous (Hancock tune out late 1962/63, LP 1964); not added
+- 12th Street Twist (Arthur Murray Twist LP (RCA LSP-2494, 1961)): Spotify track exists (7yA13s5F56WjMAs3D0svpP 2:31) but retitled twist piece; cannot confirm it is 12th Street Rag rather than a contrafact
+- Trouble in Mind (Tru-Sound 15001 (1961)): Arbee Stidham vocal blues date, not a King Curtis-led take of the standard
+- New Orleans (Shirelles & King Curtis Twist Party (Scepter 1962)): Gary U.S. Bonds' 'New Orleans', not Hoagy Carmichael's catalog song
+- Misty (Atlantic unissued, Small's Paradise 1966-07-22), The Shadow of Your Smile (live, same date), Sister Sadie (Village Gate 1966-10-11): live/unissued-at-the-time sessions on jazzdisco; not searched (live versions, no studio take)
+- Moon River, Somewhere, Bill Bailey, Sister Sadie (1990s compilations): no dated source or Spotify match found (Moon River search found nothing by Curtis)
+- Other Atlantic/Atco sessions 1958-66 (Peter Gunn, Heavenly Blues, Honeydripper, Soul Twist, Spanish Harlem, Dancing in the Street, etc.): not in catalog
+- Capitol Country Soul (1962) and Plays Sam Cooke (1965) tracks: no catalog tunes identified / no session dates
+
 ## Jimmy Witherspoon
 
 - MusicBrainz: https://musicbrainz.org/artist/1eaf1688-4f52-49e8-98bc-743828fe3e7e
@@ -2921,6 +3042,42 @@ Left out:
 - Kansas City (Renaissance, 'Goin' to Kansas City'): possibly a different tune from Leiber-Stoller; not added
 - Amazing Grace, Just a Closer Walk with Thee, Careless Love (MusicBrainz 1957-59 items): no album/session source found, undated
 - Lover Come Back to Me, Masquerade Is Over, Stormy Monday, Since I Fell for You, Please Send Me Someone to Love, I Want a Little Girl, Gloomy Sunday, What a Wonderful World, Everything but You etc.: MusicBrainz titles of uncertain session; not dated, not searched
+
+## Jimmy Witherspoon (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/1eaf1688-4f52-49e8-98bc-743828fe3e7e
+- Notes: Follow-up to the first pass. Checked MusicBrainz track lists for Singin' the Blues, At the Monterey Jazz Festival, 'Spoon, Hey Mrs. Jones, Roots, Sings the Blues (Crown), Spoon Sings 'n' Swings, The Blues Is Now and Blues for Easy Livers, plus jazzdisco's Atlantic, Prestige and Verve (8800 series, 45s) pages and the Fresh Sound Spoon + Hey Mrs. Jones liner notes for session dates. Monterey 1959 and Singin' the Blues contain no catalog tunes. The 1959-12 Renaissance live album (existing entries with Mulligan and Webster) is already covered. Added 'Spoon (Dec 1959, Reprise 1961, Vocal jazz as with the other studio-orchestra standards), Hey Mrs. Jones (1961), the remaining catalog tune on Blues for Easy Livers (Travelin' Light, dated like the existing entries), and four Wilbur De Paris Atlantic 1956 sides (Mainstream jazz, matching the other Webster/Mulligan blues-and-jazz entries). Genre judgement calls: Wilbur De Paris sides as Mainstream jazz rather than Early jazz. Gaps: Verve 1967 Jazz Workshop set not on Spotify; Crown Sings the Blues sessions undated; the Spoon Sings 'n' Swings live set undated.
+- Added: 10 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| St. Louis Blues | St. Louis Blues | Atlantic 1261, 1957 | 1956-10-23 | Mainstream jazz | `5laYoGDY7aVs3cPiCQYpwF` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1200-series/) |
+| Lover Come Back to Me | Lover Come Back to Me | Reprise R9-2008, 1961 | 1959-12 | Vocal jazz | `2hZnYk1732gsnD2bByCTep` | [1](https://www.freshsoundrecords.com/jimmy-witherspoon-albums/6251-spoon-hey-mrs-jones-2-lps-on-1-cd.html) |
+| Do Nothin’ Till You Hear from Me | Do Nothin' Till You Hear from Me | Reprise R9-2008, 1961 | 1959-12 | Vocal jazz | `4TWvS0VySl3FwPJFzBgM8n` | [1](https://www.freshsoundrecords.com/jimmy-witherspoon-albums/6251-spoon-hey-mrs-jones-2-lps-on-1-cd.html) |
+| I’m Beginning to See the Light | I'm Beginning to See the Light | Reprise R9-2008, 1961 | 1959-12 | Vocal jazz | `7n3SgQPLJlnxflFnXQ5Dff` | [1](https://www.freshsoundrecords.com/jimmy-witherspoon-albums/6251-spoon-hey-mrs-jones-2-lps-on-1-cd.html) |
+| The Masquerade Is Over | The Masquerade Is Over | Reprise RS-6012, 1961 | 1961 | Vocal jazz | `6AxWlN7vbx0gRiS6QagLgm` | [1](https://www.freshsoundrecords.com/jimmy-witherspoon-albums/6251-spoon-hey-mrs-jones-2-lps-on-1-cd.html) |
+| Trouble in Mind | Trouble in Mind | Atlantic 1261, 1957 | 1956-11-19 | Mainstream jazz | `2JYXEQmMhVouEtxXvxXdk3` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1200-series/) |
+| Travelin’ Light | Trav'lin' Light | Prestige PRLP 7475, 1967 | 1966 (release) | Vocal jazz | `0yh2P7XCwsD7XjAsPWxKjB` | [1](https://www.jazzdisco.org/prestige-records/catalog-7400-series/) [2](https://en.wikipedia.org/wiki/Blues_for_Easy_Livers) |
+| Just A-Sittin’ and A-Rockin’ | Just a Sittin' and a Rockin' | Reprise R9-2008, 1961 | 1959-12 | Vocal jazz | `0gwVROamUoqwt5ga1TSW87` | [1](https://www.freshsoundrecords.com/jimmy-witherspoon-albums/6251-spoon-hey-mrs-jones-2-lps-on-1-cd.html) |
+| See See Rider | See See Rider | Atlantic 1261, 1957 | 1956-11-19 | Mainstream jazz | `2z7bmKLwvY1v7VuUYDtAjY` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1200-series/) |
+| Careless Love | Careless Love | Atlantic 1261, 1957 | 1956-11-19 | Mainstream jazz | `22qGPbCyyGUEGqPWbmftZG` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1200-series/) |
+
+Left out:
+
+- Lotus Blossom (Wilbur De Paris session, 1956-11-19) (Atlantic 1261): Spotify has it (3:57-4:00) but the tune is almost certainly the De Paris band's own number, not Strayhorn's 1947 'Lotus Blossom'; composer not confirmed, so left out
+- Every Day I Have the Blues / See See Rider / How Long, How Long Blues / St. Louis Blues (Jazz Workshop, San Francisco, 1967, with Ben Webster) (Verve V6-8835 'Previously Unreleased Recordings' (1973)): dated 1967 by jazzdisco, but not found on Spotify (searched Every Day and See See Rider; no result)
+- How Long, How Long Blues (Verve 1967) (Verve 1973): not searched further after the first Spotify query returned only the Wilbur De Paris 'How Long Blues' (a different song) and others; no Verve track
+- St. Louis Blues / Kansas City / Trouble in Mind / Send Me Someone to Love / Lotus Blossom on Spoon Sings 'n' Swings (1966) (UK live album with Dick Morrissey's quartet (MusicBrainz 1966)): live, undated beyond c. 1965-66; no session date found
+- Stormy Monday Blues (Sings the Blues (Crown CLP-5192, 1960)): Modern session only dated 'tail end of the 50s' (Ace notes); no session date found
+- Gee Baby, Ain't I Good to You (Modern/Crown Sings the Blues sessions) (Ace CDCHD 896): undated Modern session, same problem
+- Gee Baby, Ain't I Good to You; Until the Real Thing Comes Along (Goin' to Kansas City Blues (RCA, 1957)): same 1957-12-05 McShann session already in the catalog
+- Confessin' the Blues (Roots (Reprise, 1962)): Jay McShann's blues, not 'I'm Confessin' That I Love You'
+- Nobody Knows You When You're Down and Out (Roots (Reprise, 1962)): 1964 version already in catalog
+- Good Rockin' Tonight, Big Fine Girl, Ain't Nobody's Business, No Rollin' Blues, When I Been Drinkin' (At the Monterey Jazz Festival (HiFi Jazz, 1959-10-02)): none in catalog (whole Monterey set checked: no catalog tunes)
+- Singin' the Blues (World Pacific / Rip, 1956-58) tracks (World Pacific WP-1252): no catalog tunes (S.K. Blues, Spoon's Blues, Good Rockin' Tonight etc.)
+- The Blues Is Now (Verve, 1967-06-01) and Hey, Mrs. Jones other tracks (Verve V6-5030X / Reprise RS-6012): no catalog tunes except The Masquerade Is Over (added)
+- Ain't Misbehavin', We'll Be Together Again, Just One More Chance, Music Maestro Please, Don't Worry 'Bout Me, I'll Always Be in Love With You (Spoon (Reprise)): not in catalog
+- Lover Come Back to Me, Do Nothin', Beginning to See the Light, Just A-Sittin' (alternate Spotify ids) ('Spoon (Collectables 2005)): duplicate Spotify copies of the same takes; the Fresh Sound ids were used
 
 ## Erskine Hawkins
 
@@ -3059,6 +3216,28 @@ Left out:
 - All My Life (Aladdin RR1649) (Aladdin 3200 (unissued)): unissued, undated
 - other sides (Trouble Blues, Driftin' Blues, Black Night, Merry Christmas Baby...): not in catalog
 
+## Charles Brown (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93
+- Notes: Follow-up pass. Mainstream label discography (bsnpubs PDF) gives Boss of the Blues (56007, 1964: Since I Fell for You, Days of Wine and Roses, More, My Secret/Silent Love) and Ballads My Way (56035, 1965: Blueberry Hill, Cottage for Sale, Don't Take Your Love from Me, Glory of Love). No session dates exist, so release years with dateIsRelease. Spotify has the 1991 Mainstream CD Boss of the Blues (compilation of both LPs) with lengths matching. Since I Fell for You/Blueberry Hill/Cottage for Sale/Silent Night added; the rest not on Spotify.
+- Added: 4 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Since I Fell for You | Since I Fell For You | Mainstream 56007 LP, 1964 | 1964 | Rhythm and blues | `5ssT98JOzudfzHfHD89zPC` | [1](https://www.bsnpubs.com/new/mainstream.pdf) [2](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) |
+| Silent Night, Holy Night | Silent Night | Bullseye Blues, 1994 | 1994 | Rhythm and blues | `4VIiTeQmZ5WZMQVhQMsITT` | [1](https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93) [2](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) |
+| Blueberry Hill | Blueberry Hill | Mainstream 56035 LP, 1965 | 1965 | Rhythm and blues | `0vAvwZgexKGO3VOtmZjdAh` | [1](https://www.bsnpubs.com/new/mainstream.pdf) [2](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) |
+| Cottage for Sale | Cottage For Sale | Mainstream 56035 LP, 1965 | 1965 | Rhythm and blues | `1aokG1YmoulSgie5G46zFW` | [1](https://www.bsnpubs.com/new/mainstream.pdf) [2](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) |
+
+Left out:
+
+- Days of Wine and Roses (Boss of the Blues, Mainstream 1964): no Spotify match (searched 1964)
+- More (Boss of the Blues, Mainstream 1964): no Spotify match (only More Than You Know)
+- Don't Take Your Love from Me (Ballads My Way, Mainstream 1965): no Spotify match
+- The Glory of Love (Ballads My Way, Mainstream 1965): not found on Spotify (query returned nothing)
+- My Silent Love (1964) (Boss of the Blues): Mainstream discography says "My Secret Love"; title uncertain, and the Spotify match is the 1940s Three Blazers side; not searched
+- Willow Weep for Me, Never Let Me Go, Gee Baby Ain't I Good to You, For You, P.S. I Love You, That Old Feeling, It Had to Be You, More Than You Know, I Cried for You etc. (1990s-2000s compilation copies) (various): undated compilation copies (some Three Blazers-era), not searched
+
 ## Etta James
 
 - MusicBrainz: https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90
@@ -3121,6 +3300,30 @@ Left out:
 - At Last (1999 and 2001 live versions) (Heart of a Woman / Burnin' Down the House): different later versions, not searched
 - That's All / Be My Love / Misty / Lover Man 1986 / The Man I Love 1970 / St. Louis Blues 1974 / Christmas songs 1998 / Try a Little Tenderness / Prelude to a Kiss / My Man 1998 / You Are My Sunshine / For All We Know (1960s-2000 compilations and LPs): undated or not searched (budget); skipped
 - other sides (I'd Rather Go Blind, Tell Mama, Something's Got a Hold on Me...): not in catalog
+
+## Etta James (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90
+- Notes: Follow-up pass. Sources: MusicBrainz release tracklists (12 Songs of Christmas, The Heart of a Woman, Come a Little Closer recording search), Wikipedia (Etta James discography, Tell Mama). Added six catalog Christmas songs from the 1998 Private Music album (dated by release, no session dates found), the 1999 At Last remake and the 1974 Chess St. Louis Blues. Misty and That's All/Be My Love rejected. Genre: Christmas album and St. Louis Blues as Rhythm and blues, At Last remake as Vocal jazz like the other Heart of a Woman tracks.
+- Added: 8 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| St. Louis Blues | St. Louis Blues | Chess, 1974 | 1974 | Rhythm and blues | `5VO7DVgGvlWaqD4HAIsrpV` | [1](https://musicbrainz.org/release-group/8f2a458d-9f68-3dd8-a79a-9a9555fc09db) |
+| The Christmas Song | The Christmas Song (Chestnuts Roasting On An Open Fire) | Private Music, 1998-10-13 | 1998 (release) | Rhythm and blues | `1ZQYSW7SF25RKogzXqf3tY` | [1](https://musicbrainz.org/release/d8bde220-e3b2-4d89-8230-b542fd07bf66) [2](https://en.wikipedia.org/wiki/Etta_James_discography) |
+| Winter Wonderland | Winter Wonderland | Private Music, 1998-10-13 | 1998 (release) | Rhythm and blues | `35O1WsDB5dudbGuidDcV05` | [1](https://musicbrainz.org/release/d8bde220-e3b2-4d89-8230-b542fd07bf66) [2](https://en.wikipedia.org/wiki/Etta_James_discography) |
+| White Christmas | White Christmas | Private Music, 1998-10-13 | 1998 (release) | Rhythm and blues | `6BzBCLFUzwVcis4YLbvq2v` | [1](https://musicbrainz.org/release/d8bde220-e3b2-4d89-8230-b542fd07bf66) [2](https://en.wikipedia.org/wiki/Etta_James_discography) |
+| Santa Claus Is Coming to Town | Santa Claus Is Coming To Town | Private Music, 1998-10-13 | 1998 (release) | Rhythm and blues | `7F4ofEQJIYuWsKSCZNfbbd` | [1](https://musicbrainz.org/release/d8bde220-e3b2-4d89-8230-b542fd07bf66) [2](https://en.wikipedia.org/wiki/Etta_James_discography) |
+| Have Yourself a Merry Little Christmas | Have Yourself A Merry Little Christmas | Private Music, 1998-10-13 | 1998 (release) | Rhythm and blues | `07aXjW0L307xKgaw35mXqd` | [1](https://musicbrainz.org/release/d8bde220-e3b2-4d89-8230-b542fd07bf66) [2](https://en.wikipedia.org/wiki/Etta_James_discography) |
+| Silent Night, Holy Night | Silent Night | Private Music, 1998-10-13 | 1998 (release) | Rhythm and blues | `40tvi2yrb54JijxTMeek01` | [1](https://musicbrainz.org/release/d8bde220-e3b2-4d89-8230-b542fd07bf66) [2](https://en.wikipedia.org/wiki/Etta_James_discography) |
+| At Last | At Last | Private Music, 1999-06-28 | 1999 | Vocal jazz | `4DiGcf7Gi5A2cFE8FB1l4B` | [1](https://musicbrainz.org/release/cc50ebbc-b224-406e-aa31-54d860630891) |
+
+Left out:
+
+- Misty (Tell Mama: The Complete Muscle Shoals Sessions (2001)): Spotify match exists (51um6xFoz1ZaUxuyabHXKX, 3:15) but the Muscle Shoals sessions span Aug 1967-Aug 1968 and no date for this track was found (undated)
+- That's All (Modern/Kent 1955-62): different song with the same title (Etta's own R&B number, 2:13), not Brandt/Haymes standard
+- Be My Love (?): no Etta James recording found in MusicBrainz
+- Christmas tracks not in catalog (Jingle Bells, Merry Christmas Baby, Little Drummer Boy, Joy to the World, O Holy Night) (12 Songs of Christmas): not in catalog
 
 ## Sil Austin
 
@@ -3410,6 +3613,29 @@ Left out:
 - JATP concert sides (Flying Home, Perdido, etc.), later Concord/Chiaroscuro albums: not searched (time/yield)
 - Other sides (Flip's Boogie, Znarg Blues, Vortex, Apple Honey, Goodbye, Salute to Pres, etc.): not in catalog
 
+## Flip Phillips (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/6bd29ee5-9609-426c-b110-e77e75b12178
+- Notes: Follow-up pass. The Chiaroscuro catalog page for John & Joe (CR 199) gives a precise studio date (Downtown Sound, 23 Oct 1977) and personnel; five tracks matched Spotify by title and length. Other later albums (Concord A Real Swinger/A Sound Investment, Chiaroscuro Floating Jazz) lack session dates or Spotify copies, and JATP concert sides were not searched.
+- Added: 5 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Sweet Lorraine | Sweet Lorraine | Chiaroscuro CR 199, 1977 | 1977-10-23 | Mainstream jazz | `47JqbMIntKKZ3nKunNAcBl` | [1](https://chiaroscurojazz.org/catalog/john-joe/) [2](https://musicbrainz.org/artist/6bd29ee5-9609-426c-b110-e77e75b12178) |
+| Mood Indigo | Mood Indigo | Chiaroscuro CR 199, 1977 | 1977-10-23 | Mainstream jazz | `1q3D2nWqktEcEvTHSDqV92` | [1](https://chiaroscurojazz.org/catalog/john-joe/) [2](https://musicbrainz.org/artist/6bd29ee5-9609-426c-b110-e77e75b12178) |
+| Squeeze Me | Squeeze Me | Chiaroscuro CR 199, 1977 | 1977-10-23 | Mainstream jazz | `5OHTDX26woz1eycctlnuVm` | [1](https://chiaroscurojazz.org/catalog/john-joe/) [2](https://musicbrainz.org/artist/6bd29ee5-9609-426c-b110-e77e75b12178) |
+| If Dreams Come True | If Dreams Come True | Chiaroscuro CR 199, 1977 | 1977-10-23 | Mainstream jazz | `3xosej2dxlj6smBFjEBy85` | [1](https://chiaroscurojazz.org/catalog/john-joe/) [2](https://musicbrainz.org/artist/6bd29ee5-9609-426c-b110-e77e75b12178) |
+| Candy | Candy | Chiaroscuro CR 199, 1977 | 1977-10-23 | Mainstream jazz | `46jRyQ2D1JWQUy9H3Jr1EO` | [1](https://chiaroscurojazz.org/catalog/john-joe/) [2](https://musicbrainz.org/artist/6bd29ee5-9609-426c-b110-e77e75b12178) |
+
+Left out:
+
+- Cottontail (John & Joe) (Chiaroscuro CR 199, 1977-10-23): Spotify track 7DYGItzHHTHFMCa2dWZKxl is 7:45 vs 6:13 on the label listing; not the same take/edit
+- Cottontail, Poor Butterfly, I Want to Be Happy etc. (A Real Swinger, Concord 1988, recorded Penny Lane Studios May-June 1988) (Concord CJ-358): album not on Spotify (only Clef 1952-56 Cottontail copies and a 10:52 Poor Butterfly from At the Helm); tracklist unverified
+- Please Don't Talk About Me, Royal Garden Blues, All of Me, Lover Come Back to Me (John & Joe disc 2) (Floating Jazz Festival, SS Norway, 5-9 Nov 1995): live cruise-ship recordings; not on Spotify in searched album and not searched individually
+- Later Concord/Chiaroscuro/Floating Jazz albums (A Sound Investment 1987, Try a Little Tenderness 1992, At the Helm 1993, Swing Is the Thing 2000, 1963-65 and 1997 sets) (various): no session dates found; not searched
+- JATP concert sides (various): not searched (live, undated by catalog tune)
+
+
 ## Joe Williams
 
 - MusicBrainz: https://musicbrainz.org/artist/de09faf8-c78b-4c3a-9c0d-76b1de15f40e
@@ -3456,6 +3682,17 @@ Left out:
 - That Kind of Woman, Sentimental & Melancholy, Have a Good Time, Me and the Blues, The Song Is You (1960-65 albums): no session dates found (only release years); not searched
 - Every Day I Have the Blues, Roll 'Em Pete, I Can't Believe, A Fine Romance, There Will Never Be Another You, This Can't Be Love, I'm Beginning to See the Light, Too Close for Comfort, Out of Nowhere, It Don't Mean a Thing, I Only Have Eyes for You: already in catalog
 - Basie-era blues (The Comeback, Alright Okay You Win, In the Evening, My Baby Upsets Me, Smack Dab): not in catalog
+
+## Joe Williams (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/de09faf8-c78b-4c3a-9c0d-76b1de15f40e
+- Notes: Follow-up pass. Memories Ad-Lib re-checked on Spotify: still only a 2014 compilation copy of Dinah, so nothing added. jazzdisco.org has no leader page for Joe Williams and Wikipedia/other sources give no session dates for the 1960-65 Roulette/RCA albums, so none were searched. Nothing new added.
+- Added: 0 recordings
+
+Left out:
+
+- Dinah, Sometimes I'm Happy, Sweet Sue Just You, Ain't Misbehavin', All of Me, The One I Love, Memories of You, Honeysuckle Rose, If I Could Be with You, Baby Won't You Please Come Home (Memories Ad-Lib (Roulette, Oct 1958)): Spotify has no original album; re-searched Dinah: only the 2014 All Legacy Masters compilation (3:16) with no album credit
+- 1960-65 Roulette/RCA albums (Just the Blues, That Kind of Woman, Sentimental and Melancholy, Have a Good Time, Swingin' Night at Birdland, One Is a Lonesome Number, Me and the Blues) (Roulette/RCA): no session dates found (jazzdisco.org has no Joe Williams page; Wikipedia pages give release years only); not searched
 
 ## The Mills Brothers
 
@@ -3723,6 +3960,68 @@ Left out:
 - Caravan (Castle Rock/Prestige 1951), Satin Doll (Hawkins-Eldridge-Hodges 1962): Caravan date/session unverified; Satin Doll Village Gate already in catalog
 - Other repertoire (Wham-like originals, blues, Ellington/Strayhorn tunes outside the catalog): not in catalog
 
+## Johnny Hodges (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/881d33d8-e86f-42e8-b571-dbde156f6907
+- Notes: Second pass on Johnny Hodges: the dated-but-unsearched Verve sessions left by the first pass. Dates/personnel from jazzdisco.org Verve 8300/8400 series pages already saved in work-heywood-hodges-drb-morse/jd; Con-Soul & Sax and Triple Play dates/tracklists from the Wikipedia album pages (RCA is not on jazzdisco's Verve pages). 15 recordings added (Back to Back/Side by Side 1958-59 and The Eleventh Hour 1962); all matched original Verve album tracks by title, album and length (the 1962 tracks are 2:00-2:59 on the original LP; the 2011 'Not So Dukish' and 2013 Lalo Schifrin 'I'm in Another World' tracks are other sessions). Spotify then returned a 16 h rate limit (QUOTA_EXCEEDED, resumes 2026-12-03 ~08:13 local), so the 1961 Strayhorn session, Con-Soul & Sax, Triple Play and two unreleased 1959/60 sessions are in 'pending' with suggested queries (q/a3-a6.txt in the work dir). Genre: Mainstream jazz for all added.
+- Added: 15 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| In a Sentimental Mood | In A Sentimental Mood | Verve V6-8492 (The Eleventh Hour), 1962 | 1962-08 | Mainstream jazz | `1EL9atMTsq9yX0gmCReH5c` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| St. Louis Blues | St. Louis Blues | Verve MGV-8317 (Back to Back), 1959 | 1959-02-20 | Mainstream jazz | `1Ab0dse7rzYreCZsvryjQ7` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| Don’t Blame Me | Don't Blame Me | Verve V6-8492 (The Eleventh Hour), 1962 | 1962-08 | Mainstream jazz | `1q2hy2lbOAXINJxfS8RXS5` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| Satin Doll | Satin Doll - 1962 Album Version | Verve V6-8492 (The Eleventh Hour), 1962 | 1962-08 | Mainstream jazz | `0ujkNp0fOnnMAPelTHXgOo` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| Prelude to a Kiss | Prelude To A Kiss | Verve V6-8492 (The Eleventh Hour), 1962 | 1962-08 | Mainstream jazz | `28vo1etxxEqQzLFfSmNRsZ` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| Solitude | Solitude - 1962 Album Version | Verve V6-8492 (The Eleventh Hour), 1962 | 1962-08 | Mainstream jazz | `5G2tlr3x3DSkbFPgC3MD1A` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| Squeeze Me | Squeeze Me - 2025 Remaster | Verve MGV-8345 (Side by Side), 1960 | 1959-02-20 | Mainstream jazz | `1DUI3PwPB5dWxJeVHJWRsC` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| Royal Garden Blues | Royal Garden Blues | Verve MGV-8317 (Back to Back), 1959 | 1959-02-20 | Mainstream jazz | `06KmzYr2uq7NuplBMqr6m5` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| Something to Live For | Something To Live For | Verve V6-8492 (The Eleventh Hour), 1962 | 1962-08 | Mainstream jazz | `6KVNgm0pbu7Fu3E6EnLRZ7` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| Beale Street Blues | Beale Street Blues | Verve MGV-8317 (Back to Back), 1959 | 1959-02-20 | Mainstream jazz | `57r6SumHwNRs2WC8x1Fdyr` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| Let’s Fall in Love | Let's Fall In Love | Verve MGV-8345 (Side by Side), 1960 | 1958-08-14 | Mainstream jazz | `1FDYQMyfrGqQy7yiVxfoYZ` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| I Didn’t Know About You | I Didn't Know About You - 1962 Album Version | Verve V6-8492 (The Eleventh Hour), 1962 | 1962-08 | Mainstream jazz | `2weLD5VwhFAN1gMjcuGucH` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| Warm Valley | Warm Valley - 1962 Album Version | Verve V6-8492 (The Eleventh Hour), 1962 | 1962-08 | Mainstream jazz | `2drgbRiS7u8h6JVE47casq` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| Weary Blues | Weary Blues | Verve MGV-8317 (Back to Back), 1959 | 1959-02-20 | Mainstream jazz | `44KCTphC8aZTHm2UJxmC2r` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| Loveless Love | Loveless Love | Verve MGV-8317 (Back to Back), 1959 | 1959-02-20 | Mainstream jazz | `4yZykIG01zgZBHGlzinrz0` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+
+Left out:
+
+- Basin Street Blues (1959-02-20), Day Dream (1961-12), Take the A Train, other tunes already in catalog: already in catalog (existing-for)
+- Star Eyes 1950, A Foggy Day/You Took Advantage of Me/Poinciana/Prisoner of Love 1954-11-12: Benny Carter/Charlie Parker alto-saxes dates, not Hodges-led; not searched
+- Sophisticated Lady (1951), Come Sunday (1952), Solitude (1951), Satin Doll Village Gate 1962: carried over from first pass: no original take / already in catalog
+- There Is No Greater Love (1961-08-24), Wild Bill Davis Verve albums 1963-66, RCA 1966-67 Blue Notes/Subway: carried over from first pass: not found on Spotify in PL
+- Non-catalog titles on these LPs (Guitar Amour, Eleventh Hour Theme, Jeep's Blues, Tailor Made, Juice A-Plenty, Take 'Em Off, Monkey on a Limb, ...): not in catalog
+
+## Johnny Hodges (follow-up pass 2)
+
+- MusicBrainz: https://musicbrainz.org/artist/881d33d8-e86f-42e8-b571-dbde156f6907
+- Notes: Resumed after the Spotify quota lifted: the pending titles from johnny-hodges-2.json. 13 added: five from the Dec 1961 Strayhorn-arranged session (jazzdisco), seven from RCA Con-Soul & Sax (1965-01-07, Wikipedia; personnel is the album-level list), and My Melancholy Baby from the 1959-04 A Smooth One session. Existing-for was rerun first: none of these were in the catalog (only Day Dream 1961 and Lotus Blossom 1959-04-07 for these sessions). Triple Play 1967-01 titles were not found as original takes; the 1960 unissued titles are not on Spotify.
+- Added: 13 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Star Dust | Stardust | Verve V6-8452 (Johnny Hodges with Billy Strayhorn and the Orchestra), 1962 | 1961-12-11 | Mainstream jazz | `2ZUx3gjZPsT2ilDSxEIj5e` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| On Green Dolphin Street | On Green Dolphin Street | RCA Victor LPM-3393 (Con-Soul & Sax), 1965 | 1965-01-07 | Mainstream jazz | `2VrlxABkA8T1HK0eFTgwiB` | [1](https://en.wikipedia.org/wiki/Con-Soul_%26_Sax) |
+| Sophisticated Lady | Sophisticated Lady | RCA Victor LPM-3393 (Con-Soul & Sax), 1965 | 1965-01-07 | Mainstream jazz | `01oFm1Aw6xL03AtInR7dHS` | [1](https://en.wikipedia.org/wiki/Con-Soul_%26_Sax) |
+| On the Sunny Side of the Street | On the Sunny Side of the Street | RCA Victor LPM-3393 (Con-Soul & Sax), 1965 | 1965-01-07 | Mainstream jazz | `6rqCaMOkopgAKI4beaNyOJ` | [1](https://en.wikipedia.org/wiki/Con-Soul_%26_Sax) |
+| I Got It Bad (and That Ain’t Good) | I've Got It Bad And That Ain't Good | Verve V6-8452 (Johnny Hodges with Billy Strayhorn and the Orchestra), 1962 | 1961-12-11 | Mainstream jazz | `5ixYtWDtAaaj89KFMWbgEj` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| Don’t Get Around Much Anymore | Don't Get Around Much Anymore | Verve V6-8452 (Johnny Hodges with Billy Strayhorn and the Orchestra), 1962 | 1961-12-11 | Mainstream jazz | `5uv1GaH4DXrszGo6TnQLue` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| My Melancholy Baby | My Melancholy Baby | Verve MGV-8350 (A Smooth One), unissued at the time | 1959-04-08 | Mainstream jazz | `4Na8WephLduzdy7obALzQf` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| I’m Beginning to See the Light | I'm Beginning to See the Light | RCA Victor LPM-3393 (Con-Soul & Sax), 1965 | 1965-01-07 | Mainstream jazz | `6ff6TiLNtZwTFj0aSKthPb` | [1](https://en.wikipedia.org/wiki/Con-Soul_%26_Sax) |
+| I’m Just a Lucky So and So | I'm Just A Lucky So-And-So | Verve V6-8452 (Johnny Hodges with Billy Strayhorn and the Orchestra), 1962 | 1961-12-12 | Mainstream jazz | `5MxBg07YhAdq9CeF19LouF` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| Drop Me off in Harlem | Drop Me Off In Harlem | RCA Victor LPM-3393 (Con-Soul & Sax), 1965 | 1965-01-07 | Mainstream jazz | `1HuQG9nPC1XrzsSTTPUgZO` | [1](https://en.wikipedia.org/wiki/Con-Soul_%26_Sax) |
+| Azure | Azure | Verve V6-8452 (Johnny Hodges with Billy Strayhorn and the Orchestra), 1962 | 1961-12-11 | Mainstream jazz | `3ymGb0khyUQrb0JtmBOJjb` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| Jeep Is Jumpin’ | The Jeep Is Jumpin' | RCA Victor LPM-3393 (Con-Soul & Sax), 1965 | 1965-01-07 | Mainstream jazz | `0DnpwI4oLMJB2qEJUHo15J` | [1](https://en.wikipedia.org/wiki/Con-Soul_%26_Sax) |
+| Johnny Come Lately | Johnny Come Lately | RCA Victor LPM-3393 (Con-Soul & Sax), 1965 | 1965-01-07 | Mainstream jazz | `6RzHOgOViyFPYBPvJ3xiAi` | [1](https://en.wikipedia.org/wiki/Con-Soul_%26_Sax) |
+
+Left out:
+
+- The Nearness of You (Triple Play, RCA 1967-01): no Hodges Triple Play track found on Spotify
+- The Very Thought of You (Triple Play, 1967-01-10/11, 2:49): only candidates are Pure... Jazz / Jazz 100 compilation tracks (2:48/2:50, credited Hodges, Cat Anderson, Lawrence Brown, which matches the Triple Play lineup for that track) but the source album is not stated, so not confirmed as the same take; rejected as doubtful (Spotify ids 2zbQml05dnTPCQRRt2vbZo, 5O1tmLOeRjsEzbVtyWLbig)
+- C Jam Blues (Triple Play, 1967-01): only other-session versions on Spotify (Masters of Jazz 2:30, Stride Right with Hines 5:06 already in catalog, In Concert live)
+- You Stepped Out of a Dream and I'll Remember April (1960-07-26, unissued MGV-8391): no Hodges tracks on Spotify
+- Day Dream 1961-12-12: already in catalog
+
 ## Eddie Heywood
 
 - MusicBrainz: https://musicbrainz.org/artist/8e696cb7-cf20-4c66-ac25-dac7774df07b
@@ -3987,38 +4286,6 @@ Left out:
 - Tickle Toe (Chess-era, 2:23): undated; unconfirmed it is the Lester Young tune
 - Baby, What's New (Regal 3246, 1949, Annie Laurie): probably a different song
 
-## Johnny Hodges (second pass) (follow-up pass)
-
-- MusicBrainz: https://musicbrainz.org/artist/881d33d8-e86f-42e8-b571-dbde156f6907
-- Notes: Second pass on Johnny Hodges: the dated-but-unsearched Verve sessions left by the first pass. Dates/personnel from jazzdisco.org Verve 8300/8400 series pages already saved in work-heywood-hodges-drb-morse/jd; Con-Soul & Sax and Triple Play dates/tracklists from the Wikipedia album pages (RCA is not on jazzdisco's Verve pages). 15 recordings added (Back to Back/Side by Side 1958-59 and The Eleventh Hour 1962); all matched original Verve album tracks by title, album and length (the 1962 tracks are 2:00-2:59 on the original LP; the 2011 'Not So Dukish' and 2013 Lalo Schifrin 'I'm in Another World' tracks are other sessions). Spotify then returned a 16 h rate limit (QUOTA_EXCEEDED, resumes 2026-12-03 ~08:13 local), so the 1961 Strayhorn session, Con-Soul & Sax, Triple Play and two unreleased 1959/60 sessions are in 'pending' with suggested queries (q/a3-a6.txt in the work dir). Genre: Mainstream jazz for all added.
-- Added: 15 recordings
-
-| Tune | Track | Original release | Date | Genre | Spotify | Source |
-|---|---|---|---|---|---|---|
-| In a Sentimental Mood | In A Sentimental Mood | Verve V6-8492 (The Eleventh Hour), 1962 | 1962-08 | Mainstream jazz | `1EL9atMTsq9yX0gmCReH5c` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
-| St. Louis Blues | St. Louis Blues | Verve MGV-8317 (Back to Back), 1959 | 1959-02-20 | Mainstream jazz | `1Ab0dse7rzYreCZsvryjQ7` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
-| Don’t Blame Me | Don't Blame Me | Verve V6-8492 (The Eleventh Hour), 1962 | 1962-08 | Mainstream jazz | `1q2hy2lbOAXINJxfS8RXS5` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
-| Satin Doll | Satin Doll - 1962 Album Version | Verve V6-8492 (The Eleventh Hour), 1962 | 1962-08 | Mainstream jazz | `0ujkNp0fOnnMAPelTHXgOo` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
-| Prelude to a Kiss | Prelude To A Kiss | Verve V6-8492 (The Eleventh Hour), 1962 | 1962-08 | Mainstream jazz | `28vo1etxxEqQzLFfSmNRsZ` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
-| Solitude | Solitude - 1962 Album Version | Verve V6-8492 (The Eleventh Hour), 1962 | 1962-08 | Mainstream jazz | `5G2tlr3x3DSkbFPgC3MD1A` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
-| Squeeze Me | Squeeze Me - 2025 Remaster | Verve MGV-8345 (Side by Side), 1960 | 1959-02-20 | Mainstream jazz | `1DUI3PwPB5dWxJeVHJWRsC` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
-| Royal Garden Blues | Royal Garden Blues | Verve MGV-8317 (Back to Back), 1959 | 1959-02-20 | Mainstream jazz | `06KmzYr2uq7NuplBMqr6m5` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
-| Something to Live For | Something To Live For | Verve V6-8492 (The Eleventh Hour), 1962 | 1962-08 | Mainstream jazz | `6KVNgm0pbu7Fu3E6EnLRZ7` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
-| Beale Street Blues | Beale Street Blues | Verve MGV-8317 (Back to Back), 1959 | 1959-02-20 | Mainstream jazz | `57r6SumHwNRs2WC8x1Fdyr` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
-| Let’s Fall in Love | Let's Fall In Love | Verve MGV-8345 (Side by Side), 1960 | 1958-08-14 | Mainstream jazz | `1FDYQMyfrGqQy7yiVxfoYZ` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
-| I Didn’t Know About You | I Didn't Know About You - 1962 Album Version | Verve V6-8492 (The Eleventh Hour), 1962 | 1962-08 | Mainstream jazz | `2weLD5VwhFAN1gMjcuGucH` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
-| Warm Valley | Warm Valley - 1962 Album Version | Verve V6-8492 (The Eleventh Hour), 1962 | 1962-08 | Mainstream jazz | `2drgbRiS7u8h6JVE47casq` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
-| Weary Blues | Weary Blues | Verve MGV-8317 (Back to Back), 1959 | 1959-02-20 | Mainstream jazz | `44KCTphC8aZTHm2UJxmC2r` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
-| Loveless Love | Loveless Love | Verve MGV-8317 (Back to Back), 1959 | 1959-02-20 | Mainstream jazz | `4yZykIG01zgZBHGlzinrz0` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
-
-Left out:
-
-- Basin Street Blues (1959-02-20), Day Dream (1961-12), Take the A Train, other tunes already in catalog: already in catalog (existing-for)
-- Star Eyes 1950, A Foggy Day/You Took Advantage of Me/Poinciana/Prisoner of Love 1954-11-12: Benny Carter/Charlie Parker alto-saxes dates, not Hodges-led; not searched
-- Sophisticated Lady (1951), Come Sunday (1952), Solitude (1951), Satin Doll Village Gate 1962: carried over from first pass: no original take / already in catalog
-- There Is No Greater Love (1961-08-24), Wild Bill Davis Verve albums 1963-66, RCA 1966-67 Blue Notes/Subway: carried over from first pass: not found on Spotify in PL
-- Non-catalog titles on these LPs (Guitar Amour, Eleventh Hour Theme, Jeep's Blues, Tailor Made, Juice A-Plenty, Take 'Em Off, Monkey on a Limb, ...): not in catalog
-
 ## The Orioles
 
 - MusicBrainz: https://musicbrainz.org/artist/08b6fb14-1e9a-4ea8-bbd4-3b3f969f64f3
@@ -4039,36 +4306,6 @@ Left out:
 - I Only Have Eyes for You / Once in a While (Jubilee 5090, 1952): Sonny Til and Edna McGriff duets (1952-06-11), not The Orioles
 - Exactly Like You (1948 first session): lost/unissued per Goldberg (JR152)
 - Non-catalog repertoire: It's Too Soon to Know, Tell Me So, Crying in the Chapel, Baby Please Don't Go, See See Rider, etc.: not in catalog
-
-## Johnny Hodges (second pass, part b) (follow-up pass)
-
-- MusicBrainz: https://musicbrainz.org/artist/881d33d8-e86f-42e8-b571-dbde156f6907
-- Notes: Resumed after the Spotify quota lifted: the pending titles from johnny-hodges-2.json. 13 added: five from the Dec 1961 Strayhorn-arranged session (jazzdisco), seven from RCA Con-Soul & Sax (1965-01-07, Wikipedia; personnel is the album-level list), and My Melancholy Baby from the 1959-04 A Smooth One session. Existing-for was rerun first: none of these were in the catalog (only Day Dream 1961 and Lotus Blossom 1959-04-07 for these sessions). Triple Play 1967-01 titles were not found as original takes; the 1960 unissued titles are not on Spotify.
-- Added: 13 recordings
-
-| Tune | Track | Original release | Date | Genre | Spotify | Source |
-|---|---|---|---|---|---|---|
-| Star Dust | Stardust | Verve V6-8452 (Johnny Hodges with Billy Strayhorn and the Orchestra), 1962 | 1961-12-11 | Mainstream jazz | `2ZUx3gjZPsT2ilDSxEIj5e` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
-| On Green Dolphin Street | On Green Dolphin Street | RCA Victor LPM-3393 (Con-Soul & Sax), 1965 | 1965-01-07 | Mainstream jazz | `2VrlxABkA8T1HK0eFTgwiB` | [1](https://en.wikipedia.org/wiki/Con-Soul_%26_Sax) |
-| Sophisticated Lady | Sophisticated Lady | RCA Victor LPM-3393 (Con-Soul & Sax), 1965 | 1965-01-07 | Mainstream jazz | `01oFm1Aw6xL03AtInR7dHS` | [1](https://en.wikipedia.org/wiki/Con-Soul_%26_Sax) |
-| On the Sunny Side of the Street | On the Sunny Side of the Street | RCA Victor LPM-3393 (Con-Soul & Sax), 1965 | 1965-01-07 | Mainstream jazz | `6rqCaMOkopgAKI4beaNyOJ` | [1](https://en.wikipedia.org/wiki/Con-Soul_%26_Sax) |
-| I Got It Bad (and That Ain’t Good) | I've Got It Bad And That Ain't Good | Verve V6-8452 (Johnny Hodges with Billy Strayhorn and the Orchestra), 1962 | 1961-12-11 | Mainstream jazz | `5ixYtWDtAaaj89KFMWbgEj` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
-| Don’t Get Around Much Anymore | Don't Get Around Much Anymore | Verve V6-8452 (Johnny Hodges with Billy Strayhorn and the Orchestra), 1962 | 1961-12-11 | Mainstream jazz | `5uv1GaH4DXrszGo6TnQLue` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
-| My Melancholy Baby | My Melancholy Baby | Verve MGV-8350 (A Smooth One), unissued at the time | 1959-04-08 | Mainstream jazz | `4Na8WephLduzdy7obALzQf` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
-| I’m Beginning to See the Light | I'm Beginning to See the Light | RCA Victor LPM-3393 (Con-Soul & Sax), 1965 | 1965-01-07 | Mainstream jazz | `6ff6TiLNtZwTFj0aSKthPb` | [1](https://en.wikipedia.org/wiki/Con-Soul_%26_Sax) |
-| I’m Just a Lucky So and So | I'm Just A Lucky So-And-So | Verve V6-8452 (Johnny Hodges with Billy Strayhorn and the Orchestra), 1962 | 1961-12-12 | Mainstream jazz | `5MxBg07YhAdq9CeF19LouF` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
-| Drop Me off in Harlem | Drop Me Off In Harlem | RCA Victor LPM-3393 (Con-Soul & Sax), 1965 | 1965-01-07 | Mainstream jazz | `1HuQG9nPC1XrzsSTTPUgZO` | [1](https://en.wikipedia.org/wiki/Con-Soul_%26_Sax) |
-| Azure | Azure | Verve V6-8452 (Johnny Hodges with Billy Strayhorn and the Orchestra), 1962 | 1961-12-11 | Mainstream jazz | `3ymGb0khyUQrb0JtmBOJjb` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
-| Jeep Is Jumpin’ | The Jeep Is Jumpin' | RCA Victor LPM-3393 (Con-Soul & Sax), 1965 | 1965-01-07 | Mainstream jazz | `0DnpwI4oLMJB2qEJUHo15J` | [1](https://en.wikipedia.org/wiki/Con-Soul_%26_Sax) |
-| Johnny Come Lately | Johnny Come Lately | RCA Victor LPM-3393 (Con-Soul & Sax), 1965 | 1965-01-07 | Mainstream jazz | `6RzHOgOViyFPYBPvJ3xiAi` | [1](https://en.wikipedia.org/wiki/Con-Soul_%26_Sax) |
-
-Left out:
-
-- The Nearness of You (Triple Play, RCA 1967-01): no Hodges Triple Play track found on Spotify
-- The Very Thought of You (Triple Play, 1967-01-10/11, 2:49): only candidates are Pure... Jazz / Jazz 100 compilation tracks (2:48/2:50, credited Hodges, Cat Anderson, Lawrence Brown, which matches the Triple Play lineup for that track) but the source album is not stated, so not confirmed as the same take; rejected as doubtful (Spotify ids 2zbQml05dnTPCQRRt2vbZo, 5O1tmLOeRjsEzbVtyWLbig)
-- C Jam Blues (Triple Play, 1967-01): only other-session versions on Spotify (Masters of Jazz 2:30, Stride Right with Hines 5:06 already in catalog, In Concert live)
-- You Stepped Out of a Dream and I'll Remember April (1960-07-26, unissued MGV-8391): no Hodges tracks on Spotify
-- Day Dream 1961-12-12: already in catalog
 
 ## Little Jimmy Scott
 
@@ -4155,240 +4392,3 @@ Left out:
 - Peg O' My Heart (Verve V6-8630 (Wings & Things)): Verve Hodges/Davis albums not on Spotify PL (checked with Love You Madly search: zero results; earlier Hodges pass agrees)
 - Stormy Weather (Verve V6-8635 (Blue Pyramid)): Verve Hodges/Davis albums not on Spotify PL (checked with Love You Madly search: zero results; earlier Hodges pass agrees)
 - Canadian Sunset (unissued until Organology Vol. 2 (Ocium, 2005)): Spotify has only the 2:38-2:41 Davis recording (One More Time/Midnight in Moscow), not the unissued ~6:00 1972 Vallauris take
-
-## Stanley Turrentine (follow-up pass)
-
-- MusicBrainz: https://musicbrainz.org/artist/51e0df97-1fe2-401c-ba92-9f854b7831c3
-- Notes: Follow-up to stanley-turrentine.json covering 1971-2001 from the jazzdisco.org discography (session dates, personnel) only; Wikipedia album pages not consulted to save tokens. Most CTI/Fantasy/Elektra output is originals or pop covers outside the catalog. Existing catalog entries were not re-added. Genres: 1980 orchestral Fantasy date as Mainstream jazz (not fusion-pop), organ dates Soul jazz, piano-trio/quintet dates Hard bop/Mainstream. Spotify run at the default daily cap (the SPOTIFY_DAILY_CAP override was refused by the permission system).
-- Added: 13 recordings
-
-| Tune | Track | Original release | Date | Genre | Spotify | Source |
-|---|---|---|---|---|---|---|
-| Georgia on My Mind | Georgia On My Mind | Fantasy F-9604 (Tomorrow), 1980 | 1980 | Mainstream jazz | `5yEdCjmuweQsD90bnHB1Ze` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
-| Misty | Misty - Live | Concord Jazz CJ-303, 1986 | 1985 | Mainstream jazz | `2kDnpPWvjqXIZT2oPIQXbe` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
-| Things Ain’t What They Used to Be | Things Ain't What They Used To Be - Live | Concord Jazz CJ-303, 1986 | 1985 | Mainstream jazz | `46Zl4HYzZ0xcQ7HGKbViLH` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
-| You and the Night and the Music | You and the Night and the Music | Minor Music MM 801043, 1994 | 1994 (release) | Hard bop | `5FL2I4pGUSweZBKU2FQOEV` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
-| My Shining Hour | My Shining Hour | Minor Music MM 801043, 1994 | 1994 (release) | Hard bop | `59DbJIjUzSp5Uq25dSYZEa` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
-| A Child Is Born | A Child Is Born | Blue Note BT 85105 (Straight Ahead), 1985 | 1984-12-07 | Soul jazz | `2ol9kTKxx5XgGIIthcE3un` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
-| A Child Is Born | A Child Is Born - Live At Town Hall, New York/1985 | Blue Note BT 85115 (One Night With Blue Note Volume 3), 1985 | 1985-02-22 | Soul jazz | `3j1opJRMQoDEWjCgduail9` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
-| You’re My Everything | You're My Everything | Minor Music MM 801043, 1994 | 1994 (release) | Hard bop | `2CrZj6vETMd88j5Y1O8PzQ` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
-| The Lamp Is Low | The Lamp Is Low | Fantasy F-9604 (Tomorrow), 1980 | 1980 | Mainstream jazz | `1A4htkydaCjad7flQ6sIe4` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
-| On the Trail | On the Trail | Minor Music MM 801043, 1994 | 1994 (release) | Hard bop | `2yv4nfuXCDNX1C7gvSLnnF` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
-| Jordu | Jordu | Fantasy F-9604 (Tomorrow), 1980 | 1980 | Mainstream jazz | `01kCMqv4aGD8qVSyFTfN3W` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
-| Impressions | Impressions | MusicMasters 01612-65124-2, 1995 | 1995 (release) | Hard bop | `0UVEoxfs4OFp5uHF4s3ZDy` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
-| Yours Is My Heart Alone | Yours Is My Heart Alone - Live | Concord Jazz CJ-303, 1986 | 1985 | Mainstream jazz | `00oECl0Nk8Tz3ooP4iKLnf` | [1](https://www.jazzdisco.org/stanley-turrentine/discography/) |
-
-Left out:
-
-- The More I See You (CTI 6017, Cherry sessions, 1972-05): no Spotify match (2 searches)
-- Billie's Bounce (Oscar Brown Jr. feat. Turrentine, 1998): no Spotify match; date only 'released 1998'
-- God Bless The Child (Ray Brown Trio with Sax Players, Telarc): not searched: sessions span Nov 1995 and Feb 1996, track date unknown; Turrentine one of several guests
-- Lover Man / It Don't Mean A Thing / You Don't Know What Love Is (Select Live Saxophone Workshop, 1989-07-29): not searched: multi-saxophonist all-star date, Turrentine not leader/co-billed, Spotify unlikely
-- At Last (Lou Rawls), Is You Is Or Is You Ain't My Baby (Diana Krall 1994), How Deep Is The Ocean (Marlena Shaw 1997), In The Wee Small Hours (Annette Lowman), Maybe/How Long/Jumpin' With Symphony Sid/I Ain't Got Nothin' But The Blues (Georgie Fame 2001), Ain't Misbehavin' (Jimmy Smith 1982), God Bless The Child (CTI All-Stars 1972, Esther Phillips): sideman dates where Turrentine is not co-billed; not searched
-- Misty/Things Ain't/Yours Is My Heart Alone/Impressions 1990 etc. (Jimmy Smith 1990): already in catalog
-- More (1971), Cherry (1972), Sugar-era CTI, Fantasy/Elektra 1974-82 originals and pop covers, Blue Note 1986-89, MusicMasters/Concord originals: not in catalog or already in catalog (More); 'Pieces Of Dreams', 'Sugar', 'Walkin''/'Birdland'/'On A Misty Night' are different songs from catalog tunes with similar names (Dream, Sugar (That Sugar Baby O' Mine), Lullaby of Birdland)
-
-## King Curtis (follow-up pass)
-
-- MusicBrainz: https://musicbrainz.org/artist/151231cb-fca6-42e0-976a-66b07193d657
-- Notes: Follow-up to king-curtis.json. Session dates from the Atlantic Records discography pages on jazzdisco.org (1958, 1959, 1966 pages, Ruppli-based): Birth of the Blues 1958-02-05, You Made Me Love You 1958-07-01, and the Atco LP That Lovin' Feelin' sessions of 1966-03-04 and 1966-08-03. Everest Azure (1960) and the RCA Arthur Murray twist LP (1961) have no findable session dates, so release year with dateIsRelease true. Capitol 1962-65 albums had no dates and are rejected/skipped. Genre set to Rhythm and blues (R&B instrumental), differing from the first pass's Soul jazz which was for Prestige organ-groove dates. Doubtful: Azure genre and the exact recording year of Azure and the Twist LP.
-- Added: 13 recordings
-
-| Tune | Track | Original release | Date | Genre | Spotify | Source |
-|---|---|---|---|---|---|---|
-| Honeysuckle Rose | Honeysuckle Rose | RCA Victor LSP-2494, 1961 | 1961 (release) | Rhythm and blues | `0Q5Lg8CGpEcDLX8oPgoVek` | [1](https://en.wikipedia.org/wiki/King_Curtis) |
-| Misty | Misty | Everest LPBR-5121 (mono) / SDBR-1121, 1960 | 1960 (release) | Rhythm and blues | `3cK847JWweBGwwJK7aghTu` | [1](https://en.wikipedia.org/wiki/King_Curtis) [2](https://www.bear-family.com/curtis-king-azure-the-everest-sessions-cd.html) |
-| Moonglow | Moonglow | LP Atco 33-189, 1966 | 1966-08-03 | Rhythm and blues | `3zqT6QPrmEDoy1QRpjCkHz` | [1](https://www.jazzdisco.org/atlantic-records/discography-1966/) |
-| When I Fall in Love | When I Fall in Love | Everest LPBR-5121 (mono) / SDBR-1121, 1960 | 1960 (release) | Rhythm and blues | `59Xqe8GCRvkGuQIYbF71Dj` | [1](https://en.wikipedia.org/wiki/King_Curtis) [2](https://www.bear-family.com/curtis-king-azure-the-everest-sessions-cd.html) |
-| Sweet and Lovely (1931; Charles N. Daniels | Sweet and Lovely | Everest LPBR-5121 (mono) / SDBR-1121, 1960 | 1960 (release) | Rhythm and blues | `7lUn4GLNMZQ7CuM3cuz7TW` | [1](https://en.wikipedia.org/wiki/King_Curtis) [2](https://www.bear-family.com/curtis-king-azure-the-everest-sessions-cd.html) |
-| The Shadow of Your Smile | The Shadow of Your Smile | LP Atco 33-189, 1966 | 1966-03-04 | Rhythm and blues | `3THim06ohJXYrJXNZFxstd` | [1](https://www.jazzdisco.org/atlantic-records/discography-1966/) |
-| Close Your Eyes | Close Your Eyes | Everest LPBR-5121 (mono) / SDBR-1121, 1960 | 1960 (release) | Rhythm and blues | `2RoU7unS7o78Bp45UlY0za` | [1](https://en.wikipedia.org/wiki/King_Curtis) [2](https://www.bear-family.com/curtis-king-azure-the-everest-sessions-cd.html) |
-| The Girl from Ipanema | The Girl from Ipanema | LP Atco 33-189, 1966 | 1966-08-03 | Rhythm and blues | `0aiGffR5rXrWAvMTbG7DOd` | [1](https://www.jazzdisco.org/atlantic-records/discography-1966/) |
-| Birth of the Blues | Birth of the Blues | Atco 6114, 1958; LP Atco 33-113, 1959 | 1958-02-05 | Rhythm and blues | `4QjqYkitA468IVh3h8ZTmJ` | [1](https://www.jazzdisco.org/atlantic-records/discography-1958/) |
-| Azure | Azure | Everest LPBR-5121 (mono) / SDBR-1121, 1960 | 1960 (release) | Rhythm and blues | `4IOfG05RQc7hIp43K38nhl` | [1](https://en.wikipedia.org/wiki/King_Curtis) [2](https://www.bear-family.com/curtis-king-azure-the-everest-sessions-cd.html) |
-| Jersey Bounce | Jersey Bounce - Twist | RCA Victor LSP-2494, 1961 | 1961 (release) | Rhythm and blues | `3OTSW1vz5QkiIcMQFyNuB6` | [1](https://en.wikipedia.org/wiki/King_Curtis) |
-| You Made Me Love You | You Made Me Love You | Atco 6124, 1958 | 1958-07-01 | Rhythm and blues | `17fvWEPof9mDNdqgHCDDyL` | [1](https://www.jazzdisco.org/atlantic-records/discography-1958/) |
-| I Left My Heart in San Francisco | I Left My Heart in San Francisco | LP Atco 33-189, 1966 | 1966-03-04 | Rhythm and blues | `7iaLvpe0qbSkethVaS2ECy` | [1](https://www.jazzdisco.org/atlantic-records/discography-1966/) |
-
-Left out:
-
-- Watermelon Man (Capitol ST-2095 Soul Serenade (1964)): Spotify match exists (4STsHxm0msfA9gZuvpmoab 2:33) but no session date and year ambiguous (Hancock tune out late 1962/63, LP 1964); not added
-- 12th Street Twist (Arthur Murray Twist LP (RCA LSP-2494, 1961)): Spotify track exists (7yA13s5F56WjMAs3D0svpP 2:31) but retitled twist piece; cannot confirm it is 12th Street Rag rather than a contrafact
-- Trouble in Mind (Tru-Sound 15001 (1961)): Arbee Stidham vocal blues date, not a King Curtis-led take of the standard
-- New Orleans (Shirelles & King Curtis Twist Party (Scepter 1962)): Gary U.S. Bonds' 'New Orleans', not Hoagy Carmichael's catalog song
-- Misty (Atlantic unissued, Small's Paradise 1966-07-22), The Shadow of Your Smile (live, same date), Sister Sadie (Village Gate 1966-10-11): live/unissued-at-the-time sessions on jazzdisco; not searched (live versions, no studio take)
-- Moon River, Somewhere, Bill Bailey, Sister Sadie (1990s compilations): no dated source or Spotify match found (Moon River search found nothing by Curtis)
-- Other Atlantic/Atco sessions 1958-66 (Peter Gunn, Heavenly Blues, Honeydripper, Soul Twist, Spanish Harlem, Dancing in the Street, etc.): not in catalog
-- Capitol Country Soul (1962) and Plays Sam Cooke (1965) tracks: no catalog tunes identified / no session dates
-
-## Lou Donaldson (follow-up pass) (follow-up pass)
-
-- Notes: Follow-up to lou-donaldson.json, covering Argo/Cadet 1964-65, Cadillac Club 1970, Blue Note 1972-73 and Timeless/Milestone 1981-92. Dates and personnel from jazzdisco.org's Lou Donaldson discography (fetched earlier in work-donaldson-quebec/ld.txt). Existing catalog entries checked first with existing-for.mts; none re-added. Where a Spotify album was a differently titled reissue (Timeless 'Forgotten Man' 1981 Milan session) it is noted. Only exact-session matches by album/track length were added; the Muse 1981/1982 albums, Cotillion 1976 and Tokyo 1980 were not found or not in scope.
-- Added: 27 recordings
-
-| Tune | Track | Original release | Date | Genre | Spotify | Source |
-|---|---|---|---|---|---|---|
-| Summertime | Summertime - Live At Bon Ton Club, Buffalo/1965 | Cadet LPS-842, 1970 | 1965-08 | Soul jazz | `578yQ1aCYLiP0LcygRtNZ0` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| Summertime | Summertime - Live | Timeless SJP 202, 1986 | 1984-01 | Hard bop | `0MjGRobFILE4v7Ej6WKRn2` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| Stella by Starlight | Stella By Starlight | Blue Note BN-LA024-F, 1973 | 1972-12-11 | Soul jazz | `7MTKx64gIP3kIXakJCKcaB` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| Stella by Starlight | Stella By Starlight - Live | Timeless SJP 202, 1986 | 1984-01 | Hard bop | `6DBhvg7A7X71k73Dg6DC9m` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| Laura | Laura | Argo LP-734, 1964 | 1964 | Soul jazz | `3rwy6VeN1iJ0uwVAzZxe4A` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| Laura | Laura - Live At The Cadillac Club/1970 | Blue Note B1-31876, 1995 | 1970-11-07 | Soul jazz | `3zG1mx2AWScY0u7tHP08fq` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| Don’t Blame Me | Don't Blame Me | Timeless SJP 153, 1982 | 1981-07-02 | Hard bop | `2alJMR3iV5cRj4MZro6X9S` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| Pennies from Heaven | Pennies From Heaven | Milestone MCD-9198-2, 1992 | 1992-04 | Soul jazz | `5e9NwqrGdj586upwCHmhPt` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| Star Eyes | Star Eyes - Live | Timeless SJP 202, 1986 | 1984-01 | Hard bop | `7lKEh7hBvXbGtwrj5lOhPa` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| Exactly Like You | Exactly Like You | Timeless SJP 153, 1982 | 1981-07-02 | Hard bop | `1LfzIVEV5Qp98K3g5n9pdu` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| Autumn in New York | Autumn In New York | Blue Note BN-LA024-F, 1973 | 1972-12-08 | Soul jazz | `0ucS8YIztdxrjRQMc6rjZG` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| Bye Bye Blackbird | Bye Bye Blackbird | Argo LP-734, 1964 | 1964 | Soul jazz | `4ghj7frjFmKRQFvv5qAEfz` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| Time After Time | Time After Time | Blue Note BN-LA024-F, 1973 | 1972-12-08 | Soul jazz | `0eYPZ4J8o2JCe90sOeXiSA` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| My Melancholy Baby | Melancholy Baby | Timeless SJP 153, 1982 | 1981-07-02 | Hard bop | `3i0JTYeWUfzMorGm4HomiO` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| Groovin’ High | Groovin' High - Live | Timeless SJP 202, 1986 | 1984-01 | Hard bop | `6Tkn8BBmQY7hsvG1zCcWQD` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| Confirmation | Confirmation | Timeless SJP 153, 1982 | 1981-07-02 | Hard bop | `1ZbaMW8BuLaLt8Bbce3hVi` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| Secret Love | Secret Love | Argo LP-734, 1964 | 1964 | Soul jazz | `7t7haF2d2cLuEYa0CbEDKx` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| Good Morning Heartache | Good Morning Heartache | Blue Note BN-XW381-W / BN-LA109-F, 1973 | 1973-04-18 | Soul jazz | `6ZvnOw7EHLOXzdvfaFUmsE` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| St. Thomas | St. Thomas - Live | Timeless SJP 202, 1986 | 1984-01 | Hard bop | `2FZHXxgKKdNK7SgXICqay2` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| You’ve Changed | You've Changed | Blue Note BN-LA024-F, 1973 | 1972-12-08 | Soul jazz | `3VTkBFSM7IdaZ6RrnPuLVG` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| The Masquerade Is Over | The Masquerade Is Over - Live At The Cadillac Club/1970 | Blue Note B1-31876, 1995 | 1970-11-07 | Soul jazz | `3n9bRbCM1uTrHZdGVdQLyX` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| Frenesi | Frenesi | Argo LP-734, 1964 | 1964 | Soul jazz | `07NSwBGsKeWKeWZknHPc8n` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| Cherry | Cherry | Milestone MCD-9198-2, 1992 | 1992-04 | Soul jazz | `0803V6R8IjBNJzDUTHbxBH` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| What Are You Doing the Rest of Your Life | What Are You Doing The Rest Of Your Life? | Blue Note BN-LA024-F, 1973 | 1972-12-08 | Soul jazz | `6shRGjfi3lraXr7cpzBkmf` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| Hello Dolly | Hello, Dolly! | Cadet LP-789, 1967 | 1966-08-30 | Soul jazz | `4IuJ5TaCuVRpxyJm208HqP` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| The Best Things in Life Are Free | The Best Things In Life Are Free - Live At Bon Ton Club, Buffalo/1965 | Cadet LPS-842, 1970 | 1965-08 | Soul jazz | `3O0p14iIoFA5wA0qLQceBp` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-| Red Top | Red Top | Milestone MCD-9198-2, 1992 | 1992-04 | Soul jazz | `0C4PrK7rVvjiZIwjUawGoP` | [1](https://www.jazzdisco.org/lou-donaldson/discography/) |
-
-Left out:
-
-- Skylark (Argo LP-747 Cole Slaw, 1964-06-19) (Argo LP-747): no Spotify match (searched twice)
-- Poinciana (Cole Slaw, 1964-06-19) (Argo LP-747): only on a 1979 'Poinciana' compilation (5:29); unclear it is the 1964 take, rejected as uncertain
-- There Is No Greater Love (1964-06-19) (Argo LP-747): Spotify only has the 1957 Blue Note version (already in catalog)
-- People Will Say We're In Love (1964-06-19) (Argo LP-747): unissued-dash track; Spotify only has 1962 Natural Soul version (already in catalog)
-- Days of Wine and Roses (1964-12) (Cadet LP-768): duplicate of existing days-of-wine-and-roses--lou-donaldson-1964
-- Midnight Sun (1965-06-03 Musty Rusty) (Argo LP-759): Spotify only has the 1960 Blue Note take (already in catalog)
-- Tangerine (1966-08-30) (Cadet LPS-815): Spotify only has the 1959/60 Blue Note take
-- Day By Day (1966-08-30) (Cadet LPS-815): only on 1979 'Poinciana' compilation at 7:20; can't confirm same take
-- Bye Bye Blackbird / This Is Happiness (Cadillac Club 1970-11-07) (Blue Note): unissued/rejected takes, not on Spotify
-- Make Someone Happy, Don't Take Your Love From Me, We'll Be Together Again, Misty (1975-02-04/05) (Blue Note (rejected session)): unissued, not searched
-- Time After Time / You've Changed etc. 1973 Orchestra other titles (Blue Note): not in catalog
-- Night and Day, Love for Sale (Cotillion 1976) (Cotillion SD 9905/9915): outside the requested labels; not searched
-- Moonlight in Vermont, Street of Dreams, Stella, Best Things, Misty, Fine and Dandy, I Got It Bad, Lover Man (Tokyo 1980-02-05/06 with Red Garland) (FullHouse/Lobster (J)): Japanese imports, outside requested labels; not searched
-- Mambo Inn, If I Should Lose You, Don't Take Your Love From Me (Muse MR 5247, 1981-01-07) (Sweet Poppa Lou): no Spotify match (Mambo Inn / If I Should Lose You searched twice; Don't Take Your Love only 1959 version)
-- Be My Love, Now's the Time, Exactly Like You, Confirmation (Paris 1982, Muse MR 5292) (Back Street): no Spotify match for the Muse album; Spotify only has other sessions
-- Harlem Nocturne (Milestone 1990-12) (Play the Right Thing): no Spotify match
-- The Masquerade Is Over (Milestone 1990-12) (Play the Right Thing): no Spotify match for the 1990 album (only 1958 and 1970 live takes)
-- Other 1964-92 repertoire (Possum Head, Cole Slaw, Ha' Mercy, Pot Belly, Caterpillar, Sanford and Son, etc.) (various): not in catalog
-
-## Jimmy Witherspoon (follow-up pass)
-
-- MusicBrainz: https://musicbrainz.org/artist/1eaf1688-4f52-49e8-98bc-743828fe3e7e
-- Notes: Follow-up to the first pass. Checked MusicBrainz track lists for Singin' the Blues, At the Monterey Jazz Festival, 'Spoon, Hey Mrs. Jones, Roots, Sings the Blues (Crown), Spoon Sings 'n' Swings, The Blues Is Now and Blues for Easy Livers, plus jazzdisco's Atlantic, Prestige and Verve (8800 series, 45s) pages and the Fresh Sound Spoon + Hey Mrs. Jones liner notes for session dates. Monterey 1959 and Singin' the Blues contain no catalog tunes. The 1959-12 Renaissance live album (existing entries with Mulligan and Webster) is already covered. Added 'Spoon (Dec 1959, Reprise 1961, Vocal jazz as with the other studio-orchestra standards), Hey Mrs. Jones (1961), the remaining catalog tune on Blues for Easy Livers (Travelin' Light, dated like the existing entries), and four Wilbur De Paris Atlantic 1956 sides (Mainstream jazz, matching the other Webster/Mulligan blues-and-jazz entries). Genre judgement calls: Wilbur De Paris sides as Mainstream jazz rather than Early jazz. Gaps: Verve 1967 Jazz Workshop set not on Spotify; Crown Sings the Blues sessions undated; the Spoon Sings 'n' Swings live set undated.
-- Added: 10 recordings
-
-| Tune | Track | Original release | Date | Genre | Spotify | Source |
-|---|---|---|---|---|---|---|
-| St. Louis Blues | St. Louis Blues | Atlantic 1261, 1957 | 1956-10-23 | Mainstream jazz | `5laYoGDY7aVs3cPiCQYpwF` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1200-series/) |
-| Lover Come Back to Me | Lover Come Back to Me | Reprise R9-2008, 1961 | 1959-12 | Vocal jazz | `2hZnYk1732gsnD2bByCTep` | [1](https://www.freshsoundrecords.com/jimmy-witherspoon-albums/6251-spoon-hey-mrs-jones-2-lps-on-1-cd.html) |
-| Do Nothin’ Till You Hear from Me | Do Nothin' Till You Hear from Me | Reprise R9-2008, 1961 | 1959-12 | Vocal jazz | `4TWvS0VySl3FwPJFzBgM8n` | [1](https://www.freshsoundrecords.com/jimmy-witherspoon-albums/6251-spoon-hey-mrs-jones-2-lps-on-1-cd.html) |
-| I’m Beginning to See the Light | I'm Beginning to See the Light | Reprise R9-2008, 1961 | 1959-12 | Vocal jazz | `7n3SgQPLJlnxflFnXQ5Dff` | [1](https://www.freshsoundrecords.com/jimmy-witherspoon-albums/6251-spoon-hey-mrs-jones-2-lps-on-1-cd.html) |
-| The Masquerade Is Over | The Masquerade Is Over | Reprise RS-6012, 1961 | 1961 | Vocal jazz | `6AxWlN7vbx0gRiS6QagLgm` | [1](https://www.freshsoundrecords.com/jimmy-witherspoon-albums/6251-spoon-hey-mrs-jones-2-lps-on-1-cd.html) |
-| Trouble in Mind | Trouble in Mind | Atlantic 1261, 1957 | 1956-11-19 | Mainstream jazz | `2JYXEQmMhVouEtxXvxXdk3` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1200-series/) |
-| Travelin’ Light | Trav'lin' Light | Prestige PRLP 7475, 1967 | 1966 (release) | Vocal jazz | `0yh2P7XCwsD7XjAsPWxKjB` | [1](https://www.jazzdisco.org/prestige-records/catalog-7400-series/) [2](https://en.wikipedia.org/wiki/Blues_for_Easy_Livers) |
-| Just A-Sittin’ and A-Rockin’ | Just a Sittin' and a Rockin' | Reprise R9-2008, 1961 | 1959-12 | Vocal jazz | `0gwVROamUoqwt5ga1TSW87` | [1](https://www.freshsoundrecords.com/jimmy-witherspoon-albums/6251-spoon-hey-mrs-jones-2-lps-on-1-cd.html) |
-| See See Rider | See See Rider | Atlantic 1261, 1957 | 1956-11-19 | Mainstream jazz | `2z7bmKLwvY1v7VuUYDtAjY` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1200-series/) |
-| Careless Love | Careless Love | Atlantic 1261, 1957 | 1956-11-19 | Mainstream jazz | `22qGPbCyyGUEGqPWbmftZG` | [1](https://www.jazzdisco.org/atlantic-records/catalog-1200-series/) |
-
-Left out:
-
-- Lotus Blossom (Wilbur De Paris session, 1956-11-19) (Atlantic 1261): Spotify has it (3:57-4:00) but the tune is almost certainly the De Paris band's own number, not Strayhorn's 1947 'Lotus Blossom'; composer not confirmed, so left out
-- Every Day I Have the Blues / See See Rider / How Long, How Long Blues / St. Louis Blues (Jazz Workshop, San Francisco, 1967, with Ben Webster) (Verve V6-8835 'Previously Unreleased Recordings' (1973)): dated 1967 by jazzdisco, but not found on Spotify (searched Every Day and See See Rider; no result)
-- How Long, How Long Blues (Verve 1967) (Verve 1973): not searched further after the first Spotify query returned only the Wilbur De Paris 'How Long Blues' (a different song) and others; no Verve track
-- St. Louis Blues / Kansas City / Trouble in Mind / Send Me Someone to Love / Lotus Blossom on Spoon Sings 'n' Swings (1966) (UK live album with Dick Morrissey's quartet (MusicBrainz 1966)): live, undated beyond c. 1965-66; no session date found
-- Stormy Monday Blues (Sings the Blues (Crown CLP-5192, 1960)): Modern session only dated 'tail end of the 50s' (Ace notes); no session date found
-- Gee Baby, Ain't I Good to You (Modern/Crown Sings the Blues sessions) (Ace CDCHD 896): undated Modern session, same problem
-- Gee Baby, Ain't I Good to You; Until the Real Thing Comes Along (Goin' to Kansas City Blues (RCA, 1957)): same 1957-12-05 McShann session already in the catalog
-- Confessin' the Blues (Roots (Reprise, 1962)): Jay McShann's blues, not 'I'm Confessin' That I Love You'
-- Nobody Knows You When You're Down and Out (Roots (Reprise, 1962)): 1964 version already in catalog
-- Good Rockin' Tonight, Big Fine Girl, Ain't Nobody's Business, No Rollin' Blues, When I Been Drinkin' (At the Monterey Jazz Festival (HiFi Jazz, 1959-10-02)): none in catalog (whole Monterey set checked: no catalog tunes)
-- Singin' the Blues (World Pacific / Rip, 1956-58) tracks (World Pacific WP-1252): no catalog tunes (S.K. Blues, Spoon's Blues, Good Rockin' Tonight etc.)
-- The Blues Is Now (Verve, 1967-06-01) and Hey, Mrs. Jones other tracks (Verve V6-5030X / Reprise RS-6012): no catalog tunes except The Masquerade Is Over (added)
-- Ain't Misbehavin', We'll Be Together Again, Just One More Chance, Music Maestro Please, Don't Worry 'Bout Me, I'll Always Be in Love With You (Spoon (Reprise)): not in catalog
-- Lover Come Back to Me, Do Nothin', Beginning to See the Light, Just A-Sittin' (alternate Spotify ids) ('Spoon (Collectables 2005)): duplicate Spotify copies of the same takes; the Fresh Sound ids were used
-
-## Etta James (follow-up pass)
-
-- MusicBrainz: https://musicbrainz.org/artist/e22d2f66-881e-41ca-9356-544697ee5f90
-- Notes: Follow-up pass. Sources: MusicBrainz release tracklists (12 Songs of Christmas, The Heart of a Woman, Come a Little Closer recording search), Wikipedia (Etta James discography, Tell Mama). Added six catalog Christmas songs from the 1998 Private Music album (dated by release, no session dates found), the 1999 At Last remake and the 1974 Chess St. Louis Blues. Misty and That's All/Be My Love rejected. Genre: Christmas album and St. Louis Blues as Rhythm and blues, At Last remake as Vocal jazz like the other Heart of a Woman tracks.
-- Added: 8 recordings
-
-| Tune | Track | Original release | Date | Genre | Spotify | Source |
-|---|---|---|---|---|---|---|
-| St. Louis Blues | St. Louis Blues | Chess, 1974 | 1974 | Rhythm and blues | `5VO7DVgGvlWaqD4HAIsrpV` | [1](https://musicbrainz.org/release-group/8f2a458d-9f68-3dd8-a79a-9a9555fc09db) |
-| The Christmas Song | The Christmas Song (Chestnuts Roasting On An Open Fire) | Private Music, 1998-10-13 | 1998 (release) | Rhythm and blues | `1ZQYSW7SF25RKogzXqf3tY` | [1](https://musicbrainz.org/release/d8bde220-e3b2-4d89-8230-b542fd07bf66) [2](https://en.wikipedia.org/wiki/Etta_James_discography) |
-| Winter Wonderland | Winter Wonderland | Private Music, 1998-10-13 | 1998 (release) | Rhythm and blues | `35O1WsDB5dudbGuidDcV05` | [1](https://musicbrainz.org/release/d8bde220-e3b2-4d89-8230-b542fd07bf66) [2](https://en.wikipedia.org/wiki/Etta_James_discography) |
-| White Christmas | White Christmas | Private Music, 1998-10-13 | 1998 (release) | Rhythm and blues | `6BzBCLFUzwVcis4YLbvq2v` | [1](https://musicbrainz.org/release/d8bde220-e3b2-4d89-8230-b542fd07bf66) [2](https://en.wikipedia.org/wiki/Etta_James_discography) |
-| Santa Claus Is Coming to Town | Santa Claus Is Coming To Town | Private Music, 1998-10-13 | 1998 (release) | Rhythm and blues | `7F4ofEQJIYuWsKSCZNfbbd` | [1](https://musicbrainz.org/release/d8bde220-e3b2-4d89-8230-b542fd07bf66) [2](https://en.wikipedia.org/wiki/Etta_James_discography) |
-| Have Yourself a Merry Little Christmas | Have Yourself A Merry Little Christmas | Private Music, 1998-10-13 | 1998 (release) | Rhythm and blues | `07aXjW0L307xKgaw35mXqd` | [1](https://musicbrainz.org/release/d8bde220-e3b2-4d89-8230-b542fd07bf66) [2](https://en.wikipedia.org/wiki/Etta_James_discography) |
-| Silent Night, Holy Night | Silent Night | Private Music, 1998-10-13 | 1998 (release) | Rhythm and blues | `40tvi2yrb54JijxTMeek01` | [1](https://musicbrainz.org/release/d8bde220-e3b2-4d89-8230-b542fd07bf66) [2](https://en.wikipedia.org/wiki/Etta_James_discography) |
-| At Last | At Last | Private Music, 1999-06-28 | 1999 | Vocal jazz | `4DiGcf7Gi5A2cFE8FB1l4B` | [1](https://musicbrainz.org/release/cc50ebbc-b224-406e-aa31-54d860630891) |
-
-Left out:
-
-- Misty (Tell Mama: The Complete Muscle Shoals Sessions (2001)): Spotify match exists (51um6xFoz1ZaUxuyabHXKX, 3:15) but the Muscle Shoals sessions span Aug 1967-Aug 1968 and no date for this track was found (undated)
-- That's All (Modern/Kent 1955-62): different song with the same title (Etta's own R&B number, 2:13), not Brandt/Haymes standard
-- Be My Love (?): no Etta James recording found in MusicBrainz
-- Christmas tracks not in catalog (Jingle Bells, Merry Christmas Baby, Little Drummer Boy, Joy to the World, O Holy Night) (12 Songs of Christmas): not in catalog
-
-## Charles Brown (follow-up pass)
-
-- MusicBrainz: https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93
-- Notes: Follow-up pass. Mainstream label discography (bsnpubs PDF) gives Boss of the Blues (56007, 1964: Since I Fell for You, Days of Wine and Roses, More, My Secret/Silent Love) and Ballads My Way (56035, 1965: Blueberry Hill, Cottage for Sale, Don't Take Your Love from Me, Glory of Love). No session dates exist, so release years with dateIsRelease. Spotify has the 1991 Mainstream CD Boss of the Blues (compilation of both LPs) with lengths matching. Since I Fell for You/Blueberry Hill/Cottage for Sale/Silent Night added; the rest not on Spotify.
-- Added: 4 recordings
-
-| Tune | Track | Original release | Date | Genre | Spotify | Source |
-|---|---|---|---|---|---|---|
-| Since I Fell for You | Since I Fell For You | Mainstream 56007 LP, 1964 | 1964 | Rhythm and blues | `5ssT98JOzudfzHfHD89zPC` | [1](https://www.bsnpubs.com/new/mainstream.pdf) [2](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) |
-| Silent Night, Holy Night | Silent Night | Bullseye Blues, 1994 | 1994 | Rhythm and blues | `4VIiTeQmZ5WZMQVhQMsITT` | [1](https://musicbrainz.org/artist/dbc9229a-6fb7-43b1-9763-df1e87112a93) [2](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) |
-| Blueberry Hill | Blueberry Hill | Mainstream 56035 LP, 1965 | 1965 | Rhythm and blues | `0vAvwZgexKGO3VOtmZjdAh` | [1](https://www.bsnpubs.com/new/mainstream.pdf) [2](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) |
-| Cottage for Sale | Cottage For Sale | Mainstream 56035 LP, 1965 | 1965 | Rhythm and blues | `1aokG1YmoulSgie5G46zFW` | [1](https://www.bsnpubs.com/new/mainstream.pdf) [2](https://en.wikipedia.org/wiki/Charles_Brown_(musician)) |
-
-Left out:
-
-- Days of Wine and Roses (Boss of the Blues, Mainstream 1964): no Spotify match (searched 1964)
-- More (Boss of the Blues, Mainstream 1964): no Spotify match (only More Than You Know)
-- Don't Take Your Love from Me (Ballads My Way, Mainstream 1965): no Spotify match
-- The Glory of Love (Ballads My Way, Mainstream 1965): not found on Spotify (query returned nothing)
-- My Silent Love (1964) (Boss of the Blues): Mainstream discography says "My Secret Love"; title uncertain, and the Spotify match is the 1940s Three Blazers side; not searched
-- Willow Weep for Me, Never Let Me Go, Gee Baby Ain't I Good to You, For You, P.S. I Love You, That Old Feeling, It Had to Be You, More Than You Know, I Cried for You etc. (1990s-2000s compilation copies) (various): undated compilation copies (some Three Blazers-era), not searched
-
-## Joe Williams (follow-up pass)
-
-- MusicBrainz: https://musicbrainz.org/artist/de09faf8-c78b-4c3a-9c0d-76b1de15f40e
-- Notes: Follow-up pass. Memories Ad-Lib re-checked on Spotify: still only a 2014 compilation copy of Dinah, so nothing added. jazzdisco.org has no leader page for Joe Williams and Wikipedia/other sources give no session dates for the 1960-65 Roulette/RCA albums, so none were searched. Nothing new added.
-- Added: 0 recordings
-
-Left out:
-
-- Dinah, Sometimes I'm Happy, Sweet Sue Just You, Ain't Misbehavin', All of Me, The One I Love, Memories of You, Honeysuckle Rose, If I Could Be with You, Baby Won't You Please Come Home (Memories Ad-Lib (Roulette, Oct 1958)): Spotify has no original album; re-searched Dinah: only the 2014 All Legacy Masters compilation (3:16) with no album credit
-- 1960-65 Roulette/RCA albums (Just the Blues, That Kind of Woman, Sentimental and Melancholy, Have a Good Time, Swingin' Night at Birdland, One Is a Lonesome Number, Me and the Blues) (Roulette/RCA): no session dates found (jazzdisco.org has no Joe Williams page; Wikipedia pages give release years only); not searched
-
-## Flip Phillips (follow-up pass)
-
-- MusicBrainz: https://musicbrainz.org/artist/6bd29ee5-9609-426c-b110-e77e75b12178
-- Notes: Follow-up pass. The Chiaroscuro catalog page for John & Joe (CR 199) gives a precise studio date (Downtown Sound, 23 Oct 1977) and personnel; five tracks matched Spotify by title and length. Other later albums (Concord A Real Swinger/A Sound Investment, Chiaroscuro Floating Jazz) lack session dates or Spotify copies, and JATP concert sides were not searched.
-- Added: 5 recordings
-
-| Tune | Track | Original release | Date | Genre | Spotify | Source |
-|---|---|---|---|---|---|---|
-| Sweet Lorraine | Sweet Lorraine | Chiaroscuro CR 199, 1977 | 1977-10-23 | Mainstream jazz | `47JqbMIntKKZ3nKunNAcBl` | [1](https://chiaroscurojazz.org/catalog/john-joe/) [2](https://musicbrainz.org/artist/6bd29ee5-9609-426c-b110-e77e75b12178) |
-| Mood Indigo | Mood Indigo | Chiaroscuro CR 199, 1977 | 1977-10-23 | Mainstream jazz | `1q3D2nWqktEcEvTHSDqV92` | [1](https://chiaroscurojazz.org/catalog/john-joe/) [2](https://musicbrainz.org/artist/6bd29ee5-9609-426c-b110-e77e75b12178) |
-| Squeeze Me | Squeeze Me | Chiaroscuro CR 199, 1977 | 1977-10-23 | Mainstream jazz | `5OHTDX26woz1eycctlnuVm` | [1](https://chiaroscurojazz.org/catalog/john-joe/) [2](https://musicbrainz.org/artist/6bd29ee5-9609-426c-b110-e77e75b12178) |
-| If Dreams Come True | If Dreams Come True | Chiaroscuro CR 199, 1977 | 1977-10-23 | Mainstream jazz | `3xosej2dxlj6smBFjEBy85` | [1](https://chiaroscurojazz.org/catalog/john-joe/) [2](https://musicbrainz.org/artist/6bd29ee5-9609-426c-b110-e77e75b12178) |
-| Candy | Candy | Chiaroscuro CR 199, 1977 | 1977-10-23 | Mainstream jazz | `46jRyQ2D1JWQUy9H3Jr1EO` | [1](https://chiaroscurojazz.org/catalog/john-joe/) [2](https://musicbrainz.org/artist/6bd29ee5-9609-426c-b110-e77e75b12178) |
-
-Left out:
-
-- Cottontail (John & Joe) (Chiaroscuro CR 199, 1977-10-23): Spotify track 7DYGItzHHTHFMCa2dWZKxl is 7:45 vs 6:13 on the label listing; not the same take/edit
-- Cottontail, Poor Butterfly, I Want to Be Happy etc. (A Real Swinger, Concord 1988, recorded Penny Lane Studios May-June 1988) (Concord CJ-358): album not on Spotify (only Clef 1952-56 Cottontail copies and a 10:52 Poor Butterfly from At the Helm); tracklist unverified
-- Please Don't Talk About Me, Royal Garden Blues, All of Me, Lover Come Back to Me (John & Joe disc 2) (Floating Jazz Festival, SS Norway, 5-9 Nov 1995): live cruise-ship recordings; not on Spotify in searched album and not searched individually
-- Later Concord/Chiaroscuro/Floating Jazz albums (A Sound Investment 1987, Try a Little Tenderness 1992, At the Helm 1993, Swing Is the Thing 2000, 1963-65 and 1997 sets) (various): no session dates found; not searched
-- JATP concert sides (various): not searched (live, undated by catalog tune)
-

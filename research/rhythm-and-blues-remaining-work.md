@@ -29,7 +29,7 @@ was left out per artist. When an artist is complete, its leftover "not searched"
    "Later passes worth doing" below remain.
 3. **Verify the newer Spotify ids** with `npm run tracks:verify` (everything added after the first 192
    recordings). Cheap when the tracks are cached.
-4. **Tidy `rhythm-and-blues-artists.md`**: move each "(follow-up pass)" section next to the artist's first section.
+4. ~~Tidy `rhythm-and-blues-artists.md`~~: done 2026-12-03 (each follow-up section now follows the artist's first section).
 
 ## How long it will take
 
@@ -40,7 +40,6 @@ What is left is small:
 - **Spotify id check** (`tracks:verify`): running; most tracks are cached, so it costs little quota.
 - **Remaining "later passes"**: mostly blocked on session dates (DAHR, Ruppli or label discographies that could not
   be fetched). Expect a few recordings each, if any; less than one day of Spotify quota in total.
-- **Tidying `rhythm-and-blues-artists.md`**: no Spotify or web work needed.
 
 ## How to resume
 
