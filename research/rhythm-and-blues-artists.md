@@ -1,9 +1,12 @@
 # Research notes: R&B, jump blues and soul-jazz artists
 
-Recordings of catalog tunes by Louis Prima, Lloyd Glenn, Sam Cooke, Louis Jordan, Buddy Johnson, Joe Liggins,
-Sammy Price, Carrie Smith, Ray Charles, Roy Milton, Roy Brown, B. B. King, Earl Bostic and Big Joe Turner.
-Background on the genres, and the artists to go through next, are in
-[`rhythm-and-blues-research.md`](rhythm-and-blues-research.md).
+Recordings of catalog tunes by the first fourteen artists (Louis Prima, Lloyd Glenn, Sam Cooke, Louis Jordan,
+Buddy Johnson, Joe Liggins, Sammy Price, Carrie Smith, Ray Charles, Roy Milton, Roy Brown, B. B. King, Earl Bostic
+and Big Joe Turner) and then by every further artist listed in
+[`rhythm-and-blues-research.md`](rhythm-and-blues-research.md), which also has the background on the genres.
+
+**Status: the R&B research is completed for now.** Every listed artist has been researched, searched on Spotify
+and merged. Rejected and undated candidates are noted in each artist's section.
 
 ## Method
 
@@ -738,10 +741,6 @@ Left out:
 - Tribute to the Lady, Mr. Soul etc. Spotify issues: 'International Version', Mono and 'Wonderful World' (Sam Cooke & The Soul Stirrers) compilations: alternate issues of the same sessions; the plain album track was chosen; the 'Sam Cooke & The Soul Stirrers' budget compilations were not used
 
 
-# Further artists
-
-Artists from the "Artists to add next" list in [`rhythm-and-blues-research.md`](rhythm-and-blues-research.md), same method.
-
 ## Sam Cooke (follow-up pass)
 
 - MusicBrainz: https://musicbrainz.org/artist/6c8fd0be-d961-454c-aee0-4366a6dbc993
@@ -762,6 +761,10 @@ Left out:
 - Bill Bailey, Won't You Please Come Home (#975), Try a Little Tenderness (#663) (Sam Cooke at the Copa (recorded 1964-07-07/08)): Bill Bailey searched twice (second with Copa hint) with no result; Try a Little Tenderness is only inside a Copa medley (not searched separately). Frankie and Johnny was found and added.
 - Deep River (#651) (Swing Low (1960)): Cooke's Tour / Swing Low track lists in w/ did not show Deep River for Cooke; unverified, not pursued.
 - Mona Lisa, Too Young, Unchained Melody, Tammy, Hey There, The Great Pretender, Around the World (Hits of the 50's) (Keen/RCA 1960): not in catalog; only Secret Love matched (already added).
+
+# Further artists
+
+Artists from the further-artists list in [`rhythm-and-blues-research.md`](rhythm-and-blues-research.md), same method.
 
 ## Illinois Jacquet
 

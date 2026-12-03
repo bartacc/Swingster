@@ -1,9 +1,12 @@
-# Research notes: rhythm and blues, jump blues and artists to add next
+# Research notes: rhythm and blues, jump blues and further artists
 
 Background research for the R&B / jump blues pass (genres `Jump blues` and `Rhythm and blues`, alongside the
-existing `Soul jazz`), and the list of further artists to go through after the first fourteen (Louis Prima,
-Lloyd Glenn, Sam Cooke, Louis Jordan, Buddy Johnson, Joe Liggins, Sammy Price, Carrie Smith, Ray Charles,
+existing `Soul jazz`), and the list of further artists that were gone through after the first fourteen (Louis
+Prima, Lloyd Glenn, Sam Cooke, Louis Jordan, Buddy Johnson, Joe Liggins, Sammy Price, Carrie Smith, Ray Charles,
 Roy Milton, Roy Brown, B. B. King, Earl Bostic, Big Joe Turner). Researched November 2026.
+
+**Status: the R&B research is completed for now.** All artists below have been researched and merged
+(December 2026); per-artist results are in [`rhythm-and-blues-artists.md`](rhythm-and-blues-artists.md).
 
 ## Rhythm and blues and jump blues
 
@@ -27,11 +30,11 @@ Roy Milton, Roy Brown, B. B. King, Earl Bostic, Big Joe Turner). Researched Nove
 4. **Soul jazz** (existing): jazz-solo format over a funky/blues groove, post-1955, typically organ trio or sax-led quartet (Jimmy Smith, McGriff, McDuff, Shirley Scott, Willis Jackson, Hank Crawford, Fathead Newman, Stanley Turrentine, Gene Ammons, Eddie Davis, Ray Charles instrumental dates on The Genius + Soul = Jazz). If the same artist crosses over (Ray Charles, Willis Jackson), classify the individual recording.
 Tie-breakers: pick Swing when unsure between Swing and Jump; pick Jump over R&B for pre-1950 jump-feel; pick R&B over Soul jazz when the vocal leads.
 
-## Artists to add next
+## Further artists
 
-All of these are to be added after the first fourteen artists are done, in the same way: discography from
+All of these were added after the first fourteen artists, in the same way: discography from
 MusicBrainz and other sources, dated sessions, Spotify match verified, only tunes in the catalog, rejected
-tracks noted with the reason. Priority only sets the order.
+tracks noted with the reason. Priority only set the order.
 
 How the counts were made:
 
