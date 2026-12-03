@@ -784,7 +784,7 @@ export const songs: Song[] = [
         originalRelease: 'Blues for Easy Livers (Prestige PR 7475, 1967)',
         genre: 'Vocal jazz',
         style: 'Standard sung with a jazz septet-style combo',
-        note: 'Jazzdisco dates the album only "NYC, 1965-1966" (listed in its 1965 page, issued 1967), so 1965 is approximate. Spotify album date 1964-11-30 is a placeholder. Recorded 1965-1966 in New York (Wikipedia infobox; jazzdisco "1965-1966"), so dated by the 1966 release.',
+        note: 'Spotify album date 1964-11-30 is a placeholder. Recorded 1965-1966 in New York (Wikipedia infobox; jazzdisco "1965-1966"), so dated by the 1966 release.',
         sources: ['https://www.jazzdisco.org/prestige-records/discography-1965/'],
       },
       {

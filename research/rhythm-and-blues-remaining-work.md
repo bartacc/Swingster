@@ -24,11 +24,12 @@ was left out per artist. When an artist is complete, its leftover "not searched"
 
 ## Left to do
 
-1. **In progress:** checking the newer Spotify ids with `tracks:verify`.
+1. **In progress:** nothing. Only the optional, mostly source-blocked "Later passes" below remain.
 2. **The remaining further artists:** none beyond the in-progress batches; after them only the
    "Later passes worth doing" below remain.
-3. **Verify the newer Spotify ids** with `npm run tracks:verify` (everything added after the first 192
-   recordings). Cheap when the tracks are cached.
+3. ~~Verify the newer Spotify ids~~: done 2026-12-03 for the 1,933 ids added in this R&B work
+   (`npm run tracks:verify -- @ids.txt`): 0 problems after recording 32 known Spotify quirks (placeholder album dates,
+   alternate titles, Japanese titles) in the script. The older catalog was not re-checked (about 5,800 uncached tracks).
 4. ~~Tidy `rhythm-and-blues-artists.md`~~: done 2026-12-03 (each follow-up section now follows the artist's first section).
 
 ## How long it will take
@@ -37,7 +38,7 @@ Updated 2026-12-03. Every artist on the research list has been researched, searc
 passes (Hodges, Donaldson, Turrentine, King Curtis, Witherspoon, Etta James, Charles Brown, Flip Phillips) are done.
 What is left is small:
 
-- **Spotify id check** (`tracks:verify`): running; most tracks are cached, so it costs little quota.
+- **Spotify id check**: done for the R&B additions.
 - **Remaining "later passes"**: mostly blocked on session dates (DAHR, Ruppli or label discographies that could not
   be fetched). Expect a few recordings each, if any; less than one day of Spotify quota in total.
 
