@@ -4040,3 +4040,33 @@ Left out:
 - Exactly Like You (1948 first session): lost/unissued per Goldberg (JR152)
 - Non-catalog repertoire: It's Too Soon to Know, Tell Me So, Crying in the Chapel, Baby Please Don't Go, See See Rider, etc.: not in catalog
 
+## Johnny Hodges (second pass, part b) (follow-up pass)
+
+- MusicBrainz: https://musicbrainz.org/artist/881d33d8-e86f-42e8-b571-dbde156f6907
+- Notes: Resumed after the Spotify quota lifted: the pending titles from johnny-hodges-2.json. 13 added: five from the Dec 1961 Strayhorn-arranged session (jazzdisco), seven from RCA Con-Soul & Sax (1965-01-07, Wikipedia; personnel is the album-level list), and My Melancholy Baby from the 1959-04 A Smooth One session. Existing-for was rerun first: none of these were in the catalog (only Day Dream 1961 and Lotus Blossom 1959-04-07 for these sessions). Triple Play 1967-01 titles were not found as original takes; the 1960 unissued titles are not on Spotify.
+- Added: 13 recordings
+
+| Tune | Track | Original release | Date | Genre | Spotify | Source |
+|---|---|---|---|---|---|---|
+| Star Dust | Stardust | Verve V6-8452 (Johnny Hodges with Billy Strayhorn and the Orchestra), 1962 | 1961-12-11 | Mainstream jazz | `2ZUx3gjZPsT2ilDSxEIj5e` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| On Green Dolphin Street | On Green Dolphin Street | RCA Victor LPM-3393 (Con-Soul & Sax), 1965 | 1965-01-07 | Mainstream jazz | `2VrlxABkA8T1HK0eFTgwiB` | [1](https://en.wikipedia.org/wiki/Con-Soul_%26_Sax) |
+| Sophisticated Lady | Sophisticated Lady | RCA Victor LPM-3393 (Con-Soul & Sax), 1965 | 1965-01-07 | Mainstream jazz | `01oFm1Aw6xL03AtInR7dHS` | [1](https://en.wikipedia.org/wiki/Con-Soul_%26_Sax) |
+| On the Sunny Side of the Street | On the Sunny Side of the Street | RCA Victor LPM-3393 (Con-Soul & Sax), 1965 | 1965-01-07 | Mainstream jazz | `6rqCaMOkopgAKI4beaNyOJ` | [1](https://en.wikipedia.org/wiki/Con-Soul_%26_Sax) |
+| I Got It Bad (and That Ain’t Good) | I've Got It Bad And That Ain't Good | Verve V6-8452 (Johnny Hodges with Billy Strayhorn and the Orchestra), 1962 | 1961-12-11 | Mainstream jazz | `5ixYtWDtAaaj89KFMWbgEj` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| Don’t Get Around Much Anymore | Don't Get Around Much Anymore | Verve V6-8452 (Johnny Hodges with Billy Strayhorn and the Orchestra), 1962 | 1961-12-11 | Mainstream jazz | `5uv1GaH4DXrszGo6TnQLue` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| My Melancholy Baby | My Melancholy Baby | Verve MGV-8350 (A Smooth One), unissued at the time | 1959-04-08 | Mainstream jazz | `4Na8WephLduzdy7obALzQf` | [1](https://www.jazzdisco.org/verve-records/catalog-8300-series/) |
+| I’m Beginning to See the Light | I'm Beginning to See the Light | RCA Victor LPM-3393 (Con-Soul & Sax), 1965 | 1965-01-07 | Mainstream jazz | `6ff6TiLNtZwTFj0aSKthPb` | [1](https://en.wikipedia.org/wiki/Con-Soul_%26_Sax) |
+| I’m Just a Lucky So and So | I'm Just A Lucky So-And-So | Verve V6-8452 (Johnny Hodges with Billy Strayhorn and the Orchestra), 1962 | 1961-12-12 | Mainstream jazz | `5MxBg07YhAdq9CeF19LouF` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| Drop Me off in Harlem | Drop Me Off In Harlem | RCA Victor LPM-3393 (Con-Soul & Sax), 1965 | 1965-01-07 | Mainstream jazz | `1HuQG9nPC1XrzsSTTPUgZO` | [1](https://en.wikipedia.org/wiki/Con-Soul_%26_Sax) |
+| Azure | Azure | Verve V6-8452 (Johnny Hodges with Billy Strayhorn and the Orchestra), 1962 | 1961-12-11 | Mainstream jazz | `3ymGb0khyUQrb0JtmBOJjb` | [1](https://www.jazzdisco.org/verve-records/catalog-8400-series/) |
+| Jeep Is Jumpin’ | The Jeep Is Jumpin' | RCA Victor LPM-3393 (Con-Soul & Sax), 1965 | 1965-01-07 | Mainstream jazz | `0DnpwI4oLMJB2qEJUHo15J` | [1](https://en.wikipedia.org/wiki/Con-Soul_%26_Sax) |
+| Johnny Come Lately | Johnny Come Lately | RCA Victor LPM-3393 (Con-Soul & Sax), 1965 | 1965-01-07 | Mainstream jazz | `6RzHOgOViyFPYBPvJ3xiAi` | [1](https://en.wikipedia.org/wiki/Con-Soul_%26_Sax) |
+
+Left out:
+
+- The Nearness of You (Triple Play, RCA 1967-01): no Hodges Triple Play track found on Spotify
+- The Very Thought of You (Triple Play, 1967-01-10/11, 2:49): only candidates are Pure... Jazz / Jazz 100 compilation tracks (2:48/2:50, credited Hodges, Cat Anderson, Lawrence Brown, which matches the Triple Play lineup for that track) but the source album is not stated, so not confirmed as the same take; rejected as doubtful (Spotify ids 2zbQml05dnTPCQRRt2vbZo, 5O1tmLOeRjsEzbVtyWLbig)
+- C Jam Blues (Triple Play, 1967-01): only other-session versions on Spotify (Masters of Jazz 2:30, Stride Right with Hines 5:06 already in catalog, In Concert live)
+- You Stepped Out of a Dream and I'll Remember April (1960-07-26, unissued MGV-8391): no Hodges tracks on Spotify
+- Day Dream 1961-12-12: already in catalog
+
