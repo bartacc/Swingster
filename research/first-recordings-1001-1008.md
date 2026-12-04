@@ -2,7 +2,7 @@
 
 Data file: [`src/data/songs-1001-1008.ts`](../src/data/songs-1001-1008.ts). Written December 2026.
 
-**Status:** Spotify matching pending. `recordings: []` with `// TODO pending Spotify match`; candidates are in the last section, query lines in `.matching/extras/1001-1008/queries.txt`.
+**Status:** Spotify matching done 2026-12-04 (34 recordings, 6 first recordings). Query lines in `.matching/extras/1001-1008/queries.txt`, output in `search.txt` / `verify.txt` there.
 
 ## Method
 
@@ -151,3 +151,16 @@ Dated candidates: 15 (Wikipedia-dated covers carry the year only)
 | Reverent Juke | | 2020 (released; band site says 2021) | research/modern-swing-bands.md | A Night With the Jukes | A Night With the Jukes | | Swing (modern) |
 
 Dated candidates: 2 (fewer than 8: little-covered Ellington original)
+
+## Spotify matching
+
+One throttled `tracks:search` run over all 54 lines (no cap or rate-limit stop), then `tracks:verify 1001-1008`: 0 flags.
+
+- **1001 Benny's Bugle (3):** Goodman Sextet 1940-11-07 (first; Columbia's The Genius of the Electric Guitar, 3:04); Brooks Prumo (Pass the Bounce, 3:44); Hot Swing Sextet (Black Market Stuff, 3:06). Left out: the 1940/1941 broadcasts (every hit is the Columbia side, no broadcast release found); Dave Bennett (no hit).
+- **1002 Dickie's Dream (5):** Kansas City Seven 1939-09-05 (first; "78rpm Version" on The Columbia, OKeh & Vocalion Sessions Vol. 2, 3:10); The Sound of Jazz 1957-12-05 (Columbia 2000 CD, 5:52); The Count Basie Story 1960 (4:09); Jazz Dreamers (3:54); Le Dancing Pepa (2:34). Left out: Goodman Septet "Lester's Dream" (no hit).
+- **1003 Big Shoe (2):** Hodges 1958-08-14 (first; Side By Side 2025 remaster, 5:38); Jazz Dreamers (4:03).
+- **1004 Jammin' the Blues (3):** Jonathan Stout (3:42); Reverent Juke (2:04); Jazz Dreamers (3:07). Left out: the 1944 film soundtrack. The hits are "Lester Young & Helen Humes, Original Mix" on a budget album, and "Live ver." tracks on a Japanese collection; neither can be tied to the film session.
+- **1005 El Salon de Gutbucket (3):** Shavers 1944-10-18 (first; The Keynote Jazz Collection Vol. 5, 2:57); Crytzer (Skinny Minne (Live), 3:53, matches Bandcamp); Jazz Dreamers (2:42). Left out: Carolina Reapers Swing (no hit).
+- **1006 Diga Diga Doo (6):** Mills Brothers/Ellington 1932-12-22 (take A, Ellington In Order Vol. 5, 3:04); Bob Crosby 1938-10-19 (both 78 parts joined, 5:41); Boots Mussulli 1954-06-14 (Fresh Sound's Little Man, 2:46); Hot Club of Cowtown 2003-05 (Continental Stomp; recorded 10-12 May 2003 per a library catalogue record, so the date is now a session month, not a release year); Reverent Juke (2:30); Jazz Dreamers (2:49). Left out: **the 1928 Ellington first recording**. "Ellington In Order, Volume 2 (1928-30)" has one "Diga Diga Doo" (2:59), but the OKeh (July) and Victor (November) 1928 versions can't be told apart, and the album page answered 403. "A Nite at the Cotton Club" (budget) was left out for the same reason. Also left out: Aaronson, Sizzlers, Tito, Van Alexander, Woody Herman, Sutton/Barnard (no hit); "Jazz Pigalle, Live Indeed 2002" (a different band from the New Orleans Jazz Vipers).
+- **1007 Minnie the Moocher (10):** Calloway 1931-03-03 (first; Cab Calloway and His Orchestra 1930-1931, 3:12); Five Rhythm Kings 1931-04-02 (3:09); Calloway Victor 1933-12-18 (take 2, RCA's The First Label in Jazz, 3:32); Calloway with Jimmy Carroll, Bell 1953 (Bell 1006, September 1953 per 45worlds; Wikipedia: cleaned-up lyrics); The Cherokees 1967 (Go Records Complete Collection, 2:23); Commander Cody 1975; Blues Brothers soundtrack 1980 (Calloway sings); Big Bad Voodoo Daddy 2009; Robbie Williams 2013; Reverent Juke (A Night With the Jukes). Left out: Earl Jackson/Mills Blue Rhythm Band 1931 ("Mills Blue Rhythm Band 1931" has four "Minnie the Moocher" tracks, so the Melotone side can't be picked out); the 1978 disco remake (no clean hit); BBVD 1998 (Americana Deluxe has no such track; only the 2009, 1994 and live versions turned up); Reggae Philharmonic, Band from TV (no hit).
+- **1008 Limbo Jazz (2):** Ellington/Hawkins 1962-08-18 (first; original Impulse! album, 5:15); Reverent Juke (3:43).
