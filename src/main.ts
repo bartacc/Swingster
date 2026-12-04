@@ -3,7 +3,7 @@ import { handleCallback, hasClientId, hasScope, isLoggedIn, login, logout } from
 import { formatDate, genreStats, isPlayable, recordingYear, Session, songs, yearBounds, type Pick } from './catalog';
 import { iconImg } from './icons';
 import { parseLineup } from './lineup';
-import { DeviceGoneError, hasWidevine, listDevices, RemotePlayer, SwingPlayer, type Device, type PlaybackInfo, type Player } from './player';
+import { DeviceGoneError, hasWidevine, listDevices, mediaActions, RemotePlayer, SwingPlayer, type Device, type PlaybackInfo, type Player } from './player';
 import { contrast, extractPalette, fetchCover, type Palette } from './theme';
 
 const app = document.querySelector<HTMLDivElement>('#app')!;
@@ -735,6 +735,20 @@ document.addEventListener('keydown', (e) => {
     e.preventDefault();
     togglePlay();
   }
+});
+
+// The OS media controls (media keys, lock screen) drive Swingster, not Spotify's own queue.
+mediaActions.next = () => {
+  if (current) nextTune();
+};
+mediaActions.previous = () => {
+  if (current) player.seek(0).catch(controlError);
+};
+
+// A hidden tab polls less or not at all (iOS suspends it), so ask Spotify what is playing as soon as it's back.
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden || preview) return;
+  player.resync().catch(() => {}).finally(() => current && updateTransport(player.info()));
 });
 
 // ---------- boot ----------
