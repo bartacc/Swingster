@@ -230,5 +230,5 @@ function songDetail(s: SongInfo): string {
       </li>`,
       )
       .join('')}</ul>
-    <p class="muted small"><a href="${esc(s.song.jazzStandardsUrl)}" target="_blank" rel="noreferrer">JazzStandards.com page</a></p>`;
+    ${s.song.jazzStandardsUrl ? `<p class="muted small"><a href="${esc(s.song.jazzStandardsUrl)}" target="_blank" rel="noreferrer">JazzStandards.com page</a></p>` : ''}`;
 }

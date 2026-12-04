@@ -1,0 +1,18 @@
+Swing-dance extras (user request 2026-12-04). Worktree: website-visual-prototypes-c67e3f. Brief: .matching/extras/brief.md
+Decisions: new tunes rank 1001+, no JazzStandards link; Louis Jordan's Let the Good Times Roll only; versions: as many as exist; pace ~8 tunes research/day, match next day.
+Existing tunes to top up (current recordings): #140 In a Mellotone 7, #92 Things Ain't 22, #161 Mood Indigo 15, #369 Rockin' in Rhythm 7, #738 Jeep Is Jumpin' 4, #988 Charleston 2, #110 Mack the Knife 9, #949 Easy Does It 2.
+
+Plan
+- Day 1 (Dec 4): research 1001-1008 Benny's Bugle, Dickie's Dream, Big Shoe, Jammin' the Blues, El Salon de Gutbucket, Diga Diga Doo, Minnie the Moocher, Limbo Jazz
+- Day 2: match 1001-1008; research 1009-1016 Rock-a-Bye Basie, Bolero at the Savoy, Splanky, Bourbon Street Parade, Big John's Special, Who Walks In When I Walk Out, Blues in Hoss' Flat, A Smooth One
+- Day 3: match 1009-1016; research 1017-1024 Castle Rock, Sandu, Dream a Little Dream of Me, Goody Goody, Minor Swing, Swingin' on Nothin', Sermonette, Puttin' on the Ritz
+- Day 4: match 1017-1024; research 1025-1033 Why Don't You Do Right, Let the Good Times Roll, Fine Brown Frame, Rock It for Me, Knock Me a Kiss, Life Is So Peculiar, All That Meat and No Potatoes, Hallelujah I Love Her So, Crying My Heart Out for You
+- Day 5: match 1025-1033; research top-up of the 8 existing tunes
+- Day 6: match top-up
+
+Log
+2026-12-04 jazzStandardsUrl made optional (catalog.ts, main.ts, admin). Proposals list: research/swing-dance-proposals.md. Research agent 1001-1008 launched (Sonnet).
+2026-12-04 research 1001-1008 done: 54 query lines (Bugle 6, Dickie 6, Big Shoe 2 = Hodges 1958 (confirm with user), Jammin 4, Gutbucket 4 (Shavers 1944), Diga 15, Minnie 15, Limbo 2). Discogs/SHS/AllMusic/DAHR 403.
+2026-12-04 user confirmed Big Shoe = Johnny Hodges 1958 tune. Day 1 done; next: match 1001-1008, then research 1009-1016.
+2026-12-04 moving to cloud. Briefs copied into .matching/extras (force-added to git so the cloud session has them; locally .matching/ is ignored via .git/info/exclude).
+Standing rules (from the user's local memory): subagents always model sonnet; one research agent at a time, never alongside Spotify matching; Spotify cap ~700-800 requests/day (scripts/spotify-throttle.mjs), stop on DAILY CAP / RATE LIMITED / QUOTA_EXCEEDED; dates = session date, year-only or original release, never reissue; first recording must have been issued at the time; earlier instrumental of same melody under another title counts; lower a tune's year to an earlier other-title version only if it's on Spotify; MusicBrainz citable but crowd-edited (flag sole-source).

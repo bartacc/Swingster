@@ -68,6 +68,7 @@ export interface FirstRecording {
 
 export interface Song {
   id: string;
+  /** Position on JazzStandards.com's list (1–1000); 1001 and up for tunes added from outside that list. */
   rank: number;
   title: string;
   /** Year of composition; null for traditional tunes ("Trad." on JazzStandards.com). */
@@ -75,7 +76,8 @@ export interface Song {
   music: string[];
   lyrics: string[];
   origin?: string;
-  jazzStandardsUrl: string;
+  /** Missing for tunes that aren't on JazzStandards.com (rank 1001 and up). */
+  jazzStandardsUrl?: string;
   /** null when no source dates the first recording; the reveal card then says it's unknown. */
   firstRecording: FirstRecording | null;
   facts: string[];
