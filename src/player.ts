@@ -31,6 +31,8 @@ export interface Player {
   seek(ms: number): Promise<void>;
   setVolume(v: number): Promise<void>;
   pause(): Promise<void>;
+  /** Asks Spotify what is playing right now; called when the tab becomes visible again. */
+  resync(): Promise<void>;
 }
 
 let sdkPromise: Promise<void> | null = null;
@@ -63,7 +65,14 @@ export async function hasWidevine(): Promise<boolean> {
   }
 }
 
-/** Keep the OS / browser media controls from leaking the track name. */
+/** What the OS media controls (media keys, lock screen, notification) do; set by the game. */
+export const mediaActions: { next?: () => void; previous?: () => void } = {};
+
+/**
+ * Keep the OS / browser media controls from leaking the track name, and keep their next / previous buttons
+ * from skipping through Spotify's own queue or Autoplay, which would play a tune Swingster doesn't know about.
+ * The SDK registers its own handlers, so this runs again on every state change.
+ */
 function maskMediaSession(): void {
   if (!('mediaSession' in navigator)) return;
   try {
@@ -71,6 +80,15 @@ function maskMediaSession(): void {
   } catch {
     /* ignore */
   }
+  const set = (action: MediaSessionAction, fn: (() => void) | undefined) => {
+    try {
+      navigator.mediaSession.setActionHandler(action, fn ? () => fn() : null);
+    } catch {
+      /* action not supported by this browser */
+    }
+  };
+  set('nexttrack', mediaActions.next);
+  set('previoustrack', mediaActions.previous);
 }
 
 export class SwingPlayer implements Player {
@@ -83,6 +101,8 @@ export class SwingPlayer implements Player {
   private currentId = '';
   private lastState: Spotify.PlaybackState | null = null;
   private stateTime = 0;
+  /** Our track has been seen playing (so a different track playing now means Spotify moved on). */
+  private sawOurs = false;
 
   async connect(onError: (msg: string) => void): Promise<void> {
     await loadSdk();
@@ -98,12 +118,7 @@ export class SwingPlayer implements Player {
     this.player.addListener('authentication_error', ({ message }) => onError(`Spotify authentication failed: ${message}`));
     this.player.addListener('account_error', () => onError('Spotify Premium is required for in-browser playback.'));
     this.player.addListener('playback_error', ({ message }) => console.warn('Playback error', message));
-    this.player.addListener('player_state_changed', (state) => {
-      this.lastState = state;
-      this.stateTime = performance.now();
-      maskMediaSession();
-      this.emit();
-    });
+    this.player.addListener('player_state_changed', (state) => this.setState(state));
 
     let timer: ReturnType<typeof setTimeout> | undefined;
     const ready = new Promise<void>((resolve, reject) => {
@@ -143,6 +158,35 @@ export class SwingPlayer implements Player {
     this.listeners.forEach((l) => l(info));
   }
 
+  private isOurs(t: Spotify.Track | null | undefined): boolean {
+    return Boolean(t && this.currentId && (t.id === this.currentId || t.linked_from?.id === this.currentId));
+  }
+
+  private setState(state: Spotify.PlaybackState | null): void {
+    this.lastState = state;
+    this.stateTime = performance.now();
+    if (state) {
+      const t = state.track_window.current_track;
+      if (this.isOurs(t)) this.sawOurs = true;
+      else if (this.sawOurs && t && !state.paused) {
+        // Our tune ended (or the media keys skipped it) and Spotify went on to Autoplay or its queue, often
+        // while the tab was in the background. Stop it, so the music never runs ahead of what Swingster shows.
+        this.sawOurs = false;
+        this.player.pause().catch(() => {});
+        state.paused = true;
+      }
+    }
+    maskMediaSession();
+    this.emit();
+  }
+
+  async resync(): Promise<void> {
+    if (!this.player) return;
+    const state = await this.player.getCurrentState();
+    // null means this tab is no longer Spotify's active device; keep the last state then.
+    if (state) this.setState(state);
+  }
+
   info(): PlaybackInfo {
     const s = this.lastState;
     if (!s) return { paused: true, position: 0, duration: 0, ended: false, coverUrl: null };
@@ -167,6 +211,7 @@ export class SwingPlayer implements Player {
    */
   async play(trackId: string): Promise<boolean> {
     this.currentId = trackId;
+    this.sawOurs = false;
     // Browsers need a user gesture before audio starts; this is called from a click handler.
     await this.player.activateElement();
     const token = await getAccessToken();
@@ -282,6 +327,12 @@ export class RemotePlayer implements Player {
 
   async connect(): Promise<void> {
     // Nothing to load: the device is picked on the device screen (useDevice).
+  }
+
+  async resync(): Promise<void> {
+    if (!this.deviceId) return;
+    await this.refresh();
+    this.schedulePoll(this.state && !this.state.paused ? 1000 : 3000);
   }
 
   useDevice(d: Device): void {
