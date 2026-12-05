@@ -59,6 +59,8 @@ const catalog = { songs };
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
   'a-smooth-one--benny-goodman-sextet-1941': 'Original 78 title spelled "A Smo-o-o-oth One".',
+  'why-dont-you-do-right--harlem-hamfats-1936': 'Recorded as "Weed Smoker\'s Dream", the earlier version of the same melody.',
+  'all-that-meat-and-no-potatoes--papa-bue-s-viking-jazzband-1977': 'Spotify misspells the track title "All The Meat"; the album title is correct.',
   'my-romance--jimmy-smith-1993': 'Japanese release (ザ・マスターII); title in katakana.',
   'a-child-is-born--jimmy-smith-1993': 'Japanese release (ザ・マスターII); title in katakana.',
   'stormy-monday-blues--jimmy-smith-1993': 'Japanese release (ザ・マスターII); title in katakana.',
