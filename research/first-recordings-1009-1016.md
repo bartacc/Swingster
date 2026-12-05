@@ -2,7 +2,7 @@
 
 Data file: [`src/data/songs-1009-1016.ts`](../src/data/songs-1009-1016.ts). Written December 2026.
 
-**Status:** Spotify matching pending (`recordings: []`). Query lines in `.matching/extras/1009-1016/queries.txt`.
+**Status:** Spotify matching done 2026-12-05 (27 recordings, 7 first recordings). Query lines, search and verify output in `.matching/extras/1009-1016/`.
 
 ## Method
 
@@ -106,7 +106,7 @@ Dated candidates: 5 (fewer than 8: few other versions)
 | Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
 |---|---|---|---|---|---|---|---|
 | Elsie Carlisle (**first**) | | 1934-01-02 | https://www.elsiecarlisle.com/?p=5301 | Decca F 3838 | Elsie Carlisle compilations | | Dance-band vocal |
-| Ray Noble and His Orchestra | Al Bowlly voc | 1934-02-01 | MusicBrainz via search, crowd-edited, sole source https://brainz.musichoarders.xyz/recording/feba7e63-eae2-4c2f-aac3-4350731c2246 | HMV / Victor 24594 | The Ray Noble Hits Collection | | Dance band |
+| Ray Noble and His Orchestra | Al Bowlly voc | 1934-02-01 | MusicBrainz via search, crowd-edited, sole source https://musicbrainz.org/recording/feba7e63-eae2-4c2f-aac3-4350731c2246 | HMV / Victor 24594 | The Ray Noble Hits Collection | | Dance band |
 | Bob Wills and His Texas Playboys | Leon McAuliffe | 1935-09-24 | search snippet of oldtimeblues.net / discography (snippet) | Vocalion | Bob Wills compilations | | Western swing |
 | Leon's Lone Star Cowboys | | 1937-02-14 | DAHR via search https://adp.library.ucsb.edu/index.php/matrix/refer/2000289895 (snippet) | Decca 5377 | Leon's Lone Star Cowboys compilations | | Western swing |
 | Louis Armstrong, Ella Fitzgerald | Dave Barbour orch, Hank Jones p | 1951-11-23 | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/2000272952 (snippet) | Decca L 6529 | Ella and Louis / Decca singles | 2:20 | Vocal jazz |
@@ -120,7 +120,7 @@ Dated candidates: 6 (fewer than 8: few jazz covers found)
 | Count Basie and His Orchestra (**first**) | | 1958-03-04 | Wikipedia https://en.wikipedia.org/wiki/Chairman_of_the_Board_(album) | Roulette R 52032, 1959 | Chairman of the Board | 3:13 | Big band swing |
 | Duke Ellington, Count Basie | | 1961-07-06 | Wikipedia https://en.wikipedia.org/wiki/First_Time!_The_Count_Meets_the_Duke | bonus track, 1999 reissue | First Time! The Count Meets the Duke | 3:13 | Big band swing |
 | George Gee Swing Orchestra | | released 1999-11-01 | Bandcamp https://zortmusic.bandcamp.com/track/blues-in-hoss-flat | | Swingin' Away | | Swing (modern) |
-| Count Basie Orchestra, live | | 2005-10-28 | MusicBrainz via search, crowd-edited, sole source https://mb.videolan.org/recording/e612572f-f053-4962-8eef-9db6cc6c1546 | | Basie Is Back | | Big band swing |
+| Count Basie Orchestra, live | | 2005-10-28 | MusicBrainz via search, crowd-edited, sole source https://musicbrainz.org/recording/e612572f-f053-4962-8eef-9db6cc6c1546 | | Basie Is Back | | Big band swing |
 | B# Big Band, Wycliffe Gordon | | released 2019-12-09 | Bandcamp https://bbigband.bandcamp.com/track/blues-in-hoss-flat | | United In Swing | | Swing (modern) |
 | Le Dancing Pepa Swing Band | | 2020-02-21 (released) | research/modern-swing-bands.md | Dancin' in Storyville, 2020 | Dancin' in Storyville | | Swing (modern) |
 
@@ -136,3 +136,16 @@ Dated candidates: 6 (fewer than 8: other covers undated)
 | Le Dancing Pepa Swing Band | | 2020-02-21 (released) | research/modern-swing-bands.md | Dancin' in Storyville, 2020 | Dancin' in Storyville | | Swing (modern) |
 
 Dated candidates: 5 (fewer than 8: other covers undated)
+
+## Spotify matching
+
+One throttled `tracks:search` run over all 40 lines (no cap or rate-limit stop), then `tracks:verify 1009-1016`: 0 flags after one justified exception (`a-smooth-one--benny-goodman-sextet-1941`: the 78 title is spelled "A Smo-o-o-oth One"). MusicBrainz mirror links in these notes were rewritten to musicbrainz.org.
+
+- **1009 Rock-a-Bye Basie (3):** Basie 1939 (first; Columbia's The Essential Count Basie Vol. I, 3:00; March vs May conflict kept in the note); Reverent Juke (Jukin' around, 2:52); Le Dancing Pepa (2:40). Left out: Bay Big Band (no hit).
+- **1010 Bolero at the Savoy (2):** Krupa/Irene Daye 1938-12-01 (first; "Original", 2:43, the same length as the Brunswick side; the other Krupa hits are 1941-46 remakes); Basie/Helen Humes, dated by year only (MusicFactsDB sole source), from the Columbia, OKeh & Vocalion Sessions set ("78rpm Version", 3:00). The "first released 1990" in the table conflicts with that title, so no original release is given.
+- **1011 Splanky (4):** Basie 1957-10 (first; The Atomic Mr Basie, 3:37); The Real Group 1998 (3:47); Jumping Notes 2008 (Spotify: "The Jumping Notes", same album, 4:33); B# Big Band with Wycliffe Gordon 2019 (3:54). Left out: Burckhardt, Big Band Connection, George Gee (no hit).
+- **1012 Bourbon Street Parade (2):** Barbarin 1955-01-07 (first; original Atlantic album, 5:58); Louis Cottrell Trio 1961-01 (album Bourbon Street, 2:59). Left out: Wilbur de Paris (several hits, but the 1952 year is unconfirmed and the album is unknown); Dukes of Dixieland ("On Bourbon Street" not found; the hits are other albums); Pete Fountain (only compilation hits; he recorded it more than once).
+- **1013 Big John's Special (4):** Fletcher Henderson 1934-09-11 (first; Fletcher Henderson 1934, "Big John Special", 2:55); Goodman Carnegie Hall 1938-01-16 (3:44); Goodman Victor 1938-05-28 (Bumblebee Stomp (1937-1939), 3:16); Le Dancing Pepa (2:29). Left out: the Camel Caravan 1937 broadcast (no hit).
+- **1014 Who Walks In When I Walk Out (3):** Ray Noble/Al Bowlly 1934-02-01 (The HMV Sessions 1930-1934 Vol. 11, 3:07; MusicBrainz sole source, flagged); Ella Fitzgerald and Louis Armstrong 1951-11-23 (The Complete Decca Singles Vol. 4, 2:20); Le Dancing Pepa (3:17). Left out: the Elsie Carlisle first recording (no hit); Leon's Lone Star Cowboys (no hit); Bob Wills 1935 (Spotify has it, but the date rests on a search snippet with no citable page).
+- **1015 Blues in Hoss' Flat (5):** Basie 1958-03-04 (first; Chairman of the Board, 3:13); Ellington and Basie 1961-07-06 (First Time!, 3:12); Count Basie Orchestra 2005-10-28 (Basie Is Back, 4:54; MusicBrainz sole source); B# Big Band (3:11); Le Dancing Pepa (3:07). Left out: George Gee (no hit).
+- **1016 A Smooth One (4):** Goodman Sextet 1941-03-13 (first; Columbia Jazz, 3:16); Jack McDuff 1961-07-14 (original Prestige album, 10:47); Kenny Burrell 1966-12 (original Verve album, 4:02); Le Dancing Pepa (3:22). Left out: Hazy Osterwald (the only hit was Harry Skoler's 1996 tribute, a different band).

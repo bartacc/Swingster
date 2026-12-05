@@ -58,6 +58,7 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'a-smooth-one--benny-goodman-sextet-1941': 'Original 78 title spelled "A Smo-o-o-oth One".',
   'my-romance--jimmy-smith-1993': 'Japanese release (ザ・マスターII); title in katakana.',
   'a-child-is-born--jimmy-smith-1993': 'Japanese release (ザ・マスターII); title in katakana.',
   'stormy-monday-blues--jimmy-smith-1993': 'Japanese release (ザ・マスターII); title in katakana.',
