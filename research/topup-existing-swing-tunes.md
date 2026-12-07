@@ -146,3 +146,16 @@ Existing catalog has 2 recordings; research file lists Gibbs, Golden Gate 1925, 
 | Smoking Time Jazz Club (“The Charleston”) | New Orleans jazz band | released 2014 (SecondHandSongs snippet) | SecondHandSongs performance 1173217 (search snippet) | 2014 | I Need Someone Like You |  | New Orleans / hot jazz revival (modern) |
 
 Dated candidates: 10
+
+## Spotify matching (2026-12-07)
+
+All 69 lines searched; 36 recordings added to the tunes' existing `recordings` arrays; `tracks:verify` for the 8 ranks: 0 flags (KNOWN_OK for B# Big Band's "In A Mello Tone"). When Spotify's date was earlier than the notes, the row was dropped or reduced to a date both agree on (B# Big Band: 2019-12).
+
+- **92 (4):** Prestige Swing Festival 1961 (Jam Session in Swingville, 6:48); Ella 1969-05; Gatemouth Brown 1999; The Little Band 2017. Left out: Erskine Hawkins (Spotify has a Quintet on The Hawk Blows at Midnight, notes a Sextet); McCoy Tyner (Spotify 1989-08, notes 1989-11).
+- **110 (5):** Ray Conniff 1962; Sinatra 1984; Lyle Lovett 1994; Joey DeFrancesco 1999-01-24; Robbie Williams 2001. Left out: Turk Murphy, Lotte Lenya 1955, Dick Hyman 1956 (only an unrelated compilation), Ladd McIntosh (no hit).
+- **140 (8):** Basie 1959-05-31; Hawkins/Lockjaw 1960-12-30; Gonsalves 1970; Buddy Rich 1971-12; Milt Jackson 1983; Bill Harris 1957; Tony Bennett 1999; B# Big Band 2019-12. Left out: Art Pepper (only bonus takes from other sessions); Harry James 1964, Marcus Roberts, Wilber/Hyman, Rugcutter (no hit).
+- **161 (9):** Foresythe/Young 1938-06; Ventura 1949-12-28; Nina Simone 1957-12; Terry/Brookmeyer 1966; Dee Dee Bridgewater 1996; Joe Jackson 2012; Annie Lennox 2014; Swing Sling Brass 2015; The Little Band 2017. Left out: Ellington Brunswick 1930-12-10 and Victor 1932-02-03 (hits can't be tied to those takes); Mercer Ellington (hit looks like his 1958 Stepping Into Swing Society, notes 1959); Pete Fountain (medley only); Singers Unlimited (notes say 1980, but A Special Blend is dated 1976 elsewhere); Mulgrew Miller/NHØP (only a different 2020 album); Georgie Auld (no hit).
+- **369 (4):** Ellington Capitol 1954-01-17 (Best Of, 4:33 vs 4:30); Harry James 1960; Weather Report 1980-07; Richard Thompson 1981. Left out: Harlem Footwarmers OKeh (date rests on one DAHR snippet, 1931-01-08, and would predate the catalog's first recording; not applied until confirmed); Red Nichols (only a radio-broadcast hit); Swingville All-Stars (no hit).
+- **738 (1):** The Little Band 2017. Left out: Hodges 1951 Norgran (hits can't be tied to it); Antolini (no hit).
+- **949 (3):** The Four Blues 1940-12-04; Oscar Peterson 1955-12-27; Tommy Dorsey Orchestra/Covington 1958-05-26. Left out: Sonny Burke, Bobby Byrne (no hit).
+- **988 (2):** Willie "The Lion" Smith 1949-12-24 (track title carries the date); Bert Weedon 1961. Left out: Selvin and Isham Jones ("The Original Charleston": not certain it is the same song); The Ambassadors 1923 (no hit; possible earlier first, unverified); Perry Bradford ("Charleston, South Carolina", single snippet); James P. Johnson (hits are later performances); Kai Winding, Dick Hyman, Smoking Time Jazz Club (no matching hit).
