@@ -1,0 +1,18 @@
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+(node:6479) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ok     dont-worry-bout-that-mule--louis-jordan-and-his-tympany-1945 Don't Worry 'Bout That Mule | Louis Jordan & His Tympany Five | Let The Good Times Roll: The Anthology 1938 - 1953 (1999-02-23)
+ok     stone-cold-dead-in-the-market--wilmoth-houdini-1939 He Had It Coming | Wilmoth Houdini | Rum and Coca-Cola (2011-09-01)
+ok     stone-cold-dead-in-the-market--ella-fitzgerald-and-louis-jordan-1945 Stone Cold Dead In The Market | Ella Fitzgerald, Louis Jordan & His Tympany Five | The Complete Decca Singles Vol. 3: 1942-1949 (2017-04-14)
+ok     aint-that-just-like-a-woman--louis-jordan-and-his-tympany-1946 Ain't That Just Like A Woman | Louis Jordan & His Tympany Five | Let The Good Times Roll: The Anthology 1938 - 1953 (1999-02-23)
+ok     aint-that-just-like-a-woman--pat-flowers-and-his-rhythm-1946 Ain't That Just Like A Woman (07-15-46) | Pat Flowers | Complete Jazz Series 1945 - 1947 (2008-12-22)
+ok     texas-and-pacific--louis-jordan-and-his-tympany-1946 Texas And Pacific | Louis Jordan & His Tympany Five | Let The Good Times Roll: The Anthology 1938 - 1953 (1999-02-23)
+ok     run-joe--louis-jordan-and-his-tympany-1947 Run Joe | Louis Jordan & His Tympany Five | The Best Of Louis Jordan (1975-01-01)
+ok     run-joe--chuck-brown-and-the-soul-1986     Run Joe - Live | Chuck Brown and the Soul Searchers | Go Go Swing (Live) (1986-01-01)
+ok     blue-light-boogie--louis-jordan-and-his-tympany-1950 Blue Light Boogie - Pts. 1 & 2 | Louis Jordan & His Tympany Five | Let The Good Times Roll: The Anthology 1938 - 1953 (1999-02-23)
+ok     blue-light-boogie--taj-mahal-1993          Blue Light Boogie | Taj Mahal | Dancing The Blues (1993-09-14)
+ok     tippin-in--erskine-hawkins-and-his-orchestra-1945 Tippin' In | Erskine Hawkins & His Orchestra | The Original Tuxedo Junction (1989-03-01)
+ok     who-threw-the-whiskey-in-the-well--lucky-millinder-and-his-orchestra-1944 Who Threw the Whiskey in the Well | Lucky Millinder & His Orchestra, Wynonie Harris | Here Comes the Blues (Original Recordings 1944 - 1945) (2012-01-01)
+
+0 recording(s) need attention.

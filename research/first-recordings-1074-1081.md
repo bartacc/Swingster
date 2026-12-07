@@ -158,3 +158,16 @@ Dated candidates: 3 (fewer than 8: the tune has few later versions; Randy Brooks
 | Louis Prima | | released 1945 | 45worlds Majestic 7151, Aug 1945 (snippet) https://mail.45worlds.com/78rpm/record/7151us ; a track list gives c. May 1945, no session date | Majestic 7151 (78), 1945 | Louis Prima: Complete Jazz Series 1945 |  | Swing novelty |
 
 Dated candidates: 3 (fewer than 8: few other versions found; Champion Jack Dupree and Falty and the Defects have no date, and Bull Moose Jackson's answer song is a different song)
+
+## Spotify matching (2026-12-07)
+
+12 recordings matched from 20 search queries. Picks per tune are the row numbers of the pending tables above; rows not listed were left out.
+
+- 1074 Don't Worry 'bout That Mule: 01 (first).
+- 1075 Stone Cold Dead in the Market: 01 (first, as "He Had It Coming"), 02. Out: 03 (no hit); 04 Maya Angelou (Spotify dates Miss Calypso August 1956, before the notes' November 1956 session).
+- 1076 Ain't That Just Like a Woman: 01 (first), 02. Out: 03 Fats Domino (tracks of 2:22 and 2:42; can't tell which is the 1961 record); 04 (no hit).
+- 1077 Texas and Pacific: 01 (first). The hit runs 3:06 against the notes' 3:12.
+- 1078 Run Joe: 01 (first), 02.
+- 1079 Blue Light Boogie: 01 (first), 02. 02 Taj Mahal is dated from Dancing the Blues (1993), where Spotify also has the track.
+- 1080 Tippin' In: 01 (first). Out: 02, 03 (no hit).
+- 1081 Who Threw the Whiskey in the Well: 02. Out: 01 Freddie Fisher (first; no hit), 03 (no hit).

@@ -10,7 +10,7 @@
 //   database only, the firstRecording note says so.
 // - Rank 1075 first recorded as He Had It Coming by its composer Wilmoth Houdini (1939), and rank 1081 was
 //   first recorded by Freddie Fisher in 1941, both earlier than the hit versions.
-// - Spotify matching is pending: every tune still has `recordings: []`.
+// - Spotify matched 2026-12-07: 12 recordings; see the research note's "Spotify matching" section.
 
 import type { Song } from '../catalog.ts';
 
@@ -42,7 +42,21 @@ export const songs: Song[] = [
       { label: 'DAHR: Decca matrix 72982, Louis Jordan (seen through search results)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000301199' },
       { label: 'Wikipedia: Louis Jordan discography', url: 'https://en.wikipedia.org/wiki/Louis_Jordan_discography' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'dont-worry-bout-that-mule--louis-jordan-and-his-tympany-1945',
+        spotifyId: '5JGdHo4Fbs3FlExpgX2Wk6',
+        performer: 'Louis Jordan and His Tympany Five',
+        personnel: 'Louis Jordan alto saxophone and vocal',
+        recorded: '1945-07-18',
+        originalRelease: 'Decca 18734 (78), Dec 1945',
+        genre: 'Jump blues',
+        style: 'Jump blues',
+        isFirstRecording: true,
+        note: 'From Let The Good Times Roll: The Anthology 1938 - 1953; 2:09.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000301199', 'https://en.wikipedia.org/wiki/Louis_Jordan_discography'],
+      },
+    ],
   },
   // ───────────────────────────── 1075. Stone Cold Dead in the Market ─────────────────────────────
   {
@@ -73,7 +87,32 @@ export const songs: Song[] = [
       { label: 'DAHR: Victor matrix D6VB-2088, Billy May Orchestra and Four King Sisters (seen through search results)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/300007198' },
       { label: 'Wikipedia: Miss Calypso', url: 'https://en.wikipedia.org/wiki/Miss_Calypso' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'stone-cold-dead-in-the-market--wilmoth-houdini-1939',
+        spotifyId: '6FlDdXOEaLVpxQkC5hFLEj',
+        performer: 'Wilmoth Houdini',
+        recorded: '1939',
+        originalRelease: 'Decca (78), 1939',
+        genre: 'Other',
+        style: 'Calypso',
+        isFirstRecording: true,
+        note: 'Recorded as “He Had It Coming”, the same calypso later sung as “Stone Cold Dead in the Market”; session probably 11 September 1939 (inferred, not confirmed). From Rum and Coca-Cola; 2:49.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000294641', 'https://time.com/archive/6866687/music-king-of-calypso'],
+      },
+      {
+        id: 'stone-cold-dead-in-the-market--ella-fitzgerald-and-louis-jordan-1945',
+        spotifyId: '4pwjIkv6CobZcSC5QCgseo',
+        performer: 'Ella Fitzgerald and Louis Jordan and His Tympany Five',
+        personnel: 'Ella Fitzgerald vocal; Louis Jordan vocal',
+        recorded: '1945-10',
+        originalRelease: 'Decca 23546 (78), 1946',
+        genre: 'Jump blues',
+        style: 'Jump blues',
+        note: 'Session 8 October 1945 per DAHR, 9 October per Wikipedia. From The Complete Decca Singles Vol. 3: 1942-1949; 2:41.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000301290', 'https://en.wikipedia.org/wiki/Louis_Jordan_discography'],
+      },
+    ],
   },
   // ───────────────────────────── 1076. Ain't That Just Like a Woman ─────────────────────────────
   {
@@ -103,7 +142,33 @@ export const songs: Song[] = [
       { label: 'DAHR: Victor matrix D6VB-2481, Pat Flowers (seen through search results)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/300007418' },
       { label: 'Wikipedia: Let the Good Times Roll (B.B. King album)', url: 'https://en.wikipedia.org/wiki/Let_the_Good_Times_Roll_(album)' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'aint-that-just-like-a-woman--louis-jordan-and-his-tympany-1946',
+        spotifyId: '42Eu1Y3K18KWSGi0XOAdeK',
+        performer: 'Louis Jordan and His Tympany Five',
+        personnel: 'Louis Jordan vocal and alto saxophone; Carl Hogan guitar',
+        recorded: '1946-01-23',
+        originalRelease: 'Decca 23669 (78), 1946',
+        genre: 'Jump blues',
+        style: 'Jump blues',
+        isFirstRecording: true,
+        note: 'From Let The Good Times Roll: The Anthology 1938 - 1953; 2:52.',
+        sources: ['https://en.wikipedia.org/wiki/Ain%27t_That_Just_Like_a_Woman_(They%27ll_Do_It_Every_Time)', 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000301523'],
+      },
+      {
+        id: 'aint-that-just-like-a-woman--pat-flowers-and-his-rhythm-1946',
+        spotifyId: '4yR5m9mjFV4ZeQV018Xoe2',
+        performer: 'Pat Flowers and His Rhythm',
+        personnel: 'Pat Flowers piano and vocal; Herman Autrey trumpet; Slick Jones drums; Gene Sedric saxophone (DAHR)',
+        recorded: '1946-07-15',
+        originalRelease: 'Victor 20-1980 (78), 1946-09-30',
+        genre: 'Swing',
+        style: 'Jump blues / stride piano',
+        note: 'From Complete Jazz Series 1945 - 1947; 3:01.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/300007418'],
+      },
+    ],
   },
   // ───────────────────────────── 1077. Texas and Pacific ─────────────────────────────
   {
@@ -132,7 +197,21 @@ export const songs: Song[] = [
       { label: 'DAHR: Decca matrix 73717, Louis Jordan (seen through search results)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000301934' },
       { label: 'Wikipedia: Louis Jordan discography', url: 'https://en.wikipedia.org/wiki/Louis_Jordan_discography' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'texas-and-pacific--louis-jordan-and-his-tympany-1946',
+        spotifyId: '6vyfWMbYOFgXkflo0AbXVq',
+        performer: 'Louis Jordan and His Tympany Five',
+        personnel: 'Louis Jordan alto saxophone and vocal; Aaron Izenhall trumpet; James Wright tenor saxophone; Wild Bill Davis piano; Carl Hogan guitar; Jesse Simpkins bass; Joe Morris drums (DAHR)',
+        recorded: '1946-10-10',
+        originalRelease: 'Decca 23810 (78), 1947',
+        genre: 'Jump blues',
+        style: 'Jump blues',
+        isFirstRecording: true,
+        note: 'From Let The Good Times Roll: The Anthology 1938 - 1953; 3:06.',
+        sources: ['https://en.wikipedia.org/wiki/Louis_Jordan_discography', 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000301934'],
+      },
+    ],
   },
   // ───────────────────────────── 1078. Run Joe ─────────────────────────────
   {
@@ -160,7 +239,34 @@ export const songs: Song[] = [
       { label: 'DAHR: Decca matrix 73886, Louis Jordan (seen through search results)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000302103' },
       { label: 'Wikipedia: Go Go Swing Live', url: 'https://en.wikipedia.org/wiki/Go_Go_Swing_Live' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'run-joe--louis-jordan-and-his-tympany-1947',
+        spotifyId: '4ubIWH3VVH7Ybi10oOZJSS',
+        performer: 'Louis Jordan and His Tympany Five',
+        personnel: 'Louis Jordan vocal and alto saxophone; Calypso Boys maracas and claves',
+        recorded: '1947-04-23',
+        originalRelease: 'Decca 24448 (78), 1948',
+        genre: 'Jump blues',
+        style: 'Jump blues / calypso',
+        isFirstRecording: true,
+        note: 'From The Best Of Louis Jordan; 3:25.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000302103'],
+      },
+      {
+        id: 'run-joe--chuck-brown-and-the-soul-1986',
+        spotifyId: '5rTF4zjVSNVHIij8NS3IbW',
+        performer: 'Chuck Brown and the Soul Searchers',
+        personnel: 'Chuck Brown vocal and guitar; Ricardo Wellman drums; Rowland Smith congas; Glenn Ellis bass; Curtis Johnson keyboards; Leroy Fleming tenor saxophone',
+        recorded: '1986',
+        dateIsRelease: true,
+        originalRelease: 'Future Sound, Go Go Swing Live, 1986',
+        genre: 'Other',
+        style: 'Go-go',
+        note: 'Live. No session date found; original release 1986. From Go Go Swing (Live); 8:54.',
+        sources: ['https://en.wikipedia.org/wiki/Go_Go_Swing_Live'],
+      },
+    ],
   },
   // ───────────────────────────── 1079. Blue Light Boogie ─────────────────────────────
   {
@@ -190,7 +296,34 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Louis Jordan discography', url: 'https://en.wikipedia.org/wiki/Louis_Jordan_discography' },
       { label: 'Taj Mahal: Blue Light Boogie (1999)', url: 'https://tajblues.com/discography/blue-light-boogie' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'blue-light-boogie--louis-jordan-and-his-tympany-1950',
+        spotifyId: '60emakxnA5wHFDPGQoZRbF',
+        performer: 'Louis Jordan and His Tympany Five',
+        personnel: 'Louis Jordan',
+        recorded: '1950-06',
+        originalRelease: 'Decca 27114 (78), 1950',
+        genre: 'Jump blues',
+        style: 'Jump blues',
+        isFirstRecording: true,
+        note: 'Session 26 June 1950 per DAHR, 25 June per Wikipedia; issued in two parts on Decca 27114. From Let the Good Times Roll: The Anthology 1938-1953; 5:33.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000304759', 'https://en.wikipedia.org/wiki/Blue_Light_Boogie_(song)'],
+      },
+      {
+        id: 'blue-light-boogie--taj-mahal-1993',
+        spotifyId: '52EqqAYTvvBuf1Bct4s6nB',
+        performer: 'Taj Mahal',
+        personnel: 'Ian McLagan piano (radioswissjazz snippet)',
+        recorded: '1993',
+        dateIsRelease: true,
+        originalRelease: 'Private Music, Blue Light Boogie compilation, 1999',
+        genre: 'Rhythm and blues',
+        style: 'Blues',
+        note: 'No session date found; original release 1993. From Dancing The Blues; 4:04.',
+        sources: ['https://tajblues.com/discography/blue-light-boogie', 'https://en.wikipedia.org/wiki/Blue_Light_Boogie_(album)'],
+      },
+    ],
   },
   // ───────────────────────────── 1080. Tippin' In ─────────────────────────────
   {
@@ -220,7 +353,21 @@ export const songs: Song[] = [
       { label: 'DAHR: Victor 20-1639', url: 'https://adp.library.ucsb.edu/index.php/objects/refer/16071' },
       { label: 'DAHR: Decca matrix 109337, Erskine Hawkins Sextet (seen through search results)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000327639' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'tippin-in--erskine-hawkins-and-his-orchestra-1945',
+        spotifyId: '7EMKHtyQtDKDXyt3VuxiBR',
+        performer: 'Erskine Hawkins and His Orchestra',
+        personnel: 'Erskine Hawkins trumpet and leader; Bobby Smith alto saxophone',
+        recorded: '1945-01-10',
+        originalRelease: 'Victor 20-1639 (78), 1945',
+        genre: 'Swing',
+        style: 'Swing / jump instrumental',
+        isFirstRecording: true,
+        note: 'From The Original Tuxedo Junction; 3:20.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/300002231'],
+      },
+    ],
   },
   // ───────────────────────────── 1081. Who Threw the Whiskey in the Well ─────────────────────────────
   {
@@ -250,6 +397,19 @@ export const songs: Song[] = [
       { label: 'DAHR: Decca 4326, Freddie Fisher (seen through search results)', url: 'https://adp.library.ucsb.edu/index.php/objects/refer/313276' },
       { label: '45worlds: Majestic 7151, Louis Prima (seen through search results)', url: 'https://mail.45worlds.com/78rpm/record/7151us' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'who-threw-the-whiskey-in-the-well--lucky-millinder-and-his-orchestra-1944',
+        spotifyId: '6aL5AMjBIpYTxLuFsHbSVZ',
+        performer: 'Lucky Millinder and His Orchestra',
+        personnel: 'Wynonie Harris vocal',
+        recorded: '1944-05-25',
+        originalRelease: 'Decca 18674 (78), 1945',
+        genre: 'Jump blues',
+        style: 'Jump blues',
+        note: 'From Here Comes the Blues (Original Recordings 1944 - 1945); 3:02.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000300397'],
+      },
+    ],
   },
 ];
