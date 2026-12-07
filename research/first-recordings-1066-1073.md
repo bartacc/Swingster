@@ -173,3 +173,16 @@ Dated candidates: 1 (fewer than 8: no further versions with a sourced date turne
 | Louis Armstrong and His All-Stars (live, Crescendo Club) | Louis Armstrong trumpet and vocal, All-Stars | 1955-01-21 | DAHR Decca matrix 88072 (snippet) https://adp.library.ucsb.edu/index.php/matrix/refer/2000316289 | Decca, The California Concerts (LP set), 1955 | The California Concerts (Live) |  | Dixieland-swing live |
 
 Dated candidates: 2 (fewer than 8: no further versions with a sourced date turned up in the searches)
+
+## Spotify matching (2026-12-07)
+
+24 recordings matched from 35 search queries. Picks per tune are the row numbers of the pending tables above; rows not listed were left out.
+
+- 1066 When My Man Comes Home: 01 (first), 02.
+- 1067 Into Each Life Some Rain Must Fall: 01 (first), 03, 04, 05. Out: 02 Teresa Brewer (the hits are on the later album Time for Teresa, not the 1953 Coral single); 06 Cliff Richard (Spotify dates Finders Keepers 1966, the notes 1965; left out until checked); 07 Smokey Robinson ("Into Each Rain Some Life Must Fall" is his own, different song); 08 (no hit).
+- 1068 Gotta Be This or That: 01 (first), 02, 04. Out: 03 (no hit).
+- 1069 Ac-Cent-Tchu-Ate the Positive: 02, 03, 05, 06, 07, 10. Out: 01 Johnny Mercer (first; no hit); 04 Louis Armstrong (unissued live recording, source unverified); 08, 09 (no hit). 06 and 07 are dated to the release year, because the notes give only the album's session range.
+- 1070 The Frim Fram Sauce: 01 (first), 02, 05, 06. Out: 03 Bob Haggart (the only hit is the Ella and Louis record, on which Haggart led the band; it is row 02); 04 Buddy Rich (the hit is on a 2020 compilation, not clearly the 1991 live album).
+- 1071 What's the Use of Getting Sober: 01 (first), 02.
+- 1072 Ration Blues: 01 (first). All three hits run 3:08–3:10 against the notes' 3:04.
+- 1073 Mop! Mop!: 01 (first), 02.

@@ -64,6 +64,8 @@ const KNOWN_OK = {
   'i-wanna-be-loved-by-you--sinead-o-connor-1992': 'Spotify and the album title it "I Want to Be Loved by You".',
   'the-music-goes-round-and-around--danny-kaye-and-susan-gordon-1959': 'The film soundtrack titles it "The Music Goes \'Round and \'Round".',
   'you-cant-stop-me-from-dreaming--dick-powell-1937': 'Spotify spells it "Dreamin\'".',
+  'ac-cent-tchu-ate-the-positive--artie-shaw-and-his-orchestra-1944': 'Spotify spells it "Accentuate the Positive".',
+  'ac-cent-tchu-ate-the-positive--perry-como-1958': 'Spotify spells it "Accentuate the Positive".',
   'all-that-meat-and-no-potatoes--papa-bue-s-viking-jazzband-1977': 'Spotify misspells the track title "All The Meat"; the album title is correct.',
   'my-romance--jimmy-smith-1993': 'Japanese release (ザ・マスターII); title in katakana.',
   'a-child-is-born--jimmy-smith-1993': 'Japanese release (ザ・マスターII); title in katakana.',

@@ -1,0 +1,30 @@
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+(node:5732) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ok     when-my-man-comes-home--buddy-johnson-and-his-orchestra-1942 When My Man Comes Home | Buddy Johnson, Ella Johnson | With Buddy Johnson (2023-08-18)
+ok     when-my-man-comes-home--etta-jones-with-houston-person-1998 When My Man Comes Home | Etta Jones, Houston Person | My Buddy: Etta Jones Sings the Songs of Buddy Johnson (1998-05-15)
+ok     into-each-life-some-rain-must-fall--the-ink-spots-with-ella-1944 Into Each Life Some Rain Must Fall | The Ink Spots and Ella Fitzgerald | The Best and the Greatest Duets Vol.3 (2010-08-02)
+ok     into-each-life-some-rain-must-fall--frankie-avalon-1959 Into Each Life Some Rain Must Fall | Frankie Avalon | The Young Frankie Avalon (2000-01-01)
+ok     into-each-life-some-rain-must-fall--kay-starr-1960 Into Each Life Some Rain Must Fall | Kay Starr | Losers, Weepers (1960-01-01)
+ok     into-each-life-some-rain-must-fall--ella-fitzgerald-with-count-basie-1963 Into Each Life Some Rain Must Fall | Ella Fitzgerald, Count Basie | Ella And Basie (1963-09)
+ok     gotta-be-this-or-that--benny-goodman-and-his-orchestra-1945 Gotta Be This or That | Benny Goodman | Benny Goodman & His Great Vocalists (1995-05-08)
+ok     gotta-be-this-or-that--glen-gray-and-the-casa-1945 Gotta Be This Or That | Glen Gray & The Casa Loma Orchestra | Glen Gray's Casa Loma Orchestra (2021-09-03)
+ok     gotta-be-this-or-that--ella-fitzgerald-with-marty-paich-1958 Gotta Be This Or That | Ella Fitzgerald | Ella Swings Lightly (Expanded Edition) (1958-12-01)
+CHECK  ac-cent-tchu-ate-the-positive--artie-shaw-and-his-orchestra-1944 Accentuate The Positive | Artie Shaw | Artie Shaw - 89 Greatest Jazz Hits (2015-04-21)  <-- title "Accentuate The Positive"
+ok     ac-cent-tchu-ate-the-positive--bing-crosby-and-the-andrews-1944 Ac-Cent-Tchu-Ate The Positive - Single Version | Bing Crosby, The Andrews Sisters, Vic Schoen & His Orchestra | Bing: His Legendary Years 1931-1957 (1993-01-01)
+CHECK  ac-cent-tchu-ate-the-positive--perry-como-1958 Accentuate the Positive | Perry Como | Saturday Night with Mr. C. (1958-03-01)  <-- title "Accentuate the Positive"
+ok     ac-cent-tchu-ate-the-positive--ella-fitzgerald-with-billy-may-1961 Ac-Cent-Tchu-Ate The Positive | Ella Fitzgerald | Ella Fitzgerald Sings The Harold Arlen Song Book (1961-04-01)
+ok     ac-cent-tchu-ate-the-positive--aretha-franklin-1962 Ac-Cent-Tchu-Ate the Positive | Aretha Franklin | The Electrifying Aretha Franklin (Expanded Edition) (1962-03-19)
+ok     ac-cent-tchu-ate-the-positive--paul-mccartney-2012 Ac-Cent-Tchu-Ate The Positive | Paul McCartney | Kisses On The Bottom (2012-01-01)
+ok     the-frim-fram-sauce--the-king-cole-trio-1945 The Frim Fram Sauce | Nat King Cole Trio | The Complete Capitol Recordings Of The Nat King Cole Trio (1993-01-01)
+ok     the-frim-fram-sauce--ella-fitzgerald-and-louis-armstrong-1946 The Frim Fram Sauce | Louis Armstrong, Ella Fitzgerald | The Decca Singles 1935-1946 (2017-08-04)
+ok     the-frim-fram-sauce--diana-krall-1993      Frim Fram Sauce - Remastered | Diana Krall | Stepping Out (Remastered) (2016-05-06)
+ok     the-frim-fram-sauce--diana-krall-1995      Frim Fram Sauce | Diana Krall | All For You (A Dedication To The Nat King Cole Trio) (1996-03-12)
+ok     whats-the-use-of-getting-sober--louis-jordan-and-his-tympany-1942 What's The Use Of Getting Sober (When You're Gonna Get Drunk Again) | Louis Jordan & His Tympany Five | The Complete Decca Recordings 1942-1944 (2026-11-27)
+ok     whats-the-use-of-getting-sober--joe-jackson-1981 What's The Use Of Getting Sober (When You're Gonna Get Drunk Again) - Remastered 1999 | Joe Jackson | Joe Jackson's Jumpin' Jive (Remastered 1999) (1981-06-19)
+ok     ration-blues--louis-jordan-and-his-tympany-1943 Ration Blues | Louis Jordan & His Tympany Five | Let The Good Times Roll: The Anthology 1938 - 1953 (1999-02-23)
+ok     mop-mop--louis-jordan-and-his-tympany-1944 Mop! Mop! | Louis Jordan & His Tympany Five | Disc B: 1941-1944 (2001)
+ok     mop-mop--louis-armstrong-and-his-all-1955  Mop! Mop! - Live (1955 Crescendo Club) | Louis Armstrong | The California Concerts (1992-01-01)
+
+2 recording(s) need attention.
