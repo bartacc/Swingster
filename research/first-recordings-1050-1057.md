@@ -211,3 +211,19 @@ Dated candidates: 9
 | Asleep at the Wheel |  | released 1990 | Wikipedia (Keepin' Me Up Nights, 1990) https://en.wikipedia.org/wiki/Beat_Me_Daddy,_Eight_to_the_Bar | Keepin' Me Up Nights (album), 1990 | Asleep at the Wheel: Keepin' Me Up Nights |  | Western swing revival |
 
 Dated candidates: 8
+
+## Spotify matching (2026-12-07)
+
+44 recordings matched from 73 search queries. Picks per tune are the row numbers of the pending tables above; rows not listed were left out.
+
+- 1050 The Music Goes 'Round and Around: 03, 04, 06. Out: 01 Riley-Farley (first), 02, 05 (no hit); 07 Ella Fitzgerald (the hits are her 1939 band version, 2:23, not the 1961 album).
+- 1051 You Can't Stop Me from Dreaming: 02, 03, 04, 05. Out: 01 Guy Lombardo (first; hits sit on later compilations and Lombardo re-recorded his repertoire).
+- 1052 Carelessly: 01 (first), 02.
+- 1053 Big Noise from Winnetka: 05, 06, 07, 11. Out: 01, 02, 04 Bob Crosby / Bob-Cats (1938, 1940 and 1956 versions all on compilations with 2:32–2:48 tracks; can't be told apart); 03 Lawson-Haggart (hits are a 1954 concert and the later World's Greatest Jazz Band); 08 Cozy Cole (only a later Alan Hartwell band remake); 09 Chico Hamilton (The Dealer is usually dated 1966, not 1965; left out until checked); 10 Bette Midler (only the 6:55 extended mix); 12 Kyle Eastwood (Spotify dates Paris Blue 2004-11-08, before the notes' 2005); 13 (no hit).
+- 1054 Yes, Indeed!: 01 (first), 02, 03, 04, 07, 08, 09, 10, 11, 13, 17, 18. Out: 05 Della Reese (only 1965 live tracks); 06 Bill Haley (no hit clearly from 1954); 12 Julie London (Spotify has it on Send for Me, 1961, not the 1960 release of the notes); 14 Pete Fountain (only on compilations, no date); 15, 16 (no hit). 02 is the 3:34 track credited to Tommy Dorsey, Sy Oliver and Jo Stafford.
+- 1055 (I've Got a Gal In) Kalamazoo: 01 (first), 02, 03, 05, 07, 08, 11. Out: 04, 06 (no hit); 09 Syd Lawrence (4:14 track on a 1989 tribute album, not clearly the 1970 record); 10 Chas and Dave (only a medley and a 1:00 snippet).
+- 1056 Don't Sit Under the Apple Tree: 01 (first), 05, 06, 08. Out: 02 Bob Crosby (3:08 and 2:36 tracks; can't tell which is 1942); 03, 04, 07, 09 (no hit).
+- 1057 Beat Me Daddy, Eight to the Bar: all eight rows, 01 (first) to 08.
+
+Open question, not applied:
+- Kalamazoo: the notes date Benny Goodman's Columbia session with Dick Haymes to 14 May 1942, six days before Glenn Miller's 20 May. If Goodman's side was issued in 1942, it is the first recording; check DAHR.
