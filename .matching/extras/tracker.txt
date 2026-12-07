@@ -32,3 +32,4 @@ Standing rules (from the user's local memory): subagents always model sonnet; on
 2026-12-07 top-up research done: 69 candidates (92:6 110:9 140:13 161:16 369:7 738:3 949:5 988:10). Possible earlier firsts unapplied: Rockin' in Rhythm Harlem Footwarmers 1931-01-08 (DAHR snippet); Charleston Ambassadors 1923 (unverified). Search started.
 2026-12-07 top-up matched: 36 recordings (92:4 110:5 140:8 161:9 369:4 738:1 949:3 988:2), verify 0 flags. Open: Rockin' in Rhythm Harlem Footwarmers OKeh possible earlier first (one DAHR snippet). Next: chart tunes #1034+.
 2026-12-07 chart tunes numbered #1034-#1136 in .matching/extras/chart-tunes.tsv (proposals table order). Batch 1034-1041 research next.
+2026-12-07 research 1034-1041 done: 88 query lines (Baby Face 11, Top of the World 14, Ida 10 (first Earl Fuller 1917 year-only, weak), Shadow 12, Clover 11, California 11, Hannah 11, Susie 8). Search started.
