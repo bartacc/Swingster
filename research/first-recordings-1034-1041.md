@@ -226,3 +226,20 @@ Dated candidates: 11
 | Dean Martin |  | released 1966-04 | SecondHandSongs listing (April 1966, search snippet) ; Wikipedia https://en.wikipedia.org/wiki/If_You_Knew_Susie | The Silencers soundtrack (1966) | The Silencers (soundtrack) / The Gold Collection | 1:56 | Vocal with orchestra (film) |
 
 Dated candidates: 8
+
+## Spotify matching (2026-12-07)
+
+61 recordings matched from 88 search queries. Picks per tune are the row numbers of the pending tables above; rows not listed were left out.
+
+- 1034 Baby Face: 01, 02, 04, 05, 06, 07, 08, 09, 10. Out: 03 (no hit); 11 (only a 3:15 edit; the single runs 3:34).
+- 1035 I'm Sitting on Top of the World: 02, 06, 07, 08, 09, 10, 11, 14. Out: 01 Art Gillham (first; no hit), 03, 04 (no hit); 05 Jolson (he re-recorded it for Decca in the 1940s and the hit gives no date or length to tell which take); 12 (no hit); 13 (only 2020 and later re-recordings).
+- 1036 Ida! Sweet as Apple Cider: 02, 03, 04, 05, 07, 08, 09, 10. Out: 01 Earl Fuller (first; no hit); 06 Bing Crosby (no hit).
+- 1037 Me and My Shadow: 01 (first), 03, 05, 07, 09, 10, 11, 12. Out: 02, 06, 08 (no hit); 04 Eddie Peabody (only 1:44–1:46 tracks on later LP compilations; Peabody re-recorded his repertoire). 07 Judy Garland: Spotify has it on Alone (Capitol, 1957), not The One & Only; the date stays 1957.
+- 1038 I'm Looking Over a Four Leaf Clover: 02, 03, 10, 11. Out: 01 Nick Lucas (first; hits are 2:47 and 1:39 on late compilations, no length to compare); 04, 05, 07, 08 (no hit); 06 Art Mooney (hit 2:39 on a 1955 release vs 2:26); 09 Johnny Maddox (2:26 vs 2:12). 11 Homer and Jethro: Spotify dates the album 1962-01-01, before MusicBrainz's 19 November 1962, so only the year is kept.
+- 1039 California, Here I Come: 01 (first), 02, 04, 05, 06, 07, 08, 09, 10, 11. Out: 03 (no hit). 06 Freddy Cannon is dated from The Explosive! Freddy Cannon (1960), the release Spotify carries.
+- 1040 Hard-Hearted Hannah: 02, 03, 05, 06, 07, 08, 09, 10, 11. Out: 01 Fletcher Henderson (first; the hits run 2:49 and 3:02 against 3:04, and Henderson cut the tune for several labels in 1924); 04 Paul Whiteman (no hit).
+- 1041 If You Knew Susie: 01 (first), 02, 03, 06, 07. Out: 04, 05 (no hit); 08 Dean Martin (2:14 vs 1:56).
+
+Open questions, not applied:
+- Hard-Hearted Hannah: Spotify lists singles by Vernon Dalhart (dated 1924-04-16), Cliff Edwards (1924-07-02) and the Little Ramblers (1924-02-19), all before Fletcher Henderson's 15 July 1924 session. Spotify dates for 78s are unreliable, but Dalhart and Edwards may have recorded the song earlier than Henderson; DAHR should be checked.
+- Ida! Sweet as Apple Cider: the first recording (Earl Fuller, 1917) rests on a year in a DAHR snippet, and the song dates from 1903; Spotify also carries a 1924 record by The Ambassadors. An earlier recording is likely.
