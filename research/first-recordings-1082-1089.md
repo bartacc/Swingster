@@ -182,3 +182,16 @@ Dated candidates: 15 (Charlie Rich's RCA version is dated 1964 by Wikipedia and 
 | Sonny Thompson with the Sharps and Flats (**first**) | Sonny Thompson piano, Arvid Garrett guitar, Leroy Morrison bass, Red Cooper drums, Eddie Chamblee tenor saxophone (Part 2) | 1947-11-05 (Part 1, c.) / 1947-11-27 (Part 2, c.) | Miracle Records discography https://campber.people.clemson.edu/miracle.html | Miracle 126 (78), c. Mar 1948 | Sonny Thompson: Long Gone / Miracle and King compilations |  | Blues instrumental |
 
 Dated candidates: 1 (Fewer than 8: an instrumental hit with no dated cover found (searches for covers by Chamblee, Prysock, Jimmy Smith and others turned up nothing))
+
+## Spotify matching (2026-12-07)
+
+27 recordings matched from 44 search queries. Picks per tune are the row numbers of the pending tables above; rows not listed were left out.
+
+- 1082 Somebody's Gotta Go: 01 (first), 02, 04. Out: 03 Cherry Red (hit 2:48 against 3:03). 01 is the 3:16 track (Bebop Story, Vol. 6); a 2:56 track on another compilation was not used.
+- 1083 I Wonder: 05, 06, 07, 08, 09, 10. Out: 01, 02 Cecil Gant (first; Spotify's 2:44 track can't be tied to either the Bronze original or the Gilt-Edge remake); 03 Louis Armstrong (only a 1955 remake); 04 Roosevelt Sykes (Spotify has two different 1940s recordings of his; not clear which is the 1945 Victor).
+- 1084 Old Maid Boogie: 01 (first), 02, 03.
+- 1085 Snatch and Grab It: 01 (first). Out: 02, 03, 04 (no hit); 05 Fia Sco (Spotify's album is 2015, the notes 2014).
+- 1086 King Size Papa: 01 (first). Out: 02 Dana Gillespie (the hit is a 1996 album, the notes 1982).
+- 1087 I Love You Yes I Do: 01 (first), 03. Out: 02 (1961 remake can't be told from other compilation tracks); 04 (no hit for the live medley). 03 is dated to the 1961 release, as the session date comes from one snippet.
+- 1088 Tomorrow Night: 04, 07, 08, 09, 10, 11, 12, 13, 14, 15. Out: 01 Ben Bernie (first), 02, 03, 06 (no hit); 05 Lonnie Johnson (tracks of 2:55, 3:03 and 3:08; he cut the song more than once). 08 Elvis is the undubbed Sun take.
+- 1089 Long Gone: 01 (first; both parts as one 5:52 track).

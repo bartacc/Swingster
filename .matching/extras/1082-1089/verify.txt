@@ -1,0 +1,33 @@
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+(node:7430) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ok     somebodys-gotta-go--cootie-williams-and-his-orchestra-1944 Somebody's Gotta Go | Cootie Williams And His Orchestra | Bebop Story, Vol. 6 (2008-01-09)
+CHECK  somebodys-gotta-go--eddie-vinson-and-his-orchestra-1945 Somebody's Got to Go - Original Mix | Eddie "Cleanhead" Vinson | Golden Hits By Eddie Cleanhead Vinson (2014-12-17)  <-- title "Somebody's Got to Go - Original Mix"
+CHECK  somebodys-gotta-go--eddie-cleanhead-vinson-1981 Somebody's Got To Go | Eddie "Cleanhead" Vinson | I Want A Little Girl (1981-01-01)  <-- title "Somebody's Got To Go"
+ok     i-wonder--warren-evans-1945                I Wonder | Warren Evans | Savoy Chart Busters (2003-01-01)
+ok     i-wonder--etta-jones-1962                  I Wonder | Etta Jones | Lonely and Blue (1962-01-01)
+ok     i-wonder--brenda-lee-1963                  I Wonder | Brenda Lee | All Alone Am I (2013-10-10)
+ok     i-wonder--vikki-carr-1963                  I Wonder | Vikki Carr | Color Her Great (1963)
+ok     i-wonder--aretha-franklin-1967             I Wonder | Aretha Franklin | Aretha Arrives (1967-08-04)
+ok     i-wonder--tony-bennett-with-k-d-2002       I Wonder | Tony Bennett, k.d. lang | A Wonderful World (2002-11-02)
+ok     old-maid-boogie--eddie-vinson-and-his-orchestra-1947 Old Maid Boogie (01-22-47) | Eddie "Cleanhead" Vinson | 1945-1947 (2001)
+ok     old-maid-boogie--eddie-cleanhead-vinson-1969 Old Maid Boogie | Eddie "Cleanhead" Vinson | Kidney Stew (The Definitive Black & Blue Sessions) (1978)
+CHECK  old-maid-boogie--eddie-cleanhead-vinson-1969 Old Maid Boogie | Eddie "Cleanhead" Vinson | The Original Cleanhead (2003-05-27)  <-- duplicate recording id old-maid-boogie--eddie-cleanhead-vinson-1969
+ok     snatch-and-grab-it--julia-lee-and-her-boy-1947 (Opportunity Knocks but Once) Snatch and Grab it | Julia Lee And Her Boyfriends | Essential Classics, Vol. 940: Julia Lee And Her Boyfriends (2025-08-08)
+ok     king-size-papa--julia-lee-and-her-boy-1947 King Size Papa | Julia Lee And Her Boyfriends | King Size Papa (Authentic Recordings Los Angeles 1947) (2014-01-01)
+ok     i-love-you-yes-i-do--bull-moose-jackson-and-his-1947 I Love You, Yes I Do (08-?-47) | Bull Moose Jackson | 1945-1947 (2003)
+ok     i-love-you-yes-i-do--james-brown-and-the-famous-1961 I Love You Yes I Do | James Brown & The Famous Flames | The Amazing James Brown (1961-01-01)
+ok     tomorrow-night--jimmy-dorsey-and-his-orchestra-1939 Tomorrow Night | Jimmy Dorsey & His Orchestra | 1939-40 (1982)
+ok     tomorrow-night--lavern-baker-and-the-gliders-1954 Tomorrow Night | LaVern Baker | LaVern Baker (2023-09-01)
+ok     tomorrow-night--elvis-presley-1954         Tomorrow Night | Elvis Presley | A Boy From Tupelo: The Complete 1953-1955 Recordings (2017-07-28)
+ok     tomorrow-night--jerry-lee-lewis-1957       Tomorrow Night | Jerry Lee Lewis | The Complete Jerry Lee Lewis On Sun (2022-08-05)
+ok     tomorrow-night--pat-boone-1957             Tomorrow Night | Pat Boone | Pat (1957-01-01)
+ok     tomorrow-night--carl-smith-1959            Tomorrow Night | Carl Smith | Columbia Sessions (1950-1959) (2017-10-20)
+ok     tomorrow-night--count-basie-and-his-orchestra-1960 Tomorrow Night | Count Basie, Joe Williams | Just the Blues (1960-01-01)
+ok     tomorrow-night--brook-benton-1962          Tomorrow Night | Brook Benton | Let Me Sing and I'm Happy - 4 Original Albums Plus Bonus Singles (2013-07-12)
+ok     tomorrow-night--bob-dylan-1992             Tomorrow Night | Bob Dylan | Good As I Been To You (1992-10-27)
+ok     tomorrow-night--patty-griffin-2002         Tomorrow Night | Patty Griffin | 1000 Kisses (2002-04-09)
+ok     long-gone--sonny-thompson-with-the-sharps-1947 Long Gone | Sonny Thompson | Long Gone (2014-03-21)
+
+3 recording(s) need attention.

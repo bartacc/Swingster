@@ -66,6 +66,8 @@ const KNOWN_OK = {
   'you-cant-stop-me-from-dreaming--dick-powell-1937': 'Spotify spells it "Dreamin\'".',
   'ac-cent-tchu-ate-the-positive--artie-shaw-and-his-orchestra-1944': 'Spotify spells it "Accentuate the Positive".',
   'ac-cent-tchu-ate-the-positive--perry-como-1958': 'Spotify spells it "Accentuate the Positive".',
+  'somebodys-gotta-go--eddie-vinson-and-his-orchestra-1945': 'Vinson\'s own records title it "Somebody\'s Got to Go".',
+  'somebodys-gotta-go--eddie-cleanhead-vinson-1981': 'Vinson\'s own records title it "Somebody\'s Got to Go".',
   'all-that-meat-and-no-potatoes--papa-bue-s-viking-jazzband-1977': 'Spotify misspells the track title "All The Meat"; the album title is correct.',
   'my-romance--jimmy-smith-1993': 'Japanese release (ザ・マスターII); title in katakana.',
   'a-child-is-born--jimmy-smith-1993': 'Japanese release (ザ・マスターII); title in katakana.',
