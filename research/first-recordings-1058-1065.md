@@ -174,3 +174,16 @@ Dated candidates: 4 (fewer than 8: the Glenn Miller/Crew Chiefs, Sinatra and Geo
 | Frankie Laine |  | released 1957 | Wikipedia https://en.wikipedia.org/wiki/That_Ain%27t_Right (album Rockin') | Columbia LP, 1957 | Rockin' |  | Pop vocal, rock and roll era |
 
 Dated candidates: 4 (fewer than 8: the Bunny Banks Trio (Savoy) cover has no date found, and no modern swing-band or later jazz version turned up)
+
+## Spotify matching (2026-12-07)
+
+26 recordings matched from 35 search queries. Picks per tune are the row numbers of the pending tables above; rows not listed were left out.
+
+- 1058 Mr. Five by Five: 01 (first), 02, 03, 06. Out: 04 (no hit); 05 Dave Pell (the hit is on a 1999 compilation and may not be the 1959 album).
+- 1059 Cow-Cow Boogie: 01 (first), 03, 05, 06, 07, 08. Out: 02 Ella Fitzgerald and the Ink Spots, 04 Mills Brothers (no hit).
+- 1060 Apollo Jump: 01 (first). Its date stays as DAHR gives it (5 September 1941); Wikipedia says 29 July 1942.
+- 1061 Take It and Git: 01 (first).
+- 1062 Don't Cry Baby: 01 (first), 02, 03, 04, 05, 07, 08, 09. Out: 06 Ray Charles (the only hit is "Baby, Don't You Cry", a different song).
+- 1063 A Slip of the Lip: 01 (first). Out: 02 (the 1943 transcription can't be told apart from the Victor side on compilations).
+- 1064 Shoo-Shoo Baby: 01 (first), 02, 03. Out: 04 (no hit). 01 is the 2:44 track; a 2:53 track on "Hits" (2012) was not used.
+- 1065 That Ain't Right: 01 (first), 04. Out: 02 (no hit); 03 Mildred Bailey (Spotify's two tracks are labelled 2 February and 1 March 1947, neither the notes' 20 February).
