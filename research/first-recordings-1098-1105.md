@@ -167,3 +167,16 @@ Dated candidates: 2 (fewer than 8: no other covers found)
 | Joe Morris and His Orchestra with Laurie Tate (**first**) | Joe Morris trumpet, Laurie Tate vocal | 1950-06 | DAHR Atlantic matrix 463 (search snippet) https://adp.library.ucsb.edu/index.php/matrix/refer/2000494610 | Atlantic 923 (78), 1950 | Joe Morris: Anytime, Any Place, Anywhere / Atlantic R&B sides | 3:02 | R&B ballad |
 
 Dated candidates: 1 (fewer than 8: Faye Adams's Herald version has no sourced date and no other covers were found)
+
+## Spotify matching (2026-12-07)
+
+14 recordings matched from 20 search queries. Picks per tune are the row numbers of the pending tables above; rows not listed were left out.
+
+- 1098 For You My Love: 01 (first), 02.
+- 1099 I Almost Lost My Mind: 01 (first), 02, 03, 04, 06, 07, 08. Out: 05, 09 (no hit).
+- 1100 Double Crossing Blues: none. Spotify returned no hit for the 1949 Savoy record, so the tune has no recordings yet.
+- 1101 Cupid's Boogie: 01 (first; the 2:32 track on Still Stompin' at the Savoy).
+- 1102 Pink Champagne: 01 (first), 03. Out: 02 (no hit).
+- 1103 Hard Luck Blues: 01 (first).
+- 1104 Blue Shadows: 01 (first; the track on the 1950 Swing Time single release). Out: 02 (the 1982 remake can't be told apart; the only other tracks run 2:27–2:28).
+- 1105 Anytime, Any Place, Anywhere: none. No hit for the Joe Morris / Laurie Tate record; the tune has no recordings yet.

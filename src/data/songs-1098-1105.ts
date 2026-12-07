@@ -11,7 +11,7 @@
 // - Recording dates are ORIGINAL session dates, never reissue dates. Where only a year or a release year is known,
 //   the research note says so.
 // - Rank 1100 Double Crossing Blues is credited to Johnny Otis but was written by Jessie Mae Robinson (settled 1950).
-// - Spotify matching is pending: every tune still has `recordings: []`.
+// - Spotify matched 2026-12-07: 14 recordings; #1100 and #1105 have none yet. See the research note's "Spotify matching" section.
 
 import type { Song } from '../catalog.ts';
 
@@ -42,7 +42,33 @@ export const songs: Song[] = [
       { label: 'Nat King Cole Capitol sessions 1948-52 (patsyclinediscography.com)', url: 'https://patsyclinediscography.com/natkingcole/nat-king-cole-capitol-1948-1952.php' },
       { label: 'SecondHandSongs: For You My Love (search snippet)', url: 'https://secondhandsongs.com/performance/63010' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'for-you-my-love--larry-darnell-1949',
+        spotifyId: '4VUGDpYPjyJhx7GbPmaWiS',
+        performer: 'Larry Darnell',
+        personnel: 'Larry Darnell vocal; Paul Gayten piano (per Spontaneous Lunacy)',
+        recorded: '1949-09',
+        originalRelease: 'Regal 3240 (78), Oct 1949',
+        genre: 'Rhythm and blues',
+        style: 'Slow R&B ballad',
+        isFirstRecording: true,
+        note: 'From For You My Love; 2:38.',
+        sources: ['https://secondhandsongs.com/performance/63010'],
+      },
+      {
+        id: 'for-you-my-love--nellie-lutcher-and-nat-king-1950',
+        spotifyId: '2X3iutXvVcHFVghb6ivDKb',
+        performer: 'Nellie Lutcher and Nat King Cole',
+        personnel: 'Nat Cole vocal piano; Nellie Lutcher vocal; Charlie Barnet tenor saxophone; Ernie Royal trumpet; Irving Ashby guitar; Joe Comfort bass; Earl Hyde drums',
+        recorded: '1950-01-05',
+        originalRelease: 'Capitol 847 (78), 1950',
+        genre: 'Rhythm and blues',
+        style: 'Vocal duet, R&B/pop',
+        note: 'From The Complete Capitol Recordings Of The Nat King Cole Trio; 2:26.',
+        sources: ['https://patsyclinediscography.com/natkingcole/nat-king-cole-capitol-1948-1952.php'],
+      },
+    ],
   },
   // ───────────────────────────── 1099. I Almost Lost My Mind ─────────────────────────────
   {
@@ -71,7 +97,89 @@ export const songs: Song[] = [
       { label: 'Nat King Cole Capitol sessions 1948-52 (patsyclinediscography.com)', url: 'https://patsyclinediscography.com/natkingcole/nat-king-cole-capitol-1948-1952.php' },
       { label: 'DAHR: Decca matrix 75666 (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000303883' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'i-almost-lost-my-mind--ivory-joe-hunter-1949',
+        spotifyId: '7m2C4WEitPDsYdDUKWKnHu',
+        performer: 'Ivory Joe Hunter',
+        personnel: 'Ivory Joe Hunter vocal piano',
+        recorded: '1949-10-01',
+        originalRelease: 'MGM (78), Dec 1949',
+        genre: 'Rhythm and blues',
+        style: '12-bar blues ballad',
+        isFirstRecording: true,
+        note: 'From I Almost Lost My Mind (Singles 1949 - 1950); 3:13.',
+        sources: ['https://en.wikipedia.org/wiki/I_Almost_Lost_My_Mind'],
+      },
+      {
+        id: 'i-almost-lost-my-mind--lionel-hampton-and-his-orchestra-1950',
+        spotifyId: '2femopSqocxGFNZROzIobE',
+        performer: 'Lionel Hampton and His Orchestra',
+        recorded: '1950-01-05',
+        originalRelease: 'Decca 24864 (78), 1950',
+        genre: 'Swing',
+        style: 'Swing / R&B',
+        note: 'From Hamp&apos;s Gumbo; 3:18.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000303883'],
+      },
+      {
+        id: 'i-almost-lost-my-mind--nat-king-cole-trio-1950',
+        spotifyId: '4zbfaNgmXtNBqTh0NHsAec',
+        performer: 'Nat King Cole Trio',
+        personnel: 'Nat Cole vocal piano; Irving Ashby guitar; Joe Comfort bass; Lee Young drums; Girl Trio vocal group',
+        recorded: '1950-02-09',
+        originalRelease: 'Capitol 889 (78), 1950',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz / pop',
+        note: 'From The Complete Capitol Recordings Of The Nat King Cole Trio; 3:02.',
+        sources: ['https://patsyclinediscography.com/natkingcole/nat-king-cole-capitol-1948-1952.php'],
+      },
+      {
+        id: 'i-almost-lost-my-mind--floyd-tillman-1950',
+        spotifyId: '3DAbjS7KSw1VB1s3IqXciw',
+        performer: 'Floyd Tillman',
+        recorded: '1950-01',
+        originalRelease: 'Columbia (78), 1950',
+        genre: 'Other',
+        style: 'Honky-tonk country',
+        note: 'From The Columbia & RCA Years; 2:40.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000439844'],
+      },
+      {
+        id: 'i-almost-lost-my-mind--the-harptones-1955',
+        spotifyId: '5abuAKu2G03acDMKOpoaYB',
+        performer: 'The Harptones',
+        recorded: '1955',
+        originalRelease: 'The Harptones: 1955 sides, 1955',
+        genre: 'Rhythm and blues',
+        style: 'Doo-wop',
+        note: 'From Life Is But A Dream - The Ultimate Harptones, 1953 - 1961; 2:59.',
+        sources: ['https://en.wikipedia.org/wiki/I_Almost_Lost_My_Mind'],
+      },
+      {
+        id: 'i-almost-lost-my-mind--pat-boone-1956',
+        spotifyId: '3wqURenCgBypf5fPrJZoeO',
+        performer: 'Pat Boone',
+        recorded: '1956',
+        originalRelease: 'Dot (single), May 1956',
+        genre: 'Other',
+        style: 'Pop / rock and roll',
+        note: 'From Pat’s Great Hits; 2:37.',
+        sources: ['https://en.wikipedia.org/wiki/I_Almost_Lost_My_Mind'],
+      },
+      {
+        id: 'i-almost-lost-my-mind--bill-haley-and-his-comets-1960',
+        spotifyId: '5w3ystVf2sKrX3jn29HkH8',
+        performer: 'Bill Haley and His Comets',
+        recorded: '1960',
+        dateIsRelease: true,
+        originalRelease: 'Warner Bros album, Apr 1960',
+        genre: 'Other',
+        style: 'Rock and roll',
+        note: 'No session date found; original release 1960. From Bill Haley and His Comets; 2:04.',
+        sources: ['https://en.wikipedia.org/wiki/I_Almost_Lost_My_Mind'],
+      },
+    ],
   },
   // ───────────────────────────── 1100. Double Crossing Blues ─────────────────────────────
   {
@@ -98,7 +206,7 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Double Crossing Blues', url: 'https://en.wikipedia.org/wiki/Double_Crossing_Blues' },
       { label: 'Spontaneous Lunacy: Double Crossing Blues, Savoy 731', url: 'https://www.spontaneouslunacy.net/johnny-otis-ft-little-esther-the-robins-double-crossing-blues-savoy-731/' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [], // no Spotify match (2026-12-07); see research note
   },
   // ───────────────────────────── 1101. Cupid's Boogie ─────────────────────────────
   {
@@ -124,7 +232,22 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Cupid\'s Boogie', url: 'https://en.wikipedia.org/wiki/Cupid%27s_Boogie' },
       { label: 'Wikipedia: Double Crossing Blues', url: 'https://en.wikipedia.org/wiki/Double_Crossing_Blues' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'cupids-boogie--johnny-otis-orchestra-with-little-1950',
+        spotifyId: '6teIx8Iea9uLnSTodv7Dr2',
+        performer: 'Johnny Otis Orchestra with Little Esther and Mel Walker',
+        personnel: 'Little Esther vocal; Mel Walker vocal',
+        recorded: '1950',
+        dateIsRelease: true,
+        originalRelease: 'Savoy 750 (78), 1950',
+        genre: 'Rhythm and blues',
+        style: 'R&B jump boogie',
+        isFirstRecording: true,
+        note: 'No session date found; original release 1950. From Still Stompin’ at the Savoy; 2:32.',
+        sources: ['https://en.wikipedia.org/wiki/Cupid%27s_Boogie'],
+      },
+    ],
   },
   // ───────────────────────────── 1102. Pink Champagne ─────────────────────────────
   {
@@ -151,7 +274,32 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Pink Champagne (Joe Liggins song)', url: 'https://en.wikipedia.org/wiki/Pink_Champagne_(Joe_Liggins_song)' },
       { label: 'DAHR: Specialty matrix SP-355-A (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000685000' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'pink-champagne--joe-liggins-and-his-honeydrippers-1950',
+        spotifyId: '2ZbW6uktm2igqaDp8aiOPJ',
+        performer: 'Joe Liggins and His Honeydrippers',
+        personnel: 'Joe Liggins piano',
+        recorded: '1950-01-20',
+        originalRelease: 'Specialty 355 (78), 1950',
+        genre: 'Rhythm and blues',
+        style: 'Slow blues / R&B',
+        isFirstRecording: true,
+        note: 'From Whiskey, Women & Loaded Dice - Joe Liggins and the Honeydrippers; 3:02.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000685000'],
+      },
+      {
+        id: 'pink-champagne--jimmy-rushing-1959',
+        spotifyId: '3l9sAywj0DBTJAJwmXXJ5I',
+        performer: 'Jimmy Rushing',
+        recorded: '1959-06-11',
+        originalRelease: 'Columbia CL 1401, 1959',
+        genre: 'Mainstream jazz',
+        style: 'Swing blues vocal',
+        note: 'From Rushing Lullabies; 2:39.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000728127'],
+      },
+    ],
   },
   // ───────────────────────────── 1103. Hard Luck Blues ─────────────────────────────
   {
@@ -178,7 +326,21 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Hard Luck Blues', url: 'https://en.wikipedia.org/wiki/Hard_Luck_Blues' },
       { label: 'Be Bop Wino: Roy Brown, Hard Luck Blues', url: 'https://bebopwinorip.blogspot.com/2013/09/roy-brown-hard-luck-blues.html' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'hard-luck-blues--roy-brown-and-his-mighty-1950',
+        spotifyId: '2lxayILwns2sgMBEIG9DqJ',
+        performer: 'Roy Brown and His Mighty-Mighty Men',
+        personnel: 'Roy Brown vocal; Griffin Brothers Orchestra',
+        recorded: '1950-04-19',
+        originalRelease: 'DeLuxe 3304 (78), May 1950',
+        genre: 'Jump blues',
+        style: 'Slow blues',
+        isFirstRecording: true,
+        note: 'From Blues Deluxe; 3:01.',
+        sources: ['https://bebopwinorip.blogspot.com/2013/09/roy-brown-hard-luck-blues.html'],
+      },
+    ],
   },
   // ───────────────────────────── 1104. Blue Shadows ─────────────────────────────
   {
@@ -205,7 +367,22 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Blue Shadows', url: 'https://en.wikipedia.org/wiki/Blue_Shadows' },
       { label: '45worlds: Swing Time 226', url: 'https://mail.45worlds.com/78rpm/record/226' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'blue-shadows--lowell-fulson-1950',
+        spotifyId: '6jtflX3hALmvbAggnPdJTq',
+        performer: 'Lowell Fulson',
+        personnel: 'Lowell Fulson guitar vocal; Lloyd Glenn piano; Earl Brown alto saxophone; Billy Hadnott bass; Bob Harvey drums',
+        recorded: '1950',
+        dateIsRelease: true,
+        originalRelease: 'Swing Time 226 (78), 1950',
+        genre: 'Rhythm and blues',
+        style: 'Slow blues',
+        isFirstRecording: true,
+        note: 'No session date found; original release 1950. From Blue Shadows / Low Society Blues; 3:46.',
+        sources: ['https://en.wikipedia.org/wiki/Blue_Shadows', 'https://mail.45worlds.com/78rpm/record/226'],
+      },
+    ],
   },
   // ───────────────────────────── 1105. Anytime, Any Place, Anywhere ─────────────────────────────
   {
@@ -232,6 +409,6 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Anytime, Any Place, Anywhere', url: 'https://en.wikipedia.org/wiki/Anytime,_Any_Place,_Anywhere' },
       { label: 'DAHR: Atlantic matrix 463 (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000494610' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [], // no Spotify match (2026-12-07); see research note
   },
 ];
