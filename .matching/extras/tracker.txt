@@ -40,3 +40,4 @@ Standing rules (from the user's local memory): subagents always model sonnet; on
 2026-12-07 #1066-1073 matched: 24 recordings, verify 0 issues (2 KNOWN_OK)
 2026-12-07 #1074-1081 matched: 12 recordings, verify 0 issues
 2026-12-07 #1082-1089 matched: 27 recordings, verify 0 issues (2 KNOWN_OK)
+2026-12-07 #1090-1097 matched: 20 recordings, verify 0 issues (3 KNOWN_OK)

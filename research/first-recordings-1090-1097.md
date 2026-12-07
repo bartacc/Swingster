@@ -172,3 +172,16 @@ Dated candidates: 4 (fewer than 8: only Charles Brown's own recordings and one 1
 | Billie Holiday with Buster Harding's Orchestra | Buster Harding orchestra | 1949-08-17 | Billie Holiday discography https://billieholiday.be/song/0026_baby_get_lost.html (Decca Studios, New York; matrix W75148-A); DAHR Decca matrix 75148 (snippet) https://adp.library.ucsb.edu/index.php/matrix/refer/2000303365 | Decca 24726 (78), Sep 1949 | Billie Holiday: The Complete Decca Recordings | 3:15 | Vocal jazz |
 
 Dated candidates: 3 (fewer than 8: only three dated recordings were found; no revival-band or other later covers with a sourced date turned up, and the Queen Latifah album year was not in the source)
+
+## Spotify matching (2026-12-07)
+
+20 recordings matched from 31 search queries. Picks per tune are the row numbers of the pending tables above; rows not listed were left out.
+
+- 1090 Corn Bread: 01 (first), 02. Out: 03 (the 1959 remake and the 1948 original both run about 2:57 and can't be told apart; 01 is the track Spotify labels June 1948).
+- 1091 Am I Asking Too Much: 01 (first).
+- 1092 Blues After Hours: 01 (first; the 2:30 track, not the 1987 re-recording or a 3:04 compilation track).
+- 1093 Bewildered: 01 (first), 02, 03, 05, 07, 08. Out: 04 Lonnie Johnson (Spotify labels its track about 5 January 1949, against the notes' 1948 release); 06 Lonnie Donegan (tracks of 3:03 and 2:26; can't tell which is 1959).
+- 1094 Roomin' House Boogie: 01 (first).
+- 1095 The Hucklebuck: 03, 05, 06, 07, 09, 10. The first recording, Charlie Parker's "Now's the Time" (rank 354), already has its own recordings. Out: 02 Paul Williams, 04, 08 (no hit); 11 Coast to Coast (only on a children's compilation).
+- 1096 Trouble Blues: 01 (first). Out: 02, 03 (Charles Brown remakes can't be told from the original on compilations); 04 (no hit).
+- 1097 Baby Get Lost: 02, 03. Out: 01 Billy Moore (first; no hit). 02 is the 2:50 studio track, not the 1951–52 Birdland broadcast.

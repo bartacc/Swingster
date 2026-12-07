@@ -13,7 +13,7 @@
 // - Rank 1095 The Hucklebuck uses the melody of Charlie Parker's Now's the Time (rank 354, recorded 1945-11-26), so
 //   that earlier recording is its firstRecording; Paul Williams's 1948 record was the first to carry the Hucklebuck
 //   title. Rank 1097 Baby Get Lost may have an earlier 1947 Victor record by the Billy Moore Orchestra (unconfirmed).
-// - Spotify matching is pending: every tune still has `recordings: []`.
+// - Spotify matched 2026-12-07: 20 recordings; see the research note's "Spotify matching" section.
 
 import type { Song } from '../catalog.ts';
 
@@ -45,7 +45,32 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Hal Singer', url: 'https://en.wikipedia.org/wiki/Hal_Singer' },
       { label: 'jazzdisco: Savoy Records discography 1948', url: 'https://jazzdisco.org/savoy-records/discography-1948' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'corn-bread--hal-singer-sextette-1948',
+        spotifyId: '3gm2Y7JWHjDFUixleCA6BV',
+        performer: 'Hal Singer Sextette',
+        personnel: 'Milton Larkins trombone; Hal Singer tenor saxophone; Wynton Kelly piano; Franklin Skeete bass; Heywood Jackson drums',
+        recorded: '1948',
+        originalRelease: 'Savoy 671 (78), 1948',
+        genre: 'Jump blues',
+        style: 'Honking-sax jump blues',
+        isFirstRecording: true,
+        note: 'Recorded about June 1948 (Spotify labels the track June 1948). From Hal Singer 1948-1951; 2:57.',
+        sources: ['https://jazzdisco.org/savoy-records/discography-1948'],
+      },
+      {
+        id: 'corn-bread--erskine-hawkins-and-his-orchestra-1948',
+        spotifyId: '0LQGGupWDv8RGBhMezHyKU',
+        performer: 'Erskine Hawkins and His Orchestra',
+        recorded: '1948-12-21',
+        originalRelease: 'Victor (78), 1949',
+        genre: 'Swing',
+        style: 'Big-band jump blues',
+        note: 'From Erskine Hawkins & His Orchestra, Vol. 2: Holiday for Swing 1940-1948 (Jazz Archives No. 164); 3:14.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/300012453'],
+      },
+    ],
   },
   // ───────────────────────────── 1091. Am I Asking Too Much ─────────────────────────────
   {
@@ -73,7 +98,21 @@ export const songs: Song[] = [
       { label: 'jazzdisco: Mercury Records discography 1947', url: 'https://jazzdisco.org/mercury-records/discography-1947' },
       { label: 'Wikipedia: Dinah Washington discography', url: 'https://en.wikipedia.org/wiki/Dinah_Washington_discography' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'am-i-asking-too-much--dinah-washington-with-dave-young-1947',
+        spotifyId: '0IxRbxKZ1NSvdhc891lYt4',
+        performer: 'Dinah Washington with Dave Young’s Orchestra',
+        personnel: 'Harry Jackson trumpet; Andrew Gardner alto saxophone; Dave Young tenor saxophone; Rudy Martin piano; Bill Settles bass; Curtis Walker drums',
+        recorded: '1947',
+        originalRelease: 'Mercury 8095 (78), 1947-48',
+        genre: 'Rhythm and blues',
+        style: 'Slow R&B blues ballad',
+        isFirstRecording: true,
+        note: 'Recorded in Chicago in 1947 (day not found). From The Complete Dinah Washington On Mercury, Vol. 1. From The Complete Dinah Washington On Mercury, Vol.1 (1946 - 1949); 2:51.',
+        sources: ['https://jazzdisco.org/mercury-records/discography-1947'],
+      },
+    ],
   },
   // ───────────────────────────── 1092. Blues After Hours ─────────────────────────────
   {
@@ -101,7 +140,21 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Blues After Hours', url: 'https://en.wikipedia.org/wiki/Blues_After_Hours' },
       { label: 'Wikipedia: Pee Wee Crayton', url: 'https://en.wikipedia.org/wiki/Pee_Wee_Crayton' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'blues-after-hours--pee-wee-crayton-1948',
+        spotifyId: '1OocCTuButjFhevORtgUcG',
+        performer: 'Pee Wee Crayton',
+        personnel: 'Pee Wee Crayton guitar; Buddy Floyd tenor saxophone; David Lee Johnson piano; Bill Davis bass; Candy Johnson drums',
+        recorded: '1948',
+        originalRelease: 'Modern (78), Oct 1948',
+        genre: 'Rhythm and blues',
+        style: 'Electric guitar blues instrumental',
+        isFirstRecording: true,
+        note: 'Recorded 1948 (exact date not found); issued on Modern in October 1948. From Blues After Hours; 2:30.',
+        sources: ['https://en.wikipedia.org/wiki/Blues_After_Hours'],
+      },
+    ],
   },
   // ───────────────────────────── 1093. Bewildered ─────────────────────────────
   {
@@ -131,7 +184,82 @@ export const songs: Song[] = [
       { label: 'DAHR: Victor matrix BS-019620 (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/200031166' },
       { label: 'Spontaneous Lunacy: Amos Milburn', url: 'https://www.spontaneouslunacy.net/?p=7157' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'bewildered--tommy-dorsey-and-his-orchestra-1938',
+        spotifyId: '6AidzSxgQTMbAMRy1ykt7P',
+        performer: 'Tommy Dorsey and His Orchestra',
+        personnel: 'Jack Leonard vocal',
+        recorded: '1938-02-03',
+        originalRelease: 'Victor 25795 (78), 1938',
+        genre: 'Swing',
+        style: 'Sweet swing ballad',
+        isFirstRecording: true,
+        note: 'From The Complete Tommy Dorsey, Vol. 6; 3:14.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200031166'],
+      },
+      {
+        id: 'bewildered--red-miller-trio-1948',
+        spotifyId: '0F1I1uGV5CqONIDEoTET25',
+        performer: 'Red Miller Trio',
+        personnel: 'Red Miller vocal; Lloyd Glenn piano; Tiny Webb guitar; Ralph Hamilton bass; Robert Harvey drums',
+        recorded: '1948',
+        dateIsRelease: true,
+        originalRelease: 'Bullet (78), 1948',
+        genre: 'Rhythm and blues',
+        style: 'Blues ballad (reworked melody)',
+        note: 'No session date found; original release 1948. From Nashville Bullets, Vol. 2; 3:02.',
+        sources: ['https://en.wikipedia.org/wiki/Red_Miller_(singer)'],
+      },
+      {
+        id: 'bewildered--amos-milburn-1948',
+        spotifyId: '22ISCW8wVhrLr91iz47JTa',
+        performer: 'Amos Milburn',
+        personnel: 'Amos Milburn piano and vocal',
+        recorded: '1948-10-15',
+        originalRelease: 'Aladdin (78), 1948',
+        genre: 'Rhythm and blues',
+        style: 'Blues ballad',
+        note: 'From Down The Road Apiece -The Best Of Amos Milburn; 2:58.',
+        sources: ['https://www.spontaneouslunacy.net/?p=7157'],
+      },
+      {
+        id: 'bewildered--james-brown-and-the-famous-1959',
+        spotifyId: '54Atpxrv8yiZAr9kQULxON',
+        performer: 'James Brown and the Famous Flames',
+        personnel: 'James Brown vocal; Louis Madison piano; George Dorsey alto saxophone; J.C. Davis tenor saxophone; Bobby Roach guitar; Bernard Odum bass; Nat Kendrick drums',
+        recorded: '1959-01-30',
+        originalRelease: 'King (single, Feb 1961); album Think!, 1960',
+        genre: 'Rhythm and blues',
+        style: 'R&B / doo-wop ballad',
+        note: 'From Think!; 2:24.',
+        sources: ['https://en.wikipedia.org/wiki/Bewildered'],
+      },
+      {
+        id: 'bewildered--the-notting-hillbillies-1990',
+        spotifyId: '5ZPJCVx4ErATnacf2WxM8y',
+        performer: 'The Notting Hillbillies',
+        recorded: '1990',
+        dateIsRelease: true,
+        originalRelease: 'Vertigo, 1990',
+        genre: 'Other',
+        style: 'Roots / country',
+        note: 'No session date found; original release 1990. From Missing... Presumed Having A Good Time; 2:36.',
+        sources: ['https://en.wikipedia.org/wiki/Bewildered'],
+      },
+      {
+        id: 'bewildered--bim-sherman-1996',
+        spotifyId: '3vMGJkdliaFu07bYElES5p',
+        performer: 'Bim Sherman',
+        recorded: '1996',
+        dateIsRelease: true,
+        originalRelease: 'Bim Sherman: 1996 album, 1996',
+        genre: 'Other',
+        style: 'Roots reggae',
+        note: 'No session date found; original release 1996. From Miracle; 4:29.',
+        sources: ['https://en.wikipedia.org/wiki/Bewildered'],
+      },
+    ],
   },
   // ───────────────────────────── 1094. Roomin' House Boogie ─────────────────────────────
   {
@@ -160,7 +288,21 @@ export const songs: Song[] = [
       { label: 'Spontaneous Lunacy: Amos Milburn discography', url: 'https://www.spontaneouslunacy.net/?p=17196' },
       { label: 'Vinyleers: Amos Milburn, Chicken Shack Boogie (liner-note track listing)', url: 'https://vinyleers.com/en/products/amos-milburn-chicken-shack-boogie-lp-comp-mono-re' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'roomin-house-boogie--amos-milburn-and-his-aladdin-1949',
+        spotifyId: '65NCuLNtJjIuIXOqypmb40',
+        performer: 'Amos Milburn and His Aladdin Chickenshackers',
+        personnel: 'Amos Milburn piano and vocal; Maxwell Davis band',
+        recorded: '1949-07-13',
+        originalRelease: 'Aladdin 3032 (78), 1949',
+        genre: 'Jump blues',
+        style: 'Boogie-woogie jump blues',
+        isFirstRecording: true,
+        note: 'From Rockin The Boogie; 2:45.',
+        sources: ['https://vinyleers.com/en/products/amos-milburn-chicken-shack-boogie-lp-comp-mono-re', 'https://www.spontaneouslunacy.net/?p=17196'],
+      },
+    ],
   },
   // ───────────────────────────── 1095. The Hucklebuck ─────────────────────────────
   {
@@ -189,7 +331,78 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Now\'s the Time (composition)', url: 'https://en.wikipedia.org/wiki/Now%27s_the_Time_(composition)' },
       { label: 'DAHR: Victor matrix D9VB-0017 (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/300012578' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'the-hucklebuck--lucky-millinder-and-his-orchestra-1949',
+        spotifyId: '1qtfp8qRvSAwAQdYQ89IEg',
+        performer: 'Lucky Millinder and His Orchestra',
+        recorded: '1949-01-03',
+        originalRelease: 'Victor 20-3351 (78), Feb 1949',
+        genre: 'Jump blues',
+        style: 'Big-band R&B',
+        note: 'Recorded as “D’Natural Blues”, the same riff as The Hucklebuck. From Essential Classics, Vol. 938; 3:10.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/300012578'],
+      },
+      {
+        id: 'the-hucklebuck--tommy-dorsey-and-his-orchestra-1949',
+        spotifyId: '63aDCoO5biomtdNjWEwt8m',
+        performer: 'Tommy Dorsey and His Orchestra',
+        personnel: 'Charlie Shavers vocal',
+        recorded: '1949-03-22',
+        originalRelease: 'Victor (78), 1949',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        note: 'From Tommy Dorsey Legend; 3:14.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/300013462'],
+      },
+      {
+        id: 'the-hucklebuck--frank-sinatra-1949',
+        spotifyId: '3DSlHAcNRrBHpdn3Gn8Ezo',
+        performer: 'Frank Sinatra',
+        personnel: 'Axel Stordahl conductor; Ken Lane Singers',
+        recorded: '1949-04-10',
+        originalRelease: 'Columbia (78), 1949',
+        genre: 'Vocal jazz',
+        style: 'Pop swing novelty',
+        note: 'From The Columbia Years (1943-1952): The Complete Recordings: Volume 9; 3:00.',
+        sources: ['https://mail.45worlds.com/78rpm/record/38486'],
+      },
+      {
+        id: 'the-hucklebuck--lionel-hampton-and-his-orchestra-1949',
+        spotifyId: '5nArTS3B0bCmf42md8u117',
+        performer: 'Lionel Hampton and His Orchestra',
+        recorded: '1949-05-10',
+        originalRelease: 'Decca 24652 (78), 1949',
+        genre: 'Swing',
+        style: 'Big-band swing / R&B',
+        note: 'From Hamp The Legendary Decca Recordings Of Lionel Hampton; 3:06.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000303114'],
+      },
+      {
+        id: 'the-hucklebuck--roy-milton-and-his-solid-1949',
+        spotifyId: '3s5mLAD35H8wZ5LXfnqQbZ',
+        performer: 'Roy Milton and His Solid Senders',
+        recorded: '1949',
+        dateIsRelease: true,
+        originalRelease: 'Specialty (78), 1949',
+        genre: 'Jump blues',
+        style: 'Jump blues (first vocal version)',
+        note: 'No session date found; original release 1949. From Roy Milton And His Solid Senders; 2:21.',
+        sources: ['https://en.wikipedia.org/wiki/The_Hucklebuck'],
+      },
+      {
+        id: 'the-hucklebuck--chubby-checker-1960',
+        spotifyId: '7EumbJIbcVSyJSYKc4aVsT',
+        performer: 'Chubby Checker',
+        recorded: '1960',
+        dateIsRelease: true,
+        originalRelease: 'Parkway 813, Oct 1960',
+        genre: 'Other',
+        style: 'Twist-era R&B',
+        note: 'No session date found; original release 1960. From Dancin’ Party: The Chubby Checker Collection (1960-1966); 2:32.',
+        sources: ['https://vancouversignaturesounds.com/hits/the-hucklebuck-by-chubby-checker/'],
+      },
+    ],
   },
   // ───────────────────────────── 1096. Trouble Blues ─────────────────────────────
   {
@@ -218,7 +431,21 @@ export const songs: Song[] = [
       { label: 'AllMusic: Blues & Brown', url: 'https://www.allmusic.com/album/blues--brown-mw0000089633' },
       { label: 'Blind Dog Radio: Blues \'n\' Brown', url: 'https://blinddogradio.blogspot.com/2015/07/blues-n-brown-by-charles-brown.html' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'trouble-blues--charles-brown-trio-1949',
+        spotifyId: '0wfPLUcyM8uqFjKIkY4hg5',
+        performer: 'Charles Brown Trio',
+        personnel: 'Charles Brown piano and vocal',
+        recorded: '1949-01-14',
+        originalRelease: 'Aladdin 3024 (78), Mar 1949',
+        genre: 'Rhythm and blues',
+        style: 'Slow blues',
+        isFirstRecording: true,
+        note: 'From The Best Of Charles Brown: Driftin’ Blues; 2:23.',
+        sources: ['https://en.wikipedia.org/wiki/Trouble_Blues_(song)'],
+      },
+    ],
   },
   // ───────────────────────────── 1097. Baby Get Lost ─────────────────────────────
   {
@@ -248,6 +475,31 @@ export const songs: Song[] = [
       { label: 'DAHR: Victor matrix D7VB-0006 (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/300008215' },
       { label: 'Billie Holiday discography: Baby Get Lost', url: 'https://billieholiday.be/song/0026_baby_get_lost.html' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'baby-get-lost--dinah-washington-with-teddy-stewart-1949',
+        spotifyId: '5mNB6Ysdx9N2UVA4iTW6NK',
+        performer: 'Dinah Washington with Teddy Stewart’s Orchestra',
+        personnel: 'George Hudson trumpet; Rupert Cole and Ernie Wilkins alto saxophone; Cecil Payne baritone saxophone; James Forman piano; Freddie Green guitar; Ray Brown bass; Teddy Stewart drums',
+        recorded: '1949-03-04',
+        originalRelease: 'Mercury 8148 (78), Jul 1949',
+        genre: 'Rhythm and blues',
+        style: 'Blues-edged vocal',
+        note: 'From Queen of the Blues; 2:50.',
+        sources: ['https://jazzdisco.org/mercury-records/discography-1949'],
+      },
+      {
+        id: 'baby-get-lost--billie-holiday-with-buster-harding-1949',
+        spotifyId: '4NapMgzCrbIJuYZvC1L7Nv',
+        performer: 'Billie Holiday with Buster Harding’s Orchestra',
+        personnel: 'Buster Harding orchestra',
+        recorded: '1949-08-17',
+        originalRelease: 'Decca 24726 (78), Sep 1949',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz',
+        note: 'From The Complete Decca Recordings; 3:15.',
+        sources: ['https://billieholiday.be/song/0026_baby_get_lost.html', 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000303365'],
+      },
+    ],
   },
 ];

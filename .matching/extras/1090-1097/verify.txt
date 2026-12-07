@@ -1,0 +1,26 @@
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+(node:8369) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ok     corn-bread--hal-singer-sextette-1948       Cornbread (06- : 48) | Hal Singer | Hal Singer 1948-1951 (2022-01-01)
+ok     corn-bread--erskine-hawkins-and-his-orchestra-1948 Corn bread | Erskine Hawkins | Erskine Hawkins & His Orchestra, Vol. 2: Holiday for Swing 1940-1948 (Jazz Archives No. 164) (2005-12-15)
+ok     am-i-asking-too-much--dinah-washington-with-dave-young-1947 Am I Asking Too Much | Dinah Washington, Dave Young's Orchestra | The Complete Dinah Washington On Mercury, Vol.1 (1946 - 1949) (1987-09-05)
+ok     blues-after-hours--pee-wee-crayton-1948    Blues After Hours | Pee Wee Crayton | Blues After Hours (2014-03-21)
+ok     bewildered--tommy-dorsey-and-his-orchestra-1938 Bewildered | Tommy Dorsey | The Complete Tommy Dorsey, Vol. 6 (2000-01-01)
+ok     bewildered--red-miller-trio-1948           Bewildered | Red Miller Trio | Nashville Bullets, Vol. 2 (2011-01-08)
+ok     bewildered--amos-milburn-1948              Bewildered | Amos Milburn | Down The Road Apiece -The Best Of Amos Milburn (1994-01-01)
+ok     bewildered--james-brown-and-the-famous-1959 Bewildered | James Brown & The Famous Flames | Think! (1960)
+ok     bewildered--the-notting-hillbillies-1990   Bewildered | The Notting Hillbillies | Missing... Presumed Having A Good Time (1990-01-01)
+ok     bewildered--bim-sherman-1996               Bewildered | Bim Sherman | Miracle (1996-06-10)
+ok     roomin-house-boogie--amos-milburn-and-his-aladdin-1949 Roomin' House Boogie | Amos Milburn | Rockin The Boogie (1952-01-01)
+CHECK  the-hucklebuck--lucky-millinder-and-his-orchestra-1949 D Natural Blues | Lucky Millinder & His Orchestra | Essential Classics, Vol. 938: Lucky Millinder & His Orchestra (2025-08-08)  <-- title "D Natural Blues"
+CHECK  the-hucklebuck--tommy-dorsey-and-his-orchestra-1949 The Huckle Buck | Tommy Dorsey | Tommy Dorsey Legend (1963)  <-- title "The Huckle Buck"
+CHECK  the-hucklebuck--frank-sinatra-1949         The Huckle-Buck (with The Ken Lane Quintet) | Frank Sinatra, The Ken Lane Quintet | The Columbia Years (1943-1952): The Complete Recordings: Volume 9 (1977-04-01)  <-- title "The Huckle-Buck (with The Ken Lane Quintet)"
+ok     the-hucklebuck--lionel-hampton-and-his-orchestra-1949 The Hucklebuck | Lionel Hampton | Hamp The Legendary Decca Recordings Of Lionel Hampton (1996-03-12)
+ok     the-hucklebuck--roy-milton-and-his-solid-1949 The Hucklebuck | Roy Milton & His Solid Senders | Roy Milton And His Solid Senders (1992)
+ok     the-hucklebuck--chubby-checker-1960        The Hucklebuck | Chubby Checker | Dancin' Party: The Chubby Checker Collection (1960-1966) (2020-06-19)
+ok     trouble-blues--charles-brown-trio-1949     Trouble Blues | Charles Brown Trio | The Best Of Charles Brown: Driftin' Blues (1992-01-01)
+ok     baby-get-lost--dinah-washington-with-teddy-stewart-1949 Baby Get Lost | Dinah Washington | Queen of the Blues (2008-08-26)
+ok     baby-get-lost--billie-holiday-with-buster-harding-1949 Baby Get Lost - Single Version | Billie Holiday, Buster Harding & His Orchestra | The Complete Decca Recordings (1991-01-01)
+
+3 recording(s) need attention.
