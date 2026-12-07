@@ -34,3 +34,4 @@ Standing rules (from the user's local memory): subagents always model sonnet; on
 2026-12-07 chart tunes numbered #1034-#1136 in .matching/extras/chart-tunes.tsv (proposals table order). Batch 1034-1041 research next.
 2026-12-07 research 1034-1041 done: 88 query lines (Baby Face 11, Top of the World 14, Ida 10 (first Earl Fuller 1917 year-only, weak), Shadow 12, Clover 11, California 11, Hannah 11, Susie 8). Search started.
 2026-12-07 #1034-1041 matched: 61 recordings, verify 0 issues
+2026-12-07 #1042-1049 matched: 45 recordings, verify 0 issues (1 KNOWN_OK)

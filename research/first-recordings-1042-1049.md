@@ -218,3 +218,16 @@ Dated candidates: 8
 | John Denver |  | 1978 | Wikipedia (Live at the Sydney Opera House, 1978) https://en.wikipedia.org/wiki/It%27s_a_Sin_to_Tell_a_Lie | LP, 1978 | Live at the Sydney Opera House |  | Folk-pop live vocal |
 
 Dated candidates: 13
+
+## Spotify matching (2026-12-07)
+
+45 recordings matched from 81 search queries. Picks per tune are the row numbers of the pending tables above; rows not listed were left out.
+
+- 1042 I Wanna Be Loved by You: 01 (first), 02, 05, 06, 08. Out: 03, 04, 07 (no hit). 01 is dated to the month only, because DAHR (20 September 1928) and Wikipedia (5 September) disagree on the day.
+- 1043 Button Up Your Overcoat: 01 (first), 02, 03, 04, 07, 08, 10, 11, 12, 13, 14. Out: 05 (no hit); 06 Johnny Mercer (2:35 and 2:24 tracks, no way to tell which is the 1946 record); 09 Bing Crosby (1:51 on compilations, radio date not confirmable).
+- 1044 Singin' the Blues: 01 (first), 02, 03, 04, 08, 11, 12, 15, 16. Out: 05, 09, 14 (no hit); 06 and 07 Fletcher Henderson / Connie's Inn (tracks of 2:49, 2:50, 3:10 and 3:17 for two 1931 sessions; can't be told apart); 10 Marion Harris (she also recorded the song in 1920; the 3:00 hit has no date); 13 Original Memphis Five (the hit may be the 1920s band, not the 1957 LP). 04: the 3:21 track dated 1927-10-12 was skipped for the 3:02 one, closer to the 78's 2:59.
+- 1045 Happy Days Are Here Again: 02, 04, 06, 08. Out: 01 Casa Loma (first; hits of 3:14 and 3:00, no length to compare); 03, 05, 07 (no hit).
+- 1046 (If You Can't Sing It) You'll Have to Swing It: 01 (first), 03, 05, 06. Out: 02 Ella with Sy Oliver (the 5:14 hit sits on a mixed compilation and may be the 1961 version); 04 (no clear hit); 07 (hit is on a different album); 08, 09 (no hit). 05 runs 4:18 against the notes' 4:11.
+- 1047 The Dipsy Doodle: 01 (first), 03, 05. Out: 02 (no hit); 04 Jerry Gray (the 2:13 track also appears on a 1958 album and may be a remake).
+- 1048 Satan Takes a Holiday: 01 (first), 04, 07. Out: 02, 05, 06 (no hit); 03 Shep Fields (2:14 hit, too short for a 1937 78 side); 08 Anton LaVey (novelty, not for dancers).
+- 1049 It's a Sin to Tell a Lie: 04, 07, 09, 10, 12, 13. Out: 01 Dick Robertson (first), 02, 03, 06 (no hit); 05 Fats Waller (Spotify only has a V-Disc version, not the 1936 Victor side); 08 Billie Holiday (only "Take 1" on the complete set, not clearly the issued take); 11 Slim Whitman (he recorded it more than once).
