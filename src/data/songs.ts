@@ -83,6 +83,7 @@ import { songs as b1098_1105 } from './songs-1098-1105.ts';
 import { songs as b1106_1113 } from './songs-1106-1113.ts';
 import { songs as b1114_1121 } from './songs-1114-1121.ts';
 import { songs as b1122_1129 } from './songs-1122-1129.ts';
+import { songs as b1130_1136 } from './songs-1130-1136.ts';
 
 export const songs: Song[] = [
   ...b001_020,
@@ -165,4 +166,5 @@ export const songs: Song[] = [
   ...b1106_1113,
   ...b1114_1121,
   ...b1122_1129,
+  ...b1130_1136,
 ].sort((a, b) => a.rank - b.rank);
