@@ -161,7 +161,7 @@ Dated candidates: 9
 
 ## Spotify matching (2026-12-08)
 
-36 recordings matched; `tracks:verify` reports 0 issues.
+35 recordings matched; `tracks:verify` reports 0 issues.
 
 Per tune: My Babe 4, Ain't That a Shame 5, Hands Off 1, Rock Around the Clock 2, Drown in My Own Tears 5, Honky Tonk 2, Send for Me 7, Love Is Strange 9.
 

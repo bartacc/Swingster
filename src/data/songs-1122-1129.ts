@@ -12,7 +12,7 @@
 // - Rank 1124 Hands Off is the 1955 Jay McShann and Priscilla Bowman R&B hit. Rank 1125 has an earlier recording
 //   (Sonny Dae and His Knights, March 1954) than Bill Haley's. Rank 1129: Bo Diddley's earlier recording of Love Is
 //   Strange (May 1956) stayed unissued until 2007, so Mickey and Sylvia's record is the first issued version.
-// - Spotify matched 2026-12-08: 36 recordings; see the research note's "Spotify matching" section.
+// - Spotify matched 2026-12-08: 35 recordings; see the research note's "Spotify matching" section.
 
 import type { Song } from '../catalog.ts';
 
