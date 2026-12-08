@@ -1,5 +1,4 @@
 .env not found. Continuing without it.
 .env not found. Continuing without it.
-(node:9603) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(node:213) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
 (Use `node --trace-warnings ...` to show where the warning was created)
-DAILY CAP: 800 Spotify requests in the last 24 h (cap 800). Next request allowed at 12/8/2026, 6:11:04 AM. Stopping.
