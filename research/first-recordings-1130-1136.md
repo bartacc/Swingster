@@ -129,3 +129,19 @@ Dated candidates: 1 (fewer than 8: no other version found)
 | Eddie Condon | Eddie Condon guitar | 1952-01-28 | MusicBrainz (crowd-edited, sole source; title listed as Blues My Naughty Sweetie Gave to Me) |  | Eddie Condon: Columbia and Commodore compilations |  | Chicago-style jazz |
 
 Dated candidates: 7 (fewer than 8: three rows rest on MusicBrainz alone; Wild Bill Davison's 1956 version and Bix Beiderbecke's 1920s versions were not confirmed)
+
+## Spotify matching (2026-12-08)
+
+17 recordings matched; `tracks:verify` reports 0 issues. Every tune has its first recording.
+
+Per tune: Green Onions 2, Hit the Road Jack 4, I Didn't Like It the First Time 1, Sister Kate 4, Madame Dynamite 1, Jump Through the Window 1, Blues My Naughty Sweetie Gives to Me 4.
+
+Left out (fewer is better than wrong):
+- Green Onions: Harry James (only a 5:48 track on a 2024 compilation, not clearly the 1965 album); Count Basie, Dick Hyman (no hit).
+- Sister Kate: Mary Straine, Ross Gorman, the Southland Five, Eva Taylor (no hit).
+- Blues My Naughty Sweetie: Harry Raderman (no hit); Gene Krupa 1950 (only a Lu Watters track came up); Eddie Condon 1952 (the Spotify track is from a 1954 jam-session album, not the 1952 date).
+
+Judgement calls:
+- Madame Dynamite: Eddie Condon's 1933 side was first issued in England; one archive dates that issue 1944. Kept as first recording, but whether it was issued at the time is not settled.
+- I Didn't Like It the First Time: dated to the November 1947 session; the single came out in 1949.
+- Sister Kate, Earl Hines: dated 15 February 1929 (DAHR); a Mosaic listing says 12 December 1928.

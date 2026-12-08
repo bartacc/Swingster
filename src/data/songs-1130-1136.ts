@@ -16,7 +16,7 @@
 //   the first; the tune was recorded in several versions in 1922. Rank 1134: the first and only dated record is
 //   Eddie Condon's of 21 October 1933 (also attributed to the Chicago Rhythm Kings). Rank 1136: Ted Lewis's September
 //   1919 record is the earliest issued version found; a Marion Harris Victor side may be earlier but is unverified.
-// - Spotify matching is pending: every tune still has `recordings: []`.
+// - Spotify matched 2026-12-08: 17 recordings; see the research note's "Spotify matching" section.
 
 import type { Song } from '../catalog.ts';
 
@@ -47,7 +47,33 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Green Onions (album)', url: 'https://en.wikipedia.org/wiki/Green_Onions_(album)' },
       { label: 'Cover Me: Five Good Covers of Green Onions', url: 'https://www.covermesongs.com/2021/11/five-good-covers-green-onions-booker-t-the-mgs.html' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'green-onions--booker-t-and-the-m-1962',
+        spotifyId: '4fQMGlCawbTkH9yPPZ49kP',
+        performer: 'Booker T. and the M.G.’s',
+        personnel: 'Booker T. Jones organ; Steve Cropper guitar; Lewie Steinberg bass; Al Jackson Jr. drums',
+        recorded: '1962-06',
+        originalRelease: 'Volt then Stax 127 (45), 1962',
+        genre: 'Rhythm and blues',
+        style: 'Soul jazz organ blues',
+        isFirstRecording: true,
+        note: 'Recorded in Memphis, June 1962 (day not found). From Green Onions; 2:56.',
+        sources: ['https://en.wikipedia.org/wiki/Green_Onions', 'https://en.wikipedia.org/wiki/Green_Onions_(album)'],
+      },
+      {
+        id: 'green-onions--henry-mancini-1963',
+        spotifyId: '6oDBdMo2IAHxaY3s9L2cgW',
+        performer: 'Henry Mancini',
+        recorded: '1963',
+        dateIsRelease: true,
+        originalRelease: 'Uniquely Mancini, RCA, 1963',
+        genre: 'Swing (modern)',
+        style: 'Orchestral pop',
+        note: 'No session date found; original release 1963. From Uniquely Manicini; 2:51.',
+        sources: [],
+      },
+    ],
   },
   // ───────────────────────────── 1131. Hit the Road Jack ─────────────────────────────
   {
@@ -75,7 +101,56 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Hit the Road Jack', url: 'https://en.wikipedia.org/wiki/Hit_the_Road_Jack' },
       { label: 'Wikipedia: The Genius Hits the Road', url: 'https://en.wikipedia.org/wiki/The_Genius_Hits_the_Road' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'hit-the-road-jack--ray-charles-1961',
+        spotifyId: '28oWUQCEDG6sK0HTev979v',
+        performer: 'Ray Charles',
+        personnel: 'Ray Charles vocal and piano; the Raelettes',
+        recorded: '1961-06',
+        originalRelease: 'ABC-Paramount (45), Aug 1961',
+        genre: 'Rhythm and blues',
+        style: 'R&B',
+        isFirstRecording: true,
+        note: 'Recorded in New York, June 1961. 1:59.',
+        sources: ['https://en.wikipedia.org/wiki/Hit_the_Road_Jack'],
+      },
+      {
+        id: 'hit-the-road-jack--the-stampeders-1975',
+        spotifyId: '21EszlvwsfCmeftltV4CM5',
+        performer: 'The Stampeders',
+        personnel: 'with Wolfman Jack',
+        recorded: '1975',
+        dateIsRelease: true,
+        originalRelease: 'Steamin’, 1975',
+        genre: 'Other',
+        style: 'Rock',
+        note: 'No session date found; original release 1975. From Steamin; 2:52.',
+        sources: ['https://en.wikipedia.org/wiki/Hit_the_Road_Jack'],
+      },
+      {
+        id: 'hit-the-road-jack--david-fathead-newman-2004',
+        spotifyId: '1bfvcihrRA8ciDbwsut9S5',
+        performer: 'David “Fathead” Newman',
+        recorded: '2004-08-14',
+        originalRelease: 'I Remember Brother Ray, HighNote, 2005',
+        genre: 'Soul jazz',
+        style: 'Soul jazz',
+        note: 'From I Remember Brother Ray; 5:44.',
+        sources: [],
+      },
+      {
+        id: 'hit-the-road-jack--maceo-parker-2007',
+        spotifyId: '76lJbfWzSk8kmdhk0Wt7o9',
+        performer: 'Maceo Parker',
+        recorded: '2007-02',
+        originalRelease: 'Roots and Grooves, released 2010',
+        genre: 'Soul jazz',
+        style: 'Funk',
+        note: 'From Roots & Grooves; 5:09.',
+        sources: [],
+      },
+    ],
   },
   // ───────────────────────────── 1132. I Didn't Like It the First Time ─────────────────────────────
   {
@@ -103,7 +178,21 @@ export const songs: Song[] = [
       { label: '45worlds: Capitol 15367', url: 'https://mail.45worlds.com/78rpm/record/15367' },
       { label: 'Vox Populi: The Spinach Song', url: 'https://voxpopulisphere.com/2015/02/14/video-the-spinach-song-i-didnt-like-it-the-first-time-by-julia-lee' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'i-didnt-like-it-the-first-time--julia-lee-and-her-boy-1947',
+        spotifyId: '1YOT8oceyF5F1k9GAew4ZJ',
+        performer: 'Julia Lee and Her Boy Friends',
+        personnel: 'Julia Lee vocal and piano',
+        recorded: '1947-11',
+        originalRelease: 'Capitol 15367 (78), 1949 (45worlds https://mail.45worlds.com/78rpm/record/15367 gives February 1949)',
+        genre: 'Jump blues',
+        style: 'Kansas City blues novelty',
+        isFirstRecording: true,
+        note: 'Also known as “The Spinach Song”. Recorded November 1947 per a Capitol session list; the single came out in 1949. From Party Time; 2:55.',
+        sources: ['https://en.wikipedia.org/wiki/Julia_Lee_(musician)'],
+      },
+    ],
   },
   // ───────────────────────────── 1133. Sister Kate ─────────────────────────────
   {
@@ -131,7 +220,56 @@ export const songs: Song[] = [
       { label: 'DAHR: Columbia matrix 80556, Leona Williams', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000028323' },
       { label: 'DAHR: Victor matrix BS-043376, Muggsy Spanier\'s Ragtime Band', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/200040650' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'sister-kate--leona-williams-and-her-dixie-band-1922',
+        spotifyId: '1Hfc0YFrbSHqZGMiOSdKnO',
+        performer: 'Leona Williams and Her Dixie Band',
+        personnel: 'Leona Williams vocal',
+        recorded: '1922-09-18',
+        originalRelease: 'Columbia A3713 (78), 1922',
+        genre: 'Early jazz',
+        style: '1920s hot dance band',
+        isFirstRecording: true,
+        note: 'Earliest firmly dated recording; Columbia A3713. Mary Straine’s Black Swan side may be earlier, but its date is doubtful. From Sugar Blues (The Complete Recorded Works New York 1922-1927); 3:08.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000028323'],
+      },
+      {
+        id: 'sister-kate--the-georgians-1922',
+        spotifyId: '5HtUjcCeMF5OHJhihq1M3t',
+        performer: 'The Georgians',
+        recorded: '1922-11-29',
+        originalRelease: 'Columbia (78), 1922',
+        genre: 'Early jazz',
+        style: '1920s dance band',
+        note: 'From The Georgians 1922-1923; 3:08.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000028462'],
+      },
+      {
+        id: 'sister-kate--earl-hines-and-his-orchestra-1929',
+        spotifyId: '3X3xZC7Wx9t6PoWBSrNzY4',
+        performer: 'Earl Hines and His Orchestra',
+        personnel: 'Earl Hines piano and vocal',
+        recorded: '1929-02-15',
+        originalRelease: 'Victor 22683 (78)',
+        genre: 'Early jazz',
+        style: 'Chicago big band',
+        note: 'DAHR gives 15 February 1929; a Mosaic listing gives 12 December 1928. 3:10.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/800022674'],
+      },
+      {
+        id: 'sister-kate--muggsy-spanier-and-his-ragtime-1939',
+        spotifyId: '0qr0iJXrY9yT1Msfu5HR8a',
+        performer: 'Muggsy Spanier and His Ragtime Band',
+        personnel: 'Muggsy Spanier cornet; George Brunis trombone and vocal',
+        recorded: '1939-11-10',
+        originalRelease: 'Bluebird B-10506 (78), 1939',
+        genre: 'Early jazz',
+        style: 'Dixieland revival',
+        note: 'Bluebird. 2:53.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200040650'],
+      },
+    ],
   },
   // ───────────────────────────── 1134. Madame Dynamite ─────────────────────────────
   {
@@ -157,7 +295,21 @@ export const songs: Song[] = [
       { label: 'Internet Archive: Madame Dynamite, Eddie Condon and His Orch. (Parlophone R 2938)', url: 'https://archive.org/details/78_madame-dynamite_eddie-condon-and-his-orch-alex-hill_gbia0387530b' },
       { label: 'Internet Archive: Madame Dynamite, Chicago Rhythm Kings', url: 'https://archive.org/details/78_madame-dynamite_chicago-rhythm-kings-max-kaminsky-floyd-obrien-bud-freeman-eddie-c_gbia0253301a' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'madame-dynamite--eddie-condon-and-his-orchestra-1933',
+        spotifyId: '3Gw9UCda4LcYnASJE70bXH',
+        performer: 'Eddie Condon and His Orchestra',
+        personnel: 'Alex Hill piano; one Internet Archive transfer lists Max Kaminsky; Floyd O’Brien; Bud Freeman; Eddie Condon; Pee Wee Russell; Artie Bernstein; Sidney Catlett (unverified)',
+        recorded: '1933-10-21',
+        originalRelease: 'Parlophone R 2938 (78; Internet Archive lists 1944), flip side Tennessee Twilight',
+        genre: 'Early jazz',
+        style: 'Chicago-style hot jazz',
+        isFirstRecording: true,
+        note: 'Recorded in New York, 21 October 1933; first issued in England on Parlophone (issue year uncertain). 3:00.',
+        sources: ['https://archive.org/details/03ShesFunnyThatWay'],
+      },
+    ],
   },
   // ───────────────────────────── 1135. Jump Through the Window ─────────────────────────────
   {
@@ -184,7 +336,21 @@ export const songs: Song[] = [
       { label: 'jazzdisco.org: Roy Eldridge discography', url: 'https://www.jazzdisco.org/roy-eldridge/discography/' },
       { label: 'DAHR: Brunswick 80117', url: 'https://adp.library.ucsb.edu/index.php/objects/refer/324681' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'jump-through-the-window--roy-eldridge-and-his-orchestra-1943',
+        spotifyId: '2HWWhFAsmn5GEVmkh25vAj',
+        performer: 'Roy Eldridge and His Orchestra',
+        personnel: 'Roy Eldridge trumpet; Joe Eldridge and Andrew Gardner altos; Tom Archia and Ike Quebec tenors; Rozelle Gayle piano; Ted Sturgis bass; Harold West drums',
+        recorded: '1943-11-16',
+        originalRelease: 'Brunswick 80117 (78), coupled with The Gasser',
+        genre: 'Swing',
+        style: 'Small-band swing',
+        isFirstRecording: true,
+        note: 'Recorded in Chicago, 16 November 1943. 2:43.',
+        sources: ['https://www.jazzdisco.org/roy-eldridge/discography/', 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000359260'],
+      },
+    ],
   },
   // ───────────────────────────── 1136. Blues My Naughty Sweetie Gives to Me ─────────────────────────────
   {
@@ -213,6 +379,55 @@ export const songs: Song[] = [
       { label: 'DAHR: Brunswick matrix C2260, Jimmie Noone', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000236812' },
       { label: 'MusicBrainz: Blues My Naughty Sweetie Gives to Me', url: 'https://musicbrainz.org/work/3f9edf58-cc31-41ea-b421-f161bbac5635' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'blues-my-naughty-sweetie-gives-to-me--ted-lewis-jazz-band-1919',
+        spotifyId: '60pLyqQqN5Q1Uwx91Y37fZ',
+        performer: 'Ted Lewis Jazz Band',
+        personnel: 'Ted Lewis clarinet',
+        recorded: '1919-09-05',
+        originalRelease: 'Columbia A2798 (78), 1919',
+        genre: 'Early jazz',
+        style: 'Early jazz band',
+        isFirstRecording: true,
+        note: 'Earliest-known issued recording; Columbia A2798. From Runnin’ Wild: The Early Years 1919-1926; 3:04.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000026401'],
+      },
+      {
+        id: 'blues-my-naughty-sweetie-gives-to-me--esther-walker-1919',
+        spotifyId: '60G9mKBVSqD9WfNeBIXf4L',
+        performer: 'Esther Walker',
+        recorded: '1919-09-26',
+        originalRelease: 'Victor 18619 (78), Dec 1919',
+        genre: 'Early jazz',
+        style: 'Vaudeville blues',
+        note: '2:47.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/700008342'],
+      },
+      {
+        id: 'blues-my-naughty-sweetie-gives-to-me--jimmie-noone-s-apex-club-1928',
+        spotifyId: '4lggEdDFmftg1yl365izzw',
+        performer: 'Jimmie Noone’s Apex Club Orchestra',
+        personnel: 'Jimmie Noone clarinet',
+        recorded: '1928-08-23',
+        originalRelease: 'Vocalion 1215 (78); Brunswick 80026',
+        genre: 'Early jazz',
+        style: 'Chicago hot jazz',
+        note: 'From Jimmie Noone 1928; 3:03.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000236812'],
+      },
+      {
+        id: 'blues-my-naughty-sweetie-gives-to-me--sidney-bechet-and-his-hot-1951',
+        spotifyId: '5qW6L4VphyCyX0sRN1Zi7D',
+        performer: 'Sidney Bechet and His Hot Six',
+        personnel: 'Sidney Bechet clarinet',
+        recorded: '1951-11-05',
+        originalRelease: 'Sidney Bechet: Giant of Jazz / Hot Six sessions, 1951',
+        genre: 'Early jazz',
+        style: 'New Orleans revival',
+        note: 'Blue Note session. From The Blue Note Hot Jazz Collecton, Vol. Three; 5:44. Release date from MusicBrainz (crowd-edited, sole source).',
+        sources: [],
+      },
+    ],
   },
 ];
