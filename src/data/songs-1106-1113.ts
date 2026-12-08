@@ -11,7 +11,7 @@
 //   the research note says so.
 // - Rank 1109 3 O'Clock Blues: Lowell Fulson's June 1946 record is the first recording; B.B. King's 1951 remake is
 //   the version dancers know. Rank 1108 is Peppermint Harris's song, not Camille Bob's 1965 song of the same title.
-// - Spotify matching is pending: every tune still has `recordings: []`.
+// - Spotify matched 2026-12-08: 20 recordings; see the research note's "Spotify matching" section.
 
 import type { Song } from '../catalog.ts';
 
@@ -44,7 +44,69 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Muddy, Brass & the Blues', url: 'https://en.wikipedia.org/wiki/Muddy,_Brass_%26_the_Blues' },
       { label: 'Wikipedia: Damn Right, I\'ve Got the Blues', url: 'https://en.wikipedia.org/wiki/Damn_Right,_I%27ve_Got_the_Blues' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'black-night--charles-brown-1950',
+        spotifyId: '25Uu8F4HN4bX9PwAkmro9n',
+        performer: 'Charles Brown',
+        personnel: 'Charles Brown piano and vocal; Maxwell Davis tenor saxophone',
+        recorded: '1950-12-21',
+        originalRelease: 'Aladdin (78), Jan 1951',
+        genre: 'Rhythm and blues',
+        style: 'Slow West Coast blues',
+        isFirstRecording: true,
+        note: 'From The Best Of Charles Brown: Driftin’ Blues; 3:08.',
+        sources: ['https://en.wikipedia.org/wiki/Black_Night_(Charles_Brown_song)'],
+      },
+      {
+        id: 'black-night--muddy-waters-1966',
+        spotifyId: '3oXPoVowMtVGKGN90FXYZp',
+        performer: 'Muddy Waters',
+        personnel: 'Muddy Waters vocal guitar; James Cotton harmonica; Otis Spann piano; Gene Barge tenor saxophone; Calvin Jones bass; Willie Smith drums',
+        recorded: '1966-06',
+        originalRelease: 'Chess LP 1507, 26 Oct 1966',
+        genre: 'Rhythm and blues',
+        style: 'Chicago blues with horns',
+        note: 'Album sessions 22 and 23 June 1966. From Muddy, Brass & the Blues; 3:18.',
+        sources: ['https://en.wikipedia.org/wiki/Muddy,_Brass_%26_the_Blues'],
+      },
+      {
+        id: 'black-night--bobby-blue-bland-1965',
+        spotifyId: '6bLyL52pIKd3TGgNDJeQPn',
+        performer: 'Bobby “Blue” Bland',
+        recorded: '1965',
+        dateIsRelease: true,
+        originalRelease: 'single, 1965',
+        genre: 'Rhythm and blues',
+        style: 'Blues-soul ballad',
+        note: 'No session date found; original release 1965. From Turn On Your Love Light: The Duke Recordings Volume 2; 2:50.',
+        sources: ['https://en.wikipedia.org/wiki/Bobby_Bland'],
+      },
+      {
+        id: 'black-night--dr-john-1989',
+        spotifyId: '4NZtvO2hpaDXL2yfPmPrBI',
+        performer: 'Dr. John',
+        recorded: '1989',
+        dateIsRelease: true,
+        originalRelease: 'In a Sentimental Mood, 1989',
+        genre: 'Vocal jazz',
+        style: 'New Orleans piano blues, vocal',
+        note: 'No session date found; original release 1989. From In A Sentimental Mood; 4:12.',
+        sources: [],
+      },
+      {
+        id: 'black-night--buddy-guy-1991',
+        spotifyId: '1K60GUSwccNld3jwI7F0d4',
+        performer: 'Buddy Guy',
+        recorded: '1991',
+        dateIsRelease: true,
+        originalRelease: '1 Jul 1991',
+        genre: 'Rhythm and blues',
+        style: 'Electric Chicago blues',
+        note: 'No session date found; original release 1991. From Damn Right, I’ve Got The Blues; 7:41.',
+        sources: ['https://en.wikipedia.org/wiki/Damn_Right,_I%27ve_Got_the_Blues'],
+      },
+    ],
   },
   // ───────────────────────────── 1107. Chica Boo ─────────────────────────────
   {
@@ -72,7 +134,22 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Lloyd Glenn', url: 'https://en.wikipedia.org/wiki/Lloyd_Glenn' },
       { label: 'Be Bop Wino: Lloyd Glenn Presents All Time Favorites', url: 'https://bebopwinorip.blogspot.com/2020/02/lloyd-glenn-presents-all-time-favorites.html' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'chica-boo--lloyd-glenn-1951',
+        spotifyId: '3SSJoWMrq06JgNpMzrq4Y8',
+        performer: 'Lloyd Glenn',
+        personnel: 'Lloyd Glenn piano; Billy Hadnott bass; Bob Harvey drums; Earl Burton bongos',
+        recorded: '1951-03',
+        dateIsRelease: true,
+        originalRelease: 'Swing Time 254 (78), Mar 1951',
+        genre: 'Rhythm and blues',
+        style: 'R&B piano instrumental',
+        isFirstRecording: true,
+        note: 'Recorded in Los Angeles in 1950 or 1951 (year not settled); original release Swing Time 254, March 1951. From Old Time Shuffle: The Piano Blues of Lloyd Glenn; 2:23.',
+        sources: ['https://bebopwinorip.blogspot.com/2020/02/lloyd-glenn-presents-all-time-favorites.html'],
+      },
+    ],
   },
   // ───────────────────────────── 1108. I Got Loaded ─────────────────────────────
   {
@@ -98,7 +175,21 @@ export const songs: Song[] = [
       { label: 'Wikipedia: I Got Loaded (Peppermint Harris song)', url: 'https://en.wikipedia.org/wiki/I_Got_Loaded_(Peppermint_Harris_song)' },
       { label: 'Wayback Attack: Peppermint Harris', url: 'https://waybackattack.com/harrispeppermint.html' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'i-got-loaded--peppermint-harris-1951',
+        spotifyId: '62M2rhuEX9OsLMuU6S1mF9',
+        performer: 'Peppermint Harris',
+        personnel: 'Maxwell Davis arranging; band not itemised',
+        recorded: '1951',
+        originalRelease: 'Aladdin (78), Sep 1951',
+        genre: 'Rhythm and blues',
+        style: 'Houston R&B blues',
+        isFirstRecording: true,
+        note: 'Recorded 1951 (exact date not found); issued on Aladdin in September 1951. From The Aladdin Records Story; 2:29.',
+        sources: ['https://en.wikipedia.org/wiki/I_Got_Loaded_(Peppermint_Harris_song)'],
+      },
+    ],
   },
   // ───────────────────────────── 1109. 3 O'Clock Blues ─────────────────────────────
   {
@@ -127,7 +218,46 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Singin\' the Blues', url: 'https://en.wikipedia.org/wiki/Singin%27_the_Blues' },
       { label: 'Wikipedia: Riding with the King (album)', url: 'https://en.wikipedia.org/wiki/Riding_with_the_King_(B.B._King_and_Eric_Clapton_album)' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: '3-oclock-blues--lowell-fulson-1946',
+        spotifyId: '4cDwXXsT9tJtPKO2ouBrSt',
+        performer: 'Lowell Fulson',
+        personnel: 'Lowell Fulson guitar and vocal',
+        recorded: '1946-06',
+        originalRelease: 'Down Town / Down Beat (78), 1948',
+        genre: 'Rhythm and blues',
+        style: 'Slow West Coast blues',
+        isFirstRecording: true,
+        note: 'Recorded as “Three O’Clock Blues”, June 1946. From 1946-1947; 3:06.',
+        sources: ['https://en.wikipedia.org/wiki/Three_O%27Clock_Blues'],
+      },
+      {
+        id: '3-oclock-blues--b-b-king-1951',
+        spotifyId: '3dMPUlszhwChT20apPFjcA',
+        performer: 'B.B. King',
+        personnel: 'B.B. King guitar and vocal; Ike Turner piano; Evelyn Young saxophone',
+        recorded: '1951',
+        originalRelease: 'RPM (78), Dec 1951',
+        genre: 'Rhythm and blues',
+        style: 'Slow Memphis blues',
+        note: 'Recorded in Memphis about September 1951 (day not found); issued on RPM in December 1951. From Singin’ the Blues; 3:03.',
+        sources: ['https://en.wikipedia.org/wiki/Three_O%27Clock_Blues'],
+      },
+      {
+        id: '3-oclock-blues--b-b-king-and-eric-2000',
+        spotifyId: '6lWxIJH0CyUtmFaIAeVmTQ',
+        performer: 'B.B. King and Eric Clapton',
+        personnel: 'B.B. King and Eric Clapton guitars and vocals',
+        recorded: '2000',
+        dateIsRelease: true,
+        originalRelease: 'Reprise, 12 Jun 2000',
+        genre: 'Rhythm and blues',
+        style: 'Blues duet',
+        note: 'No session date found; original release 2000. From Riding With The King; 8:37.',
+        sources: ['https://en.wikipedia.org/wiki/Riding_with_the_King_(B.B._King_and_Eric_Clapton_album)'],
+      },
+    ],
   },
   // ───────────────────────────── 1110. Lawdy Miss Clawdy ─────────────────────────────
   {
@@ -155,7 +285,44 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Lawdy Miss Clawdy', url: 'https://en.wikipedia.org/wiki/Lawdy_Miss_Clawdy' },
       { label: 'Elvis Presley Music: The New York Sessions 1956', url: 'https://www.elvispresleymusic.com.au/elvis-presley-new-york-sessions.html' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'lawdy-miss-clawdy--lloyd-price-1952',
+        spotifyId: '6onpq26uZ28rt6C8pMmx3F',
+        performer: 'Lloyd Price',
+        personnel: 'Lloyd Price vocal; Fats Domino piano; Earl Palmer drums; Dave Bartholomew producing',
+        recorded: '1952-03-13',
+        originalRelease: 'Specialty (78), Apr 1952',
+        genre: 'Rhythm and blues',
+        style: 'New Orleans R&B shuffle',
+        isFirstRecording: true,
+        note: 'From Specialty Profiles: Lloyd Price; 2:30.',
+        sources: ['https://en.wikipedia.org/wiki/Lawdy_Miss_Clawdy'],
+      },
+      {
+        id: 'lawdy-miss-clawdy--elvis-presley-1956',
+        spotifyId: '4H59Bb8qU5fj9gQL1jXWLt',
+        performer: 'Elvis Presley',
+        personnel: 'Elvis Presley vocal',
+        recorded: '1956-02-03',
+        originalRelease: 'RCA 20-6642 / 47-6642, 1956',
+        genre: 'Other',
+        style: 'Rockabilly-R&B',
+        note: 'From For LP Fans Only; 2:10.',
+        sources: ['https://www.elvispresleymusic.com.au/elvis-presley-new-york-sessions.html'],
+      },
+      {
+        id: 'lawdy-miss-clawdy--larry-williams-1957',
+        spotifyId: '2rp5a3fPXd8iMVIlVNRAZT',
+        performer: 'Larry Williams',
+        recorded: '1957-09-11',
+        originalRelease: '1959 (first release per the snippet)',
+        genre: 'Rhythm and blues',
+        style: 'Rock and roll R&B',
+        note: 'From Here’s Larry Williams; 2:13.',
+        sources: [],
+      },
+    ],
   },
   // ───────────────────────────── 1111. Juke ─────────────────────────────
   {
@@ -183,7 +350,21 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Juke (instrumental)', url: 'https://en.wikipedia.org/wiki/Juke_(instrumental)' },
       { label: 'Wikipedia: Little Walter discography', url: 'https://en.wikipedia.org/wiki/Little_Walter_discography' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'juke--little-walter-1952',
+        spotifyId: '5PMA4C77wtcfjYLcl4xD3M',
+        performer: 'Little Walter',
+        personnel: 'Little Walter harmonica; with Muddy Waters’s band (individual players not itemised in the source read)',
+        recorded: '1952-05-12',
+        originalRelease: 'Checker 758 (78), 1952',
+        genre: 'Rhythm and blues',
+        style: 'Chicago blues harmonica instrumental',
+        isFirstRecording: true,
+        note: 'From The Best Of Little Walter; 2:45.',
+        sources: ['https://en.wikipedia.org/wiki/Juke_(instrumental)'],
+      },
+    ],
   },
   // ───────────────────────────── 1112. Five Long Years ─────────────────────────────
   {
@@ -213,7 +394,68 @@ export const songs: Song[] = [
       { label: 'Wikipedia: From the Cradle', url: 'https://en.wikipedia.org/wiki/From_the_Cradle' },
       { label: 'Wikipedia: Guess Who (B.B. King album)', url: 'https://en.wikipedia.org/wiki/Guess_Who_(B.B._King_album)' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'five-long-years--eddie-boyd-1952',
+        spotifyId: '1AY4VsWt46vt7meN1V7ho7',
+        performer: 'Eddie Boyd',
+        personnel: 'Eddie Boyd piano and vocal; Ernest Cotton tenor saxophone; L. C. McKinley guitar; Alfred Elkins bass; Percy Walker drums',
+        recorded: '1952',
+        originalRelease: 'J.O.B. (78), Jul 1952',
+        genre: 'Rhythm and blues',
+        style: 'Chicago blues',
+        isFirstRecording: true,
+        note: 'Recorded in Chicago in 1952; the notes put the session in May or June, but Spotify dates the single 22 April 1952, so only the year is given. From Five Long Years / Blue Coat Man; 2:38.',
+        sources: ['https://en.wikipedia.org/wiki/Five_Long_Years'],
+      },
+      {
+        id: 'five-long-years--the-yardbirds-1964',
+        spotifyId: '3W6c2haFbgs1K0ZdWSWlNm',
+        performer: 'The Yardbirds',
+        personnel: 'Eric Clapton lead guitar; Keith Relf vocal and harmonica; Chris Dreja guitar; Paul Samwell-Smith bass; Jim McCarty drums',
+        recorded: '1964-03-20',
+        originalRelease: 'Columbia (UK LP), 4 Dec 1964',
+        genre: 'Other',
+        style: 'British blues-rock (live)',
+        note: 'Live at the Marquee Club, London. From Five Live Yardbirds; 5:04.',
+        sources: ['https://en.wikipedia.org/wiki/Five_Live_Yardbirds'],
+      },
+      {
+        id: 'five-long-years--b-b-king-1965',
+        spotifyId: '3k8CfMZMLR5AJHhEU6ONfS',
+        performer: 'B.B. King',
+        recorded: '1965',
+        originalRelease: 'The Jungle (first issue); Guess Who, ABC, 1972',
+        genre: 'Rhythm and blues',
+        style: 'Electric blues',
+        note: 'Recorded 1965 (exact date not found); this 5:19 version was issued on Guess Who (ABC, 1972). 5:19.',
+        sources: ['https://en.wikipedia.org/wiki/Guess_Who_(B.B._King_album)'],
+      },
+      {
+        id: 'five-long-years--buddy-guy-1991',
+        spotifyId: '2KmbJ0Mn8A36mETiWZjoQw',
+        performer: 'Buddy Guy',
+        recorded: '1991',
+        dateIsRelease: true,
+        originalRelease: '1 Jul 1991',
+        genre: 'Rhythm and blues',
+        style: 'Electric blues',
+        note: 'No session date found; original release 1991. From Damn Right, I’ve Got The Blues; 8:25.',
+        sources: ['https://en.wikipedia.org/wiki/Damn_Right,_I%27ve_Got_the_Blues'],
+      },
+      {
+        id: 'five-long-years--eric-clapton-1994',
+        spotifyId: '7mdznHVGqPbcviLMxTJwti',
+        performer: 'Eric Clapton',
+        personnel: 'Eric Clapton guitar and vocal',
+        recorded: '1994',
+        originalRelease: '12 Sep 1994',
+        genre: 'Rhythm and blues',
+        style: 'Electric blues',
+        note: 'Recorded at Olympic Studios, Barnes, 1994. From From the Cradle; 4:47.',
+        sources: ['https://en.wikipedia.org/wiki/From_the_Cradle'],
+      },
+    ],
   },
   // ───────────────────────────── 1113. 5-10-15 Hours ─────────────────────────────
   {
@@ -241,6 +483,20 @@ export const songs: Song[] = [
       { label: 'Wikipedia: 5-10-15 Hours', url: 'https://en.wikipedia.org/wiki/5-10-15_Hours' },
       { label: 'DAHR: Atlantic matrix 804 (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000494951' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: '5-10-15-hours--ruth-brown-1952',
+        spotifyId: '5s3y6NAyehAhTB13q3OC6g',
+        performer: 'Ruth Brown',
+        personnel: 'Ruth Brown vocal; Vann Walls piano; Willis Jackson tenor saxophone; Connie Kay drums',
+        recorded: '1952-02-13',
+        originalRelease: 'Atlantic (78), Mar 1952',
+        genre: 'Rhythm and blues',
+        style: 'R&B blues',
+        isFirstRecording: true,
+        note: 'From Miss Rhythm: Greatest Hits And More; 3:11.',
+        sources: ['https://en.wikipedia.org/wiki/5-10-15_Hours', 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000494951'],
+      },
+    ],
   },
 ];

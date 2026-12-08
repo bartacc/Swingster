@@ -164,3 +164,16 @@ Dated candidates: 6 (fewer than 8: only six dated versions: the Wikipedia articl
 | Ruth Brown (**first**) | Ruth Brown vocal, Vann Walls piano, Willis Jackson tenor saxophone, Connie Kay drums | 1952-02-13 | Wikipedia https://en.wikipedia.org/wiki/5-10-15_Hours; DAHR Atlantic matrix 804 (search snippet) https://adp.library.ucsb.edu/index.php/matrix/refer/2000494951 | Atlantic (78), Mar 1952 | Ruth Brown: Miss Rhythm / Atlantic R&B 1947-1952 | 2:59 | R&B blues |
 
 Dated candidates: 1 (fewer than 8: only the original has a sourced date; no dated covers were found)
+
+## Spotify matching (2026-12-08)
+
+20 recordings matched from 25 search queries (the first run on 7 December stopped at the Spotify daily cap and was rerun in full). Picks per tune are the row numbers of the pending tables above; rows not listed were left out.
+
+- 1106 Black Night: 01 (first), 02, 03, 05, 06. Out: 04 (the 1971 remake can't be told from the original on compilations).
+- 1107 Chica Boo: 01 (first), dated to its March 1951 release because the session year is unsettled.
+- 1108 I Got Loaded: 01 (first).
+- 1109 3 O'Clock Blues: 01 (first, Lowell Fulson's "Three O'Clock Blues"), 02, 03.
+- 1110 Lawdy Miss Clawdy: 01 (first), 02, 03.
+- 1111 Juke: 01 (first). Out: 02 Charlie Musselwhite and 04 James Cotton (hits are on later compilations and live albums that can't be tied to the dated versions); 03 (no hit).
+- 1112 Five Long Years: 01 (first), 03, 04, 05, 06. Out: 02 Junior Parker (tracks of 2:23, 2:26 and 3:03; can't tell which is 1959). 01: Spotify dates the single 22 April 1952, before the notes' May/June session, so only the year is kept. 04 is the 5:19 version from Guess Who, not the 3:28 one on The Jungle.
+- 1113 5-10-15 Hours: 01 (first). All hits run 3:11–3:15 against the notes' 2:59; no other version of the song by Ruth Brown is known, so the match was kept.
