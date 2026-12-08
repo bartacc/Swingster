@@ -155,3 +155,14 @@ Left out: Peppermint Harris "Bad, Bad Wiskey" (a compilation track found on Musi
 Dated candidates: 4 (fewer than 8)
 
 Left out: Roosevelt Sykes (1945; no label or date found; his 1936 "Honeydripper" is a different song), Liggins's Specialty remake (Specialty 338, no session found) and the 1962 Mercury LP, Louis Jordan "The Dripper" (1954), Rusty Bryant (1955), King Curtis (1959), the Clovers (1961), Oscar Peterson Trio (1963, Night Train), Buddy Guy (1972), Count Basie with Joe Turner (1973), Jo Jo Zep and the Falcons (1978), Dr. John (1981), the Jets (1982), Charles Brown (1996) and others named only in Wikipedia or originals.be lists without sessions or albums; "Shortnin' Bread" (the traditional song Liggins says he adapted).
+
+## Spotify matching (2026-12-08)
+
+13 recordings added; `tracks:verify` reports 0 issues.
+
+- First recordings found for 1211 (Turner), 1214 (Milburn; the 2:50 track matches the 1947 side, not the 1956 remake) and 1215 (Milburn, session-dated track title).
+- No recordings: 1210 All She Wants to Do Is Rock and 1212 Flip, Flop and Fly (the Turner originals had no hit; covers were not matched).
+- 1209: Hank Penny's 1949 original can't be told apart from his 1954 remake on Spotify, so Penny is skipped; Wynonie Harris's track (title dated 02-27-51) is added.
+- 1213: Turner's original had no hit; Burnette, Costello and McCartney added.
+- 1216: the 1944 Bronze first recording was not identified; the 1945 Exclusive re-recording (Part 1) and Calloway's record are added. Lunceford had no hit.
+- Skipped: Maxwell Davis's "Bristol Drive" (sole crowd-edited source), Bees Make Honey and Downchild (no hit), and Blues Brothers tribute or karaoke tracks.

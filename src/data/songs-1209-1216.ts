@@ -21,7 +21,7 @@
 //   Milburn's session was 21 September 1950; a Maxwell Davis instrumental, "Bristol Drive", is dated June 1950 by
 //   SecondHandSongs alone. Rank 1216: the proposed 1945 Exclusive 207 is a re-recording; SecondHandSongs (crowd-edited)
 //   says Liggins first cut it for Bronze in October 1944, and Wikipedia's discography lists Bronze 125 (1944).
-// - Spotify matching is pending: every tune still has `recordings: []`.
+// - Spotify matched 2026-12-08: 13 recordings; see the research note's "Spotify matching" section.
 
 import type { Song } from '../catalog.ts';
 
@@ -52,7 +52,20 @@ export const songs: Song[] = [
       { label: '45worlds: King 4461, Wynonie Harris (search snippet)', url: 'https://www.45worlds.com/78rpm/record/4461' },
       { label: 'DAHR: Decca matrix L 7892, Hank Penny (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000274315' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'bloodshot-eyes--wynonie-harris-1951',
+        spotifyId: '46GRyn7HVW9CfqybFtYchu',
+        performer: 'Wynonie Harris',
+        recorded: '1951',
+        dateIsRelease: true,
+        originalRelease: 'King 4461 (78, coupled with "Confessin’ the Blues"), 1951',
+        genre: 'Rhythm and blues',
+        style: 'Jump blues',
+        note: 'Spotify title gives the session as 02-27-51, which is consistent with the 1951 release. From Complete Jazz Series 1950 - 1952; 2:42.',
+        sources: ['https://en.wikipedia.org/wiki/Bloodshot_Eyes_(song)', 'https://www.45worlds.com/78rpm/record/4461'],
+      },
+    ],
   },
   // ───────────────────────────── 1210. All She Wants to Do Is Rock ─────────────────────────────
   {
@@ -77,7 +90,7 @@ export const songs: Song[] = [
       { label: 'Wikipedia: All She Wants to Do Is Rock', url: 'https://en.wikipedia.org/wiki/All_She_Wants_to_Do_Is_Rock' },
       { label: '45worlds: King 4304 (search snippet)', url: 'https://www.45worlds.com/78rpm/record/4304' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [], // no Spotify match (2026-12-08); see research note
   },
   // ───────────────────────────── 1211. Shake, Rattle and Roll ─────────────────────────────
   {
@@ -104,7 +117,44 @@ export const songs: Song[] = [
       { label: 'jazzdisco.org: Atlantic Records discography 1954', url: 'https://www.jazzdisco.org/atlantic-records/discography-1954/' },
       { label: 'originals.be: Shake, Rattle and Roll', url: 'https://www.originals.be/en/originals/5435' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'shake-rattle-and-roll--big-joe-turner-1954',
+        spotifyId: '7aLoa1F3EoM8AeC6Ao1RKz',
+        performer: 'Big Joe Turner',
+        personnel: 'Jesse Stone piano; Mickey Baker guitar; Sam Taylor tenor saxophone; Connie Kay drums',
+        recorded: '1954-02-15',
+        originalRelease: 'Atlantic 1026 (78, coupled with "You Know I Love You"), April 1954',
+        genre: 'Rhythm and blues',
+        style: 'Jump blues and early rock and roll',
+        isFirstRecording: true,
+        note: 'From Shake Rattle & Rock; 2:59.',
+        sources: ['https://www.jazzdisco.org/atlantic-records/discography-1954/', 'https://en.wikipedia.org/wiki/Shake,_Rattle_and_Roll'],
+      },
+      {
+        id: 'shake-rattle-and-roll--bill-haley-and-his-comets-1954',
+        spotifyId: '5z2Gef9D3UgRquZXe7UUW4',
+        performer: 'Bill Haley and His Comets',
+        recorded: '1954-06-07',
+        originalRelease: 'Decca single (coupled with "A.B.C. Boogie"), August 1954',
+        genre: 'Other',
+        style: 'Rock and roll',
+        note: 'From Rock Around The Clock; 2:29.',
+        sources: ['https://en.wikipedia.org/wiki/Shake,_Rattle_and_Roll'],
+      },
+      {
+        id: 'shake-rattle-and-roll--elvis-presley-1956',
+        spotifyId: '6zVZlrgpppqMNSThmROWEe',
+        performer: 'Elvis Presley',
+        recorded: '1956',
+        dateIsRelease: true,
+        originalRelease: 'RCA Victor single, 1956',
+        genre: 'Other',
+        style: 'Rock and roll',
+        note: 'No session date found; original release 1956. From For LP Fans Only; 2:29.',
+        sources: ['https://en.wikipedia.org/wiki/Shake,_Rattle_and_Roll'],
+      },
+    ],
   },
   // ───────────────────────────── 1212. Flip, Flop and Fly ─────────────────────────────
   {
@@ -131,7 +181,7 @@ export const songs: Song[] = [
       { label: 'jazzdisco.org: Atlantic Records discography 1955', url: 'https://www.jazzdisco.org/atlantic-records/discography-1955/' },
       { label: 'originals.be: Flip, Flop & Fly', url: 'https://www.originals.be/en/originals/1853' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [], // no Spotify match (2026-12-08); see research note
   },
   // ───────────────────────────── 1213. Honey Hush ─────────────────────────────
   {
@@ -159,7 +209,43 @@ export const songs: Song[] = [
       { label: 'DAHR: Atlantic matrix 1073, Joe Turner (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000495220' },
       { label: 'originals.be: Honey Hush', url: 'https://www.originals.be/en/originals/2503' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'honey-hush--johnny-burnette-s-rock-and-1956',
+        spotifyId: '2AM4jDl9tWQeEFqmbRchtA',
+        performer: 'Johnny Burnette’s Rock and Roll Trio',
+        recorded: '1956',
+        dateIsRelease: true,
+        originalRelease: 'Coral single, 1956',
+        genre: 'Other',
+        style: 'Rockabilly',
+        note: 'No session date found; original release 1956. From Johnny Burnette And The Rock ’N Roll Trio; 2:05.',
+        sources: ['https://en.wikipedia.org/wiki/Honey_Hush', 'https://www.originals.be/en/originals/2503'],
+      },
+      {
+        id: 'honey-hush--elvis-costello-and-the-attractions-1981',
+        spotifyId: '5jJVp0W1IeKM0l4blOlLov',
+        performer: 'Elvis Costello and The Attractions',
+        recorded: '1981',
+        dateIsRelease: true,
+        originalRelease: 'Almost Blue, 1981',
+        genre: 'Other',
+        style: 'Country covers album',
+        note: 'No session date found; original release 1981. From Almost Blue; 2:13.',
+        sources: ['https://en.wikipedia.org/wiki/Honey_Hush'],
+      },
+      {
+        id: 'honey-hush--paul-mccartney-1999',
+        spotifyId: '0zqddX37cn2S2Y2Ci3CEht',
+        performer: 'Paul McCartney',
+        recorded: '1999-03-03',
+        originalRelease: 'Run Devil Run, 1999',
+        genre: 'Other',
+        style: 'Rock and roll revival',
+        note: 'From Run Devil Run; 2:35.',
+        sources: ['https://beatlesbible.com/people/paul-mccartney/songs/honey-hush', 'https://en.wikipedia.org/wiki/Honey_Hush'],
+      },
+    ],
   },
   // ───────────────────────────── 1214. Chicken Shack Boogie ─────────────────────────────
   {
@@ -185,7 +271,33 @@ export const songs: Song[] = [
       { label: 'Alabama Record Collectors: Amos Milburn', url: 'https://alabamarecordcollectors.org/?p=2515' },
       { label: 'Tim\'s Blackcat: Amos Milburn', url: 'https://tims.blackcat.nl/messages/amos_milburn.htm' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'chicken-shack-boogie--amos-milburn-1947',
+        spotifyId: '757W13ufg2eOYRGK9UUN7k',
+        performer: 'Amos Milburn',
+        personnel: 'Milburn piano and vocal',
+        recorded: '1947-11-19',
+        originalRelease: 'Aladdin 3014 (78, B side to "It Took a Long, Long Time"), 1948 (September per Wikipedia, October per Tim’s Blackcat)',
+        genre: 'Rhythm and blues',
+        style: 'Boogie-woogie blues',
+        isFirstRecording: true,
+        note: '2:50, matching the 1947 Aladdin side rather than the 1956 remake (2:30).',
+        sources: ['https://en.wikipedia.org/wiki/Chicken_Shack_Boogie', 'https://alabamarecordcollectors.org/?p=2515', 'https://tims.blackcat.nl/messages/amos_milburn.htm'],
+      },
+      {
+        id: 'chicken-shack-boogie--amos-milburn-1956',
+        spotifyId: '6BGk4SqtQCa2jYosE0AKZc',
+        performer: 'Amos Milburn',
+        personnel: 'Remake "Chicken Shack"; Earl Palmer drums',
+        recorded: '1956-09',
+        originalRelease: 'Let’s Have a Party, 1957',
+        genre: 'Rhythm and blues',
+        style: 'Rock and roll remake',
+        note: 'From Let’s Have A Party! (The Aladdin Recordings); 2:29.',
+        sources: ['https://tims.blackcat.nl/messages/amos_milburn.htm', 'https://en.wikipedia.org/wiki/Chicken_Shack_Boogie'],
+      },
+    ],
   },
   // ───────────────────────────── 1215. Bad, Bad Whiskey ─────────────────────────────
   {
@@ -211,7 +323,33 @@ export const songs: Song[] = [
       { label: 'SecondHandSongs: Bristol Drive / Bad Bad Whiskey (search snippet; pages return 403)', url: 'https://secondhandsongs.com/work/91168/all' },
       { label: 'Honkingduck: Amos Milburn discography', url: 'https://honkingduck.com/discography/artist/amos_milburn' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'bad-bad-whiskey--amos-milburn-and-his-aladdin-1950',
+        spotifyId: '2VY5cUdZP57jvZBaxm9IdZ',
+        performer: 'Amos Milburn and His Aladdin Chickenshackers',
+        personnel: 'Milburn vocal and piano',
+        recorded: '1950-09-21',
+        originalRelease: 'Aladdin 3068 (78, coupled with "I’m Going to Tell My Mama"), October 1950',
+        genre: 'Rhythm and blues',
+        style: 'Rhythm and blues',
+        isFirstRecording: true,
+        note: 'From 1950-1951; 2:58.',
+        sources: ['https://en.wikipedia.org/wiki/Bad,_Bad_Whiskey'],
+      },
+      {
+        id: 'bad-bad-whiskey--colin-james-2016',
+        spotifyId: '0LRWLBIqpUWQA3ixLdTUti',
+        performer: 'Colin James',
+        recorded: '2016',
+        dateIsRelease: true,
+        originalRelease: 'Blue Highways, 2016',
+        genre: 'Other',
+        style: 'Blues',
+        note: 'No session date found; original release 2016. From Blue Highways; 3:59.',
+        sources: ['https://en.wikipedia.org/wiki/Bad,_Bad_Whiskey'],
+      },
+    ],
   },
   // ───────────────────────────── 1216. The Honeydripper ─────────────────────────────
   {
@@ -240,6 +378,30 @@ export const songs: Song[] = [
       { label: 'SecondHandSongs: The Honeydripper Pt.1, Joe Liggins (search snippet; pages return 403)', url: 'https://secondhandsongs.com/performance/90170' },
       { label: 'Vocal Group Harmony: Lunceford, Decca 23451', url: 'https://www.vocalgroupharmony.com/HoneyDr.htm' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'the-honeydripper--joe-liggins-and-his-honeydrippers-1945',
+        spotifyId: '0GFFXzJz9QFaXTFaVwRLoO',
+        performer: 'Joe Liggins and His Honeydrippers',
+        personnel: 'Red Callender bass; Earl Carter drums; re-recording',
+        recorded: '1945-04-20',
+        originalRelease: 'Exclusive 207 (78, Parts 1 and 2), April 1945 (45worlds July 1945)',
+        genre: 'Rhythm and blues',
+        style: 'Jump blues',
+        note: 'Part 1 of the Exclusive 207 re-recording; the 1944 Bronze first recording was not identified on Spotify. From Jukebox Hits 1945-1951; 3:03.',
+        sources: ['https://en.wikipedia.org/wiki/The_Honeydripper', 'https://adp.library.ucsb.edu/index.php/objects/refer/661278'],
+      },
+      {
+        id: 'the-honeydripper--cab-calloway-and-his-orchestra-1945',
+        spotifyId: '0MyFF9uP2GDXC0c1RtVSgW',
+        performer: 'Cab Calloway and His Orchestra',
+        recorded: '1945-11-13',
+        originalRelease: 'Columbia 36894 (78), 1945 or 1946',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        note: 'From This is Cab Calloway; 2:55.',
+        sources: ['https://www.dennismspragg.com/wp-content/uploads/2025/03/V-Discs.pdf', 'https://en.wikipedia.org/wiki/The_Honeydripper'],
+      },
+    ],
   },
 ];
