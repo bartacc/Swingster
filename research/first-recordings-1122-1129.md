@@ -158,3 +158,24 @@ Dated candidates: 8
 | Everything But The Girl |  | released 1992 | Wikipedia https://en.wikipedia.org/wiki/Love_Is_Strange (cover list, Covers EP; session date not found) | Covers EP, 1992 | Covers |  | Acoustic pop |
 
 Dated candidates: 9
+
+## Spotify matching (2026-12-08)
+
+36 recordings matched; `tracks:verify` reports 0 issues.
+
+Per tune: My Babe 4, Ain't That a Shame 5, Hands Off 1, Rock Around the Clock 2, Drown in My Own Tears 5, Honky Tonk 2, Send for Me 7, Love Is Strange 9.
+
+Rock Around the Clock has no first recording on Spotify: Sonny Dae and His Knights (1954) gave no hit, so the catalog starts with Bill Haley's 12 April 1954 session.
+
+Left out (fewer is better than wrong):
+- My Babe: Bo Diddley 1961 (no hit).
+- Drown in My Own Tears: Joe Cocker (only as part of a 12-minute medley); Etta James (only a different, later Montreux live recording found).
+- Honky Tonk: Bill Doggett 1977 re-recording (only an undated 2021 release found).
+- Send for Me: Freddy Cole (no hit).
+
+Judgement calls:
+- Send for Me, Nat King Cole: taken from Looking Back (1965 singles compilation), 2:29 against 2:38 in the notes. The Nat King Cole Story (1961) version was avoided because that album is a re-recording.
+- My Babe, Ramsey Lewis Trio: Spotify dates the live album 1964-01-01, the notes June 1964; kept as 1964.
+- Drown in My Own Tears, Chuck Brown and Eva Cassidy: The Other Side came out in 1992; the notes' 2003 is a reissue year. Dated 1992.
+- Drown in My Own Tears, Aretha Franklin: sessions January–February 1967 are uncertain; dated by album release, 1967.
+- Love Is Strange, Bo Diddley: recorded 24 May 1956 but unissued until 2007, so Mickey and Sylvia stay first.
