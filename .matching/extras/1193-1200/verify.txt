@@ -1,0 +1,28 @@
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+(node:7417) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ok     caldonia--louis-jordan-and-his-tympany-1945 Caldonia | Louis Jordan & His Tympany Five | Rock the Joint: The Records That Ushered in Rock 'n' Roll (Remastered) (2026-04-22)
+ok     caldonia--woody-herman-and-his-orchestra-1945 Caldonia | Woody Herman & His Orchestra | Blowin' Up A Storm: The Columbia Years 1945-1947 (2001-06-11)
+ok     caldonia--erskine-hawkins-and-his-orchestra-1945 Caldonia | Erskine Hawkins & His Orchestra | Riff Time (The Essence Of Swing) (2008-01-01)
+ok     caldonia--sugar-chile-robinson-1949        Caldonia (07-28-49) | Sugar Chile Robinson | Classics: 1949-1952 (2003)
+ok     caldonia--james-brown-1964                 Caldonia - Single Version | James Brown | The Singles Vol. 3: 1964-1965 (2007-06-08)
+ok     caldonia--b-b-king-1971                    Caldonia | B.B. King | In London (1971-10-11)
+ok     choo-choo-chboogie--louis-jordan-and-his-tympany-1946 Choo Choo Ch'Boogie | Louis Jordan & His Tympany Five | At The Swing Cat's Ball (1999-01-01)
+ok     choo-choo-chboogie--bill-haley-and-his-comets-1956 Choo Choo Ch'Boogie | Bill Haley & His Comets | Rock'n Roll Stage Show (1956-08-13)
+ok     choo-choo-chboogie--asleep-at-the-wheel-1974 Choo Choo Ch'boogie | Asleep At The Wheel | Asleep At The Wheel (1974-07-24)
+ok     choo-choo-chboogie--indigo-swing-1998      Choo Choo Ch'Boogie | Indigo Swing | Indigo Swing (1998-01-01)
+ok     choo-choo-chboogie--swing-cats-1999        Choo-Choo-Ch'Boogie | Swing Cats, Danny B. Harvey, Lee Rocker, Slim Jim Phantom | Swing Cat Stomp (1999)
+ok     choo-choo-chboogie--veronica-martell-1999  Choo Choo Ch'Boogie | Veronica Martell | Big City Swing (1999-01-01)
+ok     saturday-night-fish-fry--louis-jordan-and-his-tympany-1949 Saturday Night Fish Fry | Louis Jordan & His Tympany Five | The Best Of Louis Jordan (1975-01-01)
+ok     saturday-night-fish-fry--five-guys-named-moe-original-1991 Saturday Night Fish Fry | Paul J. Medford, The "Five Guys Named Moe" Original London Company | Five Guys Named Moe (Original London Cast Recording) (1991-01-01)
+ok     five-guys-named-moe--louis-jordan-and-his-tympany-1942 Five Guys Named Moe | Louis Jordan & His Tympany Five | Disc B: 1941-1944 (2001)
+ok     five-guys-named-moe--joe-jackson-1981      Five Guys Named Moe - Remastered 1999 | Joe Jackson | Joe Jackson's Jumpin' Jive (Remastered 1999) (1981-06-19)
+ok     five-guys-named-moe--five-guys-named-moe-original-1991 Five Guys Named Moe | The "Five Guys Named Moe" Original London Company | Five Guys Named Moe (Original London Cast Recording) (1991-01-01)
+ok     aint-nobody-here-but-us-chickens--louis-jordan-and-his-tympany-1946 Ain't Nobody Here But Us Chickens | Louis Jordan & His Tympany Five | Jazz For Kids (2004-06-22)
+ok     aint-nobody-here-but-us-chickens--five-guys-named-moe-original-1991 There Ain't Nobody Here But Us Chickens | Clarke Peters, Peter Alex Newton | Five Guys Named Moe (Original London Cast Recording) (1991-01-01)
+ok     beans-and-cornbread--louis-jordan-and-his-tympany-1949 Beans And Cornbread | Louis Jordan & His Tympany Five | At The Swing Cat's Ball (1999-01-01)
+ok     jack-youre-dead--louis-jordan-and-his-tympany-1946 Jack, You're Dead | Louis Jordan & His Tympany Five | The Fantastic Songs Masterpieces (2013-01-01)
+ok     jack-youre-dead--joe-jackson-1981          Jack, You're Dead! - Remastered 1999 | Joe Jackson | Joe Jackson's Jumpin' Jive (Remastered 1999) (1981-06-19)
+
+0 recording(s) need attention.

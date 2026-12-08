@@ -161,3 +161,16 @@ Left out: Matrix 73937 of 4 June 1947 (unissued at the time; Bear Family box onl
 Dated candidates: 3 (fewer than 8)
 
 Left out: The Five Guys Named Moe cast album (the song was not found on its track list); modern swing-band versions (none was verified).
+
+## Spotify matching (2026-12-08)
+
+22 recordings matched; `tracks:verify` reports 0 issues.
+
+Per tune: Hurry On Down 0, Caldonia 6, Choo Choo Ch'Boogie 6, Saturday Night Fish Fry 2, Five Guys Named Moe 3, Ain't Nobody Here but Us Chickens 2, Beans and Cornbread 1, Jack, You're Dead 2.
+
+- Hurry On Down has no recordings: no Nellie Lutcher track came up, and Ruth Brown's only hit is a 1972 album, not the 1964 session. The app hides it until a recording is added.
+- Five Guys Named Moe has no first recording on Spotify (Irv Carroll, 1941); it starts with Louis Jordan's 1942 side.
+
+Left out: Van Morrison 1974, Manhattan Transfer 1997, Gay Crosse 1949, Jordan's 1973 remake, the Aristokats 1948 (no matching hits); the 1991 cast recording of Caldonia (only a Louis Jordan track on a same-named album came up).
+
+The 1991 London cast rows are dated to the year (sessions February–March 1991). Indigo Swing, Swing Cats and Veronica Martell release years rest on SecondHandSongs only.
