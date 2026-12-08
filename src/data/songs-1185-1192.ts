@@ -24,7 +24,7 @@
 //   Capitol side of 1956: his orchestra recorded it for Mercury in February 1950 (SecondHandSongs and a 45worlds
 //   snippet, month only). Rank 1192: the Slim Gaillard Trio's session was 1 December 1945 in Hollywood; the Cadet
 //   78 came out in 1946 and Charlie Barnet's Decca version followed on 8 March 1946.
-// - Spotify matching is pending: every tune still has `recordings: []`.
+// - Spotify matched 2026-12-08: 19 recordings; see the research note's "Spotify matching" section.
 
 import type { Song } from '../catalog.ts';
 
@@ -54,7 +54,33 @@ export const songs: Song[] = [
       { label: 'DAHR: Victor 25689 (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/objects/refer/285434' },
       { label: 'Wikipedia: The Joint is Jumpin%27', url: 'https://en.wikipedia.org/wiki/The_Joint_is_Jumpin%27' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'the-joint-is-jumpin--fats-waller-and-his-rhythm-1937',
+        spotifyId: '5QWsxoIS14OBTITP0E8bjC',
+        performer: 'Fats Waller and His Rhythm',
+        personnel: 'Waller piano and vocal; Leonard Joy session supervisor (DAHR)',
+        recorded: '1937-10-07',
+        originalRelease: 'Victor 25689 (78), released 1937-10-20 per DAHR snippet',
+        genre: 'Swing',
+        style: 'Small-band swing',
+        isFirstRecording: true,
+        note: 'Recorded 7 October 1937. From The Essential Fats Waller; 2:47.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200029761'],
+      },
+      {
+        id: 'the-joint-is-jumpin--hank-jones-1978',
+        spotifyId: '5oIIBKXcZjMssnIibeZyR3',
+        performer: 'Hank Jones',
+        personnel: 'Hank Jones piano; Richard Davis bass; Roy Haynes drums',
+        recorded: '1978-08',
+        originalRelease: 'Ain’t Misbehavin’, Galaxy GXY-5123, 1979 (Wikipedia’s lead says 1985; the infobox says 1979)',
+        genre: 'Mainstream jazz',
+        style: 'Jazz piano trio',
+        note: 'Sessions 5–6 August 1978. From Ain’t Misbehavin’; 4:28.',
+        sources: ['https://en.wikipedia.org/wiki/Ain%27t_Misbehavin%27_(Hank_Jones_album)'],
+      },
+    ],
   },
   // ───────────────────────────── 1186. Your Feet's Too Big ─────────────────────────────
   {
@@ -84,7 +110,20 @@ export const songs: Song[] = [
       { label: 'Ink Spots discography (uncamarvy.com)', url: 'https://www.uncamarvy.com/OriginalInkSpots/Discography.htm' },
       { label: 'Wikipedia: Your Feet%27s Too Big', url: 'https://en.wikipedia.org/wiki/Your_Feet%27s_Too_Big' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'your-feets-too-big--fats-waller-and-his-rhythm-1939',
+        spotifyId: '2YZcwDoPGEe9KUVoz4bx2U',
+        performer: 'Fats Waller and His Rhythm',
+        personnel: 'Waller piano and vocal',
+        recorded: '1939-11-03',
+        originalRelease: 'Bluebird B-10500 (78, coupled with "Suitcase Susie"), released 1939-11-24 per Discogs',
+        genre: 'Swing',
+        style: 'Small-band swing',
+        note: 'From At the Piano; 3:04.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200040630', 'https://www.discogs.com/release/3784970-Fats-Waller-And-His-Rhythm-Your-Feets-Too-Big-Suitcase-Susie'],
+      },
+    ],
   },
   // ───────────────────────────── 1187. Swing That Music ─────────────────────────────
   {
@@ -114,7 +153,21 @@ export const songs: Song[] = [
       { label: 'Dippermouth blog: the May 18, 1936 Decca session', url: 'https://dippermouth.blogspot.com/2011/05/75-years-of-louis-armstrongs.html' },
       { label: 'SecondHandSongs: Swing That Music (search snippet)', url: 'https://secondhandsongs.com/work/192368/all' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'swing-that-music--wycliffe-gordon-2011',
+        spotifyId: '2WDNDqKAoMNrQeG9VJytvU',
+        performer: 'Wycliffe Gordon',
+        personnel: 'Trombone and vocal tribute',
+        recorded: '2011-09-27',
+        dateIsRelease: true,
+        originalRelease: 'Hello Pops! A Tribute to Louis Armstrong, 2011',
+        genre: 'Mainstream jazz',
+        style: 'Modern jazz',
+        note: 'From Hello Pops! A Tribute to Louis Armstrong; 4:30.',
+        sources: ['https://secondhandsongs.com/performance/728329/versions'],
+      },
+    ],
   },
   // ───────────────────────────── 1188. Big Butter and Egg Man (from the West) ─────────────────────────────
   {
@@ -143,7 +196,46 @@ export const songs: Song[] = [
       { label: 'Dippermouth blog: Big Butter and Egg Man, revisited', url: 'https://dippermouth.blogspot.com/2009/05/big-butter-and-egg-man-revisited.html' },
       { label: 'The Syncopated Times: Louis Armstrong and his Hot Five', url: 'https://syncopatedtimes.com/louis-armstrong-and-his-hot-five/' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'big-butter-and-egg-man--louis-armstrong-and-his-hot-1926',
+        spotifyId: '2eyH4O0azQOth7dH0MRr8E',
+        performer: 'Louis Armstrong and His Hot Five',
+        personnel: 'May Alix vocal chorus; Armstrong cornet and voice; Kid Ory trombone; Johnny Dodds clarinet; Lil Hardin Armstrong piano; Johnny St. Cyr banjo',
+        recorded: '1926-11-16',
+        originalRelease: 'OKeh 8423 (78, coupled with "Sunset Cafe Stomp"), December 1926 per Wikipedia (Discogs gives 1927)',
+        genre: 'Early jazz',
+        style: 'Hot jazz',
+        isFirstRecording: true,
+        note: 'Recorded in Chicago, 16 November 1926; OKeh. Vocal by May Alix. From The Complete Hot Five And Hot Seven Recordings Volume 2; 2:57.',
+        sources: ['https://en.wikipedia.org/wiki/Louis_Armstrong_Hot_Five_and_Hot_Seven_Sessions', 'https://www.discogs.com/release/12088145-Louis-Armstrong-His-Hot-Five-Big-Butter-And-Egg-Man-From-The-West-Sunset-Cafe-Stomp'],
+      },
+      {
+        id: 'big-butter-and-egg-man--louis-armstrong-and-velma-middleton-1951',
+        spotifyId: '53E9OatJHGFQG0J5XNPf0c',
+        performer: 'Louis Armstrong and Velma Middleton',
+        personnel: 'Gordon Jenkins arrangement; Middleton vocal',
+        recorded: '1951-02-06',
+        originalRelease: 'Decca 27931 (78, coupled with "You’re the Apple of My Eye"), 1952',
+        genre: 'Early jazz',
+        style: 'Vocal jazz',
+        note: 'From The Decca Singles 1949–1958; 3:03.',
+        sources: ['https://www.discogs.com/release/13601310-Louis-Armstrong-U-Velma-Middleton-Big-Butter-And-Egg-Man-Youre-The-Apple-Of-My-Eye'],
+      },
+      {
+        id: 'big-butter-and-egg-man--merle-haggard-1985',
+        spotifyId: '5Q37dxzMQbcHPaaCTZFSKU',
+        performer: 'Merle Haggard',
+        personnel: 'Producers Haggard and Grady Martin',
+        recorded: '1985',
+        dateIsRelease: true,
+        originalRelease: 'Kern River, Epic, 1985',
+        genre: 'Other',
+        style: 'Country swing',
+        note: 'From Kern River; 2:26.',
+        sources: ['https://en.wikipedia.org/wiki/Kern_River_(album)'],
+      },
+    ],
   },
   // ───────────────────────────── 1189. Hit That Jive, Jack ─────────────────────────────
   {
@@ -173,7 +265,45 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Hit That Jive, Jack! (album)', url: 'https://en.wikipedia.org/wiki/Hit_That_Jive,_Jack!' },
       { label: 'Wikipedia: All for You, A Dedication to the Nat King Cole Trio', url: 'https://en.wikipedia.org/wiki/All_for_You:_A_Dedication_to_the_Nat_King_Cole_Trio' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'hit-that-jive-jack--skeets-tolbert-and-his-gentlemen-1940',
+        spotifyId: '4ZaygEN3dNT8deUnqmAodD',
+        performer: 'Skeets Tolbert and His Gentlemen of Swing',
+        personnel: 'Tolbert leader',
+        recorded: '1940-12-17',
+        originalRelease: 'Decca 8528 (78), 1941',
+        genre: 'Jump blues',
+        style: 'Jump blues and swing',
+        isFirstRecording: true,
+        note: 'Recorded 17 December 1940; Decca 8528. From Skeets Tolbert & His Gentlemen of Swing, Jumpin’ Like Mad; 2:45.',
+        sources: ['https://adp.library.ucsb.edu/index.php/objects/refer/315464', 'https://adp.library.ucsb.edu/names/108484', 'https://secondhandsongs.com/work/135022'],
+      },
+      {
+        id: 'hit-that-jive-jack--king-cole-trio-1941',
+        spotifyId: '75rqUtunPrbdat5GrKCyGV',
+        performer: 'King Cole Trio',
+        personnel: 'Nat King Cole piano and vocal; Oscar Moore guitar; Wesley Prince bass',
+        recorded: '1941-10-22',
+        originalRelease: 'Decca 8630 (78, coupled with "That Ain’t Right"), 1942 per Discogs',
+        genre: 'Swing',
+        style: 'Piano trio jive',
+        note: 'Decca 8630. 2:54.',
+        sources: ['https://www.jazzdisco.org/nat-king-cole/discography/'],
+      },
+      {
+        id: 'hit-that-jive-jack--diana-krall-1995',
+        spotifyId: '31KCanY7j1sXeFONWJ0evq',
+        performer: 'Diana Krall',
+        personnel: 'Krall piano and vocal; Russell Malone guitar; Paul Keller bass',
+        recorded: '1995-10',
+        originalRelease: 'All for You, Impulse!, released 1996-03-12',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz',
+        note: 'Sessions 3–8 October 1995. From All for You: A Dedication to the Nat King Cole Trio; 4:16.',
+        sources: ['https://en.wikipedia.org/wiki/All_for_You:_A_Dedication_to_the_Nat_King_Cole_Trio'],
+      },
+    ],
   },
   // ───────────────────────────── 1190. Jump, Jive an' Wail ─────────────────────────────
   {
@@ -200,7 +330,47 @@ export const songs: Song[] = [
       { label: 'Wikipedia: The Wildest!', url: 'https://en.wikipedia.org/wiki/The_Wildest!' },
       { label: 'Wikipedia: The Dirty Boogie', url: 'https://en.wikipedia.org/wiki/The_Dirty_Boogie' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'jump-jive-an-wail--louis-prima-with-sam-butera-1956',
+        spotifyId: '2JknWUrnGsGYOh62EQNktb',
+        performer: 'Louis Prima with Sam Butera and the Witnesses',
+        personnel: 'Prima vocal and trumpet; Keely Smith vocal; Sam Butera tenor saxophone; James Blount Jr. trombone; Willie McCumber piano; Jack Marshall guitar; Amato Rodrigues bass; Bobby Morris drums (album personnel)',
+        recorded: '1956-04',
+        originalRelease: 'The Wildest!, Capitol, October 1956',
+        genre: 'Jump blues',
+        style: 'Jump blues and swing',
+        isFirstRecording: true,
+        note: 'The Wildest! sessions, 19–20 April 1956 (day for this track not known). From The Wildest! (Expanded Edition); 3:31.',
+        sources: ['https://en.wikipedia.org/wiki/Jump,_Jive_an%27_Wail', 'https://en.wikipedia.org/wiki/The_Wildest!'],
+      },
+      {
+        id: 'jump-jive-an-wail--the-brian-setzer-orchestra-1998',
+        spotifyId: '7FuRjlwyTY9uTAUgGpZtJU',
+        performer: 'The Brian Setzer Orchestra',
+        personnel: 'Setzer vocal and guitar; Peter Collins producer',
+        recorded: '1998',
+        dateIsRelease: true,
+        originalRelease: 'The Dirty Boogie, Interscope, 1998',
+        genre: 'Swing (modern)',
+        style: 'Swing revival',
+        note: 'From The Dirty Boogie; 2:52.',
+        sources: ['https://en.wikipedia.org/wiki/Jump,_Jive_an%27_Wail', 'https://en.wikipedia.org/wiki/The_Dirty_Boogie'],
+      },
+      {
+        id: 'jump-jive-an-wail--big-bad-voodoo-daddy-2017',
+        spotifyId: '1LjgfNkvjyiiFsks5fs7FF',
+        performer: 'Big Bad Voodoo Daddy',
+        personnel: 'Swing revival band',
+        recorded: '2017',
+        dateIsRelease: true,
+        originalRelease: 'Louie, Louie, Louie, 2017',
+        genre: 'Swing (modern)',
+        style: 'Swing revival',
+        note: 'From Louie, Louie, Louie; 3:51.',
+        sources: ['https://en.wikipedia.org/wiki/Jump,_Jive_an%27_Wail'],
+      },
+    ],
   },
   // ───────────────────────────── 1191. Buona Sera ─────────────────────────────
   {
@@ -228,7 +398,46 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Buona Sera', url: 'https://en.wikipedia.org/wiki/Buona_Sera' },
       { label: 'Wikipedia: The Wildest!', url: 'https://en.wikipedia.org/wiki/The_Wildest!' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'buona-sera--louis-prima-with-sam-butera-1956',
+        spotifyId: '7LYfx4uOewuMJnkAN4xHlj',
+        performer: 'Louis Prima with Sam Butera and the Witnesses',
+        personnel: 'Prima vocal and trumpet; Keely Smith; Sam Butera tenor saxophone',
+        recorded: '1956-04-19',
+        originalRelease: 'The Wildest!, Capitol, October 1956',
+        genre: 'Jump blues',
+        style: 'Jump blues and swing',
+        note: 'From The Wildest!. From The Wildest! (Expanded Edition); 3:00.',
+        sources: ['https://en.wikipedia.org/wiki/The_Wildest!'],
+      },
+      {
+        id: 'buona-sera--dean-martin-1958',
+        spotifyId: '3G3sjrRx3BwAkuqYbLDHEk',
+        performer: 'Dean Martin',
+        personnel: 'Vocal with orchestra',
+        recorded: '1958',
+        dateIsRelease: true,
+        originalRelease: 'This Is Dean Martin!, Capitol, 1958',
+        genre: 'Vocal jazz',
+        style: 'Pop vocal',
+        note: 'From This Is Dean Martin!; 2:21.',
+        sources: ['https://en.wikipedia.org/wiki/Buona_Sera'],
+      },
+      {
+        id: 'buona-sera--mr-acker-bilk-and-his-1960',
+        spotifyId: '12FnjtzRlACyz1thTtSB70',
+        performer: 'Mr. Acker Bilk and His Paramount Jazz Band',
+        personnel: 'Bilk clarinet',
+        recorded: '1960',
+        dateIsRelease: true,
+        originalRelease: 'Single, 1960; label not confirmed',
+        genre: 'Early jazz',
+        style: 'Trad jazz',
+        note: '1960 single; 3:34.',
+        sources: ['https://en.wikipedia.org/wiki/Buona_Sera'],
+      },
+    ],
   },
   // ───────────────────────────── 1192. Cement Mixer (Put-ti Put-ti) ─────────────────────────────
   {
@@ -257,6 +466,44 @@ export const songs: Song[] = [
       { label: 'DAHR: Decca matrix L 7777, Mel Torme (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000274200' },
       { label: 'SecondHandSongs: Cement Mixer (search snippet)', url: 'https://secondhandsongs.com/work/183728/all' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'cement-mixer-put-ti-put-ti--slim-gaillard-trio-1945',
+        spotifyId: '4Cs8kA8U2DMdaVIUEuR3iu',
+        performer: 'Slim Gaillard Trio',
+        personnel: 'Slim Gaillard piano and vocal; Zutty Singleton drums; Tiny Brown bass',
+        recorded: '1945-12-01',
+        originalRelease: 'Cadet CR 201 (78, coupled with "Scotchin’ with the Soda"), March or April 1946 (45worlds https://www.45worlds.com/78rpm/record/nc738912us, snippet; Discogs)',
+        genre: 'Jump blues',
+        style: 'Vout novelty jazz',
+        isFirstRecording: true,
+        note: 'Recorded in Hollywood, 1 December 1945. Spotify labels it “Ver. 1”. From Jazz in the Charts Vol. 84 - Easter Parade; 3:21.',
+        sources: ['https://www.discogs.com/release/4859727-Slim-Gaillard-Trio-Scotchin-With-The-Soda-Cement-Mixer'],
+      },
+      {
+        id: 'cement-mixer-put-ti-put-ti--charlie-barnet-and-his-orchestra-1946',
+        spotifyId: '7hIxNMsUAhccJQWgfIysVm',
+        performer: 'Charlie Barnet and His Orchestra',
+        personnel: 'Barnet leader',
+        recorded: '1946-03-08',
+        originalRelease: 'Decca 18862 (78), 1946',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        note: 'From Skyliner; 3:12.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000270536'],
+      },
+      {
+        id: 'cement-mixer-put-ti-put-ti--mel-torme-1954',
+        spotifyId: '1TVjjxsulHAYfwYYI5l0Nv',
+        performer: 'Mel Tormé',
+        personnel: 'With the George Cates Orchestra (DAHR matrix credit)',
+        recorded: '1954-08-03',
+        originalRelease: 'Decca, 1954; the LP issues Coral CRL-57044 and Vocalion VL7-3905 are later; the original issue was not confirmed',
+        genre: 'Vocal jazz',
+        style: 'Vocal pop and swing',
+        note: '2:25.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000274200'],
+      },
+    ],
   },
 ];

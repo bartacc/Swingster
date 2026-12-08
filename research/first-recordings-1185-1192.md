@@ -163,3 +163,18 @@ Left out: Little Gerhard and Ralf Bendix (1958 chart hits, release dates not fou
 Dated candidates: 3 (fewer than 8)
 
 Left out: Bob Crosby and Gordon Polk (April 1946, SecondHandSongs; a Variety review points to a small label, not read), Alvino Rey (March 1946, SecondHandSongs, unverified; a Variety result did not show it), the Squadronaires (UK, no date); Gaillard's own later remakes (a 1951 Birdland live recording, the 1976 Hep album and 1982 live recording; no session dates or issues checked); Don Byas (title seen in a playlist only).
+
+## Spotify matching (2026-12-08)
+
+19 recordings matched; `tracks:verify` reports 0 issues.
+
+Per tune: The Joint Is Jumpin' 2, Your Feet's Too Big 1, Swing That Music 1, Big Butter and Egg Man 3, Hit That Jive, Jack 3, Jump, Jive an' Wail 3, Buona Sera 3, Cement Mixer 3.
+
+No first recording on Spotify:
+- Your Feet's Too Big: the Ink Spots tracks could not be told apart between the 1935 Victor and 1936 Decca sessions, so neither was added.
+- Swing That Music: compilation tracks could not be pinned to the 18 May 1936 session rather than the August 1936 remake with Jimmy Dorsey's orchestra; neither was added.
+- Buona Sera: no copy of the 1950 Mercury record found.
+
+Left out: Clark Terry 1979, Cherry Poppin' Daddies 2016, Erskine Butterfield, Susannah McCorkle (only a different live album), Armstrong's 1947 Town Hall (not identified), Pizzarelli 1985, Van Morrison (the hits are expanded-edition live tracks), Bad Manners (no hit).
+
+Judgement call: Cement Mixer, Slim Gaillard: the Spotify track is labelled "Ver. 1"; taken as the December 1945 hit.
