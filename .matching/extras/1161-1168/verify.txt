@@ -1,0 +1,25 @@
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+(node:4487) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ok     hamps-boogie-woogie--lionel-hampton-and-his-orchestra-1944 Hamp's Boogie Woogie | Lionel Hampton, Milt Buckner | Hamp The Legendary Decca Recordings Of Lionel Hampton (1996-03-12)
+ok     hamps-boogie-woogie--lionel-hampton-and-his-orchestra-1959 Hamp's Boogie Woogie | Lionel Hampton | Hamp's Big Band (1959-05-15)
+ok     hamps-boogie-woogie--lionel-hampton-and-the-golden-1991 Hamp's Boogie Woogie - Live At The Blue Note, New York City, NY / June 11-13, 1991 | Lionel Hampton, The Golden Men Of Jazz | Live At The Blue Note (1991-09-01)
+ok     traffic-jam--artie-shaw-and-his-orchestra-1939 Traffic Jam | Artie Shaw | Jazz Moods - Hot (2005-04-18)
+ok     traffic-jam--the-glenn-crytzer-orchestra-2018 Traffic Jam | Glenn Crytzer | Ain't It Grand? (2018-05-16)
+ok     traffic-jam--the-bill-elliott-swing-orchestra-2000 Traffic Jam (Live) | Bill Elliott Swing Orchestra | Live At the Hollywood Palladium (2000-10-01)
+ok     back-bay-shuffle--artie-shaw-and-his-orchestra-1938 Back Bay Shuffle | Artie Shaw | Begin The Beguine (1987-09-01)
+ok     back-bay-shuffle--terry-gibbs-dream-band-1959 Back Bay Shuffle - Live At The Sundown, Hollywood, CA / November 1959 | Terry Gibbs | Dream Band, Vol. 2: The Sundown Sessions (1987-01-12)
+ok     back-bay-shuffle--john-williams-and-the-boston-1994 Back Bay Shuffle - Instrumental | Artie Shaw, John Williams, Boston Pops Orchestra, Thomas Ferrante | Swing (1994-11-01)
+ok     gin-mill-special--erskine-hawkins-and-his-orchestra-1939 Gin Mill Special | Erskine Hawkins & His Orchestra | The Original Tuxedo Junction (1989-03-01)
+ok     little-john-special--lucky-millinder-and-his-orchestra-1942 Little John Special | Lucky Millinder & His Orchestra | Little John Special - Big Band Jump & Wartime Swing (2026-10-26)
+ok     shout-sister-shout--lucky-millinder-and-his-orchestra-1941 Shout, Sister, Shout | Sister Rosetta Tharpe with Lucky Millinder and His Orchestra | Just a Closer Walk With Thee (2011-01-01)
+ok     pennsylvania-6-5000--glenn-miller-and-his-orchestra-1940 Pennsylvania 6-5000 | Glenn Miller | Pure Gold (1980-04-09)
+ok     pennsylvania-6-5000--the-andrews-sisters-1940 Pennsylvania 6-5000 | The Andrews Sisters | The Ultimate Andrews Sisters Collection (2013-02-05)
+ok     pennsylvania-6-5000--universal-international-orchestra-1953 Pennsylvania 6-5000 | The Universal International Orchestra | The Glenn Miller Story (1985-01-01)
+ok     pennsylvania-6-5000--ray-mckinley-and-the-new-1959 Pennsylvania 6-5000 | The New Glenn Miller Orchestra | On Tour With The New Glenn Miller Orchestra (2000-01-01)
+ok     pennsylvania-6-5000--the-brian-setzer-orchestra-2000 Pennsylvania 6-5000 | The Brian Setzer Orchestra | Vavoom (2000-01-01)
+ok     little-brown-jug--glenn-miller-and-his-orchestra-1939 Little Brown Jug | Glenn Miller | Pure Gold (1980-04-09)
+ok     little-brown-jug--universal-international-orchestra-1953 Little Brown Jug | The Universal International Studio Orchestra | The Glenn Miller Story (Original Film Soundtrack) (2010-02-07)
+
+0 recording(s) need attention.

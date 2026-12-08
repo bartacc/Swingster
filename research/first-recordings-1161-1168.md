@@ -147,3 +147,15 @@ Dated candidates: 3
 Notes on the earliest recording. Dated and issued items found for the melody, in order: Steve Porter 1900 (above); Eugene Jaudas's violin solo "Medley of Country Dances" with Little Brown Jug in it, Edison Amberol 322, December 1909 (45worlds snippet; an Edison matrix 6291 of July 1918 with the same title is a different entry in DAHR); a Columbia matrix 65173 by Joseph H. Scotland, about 1916 (DAHR via a Regal (UK) G 7354 entry, approximate); Edison Blue Amberol 4973 and Diamond Disc 51422 by the Blue Ridge Duo (Gene Austin and George Reneau), 1925. Wikipedia's undated brown-wax home recording by a mixed chorus (UCSB, 1890-1928) cannot be placed. Whether Porter's 1900 record exists as a retail record, and under what label, still needs DAHR or a cylinder discography; a direct search in DAHR for title "Little brown jug" with a 1900-1910 filter would settle it.
 
 Left out: the Blue Ridge Duo (1925; exact session date not found), Vernon Dalhart (Columbia 146422) and other country and old-time recordings (not swing), the 1946 Serry and Mottola accordion record, and compilations of Miller's own recordings.
+
+## Spotify matching (2026-12-08)
+
+19 recordings matched; `tracks:verify` reports 0 issues.
+
+Per tune: Hamp's Boogie Woogie 3, Traffic Jam 3, Back Bay Shuffle 3, Gin Mill Special 1, Little John Special 1, Shout, Sister, Shout 1, Pennsylvania 6-5000 5, Little Brown Jug 2.
+
+Little Brown Jug has no first recording on Spotify (Steve Porter, 1900); the catalog starts with Glenn Miller's 1939 record. Every other tune has its first recording.
+
+Left out: Buddy DeFranco's Glenn Miller Orchestra (1972, no hit). Pennsylvania 6-5000's "In the Digital Mood" track (1983 remake, not the 1940 record) was avoided.
+
+Judgement calls: album sessions spanning several days are dated to the month or year (Hampton 1991, Crytzer 2018, Gibbs 1959, Boston Pops 1994, McKinley 1959).

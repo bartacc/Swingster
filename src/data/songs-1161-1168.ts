@@ -20,7 +20,7 @@
 //   melody was not checked. Rank 1167: the Bluebird session was 28 April 1940. Rank 1168: the song is from 1869; the
 //   earliest dated recording found is Steve Porter's of 1900 (year only, label not found), not Glenn Miller's of
 //   10 April 1939.
-// - Spotify matching is pending: every tune still has `recordings: []`.
+// - Spotify matched 2026-12-08: 19 recordings; see the research note's "Spotify matching" section.
 
 import type { Song } from '../catalog.ts';
 
@@ -52,7 +52,46 @@ export const songs: Song[] = [
       { label: '45worlds: Hamp\'s Big Band, Audio Fidelity (search snippet)', url: 'https://mail.45worlds.com/vinyl/album/afsd5913' },
       { label: 'MusicWeb International: Hampton, Live at the Blue Note', url: 'https://www.musicweb-international.com/jazz/2005/Hampton_CD83308.htm' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'hamps-boogie-woogie--lionel-hampton-and-his-orchestra-1944',
+        spotifyId: '5JEYy1b2Is89xhKhGjqCWp',
+        performer: 'Lionel Hampton and His Orchestra',
+        personnel: 'Lionel Hampton vibraphone; Earl Bostic alto (Wikipedia); Milt Buckner piano (Copacetic discography snippet)',
+        recorded: '1944-03-02',
+        originalRelease: 'Decca 18613 (78, coupled with Chop Chop), 1944',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        isFirstRecording: true,
+        note: 'Recorded 2 March 1944; Decca 18613. From Hamp: The Legendary Decca Recordings; 3:21.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000300045'],
+      },
+      {
+        id: 'hamps-boogie-woogie--lionel-hampton-and-his-orchestra-1959',
+        spotifyId: '4I5I4GUA30nVpU0rhIsHzQ',
+        performer: 'Lionel Hampton and His Orchestra',
+        personnel: 'Big band with Donald Byrd and Cat Anderson (reissue liner-note personnel; track assignment unconfirmed)',
+        recorded: '1959',
+        dateIsRelease: true,
+        originalRelease: 'Hamp’s Big Band, Audio Fidelity, 1959 (catalog AFLP 1913 or AFSD 5913, sources differ)',
+        genre: 'Swing',
+        style: 'Big-band swing remake',
+        note: 'From Hamp’s Big Band; 4:16.',
+        sources: ['https://mail.45worlds.com/vinyl/album/afsd5913', 'https://jazzmusicarchives.com/album/lionel-hampton/hamps-big-band'],
+      },
+      {
+        id: 'hamps-boogie-woogie--lionel-hampton-and-the-golden-1991',
+        spotifyId: '6ngY0vv6jckhIMgzIyqRlc',
+        performer: 'Lionel Hampton and the Golden Men of Jazz',
+        personnel: 'Hampton vibraphone; Hank Jones piano; Milt Hinton bass; Grady Tate drums; Clark Terry; Harry Edison; Al Grey; Buddy Tate; James Moody',
+        recorded: '1991-06',
+        originalRelease: 'Live at the Blue Note, Telarc CD-83308, 1991',
+        genre: 'Mainstream jazz',
+        style: 'All-star swing (live)',
+        note: 'Live at the Blue Note, New York, 11–13 June 1991. From Live At The Blue Note; 3:40.',
+        sources: ['https://www.musicweb-international.com/jazz/2005/Hampton_CD83308.htm'],
+      },
+    ],
   },
   // ───────────────────────────── 1162. Traffic Jam ─────────────────────────────
   {
@@ -81,7 +120,46 @@ export const songs: Song[] = [
       { label: 'Swing and Beyond: Buddy Rich at 100, 1939 with Artie Shaw', url: 'https://swingandbeyond.com/2017/09/04/buddy-rich-at-100-1939-with-artie-shaw-traffic-jam-shoot-the-rhythm-to-me-john-boy-and-carioca/' },
       { label: 'Syncopated Times: The Glenn Crytzer Orchestra, Ain\'t It Grand?', url: 'https://syncopatedtimes.com/the-glenn-crytzer-orchestra-aint-it-grand' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'traffic-jam--artie-shaw-and-his-orchestra-1939',
+        spotifyId: '5dzONxhjS0dwYZ7agWyjUu',
+        performer: 'Artie Shaw and His Orchestra',
+        personnel: 'Artie Shaw clarinet; Buddy Rich drums; Teddy McRae composer',
+        recorded: '1939-06-12',
+        originalRelease: 'Bluebird B-10385 (78), released 21 August 1939 per the Victor history card (DAHR snippet)',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        isFirstRecording: true,
+        note: 'Recorded 12 June 1939; Bluebird B-10385. 2:17.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200037129', 'https://www.artieshaw.com/songs/traffic-jam/'],
+      },
+      {
+        id: 'traffic-jam--the-glenn-crytzer-orchestra-2018',
+        spotifyId: '0iXzqaynfzr3pRZRdB8xCS',
+        performer: 'The Glenn Crytzer Orchestra',
+        personnel: 'Glenn Crytzer leader',
+        recorded: '2018-01',
+        originalRelease: 'Ain’t It Grand?, Blue Rhythm Records, 2018 (the band’s site and MusicBrainz say 2017)',
+        genre: 'Swing (modern)',
+        style: 'Modern swing band',
+        note: 'Sessions 3–4 January 2018. From Ain’t It Grand?; 2:20.',
+        sources: ['https://syncopatedtimes.com/the-glenn-crytzer-orchestra-aint-it-grand'],
+      },
+      {
+        id: 'traffic-jam--the-bill-elliott-swing-orchestra-2000',
+        spotifyId: '0JN1TR4fsKJmBDuHqF1wUL',
+        performer: 'The Bill Elliott Swing Orchestra',
+        personnel: 'Bill Elliott leader',
+        recorded: '2000',
+        dateIsRelease: true,
+        originalRelease: 'Live at the Hollywood Palladium, 2000',
+        genre: 'Swing (modern)',
+        style: 'Modern swing band (live)',
+        note: 'Live. Release year from MusicBrainz (sole source). 2:21.',
+        sources: [],
+      },
+    ],
   },
   // ───────────────────────────── 1163. Back Bay Shuffle ─────────────────────────────
   {
@@ -108,7 +186,45 @@ export const songs: Song[] = [
       { label: '45worlds: Bluebird B-7759 (search snippet)', url: 'https://mail.45worlds.com/78rpm/record/b7759' },
       { label: 'Florida Atlantic University: Back Bay Shuffle record', url: 'https://rsa.fau.edu/album/5967' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'back-bay-shuffle--artie-shaw-and-his-orchestra-1938',
+        spotifyId: '0UqcNRmbuZuxUihXzdQ2br',
+        performer: 'Artie Shaw and His Orchestra',
+        personnel: 'Artie Shaw clarinet; Teddy McRae composer',
+        recorded: '1938-07-24',
+        originalRelease: 'Bluebird B-7759 (78, flip side Any Old Time), released 24 August 1938 per a 45worlds snippet',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        isFirstRecording: true,
+        note: 'Recorded 24 July 1938; Bluebird B-7759. From Begin the Beguine; 3:18.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200032759', 'https://rsa.fau.edu/album/5967'],
+      },
+      {
+        id: 'back-bay-shuffle--terry-gibbs-dream-band-1959',
+        spotifyId: '0fr2iigAC9R3u6BwdWunyo',
+        performer: 'Terry Gibbs Dream Band',
+        personnel: 'Terry Gibbs vibraphone; Conte Candoli and John Audino trumpet; Med Flory tenor; Lou Levy piano; Mel Lewis drums',
+        recorded: '1959-11',
+        originalRelease: 'Volume 2: The Sundown Sessions, Contemporary, 1987 (CD catalog CCD-7652-2 per one listing; AllMusic and one catalog give 1959, so the release year is disputed)',
+        genre: 'Swing',
+        style: 'Big-band swing remake (live)',
+        note: 'Live at the Sundown, Hollywood, November 1959. From Dream Band, Vol. 2: The Sundown Sessions. From Dream Band, Vol. 2: The Sundown Sessions; 3:07.',
+        sources: [],
+      },
+      {
+        id: 'back-bay-shuffle--john-williams-and-the-boston-1994',
+        spotifyId: '3BvA2vCveXbo8faktVBxRf',
+        performer: 'John Williams and the Boston Pops Orchestra',
+        personnel: 'Billy May arranger (MusicFactsDB)',
+        recorded: '1994-06',
+        originalRelease: 'It Don’t Mean a Thing If It Ain’t Got That Swing, Philips, 1994',
+        genre: 'Swing',
+        style: 'Orchestral swing',
+        note: 'Sessions 10–14 June 1994. 4:12.',
+        sources: ['https://musicfactsdb.com/Recording/Index/1885930'],
+      },
+    ],
   },
   // ───────────────────────────── 1164. Gin Mill Special ─────────────────────────────
   {
@@ -135,7 +251,21 @@ export const songs: Song[] = [
       { label: 'Florida Atlantic University: Gin Mill Special record', url: 'https://rsa.fau.edu/album/13504' },
       { label: 'The Harvard Crimson, 1 March 1940: Swing Now', url: 'https://api.thecrimson.com/article/1940/3/1/swing-pnow-that-erskine-hawkins-glenn' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'gin-mill-special--erskine-hawkins-and-his-orchestra-1939',
+        spotifyId: '41GWtWBLCxp8mWgYe9nxiA',
+        performer: 'Erskine Hawkins and His Orchestra',
+        personnel: 'Erskine Hawkins trumpet',
+        recorded: '1939-07-18',
+        originalRelease: 'Bluebird B-10409 (78, flip side Tuxedo Junction), 1939 (SecondHandSongs says September 1939)',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        isFirstRecording: true,
+        note: 'Recorded 18 July 1939; Bluebird B-10409. From The Original Tuxedo Junction; 3:10.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200038282'],
+      },
+    ],
   },
   // ───────────────────────────── 1165. Little John Special ─────────────────────────────
   {
@@ -161,7 +291,21 @@ export const songs: Song[] = [
       { label: 'DAHR: Brunswick (UK) 03406 (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/objects/refer/332667' },
       { label: '45worlds: Brunswick 03406 (search snippet)', url: 'https://mail.45worlds.com/78rpm/record/03406' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'little-john-special--lucky-millinder-and-his-orchestra-1942',
+        spotifyId: '7vkGU2lYhrGoGIc3gUK5JD',
+        performer: 'Lucky Millinder and His Orchestra',
+        personnel: 'Dizzy Gillespie trumpet; Bill Doggett piano; Trevor Bacon guitar; Panama Francis drums (Ruppli; via DAHR snippet)',
+        recorded: '1942-07-29',
+        originalRelease: 'Brunswick (UK) 03406 (78, coupled with Mason Flyer), 1942; no US Decca number found',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        isFirstRecording: true,
+        note: 'Recorded 29 July 1942 (DAHR snippet; a 45worlds snippet says 7 July); Decca matrix 71246. Dizzy Gillespie trumpet. 3:05.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000299359'],
+      },
+    ],
   },
   // ───────────────────────────── 1166. Shout, Sister, Shout ─────────────────────────────
   {
@@ -189,7 +333,21 @@ export const songs: Song[] = [
       { label: 'DAHR: Decca matrix 38693, Tiny Bradshaw (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000286806' },
       { label: 'MusicFactsDB: Shout, Sister, Shout', url: 'https://musicfactsdb.com/Recording/Index/2679988' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'shout-sister-shout--lucky-millinder-and-his-orchestra-1941',
+        spotifyId: '7zMfXKndxYkYwa7RjWYKPJ',
+        performer: 'Lucky Millinder and His Orchestra with Sister Rosetta Tharpe',
+        personnel: 'Sister Rosetta Tharpe vocal',
+        recorded: '1941-09-05',
+        originalRelease: 'Decca 18386 (78), 1941 (release date not found)',
+        genre: 'Jump blues',
+        style: 'Big-band swing, gospel-tinged',
+        isFirstRecording: true,
+        note: 'Recorded 5 September 1941; Decca 18386. 2:43.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000297820'],
+      },
+    ],
   },
   // ───────────────────────────── 1167. Pennsylvania 6-5000 ─────────────────────────────
   {
@@ -219,7 +377,70 @@ export const songs: Song[] = [
       { label: 'Wikipedia: The Glenn Miller Story (soundtrack)', url: 'https://en.wikipedia.org/wiki/The_Glenn_Miller_Story_(soundtrack)' },
       { label: '45worlds: RCA Victor LPM-1948, On Tour with the New Glenn Miller Orchestra (search snippet)', url: 'https://mail.45worlds.com/vinyl/album/lpm1948' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'pennsylvania-6-5000--glenn-miller-and-his-orchestra-1940',
+        spotifyId: '0H5dnOYw1mgdk7yhqpoVJh',
+        performer: 'Glenn Miller and His Orchestra',
+        personnel: 'Glenn Miller trombone; Jerry Gray composer',
+        recorded: '1940-04-28',
+        originalRelease: 'Bluebird B-10754 (78, flip side Rug Cutter’s Swing), released 14 June 1940 (DAHR snippet)',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        isFirstRecording: true,
+        note: 'Recorded 28 April 1940; Bluebird B-10754. From Pure Gold; 3:12.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200043670', 'https://en.wikipedia.org/wiki/Pennsylvania_6-5000_(song)'],
+      },
+      {
+        id: 'pennsylvania-6-5000--the-andrews-sisters-1940',
+        spotifyId: '5sUTs0U1kOZrs7e0I8EDon',
+        performer: 'The Andrews Sisters',
+        personnel: 'Vic Schoen orchestra (45worlds)',
+        recorded: '1940-08-28',
+        originalRelease: 'Decca 3375 (78, coupled with Beat Me Daddy, Eight to the Bar), September 1940 per a 45worlds snippet',
+        genre: 'Swing',
+        style: 'Vocal swing',
+        note: 'Date from DAHR; MusicBrainz says 3 August. 3:11.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000296132'],
+      },
+      {
+        id: 'pennsylvania-6-5000--universal-international-orchestra-1953',
+        spotifyId: '5GWMHrZUNWvfhkXEGqmw8x',
+        performer: 'Universal-International Orchestra',
+        personnel: 'Joseph Gershenson conductor',
+        recorded: '1953-12-01',
+        originalRelease: 'The Glenn Miller Story soundtrack, Decca DL 5519, 1954',
+        genre: 'Swing',
+        style: 'Big-band swing remake (film orchestra)',
+        note: 'From The Glenn Miller Story soundtrack; 3:12.',
+        sources: ['https://en.wikipedia.org/wiki/The_Glenn_Miller_Story_(soundtrack)'],
+      },
+      {
+        id: 'pennsylvania-6-5000--ray-mckinley-and-the-new-1959',
+        spotifyId: '4V8cJ34y1291veRa3w7WAw',
+        performer: 'Ray McKinley and the New Glenn Miller Orchestra',
+        personnel: 'Ray McKinley leader',
+        recorded: '1959',
+        originalRelease: 'On Tour with the New Glenn Miller Orchestra, RCA Victor LPM-1948 and LPS-1948, 1959',
+        genre: 'Swing',
+        style: 'Hi-fi big-band remake',
+        note: 'Sessions 18 March and 13 April 1959. From On Tour with the New Glenn Miller Orchestra; 3:09.',
+        sources: ['https://mail.45worlds.com/vinyl/album/lpm1948'],
+      },
+      {
+        id: 'pennsylvania-6-5000--the-brian-setzer-orchestra-2000',
+        spotifyId: '69wd0z5UfjOypw2IJ1rePu',
+        performer: 'The Brian Setzer Orchestra',
+        personnel: 'Brian Setzer guitar',
+        recorded: '2000',
+        dateIsRelease: true,
+        originalRelease: 'Vavoom!, Interscope, 2000 (opening track; adds new lyrics and a beat)',
+        genre: 'Swing (modern)',
+        style: 'Swing revival',
+        note: 'From Vavoom!; 3:03.',
+        sources: ['https://en.wikipedia.org/wiki/Vavoom!'],
+      },
+    ],
   },
   // ───────────────────────────── 1168. Little Brown Jug ─────────────────────────────
   {
@@ -250,6 +471,31 @@ export const songs: Song[] = [
       { label: '45worlds: Edison Amberol 322 (search snippet)', url: 'https://mail.45worlds.com/78rpm/record/322' },
       { label: 'Wikipedia: The Glenn Miller Story (soundtrack)', url: 'https://en.wikipedia.org/wiki/The_Glenn_Miller_Story_(soundtrack)' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'little-brown-jug--glenn-miller-and-his-orchestra-1939',
+        spotifyId: '5z2YS1lQDY91oX2HRjfacN',
+        performer: 'Glenn Miller and His Orchestra',
+        personnel: 'Glenn Miller trombone; Bill Finegan arranger',
+        recorded: '1939-04-10',
+        originalRelease: 'Bluebird B-10286 (78, flip side Pavanne), 29 May 1939 per a 45worlds snippet',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        note: 'Recorded 10 April 1939. From Pure Gold; 2:49.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200036909'],
+      },
+      {
+        id: 'little-brown-jug--universal-international-orchestra-1953',
+        spotifyId: '3ahrNPgRbSvD7nKZXcJyrj',
+        performer: 'Universal-International Orchestra',
+        personnel: 'Joseph Gershenson conductor',
+        recorded: '1953-12-01',
+        originalRelease: 'The Glenn Miller Story soundtrack, Decca DL 5519, 1954',
+        genre: 'Swing',
+        style: 'Big-band swing remake (film orchestra)',
+        note: 'From The Glenn Miller Story soundtrack. From The Glenn Miller Story (Original Film Soundtrack); 3:12.',
+        sources: ['https://en.wikipedia.org/wiki/The_Glenn_Miller_Story_(soundtrack)'],
+      },
+    ],
   },
 ];
