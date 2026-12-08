@@ -18,7 +18,7 @@
 //   Rank 1158 and 1159: the first recordings are Henderson's Decca sides of 12 September 1934, not Goodman's;
 //   Goodman's Victor records are later. Rank 1160: the session was 4 March 1941; a 3 March 1941 radio broadcast is not a
 //   retail record.
-// - Spotify matching is pending: every tune still has `recordings: []`.
+// - Spotify matched 2026-12-08: 16 recordings; see the research note's "Spotify matching" section.
 
 import type { Song } from '../catalog.ts';
 
@@ -52,7 +52,56 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Night Train (Oscar Peterson album)', url: 'https://en.wikipedia.org/wiki/Night_Train_(Oscar_Peterson_album)' },
       { label: 'Wikipedia: Night Train (Jimmy Forrest composition)', url: 'https://en.wikipedia.org/wiki/Night_Train_(Jimmy_Forrest_composition)' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'happy-go-lucky-local--duke-ellington-and-his-orchestra-1960',
+        spotifyId: '6d01UGzR3Qm4ZEqOvrdf18',
+        performer: 'Duke Ellington and His Orchestra',
+        personnel: 'Duke Ellington piano',
+        recorded: '1960-06-30',
+        originalRelease: 'Piano in the Background, Columbia, 1960',
+        genre: 'Swing',
+        style: 'Big-band swing remake',
+        note: 'From Piano in the Background; 3:00.',
+        sources: ['https://en.wikipedia.org/wiki/Piano_in_the_Background'],
+      },
+      {
+        id: 'happy-go-lucky-local--duke-ellington-and-his-orchestra-1962',
+        spotifyId: '4u7kCEumR7hhURjiR1PQJV',
+        performer: 'Duke Ellington and His Orchestra featuring Paul Gonsalves',
+        personnel: 'Duke Ellington piano; Paul Gonsalves tenor',
+        recorded: '1962-05-01',
+        originalRelease: 'Featuring Paul Gonsalves, Fantasy, 1985 (unissued until then)',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        note: '4:59.',
+        sources: ['https://en.wikipedia.org/wiki/Featuring_Paul_Gonsalves'],
+      },
+      {
+        id: 'happy-go-lucky-local--duke-ellington-and-his-orchestra-1963',
+        spotifyId: '3An2fPm9LeA2QMsvnHIBsJ',
+        performer: 'Duke Ellington and His Orchestra',
+        personnel: 'Duke Ellington piano',
+        recorded: '1963-02',
+        originalRelease: 'The Great Paris Concert, Atlantic, 1973',
+        genre: 'Swing',
+        style: 'Big-band swing (live)',
+        note: 'Live at the Olympia, Paris, February 1963. From The Great Paris Concert; 3:21.',
+        sources: ['https://en.wikipedia.org/wiki/The_Great_Paris_Concert'],
+      },
+      {
+        id: 'happy-go-lucky-local--the-clark-terry-five-1980',
+        spotifyId: '0zo2pS4l1gNkEOdYW6KPB3',
+        performer: 'The Clark Terry Five',
+        personnel: 'Clark Terry trumpet',
+        recorded: '1980-03-11',
+        originalRelease: 'Memories of Duke, Pablo Today 2312-118, 1980',
+        genre: 'Mainstream jazz',
+        style: 'Small-group swing',
+        note: 'From Memories of Duke; 4:29.',
+        sources: ['https://en.wikipedia.org/wiki/Memories_of_Duke'],
+      },
+    ],
   },
   // ───────────────────────────── 1154. Clap Hands! Here Comes Charley! ─────────────────────────────
   {
@@ -85,7 +134,68 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Clap Hands! Here Comes Charley!', url: 'https://en.wikipedia.org/wiki/Clap_Hands!_Here_Comes_Charley!' },
       { label: 'DAHR: Victor matrix BS-043994, Charlie Barnet (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/200040991' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'clap-hands-here-comes-charley--the-georgians-1925',
+        spotifyId: '5hAaAbY3jWpblDjtpEZJ36',
+        performer: 'The Georgians',
+        personnel: 'Johnny Morris vocal',
+        recorded: '1925-11-18',
+        originalRelease: 'Columbia (issue number not confirmed)',
+        genre: 'Early jazz',
+        style: '1920s dance band',
+        note: '2:59.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000031046'],
+      },
+      {
+        id: 'clap-hands-here-comes-charley--the-dixie-stompers-1925',
+        spotifyId: '5f9orSbmd4xQrXN1CBuUWw',
+        performer: 'The Dixie Stompers',
+        personnel: 'A Fletcher Henderson band under a pseudonym',
+        recorded: '1925-11-23',
+        originalRelease: 'Columbia (issue number not confirmed; a Discogs listing pairs it with Spanish Shawl)',
+        genre: 'Early jazz',
+        style: 'Early big band',
+        note: 'Fletcher Henderson’s band under another name. 3:02.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/detail/2000031066'],
+      },
+      {
+        id: 'clap-hands-here-comes-charley--chick-webb-and-his-orchestra-1937',
+        spotifyId: '7tI4a7M2JWZ51E20O1SiVJ',
+        performer: 'Chick Webb and His Orchestra',
+        personnel: 'Chick Webb drums; vocal trio',
+        recorded: '1937-03-24',
+        originalRelease: 'Decca 1220 (78, coupled with You Showed Me the Way), April 1937; Decca Album A-138 reissue 1940',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        note: 'From Spinnin’ the Webb; 2:27.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000290181'],
+      },
+      {
+        id: 'clap-hands-here-comes-charley--count-basie-and-his-orchestra-1939',
+        spotifyId: '3jTABI4yP9xT81wPstnD3G',
+        performer: 'Count Basie and His Orchestra',
+        personnel: 'Count Basie piano; Lester Young tenor',
+        recorded: '1939-08-04',
+        originalRelease: 'Vocalion 5085 (78), September 1939 per a 45worlds snippet',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        note: '2:27.',
+        sources: ['https://freddiegreen.org/discog_date.html'],
+      },
+      {
+        id: 'clap-hands-here-comes-charley--charlie-barnet-and-his-orchestra-1939',
+        spotifyId: '3fOef6vwXaUjRuQCh2VGeo',
+        performer: 'Charlie Barnet and His Orchestra',
+        personnel: 'Charlie Barnet saxophone',
+        recorded: '1939-12-11',
+        originalRelease: 'Bluebird B-10602 (78), released 16 February 1940 (DAHR snippet)',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        note: '2:43.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200040991'],
+      },
+    ],
   },
   // ───────────────────────────── 1155. Spinnin' the Webb ─────────────────────────────
   {
@@ -112,7 +222,21 @@ export const songs: Song[] = [
       { label: 'DAHR: Decca 2021 (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/objects/refer/310971' },
       { label: 'Wikipedia: J. C. Johnson', url: 'https://en.wikipedia.org/wiki/J._C._Johnson' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'spinnin-the-webb--chick-webb-and-his-orchestra-1938',
+        spotifyId: '54X3ZM1XTaB7trXHImAjXI',
+        performer: 'Chick Webb and His Orchestra',
+        personnel: 'Chick Webb drums',
+        recorded: '1938-05-03',
+        originalRelease: 'Decca 2021 (78, flip side Wacky Dust), 1938',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        isFirstRecording: true,
+        note: 'Recorded in New York, 3 May 1938; Decca 2021. From Spinnin’ the Webb; 3:01.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000291820'],
+      },
+    ],
   },
   // ───────────────────────────── 1156. Harlem Congo ─────────────────────────────
   {
@@ -139,7 +263,21 @@ export const songs: Song[] = [
       { label: 'MusicFactsDB: Harlem Congo', url: 'https://musicfactsdb.com/Recording/Index/7416308' },
       { label: 'Wikipedia: Charlie Dixon (musician)', url: 'https://en.wikipedia.org/wiki/Charlie_Dixon_(musician)' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'harlem-congo--chick-webb-and-his-orchestra-1937',
+        spotifyId: '64Jjl6ynJdUDN8U8fgGmMi',
+        performer: 'Chick Webb and His Orchestra',
+        personnel: 'Chick Webb drums; Taft Jordan trumpet (DAHR session note)',
+        recorded: '1937-11-01',
+        originalRelease: 'Decca 1681 (78, coupled with I Got a Guy), 1938 per MusicFactsDB (release date not read)',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        isFirstRecording: true,
+        note: 'Recorded 1 November 1937 (DAHR snippet; MusicBrainz says 10 November); Decca 1681. From Spinnin’ the Webb; 3:14.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000290853'],
+      },
+    ],
   },
   // ───────────────────────────── 1157. Benny Rides Again ─────────────────────────────
   {
@@ -165,7 +303,21 @@ export const songs: Song[] = [
       { label: '45worlds: Columbia 55001 (search snippet)', url: 'https://www.45worlds.com/78rpm/record/nc575961us' },
       { label: 'AllMusic: Benny Rides Again (1958)', url: 'https://www.allmusic.com/album/benny-rides-again-mw0000194934' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'benny-rides-again--benny-goodman-and-his-orchestra-1940',
+        spotifyId: '1Z0nLI2Q6ud4bYwsLwEkQK',
+        performer: 'Benny Goodman and His Orchestra',
+        personnel: 'Benny Goodman clarinet; Eddie Sauter arranger',
+        recorded: '1940-11-13',
+        originalRelease: 'Columbia 55001 (12-inch 78, flip side The Man I Love), 1941 per 45worlds snippet',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        isFirstRecording: true,
+        note: 'Date from one transcription of the Mosaic discography; Columbia 55001. From The Definitive; 4:43.',
+        sources: ['https://ellingtonlive.blogspot.com/2014/11'],
+      },
+    ],
   },
   // ───────────────────────────── 1158. Wrappin' It Up ─────────────────────────────
   {
@@ -193,7 +345,33 @@ export const songs: Song[] = [
       { label: 'DAHR: Victor matrix BS-023510, Benny Goodman Orchestra (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/200032473' },
       { label: 'DAHR: Victor 25880 (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/objects/refer/285692' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'wrappin-it-up--fletcher-henderson-and-his-orchestra-1934',
+        spotifyId: '1mxKasdONuwbE1JFow2ERZ',
+        performer: 'Fletcher Henderson and His Orchestra',
+        personnel: 'Fletcher Henderson leader and arranger',
+        recorded: '1934-09-12',
+        originalRelease: 'Decca 157 (78), 1934 (release date not read)',
+        genre: 'Swing',
+        style: 'Early big band',
+        isFirstRecording: true,
+        note: 'Recorded 12 September 1934; Decca 157. 2:39.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000286717'],
+      },
+      {
+        id: 'wrappin-it-up--benny-goodman-and-his-orchestra-1938',
+        spotifyId: '0Abi3mh1fDiUuxFu86fhe2',
+        performer: 'Benny Goodman and His Orchestra',
+        personnel: 'Benny Goodman clarinet',
+        recorded: '1938-05-28',
+        originalRelease: 'Victor 25880 (78), released 29 June 1938 (DAHR snippet)',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        note: 'From Columbia Jazz; 3:09.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200032473'],
+      },
+    ],
   },
   // ───────────────────────────── 1159. Down South Camp Meeting ─────────────────────────────
   {
@@ -222,7 +400,20 @@ export const songs: Song[] = [
       { label: 'DAHR: Victor 25387 (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/objects/refer/23638' },
       { label: 'DAHR: Decca matrix 89017, Benny Goodman (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000317234' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'down-south-camp-meeting--benny-goodman-and-his-orchestra-1936',
+        spotifyId: '3b5EAAIoUwlOAT1wZofsOp',
+        performer: 'Benny Goodman and His Orchestra',
+        personnel: 'Benny Goodman clarinet',
+        recorded: '1936-08-13',
+        originalRelease: 'Victor 25387 (78), released 19 August 1936 (DAHR snippet)',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        note: 'From Sing, Sing, Sing; 3:17.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200022429'],
+      },
+    ],
   },
   // ───────────────────────────── 1160. Solo Flight ─────────────────────────────
   {
@@ -249,6 +440,20 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Solo Flight (composition)', url: 'https://en.wikipedia.org/wiki/Solo_Flight_(composition)' },
       { label: 'Wikipedia: Solo Flight: The Genius of Charlie Christian', url: 'https://en.wikipedia.org/wiki/Solo_Flight:_The_Genius_of_Charlie_Christian' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'solo-flight--benny-goodman-and-his-orchestra-1941',
+        spotifyId: '058CgFSSAnYWVwEydfxuaJ',
+        performer: 'Benny Goodman and His Orchestra featuring Charlie Christian',
+        personnel: 'Benny Goodman clarinet; Charlie Christian guitar; Jimmy Mundy arranger',
+        recorded: '1941-03-04',
+        originalRelease: 'Columbia 36684 (78, flip side The World Is Waiting for the Sunrise), released 10 December 1943 per Wikipedia’s infobox (its text says early 1944)',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        isFirstRecording: true,
+        note: 'Recorded 4 March 1941; Columbia 36684, released December 1943 or early 1944. 2:47.',
+        sources: ['https://adp.library.ucsb.edu/index.php/objects/refer/669814', 'https://en.wikipedia.org/wiki/Solo_Flight_(composition)'],
+      },
+    ],
   },
 ];

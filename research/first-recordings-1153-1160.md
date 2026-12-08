@@ -140,3 +140,16 @@ Dated candidates: 3 (fewer than 8: the 1955 row is month-only and its release wa
 | Benny Goodman and His Orchestra featuring Charlie Christian (**first**) | Benny Goodman clarinet; Charlie Christian guitar; Jimmy Mundy arranger | 1941-03-04 | DAHR https://adp.library.ucsb.edu/index.php/objects/refer/669814 (search snippet; Columbia matrix CO29865, test pressing 3/4/1941); Wikipedia https://en.wikipedia.org/wiki/Solo_Flight_(composition) | Columbia 36684 (78, flip side The World Is Waiting for the Sunrise), released 10 December 1943 per Wikipedia's infobox (its text says early 1944) | Solo Flight: The Genius of Charlie Christian / The Genius of the Electric Guitar | about 2:40 (Wikipedia; MusicBrainz about 2:46 to 2:51) | Big-band swing |
 
 Dated candidates: 1 (fewer than 8: the other dated versions found are radio broadcasts or alternate takes issued decades later)
+
+## Spotify matching (2026-12-08)
+
+16 recordings matched; `tracks:verify` reports 0 issues.
+
+Per tune: Happy-Go-Lucky Local 4, Clap Hands! Here Comes Charley! 5, Spinnin' the Webb 1, Harlem Congo 1, Benny Rides Again 1, Wrappin' It Up 2, Down South Camp Meeting 1, Solo Flight 1.
+
+No first recording on Spotify:
+- Happy-Go-Lucky Local: the 1946 Musicraft two-part record could not be told apart from the 1954 Ellington '55 version (compilation tracks of 5:30–5:36 fit both).
+- Clap Hands! Here Comes Charley!: no Goofus Five track found.
+- Down South Camp Meeting: the Henderson hits are a 1938 live date and 1935 radio transcriptions (3:10–3:34 against about 2:57), not the 1934 Decca side.
+
+Left out: Ellington '55 (see above); Jack Shilkret, Red Norvo 1937 (only a Hale Byers track came up), Ella Fitzgerald 1961 (only her 1940 orchestra tracks came up); Benny Rides Again 1958 (could not confirm the version); Down South Camp Meeting 1955 (no specific track).

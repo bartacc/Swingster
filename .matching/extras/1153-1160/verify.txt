@@ -1,0 +1,22 @@
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+(node:3669) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ok     happy-go-lucky-local--duke-ellington-and-his-orchestra-1960 Happy Go Lucky Local | Duke Ellington | Piano In The Background (Expanded Edition) (1961-05-15)
+ok     happy-go-lucky-local--duke-ellington-and-his-orchestra-1962 Happy-Go-Lucky Local | Duke Ellington, Paul Gonsalves | Duke Ellington And His Orchestra Featuring Paul Gonsalves (1984-01-01)
+ok     happy-go-lucky-local--duke-ellington-and-his-orchestra-1963 Happy-Go-Lucky Local - Live @ the Olympia Theatre, Paris | Duke Ellington | The Great Paris Concert (2005-03-22)
+ok     happy-go-lucky-local--the-clark-terry-five-1980 Happy Go Lucky Local | The Clark Terry Five | Memories Of Duke (Remastered 1990) (1980-03-11)
+ok     clap-hands-here-comes-charley--the-georgians-1925 Clap Hands! Here Comes Charley | The Georgians | Dance the 1920s, Vol. 6 (2014-09-26)
+ok     clap-hands-here-comes-charley--the-dixie-stompers-1925 Clap Hands! Here Comes Charley | The Dixie Stompers | Roaring 20s Unplugged, Vol. 3: Acoustic Recordings 1922-1928 (2012-01-09)
+ok     clap-hands-here-comes-charley--chick-webb-and-his-orchestra-1937 Clap Hands! Here Comes Charley! | Chick Webb | Spinnin' The Webb (1994-01-01)
+ok     clap-hands-here-comes-charley--count-basie-and-his-orchestra-1939 Clap Hands! Here Comes Charley! | Count Basie Orchestra | The Best of Count Basie (2012-05-01)
+ok     clap-hands-here-comes-charley--charlie-barnet-and-his-orchestra-1939 Clap Hands! Here Comes Charley! | Charlie Barnet & His Orchestra | Essential, Vol. 1 (2008-06-30)
+ok     spinnin-the-webb--chick-webb-and-his-orchestra-1938 Spinnin' The Webb | Chick Webb | Spinnin' The Webb (1994-01-01)
+ok     harlem-congo--chick-webb-and-his-orchestra-1937 Harlem Congo | Chick Webb | Spinnin' The Webb (1994-01-01)
+ok     benny-rides-again--benny-goodman-and-his-orchestra-1940 Benny Rides Again | Benny Goodman | The Definitive (2000-11-07)
+ok     wrappin-it-up--fletcher-henderson-and-his-orchestra-1934 Wrappin' It Up | Fletcher Henderson & His Orchestra | Wrappin' It Up (2009-10-07)
+ok     wrappin-it-up--benny-goodman-and-his-orchestra-1938 Wrappin' It Up | Benny Goodman | Columbia Jazz (1989-07-29)
+ok     down-south-camp-meeting--benny-goodman-and-his-orchestra-1936 Down South Camp Meeting - 1987 Remastered | Benny Goodman | Sing, Sing, Sing (1987-09-01)
+ok     solo-flight--benny-goodman-and-his-orchestra-1941 Solo Flight | Charlie Christian, Benny Goodman | Milestones of Jazz Legends - More Jazz Guitar, Vol. 1 (1939-1950) (2018-03-18)
+
+0 recording(s) need attention.
