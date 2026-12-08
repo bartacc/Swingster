@@ -149,3 +149,22 @@ Dated candidates: 3 (fewer than 8: no other version has a session date; the JLCO
 | American Jazz Orchestra |  | released 1989 | MusicBrainz release year (crowd-edited, sole source; session date not found) | Ellington Masterpieces, 1989 | Ellington Masterpieces | about 3:43 (MusicBrainz) | Repertory big band |
 
 Dated candidates: 4 (fewer than 8: the AJO row is release-only and MusicBrainz is its sole source)
+
+## Spotify matching (2026-12-08)
+
+22 recordings matched; `tracks:verify` reports 0 issues.
+
+Per tune: Feather Merchant 3, Cute 4, Whirly-Bird 3, Avenue C 2, Red Bank Boogie 2, Jumpin' Punkins 3, Harlem Air Shaft 1, Jack the Bear 4.
+
+First recording change: Red Bank Boogie's first recording is the Columbia record of 6 December 1944. The Lang-Worth transcription of 10 January 1944 went to radio stations only, so it does not count as issued at the time (catalog entry updated before matching).
+
+No first recording on Spotify:
+- Avenue C: the 1945 Columbia side could not be told apart from the 1944 broadcast and later versions on the compilations found (lengths 2:49–2:55 against about 3:10); the Count Basie Story track is the 1960 remake.
+- Harlem Air Shaft: no copy of the 22 July 1940 Victor side was identified (the hits run 3:54–3:56, longer than the studio record).
+
+Left out: Cute in concert 1962 and Whirly-Bird 1962 (the Spotify tracks are other concerts: the Birdland album is from 1961), Whirly-Bird 1975 and Wess-Edison 1989, the 1944 Avenue C broadcast, Red Bank Boogie 1946 and the 1944 transcription, Capp-Pierce 1977, Jimmy Rowles 1981, Ellington at Fargo (no matching hit).
+
+Judgement calls:
+- Jumpin' Punkins: Spotify labels the Never No Lament track "Take 1"; it may be the alternate take of the same 15 February 1941 session.
+- Jack the Bear: taken from a BD Music compilation (3:18), matching the 1940 studio record's length.
+- Album sessions spanning several days are dated to the month or year.

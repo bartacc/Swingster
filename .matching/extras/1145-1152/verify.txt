@@ -1,0 +1,28 @@
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+(node:2654) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ok     feather-merchant--count-basie-and-his-orchestra-1941 Feather Merchant | Jimmy Mundy, Count Basie, Count Basie Orchestra | Basie, Count: Coming Out Party (1940 - 1942) (2005-12-13)
+ok     feather-merchant--buddy-rich-and-his-orchestra-1946 Feather Merchant | Buddy Rich | Buddy's Swing (2020-05-01)
+ok     feather-merchant--stan-getz-1954           Feather Merchant | Stan Getz | Stan Getz At The Shrine (1955-03-01)
+ok     cute--count-basie-and-his-orchestra-1958   Cute - 2004 Remaster | Count Basie | Basie Plays Hefti (1958-01-01)
+ok     cute--count-basie-and-his-orchestra-1959   Cute - Live at the Americana Hotel; 1991 Remaster | Count Basie, Malcolm Addey | Breakfast Dance And Barbecue (1991)
+ok     cute--neal-hefti-and-his-orchestra-1962    Cute | Neal Hefti & His Jazz Pops Orchestra | Jazz Pops (2013)
+ok     cute--frank-capp-juggernaut-1995           Cute | Frank Capp Juggernaut | In A Hefti Bag (1995-01-01)
+ok     whirly-bird--count-basie-and-his-orchestra-1957 Whirly-Bird | Count Basie Orchestra | The Atomic Mr Basie (1958)
+ok     whirly-bird--count-basie-and-his-orchestra-1966 Whirly Bird - Live | Count Basie, James Farber | Live At The Sands [Before Frank] (1998)
+ok     whirly-bird--frank-capp-juggernaut-1995    Whirly Bird | Frank Capp Juggernaut | In A Hefti Bag (1995-01-01)
+ok     avenue-c--lambert-hendricks-and-ross-1957  Avenue C | Lambert, Hendricks & Ross | Sing a Song of Basie (2020-12-11)
+ok     avenue-c--count-basie-and-his-orchestra-1960 Avenue C - 1993 Remaster | Count Basie | The Count Basie Story (2004-08-17)
+ok     red-bank-boogie--count-basie-and-his-orchestra-1944 Red Bank Boogie | Count Basie | Columbia Jazz (1996-04-24)
+ok     red-bank-boogie--count-basie-and-his-orchestra-1960 Red Bank Boogie - 1993 Remaster | Count Basie | The Best Of Basie (2015-09-25)
+ok     jumpin-punkins--duke-ellington-and-his-famous-1941 Jumpin' Punkins - 1999 Remastered - Take 1 | Duke Ellington | Never No Lament: The Blanton-Webster Band (2003-04-01)
+ok     jumpin-punkins--cecil-taylor-1961          Jumpin' Punkins | Cecil Taylor | Jumpin' Punkins (1961)
+ok     jumpin-punkins--jukka-eskola-soul-trio-2016 Jumpin' Punkins | Jukka Eskola | Jukka Eskola Soul Trio (2017-05-05)
+ok     harlem-air-shaft--lincoln-center-jazz-orchestra-with-1998 Harlem Air Shaft - Live | Lincoln Center Jazz Orchestra, Wynton Marsalis | Live In Swing City- Swingin' With Duke (1999-04-01)
+ok     jack-the-bear--duke-ellington-and-his-famous-1940 Jack the Bear | Duke Ellington | BD Music Presents Duke Ellington (2003)
+ok     jack-the-bear--oscar-pettiford-1954        Jack the Bear | Oscar Pettiford | Basically Duke (1955)
+ok     jack-the-bear--the-modern-jazz-quartet-1988 Jack the Bear | The Modern Jazz Quartet | For Ellington (1988)
+ok     jack-the-bear--american-jazz-orchestra-1989 Jack the Bear | American Jazz Orchestra | Ellington Masterpieces (with John Lewis) (1989-04-28)
+
+0 recording(s) need attention.
