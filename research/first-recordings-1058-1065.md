@@ -187,3 +187,7 @@ Dated candidates: 4 (fewer than 8: the Bunny Banks Trio (Savoy) cover has no dat
 - 1063 A Slip of the Lip: 01 (first). Out: 02 (the 1943 transcription can't be told apart from the Victor side on compilations).
 - 1064 Shoo-Shoo Baby: 01 (first), 02, 03. Out: 04 (no hit). 01 is the 2:44 track; a 2:53 track on "Hits" (2012) was not used.
 - 1065 That Ain't Right: 01 (first), 04. Out: 02 (no hit); 03 Mildred Bailey (Spotify's two tracks are labelled 2 February and 1 March 1947, neither the notes' 20 February).
+
+## Follow-up research (2026-12-08)
+
+- Apollo Jump: DAHR is right. Decca matrix 69708 was recorded 5 September 1941; Wikipedia's 29 July 1942 is the date of the flip side, Are You Ready? (matrix 71243). Decca 18529 came out in January 1943 (45worlds, snippet). https://adp.library.ucsb.edu/index.php/objects/detail/317686/Decca_18529

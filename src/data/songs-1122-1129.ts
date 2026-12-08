@@ -286,9 +286,9 @@ export const songs: Song[] = [
     origin: 'Slow gospel-tinged blues written by Henry Glover and first recorded as I\'ll Drown in My Tears by the singer Lula Reed with Sonny Thompson\'s orchestra for King in December 1951. Ray Charles recorded it for Atlantic on 30 November 1955 and took it to number one on the R&B chart in 1956; it is a favourite slow blues for dancers.',
     firstRecording: {
       performer: 'Lula Reed with Sonny Thompson',
-      recorded: '1951-12-14',
+      recorded: '1951-12',
       certainty: 'documented',
-      note: 'Wikipedia says Lula Reed first recorded it for King in 1951 as I\'ll Drown in My Tears (King 4527, a split single with Sonny Thompson\'s Clang, Clang, Clang; number 5 on the R&B chart). A Lula Reed biography gives the session as 14 December 1951; that day rests on that one page.',
+      note: 'Wikipedia says Lula Reed first recorded it for King in 1951 as I\'ll Drown in My Tears (King 4527, a split single with Sonny Thompson\'s Clang, Clang, Clang; number 5 on the R&B chart). Wikipedia places her first King session in December 1951 and King 4527 came out in April 1952; a Lula Reed biography gives 14 December 1951, but no second source confirms the day, so only the month is kept; that day rests on that one page.',
     },
     facts: [
       'Wikipedia: Ray Charles recorded it on 30 November 1955 (DAHR: Atlantic matrix 1768, New York); Atlantic issued it in early 1956 (February per Wikipedia, January per SecondHandSongs), length 3:21, B-side Mary Ann.',
@@ -307,12 +307,12 @@ export const songs: Song[] = [
         spotifyId: '4jbfpY4AO1DpNQZx8CbhRn',
         performer: 'Lula Reed with Sonny Thompson',
         personnel: 'Sonny Thompson orchestra',
-        recorded: '1951-12-14',
-        originalRelease: 'King 4527 (78), 1951-52',
+        recorded: '1951-12',
+        originalRelease: 'King 4527 (78), April 1952',
         genre: 'Rhythm and blues',
         style: 'Slow R&B blues',
         isFirstRecording: true,
-        note: 'Recorded as “I’ll Drown in My Tears”; the date rests on one biography page. 2:51.',
+        note: 'Recorded as “I’ll Drown in My Tears” at King in Cincinnati, December 1951 (one biography gives the 14th, unconfirmed). 2:51.',
         sources: ['https://tims.blackcat.nl/messages/lula_reed.htm'],
       },
       {
@@ -448,7 +448,7 @@ export const songs: Song[] = [
     recordings: [
       {
         id: 'send-for-me--nat-king-cole-1957',
-        spotifyId: '4AeiLoSgIv80l67HpfsFxe',
+        spotifyId: '7zYbMxNBKTefTlCIRnuFxY',
         performer: 'Nat King Cole',
         personnel: 'Billy May arranger; McCoy’s Boys vocal group; Plas Johnson tenor saxophone; Paul Smith piano',
         recorded: '1957-05-14',
@@ -456,7 +456,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'R&B vocal with orchestra',
         isFirstRecording: true,
-        note: 'Recorded 14 May 1957. From Looking Back, a 1965 singles compilation; 2:29.',
+        note: 'Recorded 14 May 1957. From The Extraordinary; 2:37 (the original runs 2:38). Avoided: the 2:30 version on The Nat King Cole Story and the 2:29 one on Looking Back, which match his 3 April 1961 re-recording.',
         sources: ['https://en.wikipedia.org/wiki/Send_for_Me_(song)'],
       },
       {

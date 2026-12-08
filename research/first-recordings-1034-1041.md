@@ -243,3 +243,8 @@ Dated candidates: 8
 Open questions, not applied:
 - Hard-Hearted Hannah: Spotify lists singles by Vernon Dalhart (dated 1924-04-16), Cliff Edwards (1924-07-02) and the Little Ramblers (1924-02-19), all before Fletcher Henderson's 15 July 1924 session. Spotify dates for 78s are unreliable, but Dalhart and Edwards may have recorded the song earlier than Henderson; DAHR should be checked.
 - Ida! Sweet as Apple Cider: the first recording (Earl Fuller, 1917) rests on a year in a DAHR snippet, and the song dates from 1903; Spotify also carries a 1924 record by The Ambassadors. An earlier recording is likely.
+
+## Follow-up research (2026-12-08)
+
+- Hard-Hearted Hannah: the earliest session found is Dolly Kay, Columbia matrix 81797, New York, 28 May 1924 (DAHR); it is now the first recording (earliest-known; issue date not found). The Little Ramblers recorded on 13 or 26 August 1924, so Spotify's February date is wrong. No Vernon Dalhart session was found. Cliff Edwards is June 1924 (redhotjazz discography), Ernest Hare OKeh 40157 was issued June 1924. Sources: https://adp.library.ucsb.edu/index.php/matrix/refer/2000029562 , https://web.archive.org/web/20151101075734/http://www.redhotjazz.com/cliffedwards.html
+- Ida! Sweet as Apple Cider: Earl Fuller's Columbia matrix 77308 was recorded 4 September 1917 and issued on Columbia A2403 (DAHR). No 1903–05 version was found; 1903 is the publication year. An unlisted early cylinder remains possible.

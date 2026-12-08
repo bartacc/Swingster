@@ -185,3 +185,7 @@ Dated candidates: 3 (fewer than 8: only three dated recordings were found; no re
 - 1095 The Hucklebuck: 03, 05, 06, 07, 09, 10. The first recording, Charlie Parker's "Now's the Time" (rank 354), already has its own recordings. Out: 02 Paul Williams, 04, 08 (no hit); 11 Coast to Coast (only on a children's compilation).
 - 1096 Trouble Blues: 01 (first). Out: 02, 03 (Charles Brown remakes can't be told from the original on compilations); 04 (no hit).
 - 1097 Baby Get Lost: 02, 03. Out: 01 Billy Moore (first; no hit). 02 is the 2:50 studio track, not the 1951–52 Birdland broadcast.
+
+## Follow-up research (2026-12-08)
+
+- Baby Get Lost: Victor matrix D7VB-0006 by the Billy Moore Orchestra with Leslie Scott (2 January 1947) was issued on Victor 20-2141 on 3 February 1947, with Billy Moore as composer, the name credited on Dinah Washington's record. Treated as the same song; certainty raised to documented. https://adp.library.ucsb.edu/index.php/objects/refer/16323

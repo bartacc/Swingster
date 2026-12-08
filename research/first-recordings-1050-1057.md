@@ -227,3 +227,7 @@ Dated candidates: 8
 
 Open question, not applied:
 - Kalamazoo: the notes date Benny Goodman's Columbia session with Dick Haymes to 14 May 1942, six days before Glenn Miller's 20 May. If Goodman's side was issued in 1942, it is the first recording; check DAHR.
+
+## Follow-up research (2026-12-08)
+
+- Kalamazoo: a 45worlds listing gives Benny Goodman's Columbia 36622 (with Dick Haymes) as recorded in New York on 17 June 1942 and released 31 July 1942; the 14 May date was MusicBrainz only. Glenn Miller (20 May 1942) stays first. The Goodman row now says 17 June (single source). https://mail.45worlds.com/78rpm/record/36622

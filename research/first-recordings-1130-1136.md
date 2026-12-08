@@ -145,3 +145,7 @@ Judgement calls:
 - Madame Dynamite: Eddie Condon's 1933 side was first issued in England; one archive dates that issue 1944. Kept as first recording, but whether it was issued at the time is not settled.
 - I Didn't Like It the First Time: dated to the November 1947 session; the single came out in 1949.
 - Sister Kate, Earl Hines: dated 15 February 1929 (DAHR); a Mosaic listing says 12 December 1928.
+
+## Follow-up research (2026-12-08)
+
+- Madame Dynamite: DAHR shows Brunswick matrix B14195 (21 October 1933) with no 1933–34 issue, and a 45worlds listing dates Parlophone R 2938 to May 1944. It was most likely unissued until 1944. It stays as the only (earliest-known) recording; no other version is known.

@@ -179,3 +179,8 @@ Judgement calls:
 - Drown in My Own Tears, Chuck Brown and Eva Cassidy: The Other Side came out in 1992; the notes' 2003 is a reissue year. Dated 1992.
 - Drown in My Own Tears, Aretha Franklin: sessions January–February 1967 are uncertain; dated by album release, 1967.
 - Love Is Strange, Bo Diddley: recorded 24 May 1956 but unissued until 2007, so Mickey and Sylvia stay first.
+
+## Follow-up research (2026-12-08)
+
+- Drown in My Own Tears: King 4527 was released in April 1952; Wikipedia places Lula Reed's first King session in December 1951. The 14 December day is unconfirmed, so the date is now December 1951.
+- Send for Me: Nat King Cole re-recorded the song on 3 April 1961 for The Nat King Cole Story (2:30, jazzdisco). The Looking Back track (2:29) matched that remake, so it was replaced with The Extraordinary (2:37, against 2:38 for the 1957 original). https://www.jazzdisco.org/nat-king-cole/catalog

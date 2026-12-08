@@ -284,7 +284,7 @@ export const songs: Song[] = [
       performer: 'Eddie Condon and His Orchestra',
       recorded: '1933-10-21',
       certainty: 'earliest-known',
-      note: 'An Internet Archive page for the Alex Hill collection and MusicBrainz give 21 October 1933, New York (matrix B14195-A; 2:57 per MusicBrainz). It was issued in England on Parlophone R 2938 (listed as 1944 by Internet Archive; a CODA article says it was issued in England at the time). No earlier version is known.',
+      note: 'An Internet Archive page for the Alex Hill collection and MusicBrainz give 21 October 1933, New York (matrix B14195-A; 2:57 per MusicBrainz). It was issued in England on Parlophone R 2938 (listed as 1944 by Internet Archive; a CODA article says it was issued in England at the time). DAHR shows no 1933–34 issue, and a 45worlds listing dates Parlophone R 2938 to May 1944, so it was most likely unissued until then. No other version is known.',
     },
     facts: [
       'An Internet Archive 78 transfer credits the same record to the Chicago Rhythm Kings with Max Kaminsky, Floyd O\'Brien, Bud Freeman, Eddie Condon, Pee Wee Russell, Alex Hill, Artie Bernstein and Sidney Catlett (catalog number 63, matrix B14195A); the label was not identified and the personnel is unverified.',

@@ -213,7 +213,7 @@ export const songs: Song[] = [
       performer: 'Lucky Millinder and His Orchestra',
       recorded: '1941-09-05',
       certainty: 'documented',
-      note: 'DAHR lists Decca matrix 69708, "Apollo jump" by the Lucky Millinder Orchestra, taken in New York on 5 September 1941 and issued on Decca 18529 (seen through search results). Wikipedia says 29 July 1942, but the DAHR matrix for that date is a different title ("Are you ready?"), so DAHR is preferred. No earlier recording is known.',
+      note: 'DAHR lists Decca matrix 69708, "Apollo jump" by the Lucky Millinder Orchestra, taken in New York on 5 September 1941 and issued on Decca 18529 (seen through search results). Wikipedia says 29 July 1942, but that is the date of the flip side, Are You Ready? (Decca 71243); Decca 18529 came out in January 1943. The DAHR matrix for that date is a different title ("Are you ready?"), so DAHR is preferred. No earlier recording is known.',
     },
     facts: [
       'Wikipedia credits Lucius "Lucky" Millinder, Prince Robinson and Ernest Purce; DAHR\'s credit field does not identify a composer.',

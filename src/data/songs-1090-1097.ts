@@ -459,7 +459,7 @@ export const songs: Song[] = [
     firstRecording: {
       performer: 'Billy Moore Orchestra (Leslie Scott, vocal)',
       recorded: '1947-01-02',
-      certainty: 'earliest-known',
+      certainty: 'documented',
       note: 'A DAHR search snippet dates Victor matrix D7VB-0006, "Baby, get lost" by the Billy Moore Orchestra with Leslie Scott (issued on Victor 20-2141), to 2 January 1947, with Billy Moore as composer. The title and composer credit match the Washington hit, but the DAHR page itself refused requests, so identity of the song is not fully confirmed; if it proves to be another song, the first recording is Dinah Washington\'s of 4 March 1949.',
     },
     facts: [

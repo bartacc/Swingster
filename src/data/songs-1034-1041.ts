@@ -287,9 +287,9 @@ export const songs: Song[] = [
     origin: 'Minstrel-stage love song published in New York by Jos. W. Stern & Co. around 1903, with words credited to the blackface minstrel Eddie Leonard and music to Eddie Munson (later editions credit Leonard alone). It was later a favourite of small jazz bands, among them Red Nichols\'s Five Pennies (1927) and the Benny Goodman Quartet (1937).',
     firstRecording: {
       performer: 'Earl Fuller\'s Rector Novelty Orchestra',
-      recorded: '1917',
+      recorded: '1917-09-04',
       certainty: 'earliest-known',
-      note: 'The earliest recording found is Columbia matrix 77308 by Earl Fuller\'s Rector Novelty Orchestra; the DAHR search summary gave only the year 1917 (no day), so this entry rests on a year from a snippet. Other early dated versions are the Paul Biese Trio (Columbia 79882, 10 June 1921) and Frank Crumit (Victor, 28 May 1924). No 1903-era record of the song was found.',
+      note: 'The earliest recording found is Columbia matrix 77308 by Earl Fuller\'s Rector Novelty Orchestra, recorded 4 September 1917 and issued on Columbia A2403 (DAHR). No 1903–05 cylinder or disc version turned up; 1903 is the publication year. Other early dated versions are the Paul Biese Trio (Columbia 79882, 10 June 1921) and Frank Crumit (Victor, 28 May 1924). No 1903-era record of the song was found.',
     },
     facts: [
       'A Morgan Library catalogue record lists the song as published by Jos. W. Stern & Co. around 1903, words by Eddie Leonard and music by Eddie Munson; a second edition credited Leonard with both words and music, and a 1920 Marks edition lists him alone.',
@@ -767,10 +767,10 @@ export const songs: Song[] = [
     lyrics: ['Jack Yellen', 'Bob Bigelow', 'Charles Bates'],
     origin: 'Vamp-of-Savannah novelty song of 1924 with words credited to Jack Yellen, Bob Bigelow and Charles Bates and music usually credited to Milton Ager. Fletcher Henderson recorded it in July 1924 and several dance bands followed within weeks, among them Paul Whiteman, the Little Ramblers and Belle Baker; Ella Fitzgerald\'s 1955 Decca version for the film Pete Kelly\'s Blues is the best-known later one.',
     firstRecording: {
-      performer: 'Fletcher Henderson\'s Orchestra',
-      recorded: '1924-07-15',
+      performer: 'Dolly Kay',
+      recorded: '1924-05-28',
       certainty: 'earliest-known',
-      note: 'DAHR (search result) lists Plaza matrix 5554, "Hard-hearted Hannah" by Fletcher Henderson\'s Orchestra, recorded 15 July 1924 in New York at Independent Recording Laboratories and issued on Regal 9681. A DAHR date listing for 10 July 1924 was seen to show an Edison version credited to Robert J. White, which may be earlier, but its issue was not confirmed, so Henderson is kept. No Ray Miller Orchestra record of the song was found, although it was named as a source.',
+      note: 'DAHR (seen through search results) lists Columbia matrix 81797 by Dolly Kay, recorded in New York on 28 May 1924, the earliest session date found; its issue date was not found. Other early 1924 versions: Ernest Hare (OKeh 40157, issued June 1924, session date not seen), Griselle and Reser (Gennett 8954, 23 June), Cliff Edwards (Pathé Actuelle and Perfect, June), Fletcher Henderson (Plaza 5554, 15 July) and the Little Ramblers (Columbia 81913, August; Spotify\'s February date is wrong). No Vernon Dalhart session was found.',
     },
     facts: [
       'DAHR lists most of the 1924 versions with the subtitle "The vamp of Savannah": Fletcher Henderson on 15 July, the Little Ramblers (Columbia 81913) on 13 August, Belle Baker (Victor) on 28 August and Paul Whiteman (Victor B-30688, Victor 19447) on 2 September.',
@@ -781,6 +781,7 @@ export const songs: Song[] = [
       'The Ray Miller Orchestra named as the original hit in the chart list could not be confirmed: the searched DAHR pages show only other Ray Miller titles on his Brunswick sessions.',
     ],
     sources: [
+      { label: 'DAHR: Columbia matrix 81797, Dolly Kay (seen through search results)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000029562' },
       { label: 'DAHR: Plaza matrix 5554, Hard-hearted Hannah, Fletcher Henderson (seen through search results)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000488619' },
       { label: 'DAHR: Victor matrix B-30688, Paul Whiteman (seen through search results)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/800004852' },
       { label: 'DAHR: Columbia matrix 81913, Little Ramblers (seen through search results)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000029678' },
