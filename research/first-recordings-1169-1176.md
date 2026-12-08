@@ -168,3 +168,15 @@ Left out: Van Alexander (1959, MusicBrainz only), Duke Ellington's 1946 Chicago 
 Dated candidates: 1 (fewer than 8: no later studio remake, small-group version or dance-band version was found by search; every other listing is a reissue of the Decca side)
 
 Left out: the live broadcast of 10 February 1937 (Schaap; not a retail record, and its compilation "Swingin' at the Chatterbox 1937" was not checked), the 1961 and 1941 compilations of the Decca side, and the Buck Clayton compilation tracks.
+
+## Spotify matching (2026-12-08)
+
+28 recordings matched; `tracks:verify` reports 0 issues.
+
+Per tune: Skyliner 4, Pompton Turnpike 4, Drum Boogie 4, Two O'Clock Jump 3, Woodchopper's Ball 5, Apple Honey 3, Ride, Red, Ride 4, Swingin' at the Daisy Chain 1.
+
+No first recording on Spotify:
+- Two O'Clock Jump: the 1939 Brunswick side could not be told apart from James's later remakes (the Trumpet Blues compilation is a Capitol-era collection).
+- Ride, Red, Ride: no Mills Blue Rhythm Band track found.
+
+Left out: Barnet's 1958 Everest remakes (could not be told apart from the 1940s sides); Krupa's 1956 Drummer Man; Harry James in Hi-Fi 1955; the Squadronaires (2:52–2:59 tracks against about 2:43, unconfirmed); Ellington's Reprise Woodchopper's Ball (session range across two years and unsettled release); Scott Hamilton (no hit); the Ray Gelato Giants (Spotify dates the album 1991, earlier than the notes' 1995).
