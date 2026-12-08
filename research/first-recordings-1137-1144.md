@@ -148,3 +148,16 @@ Dated candidates: 6 (the 1958 and 1960 rows are session ranges, the 2007 row is 
 | Count Basie and His Orchestra | Count Basie piano; Sonny Payne drums | 1960-06-07 to 1960-07-13 | Wikipedia https://en.wikipedia.org/wiki/The_Count_Basie_Story (album session dates; no per-track date) | The Count Basie Story, 1961 | The Count Basie Story | 2:52 | Big-band swing remake |
 
 Dated candidates: 3 (fewer than 8: no other dated cover found)
+
+## Spotify matching (2026-12-08)
+
+29 recordings matched; `tracks:verify` reports 0 issues. Every tune has its first recording.
+
+Per tune: Swing Out 1, For Dancers Only 8, Rhythm Is Our Business 6, Lunceford Special 1, White Heat 2, Taxi War Dance 3, Shorty George 6, Out the Window 3.
+
+Left out: Rhythm Is Our Business by Joe Kennedy, Sy Oliver 1957 and Jordan Sandke; Lunceford Special by the American Jazz Orchestra (no hits).
+
+Judgement calls:
+- Album sessions spanning several days or months are dated to the month or year only (Billy May 1957, Feldman 1961, Rumsey 1956, Perkins 1995, Buddy Rich 1956, Basie 1958 and 1960, Duke Heitger 1998).
+- Out the Window, Basie 1937: Spotify's 2:49 is shorter than the 3:08 in the notes; every Spotify copy runs about 2:48, so the notes' length is probably wrong.
+- For Dancers Only, Billy May: the original album track is 2:35 on Spotify, against about 2:44 in the notes.
