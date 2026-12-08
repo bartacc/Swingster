@@ -24,7 +24,7 @@
 //   Nellie Casman's Columbia record of October 1923 is the earlier recording found (the identification of that side with
 //   the melody rests on titles and credits, not on listening). Rank 1184: the Decca session was 2 January 1941 in
 //   Hollywood; Mitchell Ayres (20 January) and Woody Herman (22 January) followed.
-// - Spotify matching is pending: every tune still has `recordings: []`.
+// - Spotify matched 2026-12-08: 17 recordings; see the research note's "Spotify matching" section.
 
 import type { Song } from '../catalog.ts';
 
@@ -55,7 +55,21 @@ export const songs: Song[] = [
       { label: 'DAHR: Victor 20-2508 (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/objects/refer/16588' },
       { label: 'Discogs: Tommy Dorsey, Well Git It (Victor 27887)', url: 'https://www.discogs.com/release/12828906-Tommy-Dorsey-And-His-Orchestra-Somewhere-A-Voice-Is-Calling-Well-Git-It' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'well-git-it--tommy-dorsey-and-his-orchestra-1942',
+        spotifyId: '6mGUSBPHSCZBoNYQkPTUTP',
+        performer: 'Tommy Dorsey and His Orchestra',
+        personnel: 'Dorsey trombone; Ziggy Elman and Chuck Peterson trumpets; Don Lodice tenor; Milt Raskin piano; Heinie Beau clarinet (DAHR label listing); Sy Oliver arranger',
+        recorded: '1942-03-09',
+        originalRelease: 'Victor 27887 (78, coupled with "Somewhere a Voice Is Calling"), 1942; Discogs gives 22 May 1942 release',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        isFirstRecording: true,
+        note: 'Recorded 9 March 1942; Sy Oliver arrangement. From The Homefront 1941–1945; 3:00.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200054357'],
+      },
+    ],
   },
   // ───────────────────────────── 1178. The Jumpin' Jive (Jim Jam Jump) ─────────────────────────────
   {
@@ -85,7 +99,71 @@ export const songs: Song[] = [
       { label: 'Jazzdisco: Cab Calloway discography', url: 'https://www.jazzdisco.org/cab-calloway/discography/' },
       { label: 'Wikipedia: Jumpin\' Jive', url: 'https://en.wikipedia.org/wiki/Jumpin%27_Jive' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'the-jumpin-jive--lionel-hampton-and-his-orchestra-1939',
+        spotifyId: '6mrRNg8fO2iRKNXCECzHQF',
+        performer: 'Lionel Hampton and His Orchestra',
+        personnel: 'Hampton vocal and leader; BnF lists Rex Stewart and Lawrence Brown among the performers of the 13 June 1939 session (one source; unconfirmed)',
+        recorded: '1939-06-13',
+        originalRelease: 'Victor 26304 (78, coupled with "Memories of You"), 1939',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        isFirstRecording: true,
+        note: 'Recorded 13 June 1939, a month before Calloway; Victor 26304. 3:15.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200037840', 'https://mail.45worlds.com/78rpm/record/26304us'],
+      },
+      {
+        id: 'the-jumpin-jive--jimmy-dorsey-and-his-orchestra-1939',
+        spotifyId: '6R7YmJTWpEJS0T5gdKt0Qq',
+        performer: 'Jimmy Dorsey and His Orchestra',
+        personnel: 'Helen O’Connell vocal',
+        recorded: '1939-07-14',
+        originalRelease: 'Decca (78), 1939; catalog number not found',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        note: '3:16.',
+        sources: [],
+      },
+      {
+        id: 'the-jumpin-jive--cab-calloway-and-his-orchestra-1939',
+        spotifyId: '0kXqaeR7OEmunWyNxPl174',
+        performer: 'Cab Calloway and His Orchestra',
+        personnel: 'Calloway vocal and leader',
+        recorded: '1939-07-17',
+        originalRelease: 'Vocalion 5005 (78), 1939',
+        genre: 'Swing',
+        style: 'Big-band swing (jive)',
+        note: 'Vocalion, 17 July 1939, titled “(Hep-Hep!) The Jumpin’ Jive”. 2:51.',
+        sources: ['https://www.jazzdisco.org/cab-calloway/discography/', 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000668560'],
+      },
+      {
+        id: 'the-jumpin-jive--the-andrews-sisters-1939',
+        spotifyId: '1BWTbkVGaSi2bqRI5DNzIc',
+        performer: 'The Andrews Sisters',
+        personnel: 'Vocal trio',
+        recorded: '1939-10',
+        dateIsRelease: true,
+        originalRelease: 'Decca (78), October 1939; catalog number not found',
+        genre: 'Swing',
+        style: 'Vocal swing',
+        note: 'No session date found; original release 1939-10. From The Ultimate Andrews Sisters Collection; 2:51.',
+        sources: ['https://secondhandsongs.com/performance/208053/all'],
+      },
+      {
+        id: 'the-jumpin-jive--joe-jackson-1981',
+        spotifyId: '4TvAG3j08w8poyHcXdh1kI',
+        performer: 'Joe Jackson',
+        personnel: 'Joe Jackson’s Jumpin’ Jive band',
+        recorded: '1981',
+        dateIsRelease: true,
+        originalRelease: 'Joe Jackson’s Jumpin’ Jive, A&M, 1981',
+        genre: 'Swing (modern)',
+        style: 'Swing revival',
+        note: 'From Joe Jackson’s Jumpin’ Jive (Remastered 1999); 2:41.',
+        sources: ['https://en.wikipedia.org/wiki/Jumpin%27_Jive'],
+      },
+    ],
   },
   // ───────────────────────────── 1179. Are You Hep to the Jive? ─────────────────────────────
   {
@@ -112,7 +190,21 @@ export const songs: Song[] = [
       { label: 'SecondHandSongs: Are You Hep To The Jive! (Yas, Yas)', url: 'https://secondhandsongs.com/submission/101740' },
       { label: 'MusicBrainz: Cab Calloway', url: 'https://musicbrainz.org/artist/315bd083-892b-4e76-a9f0-91a7408168fc' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'are-you-hep-to-the-jive--cab-calloway-and-his-orchestra-1940',
+        spotifyId: '1c77fKsRXLfNsbW4rxvkis',
+        performer: 'Cab Calloway and His Orchestra',
+        personnel: 'Calloway vocal; Chu Berry and Walter Thomas tenor; Dizzy Gillespie and Mario Bauza trumpets (MusicBrainz session listing)',
+        recorded: '1940-08-28',
+        originalRelease: 'OKeh 5804 (78, coupled with "Sunset"), October 1940',
+        genre: 'Swing',
+        style: 'Big-band swing (jive)',
+        isFirstRecording: true,
+        note: 'Recorded 28 August 1940. From The Chu & Dizzy Years; 2:50.',
+        sources: ['https://www.jazzdisco.org/cab-calloway/discography/', 'https://secondhandsongs.com/submission/101740'],
+      },
+    ],
   },
   // ───────────────────────────── 1180. Pickin' the Cabbage ─────────────────────────────
   {
@@ -139,7 +231,21 @@ export const songs: Song[] = [
       { label: 'Discogs: Calloway, Pickin\' the Cabbage / Paradiddle', url: 'https://www.discogs.com/release/26653946-Cab-Calloway-And-His-Orchestra-Paradiddle-Pickin-The-Cabbage' },
       { label: 'Presto: Gillespie, Pickin\' the Cabbage', url: 'https://www.prestoclassical.co.uk/jazz/works/315486--gillespie-d-pickin-the-cabbage/browse' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'pickin-the-cabbage--cab-calloway-and-his-orchestra-1940',
+        spotifyId: '68u1VEMZds762IESjg23RN',
+        performer: 'Cab Calloway and His Orchestra',
+        personnel: 'Calloway leader; Dizzy Gillespie trumpet (the composer)',
+        recorded: '1940-03-08',
+        originalRelease: 'Vocalion 5467 (78, coupled with "Paradiddle"), 1940; Conqueror 9467 per Discogs',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        isFirstRecording: true,
+        note: 'Recorded 8 March 1940; composed and featuring Dizzy Gillespie. From The Chu & Dizzy Years; 2:48.',
+        sources: ['https://www.jazzdisco.org/cab-calloway/discography/', 'https://musicfactsdb.com/Recording/Index/5601583'],
+      },
+    ],
   },
   // ───────────────────────────── 1181. Reefer Man ─────────────────────────────
   {
@@ -169,7 +275,33 @@ export const songs: Song[] = [
       { label: 'Discogs: Calloway, Angeline / Reefer Man (UK Brunswick 1387)', url: 'https://www.discogs.com/release/17407252-Cab-Calloway-And-His-Orchestra-Angeline-Reefer-Man' },
       { label: 'MusicBrainz: Chronological Classics, Cab Calloway 1932', url: 'https://musicbrainz.org/release/0f0affd0-c188-4ab2-bd65-6faedd76ff8d' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'reefer-man--cab-calloway-and-his-orchestra-1932',
+        spotifyId: '5rX4q49W5mub2x99DIEu7q',
+        performer: 'Cab Calloway and His Orchestra',
+        personnel: 'Calloway vocal and leader',
+        recorded: '1932-06-09',
+        originalRelease: 'UK Brunswick 1387 (78, coupled with "Angeline"; matrix B.11923); US Brunswick 6340 (coupled with "You Gotta Ho-De-Ho"), 1932',
+        genre: 'Swing',
+        style: 'Big-band jazz',
+        isFirstRecording: true,
+        note: 'Recorded 9 June 1932 (DAHR snippet). 3:00.',
+        sources: ['https://adp.library.ucsb.edu/index.php/mastertalent/detail/112476/Cab_Calloway_Orchestra?Matrix_page=100000', 'https://musicbrainz.org/release/0f0affd0-c188-4ab2-bd65-6faedd76ff8d'],
+      },
+      {
+        id: 'reefer-man--harlan-lattimore-and-his-connie-1932',
+        spotifyId: '6YjLisVkV23P2IS78wTm5j',
+        performer: 'Harlan Lattimore and His Connie’s Inn Orchestra',
+        personnel: 'Claude Jones vocal',
+        recorded: '1932-06-17',
+        originalRelease: 'Columbia 2678-D (78), 1932',
+        genre: 'Swing',
+        style: 'Big-band jazz',
+        note: 'Columbia, 17 June 1932. From Big Band- The World’s Greatest Jazz Collection, Vol. 6; 3:33.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000041716'],
+      },
+    ],
   },
   // ───────────────────────────── 1182. Hold Tight (Want Some Sea Food Mama) ─────────────────────────────
   {
@@ -199,7 +331,45 @@ export const songs: Song[] = [
       { label: 'MusicBrainz: Hold Tight', url: 'https://musicbrainz.org/work/14ba9a44-c02d-4e21-b12e-a1fa2c2a4569' },
       { label: 'SecondHandSongs: Hold Tight', url: 'https://secondhandsongs.com/work/55465/versions' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'hold-tight--sidney-bechet-and-his-orchestra-1938',
+        spotifyId: '7mpkRrWThts5OHjqLJdxba',
+        performer: 'Sidney Bechet and His Orchestra',
+        personnel: 'Bechet soprano saxophone; vocal group the Two Fishmongers',
+        recorded: '1938-11-16',
+        originalRelease: 'Vocalion 1938 per Wikipedia; catalog number not confirmed (a DAHR search result points to OKeh 4537)',
+        genre: 'Swing',
+        style: 'Hot jazz / swing',
+        isFirstRecording: true,
+        note: 'Recorded 16 November 1938, five days before the Andrews Sisters. 2:40.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000668437', 'https://musicbrainz.org/work/14ba9a44-c02d-4e21-b12e-a1fa2c2a4569'],
+      },
+      {
+        id: 'hold-tight--the-andrews-sisters-1938',
+        spotifyId: '3SJbg2jEraZQuPxLzBa3QI',
+        performer: 'The Andrews Sisters',
+        personnel: 'Vocal trio; Wikipedia says Jimmy Dorsey’s band accompanied',
+        recorded: '1938-11-21',
+        originalRelease: 'Decca 2214 (78; the DAHR page appeared in results, coupling not confirmed), 1938',
+        genre: 'Swing',
+        style: 'Vocal swing',
+        note: 'Decca matrix 64757, issued as “Hold Tight, Hold Tight”. 3:15.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000292870'],
+      },
+      {
+        id: 'hold-tight--fats-waller-and-his-rhythm-1939',
+        spotifyId: '3uskPUizM0BBmy7dOv8ubz',
+        performer: 'Fats Waller and His Rhythm',
+        personnel: 'Waller piano and vocal',
+        recorded: '1939-01-19',
+        originalRelease: 'Bluebird B-10116 (78), 1939',
+        genre: 'Swing',
+        style: 'Small-band swing',
+        note: '2:17.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/200035476'],
+      },
+    ],
   },
   // ───────────────────────────── 1183. Joseph! Joseph! ─────────────────────────────
   {
@@ -230,7 +400,20 @@ export const songs: Song[] = [
       { label: 'French Wikipedia: Joseph Joseph', url: 'https://fr.wikipedia.org/wiki/Joseph_Joseph' },
       { label: 'MusicBrainz: Joseph Joseph', url: 'https://musicbrainz.org/work/500c6dc7-7481-4127-9dde-ef0448901f94' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'joseph-joseph--the-andrews-sisters-1938',
+        spotifyId: '2lBJpBoYsysu9uPqljdrCe',
+        performer: 'The Andrews Sisters',
+        personnel: 'Vocal trio; Vic Schoen orchestra; Bobby Hackett trumpet solo (Penn archive)',
+        recorded: '1938-02-21',
+        originalRelease: 'Decca 1691 (78), 1938; Decca 23605 is a later reissue',
+        genre: 'Swing',
+        style: 'Vocal swing',
+        note: 'Decca 1691. 2:49.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000291413'],
+      },
+    ],
   },
   // ───────────────────────────── 1184. Boogie Woogie Bugle Boy ─────────────────────────────
   {
@@ -260,6 +443,46 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Boogie Woogie Bugle Boy', url: 'https://en.wikipedia.org/wiki/Boogie_Woogie_Bugle_Boy' },
       { label: 'Wikipedia: The Divine Miss M', url: 'https://en.wikipedia.org/wiki/The_Divine_Miss_M' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'boogie-woogie-bugle-boy--the-andrews-sisters-1941',
+        spotifyId: '4R5fpGNoTVKXQMUUaZPtwD',
+        performer: 'The Andrews Sisters',
+        personnel: 'Vocal trio; Vic Schoen orchestra',
+        recorded: '1941-01-02',
+        originalRelease: 'Decca 3598 (78, coupled with "Bounce Me Brother, with a Solid Four"), 1941',
+        genre: 'Swing',
+        style: 'Vocal swing',
+        isFirstRecording: true,
+        note: 'Recorded 2 January 1941 for Decca. From The Ultimate Andrews Sisters. From The Ultimate Andrews Sisters; 2:44.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000268749'],
+      },
+      {
+        id: 'boogie-woogie-bugle-boy--bette-midler-1972',
+        spotifyId: '7MuMALGZV3KhVA9AS9TFup',
+        performer: 'Bette Midler',
+        personnel: 'Barry Manilow producer and arranger',
+        recorded: '1972-11-07',
+        dateIsRelease: true,
+        originalRelease: 'The Divine Miss M, Atlantic, 1972',
+        genre: 'Other',
+        style: 'Pop revival of swing',
+        note: 'From The Divine Miss M; 2:25.',
+        sources: ['https://en.wikipedia.org/wiki/The_Divine_Miss_M'],
+      },
+      {
+        id: 'boogie-woogie-bugle-boy--the-puppini-sisters-2006',
+        spotifyId: '5xX04xxblB3jPqKixXRGM1',
+        performer: 'The Puppini Sisters',
+        personnel: 'Vocal trio',
+        recorded: '2006',
+        dateIsRelease: true,
+        originalRelease: 'Betcha Bottom Dollar, 2006',
+        genre: 'Swing (modern)',
+        style: 'Modern vocal swing',
+        note: 'From Betcha Bottom Dollar; 2:27.',
+        sources: ['https://en.wikipedia.org/wiki/Boogie_Woogie_Bugle_Boy'],
+      },
+    ],
   },
 ];

@@ -154,3 +154,13 @@ Left out: the Six Swingers (January 1939) and Sonora Swing Swingers (March 1939)
 Dated candidates: 6 (the Hi-Fi, Midler and Puppini rows are release years; the Hi-Fi row's label and remake status are unconfirmed)
 
 Left out: the Andrews Sisters V-Disc of 1944 (not a retail record) and the Dot 1962 remake (no source confirming an album); Glenn Miller, Big Bad Voodoo Daddy and Manhattan Transfer (no source found); En Vogue (reworded as "Boogie Woogie Hip-hop Boy", 1990), Marie Osmond (1991), 2 In A Tank (1995), Jerry Lawson (2007), the VE Day 70 performance (2015) and Christina Aguilera (2006 album, not checked); the Will Bradley link, which refers to a different Raye song.
+
+## Spotify matching (2026-12-08)
+
+17 recordings matched; `tracks:verify` reports 0 issues.
+
+Per tune: Well, Git It! 1, The Jumpin' Jive 5, Are You Hep to the Jive? 1, Pickin' the Cabbage 1, Reefer Man 2, Hold Tight 3, Joseph! Joseph! 1, Boogie Woogie Bugle Boy 3.
+
+Joseph! Joseph! has no first recording on Spotify (Nellie Casman's 1923 "Yosl"); it starts with the Andrews Sisters' 1938 Decca side. Every other tune has its first recording.
+
+Left out: Van Alexander with Butch Stone, Jimmy Dorsey's Joseph! Joseph!, Tsfasman, Mitchell Ayres and Woody Herman's Bugle Boy (no hits); the Andrews Sisters' 1956 Bugle Boy remake (could not be told apart; the Capitol Collectors Series and Rarities tracks were avoided for the 1941 entry).
