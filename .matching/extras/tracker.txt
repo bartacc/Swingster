@@ -57,3 +57,4 @@ Standing rules (from the user's local memory): subagents always model sonnet; on
 2026-12-08 #1177-1184 matched: 17 recordings, verify 0 issues
 2026-12-08 #1185-1192 matched: 19 recordings, verify 0 issues
 2026-12-08 #1193-1200 matched: 22 recordings, verify 0 issues
+1201-1208: 21 recordings, verify 0 issues (2026-12-08)

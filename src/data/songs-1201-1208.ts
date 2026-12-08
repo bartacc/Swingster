@@ -20,7 +20,7 @@
 //   1206: Jordan's session was 19 January 1945. Rank 1207: Jack McVea's 1946 Black & White record is the first found, its
 //   month is disputed (September or October 1946), and a Walter Brown record for Signature is also dated only 1946.
 //   Rank 1208: Roy Brown's session was in July 1947 (day not found); Wynonie Harris recorded it on 28 December 1947.
-// - Spotify matching is pending: every tune still has `recordings: []`.
+// - Spotify matched 2026-12-08: 21 recordings; see the research note's "Spotify matching" section.
 
 import type { Song } from '../catalog.ts';
 
@@ -51,7 +51,33 @@ export const songs: Song[] = [
       { label: 'SecondHandSongs: Reet, Petite and Gone (search snippet; pages return 403)', url: 'https://secondhandsongs.com/work/118055/versions' },
       { label: 'Wikipedia: Reet Petite (Jackie Wilson song)', url: 'https://en.wikipedia.org/wiki/Reet_Petite' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'reet-petite-and-gone--louis-jordan-and-his-tympany-1946',
+        spotifyId: '5zlfKByFEQt96v1Cz9ANGR',
+        performer: 'Louis Jordan and His Tympany Five',
+        personnel: 'Jordan alto saxophone and vocal',
+        recorded: '1946-10-10',
+        originalRelease: 'Decca 24381 (78, coupled with "Inflation Blues"), 1947',
+        genre: 'Jump blues',
+        style: 'Jump blues',
+        isFirstRecording: true,
+        note: 'Decca 24381 (matrix 73719, DAHR session date); SecondHandSongs dates it 1947-12-01 instead. From Five Guys Named Moe; 2:43.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000301936', 'https://secondhandsongs.com/work/118055/versions'],
+      },
+      {
+        id: 'reet-petite-and-gone--the-mannish-boys-2008',
+        spotifyId: '2zSeUKZhVL7qgLbX19MKva',
+        performer: 'The Mannish Boys',
+        recorded: '2008',
+        dateIsRelease: true,
+        originalRelease: 'Album not found, 2008',
+        genre: 'Other',
+        style: 'Blues',
+        note: 'No session date found; original release 2008. From Lowdown Feelin’; 2:31.',
+        sources: ['https://secondhandsongs.com/work/118055/versions'],
+      },
+    ],
   },
   // ───────────────────────────── 1202. Early in the Mornin' ─────────────────────────────
   {
@@ -80,7 +106,82 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Early in the Morning (Sonny Boy Williamson I song)', url: 'https://en.wikipedia.org/wiki/Early_in_the_Morning_(Sonny_Boy_Williamson_I_song)' },
       { label: 'SecondHandSongs: Early in the Morning (search snippet; pages return 403)', url: 'https://secondhandsongs.com/work/68433/versions' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'early-in-the-mornin--louis-jordan-and-his-tympany-1947',
+        spotifyId: '1VI5G0I6Wm6Kmq2mChN5sy',
+        performer: 'Louis Jordan and His Tympany Five',
+        personnel: 'Jordan alto saxophone and vocal; Dallas Bartley bass',
+        recorded: '1947-04-23',
+        originalRelease: 'Decca 24155 (78, coupled with "Look Out"), October 1947',
+        genre: 'Jump blues',
+        style: 'Jump blues',
+        isFirstRecording: true,
+        note: 'From The Best Of Louis Jordan; 3:22.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000302102', 'https://en.wikipedia.org/wiki/Early_in_the_Mornin%27_(Louis_Jordan_song)'],
+      },
+      {
+        id: 'early-in-the-mornin--dinah-washington-with-the-rudy-1947',
+        spotifyId: '6DuP0aCAzNBLdmUCeHD5xB',
+        performer: 'Dinah Washington with the Rudy Martin Trio',
+        personnel: 'Washington vocal',
+        recorded: '1947-11-13',
+        originalRelease: 'Mercury 8061 (78), 1947',
+        genre: 'Rhythm and blues',
+        style: 'Rhythm and blues vocal',
+        note: 'From The Complete Dinah Washington On Mercury, Vol.1 (1946 - 1949); 2:35.',
+        sources: ['https://secondhandsongs.com/work/68433/versions'],
+      },
+      {
+        id: 'early-in-the-mornin--dig-wayne-1991',
+        spotifyId: '5eWnzrBMPJbgzzD0vgPkl0',
+        performer: 'Dig Wayne',
+        personnel: 'Cast recording',
+        recorded: '1991',
+        dateIsRelease: true,
+        originalRelease: 'Five Guys Named Moe, First Night Records, 1991',
+        genre: 'Other',
+        style: 'Stage cast jump blues',
+        note: 'No session date found; original release 1991. From Five Guys Named Moe (Original London Cast Recording); 3:22.',
+        sources: ['https://www.nypl.org/research/research-catalog/bib/b17381559'],
+      },
+      {
+        id: 'early-in-the-mornin--clarence-gatemouth-brown-1994',
+        spotifyId: '79yaLoXtJaBh0mPkTOJJIx',
+        performer: 'Clarence Gatemouth Brown',
+        recorded: '1994',
+        dateIsRelease: true,
+        originalRelease: 'Album not found, 1994',
+        genre: 'Other',
+        style: 'Blues',
+        note: 'No session date found; original release 1994. From The Man; 4:03.',
+        sources: ['https://secondhandsongs.com/work/68433/versions'],
+      },
+      {
+        id: 'early-in-the-mornin--john-mayall-2001',
+        spotifyId: '3GjLyR4njQ82HCO2BvwoNi',
+        performer: 'John Mayall',
+        recorded: '2001',
+        dateIsRelease: true,
+        originalRelease: 'Album not found, 2001',
+        genre: 'Other',
+        style: 'Blues',
+        note: 'No session date found; original release 2001. From Along for the Ride; 4:08.',
+        sources: ['https://secondhandsongs.com/work/68433/versions'],
+      },
+      {
+        id: 'early-in-the-mornin--catherine-russell-2019',
+        spotifyId: '34XtGeJNjeV38KyyL7Ouvp',
+        performer: 'Catherine Russell',
+        recorded: '2019-03-01',
+        dateIsRelease: true,
+        originalRelease: 'Album not found, 2019',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz and blues',
+        note: 'No session date found; original release 2019-03-01. From Alone Together; 4:12.',
+        sources: ['https://secondhandsongs.com/work/68433/versions'],
+      },
+    ],
   },
   // ───────────────────────────── 1203. Salt Pork, West Virginia ─────────────────────────────
   {
@@ -108,7 +209,33 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Salt Pork, West Virginia', url: 'https://en.wikipedia.org/wiki/Salt_Pork,_West_Virginia' },
       { label: 'West Virginia Public Broadcasting: Salt Pork, West Virginia', url: 'https://wvpublic.org/?p=5600' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'salt-pork-west-virginia--louis-jordan-and-his-tympany-1945',
+        spotifyId: '6geA6R6Stl9173zV2eYqJl',
+        performer: 'Louis Jordan and His Tympany Five',
+        personnel: 'Jordan alto saxophone and vocal',
+        recorded: '1945-07-16',
+        originalRelease: 'Decca 18762 (78, B side to "Reconversion Blues"), 1946',
+        genre: 'Jump blues',
+        style: 'Jump blues',
+        isFirstRecording: true,
+        note: 'From Disc C: 1944-1946; 3:02.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000301196', 'https://en.wikipedia.org/wiki/Salt_Pork,_West_Virginia'],
+      },
+      {
+        id: 'salt-pork-west-virginia--louis-jordan-1956',
+        spotifyId: '1WlJa110Javo73to8GOFhu',
+        performer: 'Louis Jordan',
+        personnel: 'Third recording by Jordan',
+        recorded: '1956-10-29',
+        originalRelease: 'Mercury, album not confirmed, 1956 or 1957',
+        genre: 'Jump blues',
+        style: 'Jump blues remake',
+        note: 'Mercury remake for the album Somebody Up There Digs Me. From Somebody Up There Digs Me; 2:46.',
+        sources: ['https://wvpublic.org/?p=5600'],
+      },
+    ],
   },
   // ───────────────────────────── 1204. Boogie Woogie Blue Plate ─────────────────────────────
   {
@@ -134,7 +261,21 @@ export const songs: Song[] = [
       { label: 'DAHR: Decca 24104 (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/objects/refer/319211' },
       { label: 'Wikipedia: Boogie Woogie Blue Plate', url: 'https://en.wikipedia.org/wiki/Boogie_Woogie_Blue_Plate' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'boogie-woogie-blue-plate--louis-jordan-and-his-tympany-1947',
+        spotifyId: '22xCrd452cTOzzZIQIDwpE',
+        performer: 'Louis Jordan and His Tympany Five',
+        personnel: 'Jordan alto saxophone and vocal',
+        recorded: '1947-04-23',
+        originalRelease: 'Decca 24104 (78), released August 1947',
+        genre: 'Jump blues',
+        style: 'Jump blues',
+        isFirstRecording: true,
+        note: 'From Disc D: 1947-1949; 2:47.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000302099', 'https://en.wikipedia.org/wiki/Boogie_Woogie_Blue_Plate'],
+      },
+    ],
   },
   // ───────────────────────────── 1205. G.I. Jive ─────────────────────────────
   {
@@ -163,7 +304,32 @@ export const songs: Song[] = [
       { label: 'DAHR: Decca 8659 (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/objects/refer/315595' },
       { label: 'SecondHandSongs: G.I. Jive (search snippet; pages return 403)', url: 'https://secondhandsongs.com/work/123806/versions' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'gi-jive--louis-jordan-and-his-tympany-1944',
+        spotifyId: '23LU1gitQJOlD6zbz47CXb',
+        performer: 'Louis Jordan and His Tympany Five',
+        personnel: 'Jordan alto saxophone and vocal',
+        recorded: '1944-03-15',
+        originalRelease: 'Decca 8659 (78, coupled with "Is You Is or Is You Ain’t My Baby"), 1944',
+        genre: 'Jump blues',
+        style: 'Jump blues',
+        note: 'From G.I. Jive; 3:04.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000300089'],
+      },
+      {
+        id: 'gi-jive--rosemary-clooney-1987',
+        spotifyId: '0ugDfNSG5qHuSO9dLrj4JX',
+        performer: 'Rosemary Clooney',
+        personnel: 'Scott Hamilton tenor saxophone; Warren Vache cornet; Dan Barrett trombone; John Oddo piano',
+        recorded: '1987-08-31',
+        originalRelease: 'Rosemary Clooney Sings the Lyrics of Johnny Mercer, Concord Jazz, 1987',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz',
+        note: 'From Sings The Lyrics Of Johnny Mercer; 5:28.',
+        sources: ['https://www.prestoclassical.co.uk/jazz/products/8505328--sings-the-lyrics-of-johnny-mercer'],
+      },
+    ],
   },
   // ───────────────────────────── 1206. Buzz Me ─────────────────────────────
   {
@@ -190,7 +356,21 @@ export const songs: Song[] = [
       { label: 'DAHR: Victor matrix D6VB-1561, Henry Allen (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/300004411' },
       { label: 'Wikipedia: Buzz Me', url: 'https://en.wikipedia.org/wiki/Buzz_Me' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'buzz-me--louis-jordan-and-his-tympany-1945',
+        spotifyId: '0ky76OdT4kn5wKrgTSjy2L',
+        performer: 'Louis Jordan and His Tympany Five',
+        personnel: 'Jordan alto saxophone and vocal',
+        recorded: '1945-01-19',
+        originalRelease: 'Decca 18734 (78, B side to "Don’t Worry ’bout That Mule"), December 1945 (Wikipedia says 1946)',
+        genre: 'Jump blues',
+        style: 'Jump blues',
+        isFirstRecording: true,
+        note: 'From Disc C: 1944-1946; 2:51.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000300926', 'https://en.wikipedia.org/wiki/Buzz_Me'],
+      },
+    ],
   },
   // ───────────────────────────── 1207. Open the Door, Richard ─────────────────────────────
   {
@@ -222,7 +402,44 @@ export const songs: Song[] = [
       { label: 'DAHR: Decca matrix L 4351, Louis Jordan (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000270774' },
       { label: 'DAHR: Signature matrix SRC 354, Walter Brown (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000360032' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'open-the-door-richard--count-basie-orchestra-1947',
+        spotifyId: '4EmxfakQCYcPyMWDj1XyCT',
+        performer: 'Count Basie Orchestra',
+        personnel: 'Sweets Edison and Bill Johnson vocals',
+        recorded: '1947-01-03',
+        originalRelease: 'Victor 20-2127 (78, coupled with "Me and the Blues"), 1947',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        note: 'From US Number One. Highlights of the 1940’s; 2:41.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/300008584'],
+      },
+      {
+        id: 'open-the-door-richard--dusty-fletcher-1947',
+        spotifyId: '4ibZDEo0rkxJDbk2dHK8qO',
+        performer: 'Dusty Fletcher',
+        personnel: 'Jimmy Jones and his band',
+        recorded: '1947-01-04',
+        originalRelease: 'National 4012 (78, two parts), January 1947',
+        genre: 'Other',
+        style: 'Comedy jump blues',
+        note: 'Parts 1 and 2 joined (6:00); date from 45worlds only.',
+        sources: ['https://mail.45worlds.com/78rpm/record/4012us'],
+      },
+      {
+        id: 'open-the-door-richard--louis-jordan-and-his-tympany-1947',
+        spotifyId: '1AO8rZFFsHP3MOlewEDYgX',
+        performer: 'Louis Jordan and His Tympany Five',
+        personnel: 'Jordan alto saxophone and vocal',
+        recorded: '1947-01-23',
+        originalRelease: 'Decca 23841 (78), 1947',
+        genre: 'Jump blues',
+        style: 'Jump blues',
+        note: 'From The Original Jump & Jazz Singles; 3:01.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000270774'],
+      },
+    ],
   },
   // ───────────────────────────── 1208. Good Rockin' Tonight ─────────────────────────────
   {
@@ -252,6 +469,54 @@ export const songs: Song[] = [
       { label: 'spontaneouslunacy.net: DeLuxe 1093 (search snippet)', url: 'https://www.spontaneouslunacy.net/good-rocking-tonight-roy-brown-deluxe-1093/' },
       { label: 'Clemson discography page listing the King session of 28 December 1947 (search snippet)', url: 'https://campber.people.clemson.edu/archia.html' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'good-rockin-tonight--wynonie-harris-1947',
+        spotifyId: '0rnhAf3SqU2FLU0x6XzYHp',
+        performer: 'Wynonie Harris',
+        personnel: 'Hot Lips Page trumpet; Hal Singer tenor saxophone; Carl Wilson bass; Joe Knight piano; Clarence Donaldson drums',
+        recorded: '1947-12-28',
+        originalRelease: 'King 4210 (78, coupled with "Good Morning, Mr. Blues"), February 1948 per one source',
+        genre: 'Rhythm and blues',
+        style: 'Jump blues',
+        note: 'From Good Rockin’ Blues; 2:44.',
+        sources: ['https://campber.people.clemson.edu/archia.html', 'https://musicbrainz.org/release/ef015a22-41d2-4b89-8313-139b40f8539e'],
+      },
+      {
+        id: 'good-rockin-tonight--elvis-presley-1954',
+        spotifyId: '0DZZctFgqmFbVayvOUhm0C',
+        performer: 'Elvis Presley',
+        recorded: '1954-09-10',
+        originalRelease: 'Sun single, coupled with "I Don’t Care If the Sun Don’t Shine", 1954',
+        genre: 'Other',
+        style: 'Rockabilly',
+        note: 'From A Boy From Tupelo: The Complete 1953-1955 Recordings; 2:15.',
+        sources: ['https://en.wikipedia.org/wiki/Good_Rocking_Tonight'],
+      },
+      {
+        id: 'good-rockin-tonight--jerry-lee-lewis-1958',
+        spotifyId: '1OKXH8mASp3p7Rkmjvppao',
+        performer: 'Jerry Lee Lewis',
+        recorded: '1958-03',
+        originalRelease: 'Not found',
+        genre: 'Other',
+        style: 'Rock and roll',
+        note: 'From Rockin’ Rhythm & Blues; 2:44.',
+        sources: ['https://en.wikipedia.org/wiki/Good_Rocking_Tonight'],
+      },
+      {
+        id: 'good-rockin-tonight--montrose-1973',
+        spotifyId: '7qyHpAGvcPI4sS2eMdgChF',
+        performer: 'Montrose',
+        personnel: 'Hard rock',
+        recorded: '1973',
+        dateIsRelease: true,
+        originalRelease: 'Montrose, 1973',
+        genre: 'Other',
+        style: 'Hard rock',
+        note: 'No session date found; original release 1973. From Montrose; 2:57.',
+        sources: ['https://en.wikipedia.org/wiki/Good_Rocking_Tonight'],
+      },
+    ],
   },
 ];

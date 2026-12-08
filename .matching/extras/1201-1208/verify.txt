@@ -1,0 +1,27 @@
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+(node:809) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ok     reet-petite-and-gone--louis-jordan-and-his-tympany-1946 Reet, Petite And Gone | Louis Jordan & His Tympany Five | Five Guys Named Moe (1992-01-01)
+ok     reet-petite-and-gone--the-mannish-boys-2008 Reet, Petite and Gone | The Mannish Boys, Frank Goldwasser | Lowdown Feelin' (2008-06-17)
+ok     early-in-the-mornin--louis-jordan-and-his-tympany-1947 Early In The Mornin' | Louis Jordan & His Tympany Five | The Best Of Louis Jordan (1975-01-01)
+ok     early-in-the-mornin--dinah-washington-with-the-rudy-1947 Early In The Morning | Dinah Washington, Rudy Martin Trio | The Complete Dinah Washington On Mercury, Vol.1 (1946 - 1949) (1987-09-05)
+ok     early-in-the-mornin--dig-wayne-1991        Early In The Morning | Dig Wayne | Five Guys Named Moe (Original London Cast Recording) (1991-01-01)
+ok     early-in-the-mornin--clarence-gatemouth-brown-1994 Early In The Morning | Clarence "Gatemouth" Brown | The Man (1994-01-01)
+ok     early-in-the-mornin--john-mayall-2001      Early in the Morning | John Mayall, Chris Rea, Steve Miller, Andy Fairweather-Low | Along for the Ride (2001-04-23)
+ok     early-in-the-mornin--catherine-russell-2019 Early In The Morning | Catherine Russell | Alone Together (2019-03-01)
+ok     salt-pork-west-virginia--louis-jordan-and-his-tympany-1945 Salt Pork, West Virginia | Louis Jordan & His Tympany Five | Disc C: 1944-1946 (2001)
+ok     salt-pork-west-virginia--louis-jordan-1956 Salt Pork West Virginia | Louis Jordan | Somebody Up There Digs Me (1956-01-01)
+ok     boogie-woogie-blue-plate--louis-jordan-and-his-tympany-1947 Boogie Woogie Blue Plate | Louis Jordan & His Tympany Five | Disc D: 1947-1949 (2001)
+ok     gi-jive--louis-jordan-and-his-tympany-1944 G.I. Jive | Louis Jordan & His Tympany Five | G.I. Jive (2012-09-26)
+ok     gi-jive--rosemary-clooney-1987             G.I. Jive | Rosemary Clooney | Sings The Lyrics Of Johnny Mercer (1987-01-01)
+ok     buzz-me--louis-jordan-and-his-tympany-1945 Buzz Me | Louis Jordan & His Tympany Five | Disc C: 1944-1946 (2001)
+ok     open-the-door-richard--count-basie-orchestra-1947 Open the Door, Richard! | Count Basie | US Number One. Highlights of the 1940's (2010-02-02)
+ok     open-the-door-richard--dusty-fletcher-1947 Open The Door, Richard | Dusty Fletcher | Savoy Chart Busters (2003-01-01)
+ok     open-the-door-richard--louis-jordan-and-his-tympany-1947 Open the Door, Richard | Louis Jordan & His Tympany Five | The Original Jump & Jazz Singles (2013-01-01)
+ok     good-rockin-tonight--wynonie-harris-1947   Good Rockin' Tonight | Wynonie Harris | Good Rockin' Blues (1954-12-09)
+ok     good-rockin-tonight--elvis-presley-1954    Good Rockin' Tonight | Elvis Presley | A Boy From Tupelo: The Complete 1953-1955 Recordings (2017-07-28)
+ok     good-rockin-tonight--jerry-lee-lewis-1958  Good Rockin' Tonight | Jerry Lee Lewis | Rockin' Rhythm & Blues (1969-01-01)
+ok     good-rockin-tonight--montrose-1973         Good Rockin' Tonight | Montrose | Montrose (1973)
+
+0 recording(s) need attention.

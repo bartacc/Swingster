@@ -169,3 +169,13 @@ Left out: Bill Doggett's 1961 album Open the Door, Richard! (Birdology and Warne
 Dated candidates: 8
 
 Left out: Pat Boone (Dot, chart entry February 1959, no session or release date read); Bruce Springsteen and the E Street Band (live only); Wynonie Harris's later compilations; modern swing-band versions (none was verified).
+
+## Spotify matching (2026-12-08)
+
+21 recordings added; `tracks:verify` reports 0 issues.
+
+- First recordings found for 1201, 1202, 1203, 1204 and 1206 (Jordan's Decca sides on compilations). For 1201 the DAHR date (1946-10-10) is kept; SecondHandSongs says 1947-12-01.
+- No first recording on Spotify: 1205 G.I. Jive (Mercer, Capitol 141) and 1207 Open the Door, Richard (McVea). Their later recordings were added.
+- 1208 Good Rockin' Tonight: Roy Brown's DeLuxe original was skipped because the Spotify tracks can't be told apart from his later remakes.
+- Skipped: the Three Flames' "Open the Door, Richard" (the only hit is on an unreliable compilation, and the date may be a release date); Five Guys Named Moe cast tracks mislabelled as Louis Jordan; Buddy Guy and Commander Cody hits that are other songs or unclear versions; The Doors, Honeydrippers, King Pleasure, Kevin Ramsey, Detonators, Indigo Swing, Crescent City Maulers, Van Morrison and the RAF Dance Orchestra (no hit).
+- Dusty Fletcher's track joins parts 1 and 2 (6:00); its date comes from 45worlds only.
