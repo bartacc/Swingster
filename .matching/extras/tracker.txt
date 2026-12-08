@@ -48,3 +48,4 @@ Standing rules (from the user's local memory): subagents always model sonnet; on
 2026-12-08 #1122-1129 matched: 35 recordings, verify 0 issues
 2026-12-08 #1130-1136 matched: 17 recordings, verify 0 issues — all 103 chart tunes done
 2026-12-08 follow-up research on open questions applied
+2026-12-08 found 107 proposal tunes (non-chart sections) not yet added; numbered #1137-1243 in proposal-tunes.tsv
