@@ -58,6 +58,8 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'the-things-that-i-used-to-do--freddie-king-1970': 'Common variant title "The Things I Used to Do"; same Guitar Slim song.',
+  'the-things-that-i-used-to-do--van-morrison-and-joey-defrancesco-2018': 'Common variant title "The Things I Used to Do"; same Guitar Slim song.',
   'a-smooth-one--benny-goodman-sextet-1941': 'Original 78 title spelled "A Smo-o-o-oth One".',
   'why-dont-you-do-right--harlem-hamfats-1936': 'Recorded as "Weed Smoker\'s Dream", the earlier version of the same melody.',
   'in-a-mellotone--b-big-band-with-wycliffe-2019': 'Spotify spells the title "In A Mello Tone".',

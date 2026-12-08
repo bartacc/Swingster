@@ -198,3 +198,21 @@ Dated candidates: 1 (fewer than 8: no cover with a sourced date was found)
 | Little Milton |  | released 1994 | Wikipedia https://en.wikipedia.org/wiki/Pledging_My_Love (album I'm a Gambler) | 1994 | I'm a Gambler |  | Soul blues |
 
 Dated candidates: 14
+
+## Spotify matching (2026-12-08)
+
+44 recordings matched; `tracks:verify` reports 0 issues. Every tune has its first recording.
+
+Per tune: I Don't Know 2, Baby Don't Do It 4, Hound Dog 13, Please Love Me 4, The Things That I Used to Do 6, You Upset Me Baby 6, Mambo Baby 1, Pledging My Love 11.
+
+Left out (fewer is better than wrong):
+- Hound Dog: Freddie Bell and the Bellboys (Spotify copies may be a later re-recording, not Teen 101), Gene Vincent and Vanilla Fudge (no hit).
+- The Things That I Used to Do: Ike & Tina Turner 1966 and Buddy Guy 1968 (only later, different recordings found); Bobby Rush, Hendrix/Winter, Fabulous Thunderbirds, Magic Slim (no hit).
+- You Upset Me Baby: Eddy Clearwater (album dated 1989 on Spotify, notes say 1991); Magic Slim, Sugaray Rayford (no hit).
+- Pledging My Love: Jerry Lee Lewis (London hits are the 1973 Session album, not the 1972 live album in the notes); Roy Orbison (only a 2005 compilation); Kitty Wells, Aaron Neville (no hit).
+
+Judgement calls:
+- Pledging My Love, Roy Hamilton: Spotify dates the album April 1958, the notes September 1958; kept as release year 1958.
+- Hound Dog, Little Esther: the Spotify track (with Johnny Otis and the Robins) is taken as Federal 12126; it comes from a compilation, not the original issue.
+- Pledging My Love, Teresa Brewer: taken from the 1956 Coral album Teresa, assumed to be the Coral 61362 single recording.
+- The Things That I Used to Do: Freddie King and Van Morrison tracks are titled "The Things I Used to Do" (added to KNOWN_OK).
