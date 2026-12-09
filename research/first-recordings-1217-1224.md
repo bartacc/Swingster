@@ -166,3 +166,13 @@ Left out: Anita Wood (1960), Delaney and Bonnie (1970) and Koko Taylor (1975), n
 Dated candidates: 7 (fewer than 8)
 
 Left out: Louis Jordan (1950 to 1951 per a Chronological Classics title; no session date), Bill Haley and the Saddlemen (recorded 1951 for Atlantic, released 2006; no session date read), Rex Allen, June Hutton, Gene Autry with Jo Stafford, Lucky Millinder, Hawkshaw Hawkins, Ella Mae Morse (1954 to 1955), Jerry Butler (1960), Jimmy Witherspoon (1964), Brother Jack McDuff (Tobacco Road, 1967), Jools Holland with George Benson (2002), the New York Ska-Jazz Ensemble and others: named in Wikipedia or MusicBrainz lists with no session date or only compilation years.
+
+## Spotify matching (2026-12-09)
+
+17 recordings added; `tracks:verify` reports 0 issues.
+
+- First recordings found for 1217, 1219, 1220, 1221 and 1224. For 1221 the date is given as 1948-12 because the sources disagree on the day (the Spotify title says 12-01-48).
+- 1218: Hampton's Decca tracks on Spotify run 3:18 to 3:20 against 2:57 in the notes, so the first recording was not added. Beneke and Gibbs were added.
+- 1222 Shout and Feel It: no recordings. There is no first recording; the Basie broadcast could not be identified on Spotify, and the Swing! cast track is a medley.
+- 1223: Ruth Brown's 1953 original can't be told apart from her 1958 and 1962 remakes, so it is skipped. Vaughan and Tedeschi were added.
+- Skipped: Moon Mullican (several lengths, version unclear); Wynonie Harris's Teardrops (only a DJ-show track); and Fenton Robinson, Radcliff, Vaughan (Jimmie), New York Allstars, Ray Condo, the later McNeely live albums, Prima and Smith, and Ray Charles (no hit).

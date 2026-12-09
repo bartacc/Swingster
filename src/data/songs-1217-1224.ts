@@ -24,7 +24,7 @@
 //   identified. Rank 1222: no record of "Shout and Feel It" was issued by Basie at the time (the 1937 version is a
 //   broadcast first issued decades later), so there is no first recording. Ranks 1223 and 1224: Brown's sessions were
 //   19 December 1952 and September 1950 (jazzdisco.org).
-// - Spotify matching is pending: every tune still has `recordings: []`.
+// - Spotify matched 2026-12-09: 17 recordings; see the research note's "Spotify matching" section.
 
 import type { Song } from '../catalog.ts';
 
@@ -53,7 +53,33 @@ export const songs: Song[] = [
       { label: 'Honking Duck: Roy Milton and the Solid Senders discography', url: 'https://honkingduck.com/discography/artist/roy_milton_solid_senders' },
       { label: 'DAHR: Specialty 504 (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/objects/refer/608888' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'rm-blues--roy-milton-and-his-solid-1945',
+        spotifyId: '50uZgnrVqDkmgtaahKY79b',
+        performer: 'Roy Milton and His Solid Senders',
+        personnel: 'Milton drums and vocal',
+        recorded: '1945-12-22',
+        originalRelease: 'Juke Box, then Specialty 504 (78), 1945 to 1946',
+        genre: 'Jump blues',
+        style: 'Jump blues',
+        isFirstRecording: true,
+        note: 'From Specialty Profiles: Roy Milton; 2:58.',
+        sources: ['https://honkingduck.com/discography/artist/roy_milton_solid_senders', 'https://en.wikipedia.org/wiki/R._M._Blues'],
+      },
+      {
+        id: 'rm-blues--floyd-mcdaniel-and-the-blues-1994',
+        spotifyId: '6ZvvvM5xNa2M8Z19Yo4jY5',
+        performer: 'Floyd McDaniel and the Blues Swingers',
+        recorded: '1994',
+        dateIsRelease: true,
+        originalRelease: 'Let Your Hair Down!, 1994',
+        genre: 'Other',
+        style: 'Jump blues',
+        note: 'No session date found; original release 1994. From Let Your Hair Down!; 3:17.',
+        sources: [],
+      },
+    ],
   },
   // ───────────────────────────── 1218. Hey! Ba-Ba-Re-Bop ─────────────────────────────
   {
@@ -79,7 +105,32 @@ export const songs: Song[] = [
       { label: 'DAHR: Decca matrix L 4009 (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000270432' },
       { label: 'Pancocojams: article excerpt on the Baba Leba records', url: 'https://pancocojams.blogspot.com/2019/06/article-excerpt-about-some-baba-leba-be.html' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'hey-ba-ba-re-bop--tex-beneke-with-the-glenn-1946',
+        spotifyId: '2VMXh6Ut1kK6HMoC7kTCOk',
+        performer: 'Tex Beneke with the Glenn Miller Orchestra',
+        recorded: '1946',
+        dateIsRelease: true,
+        originalRelease: 'Single, 1946',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        note: 'No session date found; original release 1946. From Hey! Ba-Ba-Re-Bop! The Singles Collection 1946-54; 2:59.',
+        sources: ['https://en.wikipedia.org/wiki/Hey!_Ba-Ba-Re-Bop'],
+      },
+      {
+        id: 'hey-ba-ba-re-bop--terry-gibbs-2002',
+        spotifyId: '3GFrxQF5hwEGYqyBeba235',
+        performer: 'Terry Gibbs',
+        recorded: '2002',
+        dateIsRelease: true,
+        originalRelease: 'From Me to You: A Tribute to Lionel Hampton, 2002',
+        genre: 'Mainstream jazz',
+        style: 'Vibraphone tribute',
+        note: 'No session date found; original release 2002. From From Me To You: A Tribute To Lionel Hampton; 3:57. Release date from MusicBrainz (crowd-edited, sole source).',
+        sources: [],
+      },
+    ],
   },
   // ───────────────────────────── 1219. The Train Kept A-Rollin' ─────────────────────────────
   {
@@ -107,7 +158,55 @@ export const songs: Song[] = [
       { label: 'Tim\'s Blackcat: Tiny Bradshaw', url: 'https://tims.blackcat.nl/messages/tiny_bradshaw.htm' },
       { label: 'Wikipedia: Tiny Bradshaw', url: 'https://en.wikipedia.org/wiki/Tiny_Bradshaw' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'the-train-kept-a-rollin--tiny-bradshaw-and-his-orchestra-1951',
+        spotifyId: '4Oa0VMUAZKGeRYsaUVNt1U',
+        performer: 'Tiny Bradshaw and His Orchestra',
+        recorded: '1951',
+        originalRelease: 'King 4497 (78 and 45, coupled with "Knockin’ Blues"), December 1951',
+        genre: 'Jump blues',
+        style: 'Jump blues',
+        isFirstRecording: true,
+        note: 'From Bradshaw Boogie; 2:45.',
+        sources: ['https://en.wikipedia.org/wiki/The_Train_Kept_A-Rollin%27', 'https://tims.blackcat.nl/messages/tiny_bradshaw.htm'],
+      },
+      {
+        id: 'the-train-kept-a-rollin--johnny-burnette-s-rock-and-1956',
+        spotifyId: '7s8spWIA65WP6vG18bXDP1',
+        performer: 'Johnny Burnette’s Rock and Roll Trio',
+        personnel: 'Paul Burlison guitar',
+        recorded: '1956-07-02',
+        originalRelease: 'Coral single (coupled with "Honey Hush"), September 1956',
+        genre: 'Other',
+        style: 'Rockabilly',
+        note: 'From Johnny Burnette And The Rock ’N Roll Trio; 2:19.',
+        sources: ['https://en.wikipedia.org/wiki/The_Train_Kept_A-Rollin%27', 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000347512'],
+      },
+      {
+        id: 'the-train-kept-a-rollin--the-yardbirds-1965',
+        spotifyId: '3HlbrnCBdrJ1NObHLMXSZh',
+        performer: 'The Yardbirds',
+        personnel: 'Jeff Beck guitar',
+        recorded: '1965-09',
+        originalRelease: 'Having a Rave Up, Epic, 15 November 1965',
+        genre: 'Other',
+        style: 'British blues rock',
+        note: 'From Having a Rave Up with The Yardbirds; 3:25.',
+        sources: ['https://en.wikipedia.org/wiki/The_Train_Kept_A-Rollin%27'],
+      },
+      {
+        id: 'the-train-kept-a-rollin--aerosmith-1973',
+        spotifyId: '6zb4VGZE20uKHc0mydFgR5',
+        performer: 'Aerosmith',
+        recorded: '1973-12',
+        originalRelease: 'Get Your Wings, Columbia, 15 March 1974',
+        genre: 'Other',
+        style: 'Hard rock',
+        note: 'From Get Your Wings; 5:33.',
+        sources: ['https://en.wikipedia.org/wiki/The_Train_Kept_A-Rollin%27'],
+      },
+    ],
   },
   // ───────────────────────────── 1220. Well Oh Well ─────────────────────────────
   {
@@ -133,7 +232,33 @@ export const songs: Song[] = [
       { label: 'Tim\'s Blackcat: Tiny Bradshaw', url: 'https://tims.blackcat.nl/messages/tiny_bradshaw.htm' },
       { label: 'Spontaneous Lunacy: Tiny Bradshaw, Well Oh Well', url: 'https://www.spontaneouslunacy.net/tiny-bradshaw-well-oh-well-king-4357/' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'well-oh-well--tiny-bradshaw-and-his-orchestra-1950',
+        spotifyId: '7ChX0DDPbcwJf8lf7MDTSw',
+        performer: 'Tiny Bradshaw and His Orchestra',
+        personnel: 'Bradshaw vocal',
+        recorded: '1950-02-08',
+        originalRelease: 'King 4357 (78, coupled with "I Hate You"), 1950',
+        genre: 'Jump blues',
+        style: 'Jump blues',
+        isFirstRecording: true,
+        note: 'From Heavy Juice, The King Recordings 1950-55; 2:41.',
+        sources: ['https://tims.blackcat.nl/messages/tiny_bradshaw.htm', 'https://www.spontaneouslunacy.net/tiny-bradshaw-well-oh-well-king-4357/'],
+      },
+      {
+        id: 'well-oh-well--roomful-of-blues-2025',
+        spotifyId: '1EFX6xzl5vimzY7uYPq048',
+        performer: 'Roomful of Blues',
+        recorded: '2025',
+        dateIsRelease: true,
+        originalRelease: 'Steppin’ Out!, 2025',
+        genre: 'Other',
+        style: 'Jump blues band',
+        note: 'No session date found; original release 2025. From Steppin’ Out!; 2:44.',
+        sources: ['https://secondhandsongs.com/performance/2015771'],
+      },
+    ],
   },
   // ───────────────────────────── 1221. Deacon's Hop ─────────────────────────────
   {
@@ -159,7 +284,21 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Big Jay McNeely', url: 'https://en.wikipedia.org/wiki/Big_Jay_McNeely' },
       { label: 'Spontaneous Lunacy: Big Jay McNeely, The Deacon\'s Hop', url: 'https://www.spontaneouslunacy.net/big-jay-mcneely-the-deacons-hop-savoy-685/' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'deacons-hop--big-jay-mcneely-and-his-1948',
+        spotifyId: '0gGEGsVD8kXL11xY7XiK2b',
+        performer: 'Big Jay McNeely and His Blue Jays',
+        personnel: 'McNeely tenor saxophone; Britt Woodman trombone; Devonia Williams piano',
+        recorded: '1948-12',
+        originalRelease: 'Savoy 685 (78, coupled with "Artie’s Jump"), January 1949',
+        genre: 'Rhythm and blues',
+        style: 'Honking tenor instrumental',
+        isFirstRecording: true,
+        note: 'Sources give the session as 29 November, 1, 13 or 15 December 1948; the Spotify title says 12-01-48, so only the month is given. From 1948-1950; 2:50.',
+        sources: ['https://www.jazzdisco.org/savoy-records/discography-1948/'],
+      },
+    ],
   },
   // ───────────────────────────── 1222. Shout and Feel It ─────────────────────────────
   {
@@ -181,7 +320,7 @@ export const songs: Song[] = [
       { label: 'Masterworks Broadway: Swing! cast recording notes', url: 'https://masterworksbroadway.com/music/swing-original-broadway-cast-recording-1999/' },
       { label: 'Wikipedia: Swing!', url: 'https://en.wikipedia.org/wiki/Swing!' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [], // no Spotify match (2026-12-09); see research note
   },
   // ───────────────────────────── 1223. (Mama) He Treats Your Daughter Mean ─────────────────────────────
   {
@@ -207,7 +346,32 @@ export const songs: Song[] = [
       { label: 'jazzdisco.org: Atlantic Records discography 1952', url: 'https://www.jazzdisco.org/atlantic-records/discography-1952/' },
       { label: 'Wikipedia: Ruth Brown', url: 'https://en.wikipedia.org/wiki/Ruth_Brown' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'mama-he-treats-your-daughter-mean--sarah-vaughan-1962',
+        spotifyId: '6HJUS7o0arA6ItD7Ywqyvu',
+        performer: 'Sarah Vaughan',
+        recorded: '1962',
+        dateIsRelease: true,
+        originalRelease: 'You’re Mine You, Roulette, 1962',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz',
+        note: 'No session date found; original release 1962. From You’re Mine You; 2:40.',
+        sources: ['https://en.wikipedia.org/wiki/You%27re_Mine_You'],
+      },
+      {
+        id: 'mama-he-treats-your-daughter-mean--susan-tedeschi-1998',
+        spotifyId: '25Xat9MwBqPSi96GWG2c9u',
+        performer: 'Susan Tedeschi',
+        recorded: '1998',
+        dateIsRelease: true,
+        originalRelease: 'Just Won’t Burn, 1998',
+        genre: 'Other',
+        style: 'Blues rock',
+        note: 'No session date found; original release 1998. From Just Won’t Burn (25th Anniversary Deluxe Edition); 4:43.',
+        sources: ['https://en.wikipedia.org/wiki/Just_Won%27t_Burn'],
+      },
+    ],
   },
   // ───────────────────────────── 1224. Teardrops from My Eyes ─────────────────────────────
   {
@@ -234,6 +398,56 @@ export const songs: Song[] = [
       { label: 'jazzdisco.org: Atlantic Records discography 1950', url: 'https://www.jazzdisco.org/atlantic-records/discography-1950/' },
       { label: 'Spontaneous Lunacy: Ruth Brown, Teardrops From My Eyes', url: 'https://www.spontaneouslunacy.net/ruth-brown-teardrops-from-my-eyes-atlantic-919/' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'teardrops-from-my-eyes--ruth-brown-1950',
+        spotifyId: '5iB383jV9Dok9tAiYsiK4S',
+        performer: 'Ruth Brown',
+        personnel: 'Budd Johnson tenor saxophone',
+        recorded: '1950-09',
+        originalRelease: 'Atlantic 919 (78 and 45, coupled with "Am I Making the Same Mistake Again"), October 1950',
+        genre: 'Rhythm and blues',
+        style: 'Rhythm and blues',
+        isFirstRecording: true,
+        note: 'From Atlantic Top 60: R&B Grooves; 2:50.',
+        sources: ['https://www.jazzdisco.org/atlantic-records/discography-1950/', 'https://en.wikipedia.org/wiki/Teardrops_from_My_Eyes'],
+      },
+      {
+        id: 'teardrops-from-my-eyes--ella-fitzgerald-1958',
+        spotifyId: '4OZvqC4ovNCroyKipLPJZH',
+        performer: 'Ella Fitzgerald',
+        personnel: 'With the Marty Paich Dek-tette',
+        recorded: '1958-11',
+        originalRelease: 'Ella Swings Lightly, Verve, 1958',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz',
+        note: 'Album sessions of 22-23 November 1958. From Ella Swings Lightly; 3:47.',
+        sources: ['https://en.wikipedia.org/wiki/Ella_Swings_Lightly'],
+      },
+      {
+        id: 'teardrops-from-my-eyes--b-b-king-1983',
+        spotifyId: '687YICJ0SELi6eOP9fVIfE',
+        performer: 'B.B. King',
+        recorded: '1983',
+        dateIsRelease: true,
+        originalRelease: 'Blues ’n’ Jazz, 1983',
+        genre: 'Other',
+        style: 'Blues',
+        note: 'No session date found; original release 1983. From Blues ’N’ Jazz; 5:02. Release date from MusicBrainz (crowd-edited, sole source).',
+        sources: [],
+      },
+      {
+        id: 'teardrops-from-my-eyes--van-morrison-2017',
+        spotifyId: '3J9iAN0lGYIuVFtfyDygJJ',
+        performer: 'Van Morrison',
+        recorded: '2017',
+        dateIsRelease: true,
+        originalRelease: 'Roll with the Punches, 2017',
+        genre: 'Other',
+        style: 'Blues and R&B',
+        note: 'No session date found; original release 2017. From Roll With The Punches; 3:53.',
+        sources: ['https://en.wikipedia.org/wiki/Roll_with_the_Punches_(Van_Morrison_album)'],
+      },
+    ],
   },
 ];
