@@ -81,3 +81,10 @@ Left out: Hod Williams (Victor BS-011829, 3 August 1937) and Teddy Wilson (Bruns
 Dated candidates: 8
 
 Left out: Busse's Buzzards (Victor matrix BVE-34180; the DAHR snippet did not show the date, only that the adjacent matrix is 28 December 1925), Billy Wirges and His Orchestra (Perfect 14533), Viola Bartlette (Paramount 12345), Original Indiana Five (a 1926 Victor trial), Bob Deikman (Gennett 12492), Wingy Manone (Gennett 16950), Ralph Willis (Signature SRC 820) and the Mississippi Sheiks ("New Shake That Thing") (dates not read); Louis Armstrong's "Georgia Grind" (different title); Kid Ory (Good Time Jazz, 1954 or 1955, sources disagree); the Salty Dogs (GHB, 2007 per AllMusic; MusicBrainz says 2005) and the Preservation Hall Jazz Band (2004; the album is titled Shake That Thing but no source confirms the track). Wikipedia lists no Papa Charlie Jackson remake. No later swing-revival band with a sourced date was found.
+
+## Spotify matching (2026-12-09)
+
+12 recordings added; `tracks:verify` reports 0 issues.
+
+- First recordings found for all three: Henry Allen (1241), the Dorsey Clambake Seven (1242) and Papa Charlie Jackson (1243).
+- Skipped: Adelaide Hall (the date rests on MusicBrainz alone); Les Brown (a radio transcription, dated to the month only); and the Little Ramblers, Johnnie Davis, Clyde Lucas, Frank Froeba, Ozzie Nelson and the Jim Dandies (no hit).

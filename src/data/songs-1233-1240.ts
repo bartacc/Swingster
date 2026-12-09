@@ -28,7 +28,7 @@
 //   Harris sessions, so the month alone is used. Rank 1239: Jelly Roll Morton's Red Hot Peppers session (16 December
 //   1926, DAHR) predates King Oliver's own two 1927 sessions (22 April and 15 July 1927), though Oliver wrote the tune.
 //   Rank 1240: Joseph C. Smith's Orchestra (Victor 18507, 29 July 1918) is the earliest record found.
-// - Spotify matching is pending: every tune still has `recordings: []`.
+// - Spotify matched 2026-12-09: 18 recordings; see the research note's "Spotify matching" section.
 
 import type { Song } from '../catalog.ts';
 
@@ -57,7 +57,56 @@ export const songs: Song[] = [
       { label: '45worlds: Federal 12022 (search snippet)', url: 'https://mail.45worlds.com/78rpm/record/12022' },
       { label: 'SecondHandSongs: Sixty Minute Man versions (search snippet)', url: 'https://secondhandsongs.com/work/61984/versions' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'sixty-minute-man--the-dominoes-1950',
+        spotifyId: '6O2ptWddF1zImt8CMwsdiF',
+        performer: 'The Dominoes',
+        personnel: 'Billy Ward’s vocal group',
+        recorded: '1950-12-30',
+        originalRelease: 'Federal 12022 (78), March to May 1951 (Wikipedia says May 1951; one listing says March)',
+        genre: 'Rhythm and blues',
+        style: 'Rhythm and blues vocal group',
+        isFirstRecording: true,
+        note: 'From Sixty Minute Man; 2:33.',
+        sources: ['https://en.wikipedia.org/wiki/Sixty_Minute_Man'],
+      },
+      {
+        id: 'sixty-minute-man--hardrock-gunter-and-roberta-lee-1951',
+        spotifyId: '7sq1JsmPyhBeDLNxVWgLoY',
+        performer: 'Hardrock Gunter and Roberta Lee',
+        recorded: '1951',
+        dateIsRelease: true,
+        originalRelease: 'Single, 1951; label not found',
+        genre: 'Other',
+        style: 'Country and rockabilly duet',
+        note: 'No session date found; original release 1951. From At the Jamboree Saturday Night; 2:17.',
+        sources: ['https://en.wikipedia.org/wiki/Sixty_Minute_Man'],
+      },
+      {
+        id: 'sixty-minute-man--jerry-lee-lewis-1957',
+        spotifyId: '6z8oKbd6WgHw71VczOhII0',
+        performer: 'Jerry Lee Lewis',
+        recorded: '1957',
+        originalRelease: 'Sun session; issue not found',
+        genre: 'Other',
+        style: 'Rock and roll',
+        note: 'From The Complete Jerry Lee Lewis On Sun; 1:49.',
+        sources: ['https://en.wikipedia.org/wiki/Sixty_Minute_Man'],
+      },
+      {
+        id: 'sixty-minute-man--the-persuasions-1977',
+        spotifyId: '2V72lNLaGQbaR3MDUcn418',
+        performer: 'The Persuasions',
+        recorded: '1977',
+        dateIsRelease: true,
+        originalRelease: 'Chirpin’, 1977',
+        genre: 'Other',
+        style: 'A cappella soul',
+        note: 'No session date found; original release 1977. From Chirpin’; 2:00.',
+        sources: ['https://en.wikipedia.org/wiki/Sixty_Minute_Man'],
+      },
+    ],
   },
   // ───────────────────────────── 1234. Rocket 88 ─────────────────────────────
   {
@@ -84,7 +133,32 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Jimmy Liggins', url: 'https://en.wikipedia.org/wiki/Jimmy_Liggins' },
       { label: 'Songs with Earlier Histories: Rocket 88 / Cadillac Boogie', url: 'https://www.songswithearlierhistories.com/?p=5565' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'rocket-88--jimmy-liggins-and-his-drops-1947',
+        spotifyId: '2no8H1vRrtriqbO7DjLdOc',
+        performer: 'Jimmy Liggins and His Drops of Joy',
+        recorded: '1947',
+        originalRelease: 'Specialty 521 (coupled with "Tear Drop Blues"), 1948',
+        genre: 'Jump blues',
+        style: 'Jump blues',
+        isFirstRecording: true,
+        note: '"Cadillac Boogie", the record Brenston modeled "Rocket 88" on; 1947 per originals.be, 1948 per Wikipedia. From The Specialty Story; 2:38.',
+        sources: ['http://www.originals.be/en/originals/807', 'https://en.wikipedia.org/wiki/Jimmy_Liggins'],
+      },
+      {
+        id: 'rocket-88--jackie-brenston-and-his-delta-1951',
+        spotifyId: '0FSqDHl7pLDbvXFHeUbLs5',
+        performer: 'Jackie Brenston and His Delta Cats',
+        personnel: 'Ike Turner’s Kings of Rhythm; Brenston vocal; Raymond Hill tenor sax; Willie Kizart guitar',
+        recorded: '1951-03',
+        originalRelease: 'Chess 1458 (coupled with "Come Back Where You Belong"), March 1951',
+        genre: 'Rhythm and blues',
+        style: 'Rhythm and blues',
+        note: 'Session 3 or 5 March 1951; only the month is given. From The Chess Story 1947-1956; 2:49.',
+        sources: ['https://en.wikipedia.org/wiki/Rocket_88'],
+      },
+    ],
   },
   // ───────────────────────────── 1235. Yes Sir, That's My Baby ─────────────────────────────
   {
@@ -110,7 +184,66 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Yes Sir, That\'s My Baby (song)', url: 'https://en.wikipedia.org/wiki/Yes_Sir,_That%27s_My_Baby_(song)' },
       { label: 'Wikipedia: Yessir, That\'s My Baby (album)', url: 'https://en.wikipedia.org/wiki/Yessir,_That%27s_My_Baby_(album)' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'yes-sir-thats-my-baby--ace-brigode-and-his-14-1925',
+        spotifyId: '0E6zxnSP5bgBd0tA0GHuQH',
+        performer: 'Ace Brigode and His 14 Virginians',
+        recorded: '1925-06-02',
+        originalRelease: 'Columbia 398-D (78)',
+        genre: 'Early jazz',
+        style: 'Dance band',
+        note: 'From Dance Music of 1925; 3:03.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000030334'],
+      },
+      {
+        id: 'yes-sir-thats-my-baby--coon-sanders-original-nighthawk-orchestra-1925',
+        spotifyId: '7fgWHBATJcGNo4Gyx92qR4',
+        performer: 'Coon-Sanders Original Nighthawk Orchestra',
+        personnel: 'Carleton Coon vocal (Wikipedia)',
+        recorded: '1925-07-28',
+        originalRelease: 'Victor 19745 (78)',
+        genre: 'Early jazz',
+        style: 'Dance band',
+        note: 'From Collection 1921-32; 3:11.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/800007468'],
+      },
+      {
+        id: 'yes-sir-thats-my-baby--etta-jones-1960',
+        spotifyId: '48BTr8i7jJsYsbi06y8Lbx',
+        performer: 'Etta Jones',
+        recorded: '1960-06-21',
+        originalRelease: 'Don’t Go to Strangers, Prestige, 1960',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz',
+        note: 'From Don’t Go To Strangers; 4:21.',
+        sources: ['https://en.wikipedia.org/wiki/Don%27t_Go_to_Strangers'],
+      },
+      {
+        id: 'yes-sir-thats-my-baby--frank-sinatra-1966',
+        spotifyId: '0J32j9kzsBjghY5kGxarSc',
+        performer: 'Frank Sinatra',
+        recorded: '1966',
+        dateIsRelease: true,
+        originalRelease: 'Strangers in the Night, Reprise, 1966',
+        genre: 'Vocal jazz',
+        style: 'Pop vocal',
+        note: 'No session date found; original release 1966. From Strangers In The Night (Expanded Edition); 2:08.',
+        sources: ['https://en.wikipedia.org/wiki/Yes_Sir,_That%27s_My_Baby_(song)'],
+      },
+      {
+        id: 'yes-sir-thats-my-baby--count-basie-and-oscar-peterson-1978',
+        spotifyId: '71fRgmdvz234sUjHuefBpJ',
+        performer: 'Count Basie and Oscar Peterson',
+        personnel: 'Basie and Peterson pianos',
+        recorded: '1978-02-21',
+        originalRelease: 'Yessir, That’s My Baby, Pablo, 1978',
+        genre: 'Mainstream jazz',
+        style: 'Mainstream jazz',
+        note: 'From Yessir, That’s My Baby; 5:34.',
+        sources: ['https://en.wikipedia.org/wiki/Yessir,_That%27s_My_Baby_(album)'],
+      },
+    ],
   },
   // ───────────────────────────── 1236. Five Foot Two, Eyes of Blue (Has Anybody Seen My Girl?) ─────────────────────────────
   {
@@ -136,7 +269,44 @@ export const songs: Song[] = [
       { label: 'DAHR: Columbia matrix W141156, Art Gillham and Lanin\'s Red Heads (search snippet)', url: 'https://adpprod2.library.ucsb.edu/index.php/matrix/refer/2000030920' },
       { label: 'DAHR: Victor matrix BVE-34103, Gene Austin (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/800008356' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'five-foot-two-eyes-of-blue--lanin-s-red-heads-1925',
+        spotifyId: '09LdlC9Vdy4PjsQBsJfFms',
+        performer: 'Lanin’s Red Heads',
+        personnel: 'Art Gillham vocal',
+        recorded: '1925-10-19',
+        originalRelease: 'Columbia (78); issue number not read',
+        genre: 'Early jazz',
+        style: 'Dance band',
+        isFirstRecording: true,
+        note: 'From The Red Heads 1925-1927; 3:11.',
+        sources: ['https://en.wikipedia.org/wiki/Five_Foot_Two,_Eyes_of_Blue', 'https://adpprod2.library.ucsb.edu/index.php/matrix/refer/2000030920'],
+      },
+      {
+        id: 'five-foot-two-eyes-of-blue--art-landry-and-his-orchestra-1925',
+        spotifyId: '0fm9Jf8PbCZzjqRAyXzzqV',
+        performer: 'Art Landry and His Orchestra',
+        recorded: '1925-11-17',
+        originalRelease: 'Victor 19850 (78)',
+        genre: 'Early jazz',
+        style: 'Dance band',
+        note: 'From Art Landry and His Orchestra (1920’s Dance Jazz Band) [Recorded 1925 - 1927]; 3:30.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/800007893'],
+      },
+      {
+        id: 'five-foot-two-eyes-of-blue--firehouse-five-plus-two-1951',
+        spotifyId: '3SxmVHPWcgqj5M054MyTIk',
+        performer: 'Firehouse Five Plus Two',
+        recorded: '1951',
+        dateIsRelease: true,
+        originalRelease: 'Good Time Jazz 52 (78), 1951',
+        genre: 'Early jazz',
+        style: 'Trad jazz revival',
+        note: 'No session date found; original release 1951. From Firehouse Five Plus Two Story; 2:57.',
+        sources: ['https://www.jazzdisco.org/firehouse-five-plus-two/discography/'],
+      },
+    ],
   },
   // ───────────────────────────── 1238. Black Bottom ─────────────────────────────
   {
@@ -163,7 +333,19 @@ export const songs: Song[] = [
       { label: 'DAHR: Columbia matrix W142354, Frank Harris and Howard Lanin (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000032115' },
       { label: 'castalbums.org: Black Bottom', url: 'https://castalbums.org/songs/Black-Bottom/16202/' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'black-bottom--johnny-hamp-s-kentucky-serenaders-1926',
+        spotifyId: '645fqAGu2cS6QmH1QOg13T',
+        performer: 'Johnny Hamp’s Kentucky Serenaders',
+        recorded: '1926-06-28',
+        originalRelease: 'Victor 20101 (78, coupled with "Lucky Day" by George Olsen), released 13 August 1926 per SecondHandSongs (search snippet)',
+        genre: 'Early jazz',
+        style: 'Hot dance band',
+        note: 'From Nipper’s Greatest Hits: The 20’s; 3:10.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/800009964'],
+      },
+    ],
   },
   // ───────────────────────────── 1239. Doctor Jazz ─────────────────────────────
   {
@@ -190,7 +372,33 @@ export const songs: Song[] = [
       { label: 'DAHR: Brunswick matrix E6212-E6214, King Oliver (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000224455' },
       { label: 'Wikipedia: Doctor Jazz', url: 'https://en.wikipedia.org/wiki/Doctor_Jazz' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'doctor-jazz--jelly-roll-morton-and-his-1926',
+        spotifyId: '2SthJmNrYNOS7PM9BhFapp',
+        performer: 'Jelly Roll Morton and His Red Hot Peppers',
+        personnel: 'Webster Hotel; Chicago',
+        recorded: '1926-12-16',
+        originalRelease: 'Victor 20415 per a secondary discography (not confirmed on DAHR); later Bluebird B-10255 (reissue, 1939)',
+        genre: 'Early jazz',
+        style: 'New Orleans jazz',
+        isFirstRecording: true,
+        note: 'From Dr Jazz (The Complete Victor Recordings 1926-1927); 3:24.',
+        sources: ['https://adpprod2.library.ucsb.edu/index.php/matrix/refer/800011510'],
+      },
+      {
+        id: 'doctor-jazz--king-oliver-and-his-dixie-1927',
+        spotifyId: '67pNCkWOVUxsj6VFRVDNEA',
+        performer: 'King Oliver and His Dixie Syncopators',
+        personnel: 'Remake',
+        recorded: '1927-07-15',
+        originalRelease: 'Brunswick; issue number not read',
+        genre: 'Early jazz',
+        style: 'New Orleans jazz',
+        note: 'The issued July 1927 remake; the April 1927 take was not issued. From Sugar Foot Stomp - Vocalion & Brunswick Recordings, Vol. 1; 3:00.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000224455'],
+      },
+    ],
   },
   // ───────────────────────────── 1240. Hindustan ─────────────────────────────
   {
@@ -216,6 +424,19 @@ export const songs: Song[] = [
       { label: 'DAHR: Columbia matrix 78015, Henry Burr and Albert Campbell (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000025796' },
       { label: 'SecondHandSongs: Hindustan versions (search snippet)', url: 'https://secondhandsongs.com/performance/234507/versions' },
     ],
-    recordings: [], // TODO pending Spotify match
+    recordings: [
+      {
+        id: 'hindustan--artie-shaw-and-his-orchestra-1942',
+        spotifyId: '7nCUJkdMe8IxHafcsdyBjZ',
+        performer: 'Artie Shaw and His Orchestra',
+        personnel: 'Fredda Gibson vocal',
+        recorded: '1942-01-20',
+        originalRelease: 'Victor 27798 (78, coupled with "Somebody Nobody Loves"), released 20 February 1942',
+        genre: 'Swing',
+        style: 'Swing band',
+        note: 'From Big Band- The World’s Greatest Jazz Collection, Vol. 82; 3:19.',
+        sources: ['https://adp.library.ucsb.edu/index.php/objects/refer/25824'],
+      },
+    ],
   },
 ];

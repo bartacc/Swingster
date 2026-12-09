@@ -158,3 +158,14 @@ Left out: Chris Barber, Harry Connick Jr., the Dutch Swing College Band and the 
 Dated candidates: 7 (fewer than 8)
 
 Left out: Jack Delaney and His New Orleans Jazz Babies (1954), Billy Maxted and His Manhattan Jazz Band (1955), the Chris Barber Jazz Band (1974, said to be released more than ten years after recording) and the Preservation Hall Jazz Band (1983) (SecondHandSongs snippet only; no album or session read); the Three Suns (Victor D7VB-0664, date not read); Corelli Windeatt and the London Dance Orchestra (Columbia 76666, date not read). Searches for ODJB and Whiteman versions found none.
+
+## Spotify matching (2026-12-09)
+
+18 recordings added; `tracks:verify` reports 0 issues. KNOWN_OK entries were added for "Cadillac Boogie" (the source tune) and the Firehouse Five's "Five Foot Two" (short title).
+
+- First recordings found for 1233 (the Dominoes; a 1975 reissue track is used because another track carries a 1950-01-01 date, earlier than the session), 1234 ("Cadillac Boogie"), 1236 (Lanin's Red Heads) and 1239 (Morton).
+- 1235: the Gene Austin tracks run 2:28 and 2:51, so the version can't be identified and the first recording is skipped. Margaret Young's track says "Recorded June 1925", against 1925-08-12 in the notes, so it is skipped.
+- 1238: Candullo's tracks run 2:44 and 2:49, which may be different takes, so the first recording is skipped. Hamp is added.
+- 1239: the King Oliver track is dated to the issued July 1927 remake.
+- 1240: Joseph C. Smith's first recording had no hit. The All Star Trio track carries a Spotify date (1918-02-05) earlier than its session, so it was dropped. Alvino Rey's lengths vary, so it is skipped. Artie Shaw is added.
+- Skipped: Bill Haley's "Rocket 88" (credited to the Comets on compilations, so the version is unclear); James Cotton (compilation tracks of varying length); Rufus Thomas (Part 2 only); Dick Curless (a medley); Gene Austin's "Five Foot Two" (lengths vary); and Lombardo, Busse, Frank Harris, Clarence Carter, Buster Poindexter and Louis Armstrong (no clear hit).

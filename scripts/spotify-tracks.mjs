@@ -64,6 +64,8 @@ const KNOWN_OK = {
   'drifting-blues--bobby-bland-1968': 'Common variant spelling "Driftin\' Blues"; same Charles Brown song.',
   'corrine-corrina--bob-dylan-1963': 'Common variant spelling "Corrina, Corrina"; same song.',
   'corrine-corrina--boz-scaggs-2013': 'Common variant spelling "Corrina, Corrina"; same song.',
+  'rocket-88--jimmy-liggins-and-his-drops-1947': 'Source tune "Cadillac Boogie", which Brenston modeled "Rocket 88" on.',
+  'five-foot-two-eyes-of-blue--firehouse-five-plus-two-1951': 'Short title "Five Foot Two"; same song.',
   'a-smooth-one--benny-goodman-sextet-1941': 'Original 78 title spelled "A Smo-o-o-oth One".',
   'why-dont-you-do-right--harlem-hamfats-1936': 'Recorded as "Weed Smoker\'s Dream", the earlier version of the same melody.',
   'in-a-mellotone--b-big-band-with-wycliffe-2019': 'Spotify spells the title "In A Mello Tone".',
