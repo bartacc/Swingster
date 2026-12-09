@@ -60,6 +60,10 @@ const catalog = { songs };
 const KNOWN_OK = {
   'the-things-that-i-used-to-do--freddie-king-1970': 'Common variant title "The Things I Used to Do"; same Guitar Slim song.',
   'the-things-that-i-used-to-do--van-morrison-and-joey-defrancesco-2018': 'Common variant title "The Things I Used to Do"; same Guitar Slim song.',
+  'i-got-a-woman-charles--the-southern-tones-1954': 'Gospel source song "It Must Be Jesus", issued before Ray Charles adapted it.',
+  'drifting-blues--bobby-bland-1968': 'Common variant spelling "Driftin\' Blues"; same Charles Brown song.',
+  'corrine-corrina--bob-dylan-1963': 'Common variant spelling "Corrina, Corrina"; same song.',
+  'corrine-corrina--boz-scaggs-2013': 'Common variant spelling "Corrina, Corrina"; same song.',
   'a-smooth-one--benny-goodman-sextet-1941': 'Original 78 title spelled "A Smo-o-o-oth One".',
   'why-dont-you-do-right--harlem-hamfats-1936': 'Recorded as "Weed Smoker\'s Dream", the earlier version of the same melody.',
   'in-a-mellotone--b-big-band-with-wycliffe-2019': 'Spotify spells the title "In A Mello Tone".',

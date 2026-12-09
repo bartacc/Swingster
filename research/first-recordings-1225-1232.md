@@ -175,3 +175,14 @@ Left out: the Du-Droppers and Ella Mae Morse (1955, per originals.be, no session
 Dated candidates: 9
 
 Left out: Blind Lemon Jefferson "Corrina Blues" (1926; a version of "C.C. Rider", not this song), the Mississippi Sheiks "Sweet Alberta" (1930), Georgia Tom and Tampa Red (Brunswick C5042, date not read), Johnnie Temple (Decca 68139, date not read), Red Nichols (Brunswick E35734, date not read), Cab Calloway (1931), Milton Brown (1934), Bill Haley (1959), Mississippi John Hurt (1966), Taj Mahal (1968), Joni Mitchell (1988) and Asleep at the Wheel (1993): named in Wikipedia with a year but no session date or album checked. The 1918 "Has Anybody Seen My Corrine?" records are a different song.
+
+## Spotify matching (2026-12-09)
+
+29 recordings added; `tracks:verify` reports 0 issues. KNOWN_OK entries were added for "It Must Be Jesus" (the source song), "Driftin' Blues" and "Corrina, Corrina" (variant spellings).
+
+- First recordings found for 1225, 1226 (parts 1 and 2 joined, as on the 1959 album), 1227 (the Southern Tones' "It Must Be Jesus"), 1228 and 1232.
+- 1229: the Three Blazers tracks on Spotify (2:53, 3:15) don't match the 3:12 original, so the first recording is skipped. Charles Brown's 1970 *Legend!* track had no hit; Bobby Bland's single version is added.
+- 1230: Red Allen's "Get the Mop" had no hit. Johnnie Lee Wills is skipped because the date is disputed, and the Ames Brothers because the lengths vary. Hampton and Pee Wee King are added.
+- 1231: Charlie Calhoun's first recording had no hit. The Mills Brothers, the Jacks (the 3:05 track), Basie and Williams, Cooder and Steve Lucky are added.
+- The Beatles' "I Got a Woman" is a 1963 BBC radio recording, first issued in 1994; it is included as a later version, not as a first recording.
+- Skipped: the Ray Charles live remakes; Jimmy McGriff (three different lengths); the Animals (length doesn't match the live album); Ray Peterson (lengths vary); and Roy Newman, Leon McAuliffe, The Nighthawks (other album) and George Gee (no clear hit).
