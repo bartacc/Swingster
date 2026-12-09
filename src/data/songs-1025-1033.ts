@@ -10,7 +10,7 @@
 // - Recording dates are ORIGINAL session dates, never reissue dates. Where a date rests on a snippet or one
 //   database only, the firstRecording note says so.
 // - Rank 1026 is Louis Jordan's 1946 song only, not the Shirley and Lee song of the same title.
-// - Spotify matched 2026-12-05/06: 100 recordings; see the research note for what was left out and why.
+// - Spotify matched 2026-12-05/06: 99 recordings (Caravan Palace removed 2026-12-09: no electro swing in the game); see the research note for what was left out and why.
 
 import type { Song } from '../catalog.ts';
 
@@ -670,18 +670,6 @@ export const songs: Song[] = [
         style: 'Live vocal jazz',
         note: 'Live in Berlin; first issued 1991 on Ella Returns to Berlin. 3:20.',
         sources: ['https://en.wikipedia.org/wiki/Ella_Returns_to_Berlin', 'https://musicbrainz.org/recording/3bcbbb4c-4c4c-4cc4-abb9-68334666b232'],
-      },
-      {
-        id: 'rock-it-for-me--caravan-palace-2011',
-        spotifyId: '2SzxIZ2QGLkat1Tu9UjEgr',
-        performer: 'Caravan Palace',
-        recorded: '2011',
-        dateIsRelease: true,
-        originalRelease: 'Panic',
-        genre: 'Other',
-        style: 'Electro swing',
-        note: 'No session date found; original release 2011. From Panic; 3:10. Release date from MusicBrainz (crowd-edited, sole source).',
-        sources: ['https://musicbrainz.org/recording/949ebe48-1b50-47f8-a3ff-575b4d943cc9'],
       },
       {
         id: 'rock-it-for-me--salt-2012',
