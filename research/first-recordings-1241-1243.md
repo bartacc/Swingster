@@ -88,3 +88,7 @@ Left out: Busse's Buzzards (Victor matrix BVE-34180; the DAHR snippet did not sh
 
 - First recordings found for all three: Henry Allen (1241), the Dorsey Clambake Seven (1242) and Papa Charlie Jackson (1243).
 - Skipped: Adelaide Hall (the date rests on MusicBrainz alone); Les Brown (a radio transcription, dated to the month only); and the Little Ramblers, Johnnie Davis, Clyde Lucas, Frank Froeba, Ozzie Nelson and the Jim Dandies (no hit).
+
+## Follow-up research (2026-12-09)
+
+- 1243 Shake That Thing: the day in May 1925 and whether "Salty Dog Blues" shares the melody are both unresolved; Papa Charlie Jackson stays first. Details are in `research/open-questions-1137-1243-part2.md`.

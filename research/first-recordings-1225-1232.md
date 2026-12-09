@@ -194,3 +194,4 @@ Details are in `research/open-questions-1137-1243.md`.
 - 1227 I Got a Woman: "It Must Be Jesus" is dated to its release month (April 1954; Billboard advertisement 24 April 1954). No side-by-side melody comparison was found, so it stays `earliest-known`.
 - 1229 Drifting Blues: the session is 11 September 1945 (Bear Family and Blues.org; Wikipedia's 14 September is the outlier).
 - 1230 Rag Mop and 1231 Smack Dab in the Middle: unchanged. Calhoun's MGM record was listed in Cash Box on 11 June 1955, but its session date is still unknown.
+- 1225 Hittin' on Me: the 17 February 1953 day could not be traced to DAHR (it matches the start date of a Bear Family box set), so the first recording is now dated 1953-02. Details are in `research/open-questions-1137-1243-part2.md`.

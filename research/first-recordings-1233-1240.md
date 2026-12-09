@@ -169,3 +169,10 @@ Left out: Jack Delaney and His New Orleans Jazz Babies (1954), Billy Maxted and 
 - 1239: the King Oliver track is dated to the issued July 1927 remake.
 - 1240: Joseph C. Smith's first recording had no hit. The All Star Trio track carries a Spotify date (1918-02-05) earlier than its session, so it was dropped. Alvino Rey's lengths vary, so it is skipped. Artie Shaw is added.
 - Skipped: Bill Haley's "Rocket 88" (credited to the Comets on compilations, so the version is unclear); James Cotton (compilation tracks of varying length); Rufus Thomas (Part 2 only); Dick Curless (a medley); Gene Austin's "Five Foot Two" (lengths vary); and Lombardo, Busse, Frank Harris, Clarence Carter, Buster Poindexter and Louis Armstrong (no clear hit).
+
+## Follow-up research (2026-12-09)
+
+Details are in `research/open-questions-1137-1243-part2.md`.
+
+- 1234 Cadillac Boogie: 1947 is the session year (San Diego Reader, Ace Records, originals.be). Specialty 521 was released in January 1948 (Spontaneous Lunacy listing). No session day was found.
+- 1235 Yes Sir, That's My Baby: Gene Austin (24 April 1925) remains the earliest found and is "most often cited as the original" (Pop Archives); not documented as first.

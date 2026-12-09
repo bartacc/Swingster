@@ -173,3 +173,6 @@ Details are in `research/open-questions-1137-1243.md`.
 
 - 1216 The Honeydripper: the 1944 Bronze issue is not supported by an independent source, so the first recording is now the Exclusive 207 session (1945-04-20). The Spotify track of Part 1 is marked as the first recording.
 - 1209 Bloodshot Eyes: Hank Penny's King 828 is dated to its release month (December 1949); no session date was found.
+- 1213 Honey Hush: the date (12 May 1953) stands; the place (New York per jazzdisco and DAHR, New Orleans per Wikipedia) is unresolved.
+- 1215 Bad, Bad Whiskey: "Bristol Drive" appears to be Modern 20-805, an early-1951 number, so Milburn's October 1950 issue stays first.
+- 1211, 1212, 1214: confirmed (Turner sessions on jazzdisco.org); no change. Details are in `research/open-questions-1137-1243-part2.md`.

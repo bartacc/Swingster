@@ -37,9 +37,9 @@ export const songs: Song[] = [
     origin: 'A jumping blues written by the pianist and bandleader Buddy Johnson and sung by his sister Ella Johnson. The Buddy Johnson orchestra recorded it in New York in 1953 (DAHR, search snippet, gives 17 February 1953) for Mercury, which issued it on Mercury 70116 as the flip of "Ecstasy". Dancers use it for Lindy hop and blues dancing.',
     firstRecording: {
       performer: 'Buddy Johnson and His Orchestra',
-      recorded: '1953-02-17',
+      recorded: '1953-02',
       certainty: 'earliest-known',
-      note: 'DAHR (search snippet, Mercury matrix 9482 / YW9482) dates the session 17 February 1953; honkingduck.com and a Mercury 78rpm listing give April 1953 (honkingduck uses the first of the month for other entries too, so April may be a placeholder), and Discogs and MusicBrainz date the single March 1953. No earlier record of the tune was found. Mercury 70116 was coupled with "Ecstasy" (Nolan Lewis vocal).',
+      note: 'Follow-up research (2026-12-09) could not reproduce a DAHR snippet with 17 February 1953 (DAHR shows matrix 9482 only within a 1945-1968 Chicago range); 17 February 1953 is the start date of the Bear Family box Buddy and Ella Johnson 1953-1964 (AllMusic snippet), so only the month is used; honkingduck.com and a Mercury 78rpm listing give April 1953 (honkingduck uses the first of the month for other entries too, so April may be a placeholder), and Discogs and MusicBrainz date the single March 1953. No earlier record of the tune was found. Mercury 70116 was coupled with "Ecstasy" (Nolan Lewis vocal).',
     },
     facts: [
       'Ella Johnson is the vocalist on "Hittin\' on Me"; the A-side "Ecstasy" is sung by Nolan Lewis (honkingduck.com).',
@@ -56,7 +56,7 @@ export const songs: Song[] = [
         spotifyId: '64shy9rD3ZN4ExFujT4kqD',
         performer: 'Buddy Johnson and His Orchestra',
         personnel: 'Ella Johnson vocal',
-        recorded: '1953-02-17',
+        recorded: '1953-02',
         originalRelease: 'Mercury 70116 (78 and 10-inch single, coupled with "Ecstasy"), March to April 1953',
         genre: 'Rhythm and blues',
         style: 'Jump blues',

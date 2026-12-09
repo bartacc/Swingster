@@ -196,7 +196,7 @@ export const songs: Song[] = [
       performer: 'Big Joe Turner with Pluma Davis and His Orchestra',
       recorded: '1953-05-12',
       certainty: 'earliest-known',
-      note: 'jazzdisco.org\'s Atlantic 1953 discography lists matrix 1073 "Honey Hush" at a New York session on 12 May 1953 (Lee Allen tenor saxophone, Fats Domino piano), issued on Atlantic 1001; a DAHR search snippet also gives 5/12/1953. Wikipedia says May 1953 in New Orleans at WDSU studio; the place conflicts and the discographies are followed. No earlier record of the song was found.',
+      note: 'jazzdisco.org\'s Atlantic 1953 discography lists matrix 1073 "Honey Hush" at a New York session on 12 May 1953 (Lee Allen tenor saxophone, Fats Domino piano), issued on Atlantic 1001; a DAHR search snippet also gives 5/12/1953. Wikipedia says May 1953 in New Orleans at WDSU studio; the place is unresolved (follow-up research 2026-12-09; Wikipedia’s personnel also differ from jazzdisco’s), while the date is the same in both. No earlier record of the song was found.',
     },
     facts: [
       'Wikipedia says it spent eight weeks at number one on the R&B chart after an August 1953 release.',
@@ -312,7 +312,7 @@ export const songs: Song[] = [
       performer: 'Amos Milburn and His Aladdin Chickenshackers',
       recorded: '1950-09-21',
       certainty: 'earliest-known',
-      note: 'A discography listing (search snippet) gives Aladdin 3068 as recorded 21 September 1950 in Los Angeles, matrix RR1579. SecondHandSongs (crowd-edited; sole source; page not readable) dates Maxwell Davis\'s instrumental "Bristol Drive" to June 1950 but says its first release was March 1951, after Milburn\'s October 1950 issue; no label or session details for it were found, so Milburn is kept as the first issued record.',
+      note: 'A discography listing (search snippet) gives Aladdin 3068 as recorded 21 September 1950 in Los Angeles, matrix RR1579. SecondHandSongs (crowd-edited; sole source; page not readable) dates Maxwell Davis\'s instrumental "Bristol Drive" to June 1950 but says its first release was March 1951, after Milburn\'s October 1950 issue; follow-up research (2026-12-09) places it on Modern 20-805 (Sonichits snippet), whose catalogue number falls in early 1951 by Modern’s numbering, so Milburn is kept as the first issued record.',
     },
     facts: [
       'Wikipedia names Colin James\'s October 2016 recording on Blue Highways as a cover.',

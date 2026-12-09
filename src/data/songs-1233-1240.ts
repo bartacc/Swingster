@@ -121,7 +121,7 @@ export const songs: Song[] = [
       performer: 'Jimmy Liggins and His Drops of Joy',
       recorded: '1947',
       certainty: 'earliest-known',
-      note: 'As "Cadillac Boogie" (Specialty 521, coupled with "Tear Drop Blues"; originals.be gives 1947, Wikipedia lists it as 1948). originals.be and songswithearlierhistories.com say Brenston modeled "Rocket 88" on it; Wikipedia calls it a direct forerunner. The melodies were not compared note for note and no exact session date was found. Under the title "Rocket 88" the first record is Brenston\'s of 3 or 5 March 1951 (Chess 1458, 2:48).',
+      note: 'As "Cadillac Boogie" (Specialty 521, coupled with "Tear Drop Blues"; originals.be gives 1947, Wikipedia lists it as 1948; follow-up research 2026-12-09: the San Diego Reader and Ace Records also give 1947 as the session year, and a Spontaneous Lunacy listing gives the release as January 1948). originals.be and songswithearlierhistories.com say Brenston modeled "Rocket 88" on it; Wikipedia calls it a direct forerunner. The melodies were not compared note for note and no exact session date was found. Under the title "Rocket 88" the first record is Brenston\'s of 3 or 5 March 1951 (Chess 1458, 2:48).',
     },
     facts: [
       'Wikipedia: Brenston\'s record was Chess 1458, coupled with "Come Back Where You Belong"; the band was Ike Turner\'s Kings of Rhythm and the session was 3 or 5 March 1951 at the Memphis Recording Service.',
