@@ -67,6 +67,37 @@ import { songs as b921_940 } from './songs-921-940.ts';
 import { songs as b941_960 } from './songs-941-960.ts';
 import { songs as b961_980 } from './songs-961-980.ts';
 import { songs as b981_1000 } from './songs-981-1000.ts';
+import { songs as b1001_1008 } from './songs-1001-1008.ts';
+import { songs as b1009_1016 } from './songs-1009-1016.ts';
+import { songs as b1017_1024 } from './songs-1017-1024.ts';
+import { songs as b1025_1033 } from './songs-1025-1033.ts';
+import { songs as b1034_1041 } from './songs-1034-1041.ts';
+import { songs as b1042_1049 } from './songs-1042-1049.ts';
+import { songs as b1050_1057 } from './songs-1050-1057.ts';
+import { songs as b1058_1065 } from './songs-1058-1065.ts';
+import { songs as b1066_1073 } from './songs-1066-1073.ts';
+import { songs as b1074_1081 } from './songs-1074-1081.ts';
+import { songs as b1082_1089 } from './songs-1082-1089.ts';
+import { songs as b1090_1097 } from './songs-1090-1097.ts';
+import { songs as b1098_1105 } from './songs-1098-1105.ts';
+import { songs as b1106_1113 } from './songs-1106-1113.ts';
+import { songs as b1114_1121 } from './songs-1114-1121.ts';
+import { songs as b1122_1129 } from './songs-1122-1129.ts';
+import { songs as b1130_1136 } from './songs-1130-1136.ts';
+import { songs as b1137_1144 } from './songs-1137-1144.ts';
+import { songs as b1145_1152 } from './songs-1145-1152.ts';
+import { songs as b1153_1160 } from './songs-1153-1160.ts';
+import { songs as b1161_1168 } from './songs-1161-1168.ts';
+import { songs as b1169_1176 } from './songs-1169-1176.ts';
+import { songs as b1177_1184 } from './songs-1177-1184.ts';
+import { songs as b1185_1192 } from './songs-1185-1192.ts';
+import { songs as b1193_1200 } from './songs-1193-1200.ts';
+import { songs as b1201_1208 } from './songs-1201-1208.ts';
+import { songs as b1209_1216 } from './songs-1209-1216.ts';
+import { songs as b1217_1224 } from './songs-1217-1224.ts';
+import { songs as b1225_1232 } from './songs-1225-1232.ts';
+import { songs as b1233_1240 } from './songs-1233-1240.ts';
+import { songs as b1241_1243 } from './songs-1241-1243.ts';
 
 export const songs: Song[] = [
   ...b001_020,
@@ -133,4 +164,35 @@ export const songs: Song[] = [
   ...b941_960,
   ...b961_980,
   ...b981_1000,
+  ...b1001_1008,
+  ...b1009_1016,
+  ...b1017_1024,
+  ...b1025_1033,
+  ...b1034_1041,
+  ...b1042_1049,
+  ...b1050_1057,
+  ...b1058_1065,
+  ...b1066_1073,
+  ...b1074_1081,
+  ...b1082_1089,
+  ...b1090_1097,
+  ...b1098_1105,
+  ...b1106_1113,
+  ...b1114_1121,
+  ...b1122_1129,
+  ...b1130_1136,
+  ...b1137_1144,
+  ...b1145_1152,
+  ...b1153_1160,
+  ...b1161_1168,
+  ...b1169_1176,
+  ...b1177_1184,
+  ...b1185_1192,
+  ...b1193_1200,
+  ...b1201_1208,
+  ...b1209_1216,
+  ...b1217_1224,
+  ...b1225_1232,
+  ...b1233_1240,
+  ...b1241_1243,
 ].sort((a, b) => a.rank - b.rank);

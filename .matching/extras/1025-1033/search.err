@@ -1,0 +1,5 @@
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+(node:4656) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+RATE LIMITED (QUOTA_EXCEEDED): Spotify asked to wait 46229s (~12.8h, until 12/5/2026, 8:02:19 PM). Stopping.

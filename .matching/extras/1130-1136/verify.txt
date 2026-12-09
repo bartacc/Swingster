@@ -1,0 +1,23 @@
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+(node:700) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ok     green-onions--booker-t-and-the-m-1962      Green Onions | Booker T. & the M.G.'s | Green Onions (1962)
+ok     green-onions--henry-mancini-1963           Green Onions | Henry Mancini | Uniquely Manicini (1963-05-14)
+ok     hit-the-road-jack--ray-charles-1961        Hit the Road Jack | Ray Charles | Soul (2021-06-04)
+ok     hit-the-road-jack--the-stampeders-1975     Hit the Road Jack | Stampeders | Steamin (1975-01-01)
+ok     hit-the-road-jack--david-fathead-newman-2004 Hit the Road Jack | David "Fathead" Newman | I Remember Brother Ray (2005-01-04)
+ok     hit-the-road-jack--maceo-parker-2007       Hit the Road Jack | Maceo Parker | Roots & Grooves (2007-09-28)
+ok     i-didnt-like-it-the-first-time--julia-lee-and-her-boy-1947 I Didn't Like It the First Time (The Spinach Song) | Julia Lee And Her Boyfriends | Party Time (1950-01-01)
+ok     sister-kate--leona-williams-and-her-dixie-1922 I Wish I Could Shimmy Like My Sister Kate | Leona Williams & Her Dixie Band | Sugar Blues (The Complete Recorded Works New York 1922-1927) (2014-01-01)
+ok     sister-kate--the-georgians-1922            I Wish I Could Shimmy Like My Sister Kate | The Georgians | The Georgians 1922-1923 (2007-05-29)
+ok     sister-kate--earl-hines-and-his-orchestra-1929 Sister Kate (02-15-29) | Earl Hines | Complete Jazz Series 1928 - 1932 (2009-02-16)
+ok     sister-kate--muggsy-spanier-and-his-ragtime-1939 I Wish I Could Shimmy Like My Sister Kate | Muggsy Spanier, Ragtime Band | Muggsy Spanier 1935-39 (2009)
+ok     madame-dynamite--eddie-condon-and-his-orchestra-1933 Madame Dynamite | Eddie Condon and his Orchestra | Eddie Condon (2012-05-01)
+ok     jump-through-the-window--roy-eldridge-and-his-orchestra-1943 Jump Through The Window (11-16-43) | Roy Eldridge | Complete Jazz Series 1943 - 1944 (2008-12-22)
+ok     blues-my-naughty-sweetie-gives-to-me--ted-lewis-jazz-band-1919 Blues My Naughty Sweetie Gives to Me | Ted Lewis and His Jazz Band | Runnin' Wild: The Early Years 1919-1926 (2015-07-17)
+ok     blues-my-naughty-sweetie-gives-to-me--esther-walker-1919 Blues (My Naughty Sweetie Gives To Me) | Esther Walker | Blues (My Naughty Sweetie Gives To Me) (1919-10-16)
+ok     blues-my-naughty-sweetie-gives-to-me--jimmie-noone-s-apex-club-1928 Blues My Naughty Sweetie Gives To Me | Jimmie Noone, Apex Club Orchestra | Jimmie Noone 1928 (2009)
+ok     blues-my-naughty-sweetie-gives-to-me--sidney-bechet-and-his-hot-1951 Blues My Naughty Sweetie Gives to Me | Sidney Bechet and his Hot Six | The Blue Note Hot Jazz Collecton, Vol. Three (2011-03-29)
+
+0 recording(s) need attention.

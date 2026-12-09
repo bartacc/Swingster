@@ -1,0 +1,26 @@
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+(node:402) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ok     black-night--charles-brown-1950            Black Night | Charles Brown | The Best Of Charles Brown: Driftin' Blues (1992-01-01)
+ok     black-night--muddy-waters-1966             Black Night | Muddy Waters | Muddy, Brass & The Blues (1966-10-22)
+ok     black-night--bobby-blue-bland-1965         Black Night | Bobby "Blue" Bland | Turn On Your Love Light: The Duke Recordings Volume 2 (1994-04-26)
+ok     black-night--dr-john-1989                  Black Night | Dr. John | In A Sentimental Mood (1989)
+ok     black-night--buddy-guy-1991                Black Night | Buddy Guy | Damn Right, I've Got The Blues (1991-01-02)
+ok     chica-boo--lloyd-glenn-1951                Chica Boo | Lloyd Glenn | Old Time Shuffle - the Piano Blues of Lloyd Glenn (2023-02-17)
+ok     i-got-loaded--peppermint-harris-1951       I Got Loaded | Peppermint Harris, Maxwell Davis And His All-Stars | The Aladdin Records Story (2011-05-24)
+ok     3-oclock-blues--lowell-fulson-1946         Three O'Clock Blues (06-?-46) | Lowell Fulson | 1946-1947 (2002)
+ok     3-oclock-blues--b-b-king-1951              3 O'clock Blues | B.B. King | Singin' the Blues (1957-01-01)
+ok     3-oclock-blues--b-b-king-and-eric-2000     Three O'Clock Blues | Eric Clapton, B.B. King | Riding With The King (2000-06-13)
+ok     lawdy-miss-clawdy--lloyd-price-1952        Lawdy Miss Clawdy | Lloyd Price | Specialty Profiles: Lloyd Price (2006-01-01)
+ok     lawdy-miss-clawdy--elvis-presley-1956      Lawdy, Miss Clawdy | Elvis Presley | For LP Fans Only (1959-01-23)
+ok     lawdy-miss-clawdy--larry-williams-1957     Lawdy Miss Clawdy | Larry Williams | Here's Larry Williams (1959)
+ok     juke--little-walter-1952                   Juke | Little Walter | The Best Of Little Walter (1957-01-07)
+ok     five-long-years--eddie-boyd-1952           Five Long Years | Eddie Boyd | Five Long Years / Blue Coat Man (1952-04-22)
+ok     five-long-years--the-yardbirds-1964        Five Long Years | The Yardbirds | Five Live Yardbirds (1964-12-04)
+ok     five-long-years--b-b-king-1965             Five Long Years | B.B. King | Guess Who (1972-01-01)
+ok     five-long-years--buddy-guy-1991            Five Long Years | Buddy Guy | Damn Right, I've Got The Blues (1991-08-27)
+ok     five-long-years--eric-clapton-1994         Five Long Years | Eric Clapton | From the Cradle (1994-09-13)
+ok     5-10-15-hours--ruth-brown-1952             5-10-15 Hours | Ruth Brown | Miss Rhythm: Greatest Hits And More (2005-03-29)
+
+0 recording(s) need attention.

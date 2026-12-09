@@ -1,0 +1,33 @@
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+(node:680) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ok     rock-a-bye-basie--count-basie-1939         Rock-A-Bye Basie | Count Basie | The Essential Count Basie, Vol. I (1987-06-25)
+ok     rock-a-bye-basie--reverent-juke-2024       Rock-a-Bye Basie | Reverent Juke | Jukin' around (2024-12-01)
+ok     rock-a-bye-basie--le-dancing-pepa-swing-band-2026 Rock-a-Bye Basie | Le Dancing Pepa Swing Band | Fast Feet Society (2026-10-01)
+ok     bolero-at-the-savoy--gene-krupa-1938       Bolero At The Savoy - Original | Gene Krupa & His Orchestra | Gene Krupa and His Orchestra Selected Favorites Volume 1 (2006-06-20)
+ok     bolero-at-the-savoy--count-basie-helen-humes-1939 Bolero At the Savoy - 78rpm Version | Count Basie | The Columbia, Okeh & Vocalion Sessions (1936-1940) Vol. 2 (2017-07-01)
+ok     splanky--count-basie-1957                  Splanky | Count Basie | The Atomic Mr Basie (1958)
+ok     splanky--the-real-group-1998               Splanky | The Real Group | One for All (1998-01-01)
+ok     splanky--jumping-notes-2008                Splanky | The Jumping Notes | Lover Come Back To Me (2008-12-30)
+ok     splanky--b-sharp-big-band-wycliffe-gordon-2019 Splanky | B# Big Band, Wycliffe Gordon | United In Swing - Wycliffe Gordon with the B# Big Band (2019-12-06)
+ok     bourbon-street-parade--paul-barbarin-1955  Bourbon Street Parade | Paul Barbarin & His New Orleans Jazz Band | New Orleans Jazz (1955-01-01)
+ok     bourbon-street-parade--louis-cottrell-1961 Bourbon Street Parade | The Louis Cottrell Trio | Bourbon Street (1961-01-01)
+ok     big-johns-special--fletcher-henderson-1934 Big John Special | Fletcher Henderson & His Orchestra | Fletcher Henderson 1934 (2000-01-01)
+ok     big-johns-special--benny-goodman-carnegie-hall-1938 Big John's Special | Benny Goodman, His Orchestra | The Carnegie Hall Jazz Concert (1998-05-22)
+ok     big-johns-special--benny-goodman-1938      Big John Special | Horace Henderson, Benny Goodman | Goodman, Benny: Bumblebee Stomp (1937-1939) (2004-08-01)
+ok     big-johns-special--le-dancing-pepa-swing-band-2026 Big John's Special | Le Dancing Pepa Swing Band | Fast Feet Society (2026-10-01)
+ok     who-walks-in-when-i-walk-out--ray-noble-1934 Who Walks In When I Walk Out? | Ray Noble & His Orchestra, Al Bowlly | The HMV Sessions 1930 - 1934 Volume Eleven (2011-08-08)
+ok     who-walks-in-when-i-walk-out--ella-fitzgerald-louis-armstrong-1951 Who Walks In When I Walk Out? | Ella Fitzgerald, Louis Armstrong | The Complete Decca Singles Vol. 4: 1950-1955 (2017-04-14)
+ok     who-walks-in-when-i-walk-out--le-dancing-pepa-swing-band-2020 Who Walks in When I Walk Out | Le Dancing Pepa Swing Band | Dancin' in Storyville (2020-01-21)
+ok     blues-in-hoss-flat--count-basie-1958       Blues in Hoss' Flat - 2003 Remaster | Count Basie | Chairman Of The Board (2003-06-01)
+ok     blues-in-hoss-flat--ellington-basie-1961   Blues In Hoss' Flat - Blues In Frankie's Flat | Duke Ellington, Count Basie | First Time! The Count Meets The Duke (1961)
+ok     blues-in-hoss-flat--count-basie-orchestra-2005 Blues In Hoss' Flat | Count Basie Orchestra | Basie Is Back (2006-01-01)
+ok     blues-in-hoss-flat--b-sharp-big-band-wycliffe-gordon-2019 Blues In Hoss' Flat | B# Big Band, Wycliffe Gordon | United In Swing - Wycliffe Gordon with the B# Big Band (2019-12-06)
+ok     blues-in-hoss-flat--le-dancing-pepa-swing-band-2020 Blues in Hoss' Flat | Le Dancing Pepa Swing Band | Dancin' in Storyville (2020-01-21)
+ok     a-smooth-one--benny-goodman-sextet-1941    A Smo-o-o-oth One (feat. Benny Goodman & Charlie Christian) | Benny Goodman Sextet, Benny Goodman, Charlie Christian | Columbia Jazz (1989-07-29)
+ok     a-smooth-one--jack-mcduff-1961             A Smooth One | Jack McDuff | Goodnight, It's Time to Go (1962-01-01)
+ok     a-smooth-one--kenny-burrell-1966           A Smooth One | Kenny Burrell | A Generation Ago Today (1967-04-08)
+ok     a-smooth-one--le-dancing-pepa-swing-band-2020 A Smooth One | Le Dancing Pepa Swing Band | Dancin' in Storyville (2020-01-21)
+
+0 recording(s) need attention.

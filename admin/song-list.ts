@@ -15,7 +15,7 @@ export function songList(credits: Credit[]): string {
     .map(
       ({ song, recs }) => `
       <li>
-        <div class="song"><span class="rank">#${song.rank}</span> <a href="${esc(song.jazzStandardsUrl)}" target="_blank" rel="noreferrer">${esc(song.title)}</a></div>
+        <div class="song"><span class="rank">#${song.rank}</span> ${song.jazzStandardsUrl ? `<a href="${esc(song.jazzStandardsUrl)}" target="_blank" rel="noreferrer">${esc(song.title)}</a>` : esc(song.title)}</div>
         <ul>${recs
           .sort((a, b) => a.recording.recorded.localeCompare(b.recording.recorded))
           .map(

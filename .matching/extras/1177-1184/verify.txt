@@ -1,0 +1,23 @@
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+(node:6024) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ok     well-git-it--tommy-dorsey-and-his-orchestra-1942 Well, Git It! - 1990 Remastered | Tommy Dorsey | The Homefront 1941-1945 (1998-05-07)
+ok     the-jumpin-jive--lionel-hampton-and-his-orchestra-1939 The Jumpin' Jive | Lionel Hampton | The Complete Victor Lionel Hampton Sessions, Vol. 2 (2007-04-14)
+ok     the-jumpin-jive--jimmy-dorsey-and-his-orchestra-1939 The Jumpin' Jive | Jimmy Dorsey & His Orchestra | 1935 - 1940 (2000-01-01)
+ok     the-jumpin-jive--cab-calloway-and-his-orchestra-1939 (Hep-Hep!) The Jumpin' Jive | Cab Calloway | New York 1938-1939, Vol. C (2003)
+ok     the-jumpin-jive--the-andrews-sisters-1939  The Jumpin' Jive (Jim-Jam-Jump) | The Andrews Sisters | The Ultimate Andrews Sisters Collection (2013-02-05)
+ok     the-jumpin-jive--joe-jackson-1981          Jumpin' Jive - Remastered 1999 | Joe Jackson | Joe Jackson's Jumpin' Jive (Remastered 1999) (1981-06-19)
+ok     are-you-hep-to-the-jive--cab-calloway-and-his-orchestra-1940 Are You Hep To The Jive | Cab Calloway | The Chu & Dizzy Years (2003-05-31)
+ok     pickin-the-cabbage--cab-calloway-and-his-orchestra-1940 Pickin The Cabbage | Cab Calloway | The Chu & Dizzy Years (2003-05-31)
+ok     reefer-man--cab-calloway-and-his-orchestra-1932 Reefer Man | Cab Calloway | Chronological Calloway, Vol 1 (1932-33) (2024-02-02)
+ok     reefer-man--harlan-lattimore-and-his-connie-1932 Reefer Man | Harlan Lattimore & His Connie's Inn Orchestra | Big Band- The World's Greatest Jazz Collection, Vol. 6 (2008-01-09)
+ok     hold-tight--sidney-bechet-and-his-orchestra-1938 Hold Tight | Sidney Bechet | Classic Sides 1937-1939 (CD B) (2007-01-01)
+ok     hold-tight--the-andrews-sisters-1938       Hold Tight, Hold Tight | The Andrews Sisters | America's Wartime Sweethearts (2004-01-01)
+ok     hold-tight--fats-waller-and-his-rhythm-1939 Hold Tight | Fats Waller | The Essential Recordings (2012-02-13)
+ok     joseph-joseph--the-andrews-sisters-1938    Joseph Joseph | The Andrews Sisters | The Andrew Sisters, Vol. 1 (2005-09-15)
+ok     boogie-woogie-bugle-boy--the-andrews-sisters-1941 Boogie Woogie Bugle Boy - Remastered | The Andrews Sisters | The Ultimate Andrews Sisters (2003-01-01)
+ok     boogie-woogie-bugle-boy--bette-midler-1972 Boogie Woogie Bugle Boy | Bette Midler | The Divine Miss M (1972)
+ok     boogie-woogie-bugle-boy--the-puppini-sisters-2006 Boogie Woogie Bugle Boy (of Company B) | The Puppini Sisters | Betcha Bottom Dollar (2006-01-01)
+
+0 recording(s) need attention.

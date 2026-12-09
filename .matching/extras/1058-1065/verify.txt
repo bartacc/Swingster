@@ -1,0 +1,32 @@
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+(node:4962) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ok     mr-five-by-five--ella-mae-morse-with-freddie-1942 Mr. Five By Five | Freddie Slack And His Orchestra | Mr. Five By Five: The Singles Collection 1940-49 (2022-08-05)
+ok     mr-five-by-five--the-andrews-sisters-1942  Mister Five By Five | The Andrews Sisters | Their Greatest Hits And Finest Performances (1996-01-01)
+ok     mr-five-by-five--harry-james-and-his-orchestra-1942 Mister Five By Five | Harry James | Harry James & His Orchestra (1942)
+ok     mr-five-by-five--imelda-may-2013           Mr. Five By Five | Imelda May | Gangster Squad (Music From And Inspired By The Motion Picture) (2013-01-08)
+ok     cow-cow-boogie--ella-mae-morse-with-freddie-1942 Cow Cow Boogie | Ella Mae Morse, Freddie Slack And His Orchestra | Mister Freddies Boogie (1940-1947) (2024-03-08)
+ok     cow-cow-boogie--frankie-laine-1961         Cow-Cow Boogie | Frankie Laine | Columbia Sessions (1956 - 1964) (2018-06-29)
+ok     cow-cow-boogie--ray-stevens-1975           Cow-Cow Boogie | Ray Stevens | Misty (1975-01-01)
+ok     cow-cow-boogie--mel-torme-with-rob-mcconnell-1986 Cow Cow Boogie | Mel Tormé | Mel Tormé, Rob McConnell And The Boss Brass (1986-01-01)
+ok     cow-cow-boogie--the-judds-1987             Cow Cow Boogie | The Judds | Heartland (1987-02-02)
+ok     cow-cow-boogie--haruomi-hosono-2013        Cow Cow Boogie | Haruomi Hosono | Heavenly Music (2013-05-22)
+ok     apollo-jump--lucky-millinder-and-his-orchestra-1941 Apollo Jump | Lucky Millinder & His Orchestra | Apollo Jump: Harlem Swing & Early Jump Blues 1941-1949 (2026-10-26)
+ok     take-it-and-git--andy-kirk-and-his-twelve-1942 Take It and Git | Andy Kirk & His Twelve Clouds Of Joy | Andy Kirk and His Twelve Clouds Of Joy Selected Favorites, Vol. 6 (2011-03-21)
+ok     dont-cry-baby--bessie-smith-with-james-p-1929 Don't Cry Baby | Bessie Smith | The Complete Recordings, Vol. 4 (1993-04-26)
+ok     dont-cry-baby--erskine-hawkins-and-his-orchestra-1942 Don't Cry, Baby | Erskine Hawkins & His Orchestra | Essential Classics, Vol. 1025: Erskine Hawkins & His Orchestra (2025-08-29)
+ok     dont-cry-baby--tony-bennett-1950           Don't Cry Baby | Tony Bennett | The Columbia Singles, Vol. 1 (2011-11-22)
+ok     dont-cry-baby--etta-james-1961             Don't Cry Baby | Etta James | The Second Time Around (1961)
+ok     dont-cry-baby--aretha-franklin-1962        Don't Cry, Baby | Aretha Franklin | The Tender, The Moving, The Swinging Aretha Franklin (Expanded Edition) (1962-08-13)
+ok     dont-cry-baby--james-brown-1964            Don’t Cry Baby | James Brown | Showtime (1964-04-01)
+ok     dont-cry-baby--tony-bennett-2001           Don't Cry Baby | Tony Bennett | Playin' With My Friends: Bennett Sings The Blues (2001-11-06)
+ok     dont-cry-baby--madeleine-peyroux-2004      Don't Cry Baby | Madeleine Peyroux | Careless Love (2004-01-01)
+ok     a-slip-of-the-lip--duke-ellington-and-his-famous-1942 A Slip of the Lip (Can Sink a Ship) - 1999 Remastered | Duke Ellington | Never No Lament: The Blanton-Webster Band (2003-04-01)
+ok     shoo-shoo-baby--the-andrews-sisters-1943   Shoo-Shoo Baby | The Andrews Sisters | The Magic Of The Andrews Sisters (1999-01-01)
+ok     shoo-shoo-baby--ella-mae-morse-with-dick-1943 Shoo-Shoo Baby | Ella Mae Morse | Capitol Collectors Series (1992-01-01)
+ok     shoo-shoo-baby--bobbysocks-1984            Shoo-Shoo Baby | Bobbysocks | Bobbysocks! (1985-02-20)
+ok     that-aint-right--king-cole-trio-1941       That Ain't Right | Nat King Cole Trio | Riffin’: The Decca, JATP, Keynote And Mercury Recordings (2010-06-28)
+ok     that-aint-right--frankie-laine-1957        That Ain't Right (with Paul Weston & His Orchestra) | Frankie Laine, Paul Weston And His Orchestra | Rockin' (with Paul Weston & His Orchestra) (1957)
+
+0 recording(s) need attention.

@@ -630,7 +630,7 @@ function drawerHtml(p: Pick): string {
       <p class="small">Song history &amp; first recording:</p>
       <ul class="small">${song.sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a></li>`).join('')}</ul>
       <p class="links">
-        <a href="${esc(song.jazzStandardsUrl)}" target="_blank" rel="noopener">Learn more on JazzStandards.com ↗</a>
+        ${song.jazzStandardsUrl ? `<a href="${esc(song.jazzStandardsUrl)}" target="_blank" rel="noopener">Learn more on JazzStandards.com ↗</a>` : ''}
         <a href="https://open.spotify.com/track/${esc(r.spotifyId)}" target="_blank" rel="noopener">Open in Spotify ↗</a>
       </p>
     </section>

@@ -1,0 +1,23 @@
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+(node:658) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ok     rm-blues--roy-milton-and-his-solid-1945    R.M. Blues | Roy Milton & His Solid Senders | Specialty Profiles: Roy Milton (2006-08-29)
+ok     rm-blues--floyd-mcdaniel-and-the-blues-1994 R.M. Blues | Floyd McDaniel & The Blues Swingers | Let Your Hair Down! (1994-01-01)
+ok     hey-ba-ba-re-bop--tex-beneke-with-the-glenn-1946 Hey! Ba-Ba-Re-Bop | Tex Beneke with The Glenn Miller Orchestra | Hey! Ba-Ba-Re-Bop! The Singles Collection 1946-54 (2022-10-07)
+ok     hey-ba-ba-re-bop--terry-gibbs-2002         Hey! Ba-Ba-Re-Bop | Terry Gibbs | From Me To You: A Tribute To Lionel Hampton (2003-02-25)
+ok     the-train-kept-a-rollin--tiny-bradshaw-and-his-orchestra-1951 The Train Kept A-Rollin' | Tiny Bradshaw & His Orchestra | Bradshaw Boogie (2022-01-05)
+ok     the-train-kept-a-rollin--johnny-burnette-s-rock-and-1956 The Train Kept A Rollin' | Johnny Burnette & The Rock 'N' Roll Trio | Johnny Burnette And The Rock 'N Roll Trio (1956-12-12)
+ok     the-train-kept-a-rollin--the-yardbirds-1965 The Train Kept A-Rollin' | Jeff Beck, The Yardbirds | Having a Rave Up with The Yardbirds (1965)
+ok     the-train-kept-a-rollin--aerosmith-1973    Train Kept a Rollin' | Aerosmith | Get Your Wings (1974-03-15)
+ok     well-oh-well--tiny-bradshaw-and-his-orchestra-1950 Well Oh Well | Tiny Bradshaw & His Orchestra | Heavy Juice, The King Recordings 1950-55 (1950)
+ok     well-oh-well--roomful-of-blues-2025        Well Oh Well | Roomful Of Blues | Steppin' Out! (2025-10-10)
+ok     deacons-hop--big-jay-mcneely-and-his-1948  The Deacon'S Hop (12-01-48) | Big Jay McNeely | 1948-1950 (2001)
+ok     mama-he-treats-your-daughter-mean--sarah-vaughan-1962 Mama, He Treats Your Daughter Mean - 1997 Remaster | Sarah Vaughan, Malcolm Addey | You're Mine You (1997-06-19)
+ok     mama-he-treats-your-daughter-mean--susan-tedeschi-1998 Mama, He Treats Your Daughter Mean | Susan Tedeschi | Just Won't Burn (25th Anniversary Deluxe Edition) (2023-09-22)
+ok     teardrops-from-my-eyes--ruth-brown-1950    Teardrops from My Eyes | Ruth Brown | Atlantic Top 60: R&B Grooves (2007-10-30)
+ok     teardrops-from-my-eyes--ella-fitzgerald-1958 Teardrops From My Eyes | Ella Fitzgerald | Ella Swings Lightly (1958-01-01)
+ok     teardrops-from-my-eyes--b-b-king-1983      Teardrops From My Eyes | B.B. King | Blues 'N' Jazz (1983-01-01)
+ok     teardrops-from-my-eyes--van-morrison-2017  Teardrops From My Eyes | Van Morrison | Roll With The Punches (2017-09-22)
+
+0 recording(s) need attention.

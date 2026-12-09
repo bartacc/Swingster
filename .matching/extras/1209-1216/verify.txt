@@ -1,0 +1,19 @@
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+(node:1429) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+ok     bloodshot-eyes--wynonie-harris-1951        Bloodshot Eyes (02-27-51) | Wynonie Harris | Complete Jazz Series 1950 - 1952 (2009-02-16)
+ok     shake-rattle-and-roll--big-joe-turner-1954 Shake, Rattle and Roll | Big Joe Turner | Shake Rattle & Rock (2007-10-30)
+ok     shake-rattle-and-roll--bill-haley-and-his-comets-1954 Shake, Rattle And Roll | Bill Haley & His Comets | Rock Around The Clock (1955-12-19)
+ok     shake-rattle-and-roll--elvis-presley-1956  Shake, Rattle and Roll | Elvis Presley | For LP Fans Only (1959-01-23)
+ok     honey-hush--johnny-burnette-s-rock-and-1956 Honey Hush | Johnny Burnette & The Rock 'N' Roll Trio | Johnny Burnette And The Rock 'N Roll Trio (1956-12-12)
+ok     honey-hush--elvis-costello-and-the-attractions-1981 Honey Hush | Elvis Costello & The Attractions | Almost Blue (1981)
+ok     honey-hush--paul-mccartney-1999            Honey Hush | Paul McCartney | Run Devil Run (1999-10-05)
+ok     chicken-shack-boogie--amos-milburn-1947    Chicken Shack Boogie | Amos Milburn | Rockin The Boogie (1952-01-01)
+ok     chicken-shack-boogie--amos-milburn-1956    Chicken Shack Boogie | Amos Milburn | Let's Have A Party! (The Aladdin Recordings) (2007-01-01)
+ok     bad-bad-whiskey--amos-milburn-and-his-aladdin-1950 Bad, Bad Whiskey (09-21-50) | Amos Milburn | 1950-1951 (2004)
+ok     bad-bad-whiskey--colin-james-2016          Bad Bad Whiskey | Colin James | Blue Highways (2016-10-14)
+ok     the-honeydripper--joe-liggins-and-his-honeydrippers-1945 The Honeydripper (Part 1) | Joe Liggins & His Honeydrippers | Jukebox Hits 1945-1951 (2008-11-28)
+ok     the-honeydripper--cab-calloway-and-his-orchestra-1945 The Honeydripper | Cab Calloway & His Orchestra | This is Cab Calloway (2012-07-10)
+
+0 recording(s) need attention.

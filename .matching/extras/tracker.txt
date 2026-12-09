@@ -1,0 +1,65 @@
+Swing-dance extras (user request 2026-12-04). Worktree: website-visual-prototypes-c67e3f. Brief: .matching/extras/brief.md
+Decisions: new tunes rank 1001+, no JazzStandards link; Louis Jordan's Let the Good Times Roll only; versions: as many as exist; pace ~8 tunes research/day, match next day.
+Existing tunes to top up (current recordings): #140 In a Mellotone 7, #92 Things Ain't 22, #161 Mood Indigo 15, #369 Rockin' in Rhythm 7, #738 Jeep Is Jumpin' 4, #988 Charleston 2, #110 Mack the Knife 9, #949 Easy Does It 2.
+
+Plan
+- Day 1 (Dec 4): research 1001-1008 Benny's Bugle, Dickie's Dream, Big Shoe, Jammin' the Blues, El Salon de Gutbucket, Diga Diga Doo, Minnie the Moocher, Limbo Jazz
+- Day 2: match 1001-1008; research 1009-1016 Rock-a-Bye Basie, Bolero at the Savoy, Splanky, Bourbon Street Parade, Big John's Special, Who Walks In When I Walk Out, Blues in Hoss' Flat, A Smooth One
+- Day 3: match 1009-1016; research 1017-1024 Castle Rock, Sandu, Dream a Little Dream of Me, Goody Goody, Minor Swing, Swingin' on Nothin', Sermonette, Puttin' on the Ritz
+- Day 4: match 1017-1024; research 1025-1033 Why Don't You Do Right, Let the Good Times Roll, Fine Brown Frame, Rock It for Me, Knock Me a Kiss, Life Is So Peculiar, All That Meat and No Potatoes, Hallelujah I Love Her So, Crying My Heart Out for You
+- Day 5: match 1025-1033; research top-up of the 8 existing tunes
+- Day 6: match top-up
+
+Log
+2026-12-04 jazzStandardsUrl made optional (catalog.ts, main.ts, admin). Proposals list: research/swing-dance-proposals.md. Research agent 1001-1008 launched (Sonnet).
+2026-12-04 research 1001-1008 done: 54 query lines (Bugle 6, Dickie 6, Big Shoe 2 = Hodges 1958 (confirm with user), Jammin 4, Gutbucket 4 (Shavers 1944), Diga 15, Minnie 15, Limbo 2). Discogs/SHS/AllMusic/DAHR 403.
+2026-12-04 user confirmed Big Shoe = Johnny Hodges 1958 tune. Day 1 done; next: match 1001-1008, then research 1009-1016.
+2026-12-04 moving to cloud. Briefs copied into .matching/extras (force-added to git so the cloud session has them; locally .matching/ is ignored via .git/info/exclude).
+Standing rules (from the user's local memory): subagents always model sonnet; one research agent at a time, never alongside Spotify matching; Spotify cap ~700-800 requests/day (scripts/spotify-throttle.mjs), stop on DAILY CAP / RATE LIMITED / QUOTA_EXCEEDED; dates = session date, year-only or original release, never reissue; first recording must have been issued at the time; earlier instrumental of same melody under another title counts; lower a tune's year to an earlier other-title version only if it's on Spotify; MusicBrainz citable but crowd-edited (flag sole-source).
+2026-12-04 user asked: also research more candidate tunes from top charts 1920s-1960s. Plan: after matching 1001-1008, one Sonnet agent mines pop + R&B chart lists against the catalog and research/swing-dance-proposals.md, then adds a chart-sourced section there; user picks which to add.
+2026-12-04 user: chart list = mainly songs dancers would use, incl. slow-dance ballads (slow swing / blues / slow drag tempos), not every chart hit.
+2026-12-04 (cloud) matched 1001-1008: 34 recordings (Bugle 3, Dickie 5, Big Shoe 2, Jammin 3, Gutbucket 3, Diga 6, Minnie 10, Limbo 2), 6 firsts; 54 Spotify searches, verify 0 flags. Next: chart-based tune research (user: dance-floor songs incl. slow ballads, tempo tag), then research 1009-1016.
+2026-12-04 chart research done: 103 rows (28 ★; slow 23 / medium 48 / fast 22-ish) appended to research/swing-dance-proposals.md, for the user to pick. Research 1009-1016 launched (Sonnet).
+2026-12-04 research 1009-1016 done: 40 query lines (Rock-a-Bye 4, Bolero 2 = Krupa 1938-12-01, Splanky 7, Bourbon St 5 (Barbarin 1955; de Paris '1952' unresolved), Big John 5, Who Walks In 6 (Elsie Carlisle 1934-01-02), Hoss' Flat 6, Smooth One 5). DAHR 405, jazzmusicarchives/raygum 403. Next: match 1009-1016 (Day 3), research 1017-1024.
+2026-12-05 matched 1009-1016: 27 recordings (Rock-a-Bye 3, Bolero 2, Splanky 4, Bourbon 2, Big John 4, Who Walks In 3, Hoss 5, Smooth One 4), 7 firsts; 40 searches (94 in 24 h), verify 0 flags (KNOWN_OK added for A Smo-o-o-oth One). User: keep going until Spotify blocks. Next: research 1017-1024.
+2026-12-05 research 1017-1024 done: 194 query lines (Castle Rock 19, Sandu 18, Dream 24, Goody 33, Minor Swing 37, Swingin' on Nothin' 16 = Sy Oliver/Billy Moore, Sermonette 16, Ritz 31). Search started.
+2026-12-05 matched 1017-1024: 112 recordings (Castle Rock 11, Sandu 12, Dream 12, Goody 23, Minor Swing 14, Swingin' 8, Sermonette 11, Ritz 21), 6 firsts. Search ran in 2 parts (first stopped at 2-h background limit after 141 lines). ~500 Spotify requests in 24 h, no cap. Open: Introducing Nat Adderley (1955?) may predate Quincy Jones' Sermonette. Next: research 1025-1033.
+2026-12-05 Sermonette first recording corrected: Nat Adderley (with Cannonball), To the Ivy League from Nat, 1956-07-12 (Wikipedia), on Spotify via Sophisticated Swing; 113 recordings in 1017-1024.
+2026-12-05 research 1025-1033 done: 159 query lines (Why Don't 42 incl. Weed Smoker's Dream 1936 as first, Good Times 8, Fine Brown Frame 17 (Buddy Johnson 1944), Rock It 10 (Teddy Grace 1937), Knock Me 22, Peculiar 9, Meat 12, Hallelujah 33, Crying 6). Search started.
+2026-12-05 matched 1025-1032 (searched part): 81 recordings (Why Don't 26, Good Times 6, Fine Brown Frame 8, Rock It 6, Knock Me 15, Peculiar 5, Meat 6, Hallelujah 9), 8 firsts; verify 0 flags (KNOWN_OK: Weed Smoker's Dream, Papa Bue title). Search stopped at line 132/159: QUOTA_EXCEEDED, wait until ~2026-12-05 20:02 UTC. Remaining: queries lines 133-159 (1032-13..29, 1033-01..06).
+2026-12-06 matched rest of 1032-1033 (second search, 27 lines incl. 1032-30..33): +16 Hallelujah, 3 Crying (Chick Webb 1936 first). 1025-1033 total 100 recordings, verify 0 flags. Batch 1001-1033 complete.
+2026-12-06 USER: picks ALL tunes in research/swing-dance-proposals.md section 'From the charts, 1920s–1960s' (103 rows) -> add as #1034+. Resume Monday 2026-12-07 after weekly Claude limit reset. Order: (1) top-up research+matching for the 8 existing tunes, (2) chart tunes in batches of 8 (research agent, sonnet, one at a time; then Spotify search/match). Same rules as before.
+2026-12-07 top-up research done: 69 candidates (92:6 110:9 140:13 161:16 369:7 738:3 949:5 988:10). Possible earlier firsts unapplied: Rockin' in Rhythm Harlem Footwarmers 1931-01-08 (DAHR snippet); Charleston Ambassadors 1923 (unverified). Search started.
+2026-12-07 top-up matched: 36 recordings (92:4 110:5 140:8 161:9 369:4 738:1 949:3 988:2), verify 0 flags. Open: Rockin' in Rhythm Harlem Footwarmers OKeh possible earlier first (one DAHR snippet). Next: chart tunes #1034+.
+2026-12-07 chart tunes numbered #1034-#1136 in .matching/extras/chart-tunes.tsv (proposals table order). Batch 1034-1041 research next.
+2026-12-07 research 1034-1041 done: 88 query lines (Baby Face 11, Top of the World 14, Ida 10 (first Earl Fuller 1917 year-only, weak), Shadow 12, Clover 11, California 11, Hannah 11, Susie 8). Search started.
+2026-12-07 #1034-1041 matched: 61 recordings, verify 0 issues
+2026-12-07 #1042-1049 matched: 45 recordings, verify 0 issues (1 KNOWN_OK)
+2026-12-07 #1050-1057 matched: 44 recordings, verify 0 issues (2 KNOWN_OK)
+2026-12-07 #1058-1065 matched: 26 recordings, verify 0 issues
+2026-12-07 #1066-1073 matched: 24 recordings, verify 0 issues (2 KNOWN_OK)
+2026-12-07 #1074-1081 matched: 12 recordings, verify 0 issues
+2026-12-07 #1082-1089 matched: 27 recordings, verify 0 issues (2 KNOWN_OK)
+2026-12-07 #1090-1097 matched: 20 recordings, verify 0 issues (3 KNOWN_OK)
+2026-12-07 #1098-1105 matched: 14 recordings (1100, 1105 none), verify 0 issues
+2026-12-07 #1106-1113 search STOPPED at DAILY CAP after 2 of 25 queries (next allowed 2026-12-08 06:11); rerun the full search then
+2026-12-08 #1106-1113 matched: 20 recordings, verify 0 issues
+2026-12-08 #1114-1121 matched: 44 recordings, verify 0 issues
+2026-12-08 #1122-1129 matched: 35 recordings, verify 0 issues
+2026-12-08 #1130-1136 matched: 17 recordings, verify 0 issues — all 103 chart tunes done
+2026-12-08 follow-up research on open questions applied
+2026-12-08 found 107 proposal tunes (non-chart sections) not yet added; numbered #1137-1243 in proposal-tunes.tsv
+2026-12-08 #1137-1144 matched: 29 recordings, verify 0 issues
+2026-12-08 #1145-1152 matched: 22 recordings, verify 0 issues
+2026-12-08 #1153-1160 matched: 16 recordings, verify 0 issues
+2026-12-08 #1161-1168 matched: 19 recordings, verify 0 issues
+2026-12-08 #1169-1176 matched: 28 recordings, verify 0 issues
+2026-12-08 #1177-1184 matched: 17 recordings, verify 0 issues
+2026-12-08 #1185-1192 matched: 19 recordings, verify 0 issues
+2026-12-08 #1193-1200 matched: 22 recordings, verify 0 issues
+1201-1208: 21 recordings, verify 0 issues (2026-12-08)
+1209-1216: 13 recordings, verify 0 issues (2026-12-08)
+1217-1224: 17 recordings, verify 0 issues (2026-12-09)
+1225-1232: 29 recordings, verify 0 issues (2026-12-09)
+1233-1240: 18 recordings, verify 0 issues (2026-12-09)
+1241-1243: 12 recordings, verify 0 issues (2026-12-09)
