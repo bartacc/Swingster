@@ -166,3 +166,10 @@ Left out: Roosevelt Sykes (1945; no label or date found; his 1936 "Honeydripper"
 - 1213: Turner's original had no hit; Burnette, Costello and McCartney added.
 - 1216: the 1944 Bronze first recording was not identified; the 1945 Exclusive re-recording (Part 1) and Calloway's record are added. Lunceford had no hit.
 - Skipped: Maxwell Davis's "Bristol Drive" (sole crowd-edited source), Bees Make Honey and Downchild (no hit), and Blues Brothers tribute or karaoke tracks.
+
+## Follow-up research (2026-12-09)
+
+Details are in `research/open-questions-1137-1243.md`.
+
+- 1216 The Honeydripper: the 1944 Bronze issue is not supported by an independent source, so the first recording is now the Exclusive 207 session (1945-04-20). The Spotify track of Part 1 is marked as the first recording.
+- 1209 Bloodshot Eyes: Hank Penny's King 828 is dated to its release month (December 1949); no session date was found.

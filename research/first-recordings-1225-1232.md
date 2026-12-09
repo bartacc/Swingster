@@ -186,3 +186,11 @@ Left out: Blind Lemon Jefferson "Corrina Blues" (1926; a version of "C.C. Rider"
 - 1231: Charlie Calhoun's first recording had no hit. The Mills Brothers, the Jacks (the 3:05 track), Basie and Williams, Cooder and Steve Lucky are added.
 - The Beatles' "I Got a Woman" is a 1963 BBC radio recording, first issued in 1994; it is included as a later version, not as a first recording.
 - Skipped: the Ray Charles live remakes; Jimmy McGriff (three different lengths); the Animals (length doesn't match the live album); Ray Peterson (lengths vary); and Roy Newman, Leon McAuliffe, The Nighthawks (other album) and George Gee (no clear hit).
+
+## Follow-up research (2026-12-09)
+
+Details are in `research/open-questions-1137-1243.md`.
+
+- 1227 I Got a Woman: "It Must Be Jesus" is dated to its release month (April 1954; Billboard advertisement 24 April 1954). No side-by-side melody comparison was found, so it stays `earliest-known`.
+- 1229 Drifting Blues: the session is 11 September 1945 (Bear Family and Blues.org; Wikipedia's 14 September is the outlier).
+- 1230 Rag Mop and 1231 Smack Dab in the Middle: unchanged. Calhoun's MGM record was listed in Cash Box on 11 June 1955, but its session date is still unknown.

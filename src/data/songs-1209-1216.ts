@@ -37,7 +37,7 @@ export const songs: Song[] = [
     origin: 'A country novelty written by Hank Penny and Ruth Hall. Hank Penny recorded it first, for King, and it was issued in December 1949 on King 828 (a 45worlds listing, search snippet); it reached number 4 on the country jukebox chart in February 1950. Wynonie Harris covered it in 1951 for King (King 4461, July 1951 per 45worlds) and had the R&B hit. Dancers use Harris\'s version for Lindy hop and blues dancing.',
     firstRecording: {
       performer: 'Hank Penny',
-      recorded: '1949',
+      recorded: '1949-12',
       certainty: 'earliest-known',
       note: 'No session date was found for Penny\'s King recording (Bear Family and Wikipedia give none). A 45worlds listing (search snippet) dates King 828 to December 1949, and Billboard reviewed it in January 1950; Wikipedia says 1949 in its infobox and 1950 in its header. The proposed Wynonie Harris record (King 4461) is from 1951, so it is not the first. No earlier record of the melody under another title was found.',
     },
@@ -362,10 +362,11 @@ export const songs: Song[] = [
     origin: 'A jump blues by the pianist Joe Liggins, who told interviewers he wrote it around 1942 on the traditional "Shortnin\' Bread" (Wikipedia). SecondHandSongs (crowd-edited) says Liggins and His Honeydrippers first recorded it in October 1944 for Leroy Hurte\'s Bronze label; Wikipedia\'s discography lists Bronze 125 (1944), but a 45worlds commenter could not confirm it. The hit was the re-recording for Exclusive, made on 20 April 1945 and issued as Exclusive 207 (two parts); it was number one on the R&B chart for 18 weeks. Jimmie Lunceford (Decca 23451, 9 August 1945) and Cab Calloway covered it. Dancers use it for Lindy hop.',
     firstRecording: {
       performer: 'Joe Liggins and His Honeydrippers',
-      recorded: '1944-10',
+      recorded: '1945-04-20',
       certainty: 'earliest-known',
-      note: 'Rests on SecondHandSongs (crowd-edited; search snippet) giving the Bronze recording as October 1944 with a 1945 release, and Wikipedia\'s Liggins discography listing Bronze 125 as 1944; no independent confirmation of Bronze 125 was found, and DAHR dates the Exclusive sides only to a 1945–1948 range. The documented, issued record is Exclusive 207 (re-recording), session 20 April 1945 per Wikipedia, so if the Bronze issue is not accepted the first is 1945-04-20. "Shortnin\' Bread" is a traditional song Liggins says he adapted; it was not treated as an earlier recording of this tune.',
+      note: 'Exclusive 207 (Parts 1 and 2), session 20 April 1945 (Wikipedia). A 1944 Bronze issue (Bronze 125, October 1944) rests only on SecondHandSongs (crowd-edited) and a Wikipedia discography line; a 45worlds commenter found the number only in company lists and Tim\'s Blackcat does not mention it, so it is not counted (follow-up research 2026-12-09).',
     },
+
     facts: [
       'Wikipedia says Red Callender replaced Liggins\'s regular bassist on the 20 April 1945 session and Earl Carter was added on drums; Exclusive 207 is dated April 1945 by Discogs and July 1945 by 45worlds.',
       'Jimmie Lunceford and His Orchestra with the Delta Rhythm Boys recorded it on 9 August 1945 (DAHR and Vocal Group Harmony) for Decca 23451, issued September 1945; Roosevelt Sykes (1945) and Cab Calloway (1945–46) also covered it.',
@@ -383,12 +384,13 @@ export const songs: Song[] = [
         id: 'the-honeydripper--joe-liggins-and-his-honeydrippers-1945',
         spotifyId: '0GFFXzJz9QFaXTFaVwRLoO',
         performer: 'Joe Liggins and His Honeydrippers',
-        personnel: 'Red Callender bass; Earl Carter drums; re-recording',
+        personnel: 'Red Callender bass; Earl Carter drums',
         recorded: '1945-04-20',
+        isFirstRecording: true,
         originalRelease: 'Exclusive 207 (78, Parts 1 and 2), April 1945 (45worlds July 1945)',
         genre: 'Rhythm and blues',
         style: 'Jump blues',
-        note: 'Part 1 of the Exclusive 207 re-recording; the 1944 Bronze first recording was not identified on Spotify. From Jukebox Hits 1945-1951; 3:03.',
+        note: 'Part 1 of Exclusive 207. From Jukebox Hits 1945-1951; 3:03.',
         sources: ['https://en.wikipedia.org/wiki/The_Honeydripper', 'https://adp.library.ucsb.edu/index.php/objects/refer/661278'],
       },
       {

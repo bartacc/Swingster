@@ -176,9 +176,9 @@ export const songs: Song[] = [
     origin: 'The rhythm and blues hit that Ray Charles built on the gospel record "It Must Be Jesus" by the Southern Tones (Duke 205, issued April 1954), which he heard on the radio while touring in summer 1954. Charles recorded it at the WGST studio in Atlanta on 18 November 1954 and Atlantic issued it as Atlantic 1050 in December 1954. Dancers use it for Lindy hop and blues dancing. It is not the Tin Pan Alley song "I Got a Woman Crazy for Me" (She\'s Funny That Way, #192).',
     firstRecording: {
       performer: 'The Southern Tones',
-      recorded: '1954',
+      recorded: '1954-04',
       certainty: 'earliest-known',
-      note: 'As "It Must Be Jesus" (Bob King lead and writer), Duke 205, issued April 1954 (45worlds and Rate Your Music; Billboard advertisement 24 April 1954 per a forum thread). Gospel scholars, per KWBU and Wikipedia, say Charles\'s tune is based on it; the melody was not compared note for note and the Southern Tones\' session date was not found, so only the year is given. Ray Charles\'s own recording is dated 18 November 1954 (Wikipedia).',
+      note: 'Date is the release month; no session date found. As "It Must Be Jesus" (Bob King lead and writer), Duke 205, issued April 1954 (45worlds and Rate Your Music; Billboard advertisement 24 April 1954 per a forum thread). Gospel scholars, per KWBU and Wikipedia, say Charles\'s tune is based on it; the melody was not compared note for note and the Southern Tones\' session date was not found, so only the year is given. Ray Charles\'s own recording is dated 18 November 1954 (Wikipedia).',
     },
     facts: [
       'Wikipedia: Charles recorded it on 18 November 1954 at WGST in Atlanta; Atlantic 1050 was released in December 1954 (2:51).',
@@ -316,9 +316,9 @@ export const songs: Song[] = [
     origin: 'A slow West Coast blues sung and played by Charles Brown, whose own composition it was, with Johnny Moore\'s Three Blazers. They recorded it at their first session for the Philo label in Los Angeles in September 1945 (the label spells it "Driftin\' Blues"); Philo 112 was backed with "Groovy" and the record reached number 2 on the race chart in 1946. Dancers use it for slow blues dancing.',
     firstRecording: {
       performer: 'Johnny Moore\'s Three Blazers',
-      recorded: '1945-09',
+      recorded: '1945-09-11',
       certainty: 'documented',
-      note: 'Wikipedia gives 14 September 1945 in Los Angeles; Bear Family gives 11 September 1945 at Radio Recorders; only the month is used. SecondHandSongs gives October 1945 (probably the release). Wikipedia notes Bumble Bee Slim\'s "Walking and Drifting Blues" (1935) shares only a similar idea and working title; it is not the same song.',
+      note: 'Wikipedia gives 14 September 1945 in Los Angeles; Bear Family gives 11 September 1945 at Radio Recorders; Blues.org agrees with Bear Family, so the 11th is used (follow-up research 2026-12-09). SecondHandSongs gives October 1945 (probably the release). Wikipedia notes Bumble Bee Slim\'s "Walking and Drifting Blues" (1935) shares only a similar idea and working title; it is not the same song.',
     },
     facts: [
       'Wikipedia: the record is Philo 112 (3:12, backed with "Groovy"); credits went to all three Blazers although Brown had written it earlier (Bear Family).',
