@@ -449,9 +449,9 @@ function renderTopRight(): void {
     remote?.deviceId
       ? `<button class="link-btn" id="device" title="Playing on ${esc(remote.deviceName)}. Choose where the music plays">♪ ${esc(remote.deviceName)}</button>`
       : ''
-  }<span class="counter">${session.playedSelectedCount} / ${session.totalCount} heard</span>
+  }<span class="counter" title="Recordings heard this session">${session.playedSelectedCount}<span class="of"> / ${session.totalCount}</span> heard</span>
     <button class="link-btn" id="reset-session" ${session.playedCount === 0 ? 'disabled' : ''}
-      title="Forget which recordings you've heard and start a fresh session">Reset session</button>
+      title="Forget which recordings you've heard and start a fresh session">Reset<span class="wide-only"> session</span></button>
     <button class="link-btn" id="logout">Log out</button>`;
   el.querySelector('#device')?.addEventListener('click', () => deviceScreen());
   el.querySelector('#reset-session')!.addEventListener('click', resetSession);
@@ -669,6 +669,53 @@ function closeDrawer(): void {
   if (drawerOpener?.isConnected) drawerOpener.focus();
 }
 
+// ---------- confirm dialog ----------
+
+/** A modal question in the sleeve style, in place of the browser's confirm(). Resolves true on confirm. */
+function confirmDialog(o: { title: string; body: string; confirm: string; cancel: string }): Promise<boolean> {
+  const opener = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+  const root = document.createElement('div');
+  root.className = 'modal-wrap';
+  root.innerHTML = `
+    <div class="modal" role="alertdialog" aria-modal="true" aria-labelledby="m-title" aria-describedby="m-body">
+      <span class="modal-disc" aria-hidden="true"></span>
+      <h2 id="m-title">${esc(o.title)}</h2>
+      <p id="m-body">${esc(o.body)}</p>
+      <div class="actions">
+        <button class="more" id="m-cancel">${esc(o.cancel)}</button>
+        <button class="big" id="m-ok">${esc(o.confirm)}</button>
+      </div>
+    </div>`;
+  document.body.append(root);
+  requestAnimationFrame(() => root.classList.add('open'));
+  const buttons = [...root.querySelectorAll<HTMLButtonElement>('button')];
+  buttons[0].focus();
+  return new Promise((resolve) => {
+    const done = (answer: boolean) => {
+      document.removeEventListener('keydown', onKey, true);
+      root.remove();
+      if (opener?.isConnected) opener.focus();
+      resolve(answer);
+    };
+    // Captured before the page's own shortcuts, so Escape, R, N and Space don't reach the game behind it.
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') done(false);
+      else if (e.key === 'Tab') {
+        // Keep focus on the two buttons.
+        const i = buttons.indexOf(document.activeElement as HTMLButtonElement);
+        buttons[(i + (e.shiftKey ? buttons.length - 1 : 1)) % buttons.length].focus();
+      } else if (e.key === 'Enter' || e.key === ' ') return;
+      else return e.stopPropagation();
+      e.preventDefault();
+      e.stopPropagation();
+    };
+    document.addEventListener('keydown', onKey, true);
+    root.addEventListener('click', (e) => e.target === root && done(false));
+    root.querySelector('#m-cancel')!.addEventListener('click', () => done(false));
+    root.querySelector('#m-ok')!.addEventListener('click', () => done(true));
+  });
+}
+
 // ---------- actions ----------
 
 function togglePlay(): void {
@@ -680,7 +727,13 @@ function togglePlay(): void {
 
 async function resetSession(): Promise<void> {
   if (busy || session.playedCount === 0) return;
-  if (!confirm(`Reset this session? The ${session.playedCount} recordings you've heard can come up again.`)) return;
+  const ok = await confirmDialog({
+    title: 'Start a fresh session?',
+    body: `You've heard ${plural(session.playedCount, 'recording')} this session. Reset, and ${session.playedCount === 1 ? 'it' : 'they'} can come up again.`,
+    confirm: 'Reset session',
+    cancel: 'Keep listening',
+  });
+  if (!ok || busy) return;
   await player.pause().catch(() => {});
   session.reset();
   current = null;
@@ -734,6 +787,7 @@ async function nextTune(): Promise<void> {
 /** Dev preview: no player, so the cover comes from Spotify's public oEmbed endpoint instead of the SDK. */
 function previewNext(pick = session.next()): void {
   if (!pick) return doneScreen();
+  session.markPlayed(pick.recording.id);
   startPick(pick);
   fetchCover(pick.recording.spotifyId).then((url) => current === pick && setCover(url));
 }

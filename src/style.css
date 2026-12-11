@@ -272,13 +272,37 @@ kbd { font: 600 10px/1 Inter, sans-serif; border: 1px solid currentColor; border
 .badge img { width: 100%; height: 100%; object-fit: contain; display: block; }
 .badge.none { background: none; box-shadow: none; border: 2px dashed var(--line); }
 
+/* ---------- confirm dialog (Reset session) ---------- */
+.modal-wrap {
+  position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; padding: 20px;
+  background: rgb(0 0 0 / 0.55); opacity: 0; transition: opacity 0.2s;
+}
+.modal-wrap.open { opacity: 1; }
+.modal {
+  position: relative; width: min(420px, 100%); padding: 34px 28px 28px; border-radius: 18px; text-align: center;
+  background: var(--c-bg); color: var(--c-ink); border: 2px solid var(--c-accent);
+  box-shadow: 0 24px 60px rgb(0 0 0 / 0.5); transform: translateY(14px) scale(0.97); transition: transform 0.3s cubic-bezier(.2,.9,.3,1.2);
+}
+.modal-wrap.open .modal { transform: none; }
+.modal h2 { margin: 0 0 10px; font: 400 clamp(24px, 4vw, 30px)/1.1 'Special Elite', monospace; }
+.modal p { margin: 0 0 24px; opacity: 0.85; }
+.modal .actions { justify-content: center; }
+.modal .big { padding: 14px 24px; font-size: 17px; }
+/* A record peeking over the top edge of the card. */
+.modal-disc {
+  position: absolute; top: -26px; left: 50%; width: 52px; height: 52px; margin-left: -26px; border-radius: 50%;
+  background: radial-gradient(circle, var(--c-bg) 0 7%, var(--c-accent) 8% 30%, #0e0d0c 31% 100%);
+  box-shadow: 0 0 0 3px var(--c-bg), 0 0 0 5px var(--c-accent);
+}
+
 /* ---------- phones: everything stacks and centres ---------- */
 @media (max-width: 720px) {
   /* The sleeve-and-record unit is 1.368 × cover wide and centred, so 60vw keeps it inside the screen. */
   :root { --cover: min(28vh, 60vw); }
   #app { padding: 0 16px; }
   .top { padding: 12px 0; }
-  .top-right .counter { display: none; }
+  /* Just "12 heard": the total doesn't fit beside Reset and Log out. */
+  .top-right .counter .of { display: none; }
   .top-right { gap: 10px; }
   .deck { width: 100%; grid-template-columns: 1fr; justify-items: center; gap: 16px; }
   /* Everything in the column stretches to its full width (the year block included); text stays centred. */
@@ -289,9 +313,18 @@ kbd { font: 600 10px/1 Inter, sans-serif; border: 1px solid currentColor; border
   .volume { display: none; }
   .fit .foot { display: none; }
 }
+@media (max-width: 420px) {
+  /* Room for the heard count (and a device name in remote mode) on small phones. */
+  .top-right .wide-only { display: none; }
+  .top-right { gap: 9px; }
+  .brand { font-size: 20px; gap: 8px; }
+}
 @media (max-width: 560px) {
   .drawer { padding: 0 16px 40px; }
   .drawer dl { grid-template-columns: 1fr; gap: 0; }
   .drawer dd { margin-bottom: 8px; }
+  .modal { padding: 32px 20px 22px; }
+  .modal .actions { flex-direction: column-reverse; align-items: stretch; }
+  .modal .big, .modal .more { justify-content: center; }
 }
-@media (prefers-reduced-motion: reduce) { .disc, .disc-icon { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .disc, .disc-icon { animation: none; } .modal-wrap, .modal { transition: none; } }
