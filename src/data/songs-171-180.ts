@@ -497,6 +497,7 @@ export const songs: Song[] = [
         originalRelease: 'A Night at the Village Vanguard (Blue Note LP)',
         genre: 'Hard bop',
         style: 'Hard bop (pianoless trio, live)',
+        live: true,
         sources: ['https://www.jazzdisco.org/sonny-rollins/discography/', 'https://www.jazzstandards.com/compositions-1/woodynyou.htm'],
       },
       {
@@ -509,6 +510,7 @@ export const songs: Song[] = [
         originalRelease: 'Prestige PRLP 7191 The Tenor Scene / The Midnight Show',
         genre: 'Hard bop',
         style: 'Live two-tenor set at Minton’s',
+        live: true,
         note: 'Spotify 7:38.',
         sources: ['https://en.wikipedia.org/wiki/The_Tenor_Scene', 'https://en.wikipedia.org/wiki/The_Midnight_Show_(album)', 'https://en.wikipedia.org/wiki/The_First_Set'],
       },
@@ -589,6 +591,7 @@ export const songs: Song[] = [
         originalRelease: 'Straight, No Chaser (Verve)',
         genre: 'Modal & post-bop',
         style: 'Post-bop (live)',
+        live: true,
         sources: ['https://www.jazzdisco.org/joe-henderson/discography/', 'https://www.jazzstandards.com/compositions-1/limehouseblues.htm'],
       },
       {
@@ -698,6 +701,7 @@ export const songs: Song[] = [
         originalRelease: 'The Famous 1938 Carnegie Hall Jazz Concert (Columbia LP, 1950)',
         genre: 'Swing',
         style: 'Swing big band (live)',
+        live: true,
         sources: ['https://en.wikipedia.org/wiki/One_O%27Clock_Jump', 'https://www.jazzstandards.com/compositions-1/oneoclockjump.htm'],
       },
       {
@@ -734,6 +738,7 @@ export const songs: Song[] = [
         originalRelease: 'Count Basie at Newport (Verve LP)',
         genre: 'Swing',
         style: 'Swing / festival jam (live)',
+        live: true,
         sources: ['https://en.wikipedia.org/wiki/Count_Basie_at_Newport', 'https://www.jazzstandards.com/compositions-1/oneoclockjump.htm'],
       },
       {
@@ -822,6 +827,7 @@ export const songs: Song[] = [
         originalRelease: 'Live at the Legion, 2009',
         genre: 'Swing (modern)',
         style: 'Swing combo, live',
+        live: true,
         note: '4:33.',
         sources: ['https://musicbrainz.org/release/8ccd6510-c4c5-4056-b695-8aea61e01b32'],
       },
@@ -1087,6 +1093,7 @@ export const songs: Song[] = [
         originalRelease: 'The Wildest Show at Tahoe (Capitol T-908), 1957',
         genre: 'Jump blues',
         style: 'Live ballad medley with I’m in the Mood for Love',
+        live: true,
         note: 'Recorded live in 1957 (Spotify titles some tracks ’Live at Tahoe 1957’); no session date found. Dated by the LP’s release, 1957-11-01 per Spotify (MusicBrainz says 1958). Medley with I’m in the Mood for Love.',
         sources: ['https://musicbrainz.org/release/df53df20-4810-45e3-b187-25f787c73e8f'],
       },
@@ -1148,6 +1155,7 @@ export const songs: Song[] = [
         originalRelease: 'Pablo 2310 806 The Tenor Giants Featuring Oscar Peterson, 1975',
         genre: 'Mainstream jazz',
         style: 'Live tenor duel with the Oscar Peterson trio',
+        live: true,
         note: 'Wikipedia: recorded October 10-16, 1975; each track was taken from a different city (live). Personnel is the usual Peterson trio of that tour; check against the album if needed; Live recording; the Spotify track title names the city; Spotify 3:09.',
         sources: ['https://en.wikipedia.org/wiki/The_Tenor_Giants_Featuring_Oscar_Peterson'],
       },
@@ -1277,6 +1285,7 @@ export const songs: Song[] = [
         originalRelease: 'Blue Note BLP 1586',
         genre: 'Soul jazz',
         style: 'Organ soul jazz (live)',
+        live: true,
         sources: ['https://www.jazzdisco.org/jimmy-smith/discography/'],
       },
       {

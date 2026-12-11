@@ -421,6 +421,28 @@ describe('start screen', () => {
     expect($<HTMLButtonElement>('#reset-session')!.disabled).toBe(true);
   });
 
+  it('plays live recordings only from a switch, with the counts following it', async () => {
+    await boot();
+    expect(text('#live-count')).toBe('1 tune');
+    const live = $<HTMLInputElement>('#live-only')!;
+    expect(live.checked).toBe(false);
+    live.checked = true;
+    live.dispatchEvent(new Event('change'));
+    expect(text('#left')).toBe('1 recording of 1 tune left in this session.');
+    expect(localStorage.getItem('swingster.liveOnly')).toBe('1');
+    const counts = Object.fromEntries(
+      [...document.querySelectorAll('.genre-chip')].map((c) => [c.querySelector('.genre-name')!.textContent, c.querySelector('.genre-count')!.textContent]),
+    );
+    expect(counts).toEqual({ 'Early jazz': '0 tunes', Swing: '0 tunes', Bebop: '0 tunes', 'Hard bop': '1 tune' });
+    // The live count follows the genres.
+    const hardBop = $<HTMLInputElement>('.genre-chip input[value="Hard bop"]')!;
+    hardBop.checked = false;
+    hardBop.dispatchEvent(new Event('change'));
+    expect(text('#live-count')).toBe('0 tunes');
+    expect($('.live-chip')!.classList.contains('empty')).toBe(true);
+    expect(text('#left')).toBe('No recordings match. Widen the years, turn off live only or pick more genres.');
+  });
+
   it('switches genres on and off, and remembers them', async () => {
     await boot();
     const swing = $<HTMLInputElement>('.genre-chip input[value="Swing"]')!;

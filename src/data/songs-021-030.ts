@@ -140,6 +140,7 @@ export const songs: Song[] = [
         location: 'Mister Kelly’s, Chicago',
         genre: 'Vocal jazz',
         style: 'Vocal jazz (live)',
+        live: true,
         sources: [CJS('how-high-the-moon')],
       },
       {
@@ -152,6 +153,7 @@ export const songs: Song[] = [
         originalRelease: 'The Wildest Show at Tahoe (Capitol T-908), 1957',
         genre: 'Jump blues',
         style: 'Live, Witnesses with Sam Butera feature',
+        live: true,
         note: 'Recorded live in 1957 (Spotify titles some tracks ’Live at Tahoe 1957’); no session date found. Dated by the LP’s release, 1957-11-01 per Spotify (MusicBrainz says 1958).',
         sources: ['https://musicbrainz.org/release/df53df20-4810-45e3-b187-25f787c73e8f'],
       },
@@ -186,6 +188,7 @@ export const songs: Song[] = [
         location: 'Deutschlandhalle, Berlin',
         genre: 'Vocal jazz',
         style: 'Vocal jazz (live scat)',
+        live: true,
         sources: [CJS('how-high-the-moon'), 'https://en.wikipedia.org/wiki/Ella_in_Berlin'],
       },
       {
@@ -325,6 +328,7 @@ export const songs: Song[] = [
         location: 'Philharmonic Auditorium, Los Angeles',
         genre: 'Bebop',
         style: 'Bebop jam session (live)',
+        live: true,
         sources: [CJS('oh-lady-be-good')],
       },
       {
@@ -381,6 +385,7 @@ export const songs: Song[] = [
         location: 'Five Spot Cafe, New York',
         genre: 'Hard bop',
         style: 'Hard bop (live)',
+        live: true,
         sources: [CJS('oh-lady-be-good')],
       },
       {
@@ -566,6 +571,7 @@ export const songs: Song[] = [
         location: 'La Fenice Theatre, Venice',
         genre: 'Avant-garde & free jazz',
         style: 'Solo piano',
+        live: true,
         sources: [CJS('take-the-a-train')],
       },
       {
@@ -726,6 +732,7 @@ export const songs: Song[] = [
         originalRelease: 'Capitol T-1010, 1958',
         genre: 'Jump blues',
         style: 'Live ballad medley, Keely Smith feature',
+        live: true,
         note: 'Live; date is LP release year.',
         sources: ['https://musicbrainz.org/release/1aa9e986-edbd-4678-abda-fea790d792f9'],
       },
@@ -807,6 +814,7 @@ export const songs: Song[] = [
         originalRelease: 'Candid CCD79525 Blues Everywhere, 1992',
         genre: 'Mainstream jazz',
         style: 'Live piano trio',
+        live: true,
         note: 'Live at Birdland; Spotify 9:16.',
         sources: ['https://www.jazzdisco.org/shirley-scott/discography/'],
       },
@@ -1006,6 +1014,7 @@ export const songs: Song[] = [
         location: 'Baltimore',
         genre: 'Modal & post-bop',
         style: 'Post-bop (live)',
+        live: true,
         sources: [CJS('on-green-dolphin-street')],
       },
       {
@@ -1028,6 +1037,7 @@ export const songs: Song[] = [
         originalRelease: 'Enja 4048 Jaw’s Blues, 1986',
         genre: 'Mainstream jazz',
         style: 'Live quartet',
+        live: true,
         note: 'Live; released 1986; Spotify 7:37.',
         sources: ['https://en.wikipedia.org/wiki/Jaw%27s_Blues'],
       },
@@ -1265,6 +1275,7 @@ export const songs: Song[] = [
         location: 'Birdland, New York',
         genre: 'Hard bop',
         style: 'Hard bop (live)',
+        live: true,
         sources: [CJS('the-way-look-tonight-1')],
       },
       {
@@ -1565,6 +1576,7 @@ export const songs: Song[] = [
         location: 'Chicago Opera House',
         genre: 'Vocal jazz',
         style: 'Vocal jazz (live)',
+        live: true,
         sources: [CJS('these-foolish-things')],
       },
       {
@@ -1780,6 +1792,7 @@ export const songs: Song[] = [
         location: 'Carmel, California',
         genre: 'Mainstream jazz',
         style: 'Piano trio (live)',
+        live: true,
         sources: [CJS('i-ll-remember-april')],
       },
       {
@@ -1821,6 +1834,7 @@ export const songs: Song[] = [
         location: 'Village Vanguard, New York',
         genre: 'Hard bop',
         style: 'Hard bop (live)',
+        live: true,
         sources: [CJS('i-ll-remember-april')],
       },
       {
@@ -1846,6 +1860,7 @@ export const songs: Song[] = [
         originalRelease: 'Prestige PRLP 7191 The Tenor Scene / The Midnight Show',
         genre: 'Hard bop',
         style: 'Live two-tenor set at Minton’s',
+        live: true,
         note: 'Spotify 9:38 (Tenor Scene); Wikipedia lists 9:29 on The Tenor Scene and 8:05 on The First Set; Spotify 9:38.',
         sources: ['https://en.wikipedia.org/wiki/The_Tenor_Scene', 'https://en.wikipedia.org/wiki/The_Midnight_Show_(album)', 'https://en.wikipedia.org/wiki/The_First_Set'],
       },
@@ -1867,6 +1882,7 @@ export const songs: Song[] = [
         recorded: '1972-08-04',
         genre: 'Contemporary jazz',
         style: 'Guitar–bass duo (live)',
+        live: true,
         sources: [CJS('i-ll-remember-april')],
       },
     ],
@@ -2009,6 +2025,7 @@ export const songs: Song[] = [
         originalRelease: 'Blue Note BLP 4070, Up at Minton’s Vol. 2',
         genre: 'Hard bop',
         style: 'Hard bop, live club recording',
+        live: true,
         note: 'Live at Minton’s Playhouse, February 23, 1961.',
         sources: ['https://www.jazzdisco.org/stanley-turrentine/discography/'],
       },
@@ -2042,6 +2059,7 @@ export const songs: Song[] = [
         originalRelease: 'Atlantic LP 1450, 1966',
         genre: 'Mainstream jazz',
         style: 'Live piano trio',
+        live: true,
         note: 'Recorded live October 22-31, 1965; a separate session from the 1960 Columbia studio take.',
         sources: ['https://www.jazzdisco.org/mose-allison/discography/'],
       },

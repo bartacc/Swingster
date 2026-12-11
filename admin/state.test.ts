@@ -29,6 +29,7 @@ describe('dashboard state', () => {
       count: '',
       orig: '',
       showAllSongs: false,
+      live: false,
     });
   });
 

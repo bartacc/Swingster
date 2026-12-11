@@ -39,7 +39,7 @@ export function fixtureSongs(): Song[] {
           note: 'The original.',
           sources: ['https://en.wikipedia.org/wiki/Alpha', 'https://adp.library.ucsb.edu/x', 'https://www.classicjazzstandards.com/y', 'https://example.org/z'],
         }),
-        rec({ id: 'alpha-blakey', performer: 'Art Blakey’s Jazz Messengers', recorded: '1958-10-30', genre: 'Hard bop', style: 'Hard bop (live)' }),
+        rec({ id: 'alpha-blakey', performer: 'Art Blakey’s Jazz Messengers', recorded: '1958-10-30', genre: 'Hard bop', style: 'Hard bop (live)', live: true }),
         rec({ id: 'alpha-unmatched', performer: 'Nobody Found', recorded: '1962', genre: 'Cool jazz', spotifyId: '' }),
       ],
     },

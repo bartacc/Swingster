@@ -218,6 +218,7 @@ export const songs: Song[] = [
         originalRelease: 'Pablo 2310 806 The Tenor Giants Featuring Oscar Peterson, 1975',
         genre: 'Mainstream jazz',
         style: 'Live tenor duel with the Oscar Peterson trio',
+        live: true,
         note: 'Wikipedia: recorded October 10-16, 1975; each track was taken from a different city (live). Personnel is the usual Peterson trio of that tour; check against the album if needed; Live recording; the Spotify track title names the city; Spotify 2:49.',
         sources: ['https://en.wikipedia.org/wiki/The_Tenor_Giants_Featuring_Oscar_Peterson'],
       },
@@ -305,6 +306,7 @@ export const songs: Song[] = [
         location: 'Storyville, Boston',
         genre: 'Cool jazz',
         style: 'Cool jazz (live)',
+        live: true,
         sources: [CJS('everything-happens-to-me')],
       },
       {
@@ -373,6 +375,7 @@ export const songs: Song[] = [
         originalRelease: 'Bloomington (Columbia)',
         genre: 'Contemporary jazz',
         style: 'Contemporary (live)',
+        live: true,
         sources: [CJS('everything-happens-to-me')],
       },
       {
@@ -504,6 +507,7 @@ export const songs: Song[] = [
         originalRelease: 'Waltz for Debby (Riverside)',
         genre: 'Modal & post-bop',
         style: 'Modern piano trio (live)',
+        live: true,
         sources: [CJS('my-foolish-heart')],
       },
       {
@@ -563,6 +567,7 @@ export const songs: Song[] = [
         originalRelease: 'Live in Chicago (Blue Note)',
         genre: 'Vocal jazz',
         style: 'Contemporary vocal (live)',
+        live: true,
         note: 'CJS gives July 1999; JazzStandards.com says 2000.',
         sources: [CJS('my-foolish-heart')],
       },
@@ -1035,6 +1040,7 @@ export const songs: Song[] = [
         location: 'Newport Jazz Festival',
         genre: 'Early jazz',
         style: 'Traditional / Dixieland (live)',
+        live: true,
         sources: [CJS('undecided-1')],
       },
       {
@@ -1046,6 +1052,7 @@ export const songs: Song[] = [
         originalRelease: 'Prestige',
         genre: 'Soul jazz',
         style: 'Soul jazz / organ (live)',
+        live: true,
         sources: [CJS('undecided-1')],
       },
       {
@@ -1558,6 +1565,7 @@ export const songs: Song[] = [
         originalRelease: 'Night and the City (Verve)',
         genre: 'Contemporary jazz',
         style: 'Contemporary duo (live)',
+        live: true,
         sources: [CJS('very-thought-of-you-1')],
       },
       {
@@ -1692,6 +1700,7 @@ export const songs: Song[] = [
         originalRelease: 'The Great American Songbook (Atlantic)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz (live)',
+        live: true,
         sources: [CJS('i-thought-about-you')],
       },
       {
@@ -1704,6 +1713,7 @@ export const songs: Song[] = [
         originalRelease: 'I Thought About You (Verve)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz (live)',
+        live: true,
         sources: [CJS('i-thought-about-you')],
       },
       {
@@ -2015,6 +2025,7 @@ export const songs: Song[] = [
         originalRelease: 'Ella in Berlin (Verve)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz (live)',
+        live: true,
         sources: [WIKI('Ella_in_Berlin:_Mack_the_Knife')],
       },
       {

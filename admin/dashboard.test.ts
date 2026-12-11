@@ -116,6 +116,33 @@ describe('tabs', () => {
   });
 });
 
+describe('live recordings only', () => {
+  it('counts every playable recording until the switch is on', async () => {
+    await load();
+    expect($<HTMLInputElement>('#live-only')!.checked).toBe(false);
+    expect(text('.foot')).not.toContain('Live recordings only.');
+  });
+
+  it('counts live recordings only on every tab when the URL asks for it', async () => {
+    await load('?live=1');
+    expect($<HTMLInputElement>('#live-only')!.checked).toBe(true);
+    expect(text('.foot')).toContain('Live recordings only.');
+    expect(text('.card')).toBe('1songs with recordingsof the 4 in the catalog');
+    open('#song-list details[data-id="alpha"]');
+    expect(text('#song-list details[data-id="alpha"] .recs')).toContain('live');
+  });
+
+  it('reloads with the switch kept in the URL', async () => {
+    const reload = vi.fn();
+    vi.stubGlobal('location', Object.assign(new URL(location.href), { reload }));
+    await load();
+    const box = $<HTMLInputElement>('#live-only')!;
+    box.checked = true;
+    box.dispatchEvent(new Event('change'));
+    expect(reload).toHaveBeenCalled();
+  });
+});
+
 describe('Songs tab', () => {
   it('sums up the catalog on cards', async () => {
     await load();
@@ -238,7 +265,7 @@ describe('Songs tab', () => {
     expect(alpha.querySelector('figcaption')!.textContent).toBe('2 recordings by decade recorded');
     expect([...alpha.querySelectorAll('.recs li')].map((li) => li.textContent!.replace(/\s+/g, ' ').trim())).toEqual([
       '1930 Count Basie and His Orchestra first recording Swing · Spotify',
-      '1958 Art Blakey’s Jazz Messengers Hard bop · Spotify',
+      '1958 Art Blakey’s Jazz Messengers live Hard bop · Spotify',
     ]);
     expect(alpha.querySelector('.small a')!.textContent).toBe('JazzStandards.com page');
     // Filled once.

@@ -1,0 +1,15 @@
+# key | album title | artist | earliest plausible year
+A01 | The Greatest Jazz Concert Ever | Charlie Parker | 1973
+A02 | Live at the Sands (Before Frank) | Count Basie | 1998
+A03 | Live at Mister Kelly's | Ella Fitzgerald | 2007
+A04 | Ellington at Newport 1956 | Duke Ellington | 1956
+A05 | Count Basie at Newport | Count Basie | 1957
+A06 | The Famous 1938 Carnegie Hall Jazz Concert | Benny Goodman | 1950
+A07 | Miles & Monk at Newport | Miles Davis | 1964
+A08 | At Newport | Ella Fitzgerald | 1958
+A09 | Nina Simone at Newport | Nina Simone | 1960
+A10 | At Newport 1960 | Muddy Waters | 1960
+A11 | Dizzy Gillespie at Newport | Dizzy Gillespie | 1957
+A12 | Newport '63 | John Coltrane | 1993
+A13 | Newport 1958 | Dave Brubeck | 1958
+A14 | At Newport | Coleman Hawkins | 1957

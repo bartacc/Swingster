@@ -134,6 +134,7 @@ export const songs: Song[] = [
         originalRelease: 'Atlantic LP 1385 (European Concert)',
         genre: 'Cool jazz',
         style: 'Chamber jazz, live',
+        live: true,
         note: 'Opens the quartet’s live album from its 1960 Swedish tour.',
         sources: [
           'https://en.wikipedia.org/wiki/European_Concert',
@@ -179,6 +180,7 @@ export const songs: Song[] = [
         originalRelease: 'Fantasy (Montreux III)',
         genre: 'Modal & post-bop',
         style: 'Piano duo, live',
+        live: true,
         note: 'Live duo reading of Lewis’s tune from the Montreux festival.',
         sources: [
           'https://en.wikipedia.org/wiki/Montreux_III',
@@ -194,6 +196,7 @@ export const songs: Song[] = [
         originalRelease: 'Atlantic SD 2-909 (The Last Concert)',
         genre: 'Cool jazz',
         style: 'Chamber jazz, live',
+        live: true,
         note: 'From the Lincoln Center concert billed as the quartet’s last.',
         sources: [
           'https://www.jazzdisco.org/the-modern-jazz-quartet/discography/',
@@ -398,6 +401,7 @@ export const songs: Song[] = [
         originalRelease: 'Pablo 2310 806 The Tenor Giants Featuring Oscar Peterson, 1975',
         genre: 'Mainstream jazz',
         style: 'Live tenor duel with the Oscar Peterson trio',
+        live: true,
         note: 'Wikipedia: recorded October 10-16, 1975; each track was taken from a different city (live). Personnel is the usual Peterson trio of that tour; check against the album if needed; Live recording; the Spotify track title names the city; Spotify 9:03.',
         sources: ['https://en.wikipedia.org/wiki/The_Tenor_Giants_Featuring_Oscar_Peterson'],
       },
@@ -674,6 +678,7 @@ export const songs: Song[] = [
         originalRelease: 'Columbia/Legacy CD reissue of Jazz: Red Hot and Cool (bonus track, 2001)',
         genre: 'Cool jazz',
         style: 'Cool jazz, live',
+        live: true,
         note: 'Recorded live at Basin Street but left off the 1955 LP; it first came out as a CD bonus track.',
         sources: [
           'https://raggywaltz.com/2019/10/30/1955-dave-brubeck-quartet-discography/',
@@ -733,6 +738,7 @@ export const songs: Song[] = [
         originalRelease: 'Live at 30th Street (LP, 1962)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz, live in the studio',
+        live: true,
         sources: [
           'https://musicfactsdb.com/Recording/Index/25668077',
         ],
@@ -836,6 +842,7 @@ export const songs: Song[] = [
         originalRelease: 'Columbia (Jazz Goes to College)',
         genre: 'Cool jazz',
         style: 'Cool jazz, live',
+        live: true,
         note: 'Recorded at the University of Michigan for the 1954 campus-concert album; Wikipedia says the date of this track is unknown, so only the year is given.',
         sources: [
           'https://en.wikipedia.org/wiki/Jazz_Goes_to_College',
@@ -974,6 +981,7 @@ export const songs: Song[] = [
         originalRelease: 'Mainstream (Live in Japan)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz, live',
+        live: true,
         sources: [
           'https://en.wikipedia.org/wiki/Live_in_Japan_(Sarah_Vaughan_album)',
         ],
@@ -1342,6 +1350,7 @@ export const songs: Song[] = [
         originalRelease: 'Debut DEP 37 (Bird at St. Nick’s, 1958)',
         genre: 'Bebop',
         style: 'Bebop quintet, live',
+        live: true,
         note: 'A live date at St. Nicholas Arena, first issued by Debut in 1958.',
         sources: [
           'https://www.jazzdisco.org/charlie-parker/discography/',
@@ -1373,6 +1382,7 @@ export const songs: Song[] = [
         originalRelease: 'Blue Note (A Night at Birdland)',
         genre: 'Hard bop',
         style: 'Hard bop quintet, live',
+        live: true,
         note: 'From the February 1954 Birdland night with Clifford Brown and Lou Donaldson.',
         sources: [
           'https://en.wikipedia.org/wiki/A_Night_at_Birdland_Vol._2',
@@ -1427,6 +1437,7 @@ export const songs: Song[] = [
         originalRelease: 'Verve (The London House Sessions, 1996)',
         genre: 'Mainstream jazz',
         style: 'Piano trio, live',
+        live: true,
         note: 'A ten-minute club performance from the run taped between July 27 and August 6, 1961; Spotify has it from the 1996 box set.',
         sources: [
           'https://en.wikipedia.org/wiki/The_London_House_Sessions',
@@ -1457,6 +1468,7 @@ export const songs: Song[] = [
         originalRelease: 'Atlantic SD 2-909 (The Last Concert)',
         genre: 'Cool jazz',
         style: 'Chamber jazz, live',
+        live: true,
         sources: [
           'https://www.jazzdisco.org/the-modern-jazz-quartet/discography/',
           'https://en.wikipedia.org/wiki/The_Complete_Last_Concert',
@@ -1472,6 +1484,7 @@ export const songs: Song[] = [
         originalRelease: 'Timeless SJP 153, 1982',
         genre: 'Hard bop',
         style: 'Live-in-concert bop quartet',
+        live: true,
         note: 'Spotify reissue of Forgotten Man (2008).',
         sources: ['https://www.jazzdisco.org/lou-donaldson/discography/'],
       },
@@ -1573,6 +1586,7 @@ export const songs: Song[] = [
         originalRelease: 'Verve (Count Basie at Newport)',
         genre: 'Swing',
         style: 'Big band, live',
+        live: true,
         note: 'Young rejoins his old band for his tune at the Newport Jazz Festival, eighteen years after the first recording.',
         sources: [
           'https://en.wikipedia.org/wiki/Count_Basie_at_Newport',
@@ -1642,6 +1656,7 @@ export const songs: Song[] = [
         originalRelease: 'Storyville (Recorded Live at E.J.’s, 2003)',
         genre: 'Mainstream jazz',
         style: 'Tenor quartet, live',
+        live: true,
         note: 'A club set first released in 2003; local tenor player Rick Bell sits in on the closing numbers, this one among them.',
         sources: [
           'https://storyvillerecords.com/?p=54',
@@ -1804,6 +1819,7 @@ export const songs: Song[] = [
         originalRelease: 'Contemporary (At the Manne-Hole)',
         genre: 'Hard bop',
         style: 'West Coast hard bop, live',
+        live: true,
         note: 'Live at Manne’s Hollywood club.',
         sources: [
           'https://www.classicjazzstandards.com/songs/ev-ry-time-we-say-goodbye/',

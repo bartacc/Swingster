@@ -192,6 +192,13 @@ describe('Session', () => {
     expect(new Session().isYearFiltered).toBe(false);
   });
 
+  it('reads live-only as off when storage cannot be read', () => {
+    vi.spyOn(Storage.prototype, 'getItem').mockImplementation(() => {
+      throw new Error('denied');
+    });
+    expect(new Session().liveOnly).toBe(false);
+  });
+
   it('keeps working when storage throws', () => {
     vi.spyOn(Storage.prototype, 'setItem').mockImplementation(() => {
       throw new Error('quota');
@@ -200,6 +207,8 @@ describe('Session', () => {
     expect(() => s.markPlayed('alpha-basie')).not.toThrow();
     expect(() => s.setGenreSelected('Swing', false)).not.toThrow();
     expect(() => s.setYearRange(1930, 1940)).not.toThrow();
+    expect(() => s.setLiveOnly(true)).not.toThrow();
+    s.setLiveOnly(false);
     expect(s.playedCount).toBe(1);
     expect(() => s.markUnplayable('alpha-basie')).not.toThrow();
     expect(s.playedCount).toBe(0);
@@ -218,6 +227,24 @@ describe('Session', () => {
     expect(new Session().isGenreSelected('Swing')).toBe(true);
     // Genres added later are on by default.
     expect(s.isGenreSelected('Latin jazz')).toBe(true);
+  });
+
+  it('plays live recordings only when asked, and remembers it across sessions', () => {
+    const s = new Session();
+    expect(s.liveOnly).toBe(false);
+    expect(s.matches(recording('alpha-basie'))).toBe(true);
+    s.setLiveOnly(true);
+    expect(s.matches(recording('alpha-basie'))).toBe(false);
+    expect(s.matches(recording('alpha-blakey'))).toBe(true);
+    expect(s.inLiveFilter(recording('alpha-basie'))).toBe(false);
+    expect(s.totalCount).toBe(1);
+    expect(s.selectedSongCount).toBe(1);
+    expect(localStorage.getItem('swingster.liveOnly')).toBe('1');
+    expect(new Session().liveOnly).toBe(true);
+    s.setLiveOnly(false);
+    expect(localStorage.getItem('swingster.liveOnly')).toBeNull();
+    expect(new Session().liveOnly).toBe(false);
+    expect(s.totalCount).toBe(5);
   });
 
   it('never matches an unplayable recording', () => {

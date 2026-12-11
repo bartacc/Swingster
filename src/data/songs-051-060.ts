@@ -186,6 +186,7 @@ export const songs: Song[] = [
         originalRelease: 'Blue Note BLP 4070, Up at Minton’s Vol. 2',
         genre: 'Hard bop',
         style: 'Hard bop, live club recording',
+        live: true,
         note: 'Live at Minton’s Playhouse, February 23, 1961.',
         sources: ['https://www.jazzdisco.org/stanley-turrentine/discography/'],
       },
@@ -211,6 +212,7 @@ export const songs: Song[] = [
         originalRelease: 'Full House (Riverside)',
         genre: 'Hard bop',
         style: 'Hard bop (live)',
+        live: true,
         sources: [CJS('come-rain-or-come-shine'), wiki('Full_House_(Wes_Montgomery_album)').url],
       },
       {
@@ -370,6 +372,7 @@ export const songs: Song[] = [
         originalRelease: 'Argo',
         genre: 'Mainstream jazz',
         style: 'Piano trio (live)',
+        live: true,
         sources: [CJS('there-is-no-greater-love')],
       },
       {
@@ -432,6 +435,7 @@ export const songs: Song[] = [
         originalRelease: '"Four" & More (Columbia)',
         genre: 'Modal & post-bop',
         style: 'Post-bop (live)',
+        live: true,
         sources: [CJS('there-is-no-greater-love'), WIKI('Four_%26_More')],
       },
       {
@@ -456,6 +460,7 @@ export const songs: Song[] = [
         originalRelease: 'People Time (Verve)',
         genre: 'Mainstream jazz',
         style: 'Duo (live)',
+        live: true,
         note: 'Recorded in the last weeks of Getz’s life, during a four-night run in Copenhagen.',
         sources: [CJS('there-is-no-greater-love'), WIKI('People_Time')],
       },
@@ -594,6 +599,7 @@ export const songs: Song[] = [
         originalRelease: 'Night and the City (Verve)',
         genre: 'Mainstream jazz',
         style: 'Duo (live)',
+        live: true,
         sources: [WIKI('Night_and_the_City_(album)')],
       },
       {
@@ -767,6 +773,7 @@ export const songs: Song[] = [
         originalRelease: 'Ahmad Jamal at the Pershing: But Not for Me (Argo)',
         genre: 'Mainstream jazz',
         style: 'Piano trio (live)',
+        live: true,
         sources: [CJS('but-not-for-me')],
       },
       {
@@ -1088,6 +1095,7 @@ export const songs: Song[] = [
         originalRelease: 'The Wildest Show at Tahoe (Capitol T-908), 1957',
         genre: 'Jump blues',
         style: 'Live medley with Exactly Like You, Lake Tahoe stage show',
+        live: true,
         note: 'Recorded live in 1957 (Spotify titles some tracks ’Live at Tahoe 1957’); no session date found. Dated by the LP’s release, 1957-11-01 per Spotify (MusicBrainz says 1958). Medley with Exactly Like You (rank 113).',
         sources: ['https://musicbrainz.org/release/df53df20-4810-45e3-b187-25f787c73e8f'],
       },
@@ -1401,6 +1409,7 @@ export const songs: Song[] = [
         originalRelease: 'Concord Jazz CJ-303, 1986',
         genre: 'Mainstream jazz',
         style: 'Piano trio plus tenor sax, live at the Blue Note',
+        live: true,
         note: 'Recorded live Nov-Dec 1985 per jazzdisco (exact night not given); 5:42.',
         sources: ['https://www.jazzdisco.org/stanley-turrentine/discography/'],
       },
@@ -1606,6 +1615,7 @@ export const songs: Song[] = [
         originalRelease: 'I Thought About You (Verve)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz (live)',
+        live: true,
         sources: [CJS('love-is-here-to-stay'), WIKI('I_Thought_About_You_(Shirley_Horn_album)')],
       },
       {
@@ -1690,6 +1700,7 @@ export const songs: Song[] = [
         originalRelease: 'Jazz at Oberlin (Fantasy)',
         genre: 'Cool jazz',
         style: 'Cool jazz (live)',
+        live: true,
         sources: [CJS('perdido'), WIKI('Jazz_at_Oberlin')],
       },
       {
@@ -1702,6 +1713,7 @@ export const songs: Song[] = [
         originalRelease: 'Jazz at Massey Hall (Debut)',
         genre: 'Bebop',
         style: 'Bebop (live)',
+        live: true,
         sources: [CJS('perdido'), WIKI('Jazz_at_Massey_Hall')],
       },
       {
@@ -1713,6 +1725,7 @@ export const songs: Song[] = [
         originalRelease: 'Document DOCD-1017 (1999 first issue of the private party recordings)',
         genre: 'Mainstream jazz',
         style: 'Solo boogie-woogie/swing piano, live at private parties (Circus Lounge, Forest Park Hotel, St. Louis)',
+        live: true,
         note: 'Live party recording from the two 1954 parties (30 July and 1 August); the single-track date is not documented, so recorded is 1954. Length 2:22; short, rough-sounding performance.',
         sources: ['https://thedocumentrecordsstore.com/product/docd-1017/', 'https://musicbrainz.org/artist/017869f9-5103-409d-b6e5-917c0433c68c'],
       },
@@ -1821,6 +1834,7 @@ export const songs: Song[] = [
         originalRelease: 'Seven, Come Eleven (Concord)',
         genre: 'Mainstream jazz',
         style: 'Guitar duo with rhythm (live)',
+        live: true,
         sources: [CJS('perdido'), WIKI('Seven,_Come_Eleven')],
       },
       {
@@ -2172,6 +2186,7 @@ export const songs: Song[] = [
         originalRelease: 'Live! In Chicago',
         genre: 'Soul jazz',
         style: 'Soul jazz, live',
+        live: true,
         note: 'jazzdisco session date Spotify: Live! In Chicago (2000), 4:21.',
         sources: ['https://www.jazzdisco.org/gene-ammons/discography/'],
       },

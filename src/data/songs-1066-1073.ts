@@ -551,6 +551,7 @@ export const songs: Song[] = [
         originalRelease: 'Decca, The California Concerts (LP set), 1955',
         genre: 'Mainstream jazz',
         style: 'Dixieland-swing live',
+        live: true,
         note: 'Live at the Crescendo Club, Los Angeles. From The California Concerts; 2:55.',
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000316289'],
       },

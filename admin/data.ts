@@ -1,11 +1,12 @@
 // Catalog data the dashboard's views share: every playable recording, per-song summaries and year buckets.
 
-import { isPlayable, recordingYear, songs, type Recording, type Song } from '../src/catalog.ts';
+import { recordingYear, songs, type Recording, type Song } from '../src/catalog.ts';
 import { recordingBars, type Bar, type SongRecording } from './charts.ts';
+import { inScope } from './scope.ts';
 import type { Bucket } from './state.ts';
 
-/** Every playable recording in the catalog, with its song. */
-export const allPlayable: SongRecording[] = songs.flatMap((song) => song.recordings.filter(isPlayable).map((recording) => ({ song, recording })));
+/** Every playable recording in the catalog (live ones only when the live switch is on), with its song. */
+export const allPlayable: SongRecording[] = songs.flatMap((song) => song.recordings.filter(inScope).map((recording) => ({ song, recording })));
 
 const years = allPlayable.map(({ recording }) => recordingYear(recording));
 export const minYear = Math.min(...years);
@@ -47,7 +48,7 @@ export interface SongInfo {
 }
 
 export const songInfos: SongInfo[] = songs.map((song) => {
-  const recordings = song.recordings.filter(isPlayable).sort((a, b) => a.recorded.localeCompare(b.recorded));
+  const recordings = song.recordings.filter(inScope).sort((a, b) => a.recorded.localeCompare(b.recorded));
   const orig: OrigStatus = recordings.some((r) => r.isFirstRecording) ? 'spotify' : song.firstRecording ? 'missing' : 'unknown';
   const ys = recordings.map(recordingYear);
   return { song, recordings, orig, first: ys.length ? Math.min(...ys) : undefined, last: ys.length ? Math.max(...ys) : undefined };

@@ -263,6 +263,7 @@ export const songs: Song[] = [
         originalRelease: 'Future Sound, Go Go Swing Live, 1986',
         genre: 'Other',
         style: 'Go-go',
+        live: true,
         note: 'Live. No session date found; original release 1986. From Go Go Swing (Live); 8:54.',
         sources: ['https://en.wikipedia.org/wiki/Go_Go_Swing_Live'],
       },

@@ -417,6 +417,7 @@ export const songs: Song[] = [
         originalRelease: 'Columbia (UK LP), 4 Dec 1964',
         genre: 'Other',
         style: 'British blues-rock (live)',
+        live: true,
         note: 'Live at the Marquee Club, London. From Five Live Yardbirds; 5:04.',
         sources: ['https://en.wikipedia.org/wiki/Five_Live_Yardbirds'],
       },

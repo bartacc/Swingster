@@ -231,6 +231,7 @@ export const songs: Song[] = [
         location: 'Sugar Hill, San Francisco',
         genre: 'Other',
         style: 'Folk blues (live)',
+        live: true,
         note: 'Date from an AllMusic search snippet; the page itself was not read.',
         sources: [
           'https://www.allmusic.com/album/backwater-blues-mw0000243849',

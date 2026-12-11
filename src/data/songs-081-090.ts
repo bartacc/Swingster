@@ -121,6 +121,7 @@ export const songs: Song[] = [
         originalRelease: 'At Storyville (Roost)',
         genre: 'Cool jazz',
         style: 'Cool jazz (live)',
+        live: true,
         sources: [CJS('pennies-from-heaven')],
       },
       {
@@ -204,6 +205,7 @@ export const songs: Song[] = [
         originalRelease: 'On the Town (Verve)',
         genre: 'Swing',
         style: 'Swing piano trio (live)',
+        live: true,
         sources: [CJS('pennies-from-heaven'), JS('penniesfromheaven')],
       },
       {
@@ -252,6 +254,7 @@ export const songs: Song[] = [
         originalRelease: 'At Carnegie Hall (Columbia, 1963)',
         genre: 'Cool jazz',
         style: 'Cool jazz (live)',
+        live: true,
         sources: [CJS('pennies-from-heaven'), JS('penniesfromheaven')],
       },
       {
@@ -314,6 +317,7 @@ export const songs: Song[] = [
         originalRelease: 'A Night With the Jukes, 2020',
         genre: 'Swing (modern)',
         style: 'Lindy-hop dance band, early/New Orleans jazz to 1930s swing (live)',
+        live: true,
         note: 'Live album; no recording date found. MB lists first release as 2020 (re-release 2021-09-01).',
         sources: ['https://musicbrainz.org/release/75733efa-1009-4867-bd7a-b81ad647d597', 'https://musicbrainz.org/release/0fa79f99-aa94-4ba4-ae62-f25f42a11af7'],
       },
@@ -495,6 +499,7 @@ export const songs: Song[] = [
         originalRelease: 'Ugetsu (Riverside)',
         genre: 'Hard bop',
         style: 'Hard bop (live)',
+        live: true,
         sources: [CJS('i-didn-t-know-what-time-it-was'), JS('ididntknowwhattimeitwas')],
       },
       {
@@ -1004,6 +1009,7 @@ export const songs: Song[] = [
         originalRelease: 'Blue Note 45-1704',
         genre: 'Soul jazz',
         style: 'Organ soul jazz (live)',
+        live: true,
         sources: ['https://www.jazzdisco.org/jimmy-smith/discography/'],
       },
       {
@@ -1158,6 +1164,7 @@ export const songs: Song[] = [
         originalRelease: 'Concert by the Sea (Columbia)',
         genre: 'Mainstream jazz',
         style: 'Swing piano trio (live)',
+        live: true,
         sources: [CJS('they-can-t-take-that-away-from-me')],
       },
       {
@@ -1326,6 +1333,7 @@ export const songs: Song[] = [
         originalRelease: 'At the Jazz Workshop (Riverside)',
         genre: 'Bebop',
         style: 'Bebop piano trio (live)',
+        live: true,
         note: 'The Spotify track lists the live sets as May 15 and 16, 1960.',
         sources: [CJS('star-eyes')],
       },
@@ -1385,6 +1393,7 @@ export const songs: Song[] = [
         originalRelease: 'Timeless SJP 202, 1986',
         genre: 'Hard bop',
         style: 'Live bop quartet',
+        live: true,
         note: 'Live.',
         sources: ['https://www.jazzdisco.org/lou-donaldson/discography/'],
       },
@@ -1634,6 +1643,7 @@ export const songs: Song[] = [
         originalRelease: 'At the Café Bohemia, Vol. 1 (Blue Note)',
         genre: 'Hard bop',
         style: 'Hard bop (live)',
+        live: true,
         sources: [CJS('alone-together')],
       },
       {
@@ -1703,6 +1713,7 @@ export const songs: Song[] = [
         originalRelease: 'Alone Together (Milestone)',
         genre: 'Mainstream jazz',
         style: 'Guitar and bass duo (live)',
+        live: true,
         sources: [CJS('alone-together')],
       },
       {
@@ -1715,6 +1726,7 @@ export const songs: Song[] = [
         originalRelease: 'Uptown (LP, 1984, as Live at Fat Tuesdays)',
         genre: 'Hard bop',
         style: 'Live quintet',
+        live: true,
         note: 'Recorded live over two nights at the New York club; the 1990 CD gave the album its Conjuration title.',
         sources: [CJS('alone-together'), WIKI('Conjuration:_Fat_Tuesday%27s_Session')],
       },
@@ -1728,6 +1740,7 @@ export const songs: Song[] = [
         originalRelease: 'Candid CCD79705 Skylark, 1995',
         genre: 'Mainstream jazz',
         style: 'Live piano trio',
+        live: true,
         note: 'Live at Birdland; jazzdisco gives the session as November 22 and 23, 1991, without a per-track day; Spotify 10:56.',
         sources: ['https://www.jazzdisco.org/shirley-scott/discography/'],
       },
@@ -1814,6 +1827,7 @@ export const songs: Song[] = [
         originalRelease: 'Decca (LP, 1951)',
         genre: 'Early jazz',
         style: 'Live New Orleans revival',
+        live: true,
         note: 'Played live in Pasadena by the All Stars with Earl Hines, issued as two sides of a concert LP.',
         sources: [CJS('just-you-just-me'), WIKI('Satchmo_at_Pasadena')],
       },

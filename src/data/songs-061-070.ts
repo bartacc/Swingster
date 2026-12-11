@@ -186,6 +186,7 @@ export const songs: Song[] = [
         originalRelease: 'I Thought About You (Verve, live)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz (live)',
+        live: true,
         sources: [CJS('i-got-it-bad-and-that-ain-t-good')],
       },
       {
@@ -379,6 +380,7 @@ export const songs: Song[] = [
         originalRelease: 'Candid CCD79705 Skylark, 1995',
         genre: 'Mainstream jazz',
         style: 'Live piano trio',
+        live: true,
         note: 'Live at Birdland; jazzdisco gives the session as November 22 and 23, 1991, without a per-track day; Spotify 8:21.',
         sources: ['https://www.jazzdisco.org/shirley-scott/discography/'],
       },
@@ -546,6 +548,7 @@ export const songs: Song[] = [
         originalRelease: 'La Scala (ECM, live)',
         genre: 'Contemporary jazz',
         style: 'Solo piano (live)',
+        live: true,
         sources: [CJS('over-the-rainbow')],
       },
       {
@@ -833,6 +836,7 @@ export const songs: Song[] = [
         originalRelease: 'A Night at Birdland, Vol. 2 (Blue Note)',
         genre: 'Hard bop',
         style: 'Hard bop (live)',
+        live: true,
         sources: [CJS('if-i-had-you')],
       },
       {
@@ -1360,6 +1364,7 @@ export const songs: Song[] = [
         originalRelease: 'Pablo 2310 806 The Tenor Giants Featuring Oscar Peterson, 1975',
         genre: 'Mainstream jazz',
         style: 'Live tenor duel with the Oscar Peterson trio',
+        live: true,
         note: 'Wikipedia: recorded October 10-16, 1975; each track was taken from a different city (live). Personnel is the usual Peterson trio of that tour; check against the album if needed; Live recording; the Spotify track title names the city; Spotify 7:30.',
         sources: ['https://en.wikipedia.org/wiki/The_Tenor_Giants_Featuring_Oscar_Peterson'],
       },

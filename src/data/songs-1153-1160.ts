@@ -86,6 +86,7 @@ export const songs: Song[] = [
         originalRelease: 'The Great Paris Concert, Atlantic, 1973',
         genre: 'Swing',
         style: 'Big-band swing (live)',
+        live: true,
         note: 'Live at the Olympia, Paris, February 1963. From The Great Paris Concert; 3:21.',
         sources: ['https://en.wikipedia.org/wiki/The_Great_Paris_Concert'],
       },
