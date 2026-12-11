@@ -437,3 +437,31 @@ kbd { font: 600 10px/1 Inter, sans-serif; border: 1px solid currentColor; border
   .modal .big, .modal .more { justify-content: center; }
 }
 @media (prefers-reduced-motion: reduce) { .disc, .disc-icon, .wall { animation: none; } .modal-wrap, .modal, .wall-item .sleeve { transition: none; } }
+
+/* ---------- your own Spotify app ---------- */
+.app-setup .guide { display: grid; gap: 10px; padding-left: 22px; margin: 0; }
+.app-setup .guide ul { margin: 6px 0; padding-left: 18px; display: grid; gap: 6px; }
+.copy-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 6px; }
+.copy-row code { word-break: break-all; }
+.client-form { width: 100%; max-width: 52ch; display: grid; gap: 8px; text-align: left; }
+.client-form label { font: 700 12px/1 Inter, sans-serif; letter-spacing: 0.2em; text-transform: uppercase; color: var(--c-accent); }
+.client-form input {
+  width: 100%; padding: 12px 14px; border-radius: 10px; border: 1.5px solid var(--line); background: var(--soft);
+  color: inherit; font: 500 15px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.client-form .actions { margin-top: 8px; }
+.app-callout {
+  width: 100%; max-width: 460px; margin-top: 10px; padding: 18px 20px; border-radius: 16px; text-align: left;
+  display: grid; gap: 10px; justify-items: start;
+  border: 2px solid var(--c-accent); background: color-mix(in srgb, var(--c-accent) 14%, transparent);
+}
+.app-callout p { margin: 0; }
+.app-callout-title { display: flex; align-items: center; gap: 10px; font: 400 18px/1.2 'Archivo Black', sans-serif; color: var(--c-accent); }
+.app-callout-badge {
+  flex: none; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%;
+  background: var(--c-accent); color: var(--c-bg); font: 400 16px/1 'Archivo Black', sans-serif;
+}
+.app-callout .more { border-color: var(--c-accent); color: var(--c-accent); }
+.app-callout .more:hover { background: var(--c-accent); color: var(--c-bg); }
+.app-callout.mine { border-width: 1.5px; border-color: var(--line); background: var(--soft); grid-template-columns: 1fr auto; align-items: center; }
+@media (max-width: 560px) { .client-form .actions { flex-direction: column; align-items: stretch; } .client-form .actions > * { justify-content: center; } }

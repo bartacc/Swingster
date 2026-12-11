@@ -75,7 +75,17 @@ const h = vi.hoisted(() => {
     FakeSwing,
     FakeRemote,
     DeviceGoneError,
-    auth: { clientId: true, callbackError: null as string | null, loggedIn: true, scopes: ['user-read-playback-state'], login: vi.fn(), logout: vi.fn() },
+    auth: {
+      clientId: true,
+      builtIn: true,
+      custom: '',
+      callbackError: null as string | null,
+      loggedIn: true,
+      scopes: ['user-read-playback-state'],
+      login: vi.fn(),
+      logout: vi.fn(),
+      setCustomClientId: vi.fn(),
+    },
     widevine: true,
     devices: [] as Device[] | Error,
     mediaActions: {} as { next?: () => void; previous?: () => void },
@@ -86,6 +96,12 @@ const h = vi.hoisted(() => {
 
 vi.mock('./auth', () => ({
   hasClientId: () => h.auth.clientId,
+  hasBuiltInClientId: () => h.auth.builtIn,
+  getCustomClientId: () => h.auth.custom,
+  appSource: () => (h.auth.custom ? 'custom' : h.auth.builtIn ? 'built-in' : 'none'),
+  isValidClientId: (id: string) => /^[0-9a-f]{32}$/i.test(id.trim()),
+  redirectUri: () => 'http://localhost:3000/',
+  setCustomClientId: h.auth.setCustomClientId,
   handleCallback: async () => h.auth.callbackError,
   isLoggedIn: () => h.auth.loggedIn,
   hasScope: (s: string) => h.auth.scopes.includes(s),
@@ -121,6 +137,8 @@ const useCatalog = (change: (songs: Song[]) => void = () => {}) =>
 
 const PALETTE = { dominant: '#102030', vibrant: '#ff3366', vibrant2: '#33ccff', dark: '#050505', light: '#f0f0f0', mono: false };
 const SLEEVE_BG = '#2a2420';
+/** Follows a Spotify refusal while the shared app is in use. */
+const OWN_APP_HINT = ' Not one of the shared app’s five listeners? Use your own Spotify app';
 
 const device = (id: string, name: string, type = 'Speaker', is_active = false): Device => ({
   id,
@@ -190,8 +208,9 @@ beforeEach(() => {
   document.documentElement.className = '';
   localStorage.clear();
   sessionStorage.clear();
-  Object.assign(h.auth, { clientId: true, callbackError: null, loggedIn: true, scopes: ['user-read-playback-state'] });
+  Object.assign(h.auth, { clientId: true, builtIn: true, custom: '', callbackError: null, loggedIn: true, scopes: ['user-read-playback-state'] });
   h.auth.login.mockReset();
+  h.auth.setCustomClientId.mockReset();
   h.auth.logout.mockReset();
   h.widevine = true;
   h.FakeSwing.connectError = null;
@@ -215,19 +234,26 @@ afterEach(() => {
 // ---------- boot ----------
 
 describe('boot', () => {
-  it('explains the setup when the build has no Spotify Client ID', async () => {
-    h.auth.clientId = false;
+  it('asks for your own Spotify app when the build has no Spotify Client ID', async () => {
+    Object.assign(h.auth, { clientId: false, builtIn: false });
     await boot();
     expect(document.title).toBe('Swingster');
     expect(text('h1')).toBe('Almost ready');
-    expect(text('.steps')).toContain('Add the redirect URI http://localhost:3000/');
+    expect($('#app-change')).toBeNull();
+    await click('#own-app');
+    expect(text('h1')).toBe('Your own Spotify app');
+    expect(text('.guide')).toContain('http://localhost:3000/');
+    expect($<HTMLAnchorElement>('a[href="https://developer.spotify.com/documentation/web-api/concepts/apps"]')).not.toBeNull();
+    // Nothing to go back to.
+    expect($('#app-back')).toBeNull();
+    expect($('#use-built-in')).toBeNull();
   });
 
   it('shows a failed login and reloads on Try again', async () => {
     h.auth.callbackError = 'Spotify login was cancelled or failed: access_denied';
     await boot();
     expect(text('h1')).toBe('Hmm.');
-    expect(text('.error')).toBe('Spotify login was cancelled or failed: access_denied');
+    expect(text('.error')).toBe('Spotify login was cancelled or failed: access_denied' + OWN_APP_HINT);
     const reload = vi.fn();
     vi.stubGlobal('location', { ...location, reload });
     await click('#retry');
@@ -260,7 +286,7 @@ describe('boot', () => {
     await boot();
     const onError = h.FakeSwing.last.connect.mock.calls[0][0];
     onError('Spotify Premium is required for in-browser playback.');
-    expect(text('#error')).toBe('Spotify Premium is required for in-browser playback.');
+    expect(text('#error')).toBe('Spotify Premium is required for in-browser playback.' + OWN_APP_HINT);
     expect($('#error')!.hidden).toBe(false);
   });
 
@@ -326,7 +352,7 @@ describe('device screen', () => {
   it('shows why the device list failed', async () => {
     h.devices = new Error('Spotify refused the device list. Log out and connect Spotify again.');
     await boot();
-    expect(text('#error')).toBe('Spotify refused the device list. Log out and connect Spotify again.');
+    expect(text('#error')).toBe('Spotify refused the device list. Log out and connect Spotify again.' + OWN_APP_HINT);
     expect($('#error')!.hidden).toBe(false);
   });
 
@@ -648,7 +674,7 @@ describe('playing a tune', () => {
     await boot();
     h.FakeSwing.last.playResults = [new Error('Spotify refused playback (Premium account required).')];
     await click('#start');
-    expect(text('#error')).toBe('Spotify refused playback (Premium account required).');
+    expect(text('#error')).toBe('Spotify refused playback (Premium account required).' + OWN_APP_HINT);
     expect($('#error-device')).toBeNull();
   });
 
@@ -1234,5 +1260,89 @@ describe('dev previews', () => {
     localStorage.setItem('swingster.excludedGenres', JSON.stringify(['Swing', 'Bebop', 'Hard bop', 'Early jazz']));
     await boot('?preview');
     expect(text('h1')).toBe("That's the whole crate.");
+  });
+});
+
+// ---------- your own Spotify app ----------
+
+describe('your own Spotify app', () => {
+  const ID = '0123456789abcdef0123456789ABCDEF';
+
+  it('says the shared app is in use, on the login screen and in the footer', async () => {
+    h.auth.loggedIn = false;
+    await boot();
+    expect(text('.app-callout-title')).toBe('5Only five listeners can log in here');
+    expect(text('.app-callout')).toContain('shared Spotify app lets in only five people');
+    expect(text('#app-which')).toBe('Swingster’s shared Spotify app');
+    await click('#own-app');
+    expect(text('h1')).toBe('Your own Spotify app');
+    expect(text('.lede')).toContain('shared Spotify app');
+  });
+
+  it('says your own app is in use, with the start of its Client ID', async () => {
+    h.auth.custom = ID;
+    await boot();
+    expect(text('#app-which')).toBe('your own Spotify app (012345…)');
+    await click('#app-change');
+    expect(text('.lede')).toBe('Swingster is using your own Spotify app.');
+    expect($<HTMLInputElement>('#client-id')!.value).toBe(ID);
+  });
+
+  it('turns down something that is not a Client ID', async () => {
+    h.auth.loggedIn = false;
+    await boot();
+    await click('#own-app');
+    await click('button[type=submit]');
+    expect(text('#client-error')).toBe('Paste your app’s Client ID first.');
+    $<HTMLInputElement>('#client-id')!.value = 'not-an-id';
+    await click('button[type=submit]');
+    expect(text('#client-error')).toContain('not the Client secret');
+    expect(h.auth.setCustomClientId).not.toHaveBeenCalled();
+    expect(h.auth.login).not.toHaveBeenCalled();
+  });
+
+  it('saves a Client ID and goes straight to the Spotify login', async () => {
+    const swing = await startPlaying();
+    await click('#app-change');
+    $<HTMLInputElement>('#client-id')!.value = `  ${ID} `;
+    await click('button[type=submit]');
+    expect(swing.pause).toHaveBeenCalled();
+    expect(h.auth.setCustomClientId).toHaveBeenCalledWith(ID);
+    expect(h.auth.login).toHaveBeenCalled();
+  });
+
+  it('goes back to the shared app', async () => {
+    h.auth.custom = ID;
+    await boot();
+    await click('#app-change');
+    await click('#use-built-in');
+    expect(h.auth.setCustomClientId).toHaveBeenCalledWith('');
+    expect(h.auth.login).toHaveBeenCalled();
+  });
+
+  it('copies the redirect URI', async () => {
+    const writeText = vi.fn(async () => {});
+    vi.stubGlobal('navigator', { ...navigator, clipboard: { writeText } });
+    h.auth.loggedIn = false;
+    await boot();
+    await click('#own-app');
+    await click('#copy-uri');
+    expect(writeText).toHaveBeenCalledWith('http://localhost:3000/');
+    expect(text('#copy-uri')).toBe('Copied');
+  });
+
+  it('offers your own app when Spotify refuses a listener of the shared app', async () => {
+    h.FakeSwing.connectError = new Error('Spotify authentication failed: Invalid token scopes.');
+    await boot();
+    expect(text('.error')).toContain('Not one of the shared app’s five listeners?');
+    await click('#error-own-app');
+    expect(text('h1')).toBe('Your own Spotify app');
+  });
+
+  it('offers no other app when your own is refused', async () => {
+    h.auth.custom = ID;
+    h.FakeSwing.connectError = new Error('Spotify authentication failed: Invalid token scopes.');
+    await boot();
+    expect($('#error-own-app')).toBeNull();
   });
 });

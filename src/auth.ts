@@ -1,6 +1,9 @@
 // Spotify Authorization Code flow with PKCE: no client secret in the browser.
 
-const CLIENT_ID = __SPOTIFY_CLIENT_ID__;
+/** The Spotify app built into this site. On Spotify's Personal tier it lets in only five listeners besides its owner. */
+const BUILT_IN_CLIENT_ID = __SPOTIFY_CLIENT_ID__;
+/** A visitor's own Spotify app, saved in this browser; it wins over the built-in one. */
+const CUSTOM_CLIENT_KEY = 'swingster.client_id';
 // Spotify sends the user back to the app's own start page (static hosts such as GitHub Pages can't serve a
 // separate /callback route), so the login is recognised by its query parameters rather than its path.
 const APP_URL = `${window.location.origin}${import.meta.env.BASE_URL}`;
@@ -26,7 +29,52 @@ interface StoredToken {
 }
 
 export function hasClientId(): boolean {
-  return CLIENT_ID.length > 0;
+  return clientId().length > 0;
+}
+
+function customClientId(): string {
+  return localStorage.getItem(CUSTOM_CLIENT_KEY) ?? '';
+}
+
+function clientId(): string {
+  return customClientId() || BUILT_IN_CLIENT_ID;
+}
+
+/** Which Spotify app logs in: the visitor's own, the one built into the site, or none at all. */
+export function appSource(): 'custom' | 'built-in' | 'none' {
+  if (customClientId()) return 'custom';
+  return BUILT_IN_CLIENT_ID ? 'built-in' : 'none';
+}
+
+export function hasBuiltInClientId(): boolean {
+  return BUILT_IN_CLIENT_ID.length > 0;
+}
+
+/** The visitor's own app's Client ID, or '' when they use the built-in one. */
+export function getCustomClientId(): string {
+  return customClientId();
+}
+
+/** The address Spotify sends the visitor back to; it must be listed in the app's Redirect URIs. */
+export function redirectUri(): string {
+  return REDIRECT_URI;
+}
+
+/** A Spotify Client ID is 32 hexadecimal characters. */
+export function isValidClientId(id: string): boolean {
+  return /^[0-9a-f]{32}$/i.test(id.trim());
+}
+
+/**
+ * Use the visitor's own Spotify app (or, with '', go back to the built-in one). A login belongs to the app it
+ * was made with, so switching apps logs out.
+ */
+export function setCustomClientId(id: string): void {
+  const next = id.trim();
+  if (next === customClientId()) return;
+  if (next) localStorage.setItem(CUSTOM_CLIENT_KEY, next);
+  else localStorage.removeItem(CUSTOM_CLIENT_KEY);
+  logout();
 }
 
 function randomString(bytes: number): string {
@@ -52,7 +100,7 @@ export async function login(): Promise<void> {
   sessionStorage.setItem(STATE_KEY, state);
   const challenge = base64url(await sha256(verifier));
   const params = new URLSearchParams({
-    client_id: CLIENT_ID,
+    client_id: clientId(),
     response_type: 'code',
     redirect_uri: REDIRECT_URI,
     code_challenge_method: 'S256',
@@ -85,7 +133,7 @@ async function tokenRequest(body: Record<string, string>) {
   const res = await fetch('https://accounts.spotify.com/api/token', {
     method: 'POST',
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-    body: new URLSearchParams({ client_id: CLIENT_ID, ...body }),
+    body: new URLSearchParams({ client_id: clientId(), ...body }),
   });
   if (!res.ok) throw new Error(`Spotify token request failed (${res.status}): ${await res.text()}`);
   return res.json();
