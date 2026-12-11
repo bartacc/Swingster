@@ -16,9 +16,9 @@ Then press **Next tune**. Within a browser session, the same recording never pla
 
 ## Running it
 
-Requirements: Node 20+ and a **Spotify Premium** account. The Web Playback SDK only streams for
-Premium users. The catalog scripts (`npm run tracks:*`) need Node 22.21+. They read `.env` when it exists,
-otherwise the credentials already set in the environment.
+Requirements: Node 26+ (pinned in `.nvmrc`, so `nvm use` picks it) and a **Spotify Premium** account.
+The Web Playback SDK only streams for Premium users. The catalog scripts (`npm run tracks:*`) read `.env`
+when it exists, otherwise the credentials already set in the environment.
 
 1. Create an app at <https://developer.spotify.com/dashboard>, enable **Web Playback SDK** and
    **Web API**, and add the redirect URI `http://127.0.0.1:5173/` (the app's start page). Spotify no longer accepts
@@ -245,7 +245,7 @@ request through `scripts/spotify-throttle.mjs`, shared by all running scripts:
 - access tokens are renewed when they expire (they last an hour);
 - a dropped connection is retried after a minute instead of ending the run;
 - when `HTTPS_PROXY` is set, a script restarts itself with `NODE_USE_ENV_PROXY=1` so Node's `fetch` uses
-  the proxy (Node 22.21+; otherwise `fetch` ignores it);
+  the proxy (otherwise `fetch` ignores it);
 - every track a request returns is cached, so `tracks:verify` asks Spotify only about tracks that no
   search has returned. Set `SPOTIFY_NO_CACHE=1` to check everything live.
 
