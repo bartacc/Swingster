@@ -8,3 +8,6 @@ L122-03 # Bill Evans, Time Remembered: this take is from the 1962 Plaza Sound st
 L136-03 # Tony Bennett & Basie, In Person! (1958): not accepted as a concert in the earlier review
 L137-03 # Tony Bennett, In Person! (1958): as above
 L180-03 # Cab Calloway 1950: MusicBrainz marks the date "unverified source"
+L236-03 # Maynard Ferguson, Newport Suite (1960): recorded at Capitol Studios
+L216-01 # Ella, Wave: Spotify track is on the studio album Ella Abraça Jobim, not the 1975 concert
+L218-02 # Ben Webster & MJQ 1953: year-only date, nothing shows it is a concert

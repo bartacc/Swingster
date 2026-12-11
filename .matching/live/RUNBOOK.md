@@ -32,7 +32,7 @@ never a reissue date; never a doubtful match; stop on DAILY CAP / RATE LIMITED /
    (or add a `KNOWN_OK` reason in `scripts/spotify-tracks.mjs` if the flag is a known credit quirk).
    Commit (`search/`, `matched.jsonl`, `unmatched.tsv`, `src/data`) and push.
 4. Repeat step 2 until the output says DAILY CAP (stop for the day) or ALL QUERY LINES SEARCHED.
-   About 4 chunks a day fit the 800-request cap.
+   About 3–4 chunks a day: Spotify stopped us with QUOTA_EXCEEDED at 718 requests on 2026-12-11, so plan ~700 a day.
 5. Append one line to `tracker.txt` below: date, lines searched, recordings added.
 
 Don't read `mb-live.jsonl`, `enriched.jsonl` or the search outputs in full: they are large. Use grep/wc.
@@ -44,4 +44,4 @@ Stop and report to the user. Next candidates need their approval: the concerts i
 
 ## Tracker
 
-2026-12-11 day 1: code, 636 existing tagged, 64 album recordings; harvest + enrichment done; chunks started.
+2026-12-11 day 1: code, 636 existing tagged, 64 album recordings; MB harvest done (2,327 candidates), dating partly done; 569 of 1,292 dated lines searched, 326 recordings added after review (rejects.txt); Spotify QUOTA_EXCEEDED at 718 requests.
