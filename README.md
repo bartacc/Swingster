@@ -39,7 +39,10 @@ Open <http://127.0.0.1:5173>, click **Connect Spotify**, then **Drop the needle*
 
 Tests: `npm test`. They cover the game (screens, filters, both players, login, cover colours), the admin
 dashboard and checks on the catalog data. Spotify's SDK and Web API are replaced by fakes, and most tests use the
-small fixture catalog in `src/test/fixtures.ts` rather than the real one.
+small fixture catalog in `src/test/fixtures.ts` rather than the real one. Coverage: `npm run test:coverage` prints a
+summary and writes an HTML report to `coverage/index.html`; every pull request runs the tests this way, once, in the
+Unit tests workflow, which fails on a failing test and posts the coverage report as a comment on the PR (updated on
+each push).
 
 Keyboard: `Space` play/pause · `R` reveal · `N` next tune and `I` more about the tune & band (after reveal).
 
