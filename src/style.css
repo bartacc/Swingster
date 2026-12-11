@@ -54,6 +54,8 @@ a { color: var(--c-accent); }
 .center { align-items: center; text-align: center; }
 .display { margin: 0; font: 400 clamp(28px, 5vw, 44px)/1.05 'Special Elite', monospace; }
 .lede { margin: 0; font-size: 17px; opacity: 0.85; max-width: 46ch; }
+/* The start screen's "N recordings left" line keeps two lines' height, so its wording changing doesn't move what's below. */
+#left { min-height: 3em; }
 .fine { margin: 0; font-size: 13px; opacity: 0.7; }
 .steps { text-align: left; max-width: 52ch; }
 code { background: var(--soft); border: 1px solid var(--line); padding: 1px 6px; border-radius: 6px; font-size: 0.9em; }
@@ -79,16 +81,28 @@ code { background: var(--soft); border: 1px solid var(--line); padding: 1px 6px;
 .genre-chip:has(input:focus-visible) { outline: 3px solid var(--c-accent); outline-offset: 2px; }
 .genre-chip.empty { opacity: 0.45; }
 .genre-name { font-weight: 700; }
-.genre-count { font-size: 12px; opacity: 0.8; font-variant-numeric: tabular-nums; }
+.genre-count { font-size: 12px; opacity: 0.8; font-variant-numeric: tabular-nums; display: inline-block; text-align: right; }
+/* Counts shrink as the year range narrows. An invisible copy of the all-years count (the widest it gets)
+   holds each chip at its full width, so the chips never re-wrap and the screen doesn't jump while dragging. */
+.genre-count::after { content: attr(data-max); display: block; height: 0; overflow: hidden; visibility: hidden; }
 
 /* Year range: two range inputs stacked on one track; only their thumbs take pointer events. */
 .years { border: 0; margin: 4px 0; padding: 0; width: 100%; max-width: 420px; }
 .years legend { margin: 0 auto 8px; padding: 0; }
-.year-readout { display: flex; justify-content: center; align-items: baseline; gap: 14px; font: 400 18px/1.2 'Archivo Black', sans-serif; font-variant-numeric: tabular-nums; }
-.year-readout .link-btn { font: 400 13px/1 Inter, sans-serif; }
-.year-slider { position: relative; height: 28px; margin-top: 4px; --from: 0%; --to: 100%; }
+.year-readout { display: flex; justify-content: center; align-items: center; gap: 8px; font: 400 20px/1.2 'Archivo Black', sans-serif; font-variant-numeric: tabular-nums; }
+/* The years read as text with a dotted underline and a small caret; tapping one opens the phone's own picker. */
+.year-pick { position: relative; display: inline-flex; align-items: center; }
+.year-pick::after { content: ''; position: absolute; right: 2px; top: 50%; margin-top: -2px; border: 5px solid transparent; border-top-color: currentColor; border-bottom: 0; opacity: 0.7; pointer-events: none; }
+.year-ends .link-btn { font-size: 13px; opacity: 1; }
+.year-pick select {
+  -webkit-appearance: none; appearance: none; background: none; border: 0; border-bottom: 2px dotted var(--c-accent); border-radius: 0;
+  color: inherit; font: inherit; padding: 2px 16px 0 2px; cursor: pointer;
+}
+.year-pick select:focus-visible { outline: 3px solid var(--c-accent); outline-offset: 2px; }
+.year-pick option { background: var(--c-bg); color: var(--c-ink); font: 400 16px Inter, sans-serif; }
+.year-slider { position: relative; height: 28px; margin-top: 8px; --from: 0%; --to: 100%; --thumb: 18px; }
 .year-slider::before {
-  content: ''; position: absolute; left: 9px; right: 9px; top: 50%; /* thumb centres travel 9px in from each end */ height: 4px; transform: translateY(-50%); border-radius: 2px;
+  content: ''; position: absolute; left: calc(var(--thumb) / 2); right: calc(var(--thumb) / 2); top: 50%; /* thumb centres travel half a thumb in from each end */ height: 4px; transform: translateY(-50%); border-radius: 2px;
   background: linear-gradient(to right, var(--line) var(--from), var(--c-accent) var(--from), var(--c-accent) var(--to), var(--line) var(--to));
 }
 .year-slider input { position: absolute; inset: 0; width: 100%; margin: 0; background: none; pointer-events: none; -webkit-appearance: none; appearance: none; }
@@ -96,15 +110,17 @@ code { background: var(--soft); border: 1px solid var(--line); padding: 1px 6px;
 .year-slider input::-moz-range-track { background: none; border: 0; }
 .year-slider input::-webkit-slider-thumb {
   -webkit-appearance: none; appearance: none; pointer-events: auto; cursor: pointer;
-  width: 18px; height: 18px; border-radius: 50%; background: var(--c-bg); border: 3px solid var(--c-accent);
+  width: var(--thumb); height: var(--thumb); border-radius: 50%; background: var(--c-bg); border: 3px solid var(--c-accent);
 }
 .year-slider input::-moz-range-thumb {
   pointer-events: auto; cursor: pointer; box-sizing: border-box;
-  width: 18px; height: 18px; border-radius: 50%; background: var(--c-bg); border: 3px solid var(--c-accent);
+  width: var(--thumb); height: var(--thumb); border-radius: 50%; background: var(--c-bg); border: 3px solid var(--c-accent);
 }
 .year-slider input:focus-visible::-webkit-slider-thumb { outline: 3px solid var(--c-ink); outline-offset: 2px; }
 .year-slider input:focus-visible::-moz-range-thumb { outline: 3px solid var(--c-ink); outline-offset: 2px; }
-.year-ends { display: flex; justify-content: space-between; font-size: 12px; opacity: 0.7; font-variant-numeric: tabular-nums; }
+/* Fingers: bigger handles, easier to grab. */
+@media (pointer: coarse) { .year-slider { height: 40px; --thumb: 30px; } }
+.year-ends { display: flex; justify-content: space-between; align-items: baseline; font-size: 12px; opacity: 0.7; font-variant-numeric: tabular-nums; }
 
 /* ---------- buttons ---------- */
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
