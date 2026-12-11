@@ -37,7 +37,7 @@ npm run dev
 
 Open <http://127.0.0.1:5173>, click **Connect Spotify**, then **Drop the needle**.
 
-Tests (the player, against fake Spotify SDK and Web API objects): `npm test`.
+Tests (the player, against fake Spotify SDK and Web API objects): `npm test`. Coverage: `npm run test:coverage` prints a summary and writes an HTML report to `coverage/index.html`; every pull request runs the tests this way, once, in the Unit tests workflow, which fails on a failing test and posts the coverage report as a comment on the PR (updated on each push).
 
 Keyboard: `Space` play/pause · `R` reveal · `N` next tune and `I` more about the tune & band (after reveal).
 

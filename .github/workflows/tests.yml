@@ -1,0 +1,44 @@
+# Runs the unit tests once on every pull request, with coverage on: a failing test fails the job. The coverage
+# report is posted as a PR comment (one comment, updated on each push) and on the run's Summary page.
+# Coverage is report only: it never fails the job.
+# The coverage settings live in the `test.coverage` block of vite.config.ts.
+name: Unit tests
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  # To post and update the coverage comment. PRs from forks get a read-only token, so they skip the comment.
+  pull-requests: write
+
+concurrency:
+  group: unit-tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run test:coverage
+      - name: Post the coverage report on the PR
+        if: ${{ !cancelled() && hashFiles('coverage/coverage-summary.json') != '' }}
+        uses: davelosert/vitest-coverage-report-action@v2
+        with:
+          file-coverage-mode: all
+          # A fork PR's token can't comment; the report still lands on the run's Summary page.
+          comment-on: ${{ github.event.pull_request.head.repo.full_name == github.repository && 'pr' || 'none' }}
+      - name: Upload the HTML report
+        if: ${{ !cancelled() && hashFiles('coverage/index.html') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage-report
+          path: coverage/
+          retention-days: 14
