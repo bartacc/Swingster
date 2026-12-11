@@ -5,9 +5,10 @@
 // state, the OS media controls and the device list. The Spotify Web Playback SDK and Web API are replaced by fakes.
 
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { getAccessToken } from './auth';
 import { DeviceGoneError, hasWidevine, listDevices, mediaActions, RemotePlayer, SwingPlayer } from './player';
 
-vi.mock('./auth', () => ({ getAccessToken: async () => 'token' }));
+vi.mock('./auth', () => ({ getAccessToken: vi.fn(async () => 'token') }));
 
 const OLD = 'oldtrack';
 const NEW = 'newtrack';
@@ -60,6 +61,8 @@ class FakeSdkPlayer {
   /** What the next player's connect() answers, and whether it then fires "ready". */
   static connectOk = true;
   static firesReady = true;
+  /** Fire "ready" inside connect(), before it returns, as the SDK sometimes does. */
+  static readyAtOnce = false;
   handlers: Record<string, Handler[]> = {};
   connects = 0;
   disconnects = 0;
@@ -88,7 +91,8 @@ class FakeSdkPlayer {
   async connect(): Promise<boolean> {
     this.connects++;
     const id = `device-${this.connects}`;
-    if (FakeSdkPlayer.firesReady) setTimeout(() => this.emit('ready', { device_id: id }), 10);
+    if (FakeSdkPlayer.readyAtOnce) this.emit('ready', { device_id: id });
+    else if (FakeSdkPlayer.firesReady) setTimeout(() => this.emit('ready', { device_id: id }), 10);
     return FakeSdkPlayer.connectOk;
   }
   disconnect(): void {
@@ -119,6 +123,7 @@ beforeEach(() => {
   respond = () => new Response(null, { status: 204 });
   FakeSdkPlayer.connectOk = true;
   FakeSdkPlayer.firesReady = true;
+  FakeSdkPlayer.readyAtOnce = false;
   vi.stubGlobal('fetch', fetchMock);
   vi.stubGlobal('Spotify', { Player: FakeSdkPlayer });
   // The SDK script never loads in tests; pretend it did as soon as it's added to the page.
@@ -359,14 +364,17 @@ describe('RemotePlayer (Spotify Connect)', () => {
 // ---------- in-browser player: connecting, controls and state ----------
 
 /** A state for a track with a cover, at a position, optionally with earlier tracks. */
-function richState(id: string, o: { paused?: boolean; position?: number; previous?: string[]; linkedFrom?: string; cover?: string } = {}): Spotify.PlaybackState {
+function richState(
+  id: string,
+  o: { paused?: boolean; position?: number; previous?: string[]; previousLinkedFrom?: string; linkedFrom?: string; cover?: string } = {},
+): Spotify.PlaybackState {
   const track = (tid: string, linked: string | null = null) =>
     ({ id: tid, linked_from: { id: linked, uri: null }, album: { images: o.cover ? [{ url: o.cover }] : [] } }) as unknown as Spotify.Track;
   return {
     paused: o.paused ?? false,
     position: o.position ?? 0,
     duration: 180_000,
-    track_window: { current_track: track(id, o.linkedFrom ?? null), previous_tracks: (o.previous ?? []).map((p) => track(p)), next_tracks: [] },
+    track_window: { current_track: track(id, o.linkedFrom ?? null), previous_tracks: (o.previous ?? []).map((p) => track(p, o.previousLinkedFrom ?? null)), next_tracks: [] },
   } as unknown as Spotify.PlaybackState;
 }
 
@@ -493,6 +501,69 @@ describe('SwingPlayer state and controls', () => {
     expect(await settle(player.play(NEW))).toBe(true);
     expect(sdk.disconnects).toBe(1);
     expect(sdk.connects).toBe(2);
+  });
+
+  it('reports an expired session when the SDK cannot get a token', async () => {
+    const errors: string[] = [];
+    const player = new SwingPlayer();
+    await settle(player.connect((m) => errors.push(m)));
+    vi.mocked(getAccessToken).mockRejectedValueOnce(new Error('Not logged in'));
+    const cb = vi.fn();
+    FakeSdkPlayer.last.options.getOAuthToken(cb);
+    await vi.advanceTimersByTimeAsync(0);
+    expect(cb).not.toHaveBeenCalled();
+    expect(errors).toEqual(['Spotify session expired: Not logged in']);
+  });
+
+  it('reports nothing playing when the SDK sends an empty state', async () => {
+    const { player, sdk } = await connectedSdk();
+    const seen = vi.fn();
+    player.onChange(seen);
+    sdk.state(richState(OLD));
+    sdk.state(null);
+    expect(seen).toHaveBeenCalledTimes(2);
+    expect(player.info()).toEqual({ paused: true, position: 0, duration: 0, ended: false, coverUrl: null });
+  });
+
+  it('reports the tune as ended when a relinked copy of it has moved to the previous tracks', async () => {
+    const { player, sdk } = await connectedSdk();
+    sdkPlaysRequests(sdk);
+    await settle(player.play(NEW));
+    sdk.state(richState(NEW, { paused: true, position: 0, previous: ['relinked'], previousLinkedFrom: NEW }));
+    expect(player.info().ended).toBe(true);
+  });
+
+  it('keeps going when pausing a stray track fails', async () => {
+    const { player, sdk } = await connectedSdk();
+    sdkPlaysRequests(sdk);
+    await settle(player.play(OLD));
+    const pause = vi.spyOn(sdk, 'pause').mockRejectedValue(new Error('gone'));
+    // The next tune doesn't start, so the last one is paused in play()'s cleanup.
+    respond = () => new Response(null, { status: 204 });
+    expect(await settle(player.play(NEW))).toBe(false);
+    // Autoplay starting after our tune is paused too.
+    sdk.state(richState('autoplay'));
+    await vi.advanceTimersByTimeAsync(0);
+    expect(pause).toHaveBeenCalledTimes(2);
+    expect(player.info().paused).toBe(true);
+  });
+
+  it('copes with "ready" arriving before connect() returns when reconnecting', async () => {
+    const { player, sdk } = await connectedSdk();
+    vi.spyOn(console, 'warn').mockImplementation(() => {});
+    sdkPlaysRequests(sdk, () => 'device-2');
+    FakeSdkPlayer.readyAtOnce = true;
+    expect(await settle(player.play(NEW))).toBe(true);
+    expect(sdk.disconnects).toBe(1);
+  });
+
+  it('still plays when the browser refuses to activate audio after reconnecting', async () => {
+    const { player, sdk } = await connectedSdk();
+    vi.spyOn(console, 'warn').mockImplementation(() => {});
+    sdkPlaysRequests(sdk, () => 'device-2');
+    vi.spyOn(sdk, 'activateElement').mockResolvedValueOnce().mockRejectedValueOnce(new Error('no gesture'));
+    expect(await settle(player.play(NEW))).toBe(true);
+    expect(sdk.disconnects).toBe(1);
   });
 
   it('does nothing on resync before connecting', async () => {
@@ -739,6 +810,38 @@ describe('RemotePlayer controls and state', () => {
     expect(seen).toHaveBeenCalledWith(expect.objectContaining({ paused: false, duration: 180_000 }));
   });
 
+  it('polls every three seconds after a resync while paused', async () => {
+    const player = await playing();
+    now!.is_playing = false;
+    await player.resync();
+    const before = gets();
+    await vi.advanceTimersByTimeAsync(2900);
+    expect(gets()).toBe(before);
+    await vi.advanceTimersByTimeAsync(100);
+    expect(gets()).toBe(before + 1);
+  });
+
+  it('copes with a playback state that has no track or device', async () => {
+    const player = await playing();
+    now = { is_playing: false, item: null, device: null };
+    await vi.advanceTimersByTimeAsync(1000);
+    expect(player.info()).toEqual({ paused: true, position: 0, duration: 0, ended: false, coverUrl: null });
+  });
+
+  it('keeps polling when Spotify cannot be reached', async () => {
+    const player = await playing();
+    const working = respond;
+    respond = () => {
+      throw new TypeError('offline');
+    };
+    await vi.advanceTimersByTimeAsync(1000);
+    expect(player.info().paused).toBe(false);
+    respond = working;
+    now!.is_playing = false;
+    await vi.advanceTimersByTimeAsync(1000);
+    expect(player.info().paused).toBe(true);
+  });
+
   it('follows the volume set on the device', async () => {
     const player = await playing();
     now!.device = { id: 'phone', volume_percent: 70 };
@@ -847,6 +950,46 @@ describe('RemotePlayer controls and state', () => {
     const before = calls.length;
     await player.pause();
     expect(calls).toHaveLength(before);
+  });
+
+  it('keeps the position when the device refuses a seek, and the state when it refuses a pause', async () => {
+    const player = await playing();
+    commandStatus = 500;
+    await player.seek(90_000);
+    expect(player.info().position).toBeLessThan(90_000);
+    await player.pause();
+    expect(player.info().paused).toBe(false);
+  });
+
+  it('ignores a volume change the device can no longer take', async () => {
+    const player = await playing();
+    commandStatus = 404;
+    await player.setVolume(0.5);
+    await vi.advanceTimersByTimeAsync(250);
+    expect(calls.at(-1)!.path).toBe('/me/player/volume?volume_percent=50&device_id=phone');
+  });
+
+  it('stops a stray track even when the device does not answer the pause', async () => {
+    const player = await playing();
+    await settle(player.play(NEW));
+    commandStatus = 404;
+    now = { ...now!, item: { id: 'autoplay', duration_ms: 1000, album: { images: [] } } };
+    await vi.advanceTimersByTimeAsync(1000);
+    expect(calls.at(-1)!.path).toBe('/me/player/pause?device_id=phone');
+    expect(player.info().paused).toBe(true);
+  });
+
+  it('keeps waiting for the track when a check on the device fails', async () => {
+    const player = new RemotePlayer();
+    player.deviceId = 'phone';
+    let checks = 0;
+    respond = (call) => {
+      if (call.method !== 'GET') return new Response(null, { status: 204 });
+      if (++checks === 1) throw new TypeError('offline');
+      return json({ ...now!, item: { id: NEW, duration_ms: 180_000, album: { images: [] } } });
+    };
+    expect(await settle(player.play(NEW))).toBe(true);
+    expect(checks).toBeGreaterThan(1);
   });
 
   it('says the device is gone when Spotify cannot reach it', async () => {

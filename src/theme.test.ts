@@ -93,6 +93,18 @@ describe('extractPalette', () => {
     expect(hue(p.vibrant2)).toBeCloseTo(160, 0);
   });
 
+  it('reads light, magenta-red and green colours', async () => {
+    fakeCover([
+      [[255, 200, 200], 0.4], // light: lightness above one half
+      [[200, 30, 100], 0.3], // red, with more blue than green
+      [[30, 200, 30], 0.3], // green
+    ]);
+    const p = await extractPalette('cover.jpg');
+    expect(p.dominant).toBe('#ffc8c8');
+    expect(hue(p.vibrant)).toBeCloseTo(335, 0);
+    expect(hue(p.vibrant2)).toBeCloseTo(120, 0);
+  });
+
   it('marks a black-and-white cover as mono', async () => {
     fakeCover([
       [[20, 20, 20], 0.5],

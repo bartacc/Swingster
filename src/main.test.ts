@@ -5,6 +5,7 @@
 // main.ts runs its boot() when imported, so every test imports a fresh copy.
 
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import type { Song } from './catalog';
 import type { Device, PlaybackInfo } from './player';
 
 const h = vi.hoisted(() => {
@@ -16,8 +17,9 @@ const h = vi.hoisted(() => {
     state: PlaybackInfo = { paused: false, position: 0, duration: 180_000, ended: false, coverUrl: null };
     /** What the next play() calls answer, in order; true once the queue is empty. */
     playResults: (boolean | Error)[] = [];
-    /** What connect() throws, if anything. */
+    /** What connect() and pause() throw, if anything. */
     static connectError: Error | null = null;
+    static pauseError: Error | null = null;
     connect = vi.fn(async (_onError: (msg: string) => void) => {
       const { connectError } = this.constructor as typeof FakePlayer;
       if (connectError) throw connectError;
@@ -30,7 +32,10 @@ const h = vi.hoisted(() => {
     togglePlay = vi.fn(async () => {});
     seek = vi.fn(async (_ms: number) => {});
     setVolume = vi.fn(async (_v: number) => {});
-    pause = vi.fn(async () => {});
+    pause = vi.fn(async () => {
+      const { pauseError } = this.constructor as typeof FakePlayer;
+      if (pauseError) throw pauseError;
+    });
     resync = vi.fn(async () => {});
     onChange(fn: (i: PlaybackInfo) => void): void {
       this.listeners.push(fn);
@@ -106,7 +111,13 @@ vi.mock('./theme', async (importOriginal) => ({
   fetchCover: h.fetchCover,
 }));
 
-vi.mock('./data/songs.ts', async () => ({ songs: (await import('./test/fixtures.ts')).fixtureSongs() }));
+// Set before each test (not with vi.mock) so a test can swap in another catalog.
+const useCatalog = (change: (songs: Song[]) => void = () => {}) =>
+  vi.doMock('./data/songs.ts', async () => {
+    const songs = (await import('./test/fixtures.ts')).fixtureSongs();
+    change(songs);
+    return { songs };
+  });
 
 const PALETTE = { dominant: '#102030', vibrant: '#ff3366', vibrant2: '#33ccff', dark: '#050505', light: '#f0f0f0', mono: false };
 const SLEEVE_BG = '#2a2420';
@@ -164,6 +175,7 @@ const addListener = document.addEventListener.bind(document);
 
 beforeEach(() => {
   vi.resetModules();
+  useCatalog();
   vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout', 'setInterval', 'clearInterval', 'requestAnimationFrame'] });
   vi.spyOn(document, 'addEventListener').mockImplementation((type: string, fn: EventListenerOrEventListenerObject, o?: boolean | AddEventListenerOptions) => {
     added.push([type, fn]);
@@ -182,6 +194,8 @@ beforeEach(() => {
   h.auth.logout.mockReset();
   h.widevine = true;
   h.FakeSwing.connectError = null;
+  h.FakeSwing.pauseError = null;
+  h.FakeRemote.pauseError = null;
   h.devices = [];
   delete h.mediaActions.next;
   delete h.mediaActions.previous;
@@ -332,6 +346,15 @@ describe('device screen', () => {
     expect(text('h1')).toBe('Name that standard.');
   });
 
+  it('opens even when pausing the last device fails', async () => {
+    h.devices = [device('ph', 'iPhone')];
+    await boot();
+    await click('.device');
+    h.FakeRemote.pauseError = new Error('gone');
+    await click('#device');
+    expect(text('h1')).toBe('Where should it play?');
+  });
+
   it('offers the device screen when the device went to sleep', async () => {
     h.devices = [device('ph', 'iPhone')];
     await boot();
@@ -421,6 +444,21 @@ describe('start screen', () => {
     expect(text('#year-label')).toBe('Any year');
   });
 
+  it('has no year slider when every recording is from the same year', async () => {
+    useCatalog((songs) => songs.forEach((song) => song.recordings.forEach((r) => (r.recorded = '1950'))));
+    await boot();
+    expect($('.years')).toBeNull();
+    expect(text('#left')).toBe('5 recordings of 3 tunes left in this session.');
+    await click('#genres-none');
+    expect(text('#left')).toBe('Pick at least one genre.');
+  });
+
+  it('ignores player updates while no tune is on screen', async () => {
+    await boot();
+    h.FakeSwing.last.emit({ paused: true, position: 1000 });
+    expect(text('h1')).toBe('Ready when you are.');
+  });
+
   it('says when everything that matches has been heard', async () => {
     sessionStorage.setItem('swingster.played', JSON.stringify(['alpha-basie', 'alpha-blakey', 'beta-ella', 'beta-goodman', 'gamma-oliver']));
     await boot();
@@ -442,8 +480,28 @@ describe('start screen', () => {
     expect(text('h1')).toBe('Ready when you are.');
   });
 
-  it('logs out', async () => {
+  it('resets even when pausing fails', async () => {
+    sessionStorage.setItem('swingster.played', JSON.stringify(['alpha-basie']));
     await boot();
+    h.FakeSwing.pauseError = new Error('gone');
+    await click('#reset-session');
+    expect(text('.counter')).toBe('0 / 5 heard');
+  });
+
+  it('does not reset while a tune is starting', async () => {
+    await boot();
+    let started!: (ok: boolean) => void;
+    h.FakeSwing.last.play.mockImplementationOnce(() => new Promise((r) => (started = r)));
+    await click('#start');
+    await click('#reset-session');
+    expect(confirm).not.toHaveBeenCalled();
+    started(true);
+    await flush();
+  });
+
+  it('logs out, even when pausing fails', async () => {
+    await boot();
+    h.FakeSwing.pauseError = new Error('gone');
     const reload = vi.fn();
     vi.stubGlobal('location', { ...location, reload });
     await click('#logout');
@@ -488,6 +546,21 @@ describe('playing a tune', () => {
     // Another tune than the last, while one is left.
     expect(player.play).toHaveBeenLastCalledWith('sp-beta-ella');
     expect(text('h1')).toBe('Name that standard.');
+  });
+
+  it('ignores R once revealed, and N while the next tune is starting', async () => {
+    const player = await startPlaying();
+    await key('r');
+    await key('r');
+    expect(text('.title')).toBe('Alpha Stomp');
+    let started!: (ok: boolean) => void;
+    player.play.mockImplementationOnce(() => new Promise((r) => (started = r)));
+    await key('n');
+    await key('r');
+    await key('n');
+    expect(player.play).toHaveBeenCalledTimes(2);
+    started(true);
+    await flush();
   });
 
   it('ignores shortcuts typed into a field or with a modifier key', async () => {
@@ -633,12 +706,17 @@ describe('transport', () => {
 
   it('asks Spotify what is playing when the tab comes back', async () => {
     const player = await startPlaying();
-    player.resync.mockImplementation(async () => {
+    player.resync.mockImplementationOnce(async () => {
+      throw new Error('offline');
+    });
+    document.dispatchEvent(new Event('visibilitychange'));
+    await flush();
+    player.resync.mockReset().mockImplementation(async () => {
       player.state.position = 30_000;
     });
     document.dispatchEvent(new Event('visibilitychange'));
     await flush();
-    expect(player.resync).toHaveBeenCalled();
+    expect(player.resync).toHaveBeenCalledTimes(1);
     expect(text('#pos')).toBe('0:30');
 
     Object.defineProperty(document, 'hidden', { value: true, configurable: true });
@@ -772,6 +850,28 @@ describe('More about the tune & band', () => {
     expect(text('.drawer section:nth-of-type(5) p.small:first-of-type a')).toBe('Liner notes, Victor 123');
   });
 
+  it('calls a recording the earliest known one when that is all the sources say', async () => {
+    await boot('?preview&song=gamma&reveal');
+    const { songs } = await import('./catalog');
+    songs.find((s) => s.id === 'gamma')!.recordings[0].isFirstRecording = true;
+    await click('#more');
+    expect(text('.drawer')).toContain('Earliest known recording');
+  });
+
+  it('slides the drawer in on the next frame', async () => {
+    await drawerFor('alpha');
+    expect(document.documentElement.classList.contains('drawer-open')).toBe(false);
+    await vi.advanceTimersByTimeAsync(20);
+    expect(document.documentElement.classList.contains('drawer-open')).toBe(true);
+  });
+
+  it('closes without moving the focus when the button that opened it is gone', async () => {
+    await drawerFor('alpha');
+    $('#more')!.remove();
+    await click('#close');
+    expect($('.drawer')!.hidden).toBe(true);
+  });
+
   it('says whose recording came first when this one did not', async () => {
     await drawerFor('alpha', 1);
     expect(text('.drawer')).toContain('Not the first recording');
@@ -874,6 +974,17 @@ describe('dev previews', () => {
   it('picks at random when the tune is unknown or has nothing playable', async () => {
     await boot('?preview&song=delta&reveal');
     expect(text('.title')).toBe('Alpha Stomp');
+  });
+
+  it('shows a release known only by its year as Released', async () => {
+    useCatalog((songs) => (songs.find((s) => s.id === 'beta')!.recordings[0].recorded = '1945'));
+    await boot('?preview&song=beta&rec=0&reveal');
+    expect(text('.day')).toBe('Released');
+  });
+
+  it('falls back to the first playable recording for an unknown recording number', async () => {
+    await boot('?preview&song=alpha&rec=9&reveal');
+    expect(text('.performer')).toBe('Count Basie and His Orchestra');
   });
 
   it('shows a year-only recording as Recorded, and a long title smaller', async () => {

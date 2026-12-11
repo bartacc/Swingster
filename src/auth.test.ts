@@ -141,6 +141,15 @@ describe('handleCallback', () => {
     expect(auth.hasScope('user-read-playback-state')).toBe(true);
   });
 
+  it('stores an empty refresh token when Spotify sends none', async () => {
+    const auth = await loadAuth();
+    sessionStorage.setItem('swingster.pkce_state', 's');
+    tokenFetch(() => new Response(JSON.stringify({ access_token: 'A', expires_in: 3600 })));
+    history.replaceState({}, '', '/?code=abc&state=s');
+    expect(await auth.handleCallback()).toBeNull();
+    expect(JSON.parse(localStorage.getItem(TOKEN_KEY)!)).toMatchObject({ access_token: 'A', refresh_token: '' });
+  });
+
   it('returns the error when Spotify refuses the code', async () => {
     const auth = await loadAuth();
     sessionStorage.setItem('swingster.pkce_state', 's');

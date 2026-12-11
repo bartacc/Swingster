@@ -79,6 +79,15 @@ describe('billed artists', () => {
     expect(billed('Artie Shaw and His Orchestra (Billie Holiday, vocal)')).toContain('Artie Shaw');
   });
 
+  it('stops a name at a word that is only punctuation, and drops a trailing particle', () => {
+    expect(billed('Benny Goodman “ Orchestra')).toEqual(['Benny Goodman']);
+    expect(billed('Jan van')).toEqual(['Jan']);
+  });
+
+  it('skips a name with no letters it can match on', () => {
+    expect(credited('Ω Ψ', 'Real Name')).toEqual({ 'Real Name': ['billed'] });
+  });
+
   it('keeps particles inside a name but not at its end', () => {
     expect(billed('Agostinho dos Santos')).toEqual(['Agostinho dos Santos']);
     expect(billed('Benny Goodman jam session')).toEqual(['Benny Goodman']);
@@ -172,5 +181,10 @@ describe('tally and search', () => {
       { song: s, recording: r, kind: 'billed' },
     ], 'all');
     expect(out).toEqual([{ song: s, recording: r, kind: 'billed' }]);
+    // In either order.
+    expect(matchedCredits('zzz', [
+      { song: s, recording: r, kind: 'billed' },
+      { song: s, recording: r, kind: 'featured' },
+    ], 'all')).toEqual([{ song: s, recording: r, kind: 'billed' }]);
   });
 });

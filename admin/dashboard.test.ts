@@ -166,6 +166,16 @@ describe('Songs tab', () => {
     expect(songRows()).toEqual(['alpha', 'beta', 'gamma']);
   });
 
+  it('deselects a status by clicking its bar again, and ignores clicks elsewhere', async () => {
+    await load();
+    click('#orig [data-key="missing"]');
+    expect(songRows()).toEqual(['gamma']);
+    click('#orig [data-key="missing"]');
+    expect(songRows()).toEqual(['alpha', 'beta', 'gamma']);
+    click('#song-list .head');
+    expect(songRows()).toEqual(['alpha', 'beta', 'gamma']);
+  });
+
   it('filters from the cards, and a card click scrolls to the list', async () => {
     await load();
     click('.card[data-count="0"]');
@@ -309,6 +319,14 @@ describe('Years & genres tab', () => {
     expect(params().y).toBe('1930,1950');
   });
 
+  it('selects a range of single years with shift-click', () => {
+    click('[data-bucket="year"]');
+    click('#by-year [data-key="1930"]');
+    click('#by-year [data-key="1936"]', { shiftKey: true });
+    expect(params().y).toBe('1930,1931,1932,1933,1934,1935,1936');
+    expect(text('#genre-scope')).toBe('· 1930–1936');
+  });
+
   it('lists the selected songs', () => {
     click('#by-genre [data-key="Early jazz"]');
     expect(text('#dist-songs summary')).toBe('Show the 1 song and 1 recording');
@@ -401,6 +419,12 @@ describe('Artists tab', () => {
     type('#q', 'zzzz');
     expect(text('#summary p.muted')).toBe('Nothing credited to “zzzz”.');
     expect(text('#list')).toBe('');
+  });
+
+  it('ignores clicks in the list other than Show all', () => {
+    const before = $$('#list details').length;
+    click('#list .head');
+    expect($$('#list details')).toHaveLength(before);
   });
 
   it('fills an artist’s songs when the row is opened', () => {

@@ -64,6 +64,18 @@ describe('catalog helpers', () => {
     }
   });
 
+  it('orders several unknown genres by name after the known ones', () => {
+    const [a, b] = [recording('gamma-oliver'), recording('alpha-blakey')];
+    const before = [a.genre, b.genre];
+    (a as { genre: string }).genre = 'Zydeco';
+    (b as { genre: string }).genre = 'Polka';
+    try {
+      expect(genreStats().map((g) => g.genre)).toEqual(['Swing', 'Bebop', 'Polka', 'Zydeco']);
+    } finally {
+      [a.genre, b.genre] = before;
+    }
+  });
+
   it('formats full, month-only and year-only dates', () => {
     expect(formatDate('1956-09-10')).toBe('September 10, 1956');
     expect(formatDate('1956-09')).toBe('September 1956');
@@ -85,6 +97,24 @@ describe('yearBounds with nothing playable', () => {
       session.setYearRange(1930, 1940); // ignored
       expect(localStorage.getItem('swingster.yearRange')).toBeNull();
       expect(session.next()).toBeNull();
+    } finally {
+      vi.doUnmock('./data/songs.ts');
+      vi.resetModules();
+    }
+  });
+});
+
+describe('yearBounds with an unreadable date', () => {
+  it('leaves the recording out of the bounds', async () => {
+    vi.resetModules();
+    const { fixtureSongs } = await import('./test/fixtures.ts');
+    const songs = fixtureSongs();
+    songs[0].recordings[0].recorded = 'unknown';
+    vi.doMock('./data/songs.ts', () => ({ songs }));
+    try {
+      const catalog = await import('./catalog');
+      // Without alpha-basie (1930) the range still runs from gamma-oliver (1926) to alpha-blakey (1958).
+      expect(catalog.yearBounds()).toEqual({ min: 1926, max: 1958 });
     } finally {
       vi.doUnmock('./data/songs.ts');
       vi.resetModules();
@@ -116,6 +146,8 @@ describe('Session', () => {
 
   it('ignores corrupt or non-string stored data', () => {
     sessionStorage.setItem('swingster.played', '{not json');
+    localStorage.setItem('swingster.excludedGenres', '{"Swing": true}');
+    expect(new Session().isGenreSelected('Swing')).toBe(true);
     localStorage.setItem('swingster.excludedGenres', JSON.stringify(['Swing', 4, null]));
     localStorage.setItem('swingster.yearRange', JSON.stringify({ from: 'x', to: 1940 }));
     const s = new Session();

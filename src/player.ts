@@ -547,7 +547,8 @@ export class RemotePlayer implements Player {
 
   private stopStale(): void {
     this.command('PUT', '/me/player/pause').catch(() => {});
-    if (this.state) this.state.paused = true;
+    // Both callers stop a state they have just looked at, so there is one.
+    this.state!.paused = true;
     this.emit();
   }
 
