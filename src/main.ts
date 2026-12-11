@@ -301,18 +301,20 @@ function genrePicker(): string {
 function yearPicker(): string {
   const b = yearBounds();
   if (!b || b.min === b.max) return '';
+  const options = Array.from({ length: b.max - b.min + 1 }, (_, i) => `<option>${b.min + i}</option>`).join('');
   return `
     <fieldset class="years">
       <legend class="sub">Recorded</legend>
       <div class="year-readout">
-        <span id="year-label"></span>
-        <button type="button" class="link-btn" id="years-all">Any year</button>
+        <span class="year-pick"><select id="year-from-pick" aria-label="Earliest recording year">${options}</select></span>
+        <span aria-hidden="true">–</span>
+        <span class="year-pick"><select id="year-to-pick" aria-label="Latest recording year">${options}</select></span>
       </div>
       <div class="year-slider">
         <input type="range" id="year-from" min="${b.min}" max="${b.max}" step="1" value="${session.yearFrom}" aria-label="Earliest recording year" />
         <input type="range" id="year-to" min="${b.min}" max="${b.max}" step="1" value="${session.yearTo}" aria-label="Latest recording year" />
       </div>
-      <div class="year-ends"><span>${b.min}</span><span>${b.max}</span></div>
+      <div class="year-ends"><span>${b.min}</span><button type="button" class="link-btn" id="years-all">Any year</button><span>${b.max}</span></div>
     </fieldset>`;
 }
 
@@ -330,6 +332,8 @@ function startScreen(): void {
   const boxes = [...document.querySelectorAll<HTMLInputElement>('.genre-chip input')];
   const fromInput = document.querySelector<HTMLInputElement>('#year-from');
   const toInput = document.querySelector<HTMLInputElement>('#year-to');
+  const fromPick = document.querySelector<HTMLSelectElement>('#year-from-pick');
+  const toPick = document.querySelector<HTMLSelectElement>('#year-to-pick');
   const update = () => {
     const left = session.totalCount - session.playedSelectedCount;
     const anyGenre = boxes.some((b) => b.checked);
@@ -354,11 +358,8 @@ function startScreen(): void {
       const to = session.yearTo;
       fromInput.value = String(from);
       toInput.value = String(to);
-      document.querySelector('#year-label')!.textContent = !session.isYearFiltered
-        ? 'Any year'
-        : from === to
-          ? `In ${from}`
-          : `${from} – ${to}`;
+      fromPick!.value = String(from);
+      toPick!.value = String(to);
       // Hidden but still taking its space, so the readout doesn't shift sideways while dragging.
       document.querySelector<HTMLButtonElement>('#years-all')!.style.visibility = session.isYearFiltered ? '' : 'hidden';
       const min = Number(fromInput.min);
@@ -394,6 +395,17 @@ function startScreen(): void {
     });
     toInput.addEventListener('input', () => {
       const to = Number(toInput.value);
+      session.setYearRange(Math.min(to, session.yearFrom), to);
+      update();
+    });
+    // The year pickers push the other end along too.
+    fromPick!.addEventListener('change', () => {
+      const from = Number(fromPick!.value);
+      session.setYearRange(from, Math.max(from, session.yearTo));
+      update();
+    });
+    toPick!.addEventListener('change', () => {
+      const to = Number(toPick!.value);
       session.setYearRange(Math.min(to, session.yearFrom), to);
       update();
     });

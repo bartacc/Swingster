@@ -413,15 +413,15 @@ describe('start screen', () => {
 
   it('narrows the years with the slider, pushing the other thumb along', async () => {
     await boot();
-    expect(text('#year-label')).toBe('Any year');
+    expect([$<HTMLSelectElement>('#year-from-pick')!.value, $<HTMLSelectElement>('#year-to-pick')!.value]).toEqual(['1926', '1958']);
     expect($<HTMLElement>('#years-all')!.style.visibility).toBe('hidden');
-    expect(text('.year-ends')).toBe('19261958');
+    expect(text('.year-ends')).toBe('1926Any year1958');
 
     const from = $<HTMLInputElement>('#year-from')!;
     const to = $<HTMLInputElement>('#year-to')!;
     from.value = '1930';
     from.dispatchEvent(new Event('input'));
-    expect(text('#year-label')).toBe('1930 – 1958');
+    expect([$<HTMLSelectElement>('#year-from-pick')!.value, $<HTMLSelectElement>('#year-to-pick')!.value]).toEqual(['1930', '1958']);
     expect(text('#left')).toBe('4 recordings of 2 tunes left in this session.');
     // Genre counts follow the years: Early jazz (1926) is now empty.
     expect($('.genre-chip input[value="Early jazz"]')!.closest('.genre-chip')!.classList.contains('empty')).toBe(true);
@@ -429,19 +429,37 @@ describe('start screen', () => {
 
     to.value = '1920';
     to.dispatchEvent(new Event('input'));
-    expect(text('#year-label')).toBe('In 1926');
+    expect([$<HTMLSelectElement>('#year-from-pick')!.value, $<HTMLSelectElement>('#year-to-pick')!.value]).toEqual(['1926', '1926']);
     expect(from.value).toBe('1926');
 
     to.value = '1945';
     to.dispatchEvent(new Event('input'));
     from.value = '1950';
     from.dispatchEvent(new Event('input'));
-    expect(text('#year-label')).toBe('In 1950');
+    expect([$<HTMLSelectElement>('#year-from-pick')!.value, $<HTMLSelectElement>('#year-to-pick')!.value]).toEqual(['1950', '1950']);
     expect(text('#left')).toBe('No recordings match. Widen the years or pick more genres.');
     expect(from.style.zIndex).toBe('2');
 
     await click('#years-all');
-    expect(text('#year-label')).toBe('Any year');
+    expect([$<HTMLSelectElement>('#year-from-pick')!.value, $<HTMLSelectElement>('#year-to-pick')!.value]).toEqual(['1926', '1958']);
+    expect($<HTMLElement>('#years-all')!.style.visibility).toBe('hidden');
+  });
+
+  it('sets the years exactly with the year pickers, pushing the other end along', async () => {
+    await boot();
+    const fromPick = $<HTMLSelectElement>('#year-from-pick')!;
+    const toPick = $<HTMLSelectElement>('#year-to-pick')!;
+    expect([...fromPick.options].map((o) => o.value)).toEqual(Array.from({ length: 33 }, (_, i) => String(1926 + i)));
+    fromPick.value = '1936';
+    fromPick.dispatchEvent(new Event('change'));
+    expect($<HTMLInputElement>('#year-from')!.value).toBe('1936');
+    expect(text('#left')).toBe('3 recordings of 2 tunes left in this session.');
+    expect($<HTMLElement>('#years-all')!.style.visibility).toBe('');
+
+    toPick.value = '1930';
+    toPick.dispatchEvent(new Event('change'));
+    expect([fromPick.value, toPick.value]).toEqual(['1930', '1930']);
+    expect($<HTMLInputElement>('#year-to')!.value).toBe('1930');
   });
 
   it('has no year slider when every recording is from the same year', async () => {
