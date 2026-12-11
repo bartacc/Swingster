@@ -477,6 +477,18 @@ export const songs: Song[] = [
         note: 'No session date found; original release 1999. From Smack Dab In The Middle; 4:22. Release date from MusicBrainz (crowd-edited, sole source).',
         sources: [],
       },
+      {
+        id: 'smack-dab-in-the-middle--count-basie-and-his-orchestra-live-1957',
+        spotifyId: '3Z1u9FwgS8zUHe8fAI1rRY',
+        performer: 'Count Basie and His Orchestra',
+        recorded: '1957-07-07',
+        location: 'Newport Jazz Festival, Freebody Park, Newport, Rhode Island',
+        originalRelease: 'Count Basie at Newport (Verve, 1957)',
+        genre: 'Swing',
+        style: 'Big-band swing (live)',
+        live: true,
+        sources: ['https://en.wikipedia.org/wiki/Count_Basie_at_Newport'],
+      },
     ],
   },
   // ───────────────────────────── 1232. Corrine, Corrina ─────────────────────────────

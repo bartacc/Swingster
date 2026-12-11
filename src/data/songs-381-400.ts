@@ -1226,6 +1226,18 @@ export const songs: Song[] = [
         note: 'Album sessions on August 30-31 and September 1, 1994.',
         sources: ['https://en.wikipedia.org/wiki/Gettin%27_to_It'],
       },
+      {
+        id: 'too-close-for-comfort--ella-fitzgerald-live-1957',
+        spotifyId: '3M0G0kcpZqWQ8gopP2Mlfk',
+        performer: 'Ella Fitzgerald',
+        recorded: '1957-07',
+        location: 'Newport Jazz Festival, Freebody Park, Newport, Rhode Island',
+        originalRelease: 'Ella Fitzgerald and Billie Holiday at Newport (Verve, 1958)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz (live)',
+        live: true,
+        sources: ['https://en.wikipedia.org/wiki/Ella_Fitzgerald_and_Billie_Holiday_at_Newport'],
+      },
     ],
   },
 

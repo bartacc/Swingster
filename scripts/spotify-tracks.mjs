@@ -68,6 +68,8 @@ const KNOWN_OK = {
   'five-foot-two-eyes-of-blue--firehouse-five-plus-two-1951': 'Short title "Five Foot Two"; same song.',
   'a-smooth-one--benny-goodman-sextet-1941': 'Original 78 title spelled "A Smo-o-o-oth One".',
   'why-dont-you-do-right--harlem-hamfats-1936': 'Recorded as "Weed Smoker\'s Dream", the earlier version of the same melody.',
+  'embraceable-you--bud-powell-trio-live-1953': 'Massey Hall trio set; the only streaming copy credits the whole quintet.',
+  'cherokee--bud-powell-trio-live-1953': 'Massey Hall trio set; the only streaming copy credits the whole quintet.',
   'in-a-mellotone--b-big-band-with-wycliffe-2019': 'Spotify spells the title "In A Mello Tone".',
   'i-wanna-be-loved-by-you--sinead-o-connor-1992': 'Spotify and the album title it "I Want to Be Loved by You".',
   'the-music-goes-round-and-around--danny-kaye-and-susan-gordon-1959': 'The film soundtrack titles it "The Music Goes \'Round and \'Round".',

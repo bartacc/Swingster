@@ -1698,6 +1698,18 @@ export const songs: Song[] = [
         style: 'Piano trio ballad',
         sources: [CJS('polka-dots-and-moonbeams')],
       },
+      {
+        id: 'polka-dots-and-moonbeams--count-basie-and-his-orchestra-live-1957',
+        spotifyId: '7c5Qkv6x4IJFZeCMvlYA5Q',
+        performer: 'Count Basie and His Orchestra',
+        recorded: '1957-07-07',
+        location: 'Newport Jazz Festival, Freebody Park, Newport, Rhode Island',
+        originalRelease: 'Count Basie at Newport (Verve, 1957)',
+        genre: 'Swing',
+        style: 'Big-band swing (live)',
+        live: true,
+        sources: ['https://en.wikipedia.org/wiki/Count_Basie_at_Newport'],
+      },
     ],
   },
 

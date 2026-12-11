@@ -840,6 +840,18 @@ export const songs: Song[] = [
         note: 'On Spotify it is Dreamsville, 4:43; the credit lists Colin Oxley and David Newton.',
         sources: ['https://www.classicjazzstandards.com/songs/i-ve-got-a-crush-on-you/'],
       },
+      {
+        id: 'ive-got-a-crush-on-you--ella-fitzgerald-live-1957',
+        spotifyId: '2x6TCtXJdnp3M7KW6R0pnD',
+        performer: 'Ella Fitzgerald',
+        recorded: '1957-07',
+        location: 'Newport Jazz Festival, Freebody Park, Newport, Rhode Island',
+        originalRelease: 'Ella Fitzgerald and Billie Holiday at Newport (Verve, 1958)',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz (live)',
+        live: true,
+        sources: ['https://en.wikipedia.org/wiki/Ella_Fitzgerald_and_Billie_Holiday_at_Newport'],
+      },
     ],
   },
 
