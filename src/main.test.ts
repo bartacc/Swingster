@@ -184,6 +184,7 @@ beforeEach(() => {
   vi.spyOn(Math, 'random').mockReturnValue(0);
   vi.stubGlobal('scrollTo', vi.fn());
   vi.stubGlobal('confirm', vi.fn(() => true));
+  document.querySelectorAll('.modal-wrap').forEach((m) => m.remove());
   document.body.innerHTML = '<div id="app"></div>';
   document.documentElement.removeAttribute('style');
   document.documentElement.className = '';
@@ -485,17 +486,47 @@ describe('start screen', () => {
     expect($<HTMLButtonElement>('#reset-session')!.disabled).toBe(false);
   });
 
-  it('resets the session after asking', async () => {
+  it('resets the session after asking in a dialog', async () => {
     sessionStorage.setItem('swingster.played', JSON.stringify(['alpha-basie']));
     await boot();
-    vi.mocked(confirm).mockReturnValueOnce(false);
     await click('#reset-session');
+    expect(confirm).not.toHaveBeenCalled();
+    expect(text('.modal h2')).toBe('Start a fresh session?');
+    expect(text('.modal p')).toBe("You've heard 1 recording this session. Reset, and it can come up again.");
+    expect(document.activeElement?.id).toBe('m-cancel');
+    await click('#m-cancel');
+    expect($('.modal')).toBeNull();
     expect(text('.counter')).toBe('1 / 5 heard');
     await click('#reset-session');
-    expect(confirm).toHaveBeenLastCalledWith("Reset this session? The 1 recordings you've heard can come up again.");
+    await click('#m-ok');
+    expect($('.modal')).toBeNull();
     expect(h.FakeSwing.last.pause).toHaveBeenCalled();
     expect(text('.counter')).toBe('0 / 5 heard');
     expect(text('h1')).toBe('Ready when you are.');
+  });
+
+  it('closes the reset dialog with Escape or a click outside, keeping focus inside while open', async () => {
+    sessionStorage.setItem('swingster.played', JSON.stringify(['alpha-basie', 'beta-ella']));
+    await boot();
+    await click('#reset-session');
+    expect(text('.modal p')).toBe("You've heard 2 recordings this session. Reset, and they can come up again.");
+    $<HTMLElement>('.modal-wrap')!.click();
+    await flush();
+    $<HTMLButtonElement>('#reset-session')!.focus();
+    await click('#reset-session');
+    document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Tab', bubbles: true }));
+    expect(document.activeElement?.id).toBe('m-ok');
+    document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Tab', bubbles: true }));
+    expect(document.activeElement?.id).toBe('m-cancel');
+    document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+    await flush();
+    expect($('.modal')).toBeNull();
+    expect(document.activeElement?.id).toBe('reset-session');
+    await click('#reset-session');
+    $<HTMLElement>('.modal-wrap')!.click();
+    await flush();
+    expect($('.modal')).toBeNull();
+    expect(text('.counter')).toBe('2 / 5 heard');
   });
 
   it('resets even when pausing fails', async () => {
@@ -503,6 +534,7 @@ describe('start screen', () => {
     await boot();
     h.FakeSwing.pauseError = new Error('gone');
     await click('#reset-session');
+    await click('#m-ok');
     expect(text('.counter')).toBe('0 / 5 heard');
   });
 
@@ -512,7 +544,7 @@ describe('start screen', () => {
     h.FakeSwing.last.play.mockImplementationOnce(() => new Promise((r) => (started = r)));
     await click('#start');
     await click('#reset-session');
-    expect(confirm).not.toHaveBeenCalled();
+    expect($('.modal')).toBeNull();
     started(true);
     await flush();
   });
