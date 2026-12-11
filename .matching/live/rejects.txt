@@ -4,3 +4,7 @@ L29-01 # Chet Baker in Paris Vol. 2 (1955): studio sessions
 L42-02 # Chet Baker in Paris Vol. 2 (1955): studio sessions
 L121-01 # Chet Baker in Paris Vol. 2 (1955): studio sessions
 L61-02 # Sonny Criss, At the Crossroads (1959): no source beyond MusicBrainz that it is a concert
+L122-03 # Bill Evans, Time Remembered: this take is from the 1962 Plaza Sound studio session
+L136-03 # Tony Bennett & Basie, In Person! (1958): not accepted as a concert in the earlier review
+L137-03 # Tony Bennett, In Person! (1958): as above
+L180-03 # Cab Calloway 1950: MusicBrainz marks the date "unverified source"
