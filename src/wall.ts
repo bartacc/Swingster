@@ -119,10 +119,11 @@ export function createWall(o: WallOptions): Wall {
   let cols = 2;
   let cell = 0;
   let gap = GAP;
+  let caption = CAPTION;
   /** The painted buttons, by position in `order`; always a run of consecutive positions. */
   const painted = new Map<number, HTMLElement>();
 
-  const rowHeight = () => cell + CAPTION + gap;
+  const rowHeight = () => cell + caption + gap;
 
   const clear = () => {
     for (const b of painted.values()) b.remove();
@@ -171,12 +172,17 @@ export function createWall(o: WallOptions): Wall {
     }
   };
 
-  /** Fits as many columns as there's room for (three or more on a phone), then repaints. */
+  /**
+   * Fits as many columns as there's room for (three or more on a phone), then repaints. On a big screen the
+   * stylesheet sets --wall-scale, and sleeves, gaps and captions all grow by it.
+   */
   const layout = () => {
     const width = scroll.clientWidth || 600;
+    const k = Number.parseFloat(getComputedStyle(el).getPropertyValue('--wall-scale')) || 1;
     const phone = width < 500;
-    gap = phone ? PHONE_GAP : GAP;
-    const min = phone ? 100 : 150;
+    gap = (phone ? PHONE_GAP : GAP) * k;
+    caption = CAPTION * k;
+    const min = (phone ? 100 : 150) * k;
     cols = Math.max(2, Math.floor((width + gap) / (min + gap)));
     cell = (width - gap * (cols - 1)) / cols;
     grid.style.height = `${Math.ceil(order.length / cols) * rowHeight()}px`;
