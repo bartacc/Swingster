@@ -26,9 +26,9 @@ Requirements: Node 26+ (pinned in `.nvmrc`, so `nvm use` picks it) and a **Spoti
 The Web Playback SDK only streams for Premium users. The catalog scripts (`npm run tracks:*`) read `.env`
 when it exists, otherwise the credentials already set in the environment.
 
-1. Create an app at <https://developer.spotify.com/dashboard>, enable **Web Playback SDK** and
-   **Web API**, and add the redirect URI `http://127.0.0.1:5173/` (the app's start page). Spotify no longer accepts
-   `localhost`.
+1. Create an app at <https://developer.spotify.com/dashboard> (Spotify's guide:
+   <https://developer.spotify.com/documentation/web-api/concepts/apps>) and add the redirect URI
+   `http://127.0.0.1:5173/` (the app's start page). Spotify no longer accepts `localhost`.
 2. Copy `.env.example` to `.env` and fill in `SPOTIFY_CLIENT_ID`. `SPOTIFY_CLIENT_SECRET` is only
    needed by the catalog script; it is never bundled into the web app.
 3. Install and start the app:
@@ -94,8 +94,14 @@ BASE_PATH=/Swingster/ npx vite preview --port 5176
 
 Then open <http://127.0.0.1:5176/Swingster/> (add that URL as a redirect URI too if you want to log in there).
 
-While the Spotify app is in Development Mode, only the users added under **User Management** in the Spotify
-dashboard can log in, and each of them needs Premium.
+While the Spotify app is on the **Personal** tier (called Development Mode until December 2026), only its owner and
+up to five users added under **User Management** in the Spotify dashboard can log in, and each of them needs Premium.
+
+The Personal tier lets in only five listeners, so anyone else can connect their own Spotify app instead: the login
+screen's **Use your own Spotify app** (or **Change** in the footer) opens a step-by-step guide to creating one and a
+field for its Client ID. That Client ID is kept in the browser's `localStorage` (`swingster.client_id`) and used in
+place of the built-in one; switching apps logs out. A build without `SPOTIFY_CLIENT_ID` asks every visitor for their
+own app.
 
 ### Admin dashboard
 
@@ -242,8 +248,8 @@ This checks every `spotifyId` against the Spotify API for the market in `SPOTIFY
 tracks that can't be played in that market. `npm run tracks:verify -- 101-200` checks only those ranks.
 `npm run tracks:find -- <recording-id>` and `npm run tracks:search < queries.txt` list candidate tracks.
 
-Spotify apps in Development Mode have a quota shared by every app on the developer account; Spotify
-publishes no figures for it, and the only way to raise it (extended quota mode) is open only to
+Spotify apps on the Personal tier (formerly Development Mode) have a quota shared by every app on the developer
+account; Spotify publishes no figures for it, and the only way to raise it (extended quota mode) is open only to
 companies with at least 250k monthly users. Exceeding it got the account banned for about a day:
 after 773 requests in 28 minutes, and after 1,059 requests in 3.5 hours. A later day stopped with Spotify's
 `QUOTA_EXCEEDED` after 706 requests in about 6.5 hours, while the day before had passed 984. A fixed daily count can't

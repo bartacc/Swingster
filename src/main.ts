@@ -1,5 +1,18 @@
 import './style.css';
-import { handleCallback, hasClientId, hasScope, isLoggedIn, login, logout } from './auth';
+import {
+  appSource,
+  getCustomClientId,
+  handleCallback,
+  hasBuiltInClientId,
+  hasClientId,
+  hasScope,
+  isLoggedIn,
+  isValidClientId,
+  login,
+  logout,
+  redirectUri,
+  setCustomClientId,
+} from './auth';
 import { formatDate, genreStats, isPlayable, recordingYear, Session, songs, yearBounds, type Pick } from './catalog';
 import { rememberCover } from './covers';
 import { esc } from './html';
@@ -138,8 +151,9 @@ function shell(inner: string, fit = false): void {
     <main class="stage">${inner}</main>
     <footer class="foot">
       Song facts from <a href="https://www.jazzstandards.com/" target="_blank" rel="noopener">JazzStandards.com</a>.
-      Playback by Spotify.
+      Playback by Spotify${appNote()}.
     </footer>`;
+  app.querySelector('#app-change')?.addEventListener('click', () => appScreen());
   // Every screen starts at the top, not where the previous one was scrolled to.
   window.scrollTo(0, 0);
 }
@@ -164,7 +178,12 @@ function pack(cover: string | null, small = false): string {
 /** `chooseDevice`: in remote mode, offer the device screen (the device went to sleep or vanished). */
 function showError(msg: string, chooseDevice = false): void {
   const el = document.querySelector('#error');
-  const deviceBtn = chooseDevice ? ' <button class="link-btn" id="error-device">Choose a device</button>' : '';
+  // A listener the shared app doesn't let in sees Spotify refuse them (the Personal tier allows five).
+  const ownApp =
+    appSource() === 'built-in' && /refused|premium|authenticat|login|token request failed/i.test(msg)
+      ? '<span class="own-app-hint"> Not one of the shared app’s five listeners? <button class="link-btn" id="error-own-app">Use your own Spotify app</button></span>'
+      : '';
+  const deviceBtn = (chooseDevice ? ' <button class="link-btn" id="error-device">Choose a device</button>' : '') + ownApp;
   if (el) {
     el.innerHTML = esc(msg) + deviceBtn;
     el.removeAttribute('hidden');
@@ -174,6 +193,7 @@ function showError(msg: string, chooseDevice = false): void {
     document.querySelector('#retry')!.addEventListener('click', () => location.reload());
   }
   document.querySelector('#error-device')?.addEventListener('click', () => deviceScreen());
+  document.querySelector('#error-own-app')?.addEventListener('click', () => appScreen());
 }
 
 /** Errors from the play/pause/seek controls; in remote mode the device may have gone to sleep. */
@@ -183,18 +203,119 @@ function controlError(e: unknown): void {
 
 // ---------- screens ----------
 
+/** Which Spotify app the login goes through, with a way to change it (left out in the dev-only preview). */
+function appNote(): string {
+  if (preview) return '';
+  const src = appSource();
+  if (src === 'none') return '';
+  const which = src === 'custom' ? `your own Spotify app (${esc(getCustomClientId().slice(0, 6))}…)` : 'Swingster’s shared Spotify app';
+  return ` through <span id="app-which">${which}</span> · <button class="link-btn" id="app-change">Change</button>`;
+}
+
+/** The site was built without a Spotify app of its own: each visitor connects their own. */
 function setupScreen(): void {
   shell(`
     <div class="panel center">
+      ${pack(null, true)}
       <h1 class="display">Almost ready</h1>
-      <p>Swingster needs a Spotify app Client ID.</p>
-      <ol class="steps">
-        <li>Create an app at <a href="https://developer.spotify.com/dashboard" target="_blank" rel="noopener">developer.spotify.com/dashboard</a>
-          with <b>Web Playback SDK</b> and <b>Web API</b>.</li>
-        <li>Add the redirect URI <code>${esc(location.origin + import.meta.env.BASE_URL)}</code>.</li>
-        <li>Put <code>SPOTIFY_CLIENT_ID=…</code> in <code>.env</code> and restart <code>npm run dev</code>.</li>
-      </ol>
+      <p class="lede">This copy of Swingster has no Spotify app built in. Create your own (free, about five minutes)
+        and connect it here.</p>
+      <button class="big" id="own-app">Set up your Spotify app</button>
+      <p class="fine">Running it yourself? Put <code>SPOTIFY_CLIENT_ID=…</code> in <code>.env</code> and restart
+        <code>npm run dev</code> instead.</p>
     </div>`);
+  document.querySelector('#own-app')!.addEventListener('click', () => appScreen());
+}
+
+/**
+ * Connect your own Spotify app: Swingster's shared one is on Spotify's Personal tier (once Development Mode), which lets in only
+ * five listeners. Step-by-step for someone who has never seen Spotify's developer dashboard.
+ */
+function appScreen(): void {
+  const src = appSource();
+  const custom = getCustomClientId();
+  const uri = redirectUri();
+  shell(`
+    <div class="panel center app-setup">
+      <h1 class="display">Your own Spotify app</h1>
+      <p class="lede">${
+        src === 'custom'
+          ? 'Swingster is using <b>your own Spotify app</b>.'
+          : src === 'built-in'
+            ? 'Swingster is using its <b>shared Spotify app</b>, which Spotify lets only five listeners use. If you can’t log in, make your own: it’s free and takes about five minutes.'
+            : 'Swingster needs a Spotify app to log you in. Making one is free and takes about five minutes.'
+      }</p>
+      <ol class="steps guide">
+        <li>Open the <a href="https://developer.spotify.com/dashboard" target="_blank" rel="noopener">Spotify
+          developer dashboard</a> and log in with the Spotify account you listen with. It must be a <b>Premium</b>
+          account.</li>
+        <li>Click <b>Create app</b> and fill in the form:
+          <ul>
+            <li><b>App name</b> and <b>App description</b>: anything, such as <i>My Swingster</i> and <i>Jazz quiz</i>.</li>
+            <li><b>Redirect URI</b>: paste this address exactly, then click <b>Add</b>:
+              <span class="copy-row"><code id="uri">${esc(uri)}</code><button class="pill-btn" id="copy-uri">Copy</button></span></li>
+            <li>Tick the box to agree to Spotify’s <b>Developer Terms of Service</b>.</li>
+          </ul>
+          Click <b>Save</b>.</li>
+        <li>Your app’s page opens. Copy its <b>Client ID</b>, a long code of letters and numbers. Leave
+          <b>View client secret</b> alone: Swingster never needs the secret, so never paste it anywhere.</li>
+        <li>Paste the Client ID below and click <b>Save and connect</b>. You can log in straight away: as the app’s
+          owner you don’t need to add yourself.</li>
+        <li><i>Optional:</i> to let up to five friends play through your app, open the <b>User Management</b> tab
+          (next to <b>Basic Information</b>), enter each person’s <b>Full name</b> and the <b>Email</b> of their
+          Spotify account, exactly as Spotify has it, and click <b>Add user</b>. Each of them needs Premium too.</li>
+      </ol>
+      <p class="fine">Stuck, or the dashboard looks different? Spotify explains each step in its guide,
+        <a href="https://developer.spotify.com/documentation/web-api/concepts/apps" target="_blank" rel="noopener">Apps</a>,
+        and adding friends in
+        <a href="https://developer.spotify.com/documentation/web-api/concepts/user-management" target="_blank" rel="noopener">User Management</a>.</p>
+      <form class="client-form" id="client-form" novalidate>
+        <label for="client-id">Client ID</label>
+        <input id="client-id" name="client-id" type="text" inputmode="latin" autocomplete="off" autocapitalize="off"
+          spellcheck="false" maxlength="64" placeholder="e.g. 0123456789abcdef0123456789abcdef" value="${esc(custom)}" />
+        <p class="error" id="client-error" hidden></p>
+        <div class="actions">
+          <button class="big" type="submit">Save and connect</button>
+          ${src === 'custom' && hasBuiltInClientId() ? '<button class="more" type="button" id="use-built-in">Use Swingster’s app instead</button>' : ''}
+          ${src !== 'none' ? '<button class="more" type="button" id="app-back">Back</button>' : ''}
+        </div>
+      </form>
+      <p class="fine">The Client ID is saved only in this browser. Changing apps logs you out of Spotify here.</p>
+    </div>`);
+  const input = document.querySelector<HTMLInputElement>('#client-id')!;
+  const errorEl = document.querySelector<HTMLElement>('#client-error')!;
+  document.querySelector('#copy-uri')!.addEventListener('click', async (e) => {
+    const btn = e.currentTarget as HTMLButtonElement;
+    try {
+      await navigator.clipboard.writeText(uri);
+      btn.textContent = 'Copied';
+    } catch {
+      // No clipboard access (an insecure page, or the permission refused): select the text to copy by hand.
+      getSelection()?.selectAllChildren(document.querySelector('#uri')!);
+      btn.textContent = 'Press Ctrl+C';
+    }
+  });
+  const switchTo = async (id: string) => {
+    await player.pause().catch(() => {});
+    setCustomClientId(id);
+    // Straight on to Spotify's login with the new app.
+    login();
+  };
+  document.querySelector('#client-form')!.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const id = input.value.trim();
+    if (!isValidClientId(id)) {
+      errorEl.textContent = id
+        ? 'That doesn’t look like a Client ID: it should be 32 letters (a–f) and numbers. Make sure you copied the Client ID, not the Client secret.'
+        : 'Paste your app’s Client ID first.';
+      errorEl.removeAttribute('hidden');
+      input.focus();
+      return;
+    }
+    switchTo(id);
+  });
+  document.querySelector('#use-built-in')?.addEventListener('click', () => switchTo(''));
+  document.querySelector('#app-back')?.addEventListener('click', () => location.reload());
 }
 
 /** `again`: logged in, but from before Swingster asked for the permission remote mode needs. */
@@ -210,9 +331,23 @@ function loginScreen(again = false): void {
           : ''
       }
       <button class="big" id="login">Connect Spotify</button>
+      ${
+        appSource() === 'custom'
+          ? `<div class="app-callout mine">
+              <p>Logging in through <b>your own Spotify app</b>.</p>
+              <button class="more" id="own-app">Change app</button>
+            </div>`
+          : `<div class="app-callout" role="note">
+              <p class="app-callout-title"><span class="app-callout-badge" aria-hidden="true">5</span>Only five listeners can log in here</p>
+              <p>Swingster’s shared Spotify app lets in only five people. If Spotify refuses you, connect your own
+                Spotify app: it’s free and takes about five minutes.</p>
+              <button class="more" id="own-app">Use your own Spotify app</button>
+            </div>`
+      }
       <p class="fine">Requires Spotify Premium. ${songs.length} standards · ${genreStats().reduce((n, g) => n + g.recordings, 0)} recordings.</p>
     </div>`);
   document.querySelector('#login')!.addEventListener('click', () => login());
+  document.querySelector('#own-app')!.addEventListener('click', () => appScreen());
 }
 
 function deviceLabel(d: Device): string {

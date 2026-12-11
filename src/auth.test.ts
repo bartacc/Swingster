@@ -51,6 +51,68 @@ describe('client ID', () => {
   });
 });
 
+describe('your own Spotify app', () => {
+  const OWN = 'abcdefabcdefabcdefabcdefabcdef12';
+
+  it('uses the built-in app until you save your own, then logs in and refreshes with yours', async () => {
+    const auth = await loadAuth();
+    expect(auth.appSource()).toBe('built-in');
+    storeToken({ expires_at: 0 });
+    auth.setCustomClientId(` ${OWN} `);
+    expect(auth.appSource()).toBe('custom');
+    expect(auth.getCustomClientId()).toBe(OWN);
+    // A login belongs to the app it was made with.
+    expect(auth.isLoggedIn()).toBe(false);
+
+    const assign = vi.fn();
+    vi.stubGlobal('location', { ...window.location, origin: window.location.origin, assign });
+    await auth.login();
+    expect(new URL(assign.mock.calls[0][0]).searchParams.get('client_id')).toBe(OWN);
+
+    storeToken({ expires_at: 0 });
+    const fetchMock = tokenFetch(() => Response.json({ access_token: 'A2', expires_in: 3600 }));
+    await auth.getAccessToken();
+    expect(formBody(fetchMock.mock.calls[0][1]).client_id).toBe(OWN);
+  });
+
+  it('goes back to the built-in app', async () => {
+    const auth = await loadAuth();
+    auth.setCustomClientId(OWN);
+    auth.setCustomClientId('');
+    expect(auth.appSource()).toBe('built-in');
+    expect(auth.getCustomClientId()).toBe('');
+  });
+
+  it('keeps the login when the same app is saved again', async () => {
+    const auth = await loadAuth();
+    auth.setCustomClientId(OWN);
+    storeToken({ expires_at: Date.now() + 3_600_000 });
+    auth.setCustomClientId(OWN);
+    expect(auth.isLoggedIn()).toBe(true);
+  });
+
+  it('lets a build without a Client ID run on your own app', async () => {
+    const auth = await loadAuth('');
+    expect(auth.appSource()).toBe('none');
+    expect(auth.hasBuiltInClientId()).toBe(false);
+    auth.setCustomClientId(OWN);
+    expect(auth.hasClientId()).toBe(true);
+    expect(auth.appSource()).toBe('custom');
+  });
+
+  it('checks the shape of a Client ID', async () => {
+    const auth = await loadAuth();
+    expect(auth.isValidClientId(OWN)).toBe(true);
+    expect(auth.isValidClientId(` ${OWN.toUpperCase()} `)).toBe(true);
+    expect(auth.isValidClientId('abc')).toBe(false);
+    expect(auth.isValidClientId(`${OWN.slice(0, 31)}g`)).toBe(false);
+  });
+
+  it('names the redirect URI to register', async () => {
+    expect((await loadAuth()).redirectUri()).toBe(`${window.location.origin}/`);
+  });
+});
+
 describe('login', () => {
   it('sends the browser to Spotify with a PKCE challenge, state and every scope', async () => {
     const auth = await loadAuth();
