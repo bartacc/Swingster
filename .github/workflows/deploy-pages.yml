@@ -28,6 +28,7 @@ jobs:
       - id: pages
         uses: actions/configure-pages@v5
       - run: npm ci
+      - run: npm test
       - run: npm run build
         env:
           # The public Spotify Client ID (a repository variable, not a secret: it ships in the page anyway).

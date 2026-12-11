@@ -37,6 +37,8 @@ npm run dev
 
 Open <http://127.0.0.1:5173>, click **Connect Spotify**, then **Drop the needle**.
 
+Tests (the player, against fake Spotify SDK and Web API objects): `npm test`.
+
 Keyboard: `Space` play/pause · `R` reveal · `N` next tune and `I` more about the tune & band (after reveal).
 
 Dev-only layout preview without Spotify: `http://127.0.0.1:5173/?preview&song=caravan&rec=0&reveal`,
