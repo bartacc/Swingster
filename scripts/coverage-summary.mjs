@@ -1,5 +1,5 @@
 // Turns Vitest's coverage/coverage-summary.json into a Markdown table: one row for all of src/ and one per file.
-// CI appends it to the job summary of the Coverage workflow. Usage: node scripts/coverage-summary.mjs [file]
+// CI appends it to the job summary of the Unit tests workflow. Usage: node scripts/coverage-summary.mjs [file]
 import { readFileSync } from 'node:fs';
 import { relative } from 'node:path';
 
