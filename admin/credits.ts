@@ -87,6 +87,8 @@ const NOT_A_NAME = new Set(['strings', 'orchestra', 'choir', 'chorus', 'rhythm s
 
 /** Reduces one name-ish piece to an artist name, or '' if nothing usable is left. */
 function cleanName(piece: string): string {
+  // A group's name is whole as it is; the steps below would cut "Lambert, Hendricks & Ross" at the "&".
+  if (GROUP_NAMES.includes(piece.trim())) return piece.trim();
   let s = piece.trim().replace(/^[–-]\s*/, '');
   // Leading lowercase words: "with ", "vocal by ", "sextet with ".
   s = s.replace(/^(?:[a-z][\w/:-]*\s+)+/u, '');

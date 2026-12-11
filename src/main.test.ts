@@ -1,0 +1,883 @@
+// @vitest-environment jsdom
+// The game's screens, driven the way a player drives them: boot, login and device choice, the filters on the
+// start screen, playing and revealing tunes, the "More about" drawer, keyboard shortcuts and the cover colours.
+// Spotify (auth and both players) is replaced by fakes, and the catalog by the fixture in src/test/fixtures.ts.
+// main.ts runs its boot() when imported, so every test imports a fresh copy.
+
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import type { Device, PlaybackInfo } from './player';
+
+const h = vi.hoisted(() => {
+  class FakePlayer {
+    remote = false;
+    supportsVolume = true;
+    volume = 0.8;
+    listeners: ((i: PlaybackInfo) => void)[] = [];
+    state: PlaybackInfo = { paused: false, position: 0, duration: 180_000, ended: false, coverUrl: null };
+    /** What the next play() calls answer, in order; true once the queue is empty. */
+    playResults: (boolean | Error)[] = [];
+    /** What connect() throws, if anything. */
+    static connectError: Error | null = null;
+    connect = vi.fn(async (_onError: (msg: string) => void) => {
+      const { connectError } = this.constructor as typeof FakePlayer;
+      if (connectError) throw connectError;
+    });
+    play = vi.fn(async (_id: string) => {
+      const r = this.playResults.length ? this.playResults.shift()! : true;
+      if (r instanceof Error) throw r;
+      return r;
+    });
+    togglePlay = vi.fn(async () => {});
+    seek = vi.fn(async (_ms: number) => {});
+    setVolume = vi.fn(async (_v: number) => {});
+    pause = vi.fn(async () => {});
+    resync = vi.fn(async () => {});
+    onChange(fn: (i: PlaybackInfo) => void): void {
+      this.listeners.push(fn);
+    }
+    info(): PlaybackInfo {
+      return { ...this.state };
+    }
+    /** Changes the playback state and tells the game, as the real players do. */
+    emit(p: Partial<PlaybackInfo>): void {
+      Object.assign(this.state, p);
+      this.listeners.forEach((l) => l(this.info()));
+    }
+  }
+  class FakeSwing extends FakePlayer {
+    static last: FakeSwing;
+    constructor() {
+      super();
+      FakeSwing.last = this;
+    }
+  }
+  class FakeRemote extends FakePlayer {
+    static last: FakeRemote;
+    remote = true;
+    deviceId = '';
+    deviceName = '';
+    useDevice = vi.fn((d: { id: string; name: string }) => {
+      this.deviceId = d.id;
+      this.deviceName = d.name;
+    });
+    constructor() {
+      super();
+      FakeRemote.last = this;
+    }
+  }
+  class DeviceGoneError extends Error {}
+  return {
+    FakeSwing,
+    FakeRemote,
+    DeviceGoneError,
+    auth: { clientId: true, callbackError: null as string | null, loggedIn: true, scopes: ['user-read-playback-state'], login: vi.fn(), logout: vi.fn() },
+    widevine: true,
+    devices: [] as Device[] | Error,
+    mediaActions: {} as { next?: () => void; previous?: () => void },
+    extractPalette: vi.fn(),
+    fetchCover: vi.fn(),
+  };
+});
+
+vi.mock('./auth', () => ({
+  hasClientId: () => h.auth.clientId,
+  handleCallback: async () => h.auth.callbackError,
+  isLoggedIn: () => h.auth.loggedIn,
+  hasScope: (s: string) => h.auth.scopes.includes(s),
+  login: h.auth.login,
+  logout: h.auth.logout,
+}));
+
+vi.mock('./player', () => ({
+  SwingPlayer: h.FakeSwing,
+  RemotePlayer: h.FakeRemote,
+  DeviceGoneError: h.DeviceGoneError,
+  hasWidevine: async () => h.widevine,
+  listDevices: async () => {
+    if (h.devices instanceof Error) throw h.devices;
+    return h.devices.map((d) => ({ ...d }));
+  },
+  mediaActions: h.mediaActions,
+}));
+
+vi.mock('./theme', async (importOriginal) => ({
+  ...(await importOriginal<typeof import('./theme')>()),
+  extractPalette: h.extractPalette,
+  fetchCover: h.fetchCover,
+}));
+
+vi.mock('./data/songs.ts', async () => ({ songs: (await import('./test/fixtures.ts')).fixtureSongs() }));
+
+const PALETTE = { dominant: '#102030', vibrant: '#ff3366', vibrant2: '#33ccff', dark: '#050505', light: '#f0f0f0', mono: false };
+const SLEEVE_BG = '#2a2420';
+
+const device = (id: string, name: string, type = 'Speaker', is_active = false): Device => ({
+  id,
+  name,
+  type,
+  is_active,
+  supports_volume: true,
+  volume_percent: 50,
+});
+
+// ---------- helpers ----------
+
+const $ = <T extends Element = HTMLElement>(sel: string) => document.querySelector<T>(sel);
+const text = (sel = 'body') => ($(sel)?.textContent ?? '').replace(/\s+/g, ' ').trim();
+const cssVar = (name: string) => document.documentElement.style.getPropertyValue(name);
+
+async function flush(): Promise<void> {
+  for (let i = 0; i < 10; i++) await vi.advanceTimersByTimeAsync(0);
+}
+
+async function click(sel: string): Promise<void> {
+  const el = $(sel);
+  if (!el) throw new Error(`Nothing matches ${sel}`);
+  el.click();
+  await flush();
+}
+
+async function key(k: string, init: KeyboardEventInit = {}, target: EventTarget = document): Promise<KeyboardEvent> {
+  const e = new KeyboardEvent('keydown', { key: k, bubbles: true, cancelable: true, ...init });
+  target.dispatchEvent(e);
+  await flush();
+  return e;
+}
+
+/** Loads main.ts at the given URL, which boots the app. */
+async function boot(search = ''): Promise<void> {
+  history.replaceState({}, '', `/${search}`);
+  await import('./main');
+  await flush();
+}
+
+/** Boots logged in, playing in the browser, and starts the first tune. */
+async function startPlaying(): Promise<InstanceType<typeof h.FakeSwing>> {
+  await boot();
+  await click('#start');
+  return h.FakeSwing.last;
+}
+
+// main.ts adds listeners to the document; each test's copy must not hear the next test's events.
+const added: [string, EventListenerOrEventListenerObject][] = [];
+const addListener = document.addEventListener.bind(document);
+
+beforeEach(() => {
+  vi.resetModules();
+  vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout', 'setInterval', 'clearInterval', 'requestAnimationFrame'] });
+  vi.spyOn(document, 'addEventListener').mockImplementation((type: string, fn: EventListenerOrEventListenerObject, o?: boolean | AddEventListenerOptions) => {
+    added.push([type, fn]);
+    addListener(type, fn, o);
+  });
+  vi.spyOn(Math, 'random').mockReturnValue(0);
+  vi.stubGlobal('scrollTo', vi.fn());
+  vi.stubGlobal('confirm', vi.fn(() => true));
+  document.body.innerHTML = '<div id="app"></div>';
+  document.documentElement.removeAttribute('style');
+  document.documentElement.className = '';
+  localStorage.clear();
+  sessionStorage.clear();
+  Object.assign(h.auth, { clientId: true, callbackError: null, loggedIn: true, scopes: ['user-read-playback-state'] });
+  h.auth.login.mockReset();
+  h.auth.logout.mockReset();
+  h.widevine = true;
+  h.FakeSwing.connectError = null;
+  h.devices = [];
+  delete h.mediaActions.next;
+  delete h.mediaActions.previous;
+  h.extractPalette.mockReset().mockResolvedValue(PALETTE);
+  h.fetchCover.mockReset().mockResolvedValue('preview-cover.jpg');
+});
+
+afterEach(() => {
+  for (const [type, fn] of added.splice(0)) document.removeEventListener(type, fn);
+  vi.clearAllTimers();
+  vi.useRealTimers();
+  vi.unstubAllGlobals();
+  vi.restoreAllMocks();
+});
+
+// ---------- boot ----------
+
+describe('boot', () => {
+  it('explains the setup when the build has no Spotify Client ID', async () => {
+    h.auth.clientId = false;
+    await boot();
+    expect(document.title).toBe('Swingster');
+    expect(text('h1')).toBe('Almost ready');
+    expect(text('.steps')).toContain('Add the redirect URI http://localhost:3000/');
+  });
+
+  it('shows a failed login and reloads on Try again', async () => {
+    h.auth.callbackError = 'Spotify login was cancelled or failed: access_denied';
+    await boot();
+    expect(text('h1')).toBe('Hmm.');
+    expect(text('.error')).toBe('Spotify login was cancelled or failed: access_denied');
+    const reload = vi.fn();
+    vi.stubGlobal('location', { ...location, reload });
+    await click('#retry');
+    expect(reload).toHaveBeenCalled();
+  });
+
+  it('asks a logged-out visitor to connect Spotify, with the catalog size', async () => {
+    h.auth.loggedIn = false;
+    await boot();
+    expect(text('h1')).toBe('Name that standard.');
+    expect(text('.fine')).toBe('Requires Spotify Premium. 4 standards · 5 recordings.');
+    await click('#login');
+    expect(h.auth.login).toHaveBeenCalled();
+  });
+
+  it('connects the in-browser player and opens the start screen', async () => {
+    await boot();
+    expect(h.FakeSwing.last.connect).toHaveBeenCalled();
+    expect(text('h1')).toBe('Ready when you are.');
+  });
+
+  it('shows a player that fails to connect', async () => {
+    h.FakeSwing.connectError = new Error('Timed out waiting for the Spotify player to become ready.');
+    await boot();
+    expect(text('h1')).toBe('Hmm.');
+    expect(text('.error')).toBe('Timed out waiting for the Spotify player to become ready.');
+  });
+
+  it('shows errors the player reports later', async () => {
+    await boot();
+    const onError = h.FakeSwing.last.connect.mock.calls[0][0];
+    onError('Spotify Premium is required for in-browser playback.');
+    expect(text('#error')).toBe('Spotify Premium is required for in-browser playback.');
+    expect($('#error')!.hidden).toBe(false);
+  });
+
+  it('asks to log in again for remote mode when the login predates the device permission', async () => {
+    h.widevine = false;
+    h.auth.scopes = [];
+    await boot();
+    expect(text('.panel')).toContain('Connect Spotify once more to let it see your devices.');
+  });
+
+  it('plays through a Spotify device where the browser has no Widevine', async () => {
+    h.widevine = false;
+    h.devices = [device('spk', 'Kitchen speaker'), device('ph', 'iPhone', 'Smartphone', true), device('mac', 'MacBook', 'Computer')];
+    await boot();
+    expect(text('h1')).toBe('Where should it play?');
+    expect(text('.lede')).toContain('This browser can’t play Spotify itself');
+    // The active device comes first.
+    expect([...document.querySelectorAll('.device')].map((b) => b.textContent)).toEqual(['iPhonephone · active', 'Kitchen speakerspeaker', 'MacBookcomputer']);
+    await click('.device[data-i="1"]');
+    expect(h.FakeRemote.last.useDevice).toHaveBeenCalledWith(expect.objectContaining({ id: 'spk' }));
+    expect(localStorage.getItem('swingster.device')).toBe('spk');
+    expect(text('h1')).toBe('Ready when you are.');
+    expect(text('#device')).toBe('♪ Kitchen speaker');
+  });
+
+  it('chooses the last device again while Spotify still lists it', async () => {
+    h.widevine = false;
+    localStorage.setItem('swingster.device', 'ph');
+    h.devices = [device('spk', 'Kitchen speaker'), device('ph', 'iPhone')];
+    await boot();
+    expect(h.FakeRemote.last.useDevice).toHaveBeenCalledWith(expect.objectContaining({ id: 'ph' }));
+    expect(text('h1')).toBe('Ready when you are.');
+  });
+
+  it('can be forced into remote mode with ?remote, and back with ?remote=0', async () => {
+    await boot('?remote');
+    expect(sessionStorage.getItem('swingster.remote')).toBe('1');
+    expect(text('h1')).toBe('Where should it play?');
+    expect(text('.lede')).not.toContain('can’t play Spotify itself');
+
+    for (const [type, fn] of added.splice(0)) document.removeEventListener(type, fn);
+    vi.resetModules();
+    document.body.innerHTML = '<div id="app"></div>';
+    await boot('?remote=0');
+    expect(sessionStorage.getItem('swingster.remote')).toBe('0');
+    expect(text('h1')).toBe('Ready when you are.');
+  });
+});
+
+describe('device screen', () => {
+  beforeEach(() => {
+    h.widevine = false;
+  });
+
+  it('says when no device is found, and looks again on Refresh', async () => {
+    await boot();
+    expect(text('#devices')).toContain('No Spotify devices found yet.');
+    h.devices = [device('ph', 'iPhone')];
+    await click('#refresh');
+    expect(text('#devices')).toBe('iPhonespeaker');
+  });
+
+  it('shows why the device list failed', async () => {
+    h.devices = new Error('Spotify refused the device list. Log out and connect Spotify again.');
+    await boot();
+    expect(text('#error')).toBe('Spotify refused the device list. Log out and connect Spotify again.');
+    expect($('#error')!.hidden).toBe(false);
+  });
+
+  it('moves the current tune to a newly chosen device', async () => {
+    h.devices = [device('ph', 'iPhone'), device('spk', 'Speaker')];
+    await boot();
+    await click('.device[data-i="0"]');
+    await click('#start');
+    const remote = h.FakeRemote.last;
+    expect(remote.play).toHaveBeenCalledWith('sp-alpha-basie');
+    await click('#device');
+    expect(remote.pause).toHaveBeenCalled();
+    expect(text('h1')).toBe('Where should it play?');
+    await click('.device[data-i="1"]');
+    expect(remote.useDevice).toHaveBeenLastCalledWith(expect.objectContaining({ id: 'spk' }));
+    expect(remote.play).toHaveBeenCalledTimes(2);
+    expect(remote.play).toHaveBeenLastCalledWith('sp-alpha-basie');
+    expect(text('h1')).toBe('Name that standard.');
+  });
+
+  it('offers the device screen when the device went to sleep', async () => {
+    h.devices = [device('ph', 'iPhone')];
+    await boot();
+    await click('.device');
+    h.FakeRemote.last.playResults = [new h.DeviceGoneError('Spotify can’t reach “iPhone”.')];
+    await click('#start');
+    expect(text('#error')).toBe('Spotify can’t reach “iPhone”. Choose a device');
+    await click('#error-device');
+    expect(text('h1')).toBe('Where should it play?');
+  });
+
+  it('follows the remote player on a timer', async () => {
+    h.devices = [device('ph', 'iPhone')];
+    await boot();
+    await click('.device');
+    await click('#start');
+    h.FakeRemote.last.state.position = 65_000;
+    await vi.advanceTimersByTimeAsync(500);
+    expect(text('#pos')).toBe('1:05');
+  });
+});
+
+// ---------- start screen ----------
+
+describe('start screen', () => {
+  it('lists the genres with tune counts and what is left to hear', async () => {
+    await boot();
+    expect(text('#left')).toBe('5 recordings of 3 tunes left in this session.');
+    const chips = [...document.querySelectorAll('.genre-chip')].map((c) => [c.querySelector('.genre-name')!.textContent, c.querySelector('.genre-count')!.textContent]);
+    expect(chips).toEqual([
+      ['Early jazz', '1 tune'],
+      ['Swing', '2 tunes'],
+      ['Bebop', '1 tune'],
+      ['Hard bop', '1 tune'],
+    ]);
+    expect(text('.counter')).toBe('0 / 5 heard');
+    expect($<HTMLButtonElement>('#reset-session')!.disabled).toBe(true);
+  });
+
+  it('switches genres on and off, and remembers them', async () => {
+    await boot();
+    const swing = $<HTMLInputElement>('.genre-chip input[value="Swing"]')!;
+    swing.checked = false;
+    swing.dispatchEvent(new Event('change'));
+    expect(text('#left')).toBe('3 recordings of 3 tunes left in this session.');
+    expect(JSON.parse(localStorage.getItem('swingster.excludedGenres')!)).toEqual(['Swing']);
+
+    await click('#genres-none');
+    expect(text('#left')).toBe('Pick at least one genre.');
+    expect($<HTMLButtonElement>('#start')!.disabled).toBe(true);
+
+    await click('#genres-all');
+    expect(text('#left')).toBe('5 recordings of 3 tunes left in this session.');
+    expect([...document.querySelectorAll<HTMLInputElement>('.genre-chip input')].every((b) => b.checked)).toBe(true);
+  });
+
+  it('narrows the years with the slider, pushing the other thumb along', async () => {
+    await boot();
+    expect(text('#year-label')).toBe('Any year');
+    expect($('#years-all')!.hidden).toBe(true);
+    expect(text('.year-ends')).toBe('19261958');
+
+    const from = $<HTMLInputElement>('#year-from')!;
+    const to = $<HTMLInputElement>('#year-to')!;
+    from.value = '1930';
+    from.dispatchEvent(new Event('input'));
+    expect(text('#year-label')).toBe('1930 – 1958');
+    expect(text('#left')).toBe('4 recordings of 2 tunes left in this session.');
+    // Genre counts follow the years: Early jazz (1926) is now empty.
+    expect($('.genre-chip input[value="Early jazz"]')!.closest('.genre-chip')!.classList.contains('empty')).toBe(true);
+    expect($('.genre-chip input[value="Early jazz"]')!.closest('.genre-chip')!.textContent).toContain('0 tunes');
+
+    to.value = '1920';
+    to.dispatchEvent(new Event('input'));
+    expect(text('#year-label')).toBe('In 1926');
+    expect(from.value).toBe('1926');
+
+    to.value = '1945';
+    to.dispatchEvent(new Event('input'));
+    from.value = '1950';
+    from.dispatchEvent(new Event('input'));
+    expect(text('#year-label')).toBe('In 1950');
+    expect(text('#left')).toBe('No recordings in these genres from those years. Widen the range or pick more genres.');
+    expect(from.style.zIndex).toBe('2');
+
+    await click('#years-all');
+    expect(text('#year-label')).toBe('Any year');
+  });
+
+  it('says when everything that matches has been heard', async () => {
+    sessionStorage.setItem('swingster.played', JSON.stringify(['alpha-basie', 'alpha-blakey', 'beta-ella', 'beta-goodman', 'gamma-oliver']));
+    await boot();
+    expect(text('#left')).toBe("You've heard all 5 recordings that match. Widen your filters or reset the session.");
+    expect($<HTMLButtonElement>('#start')!.disabled).toBe(true);
+    expect($<HTMLButtonElement>('#reset-session')!.disabled).toBe(false);
+  });
+
+  it('resets the session after asking', async () => {
+    sessionStorage.setItem('swingster.played', JSON.stringify(['alpha-basie']));
+    await boot();
+    vi.mocked(confirm).mockReturnValueOnce(false);
+    await click('#reset-session');
+    expect(text('.counter')).toBe('1 / 5 heard');
+    await click('#reset-session');
+    expect(confirm).toHaveBeenLastCalledWith("Reset this session? The 1 recordings you've heard can come up again.");
+    expect(h.FakeSwing.last.pause).toHaveBeenCalled();
+    expect(text('.counter')).toBe('0 / 5 heard');
+    expect(text('h1')).toBe('Ready when you are.');
+  });
+
+  it('logs out', async () => {
+    await boot();
+    const reload = vi.fn();
+    vi.stubGlobal('location', { ...location, reload });
+    await click('#logout');
+    expect(h.FakeSwing.last.pause).toHaveBeenCalled();
+    expect(h.auth.logout).toHaveBeenCalled();
+    expect(reload).toHaveBeenCalled();
+  });
+});
+
+// ---------- playing ----------
+
+describe('playing a tune', () => {
+  it('plays a tune without showing anything about it before Reveal', async () => {
+    const player = await startPlaying();
+    expect(player.play).toHaveBeenCalledWith('sp-alpha-basie');
+    expect(text('h1')).toBe('Name that standard.');
+    expect(text()).not.toMatch(/Alpha|Basie|1930|\bSwing\b/);
+    expect(text('.counter')).toBe('1 / 5 heard');
+    expect(JSON.parse(sessionStorage.getItem('swingster.played')!)).toEqual(['alpha-basie']);
+  });
+
+  it('reveals the tune, the band, the date and whether it was the first recording', async () => {
+    await startPlaying();
+    await click('#reveal');
+    expect(text('.eyebrow')).toBe('Swing');
+    expect(text('.title')).toBe('Alpha Stomp');
+    expect(text('.performer')).toBe('Count Basie and His Orchestra');
+    expect(text('.year')).toBe('1930');
+    expect(text('.day')).toBe('May 1New York');
+    expect(text('.first')).toBe('✓The first recording');
+    expect($('.verdict')!.classList.contains('yes')).toBe(true);
+  });
+
+  it('reveals with the R key, and goes on with N only once revealed', async () => {
+    const player = await startPlaying();
+    await key('n');
+    expect(player.play).toHaveBeenCalledTimes(1);
+    await key('R');
+    expect(text('.title')).toBe('Alpha Stomp');
+    await key('N');
+    expect(player.play).toHaveBeenCalledTimes(2);
+    // Another tune than the last, while one is left.
+    expect(player.play).toHaveBeenLastCalledWith('sp-beta-ella');
+    expect(text('h1')).toBe('Name that standard.');
+  });
+
+  it('ignores shortcuts typed into a field or with a modifier key', async () => {
+    await startPlaying();
+    const input = $<HTMLInputElement>('#seek')!;
+    await key('r', {}, input);
+    await key('r', { ctrlKey: true });
+    await key('r', { metaKey: true });
+    await key('r', { altKey: true });
+    expect($('#reveal')).not.toBeNull();
+  });
+
+  it('skips recordings Spotify will not play', async () => {
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {});
+    await boot();
+    h.FakeSwing.last.playResults = [false, true];
+    await click('#start');
+    expect(h.FakeSwing.last.play.mock.calls.map((c) => c[0])).toEqual(['sp-alpha-basie', 'sp-beta-ella']);
+    expect(warn).toHaveBeenCalledWith('Skipping unplayable recording', 'alpha-basie');
+    expect(text('.counter')).toBe('2 / 5 heard');
+  });
+
+  it('gives up after five recordings in a row fail', async () => {
+    vi.spyOn(console, 'warn').mockImplementation(() => {});
+    await boot();
+    h.FakeSwing.last.playResults = [false, false, false, false, false];
+    await click('#start');
+    expect(h.FakeSwing.last.play).toHaveBeenCalledTimes(5);
+    expect(text('#error')).toBe('Spotify could not play several recordings in a row. Check your connection and try again.');
+  });
+
+  it('shows a playback error', async () => {
+    await boot();
+    h.FakeSwing.last.playResults = [new Error('Spotify refused playback (Premium account required).')];
+    await click('#start');
+    expect(text('#error')).toBe('Spotify refused playback (Premium account required).');
+    expect($('#error-device')).toBeNull();
+  });
+
+  it('ends with the whole crate, and starts over', async () => {
+    const player = await startPlaying();
+    for (let i = 0; i < 4; i++) {
+      await key('r');
+      await key('n');
+    }
+    expect(player.play).toHaveBeenCalledTimes(5);
+    await key('r');
+    await key('n');
+    expect(text('h1')).toBe("That's the whole crate.");
+    expect(text('.lede')).toBe("You've heard all 5 recordings this session.");
+    expect($('#genres')).toBeNull();
+    await click('#again');
+    expect(player.play).toHaveBeenCalledTimes(6);
+    expect(text('.counter')).toBe('1 / 5 heard');
+  });
+
+  it('offers to change the filters when the crate was filtered', async () => {
+    localStorage.setItem('swingster.excludedGenres', JSON.stringify(['Swing', 'Bebop', 'Hard bop']));
+    await startPlaying();
+    expect(h.FakeSwing.last.play).toHaveBeenCalledWith('sp-gamma-oliver');
+    await key('r');
+    await key('n');
+    expect(text('.lede')).toBe("You've heard all 1 recording that match your filters this session.");
+    await click('#genres');
+    expect(text('h1')).toBe('Ready when you are.');
+  });
+});
+
+describe('transport', () => {
+  it('shows play/pause, position and length, and follows the player', async () => {
+    const player = await startPlaying();
+    expect(text('#toggle')).toBe('❚❚');
+    expect(text('#dur')).toBe('3:00');
+    player.emit({ paused: true, position: 61_500 });
+    expect(text('#toggle')).toBe('▶');
+    expect(text('#pos')).toBe('1:01');
+    expect($<HTMLInputElement>('#seek')!.value).toBe('342');
+    expect(cssVar('--spin')).toBe('paused');
+    // A timer keeps the position moving between player events.
+    player.state.position = 125_000;
+    await vi.advanceTimersByTimeAsync(500);
+    expect(text('#pos')).toBe('2:05');
+  });
+
+  it('sends play/pause, seek and volume to the player', async () => {
+    const player = await startPlaying();
+    await click('#toggle');
+    expect(player.togglePlay).toHaveBeenCalled();
+    const seek = $<HTMLInputElement>('#seek')!;
+    seek.value = '500';
+    seek.dispatchEvent(new Event('change'));
+    expect(player.seek).toHaveBeenCalledWith(90_000);
+    const vol = $<HTMLInputElement>('#volume')!;
+    expect(vol.value).toBe('80');
+    vol.value = '30';
+    vol.dispatchEvent(new Event('input'));
+    expect(player.setVolume).toHaveBeenCalledWith(0.3);
+  });
+
+  it('toggles play with the space bar, but not on a focused button', async () => {
+    const player = await startPlaying();
+    const e = await key(' ');
+    expect(e.defaultPrevented).toBe(true);
+    expect(player.togglePlay).toHaveBeenCalledTimes(1);
+    await key(' ', {}, $('#reveal')!);
+    expect(player.togglePlay).toHaveBeenCalledTimes(1);
+  });
+
+  it('shows control errors', async () => {
+    const player = await startPlaying();
+    player.togglePlay.mockRejectedValueOnce(new Error('Network down'));
+    await click('#toggle');
+    expect(text('#error')).toBe('Network down');
+  });
+
+  it('hides the volume where the device has none', async () => {
+    h.widevine = false;
+    h.devices = [device('ph', 'iPhone')];
+    await boot();
+    h.FakeRemote.last.supportsVolume = false;
+    await click('.device');
+    await click('#start');
+    expect($('#volume')!.hidden).toBe(true);
+  });
+
+  it('lets the OS media keys go to the next tune or back to the start', async () => {
+    const player = await startPlaying();
+    h.mediaActions.previous!();
+    expect(player.seek).toHaveBeenCalledWith(0);
+    h.mediaActions.next!();
+    await flush();
+    expect(player.play).toHaveBeenCalledTimes(2);
+  });
+
+  it('ignores the OS media keys before the first tune', async () => {
+    await boot();
+    h.mediaActions.next!();
+    h.mediaActions.previous!();
+    await flush();
+    expect(h.FakeSwing.last.play).not.toHaveBeenCalled();
+    expect(h.FakeSwing.last.seek).not.toHaveBeenCalled();
+  });
+
+  it('asks Spotify what is playing when the tab comes back', async () => {
+    const player = await startPlaying();
+    player.resync.mockImplementation(async () => {
+      player.state.position = 30_000;
+    });
+    document.dispatchEvent(new Event('visibilitychange'));
+    await flush();
+    expect(player.resync).toHaveBeenCalled();
+    expect(text('#pos')).toBe('0:30');
+
+    Object.defineProperty(document, 'hidden', { value: true, configurable: true });
+    try {
+      document.dispatchEvent(new Event('visibilitychange'));
+      expect(player.resync).toHaveBeenCalledTimes(1);
+    } finally {
+      delete (document as { hidden?: boolean }).hidden;
+    }
+  });
+});
+
+// ---------- cover colours ----------
+
+describe('cover colours', () => {
+  it('keep the plain sleeve until Reveal, then take the cover’s colours', async () => {
+    const player = await startPlaying();
+    player.emit({ coverUrl: 'cover.jpg' });
+    await flush();
+    expect(h.extractPalette).toHaveBeenCalledWith('cover.jpg');
+    // Nothing about the cover shows before Reveal.
+    expect(cssVar('--c-bg')).toBe(SLEEVE_BG);
+    expect(document.querySelector('img[src="cover.jpg"]')).toBeNull();
+
+    await click('#reveal');
+    expect(cssVar('--c-bg')).toBe(PALETTE.dominant);
+    expect(cssVar('--c-ink')).toBe('#ffffff');
+    expect(cssVar('--c-accent')).toBe(PALETTE.vibrant);
+    expect(document.querySelector('.front.cover img')!.getAttribute('src')).toBe('cover.jpg');
+  });
+
+  it('put a cover that arrives after Reveal on the sleeve', async () => {
+    const player = await startPlaying();
+    await click('#reveal');
+    expect($('.front.paper')).not.toBeNull();
+    player.emit({ coverUrl: 'late.jpg' });
+    await flush();
+    expect($('.front.cover img')!.getAttribute('src')).toBe('late.jpg');
+    expect(cssVar('--c-bg')).toBe(PALETTE.dominant);
+  });
+
+  it('use dark text on a light cover and fall back to it when no colour reads', async () => {
+    h.extractPalette.mockResolvedValue({ ...PALETTE, dominant: '#f4f4f4', vibrant: '#f0f0f0', vibrant2: '#eeeeee', light: '#ffffff', dark: '#e0e0e0' });
+    const player = await startPlaying();
+    player.emit({ coverUrl: 'light.jpg' });
+    await click('#reveal');
+    expect(cssVar('--c-ink')).toBe('#141414');
+    expect(cssVar('--c-accent')).toBe('#141414');
+  });
+
+  it('keep a black-and-white cover black and white', async () => {
+    h.extractPalette.mockResolvedValue({ ...PALETTE, mono: true });
+    const player = await startPlaying();
+    player.emit({ coverUrl: 'bw.jpg' });
+    await click('#reveal');
+    expect(cssVar('--c-accent')).toBe(PALETTE.light);
+  });
+
+  it('ignore a palette that arrives for a cover no longer shown', async () => {
+    let resolveFirst!: (p: typeof PALETTE) => void;
+    h.extractPalette.mockImplementationOnce(() => new Promise((r) => (resolveFirst = r)));
+    const player = await startPlaying();
+    await click('#reveal');
+    player.emit({ coverUrl: 'old.jpg' });
+    player.emit({ coverUrl: 'new.jpg' });
+    await flush();
+    expect(cssVar('--c-bg')).toBe(PALETTE.dominant);
+    resolveFirst({ ...PALETTE, dominant: '#990000' });
+    await flush();
+    expect(cssVar('--c-bg')).toBe(PALETTE.dominant);
+  });
+
+  it('go back to the sleeve for the next tune', async () => {
+    const player = await startPlaying();
+    player.emit({ coverUrl: 'cover.jpg' });
+    await click('#reveal');
+    expect(cssVar('--c-bg')).toBe(PALETTE.dominant);
+    await click('#next');
+    expect(cssVar('--c-bg')).toBe(SLEEVE_BG);
+  });
+
+  it('survive a cover whose colours cannot be read', async () => {
+    h.extractPalette.mockRejectedValue(new Error('tainted canvas'));
+    const player = await startPlaying();
+    player.emit({ coverUrl: 'cover.jpg' });
+    await click('#reveal');
+    expect(cssVar('--c-bg')).toBe(SLEEVE_BG);
+  });
+});
+
+// ---------- the drawer ----------
+
+describe('More about the tune & band', () => {
+  /** Opens the drawer on a revealed tune in the dev preview, which picks a given recording. */
+  async function drawerFor(song: string, rec = 0): Promise<void> {
+    await boot(`?preview&song=${song}&rec=${rec}&reveal`);
+    $('#more')!.focus();
+    await click('#more');
+  }
+
+  it('describes the recording, the band and the tune', async () => {
+    await drawerFor('alpha');
+    expect($('.drawer')!.hidden).toBe(false);
+    expect(text('.drawer h2')).toBe('Alpha Stomp');
+    expect(text('.drawer dl')).toBe('Billed asCount Basie and His Orchestra RecordedMay 1, 1930, New York First released onVictor 123 StyleSwing');
+    expect(text('.drawer .note')).toBe('The original.');
+    expect([...document.querySelectorAll('.drawer .player')].map((p) => p.textContent!.replace(/\s+/g, ' ').trim())).toEqual([
+      'Lester Young tenor saxophone',
+      'Jo Jones drums',
+    ]);
+    expect(document.querySelectorAll('.drawer .player img')).toHaveLength(2);
+    expect(text('.drawer')).toContain('Music by Ann Writer & Bob Writer, lyrics by Lyn Lyricist in 1930.');
+    expect(text('.drawer')).toContain('Written for a revue.');
+    expect(text('.drawer .facts')).toBe('It was a hit.');
+    expect(text('.drawer')).toContain('Victor session.');
+  });
+
+  it('names the sources by site', async () => {
+    await drawerFor('alpha');
+    const recordingSources = [...document.querySelectorAll('.drawer section:nth-of-type(5) p.small:first-of-type a')].map((a) => a.textContent);
+    expect(recordingSources).toEqual(['Wikipedia', 'UCSB Discography of American Historical Recordings', 'ClassicJazzStandards.com', 'example.org']);
+    const links = [...document.querySelectorAll('.drawer .links a')].map((a) => a.getAttribute('href'));
+    expect(links).toEqual(['https://www.jazzstandards.com/compositions-0/alphastomp.htm', 'https://open.spotify.com/track/sp-alpha-basie']);
+  });
+
+  it('says whose recording came first when this one did not', async () => {
+    await drawerFor('alpha', 1);
+    expect(text('.drawer')).toContain('Not the first recording');
+    expect(text('.drawer')).toContain('The first recording was by Count Basie and His Orchestra (May 1, 1930).');
+    expect(text('.drawer dl')).toContain('Hard bop · Hard bop (live)');
+    expect(text('.drawer')).toContain("Our sources don't list the musicians on this recording.");
+  });
+
+  it('handles a release date, bare names, featured notes and an unknown first recording', async () => {
+    await drawerFor('beta');
+    expect(text('.drawer dl')).toContain('ReleasedJuly 1945 (recording date unknown)');
+    expect([...document.querySelectorAll('.drawer .player')].map((p) => p.querySelector('.badge')!.classList.contains('none'))).toEqual([true, true]);
+    expect(text('.drawer')).toContain('First recording unknown');
+    expect(text('.drawer')).toContain('Written by Trad..');
+    expect($('.drawer .links')!.textContent).not.toContain('JazzStandards.com');
+  });
+
+  it('lists the notes it could not read as players', async () => {
+    await boot('?preview&song=alpha&reveal');
+    // Swap in personnel that is only notes for this check.
+    const { songs } = await import('./catalog');
+    songs.find((s) => s.id === 'alpha')!.recordings[0].personnel = 'arranged by Someone; with strings';
+    await click('#more');
+    expect(text('.drawer .muted.small')).toBe('arranged by Someone · with strings');
+  });
+
+  it('calls a later first recording the earliest known', async () => {
+    await drawerFor('gamma');
+    expect(text('.drawer')).toContain('The earliest known recording was by Papa Charlie Jackson (May 1925).');
+  });
+
+  it('closes with ✕, Escape, the scrim or I, and gives the focus back', async () => {
+    await drawerFor('alpha');
+    expect(document.activeElement!.id).toBe('close');
+    await click('#close');
+    expect($('.drawer')!.hidden).toBe(true);
+    expect(document.activeElement!.id).toBe('more');
+
+    await key('i');
+    expect($('.drawer')!.hidden).toBe(false);
+    await key('Escape');
+    expect($('.drawer')!.hidden).toBe(true);
+
+    await key('I');
+    await click('.scrim');
+    expect($('.drawer')!.hidden).toBe(true);
+
+    await key('i');
+    await key('i');
+    expect($('.drawer')!.hidden).toBe(true);
+    await key('Escape'); // closing a closed drawer does nothing
+    expect($('.drawer')!.hidden).toBe(true);
+  });
+
+  it('only opens after Reveal', async () => {
+    await boot('?preview&song=alpha');
+    await key('i');
+    expect($('.drawer')!.hidden).toBe(true);
+  });
+
+  it('goes on to the next tune from the drawer', async () => {
+    await drawerFor('alpha');
+    await click('#d-next');
+    expect($('.drawer')!.hidden).toBe(true);
+    expect(text('h1')).toBe('Name that standard.');
+  });
+});
+
+// ---------- dev previews ----------
+
+describe('dev previews', () => {
+  it('shows the start screen without Spotify', async () => {
+    await boot('?preview=start');
+    expect(text('h1')).toBe('Ready when you are.');
+    expect(h.FakeSwing.last.connect).not.toHaveBeenCalled();
+  });
+
+  it('shows the device screen with made-up devices', async () => {
+    await boot('?preview=devices');
+    expect(text('#devices')).toBe('iPhonephone · activeKitchen speakerspeakerMacBook Procomputer');
+  });
+
+  it('plays a picked tune without a player, with its cover from oEmbed', async () => {
+    await boot('?preview&song=alpha&rec=1&reveal');
+    expect(text('.performer')).toBe('Art Blakey’s Jazz Messengers');
+    expect(text('.day')).toBe('October 30');
+    expect(h.fetchCover).toHaveBeenCalledWith('sp-alpha-blakey');
+    expect($('.front.cover img')!.getAttribute('src')).toBe('preview-cover.jpg');
+    // Play/pause only flips the button.
+    expect(text('#toggle')).toBe('❚❚');
+    await click('#toggle');
+    expect(text('#toggle')).toBe('▶');
+    expect(h.FakeSwing.last.togglePlay).not.toHaveBeenCalled();
+    // Next picks at random, without Spotify.
+    await click('#next');
+    expect(h.FakeSwing.last.play).not.toHaveBeenCalled();
+    expect(text('h1')).toBe('Name that standard.');
+  });
+
+  it('picks at random when the tune is unknown or has nothing playable', async () => {
+    await boot('?preview&song=delta&reveal');
+    expect(text('.title')).toBe('Alpha Stomp');
+  });
+
+  it('shows a year-only recording as Recorded, and a long title smaller', async () => {
+    await boot('?preview&song=beta&rec=1&reveal');
+    expect(text('.day')).toBe('Recorded');
+    expect($('.title')!.classList.contains('long')).toBe(true);
+    expect(text('.first')).toBe('?First recording unknown');
+  });
+
+  it('shows the whole crate when nothing is left to preview', async () => {
+    localStorage.setItem('swingster.excludedGenres', JSON.stringify(['Swing', 'Bebop', 'Hard bop', 'Early jazz']));
+    await boot('?preview');
+    expect(text('h1')).toBe("That's the whole crate.");
+  });
+});
