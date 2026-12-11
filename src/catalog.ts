@@ -163,6 +163,10 @@ export function genreStats(include: (r: Recording) => boolean = () => true): Gen
 }
 
 const PLAYED_KEY = 'swingster.played';
+/** Recordings Spotify refused to play this session: skipped until Reset session or a new tab, not counted as heard. */
+const FAILED_KEY = 'swingster.failed';
+/** When each recording was last heard, across sessions ({ id: epoch ms }), so the picker can let recent ones rest. */
+const HISTORY_KEY = 'swingster.history';
 /** Genres the player switched off. Stored as exclusions so genres added later are on by default. */
 const EXCLUDED_GENRES_KEY = 'swingster.excludedGenres';
 /**
@@ -171,32 +175,119 @@ const EXCLUDED_GENRES_KEY = 'swingster.excludedGenres';
  */
 const YEAR_RANGE_KEY = 'swingster.yearRange';
 
+const DAY = 24 * 60 * 60 * 1000;
+
+/**
+ * Tuning for Session.next(). Every weight is worked out only from recordings that pass the filters.
+ * `npm run picks:simulate` shows how a change plays out over a few hundred picks.
+ */
+export const PICK_TUNING = {
+  /** A tune's weight grows with its number of versions (within the filters) to this power: a slight preference. */
+  popularity: 0.3,
+  /** Each version of a tune heard this session (within the filters) multiplies the tune's weight by this. */
+  freshness: 0.35,
+  /** A tune heard in the last this many picks is left out, unless nothing else is left. */
+  tuneCooldown: 15,
+  /** A performer heard in the last this many picks... */
+  artistCooldown: 5,
+  /** ...has their versions' weight multiplied by this. */
+  artistPenalty: 0.1,
+  /** When the last this many picks all came from one decade... */
+  decadeRun: 2,
+  /** ...versions from that decade have their weight multiplied by this. */
+  decadePenalty: 0.1,
+  /** A version's weight is divided by (versions from its decade within the filters) to this power, so busy decades don't crowd out the rest. */
+  eraBalance: 0.5,
+  /** A recording heard in an earlier session rests this many days (left out unless nothing else is left)... */
+  restDays: 14,
+  /** ...then comes back at this share of its weight... */
+  returnWeight: 0.1,
+  /** ...rising to its full weight after this many days. */
+  fullDays: 60,
+  /** Weight that a left-out tune or version gets when nothing else is left, so the session never runs dry early. */
+  lastResort: 1e-6,
+};
+
 interface StoredYearRange {
   from: number | null;
   to: number | null;
 }
 
+/** A tune with recordings that pass the filters. */
+interface FilteredSong {
+  song: Song;
+  recordings: Recording[];
+}
+
+/** What the filters leave, worked out once per filter change. */
+interface Filtered {
+  songs: FilteredSong[];
+  /** Recordings passing the filters, per decade (for era balance). */
+  perDecade: Map<number, number>;
+}
+
+/** A tune that can be picked now, with the weight of picking it. */
+interface Candidate {
+  song: Song;
+  /** Its recordings that pass the filters and haven't been heard or refused this session. */
+  left: Recording[];
+  weight: number;
+}
+
+/** What the last few picks were, for the cooldowns. */
+interface Recent {
+  songs: Set<string>;
+  performers: Set<string>;
+  /** The decade the last `decadeRun` picks all came from, or null. */
+  decadeRun: number | null;
+}
+
+let index: Map<string, { song: Song; recording: Recording }> | undefined;
+
+/** Every recording by id, with its tune. */
+function byId(id: string): { song: Song; recording: Recording } | undefined {
+  if (!index) {
+    index = new Map();
+    for (const song of songs) for (const recording of song.recordings) index.set(recording.id, { song, recording });
+  }
+  return index.get(id);
+}
+
+function decadeOf(r: Recording): number {
+  return Math.floor(recordingYear(r) / 10) * 10;
+}
+
 /**
- * Recordings already played in this browser session (survives reloads, not new tabs),
- * plus the genre and year filters (remembered across sessions).
+ * Recordings already played in this browser session (survives reloads, not new tabs), when each recording
+ * was last heard (across sessions), and the genre and year filters (remembered across sessions).
  */
 export class Session {
   private played: Set<string>;
+  private failed: Set<string>;
+  private history: Map<string, number>;
   private excluded: Set<string>;
   private yearRange: StoredYearRange;
-  private lastSongId: string | null = null;
+  private cache: Filtered | null = null;
 
   constructor() {
     this.played = new Set(readJson(() => sessionStorage, PLAYED_KEY));
+    this.failed = new Set(readJson(() => sessionStorage, FAILED_KEY));
+    this.history = readHistory(Date.now());
     this.excluded = new Set(readJson(() => localStorage, EXCLUDED_GENRES_KEY));
     this.yearRange = readYearRange();
   }
 
   private persist(): void {
     writeJson(() => sessionStorage, PLAYED_KEY, [...this.played]);
+    writeJson(() => sessionStorage, FAILED_KEY, [...this.failed]);
+    writeJson(() => localStorage, HISTORY_KEY, Object.fromEntries(this.history));
   }
 
-  /** Whether a recording passes the current filters (playable, in a selected genre and in the year range). */
+  /**
+   * Whether a recording passes the current filters (playable, in a selected genre and in the year range).
+   * The one place a filter is defined: a new filter is a new condition here, set through `changeFilters`,
+   * and the counts and every weight of the picker follow it.
+   */
   matches(r: Recording): boolean {
     return isPlayable(r) && !this.excluded.has(r.genre) && this.inYearRange(r);
   }
@@ -206,6 +297,14 @@ export class Session {
     const y = recordingYear(r);
     const { from, to } = this.yearRange;
     return (from === null || y >= from) && (to === null || y <= to);
+  }
+
+  /** Every filter setter goes through here: it applies the change, saves the filters and drops the cached counts. */
+  private changeFilters(change: () => void): void {
+    change();
+    this.cache = null;
+    writeJson(() => localStorage, EXCLUDED_GENRES_KEY, [...this.excluded]);
+    writeJson(() => localStorage, YEAR_RANGE_KEY, this.yearRange);
   }
 
   /** First year of the selected range, clamped to the catalog's bounds. */
@@ -235,12 +334,7 @@ export class Session {
     if (from > to) [from, to] = [to, from];
     from = clamp(Math.round(from), b.min, b.max);
     to = clamp(Math.round(to), b.min, b.max);
-    this.yearRange = { from: from <= b.min ? null : from, to: to >= b.max ? null : to };
-    try {
-      localStorage.setItem(YEAR_RANGE_KEY, JSON.stringify(this.yearRange));
-    } catch {
-      /* ignore */
-    }
+    this.changeFilters(() => (this.yearRange = { from: from <= b.min ? null : from, to: to >= b.max ? null : to }));
   }
 
   isGenreSelected(genre: string): boolean {
@@ -248,18 +342,42 @@ export class Session {
   }
 
   setGenreSelected(genre: string, selected: boolean): void {
-    if (selected) this.excluded.delete(genre);
-    else this.excluded.add(genre);
-    writeJson(() => localStorage, EXCLUDED_GENRES_KEY, [...this.excluded]);
+    this.changeFilters(() => (selected ? this.excluded.delete(genre) : this.excluded.add(genre)));
   }
 
+  /** Marks a recording as heard: this session (so it won't come up again) and in the history across sessions. */
   markPlayed(recordingId: string): void {
     this.played.add(recordingId);
+    this.history.set(recordingId, Date.now());
     this.persist();
   }
 
+  /** Spotify refused a recording: it doesn't count as heard, and is skipped until the next session. */
+  markFailed(recordingId: string): void {
+    this.played.delete(recordingId);
+    this.history.delete(recordingId);
+    this.failed.add(recordingId);
+    this.persist();
+  }
+
+  /** Tunes and recordings that pass the filters, worked out once per filter change. */
+  private filtered(): Filtered {
+    if (this.cache) return this.cache;
+    const perDecade = new Map<number, number>();
+    const filtered: FilteredSong[] = [];
+    for (const song of songs) {
+      const recordings = song.recordings.filter((r) => this.matches(r));
+      if (recordings.length === 0) continue;
+      filtered.push({ song, recordings });
+      for (const r of recordings) perDecade.set(decadeOf(r), (perDecade.get(decadeOf(r)) ?? 0) + 1);
+    }
+    this.cache = { songs: filtered, perDecade };
+    return this.cache;
+  }
+
+  /** Recordings matching the filters, minus those Spotify refused this session. */
   private selected(): Recording[] {
-    return songs.flatMap((s) => s.recordings.filter((r) => this.matches(r)));
+    return this.filtered().songs.flatMap((s) => s.recordings.filter((r) => !this.failed.has(r.id)));
   }
 
   /** Recordings heard this session, across all genres (what Reset session clears). */
@@ -267,7 +385,7 @@ export class Session {
     return this.played.size;
   }
 
-  /** Recordings matching the filters. */
+  /** Recordings matching the filters (and not refused by Spotify this session). */
   get totalCount(): number {
     return this.selected().length;
   }
@@ -279,29 +397,140 @@ export class Session {
 
   /** Tunes with at least one recording matching the filters. */
   get selectedSongCount(): number {
-    return songs.filter((s) => s.recordings.some((r) => this.matches(r))).length;
+    return this.filtered().songs.filter((s) => s.recordings.some((r) => !this.failed.has(r.id))).length;
   }
 
+  /** Starts a fresh session: everything heard or refused can come up again (the history across sessions stays). */
   reset(): void {
     this.played.clear();
+    this.failed.clear();
     this.persist();
   }
 
+  /** The tunes and performers of the last few picks this session, whatever the filters are now. */
+  private recent(): Recent {
+    const t = PICK_TUNING;
+    const picks = [...this.played].flatMap((id) => byId(id) ?? []);
+    const last = (n: number) => picks.slice(Math.max(0, picks.length - n));
+    const decades = last(t.decadeRun).map((p) => decadeOf(p.recording));
+    return {
+      songs: new Set(last(t.tuneCooldown).map((p) => p.song.id)),
+      performers: new Set(last(t.artistCooldown).map((p) => p.recording.performer)),
+      decadeRun: decades.length === t.decadeRun && decades.every((d) => d === decades[0]) ? decades[0] : null,
+    };
+  }
+
+  /** How much a recording heard in an earlier session still holds it back: 0 while it rests, then rising to 1. */
+  private rested(r: Recording, now: number, leftOut: number): number {
+    const t = PICK_TUNING;
+    const heard = this.history.get(r.id);
+    if (heard === undefined) return 1;
+    const days = (now - heard) / DAY;
+    if (days < t.restDays) return leftOut;
+    if (days >= t.fullDays) return 1;
+    return t.returnWeight + ((1 - t.returnWeight) * (days - t.restDays)) / (t.fullDays - t.restDays);
+  }
+
+  private versionWeight(r: Recording, recent: Recent, now: number, leftOut: number): number {
+    const t = PICK_TUNING;
+    const decade = decadeOf(r);
+    return (
+      this.filtered().perDecade.get(decade)! ** -t.eraBalance *
+      (recent.performers.has(r.performer) ? t.artistPenalty : 1) *
+      (recent.decadeRun === decade ? t.decadePenalty : 1) *
+      this.rested(r, now, leftOut)
+    );
+  }
+
   /**
-   * Picks a song uniformly at random (so tunes with many versions don't dominate),
-   * then one of its unplayed recordings matching the filters. Avoids the same song twice in a row when possible.
+   * Every tune that can be picked now, with its weight. Cooldowns and resting recordings weigh 0 at first;
+   * only when that leaves nothing do they get a tiny weight instead (`leftOut`).
+   */
+  private candidates(recent: Recent, now: number): { tunes: Candidate[]; leftOut: number } {
+    const strict = this.weigh(recent, now, 0);
+    if (strict.length === 0 || strict.some((c) => c.weight > 0)) return { tunes: strict, leftOut: 0 };
+    return { tunes: this.weigh(recent, now, PICK_TUNING.lastResort), leftOut: PICK_TUNING.lastResort };
+  }
+
+  private weigh(recent: Recent, now: number, leftOut: number): Candidate[] {
+    const t = PICK_TUNING;
+    const tunes: Candidate[] = [];
+    for (const { song, recordings } of this.filtered().songs) {
+      const left = recordings.filter((r) => !this.played.has(r.id) && !this.failed.has(r.id));
+      if (left.length === 0) continue;
+      const heard = recordings.filter((r) => this.played.has(r.id)).length;
+      const rest = left.reduce((sum, r) => sum + this.rested(r, now, leftOut), 0) / left.length;
+      const weight = recordings.length ** t.popularity * t.freshness ** heard * (recent.songs.has(song.id) ? leftOut : 1) * rest;
+      tunes.push({ song, left, weight });
+    }
+    return tunes;
+  }
+
+  /**
+   * The chance of each tune coming up next (by song id), and of each of its versions (by recording id) once
+   * that tune is picked. For tests and the simulation; `next()` draws from the same weights.
+   */
+  chances(): { tunes: Map<string, number>; versions: Map<string, Map<string, number>> } {
+    const now = Date.now();
+    const recent = this.recent();
+    const { tunes, leftOut } = this.candidates(recent, now);
+    const share = <T>(items: T[], weight: (x: T) => number, key: (x: T) => string) => {
+      const ws = items.map(weight);
+      const total = ws.reduce((a, b) => a + b, 0);
+      return new Map(items.map((x, i) => [key(x), ws[i] / total]));
+    };
+    return {
+      tunes: share(tunes, (c) => c.weight, (c) => c.song.id),
+      versions: new Map(
+        tunes.map((c) => [c.song.id, share(c.left, (r) => this.versionWeight(r, recent, now, leftOut), (r) => r.id)]),
+      ),
+    };
+  }
+
+  /**
+   * Picks a tune, then one of its unplayed versions, each at random by weight (see PICK_TUNING):
+   * tunes with more versions come up slightly more often, tunes heard this session fade, recent tunes,
+   * performers and decades step back, recordings heard in the last two weeks rest, and busy decades are evened out.
    */
   next(): Pick | null {
-    const candidates = songs
-      .map((song) => ({ song, left: song.recordings.filter((r) => this.matches(r) && !this.played.has(r.id)) }))
-      .filter((c) => c.left.length > 0);
-    if (candidates.length === 0) return null;
-    const pool = candidates.length > 1 ? candidates.filter((c) => c.song.id !== this.lastSongId) : candidates;
-    const { song, left } = pool[Math.floor(Math.random() * pool.length)];
-    const recording = left[Math.floor(Math.random() * left.length)];
-    this.lastSongId = song.id;
+    const now = Date.now();
+    const recent = this.recent();
+    const { tunes, leftOut } = this.candidates(recent, now);
+    if (tunes.length === 0) return null;
+    const { song, left } = weightedPick(tunes, (c) => c.weight);
+    const recording = weightedPick(left, (r) => this.versionWeight(r, recent, now, leftOut));
     return { song, recording };
   }
+}
+
+/** One item at random, each with a chance proportional to its weight (items weighing 0 never come up). */
+function weightedPick<T>(items: T[], weight: (x: T) => number): T {
+  const ws = items.map(weight);
+  let x = Math.random() * ws.reduce((a, b) => a + b, 0);
+  for (let i = 0; i < items.length; i++) {
+    if (x < ws[i]) return items[i];
+    x -= ws[i];
+  }
+  // Rounding can leave x just past the total: take the last item that can come up.
+  let last = items.length - 1;
+  while (ws[last] === 0) last--;
+  return items[last];
+}
+
+function readHistory(now: number): Map<string, number> {
+  const history = new Map<string, number>();
+  try {
+    const v: unknown = JSON.parse(localStorage.getItem(HISTORY_KEY) ?? '{}');
+    if (v && typeof v === 'object' && !Array.isArray(v)) {
+      for (const [id, at] of Object.entries(v)) {
+        // Entries past fullDays no longer hold anything back, so they're dropped to keep the history small.
+        if (typeof at === 'number' && now - at < PICK_TUNING.fullDays * DAY) history.set(id, at);
+      }
+    }
+  } catch {
+    /* ignore */
+  }
+  return history;
 }
 
 function readJson(storage: () => Storage, key: string): string[] {
@@ -331,7 +560,7 @@ function readYearRange(): StoredYearRange {
   return { from: null, to: null };
 }
 
-function writeJson(storage: () => Storage, key: string, value: string[]): void {
+function writeJson(storage: () => Storage, key: string, value: unknown): void {
   try {
     storage().setItem(key, JSON.stringify(value));
   } catch {

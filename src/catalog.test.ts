@@ -3,7 +3,7 @@
 // Runs against a small fixture catalog (src/test/fixtures.ts), not the real one.
 
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { formatDate, genreStats, isPlayable, recordingYear, Session, songs, yearBounds, type Recording } from './catalog';
+import { formatDate, genreStats, isPlayable, PICK_TUNING, recordingYear, Session, songs, yearBounds, type Recording } from './catalog';
 
 vi.mock('./data/songs.ts', async () => ({ songs: (await import('./test/fixtures.ts')).fixtureSongs() }));
 
@@ -173,6 +173,8 @@ describe('Session', () => {
     expect(() => s.setGenreSelected('Swing', false)).not.toThrow();
     expect(() => s.setYearRange(1930, 1940)).not.toThrow();
     expect(s.playedCount).toBe(1);
+    expect(() => s.markFailed('alpha-basie')).not.toThrow();
+    expect(s.playedCount).toBe(0);
     expect(s.isGenreSelected('Swing')).toBe(false);
     expect(s.yearFrom).toBe(1930);
   });
@@ -259,7 +261,8 @@ describe('Session', () => {
     const s = new Session();
     const first = s.next()!;
     expect(first.song.id).toBe('alpha');
-    // Math.random() = 0 would pick alpha again, but it's left out of the pool.
+    s.markPlayed(first.recording.id);
+    // Math.random() = 0 would pick alpha again, but it's in its cooldown.
     expect(s.next()!.song.id).toBe('beta');
   });
 
@@ -279,5 +282,191 @@ describe('Session', () => {
     for (const g of genreStats()) s.setGenreSelected(g.genre, false);
     expect(s.totalCount).toBe(0);
     expect(s.next()).toBeNull();
+  });
+});
+
+describe('Session: refused recordings', () => {
+  it('takes a refused recording out of the heard list and the total until the session is reset', () => {
+    const s = new Session();
+    s.markPlayed('alpha-basie');
+    s.markFailed('alpha-basie');
+    expect(s.playedCount).toBe(0);
+    expect(s.totalCount).toBe(4);
+    expect(JSON.parse(sessionStorage.getItem('swingster.failed')!)).toEqual(['alpha-basie']);
+    expect(JSON.parse(localStorage.getItem('swingster.history')!)).toEqual({});
+    // A reload keeps skipping it.
+    expect(new Session().chances().versions.get('alpha')).toEqual(new Map([['alpha-blakey', 1]]));
+    s.reset();
+    expect(s.totalCount).toBe(5);
+    expect(new Session().totalCount).toBe(5);
+  });
+
+  it('drops a tune from the count when all its recordings were refused', () => {
+    const s = new Session();
+    s.markFailed('gamma-oliver');
+    expect(s.selectedSongCount).toBe(2);
+  });
+});
+
+describe('Session: weighted picks', () => {
+  const tuning = { ...PICK_TUNING };
+  afterEach(() => {
+    Object.assign(PICK_TUNING, tuning);
+    vi.useRealTimers();
+  });
+
+  const tunes = (s: Session) => s.chances().tunes;
+  const versions = (s: Session, song: string) => s.chances().versions.get(song)!;
+
+  it('slightly prefers tunes with more versions, counted within the filters', () => {
+    const s = new Session();
+    // alpha and beta have 2 playable versions each, gamma 1.
+    const c = tunes(s);
+    expect(c.get('alpha')! / c.get('gamma')!).toBeCloseTo(2 ** 0.3);
+    expect(c.get('alpha')).toBeCloseTo(c.get('beta')!);
+    expect([...c.values()].reduce((a, b) => a + b)).toBeCloseTo(1);
+    // Without Hard bop, alpha has one version left, like gamma.
+    s.setGenreSelected('Hard bop', false);
+    expect(tunes(s).get('alpha')).toBeCloseTo(tunes(s).get('gamma')!);
+  });
+
+  it('follows every filter: changing one changes the chances', () => {
+    const s = new Session();
+    const before = tunes(s);
+    s.setYearRange(1930, 1958);
+    expect(tunes(s).has('gamma')).toBe(false);
+    s.setYearRange(1926, 1958);
+    expect(tunes(s)).toEqual(before);
+    s.setGenreSelected('Bebop', false);
+    expect(tunes(s).get('beta')).toBeLessThan(before.get('beta')!);
+    s.setGenreSelected('Bebop', true);
+    expect(tunes(s)).toEqual(before);
+  });
+
+  it('fades a tune for each version of it heard this session', () => {
+    PICK_TUNING.tuneCooldown = 0;
+    const s = new Session();
+    s.markPlayed('beta-goodman');
+    const c = tunes(s);
+    // beta: 2 ** 0.3 × 0.35; gamma: 1.
+    expect(c.get('beta')! / c.get('gamma')!).toBeCloseTo(2 ** 0.3 * 0.35);
+    // A heard version outside the filters doesn't count.
+    s.setGenreSelected('Swing', false);
+    expect(tunes(s).get('beta')).toBeCloseTo(tunes(s).get('gamma')!);
+  });
+
+  it('leaves out tunes heard in the last picks, whatever the filters are now', () => {
+    const s = new Session();
+    s.markPlayed('alpha-basie');
+    s.setGenreSelected('Swing', false);
+    expect(tunes(s).get('alpha')).toBe(0);
+    expect(tunes(s).get('beta')! + tunes(s).get('gamma')!).toBeCloseTo(1);
+  });
+
+  it('lets a tune come back once its cooldown has passed', () => {
+    PICK_TUNING.tuneCooldown = 1;
+    const s = new Session();
+    s.markPlayed('alpha-basie');
+    s.markPlayed('beta-goodman');
+    expect(tunes(s).get('alpha')).toBeGreaterThan(0);
+    expect(tunes(s).get('beta')).toBe(0);
+  });
+
+  it('ignores heard recordings that are no longer in the catalog', () => {
+    sessionStorage.setItem('swingster.played', JSON.stringify(['gone-forever']));
+    expect(tunes(new Session()).get('alpha')).toBeCloseTo(tunes(new Session()).get('beta')!);
+  });
+
+  it('evens out decades, counting only recordings within the filters', () => {
+    const s = new Session();
+    // alpha: basie (1930s, shared with goodman) against blakey (the only 1950s recording).
+    expect(versions(s, 'alpha').get('alpha-blakey')).toBeCloseTo(1 / (1 + 2 ** -0.5));
+    const goodman = recording('beta-goodman');
+    goodman.genre = 'Latin jazz';
+    try {
+      s.setGenreSelected('Latin jazz', false);
+      expect(versions(s, 'alpha').get('alpha-blakey')).toBeCloseTo(0.5);
+    } finally {
+      goodman.genre = 'Swing';
+    }
+  });
+
+  it('holds back a performer heard in the last picks', () => {
+    PICK_TUNING.tuneCooldown = 0;
+    const goodman = recording('beta-goodman');
+    goodman.performer = 'Count Basie and His Orchestra';
+    try {
+      const s = new Session();
+      s.markPlayed('alpha-basie');
+      // ella (1940s) weighs 1; goodman (1930s, 2 there) weighs 2 ** -0.5 × 0.1.
+      const g = 2 ** -0.5 * 0.1;
+      expect(versions(s, 'beta').get('beta-goodman')).toBeCloseTo(g / (1 + g));
+    } finally {
+      goodman.performer = 'Benny Goodman Trio';
+    }
+  });
+
+  it('holds back a decade that filled the last picks', () => {
+    PICK_TUNING.tuneCooldown = 0;
+    const s = new Session();
+    s.markPlayed('beta-goodman');
+    // One 1930s pick isn't a run of two yet.
+    expect(versions(s, 'alpha').get('alpha-blakey')).toBeCloseTo(1 / (1 + 2 ** -0.5));
+    PICK_TUNING.decadeRun = 1;
+    const b = 2 ** -0.5 * 0.1;
+    expect(versions(s, 'alpha').get('alpha-basie')).toBeCloseTo(b / (1 + b));
+  });
+
+  it('rests recordings heard in an earlier session for two weeks, then brings them back gradually', () => {
+    vi.useFakeTimers({ toFake: ['Date'] });
+    const day = 24 * 60 * 60 * 1000;
+    const t0 = new Date('2026-01-01T12:00:00Z').getTime();
+    vi.setSystemTime(t0);
+    const s = new Session();
+    s.markPlayed('alpha-basie');
+    s.reset();
+    expect(JSON.parse(localStorage.getItem('swingster.history')!)).toEqual({ 'alpha-basie': t0 });
+    vi.setSystemTime(t0 + day);
+    const fresh = new Session();
+    expect(versions(fresh, 'alpha').get('alpha-basie')).toBe(0);
+    // alpha's weight is halved: one of its two versions is resting.
+    expect(tunes(fresh).get('alpha')! / tunes(fresh).get('beta')!).toBeCloseTo(0.5);
+    // Halfway from day 14 to day 60 it's back at 0.1 + 0.9 × 0.5 of its weight.
+    vi.setSystemTime(t0 + 37 * day);
+    const blakey = 1;
+    const basie = 2 ** -0.5 * 0.55;
+    expect(versions(fresh, 'alpha').get('alpha-basie')).toBeCloseTo(basie / (basie + blakey));
+    vi.setSystemTime(t0 + 60 * day);
+    expect(versions(fresh, 'alpha').get('alpha-basie')).toBeCloseTo(2 ** -0.5 / (2 ** -0.5 + 1));
+    // A new session forgets entries that no longer hold anything back.
+    new Session().markPlayed('gamma-oliver');
+    expect(Object.keys(JSON.parse(localStorage.getItem('swingster.history')!))).toEqual(['gamma-oliver']);
+  });
+
+  it('ignores a corrupt or malformed history', () => {
+    for (const bad of ['{oops', '[1, 2]', '"x"', JSON.stringify({ 'alpha-basie': 'yesterday' })]) {
+      localStorage.setItem('swingster.history', bad);
+      expect(versions(new Session(), 'alpha').get('alpha-basie')).toBeGreaterThan(0);
+    }
+  });
+
+  it('still plays resting and cooling-down tunes when nothing else is left', () => {
+    const s = new Session();
+    for (const id of ['alpha-basie', 'alpha-blakey', 'beta-ella', 'beta-goodman']) s.markPlayed(id);
+    s.reset();
+    s.markPlayed('gamma-oliver');
+    // Every tune is either cooling down (gamma, now heard) or resting (the rest, heard in the last two weeks).
+    const c = tunes(s);
+    expect([...c.values()].every((p) => p > 0)).toBe(true);
+    expect(s.next()).not.toBeNull();
+  });
+
+  it('never picks a tune that weighs 0, even when rounding runs past the total', () => {
+    const s = new Session();
+    s.markPlayed('gamma-oliver');
+    s.reset();
+    // gamma is resting and last in the list: a draw at the very top falls back to beta.
+    vi.spyOn(Math, 'random').mockReturnValue(1);
+    expect(s.next()!.song.id).toBe('beta');
   });
 });

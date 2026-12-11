@@ -628,9 +628,11 @@ describe('playing a tune', () => {
     await boot();
     h.FakeSwing.last.playResults = [false, true];
     await click('#start');
-    expect(h.FakeSwing.last.play.mock.calls.map((c) => c[0])).toEqual(['sp-alpha-basie', 'sp-beta-ella']);
+    expect(h.FakeSwing.last.play.mock.calls.map((c) => c[0])).toEqual(['sp-alpha-basie', 'sp-alpha-blakey']);
     expect(warn).toHaveBeenCalledWith('Skipping unplayable recording', 'alpha-basie');
-    expect(text('.counter')).toBe('2 / 5 heard');
+    // The refused recording isn't counted as heard, and drops out of this session's total.
+    expect(text('.counter')).toBe('1 / 4 heard');
+    expect(JSON.parse(sessionStorage.getItem('swingster.failed')!)).toEqual(['alpha-basie']);
   });
 
   it('gives up after five recordings in a row fail', async () => {

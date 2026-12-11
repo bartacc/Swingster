@@ -774,6 +774,8 @@ async function nextTune(): Promise<void> {
       session.markPlayed(pick.recording.id);
       startPick(pick);
       if (await player.play(pick.recording.spotifyId)) return;
+      // Not heard after all: skipped for the rest of the session, retried in the next one.
+      session.markFailed(pick.recording.id);
       console.warn('Skipping unplayable recording', pick.recording.id);
     }
     showError('Spotify could not play several recordings in a row. Check your connection and try again.');
