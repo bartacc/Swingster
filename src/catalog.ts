@@ -163,6 +163,8 @@ export function genreStats(include: (r: Recording) => boolean = () => true): Gen
 }
 
 const PLAYED_KEY = 'swingster.played';
+/** Recordings Spotify refused to play this session: they stay played (so they aren't tried again) but unheard. */
+const UNPLAYABLE_KEY = 'swingster.unplayable';
 /** Genres the player switched off. Stored as exclusions so genres added later are on by default. */
 const EXCLUDED_GENRES_KEY = 'swingster.excludedGenres';
 /**
@@ -182,18 +184,21 @@ interface StoredYearRange {
  */
 export class Session {
   private played: Set<string>;
+  private unplayable: Set<string>;
   private excluded: Set<string>;
   private yearRange: StoredYearRange;
   private lastSongId: string | null = null;
 
   constructor() {
     this.played = new Set(readJson(() => sessionStorage, PLAYED_KEY));
+    this.unplayable = new Set(readJson(() => sessionStorage, UNPLAYABLE_KEY));
     this.excluded = new Set(readJson(() => localStorage, EXCLUDED_GENRES_KEY));
     this.yearRange = readYearRange();
   }
 
   private persist(): void {
     writeJson(() => sessionStorage, PLAYED_KEY, [...this.played]);
+    writeJson(() => sessionStorage, UNPLAYABLE_KEY, [...this.unplayable]);
   }
 
   /** Whether a recording passes the current filters (playable, in a selected genre and in the year range). */
@@ -258,6 +263,21 @@ export class Session {
     this.persist();
   }
 
+  /** A played recording Spotify wouldn't play: it isn't tried again, and isn't listed as heard. */
+  markUnplayable(recordingId: string): void {
+    this.unplayable.add(recordingId);
+    this.persist();
+  }
+
+  /** The recordings heard this session, oldest first: the order they were played in. */
+  history(): Pick[] {
+    const picks = pickIndex();
+    return [...this.played].flatMap((id) => {
+      const p = picks.get(id);
+      return p && !this.unplayable.has(id) ? [p] : [];
+    });
+  }
+
   private selected(): Recording[] {
     return songs.flatMap((s) => s.recordings.filter((r) => this.matches(r)));
   }
@@ -284,6 +304,7 @@ export class Session {
 
   reset(): void {
     this.played.clear();
+    this.unplayable.clear();
     this.persist();
   }
 
@@ -302,6 +323,14 @@ export class Session {
     this.lastSongId = song.id;
     return { song, recording };
   }
+}
+
+let index: Map<string, Pick> | undefined;
+
+/** Every recording in the catalog by id, with its tune. */
+function pickIndex(): Map<string, Pick> {
+  index ??= new Map(songs.flatMap((song) => song.recordings.map((recording) => [recording.id, { song, recording }] as const)));
+  return index;
 }
 
 function readJson(storage: () => Storage, key: string): string[] {
