@@ -485,6 +485,16 @@ describe('SwingPlayer state and controls', () => {
     expect(player.info()).toMatchObject({ paused: true, position: 42_000 });
   });
 
+  it('connects afresh when the SDK does not reconnect by itself within 4 seconds', async () => {
+    const { player, sdk } = await connectedSdk();
+    vi.spyOn(console, 'warn').mockImplementation(() => {});
+    sdkPlaysRequests(sdk, () => 'device-2');
+    sdk.emit('not_ready', { device_id: 'device-1' });
+    expect(await settle(player.play(NEW))).toBe(true);
+    expect(sdk.disconnects).toBe(1);
+    expect(sdk.connects).toBe(2);
+  });
+
   it('does nothing on resync before connecting', async () => {
     await expect(new SwingPlayer().resync()).resolves.toBeUndefined();
   });
@@ -718,6 +728,15 @@ describe('RemotePlayer controls and state', () => {
     } finally {
       delete (document as { hidden?: boolean }).hidden;
     }
+  });
+
+  it('tells listeners about every poll', async () => {
+    const player = new RemotePlayer();
+    const seen = vi.fn();
+    player.onChange(seen);
+    player.useDevice(device);
+    await vi.advanceTimersByTimeAsync(0);
+    expect(seen).toHaveBeenCalledWith(expect.objectContaining({ paused: false, duration: 180_000 }));
   });
 
   it('follows the volume set on the device', async () => {

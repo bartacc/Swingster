@@ -764,6 +764,14 @@ describe('More about the tune & band', () => {
     expect(links).toEqual(['https://www.jazzstandards.com/compositions-0/alphastomp.htm', 'https://open.spotify.com/track/sp-alpha-basie']);
   });
 
+  it('shows a source that is not a web address as it is', async () => {
+    await boot('?preview&song=alpha&reveal');
+    const { songs } = await import('./catalog');
+    songs.find((s) => s.id === 'alpha')!.recordings[0].sources = ['Liner notes, Victor 123'];
+    await click('#more');
+    expect(text('.drawer section:nth-of-type(5) p.small:first-of-type a')).toBe('Liner notes, Victor 123');
+  });
+
   it('says whose recording came first when this one did not', async () => {
     await drawerFor('alpha', 1);
     expect(text('.drawer')).toContain('Not the first recording');
