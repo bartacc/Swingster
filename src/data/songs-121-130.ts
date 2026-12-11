@@ -201,6 +201,18 @@ export const songs: Song[] = [
         note: 'Concert date from MusicBrainz (crowd-edited); Spotify: Ahmad\'s Blues, 198.',
         sources: ['https://musicbrainz.org/recording/419d7dd9-c3c8-46b8-9741-2a20352861d5'],
       },
+      {
+        id: 'autumn-in-new-york--frank-sinatra-live-1974',
+        spotifyId: '4MEKmKnYuaX7mKRw9SK0WF',
+        performer: 'Frank Sinatra',
+        recorded: '1974-10',
+        originalRelease: 'The Main Event',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz (live)',
+        live: true,
+        note: 'Concert date from the album’s Wikipedia article; Spotify: The Main Event (Live), 166.',
+        sources: ['https://musicbrainz.org/recording/e95d5cdd-fe48-4845-9bb1-204a81d250ac', 'https://en.wikipedia.org/wiki/The_Main_Event_–_Live'],
+      },
     ],
   },
 

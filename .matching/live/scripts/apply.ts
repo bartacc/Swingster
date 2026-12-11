@@ -12,11 +12,16 @@ for (const s of songs) for (const r of s.recordings) { const k = stem(r.performe
 const genreOf = (artist: string) => [...(genres.get(stem(artist)) ?? new Map([['Mainstream jazz', 1]]))].sort((a, b) => b[1] - a[1])[0][0];
 const slug = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
 const q = (s: string) => `'${s.replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'`;
+// ../rejects.txt: "<key> # reason" lines for matches reviewed and turned down; they are never written again.
+const rejects = new Set(existsSync(new URL('../rejects.txt', import.meta.url)) ? readFileSync(new URL('../rejects.txt', import.meta.url), 'utf8').split('\n').map((l) => l.split('#')[0].trim()).filter(Boolean) : []);
+// A tune keeps one recording per live performance: same tune and same full date means the same concert on another release.
+const liveDates = new Set(songs.flatMap((s) => s.recordings.filter((r) => r.live && /^\d{4}-\d\d-\d\d/.test(String(r.recorded))).map((r) => `${s.id}|${String(r.recorded).slice(0, 10)}`)));
 const bySong = new Map<string, string[]>();
 let added = 0;
 for (const l of readFileSync(file, 'utf8').trim().split('\n').filter(Boolean)) {
   const m = JSON.parse(l);
-  if (spotify.has(m.spotifyId)) continue;
+  if (spotify.has(m.spotifyId) || rejects.has(m.key)) continue;
+  if (/^\d{4}-\d\d-\d\d/.test(m.date)) { const k = `${m.song}|${m.date.slice(0, 10)}`; if (liveDates.has(k)) continue; liveDates.add(k); }
   let id = `${m.song}--${slug(m.artist)}-live-${m.date.slice(0, 4)}`;
   for (let i = 2; ids.has(id); i++) id = `${m.song}--${slug(m.artist)}-live-${m.date.slice(0, 4)}-${i}`;
   ids.add(id); spotify.add(m.spotifyId);

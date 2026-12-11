@@ -1,0 +1,6 @@
+# Matches reviewed and turned down; apply.ts skips these keys. "<key> # reason"
+L26-03 # Chet Baker in Paris Vol. 2 (1955): studio sessions for Barclay, MusicBrainz tags them live
+L29-01 # Chet Baker in Paris Vol. 2 (1955): studio sessions
+L42-02 # Chet Baker in Paris Vol. 2 (1955): studio sessions
+L121-01 # Chet Baker in Paris Vol. 2 (1955): studio sessions
+L61-02 # Sonny Criss, At the Crossroads (1959): no source beyond MusicBrainz that it is a concert
