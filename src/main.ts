@@ -429,8 +429,8 @@ function doneScreen(): void {
 }
 
 function renderTopRight(): void {
-  const el = document.querySelector('#top-right');
-  if (!el) return;
+  // Every screen's shell has this slot.
+  const el = document.querySelector('#top-right')!;
   const remote = player instanceof RemotePlayer ? player : null;
   el.innerHTML = `${
     remote?.deviceId
@@ -637,10 +637,10 @@ function drawerHtml(p: Pick): string {
     <button class="big wide" id="d-next">Next tune <kbd>N</kbd></button>`;
 }
 
+/** Only reachable once a tune is revealed: the More button and the I key exist only then. */
 function openDrawer(): void {
-  if (!current || !revealed) return;
   drawerOpener = document.activeElement as HTMLElement | null;
-  drawer.innerHTML = drawerHtml(current);
+  drawer.innerHTML = drawerHtml(current!);
   drawer.hidden = scrim.hidden = false;
   drawer.scrollTop = 0;
   requestAnimationFrame(() => document.documentElement.classList.add('drawer-open'));

@@ -97,16 +97,17 @@ export async function handleCallback(): Promise<string | null> {
   const code = url.searchParams.get('code');
   const error = url.searchParams.get('error');
   const state = url.searchParams.get('state');
+  // Not a return from Spotify: a plain page load (or a stray parameter).
   if (!state || (!code && !error)) return null;
   window.history.replaceState({}, '', import.meta.env.BASE_URL);
   if (error) return `Spotify login was cancelled or failed: ${error}`;
-  if (!code) return null;
   if (state !== sessionStorage.getItem(STATE_KEY)) return 'Spotify login failed: state mismatch. Please try again.';
   const verifier = sessionStorage.getItem(VERIFIER_KEY) ?? '';
   sessionStorage.removeItem(VERIFIER_KEY);
   sessionStorage.removeItem(STATE_KEY);
   try {
-    saveToken(await tokenRequest({ grant_type: 'authorization_code', code, redirect_uri: REDIRECT_URI, code_verifier: verifier }));
+    // With a state and no error, the checks above leave a code.
+    saveToken(await tokenRequest({ grant_type: 'authorization_code', code: code!, redirect_uri: REDIRECT_URI, code_verifier: verifier }));
     return null;
   } catch (e) {
     return (e as Error).message;
