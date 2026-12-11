@@ -32,6 +32,8 @@ let noDrm = false;
 const REMOTE_KEY = 'swingster.remote';
 /** The Spotify Connect device picked last, chosen again automatically while Spotify still lists it. */
 const DEVICE_KEY = 'swingster.device';
+/** Big-screen mode for parties: a TV or projector across the room. `?party` turns it on, `?party=0` off. */
+const PARTY_KEY = 'swingster.party';
 
 let current: Pick | null = null;
 let revealed = false;
@@ -83,6 +85,99 @@ function dayAndMonth(recorded: string): string {
   const date = new Date(Date.UTC(y, m - 1, d || 1));
   return date.toLocaleDateString('en-US', { month: 'long', ...(d ? { day: 'numeric' } : {}), timeZone: 'UTC' });
 }
+
+// ---------- big screen (parties) ----------
+
+/**
+ * Big-screen mode: everything sized to the window so it reads from across a room, the footer and header
+ * extras gone, the screen kept awake and the cursor hidden while the mouse rests. Purely a matter of layout,
+ * so it can be switched at any time without redrawing the screen.
+ */
+let party = false;
+let wakeLock: WakeLockSentinel | null = null;
+let idleTimer: ReturnType<typeof setTimeout> | undefined;
+
+/** `fullscreen`: also fill the screen (only allowed from a click or key press). */
+function setParty(on: boolean, fullscreen = true): void {
+  party = on;
+  sessionStorage.setItem(PARTY_KEY, on ? '1' : '0');
+  document.documentElement.classList.toggle('party', on);
+  fitTv();
+  fitDrawer();
+  document.querySelector('#party')?.replaceWith(partyButton());
+  if (on) {
+    if (fullscreen && !document.fullscreenElement) document.documentElement.requestFullscreen?.().catch(() => {});
+    keepAwake();
+    wake();
+  } else {
+    if (document.fullscreenElement) document.exitFullscreen?.().catch(() => {});
+    wakeLock?.release().catch(() => {});
+    wakeLock = null;
+    clearTimeout(idleTimer);
+    document.documentElement.classList.remove('idle');
+  }
+}
+
+function toggleParty(): void {
+  setParty(!party);
+}
+
+/** The header button that switches big-screen mode. */
+function partyButton(): HTMLButtonElement {
+  const b = document.createElement('button');
+  b.className = 'pill-btn tv-btn';
+  b.id = 'party';
+  b.setAttribute('aria-pressed', String(party));
+  b.title = party ? 'Back to the normal layout (B)' : 'Big-screen mode for a TV or projector at a party (B)';
+  b.innerHTML = party ? 'Exit big screen' : '<span class="tv-icon" aria-hidden="true"></span>Big screen';
+  b.addEventListener('click', toggleParty);
+  return b;
+}
+
+/**
+ * Start and form screens are laid out in pixels: on a big screen they grow with the window (--tv, 1× up to
+ * 2.5×). What's there to be read from the sofa (the tune's story, the wall of sleeves) grows more (--tv-read,
+ * 2× on a 1080p TV, at most 3×).
+ */
+function fitTv(): void {
+  const clamp = (k: number, max: number) => (party ? Math.min(max, Math.max(1, k)) : 1).toFixed(3);
+  const s = document.documentElement.style;
+  s.setProperty('--tv', clamp(Math.min(innerHeight / 760, innerWidth / 1100), 2.5));
+  s.setProperty('--tv-read', clamp(Math.min(innerHeight / 540, innerWidth / 900), 3));
+}
+
+/** The browsers built into smart TVs, TV sticks and game consoles: these are always the big screen. */
+const TV_BROWSER = /SMART-TV|SmartTV|Tizen|Web0S|webOS|NetCast|HbbTV|BRAVIA|GoogleTV|Android TV|AFT[A-Z]|CrKey|Roku|VIDAA|PhilipsTV|Opera TV|Xbox|PlayStation/i;
+
+/** Keep a TV or laptop from dimming mid-party. The lock is dropped whenever the tab is hidden, so ask again. */
+async function keepAwake(): Promise<void> {
+  if (!party || wakeLock || document.hidden || !navigator.wakeLock) return;
+  try {
+    const lock = await navigator.wakeLock.request('screen');
+    if (!party) return void lock.release().catch(() => {});
+    wakeLock = lock;
+    lock.addEventListener('release', () => {
+      if (wakeLock === lock) wakeLock = null;
+    });
+  } catch {
+    // Refused (battery saver, an insecure page): the screen may dim, nothing else changes.
+  }
+}
+
+/** The mouse moved: show the cursor and header, and hide them again after three quiet seconds. */
+function wake(): void {
+  if (!party) return;
+  document.documentElement.classList.remove('idle');
+  clearTimeout(idleTimer);
+  idleTimer = setTimeout(() => document.documentElement.classList.add('idle'), 3000);
+}
+
+document.addEventListener('pointermove', wake);
+document.addEventListener('pointerdown', wake);
+addEventListener('resize', () => {
+  fitTv();
+  fitDrawer();
+});
 
 // ---------- colours ----------
 
@@ -154,6 +249,8 @@ function shell(inner: string, fit = false): void {
       Playback by Spotify${appNote()}.
     </footer>`;
   app.querySelector('#app-change')?.addEventListener('click', () => appScreen());
+  // Big screen can be switched on every screen, the login and setup ones too (renderTopRight adds the rest).
+  app.querySelector('#top-right')!.append(partyButton());
   // Every screen starts at the top, not where the previous one was scrolled to.
   window.scrollTo(0, 0);
 }
@@ -430,11 +527,12 @@ function genrePicker(): string {
     .join('');
   return `
     <fieldset class="genres">
-      <legend class="sub">Genres</legend>
-      <div class="genre-tools">
-        <button type="button" class="link-btn" id="genres-all">All</button>
-        <button type="button" class="link-btn" id="genres-none">None</button>
-      </div>
+      <legend class="sub">Genres
+        <span class="genre-tools">
+          <button type="button" class="link-btn" id="genres-all">All</button>
+          <button type="button" class="link-btn" id="genres-none">None</button>
+        </span>
+      </legend>
       <div class="genre-list">${chips}</div>
     </fieldset>`;
 }
@@ -461,12 +559,14 @@ function yearPicker(): string {
 
 function startScreen(): void {
   shell(`
-    <div class="panel center">
+    <div class="panel center start-panel">
       <h1 class="display">Ready when you are.</h1>
       <p class="lede" id="left"></p>
       ${genrePicker()}
-      ${yearPicker()}
-      <button class="big start" id="start"><span class="needle" aria-hidden="true"></span>Drop the needle</button>
+      <div class="start-go">
+        ${yearPicker()}
+        <button class="big start" id="start"><span class="needle" aria-hidden="true"></span>Drop the needle</button>
+      </div>
       <p class="error" id="error" hidden></p>
     </div>`);
   renderTopRight();
@@ -595,9 +695,11 @@ function renderTopRight(): void {
       <span class="heard-stack" aria-hidden="true"></span>
       <span class="counter">${session.playedSelectedCount}<span class="of"> / ${session.totalCount}</span><span class="word"> heard</span></span>
     </button>
+    <span id="party"></span>
     <button class="pill-btn" id="reset-session" ${session.playedCount === 0 ? 'disabled' : ''}
       title="Forget which recordings you've heard and start a fresh session">Reset<span class="wide-only"> session</span></button>
     <button class="pill-btn" id="logout">Log out</button>`;
+  el.querySelector('#party')!.replaceWith(partyButton());
   el.querySelector('#device')?.addEventListener('click', () => deviceScreen());
   // The last three sleeves, newest on top.
   const stack = el.querySelector('.heard-stack')!;
@@ -784,7 +886,8 @@ function drawerHtml(p: Pick, place?: WallPlace): string {
       </div>`
         : ''
     }
-    <section>
+    <div class="d-body">
+    <section class="d-rec">
       <h3>This recording</h3>
       <dl>
         <dt>Billed as</dt><dd><b>${esc(r.performer)}</b></dd>
@@ -794,23 +897,23 @@ function drawerHtml(p: Pick, place?: WallPlace): string {
       </dl>
       ${r.note ? `<p class="note">${esc(r.note)}</p>` : ''}
     </section>
-    <section>
+    <section class="d-band">
       <h3>The band</h3>
       ${lineupHtml(p)}
     </section>
-    <section>
+    <section class="d-first">
       <h3>First recording?</h3>
       <p>${verdictPill(v)}</p>
       ${v.detail ? `<p>${esc(v.detail)}</p>` : ''}
       ${fr?.note ? `<p class="muted small">${esc(fr.note)}</p>` : ''}
     </section>
-    <section>
+    <section class="d-tune">
       <h3>The tune</h3>
       <p>${writers}${song.year ? ` in ${song.year}` : ''}.</p>
       ${song.origin ? `<p class="muted">${esc(song.origin)}</p>` : ''}
       ${song.facts.length ? `<ul class="facts">${song.facts.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
     </section>
-    <section>
+    <section class="d-sources">
       <h3>Sources</h3>
       <p class="small">Recording details: ${r.sources.map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(hostLabel(u))}</a>`).join(', ')}</p>
       <p class="small">Song history &amp; first recording:</p>
@@ -820,6 +923,7 @@ function drawerHtml(p: Pick, place?: WallPlace): string {
         <a href="https://open.spotify.com/track/${esc(r.spotifyId)}" target="_blank" rel="noopener">Open in Spotify ↗</a>
       </p>
     </section>
+    </div>
     ${place ? '' : '<button class="big wide" id="d-next">Next tune <kbd>N</kbd></button>'}`;
 }
 
@@ -835,11 +939,30 @@ function showDrawer(html: string, focus = '#close'): void {
   drawer.innerHTML = html;
   drawer.hidden = scrim.hidden = false;
   drawer.scrollTop = 0;
+  fitDrawer();
   requestAnimationFrame(() => document.documentElement.classList.add('drawer-open'));
   drawer.querySelector('#close')!.addEventListener('click', closeDrawer);
   // Stepping to the end of the wall disables the button just pressed: the focus goes to ✕ instead.
   const target = drawer.querySelector<HTMLButtonElement>(focus)!;
   (target.disabled ? drawer.querySelector<HTMLButtonElement>('#close')! : target).focus();
+}
+
+/**
+ * On the big screen the story fills the screen in columns, with no scrolling: it starts at the reading size
+ * and shrinks a step at a time (to no smaller than normal) until it all fits. More room means more columns.
+ */
+function fitDrawer(): void {
+  if (!party || drawer.hidden) {
+    drawer.style.removeProperty('--drawer-zoom');
+    return;
+  }
+  const max = Number.parseFloat(document.documentElement.style.getPropertyValue('--tv-read')) || 1;
+  let k = max;
+  for (;;) {
+    drawer.style.setProperty('--drawer-zoom', k.toFixed(2));
+    if (drawer.scrollHeight <= drawer.clientHeight || k <= 1) break;
+    k = Math.max(1, k - 0.1);
+  }
 }
 
 function closeDrawer(): void {
@@ -898,6 +1021,8 @@ function showStory(i: number, focus?: string): void {
   const p = wallPicks[i];
   showDrawer(drawerHtml(p, { heard: i + 1, of: wallPicks.length, prev: wall!.step(i, -1) !== null, next: wall!.step(i, 1) !== null }), focus);
   drawer.querySelector('.d-cover')!.append(sleeve(p));
+  // The cover makes the top taller: fit again.
+  fitDrawer();
   drawer.querySelector('#d-prev')!.addEventListener('click', () => stepStory(-1));
   drawer.querySelector('#d-after')!.addEventListener('click', () => stepStory(1));
 }
@@ -1042,10 +1167,20 @@ document.addEventListener('keydown', (e) => {
     e.preventDefault();
     return stepStory(e.key === 'ArrowLeft' ? -1 : 1);
   }
-  if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement || e.metaKey || e.ctrlKey || e.altKey || !current) return;
+  if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (party) wake();
+  if ((e.key === 'b' || e.key === 'B') && !wall && drawer.hidden) return toggleParty();
+  if (!current) return;
   // Behind the wall only play/pause reaches the tune: R, N and I would change what's on screen under it.
   if (wall && e.key !== ' ') return;
   if (e.key === 'r' || e.key === 'R') reveal();
+  // A TV remote's OK button: Reveal, then Next tune. A focused button or link keeps Enter for itself.
+  else if (e.key === 'Enter' && !(e.target instanceof HTMLButtonElement || e.target instanceof HTMLAnchorElement)) {
+    if (!drawer.hidden) return;
+    e.preventDefault();
+    if (revealed) nextTune();
+    else reveal();
+  }
   else if ((e.key === 'n' || e.key === 'N') && revealed) nextTune();
   else if ((e.key === 'i' || e.key === 'I') && revealed) (drawer.hidden ? openDrawer() : closeDrawer());
   else if (e.key === ' ' && !(e.target instanceof HTMLButtonElement)) {
@@ -1064,6 +1199,7 @@ mediaActions.previous = () => {
 
 // A hidden tab polls less or not at all (iOS suspends it), so ask Spotify what is playing as soon as it's back.
 document.addEventListener('visibilitychange', () => {
+  if (!document.hidden) keepAwake();
   if (document.hidden || preview) return;
   player.resync().catch(() => {}).finally(() => current && updateTransport(player.info()));
 });
@@ -1072,10 +1208,17 @@ document.addEventListener('visibilitychange', () => {
 
 async function boot(): Promise<void> {
   document.title = 'Swingster';
-  // Dev-only layout preview without Spotify: /?preview (optionally &song=<id>&rec=<n>&reveal&heard=<n>), or /?preview=start
+  // Dev-only layout preview without Spotify: /?preview (optionally &song=<id>&rec=<n>&reveal&heard=<n>), or
+  // /?preview=start, =setup or =devices
   const params = new URLSearchParams(location.search);
   if (params.has('remote')) sessionStorage.setItem(REMOTE_KEY, params.get('remote') === '0' ? '0' : '1');
+  // Kept for the tab's life, like remote mode; full screen needs a click or key press, so not on load.
+  if (params.has('party')) sessionStorage.setItem(PARTY_KEY, params.get('party') === '0' ? '0' : '1');
+  // A TV's own browser starts on the big screen unless it was switched off in this tab.
+  const partyPref = sessionStorage.getItem(PARTY_KEY);
+  if (partyPref === '1' || (partyPref === null && TV_BROWSER.test(navigator.userAgent))) setParty(true, false);
   if (import.meta.env.DEV && params.get('preview') === 'start') return startScreen();
+  if (import.meta.env.DEV && params.get('preview') === 'setup') return setupScreen();
   if (import.meta.env.DEV && params.get('preview') === 'devices') {
     player = new RemotePlayer();
     noDrm = true;

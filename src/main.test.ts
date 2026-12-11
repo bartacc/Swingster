@@ -1346,3 +1346,128 @@ describe('your own Spotify app', () => {
     expect($('#error-own-app')).toBeNull();
   });
 });
+
+// ---------- big screen ----------
+
+describe('big screen', () => {
+  const isParty = () => document.documentElement.classList.contains('party');
+
+  it('switches the layout from the header, filling the screen and keeping it awake', async () => {
+    const requestFullscreen = vi.fn(async () => {});
+    document.documentElement.requestFullscreen = requestFullscreen;
+    const release = vi.fn(async () => {});
+    const request = vi.fn(async () => ({ release, addEventListener: vi.fn() }));
+    vi.stubGlobal('navigator', { ...navigator, wakeLock: { request } });
+    await boot();
+    expect(text('#party')).toBe('Big screen');
+    await click('#party');
+    expect(isParty()).toBe(true);
+    expect(requestFullscreen).toHaveBeenCalled();
+    expect(request).toHaveBeenCalledWith('screen');
+    expect(text('#party')).toBe('Exit big screen');
+    expect($('#party')!.getAttribute('aria-pressed')).toBe('true');
+    expect(sessionStorage.getItem('swingster.party')).toBe('1');
+    await click('#party');
+    expect(isParty()).toBe(false);
+    expect(release).toHaveBeenCalled();
+    expect(sessionStorage.getItem('swingster.party')).toBe('0');
+    delete (document.documentElement as Partial<HTMLElement>).requestFullscreen;
+  });
+
+  it('can be switched before logging in, and on the setup screens', async () => {
+    h.auth.loggedIn = false;
+    await boot();
+    expect(text('#top-right')).toBe('Big screen');
+    await click('#party');
+    expect(isParty()).toBe(true);
+    await click('#own-app');
+    expect(text('#top-right')).toBe('Exit big screen');
+  });
+
+  it('switches with the B key, but not while the drawer or the wall is open', async () => {
+    await startPlaying();
+    await key('b');
+    expect(isParty()).toBe(true);
+    await key('r');
+    await key('i');
+    await key('B');
+    expect(isParty()).toBe(true);
+    await key('Escape');
+    await key('B');
+    expect(isParty()).toBe(false);
+  });
+
+  it('turns on from a ?party link, for the rest of the tab’s life', async () => {
+    await boot('?party');
+    expect(isParty()).toBe(true);
+    expect(sessionStorage.getItem('swingster.party')).toBe('1');
+  });
+
+  it('turns off with ?party=0', async () => {
+    sessionStorage.setItem('swingster.party', '1');
+    await boot('?party=0');
+    expect(isParty()).toBe(false);
+  });
+
+  it('starts on in a TV’s own browser, unless switched off in this tab', async () => {
+    vi.stubGlobal('navigator', { ...navigator, userAgent: 'Mozilla/5.0 (SMART-TV; Linux; Tizen 7.0) AppleWebKit/537.36 SamsungBrowser/4.0 TV Safari/537.36' });
+    await boot();
+    expect(isParty()).toBe(true);
+    await click('#party');
+    vi.resetModules();
+    useCatalog();
+    document.documentElement.className = '';
+    await boot();
+    expect(isParty()).toBe(false);
+  });
+
+  it('starts off in an ordinary browser', async () => {
+    await boot();
+    expect(isParty()).toBe(false);
+  });
+
+  it('fits the tune’s story on the screen, shrinking it no smaller than normal', async () => {
+    const zoom = () => $('.drawer')!.style.getPropertyValue('--drawer-zoom');
+    await boot('?party');
+    await click('#start');
+    await click('#reveal');
+    // jsdom's window is 1024 × 768: the reading size is 1024 / 900.
+    await click('#more');
+    expect(text('.d-head h2')).toBe('Alpha Stomp');
+    expect(zoom()).toBe('1.14');
+    await click('#close');
+    // Too much to fit even at the normal size: it stops there (and scrolls).
+    vi.spyOn(Element.prototype, 'scrollHeight', 'get').mockReturnValue(2000);
+    vi.spyOn(Element.prototype, 'clientHeight', 'get').mockReturnValue(1000);
+    await click('#more');
+    expect(zoom()).toBe('1.00');
+    // Back to the normal layout: no zoom of its own.
+    await key('b');
+    await key('Escape');
+    await key('b');
+    expect(zoom()).toBe('');
+  });
+
+  it('reveals and goes on with Enter, as a TV remote’s OK button does', async () => {
+    const player = await startPlaying();
+    await key('Enter');
+    expect(text('.title')).toBe('Alpha Stomp');
+    await key('Enter');
+    expect(player.play).toHaveBeenCalledTimes(2);
+    // A focused button keeps Enter for itself.
+    await key('Enter', {}, $('#reveal')!);
+    expect($('#reveal')).not.toBeNull();
+  });
+
+  it('hides the cursor and header after three quiet seconds, and shows them on a move', async () => {
+    await boot('?party');
+    const idle = () => document.documentElement.classList.contains('idle');
+    document.dispatchEvent(new Event('pointermove'));
+    await vi.advanceTimersByTimeAsync(2900);
+    expect(idle()).toBe(false);
+    await vi.advanceTimersByTimeAsync(200);
+    expect(idle()).toBe(true);
+    document.dispatchEvent(new Event('pointermove'));
+    expect(idle()).toBe(false);
+  });
+});

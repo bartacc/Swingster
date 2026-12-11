@@ -173,6 +173,17 @@ describe('the wall', () => {
     expect(items()[0].style.width).toBe('155px');
   });
 
+  it('grows its sleeves, gaps and captions by --wall-scale on a big screen', () => {
+    document.head.insertAdjacentHTML('beforeend', '<style id="big">.wall { --wall-scale: 2; }</style>');
+    size(1000, 700);
+    open(many(30));
+    document.querySelector('#big')!.remove();
+    // Sleeves at least 300 wide with 28 between: three columns of (1000 − 2 × 28) / 3.
+    expect(parseFloat(items()[0].style.width)).toBeCloseTo(944 / 3, 2);
+    // The second row starts a sleeve, a doubled caption (88) and a doubled gap below the first.
+    expect(items()[3].style.transform).toBe(`translate(0px, ${+(944 / 3 + 88 + 28).toFixed(3)}px)`);
+  });
+
   it('lays out a wall with no size yet as if it were a screenful wide and tall', async () => {
     const { scrollTo } = open(many(30));
     // 600px: 3 columns of (600 − 28) / 3.
