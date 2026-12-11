@@ -101,8 +101,11 @@ export class SwingPlayer implements Player {
   private currentId = '';
   private lastState: Spotify.PlaybackState | null = null;
   private stateTime = 0;
-  /** Our track has been seen playing (so a different track playing now means Spotify moved on). */
-  private sawOurs = false;
+  /** play() is switching tracks, so another track may still be playing for a moment. */
+  private starting = false;
+  /** Spotify knows this tab's player (between the SDK's "ready" and "not_ready" events). */
+  private ready = false;
+  private readyWaiters: (() => void)[] = [];
 
   async connect(onError: (msg: string) => void): Promise<void> {
     await loadSdk();
@@ -119,11 +122,19 @@ export class SwingPlayer implements Player {
     this.player.addListener('account_error', () => onError('Spotify Premium is required for in-browser playback.'));
     this.player.addListener('playback_error', ({ message }) => console.warn('Playback error', message));
     this.player.addListener('player_state_changed', (state) => this.setState(state));
+    // A phone browser freezes a tab that sits quietly in the background, and Spotify then forgets its player.
+    this.player.addListener('not_ready', () => {
+      this.ready = false;
+    });
+    this.player.addListener('ready', ({ device_id }) => {
+      this.deviceId = device_id;
+      this.ready = true;
+      this.readyWaiters.splice(0).forEach((w) => w());
+    });
 
     let timer: ReturnType<typeof setTimeout> | undefined;
     const ready = new Promise<void>((resolve, reject) => {
-      this.player.addListener('ready', ({ device_id }) => {
-        this.deviceId = device_id;
+      this.readyWaiters.push(() => {
         clearTimeout(timer);
         resolve();
       });
@@ -167,11 +178,10 @@ export class SwingPlayer implements Player {
     this.stateTime = performance.now();
     if (state) {
       const t = state.track_window.current_track;
-      if (this.isOurs(t)) this.sawOurs = true;
-      else if (this.sawOurs && t && !state.paused) {
-        // Our tune ended (or the media keys skipped it) and Spotify went on to Autoplay or its queue, often
-        // while the tab was in the background. Stop it, so the music never runs ahead of what Swingster shows.
-        this.sawOurs = false;
+      if (t && !state.paused && this.currentId && !this.starting && !this.isOurs(t)) {
+        // Something other than the current tune is playing: Spotify went on to Autoplay or its queue after our
+        // tune ended (often while the tab was in the background), or the last tune came back after Next. Stop
+        // it, so what plays is never something other than what Swingster shows.
         this.player.pause().catch(() => {});
         state.paused = true;
       }
@@ -211,9 +221,37 @@ export class SwingPlayer implements Player {
    */
   async play(trackId: string): Promise<boolean> {
     this.currentId = trackId;
-    this.sawOurs = false;
-    // Browsers need a user gesture before audio starts; this is called from a click handler.
-    await this.player.activateElement();
+    this.starting = true;
+    try {
+      // Browsers need a user gesture before audio starts; this is called from a click handler.
+      await this.player.activateElement();
+      // The SDK reconnects by itself after a short drop; give it a moment before connecting afresh.
+      if (!this.ready && !(await this.whenReady(4000))) await this.reconnect();
+      for (let round = 0; round < 2; round++) {
+        const sent = await this.sendPlay(trackId);
+        if (sent === 'failed') return false;
+        if (sent === 'ok' && (await this.waitForOurs(trackId))) return true;
+        // Spotify knows the tab's player but wouldn't play the track there: the recording itself is the problem.
+        if (sent === 'ok' && (await this.player.getCurrentState())) return false;
+        // Spotify no longer reaches this tab's player (a phone browser froze the tab while it sat in the
+        // background after the last tune). Connect it afresh and send the track again.
+        if (round === 0) await this.reconnect();
+      }
+      return false;
+    } finally {
+      this.starting = false;
+      // Whatever is playing now and isn't our track (typically the last tune) must not play on under a new one.
+      const s = this.lastState;
+      if (s && !s.paused && !this.isOurs(s.track_window.current_track)) {
+        this.player.pause().catch(() => {});
+        s.paused = true;
+        this.emit();
+      }
+    }
+  }
+
+  /** 'gone': Spotify doesn't know this tab's player (any more). */
+  private async sendPlay(trackId: string): Promise<'ok' | 'gone' | 'failed'> {
     const token = await getAccessToken();
     for (let attempt = 0; attempt < 3; attempt++) {
       const res = await fetch(`https://api.spotify.com/v1/me/player/play?device_id=${encodeURIComponent(this.deviceId)}`, {
@@ -221,7 +259,7 @@ export class SwingPlayer implements Player {
         headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
         body: JSON.stringify({ uris: [`spotify:track:${trackId}`], position_ms: 0 }),
       });
-      if (res.ok) break;
+      if (res.ok) return 'ok';
       if (res.status === 404 || res.status === 502) {
         // Device not registered yet; give Spotify a moment.
         await new Promise((r) => setTimeout(r, 800));
@@ -229,10 +267,14 @@ export class SwingPlayer implements Player {
       }
       if (res.status === 403) throw new Error('Spotify refused playback (Premium account required).');
       console.warn('Play request failed', res.status, await res.text());
-      return false;
+      return 'failed';
     }
-    // Wait until the SDK reports that our track is actually playing.
-    const deadline = performance.now() + 8000;
+    return 'gone';
+  }
+
+  /** Waits until the SDK reports that our track is actually playing. */
+  private async waitForOurs(trackId: string, ms = 8000): Promise<boolean> {
+    const deadline = performance.now() + ms;
     while (performance.now() < deadline) {
       const s = this.lastState;
       const t = s?.track_window.current_track;
@@ -240,6 +282,31 @@ export class SwingPlayer implements Player {
       await new Promise((r) => setTimeout(r, 250));
     }
     return false;
+  }
+
+  private whenReady(ms: number): Promise<boolean> {
+    if (this.ready) return Promise.resolve(true);
+    return new Promise((resolve) => {
+      const waiter = () => {
+        clearTimeout(timer);
+        resolve(true);
+      };
+      const timer = setTimeout(() => {
+        this.readyWaiters = this.readyWaiters.filter((w) => w !== waiter);
+        resolve(false);
+      }, ms);
+      this.readyWaiters.push(waiter);
+    });
+  }
+
+  /** Drops the SDK's connection and makes a new one, so Spotify registers this tab's player again. */
+  private async reconnect(): Promise<void> {
+    console.warn('Reconnecting the Spotify player');
+    this.ready = false;
+    this.player.disconnect();
+    await this.player.connect();
+    await this.whenReady(10_000);
+    await this.player.activateElement().catch(() => {});
   }
 
   async togglePlay(): Promise<void> {
@@ -322,8 +389,8 @@ export class RemotePlayer implements Player {
   private stateTime = 0;
   private pollTimer: ReturnType<typeof setTimeout> | undefined;
   private volumeTimer: ReturnType<typeof setTimeout> | undefined;
-  /** Our track has been seen playing on the device (so a different track there means Spotify moved on). */
-  private sawOurs = false;
+  /** play() is switching tracks, so another track may still be playing for a moment. */
+  private starting = false;
 
   async connect(): Promise<void> {
     // Nothing to load: the device is picked on the device screen (useDevice).
@@ -389,13 +456,11 @@ export class RemotePlayer implements Player {
       };
       if (j.device?.id === this.deviceId && typeof j.device.volume_percent === 'number') this.volume = j.device.volume_percent / 100;
       const s = this.state;
-      if (s.deviceId === this.deviceId && this.isOurs(s)) this.sawOurs = true;
-      else if (this.sawOurs && s.deviceId === this.deviceId && !s.paused) {
-        // The tune ended and the Spotify app's Autoplay started something else: stop it, as the in-browser
-        // player would have stopped.
-        this.sawOurs = false;
-        this.command('PUT', '/me/player/pause').catch(() => {});
-        s.paused = true;
+      if (this.currentId && !this.starting && s.deviceId === this.deviceId && !s.paused && !this.isOurs(s)) {
+        // Something other than the current tune plays on the device: the tune ended and the Spotify app's
+        // Autoplay started something else, or the app went back to the last tune after Next. Stop it, as the
+        // in-browser player would have stopped.
+        this.stopStale();
       }
     } else return;
     this.stateTime = performance.now();
@@ -437,32 +502,53 @@ export class RemotePlayer implements Player {
 
   async play(trackId: string): Promise<boolean> {
     this.currentId = trackId;
-    this.sawOurs = false;
+    this.starting = true;
+    try {
+      if (!(await this.sendPlay(trackId))) return false;
+      // Wait until Spotify reports that our track is playing on the chosen device. A phone's Spotify app that
+      // iOS put to sleep may miss the first request while it wakes up, so send it once more halfway.
+      const start = performance.now();
+      let resent = false;
+      while (performance.now() - start < 12_000) {
+        await sleep(600);
+        await this.refresh().catch(() => {});
+        const s = this.state;
+        if (s && !s.paused && s.deviceId === this.deviceId && this.isOurs(s)) {
+          this.schedulePoll(1000);
+          return true;
+        }
+        if (!resent && performance.now() - start > 5000) {
+          resent = true;
+          if (!(await this.sendPlay(trackId))) return false;
+        }
+      }
+      return false;
+    } finally {
+      this.starting = false;
+      // Whatever plays on the device now and isn't our track (typically the last tune) must not play on under
+      // a new one.
+      const s = this.state;
+      if (s && !s.paused && s.deviceId === this.deviceId && !this.isOurs(s)) this.stopStale();
+    }
+  }
+
+  private async sendPlay(trackId: string): Promise<boolean> {
     let res = await this.command('PUT', '/me/player/play', { uris: [`spotify:track:${trackId}`], position_ms: 0 });
     if (res.status === 502 || res.status === 503) {
       await sleep(800);
       res = await this.command('PUT', '/me/player/play', { uris: [`spotify:track:${trackId}`], position_ms: 0 });
     }
-    if (res.status === 403) {
-      console.warn('Play request refused', res.status, await res.text());
-      return false;
-    }
     if (!res.ok) {
-      console.warn('Play request failed', res.status, await res.text());
+      console.warn(res.status === 403 ? 'Play request refused' : 'Play request failed', res.status, await res.text());
       return false;
     }
-    // Wait until Spotify reports that our track is playing on the chosen device.
-    const deadline = performance.now() + 10_000;
-    while (performance.now() < deadline) {
-      await sleep(600);
-      await this.refresh().catch(() => {});
-      const s = this.state;
-      if (s && !s.paused && s.deviceId === this.deviceId && this.isOurs(s)) {
-        this.schedulePoll(1000);
-        return true;
-      }
-    }
-    return false;
+    return true;
+  }
+
+  private stopStale(): void {
+    this.command('PUT', '/me/player/pause').catch(() => {});
+    if (this.state) this.state.paused = true;
+    this.emit();
   }
 
   async togglePlay(): Promise<void> {
