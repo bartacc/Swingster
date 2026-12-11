@@ -42,6 +42,16 @@ a { color: var(--c-accent); }
 .top-right > * { flex: none; }
 .top-right > #device { flex: 0 1 auto; }
 .top-right .link-btn { white-space: nowrap; }
+/* Header actions (Reset session, Log out): quiet outlined pills that warm to gold on hover. */
+.pill-btn {
+  flex: none; white-space: nowrap; padding: 5px 12px; border-radius: 999px; cursor: pointer;
+  background: transparent; color: inherit; font: 500 13px/1.2 Inter, sans-serif;
+  border: 1.5px solid var(--line); transition: border-color 0.15s, background-color 0.15s, color 0.15s;
+}
+.pill-btn:hover:not(:disabled) { border-color: var(--c-accent); background: var(--soft); }
+.pill-btn:active:not(:disabled) { transform: translateY(1px); }
+.pill-btn:focus-visible { outline: 2px solid var(--c-ink); outline-offset: 2px; }
+.pill-btn:disabled { cursor: default; opacity: 0.45; }
 /* Remote mode: where the music plays; a long device name is cut short rather than pushing the header wider. */
 #device { overflow: hidden; text-overflow: ellipsis; max-width: 16ch; min-width: 2.5em; }
 
@@ -316,9 +326,14 @@ kbd { font: 600 10px/1 Inter, sans-serif; border: 1px solid currentColor; border
 @media (max-width: 420px) {
   /* Room for the heard count (and a device name in remote mode) on small phones. */
   .top-right .wide-only { display: none; }
-  .top-right { gap: 9px; }
+  .top-right { gap: 6px; }
+  .top-right .counter { margin-right: 2px; }
+  .pill-btn { padding: 4px 8px; }
   .brand { font-size: 20px; gap: 8px; }
+  /* A speaker name needs the room: the spinning record stands in for the name. */
+  .top:has(#device) .brand-name { display: none; }
 }
+@media (max-width: 374px) { .brand-name { display: none; } }
 @media (max-width: 560px) {
   .drawer { padding: 0 16px 40px; }
   .drawer dl { grid-template-columns: 1fr; gap: 0; }

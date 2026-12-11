@@ -126,7 +126,7 @@ function shell(inner: string, fit = false): void {
   applyTheme();
   app.innerHTML = `
     <header class="top">
-      <div class="brand"><span class="disc-icon" aria-hidden="true"></span>Swingster</div>
+      <div class="brand" aria-label="Swingster"><span class="disc-icon" aria-hidden="true"></span><span class="brand-name">Swingster</span></div>
       <div class="top-right" id="top-right"></div>
     </header>
     <main class="stage">${inner}</main>
@@ -450,9 +450,9 @@ function renderTopRight(): void {
       ? `<button class="link-btn" id="device" title="Playing on ${esc(remote.deviceName)}. Choose where the music plays">♪ ${esc(remote.deviceName)}</button>`
       : ''
   }<span class="counter" title="Recordings heard this session">${session.playedSelectedCount}<span class="of"> / ${session.totalCount}</span> heard</span>
-    <button class="link-btn" id="reset-session" ${session.playedCount === 0 ? 'disabled' : ''}
+    <button class="pill-btn" id="reset-session" ${session.playedCount === 0 ? 'disabled' : ''}
       title="Forget which recordings you've heard and start a fresh session">Reset<span class="wide-only"> session</span></button>
-    <button class="link-btn" id="logout">Log out</button>`;
+    <button class="pill-btn" id="logout">Log out</button>`;
   el.querySelector('#device')?.addEventListener('click', () => deviceScreen());
   el.querySelector('#reset-session')!.addEventListener('click', resetSession);
   el.querySelector('#logout')!.addEventListener('click', async () => {
