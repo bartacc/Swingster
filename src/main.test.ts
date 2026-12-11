@@ -628,9 +628,11 @@ describe('playing a tune', () => {
     await boot();
     h.FakeSwing.last.playResults = [false, true];
     await click('#start');
-    expect(h.FakeSwing.last.play.mock.calls.map((c) => c[0])).toEqual(['sp-alpha-basie', 'sp-beta-ella']);
+    expect(h.FakeSwing.last.play.mock.calls.map((c) => c[0])).toEqual(['sp-alpha-basie', 'sp-alpha-blakey']);
     expect(warn).toHaveBeenCalledWith('Skipping unplayable recording', 'alpha-basie');
-    expect(text('.counter')).toBe('2 / 5 heard');
+    // The refused recording isn't counted as heard, and drops out of this session's total.
+    expect(text('.counter')).toBe('1 / 4 heard');
+    expect(JSON.parse(sessionStorage.getItem('swingster.unplayable')!)).toEqual(['alpha-basie']);
   });
 
   it('gives up after five recordings in a row fail', async () => {
@@ -993,6 +995,11 @@ describe('More about the tune & band', () => {
 // ---------- the wall of sleeves ----------
 
 describe('the wall of sleeves', () => {
+  // A one-pick tune cooldown lets Alpha and Beta take turns, so the order below holds with Math.random() = 0.
+  beforeEach(async () => {
+    (await import('./catalog')).PICK_TUNING.tuneCooldown = 1;
+  });
+
   /** Plays and reveals `n` tunes: Alpha (Basie), Beta (Ella), Alpha (Blakey), Beta (Goodman), Gamma. */
   async function hear(n: number): Promise<InstanceType<typeof h.FakeSwing>> {
     const player = await startPlaying();
@@ -1152,7 +1159,9 @@ describe('the wall of sleeves', () => {
     await click('#start');
     await click('#reveal');
     await click('#history');
-    expect(wallTitles()).toEqual(['Beta Blues With A Rather Long Title']);
+    // Basie was refused, so Alpha's other version (Blakey) played instead: only that one is on the wall.
+    expect(wallTitles()).toEqual(['Alpha Stomp']);
+    expect(text('.wall-item')).toContain('Art Blakey');
   });
 });
 

@@ -269,16 +269,38 @@ The request log, the cache and the shared state live in `swingster-spotify/` in 
 reason (for example `QUOTA_EXCEEDED`, the Development Mode daily quota, versus a plain rate limit), the
 `Retry-After` header and the start of the response body.
 
+## How tunes are picked
+
+`Session.next()` in `src/catalog.ts` picks a tune, then one of its versions, each at random by weight.
+Every weight is worked out only from the recordings that pass the genre and year filters (and any filter
+added later to `Session.matches()`).
+
+- **Tune:** (versions within the filters)^0.3, so tunes recorded more often come up slightly more; ×0.35
+  for each of its versions heard this session; left out if heard in the last 15 picks.
+- **Version:** divided by √(versions from its decade within the filters), so the busy 1950s and 60s don't
+  crowd out the rest; ×0.1 if its performer was heard in the last 5 picks, or if the last 2 picks both came
+  from its decade.
+- **Across sessions:** when each recording was last heard is kept in `localStorage`. A recording heard in an
+  earlier session rests for 14 days, then comes back at 10% of its weight, rising to full weight by day 60.
+  Reset session clears only this session's list.
+- **Never stuck:** when cooldowns and resting recordings would leave nothing, they get a tiny weight instead,
+  so a session only ends once every matching recording has been heard. Recordings Spotify refuses are
+  skipped for the rest of the session (not counted as heard) and tried again in the next one.
+
+The numbers live in `PICK_TUNING`. `npm run picks:simulate` (options `--picks`, `--sessions`, `--from`,
+`--to`) plays simulated sessions on the real catalog and compares the picker with the old uniform one.
+
 ## Project layout
 
 ```
 src/main.ts           UI: screens, reveal card, keyboard shortcuts
 src/player.ts         Web Playback SDK wrapper (plays hidden, masks media session)
 src/auth.ts           Spotify Authorization Code + PKCE (no secret in the browser)
-src/catalog.ts        Types, random picker with no-repeat session memory
+src/catalog.ts        Types, filters and the weighted random picker (Session.next)
 src/data/songs.ts     The catalog: combines src/data/songs-<batch>.ts files (1000 tunes, with sources)
 research/             Per-batch research notes on first recordings and candidate versions
 scripts/spotify-tracks.mjs    Catalog finder/verifier (client-credentials flow)
 scripts/spotify-search.mjs    Batch track search used while matching recordings
 scripts/spotify-throttle.mjs  Shared rate limiter for all Spotify API calls
+scripts/simulate-picks.ts     Simulated sessions comparing the picker with the old uniform one
 ```

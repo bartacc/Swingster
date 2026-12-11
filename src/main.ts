@@ -881,6 +881,7 @@ async function nextTune(): Promise<void> {
       session.markPlayed(pick.recording.id);
       startPick(pick);
       if (await player.play(pick.recording.spotifyId)) return;
+      // Not heard after all: skipped for the rest of the session, retried in the next one.
       session.markUnplayable(pick.recording.id);
       console.warn('Skipping unplayable recording', pick.recording.id);
     }
