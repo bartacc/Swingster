@@ -144,6 +144,32 @@ describe('Session', () => {
     expect(new Session().playedCount).toBe(0);
   });
 
+  it('lists the recordings heard in the order they were played, with their tunes', () => {
+    sessionStorage.setItem('swingster.played', JSON.stringify(['beta-goodman', 'no-such-recording', 'alpha-basie']));
+    const s = new Session();
+    s.markPlayed('gamma-oliver');
+    s.markPlayed('beta-goodman'); // heard again: keeps its first place
+    expect(s.history().map((p) => [p.song.id, p.recording.id])).toEqual([
+      ['beta', 'beta-goodman'],
+      ['alpha', 'alpha-basie'],
+      ['gamma', 'gamma-oliver'],
+    ]);
+  });
+
+  it('leaves recordings Spotify would not play out of the history, but never offers them again', () => {
+    const s = new Session();
+    s.markPlayed('alpha-basie');
+    s.markPlayed('beta-ella');
+    s.markUnplayable('alpha-basie');
+    expect(s.history().map((p) => p.recording.id)).toEqual(['beta-ella']);
+    expect(s.playedCount).toBe(2);
+    // Remembered across a reload, and forgotten with the session.
+    expect(new Session().history().map((p) => p.recording.id)).toEqual(['beta-ella']);
+    s.reset();
+    s.markPlayed('alpha-basie');
+    expect(new Session().history().map((p) => p.recording.id)).toEqual(['alpha-basie']);
+  });
+
   it('ignores corrupt or non-string stored data', () => {
     sessionStorage.setItem('swingster.played', '{not json');
     localStorage.setItem('swingster.excludedGenres', '{"Swing": true}');

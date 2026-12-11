@@ -14,6 +14,12 @@ first, who wrote it, background on the tune, and links to JazzStandards.com and 
 
 Then press **Next tune**. Within a browser session, the same recording never plays twice.
 
+The **heard** count in the header (with a little fan of the last three sleeves) opens the wall: every tune heard this
+session as a grid of album covers, newest first. Search it by title, band or year, sort it by when you heard
+each tune, by recording year or by title, and pick a sleeve for its full story, with ‹ › (or ← →) to step through
+the wall. The tune playing only joins the wall once it's revealed. Only the rows on screen are in the page, and
+covers are fetched only for sleeves that stay in view, so a session of a thousand tunes and more scrolls smoothly.
+
 ## Running it
 
 Requirements: Node 26+ (pinned in `.nvmrc`, so `nvm use` picks it) and a **Spotify Premium** account.
@@ -46,7 +52,8 @@ each push).
 
 Keyboard: `Space` play/pause · `R` reveal · `N` next tune and `I` more about the tune & band (after reveal).
 
-Dev-only layout preview without Spotify: `http://127.0.0.1:5173/?preview&song=caravan&rec=0&reveal`,
+Dev-only layout preview without Spotify: `http://127.0.0.1:5173/?preview&song=caravan&rec=0&reveal`
+(add `&heard=1200` for a session that has already heard 1200 tunes, to try the wall),
 or `http://127.0.0.1:5173/?preview=start` for the start screen with the genre and year pickers,
 or `http://127.0.0.1:5173/?preview=devices` for the remote mode's device screen with made-up devices.
 

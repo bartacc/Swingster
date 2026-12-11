@@ -282,6 +282,88 @@ kbd { font: 600 10px/1 Inter, sans-serif; border: 1px solid currentColor; border
 .badge img { width: 100%; height: 100%; object-fit: contain; display: block; }
 .badge.none { background: none; box-shadow: none; border: 2px dashed var(--line); }
 
+/* ---------- sleeves and the wall of them (the tunes heard this session) ---------- */
+/* A sleeve: blank paper with the title typed on it, until the album cover is in. */
+.sleeve {
+  position: relative; display: block; aspect-ratio: 1; overflow: hidden;
+  background: linear-gradient(135deg, #d9c39a, #c4a97c 60%, #b9996a); box-shadow: 0 8px 20px rgb(0 0 0 / 0.4), inset 0 0 30px rgb(80 50 20 / 0.25);
+}
+.sleeve-print {
+  position: absolute; inset: 0; padding: 10%; display: flex; align-items: flex-end; overflow: hidden;
+  color: #3b2a17; font: 400 15px/1.1 'Special Elite', monospace; overflow-wrap: anywhere;
+}
+.sleeve img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; opacity: 0; transition: opacity 0.3s; }
+.sleeve.has-cover img { opacity: 1; }
+
+/* The header's heard count opens the wall; beside it, a little fan of the last three sleeves. */
+.heard {
+  display: inline-flex; align-items: center; gap: 8px; padding: 3px 12px 3px 5px; border-radius: 999px; cursor: pointer;
+  background: transparent; color: inherit; font: inherit; border: 1.5px solid var(--line); transition: border-color 0.15s, background-color 0.15s;
+}
+.heard:hover:not(:disabled) { border-color: var(--c-accent); background: var(--soft); }
+.heard:focus-visible { outline: 2px solid var(--c-ink); outline-offset: 2px; }
+.heard:disabled { cursor: default; padding-left: 12px; }
+.heard-stack { position: relative; width: 34px; height: 24px; flex: none; }
+.heard-stack:empty { display: none; }
+.heard-stack .sleeve { position: absolute; top: 1px; width: 22px; box-shadow: 0 1px 3px rgb(0 0 0 / 0.5); transition: transform 0.2s; }
+.heard-stack .sleeve-print { display: none; }
+.heard-stack .sleeve:nth-child(1) { left: 0; transform: rotate(-12deg); }
+.heard-stack .sleeve:nth-child(2) { left: 6px; transform: rotate(-3deg); }
+.heard-stack .sleeve:nth-child(3) { left: 12px; transform: rotate(7deg); }
+.heard:hover:not(:disabled) .sleeve:first-child:not(:last-child) { transform: rotate(-20deg) translateX(-3px); }
+.heard:hover:not(:disabled) .sleeve:last-child { transform: rotate(14deg) translateX(3px); }
+
+.wall-open, .wall-open body { overflow: hidden; }
+.wall {
+  position: fixed; inset: 0; z-index: 100; display: flex; flex-direction: column; gap: 14px;
+  padding: 0 max(24px, calc((100vw - 1200px) / 2)) 0; background: var(--c-bg); color: var(--c-ink);
+  animation: in 0.3s cubic-bezier(.2,.9,.3,1);
+}
+.wall-head { display: flex; align-items: center; gap: 16px; padding-top: 16px; }
+.wall-title { margin: 0; font: 400 24px/1.1 'Special Elite', monospace; }
+.wall-title small { font: 500 13px Inter, sans-serif; opacity: 0.75; margin-left: 8px; white-space: nowrap; }
+.wall-tools { display: flex; gap: 10px; align-items: center; }
+.wall-tools input, .wall-tools select {
+  min-width: 0; padding: 9px 14px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--soft); color: inherit; font: 500 14px Inter, sans-serif;
+}
+.wall-tools input { flex: 1; }
+.wall-tools input:focus-visible, .wall-tools select:focus-visible { outline: 2px solid var(--c-accent); outline-offset: 1px; }
+.wall-tools option { background: var(--c-bg); color: var(--c-ink); }
+.wall-n { font-size: 13px; opacity: 0.75; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.wall-n:empty { display: none; }
+.wall-scroll { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 8px 0 24px; }
+.wall-grid { position: relative; }
+.wall-empty { margin: 40px 0; text-align: center; opacity: 0.75; }
+.wall-item {
+  position: absolute; left: 0; top: 0; display: grid; gap: 2px; padding: 0; border: 0; border-radius: 4px; background: none; color: inherit;
+  text-align: left; cursor: pointer; font: inherit;
+}
+.wall-item .sleeve { width: 100%; margin-bottom: 6px; transition: transform 0.15s; }
+.wall-item:hover .sleeve, .wall-item:focus-visible .sleeve { transform: translateY(-4px) rotate(-1deg); }
+.wall-item:focus-visible { outline: 3px solid var(--c-accent); outline-offset: 4px; }
+.wall-num {
+  position: absolute; top: 6px; left: 6px; padding: 1px 6px; border-radius: 4px; background: rgb(0 0 0 / 0.62); color: #fff;
+  font: 700 10px/1.5 Inter, sans-serif; font-variant-numeric: tabular-nums;
+}
+.wall-num::before { content: '#'; }
+.wall-t { font: 700 13px/1.2 Inter, sans-serif; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.wall-p { font-size: 11px; line-height: 1.3; opacity: 0.75; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* Where you are while scrolling: heard number, year or letter. */
+.wall-where {
+  position: absolute; right: max(32px, calc((100vw - 1200px) / 2 + 8px)); top: 50%; translate: 0 -50%; padding: 10px 16px; border-radius: 12px;
+  background: var(--c-ink); color: var(--c-bg); font: 400 28px 'Archivo Black', sans-serif; opacity: 0; transition: opacity 0.2s; pointer-events: none;
+}
+.wall-where.on { opacity: 0.92; }
+/* A tune from the wall in the drawer: its cover, where it is in the session, and ‹ › through the wall. */
+.d-place { display: grid; grid-template-columns: 84px minmax(0, 1fr) auto; gap: 14px; align-items: center; padding-top: 18px; }
+.d-cover .sleeve-print { font-size: 10px; }
+.d-where p { margin: 0 !important; }
+.d-performer { font: 400 16px/1.2 'Archivo Black', sans-serif; color: var(--c-accent); }
+.d-count { font-size: 13px; opacity: 0.75; margin-top: 4px !important; }
+.d-steps { display: flex; gap: 8px; }
+.d-steps .close { font-size: 20px; line-height: 1; }
+.close:disabled { opacity: 0.3; cursor: default; }
+
 /* ---------- confirm dialog (Reset session) ---------- */
 .modal-wrap {
   position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; padding: 20px;
@@ -322,6 +404,12 @@ kbd { font: 600 10px/1 Inter, sans-serif; border: 1px solid currentColor; border
   .transport { width: 100%; grid-template-columns: auto 1fr; }
   .volume { display: none; }
   .fit .foot { display: none; }
+  .wall { padding: 0 16px; gap: 10px; }
+  .wall-head { padding-top: 12px; }
+  .wall-title { font-size: 20px; }
+  .wall-tools { flex-wrap: wrap; }
+  .wall-tools input { flex-basis: 100%; }
+  .wall-where { right: 24px; }
 }
 @media (max-width: 420px) {
   /* Room for the heard count (and a device name in remote mode) on small phones. */
@@ -332,6 +420,12 @@ kbd { font: 600 10px/1 Inter, sans-serif; border: 1px solid currentColor; border
   .brand { font-size: 20px; gap: 8px; }
   /* A speaker name needs the room: the spinning record stands in for the name. */
   .top:has(#device) .brand-name { display: none; }
+  /* The fan of sleeves says what's counted. */
+  .heard .counter .word { display: none; }
+  .heard { padding-right: 10px; gap: 6px; }
+  .wall-title small { display: none; }
+  .d-place { grid-template-columns: 64px minmax(0, 1fr); }
+  .d-steps { grid-column: 1 / -1; justify-content: space-between; }
 }
 @media (max-width: 374px) { .brand-name { display: none; } }
 @media (max-width: 560px) {
@@ -342,4 +436,4 @@ kbd { font: 600 10px/1 Inter, sans-serif; border: 1px solid currentColor; border
   .modal .actions { flex-direction: column-reverse; align-items: stretch; }
   .modal .big, .modal .more { justify-content: center; }
 }
-@media (prefers-reduced-motion: reduce) { .disc, .disc-icon { animation: none; } .modal-wrap, .modal { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .disc, .disc-icon, .wall { animation: none; } .modal-wrap, .modal, .wall-item .sleeve { transition: none; } }
