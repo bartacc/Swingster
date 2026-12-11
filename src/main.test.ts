@@ -414,7 +414,7 @@ describe('start screen', () => {
   it('narrows the years with the slider, pushing the other thumb along', async () => {
     await boot();
     expect(text('#year-label')).toBe('Any year');
-    expect($('#years-all')!.hidden).toBe(true);
+    expect($<HTMLElement>('#years-all')!.style.visibility).toBe('hidden');
     expect(text('.year-ends')).toBe('19261958');
 
     const from = $<HTMLInputElement>('#year-from')!;
@@ -437,7 +437,7 @@ describe('start screen', () => {
     from.value = '1950';
     from.dispatchEvent(new Event('input'));
     expect(text('#year-label')).toBe('In 1950');
-    expect(text('#left')).toBe('No recordings in these genres from those years. Widen the range or pick more genres.');
+    expect(text('#left')).toBe('No recordings match. Widen the years or pick more genres.');
     expect(from.style.zIndex).toBe('2');
 
     await click('#years-all');

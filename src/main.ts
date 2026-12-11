@@ -283,7 +283,7 @@ function genrePicker(): string {
         <label class="genre-chip" title="${plural(g.recordings, 'recording')}">
           <input type="checkbox" value="${esc(g.genre)}" ${session.isGenreSelected(g.genre) ? 'checked' : ''} />
           <span class="genre-name">${esc(g.genre)}</span>
-          <span class="genre-count">${plural(g.songs, 'tune')}</span>
+          <span class="genre-count" data-max="${plural(g.songs, 'tune')}">${plural(g.songs, 'tune')}</span>
         </label>`,
     )
     .join('');
@@ -336,7 +336,7 @@ function startScreen(): void {
     document.querySelector('#left')!.textContent = !anyGenre
       ? 'Pick at least one genre.'
       : session.totalCount === 0
-        ? 'No recordings in these genres from those years. Widen the range or pick more genres.'
+        ? 'No recordings match. Widen the years or pick more genres.'
         : left === 0
           ? `You've heard all ${plural(session.totalCount, 'recording')} that match. Widen your filters or reset the session.`
           : `${plural(left, 'recording')} of ${plural(session.selectedSongCount, 'tune')} left in this session.`;
@@ -359,7 +359,8 @@ function startScreen(): void {
         : from === to
           ? `In ${from}`
           : `${from} – ${to}`;
-      document.querySelector<HTMLButtonElement>('#years-all')!.hidden = !session.isYearFiltered;
+      // Hidden but still taking its space, so the readout doesn't shift sideways while dragging.
+      document.querySelector<HTMLButtonElement>('#years-all')!.style.visibility = session.isYearFiltered ? '' : 'hidden';
       const min = Number(fromInput.min);
       const span = Number(fromInput.max) - min;
       // When the thumbs meet, put the one that can still move on top: "from" near the right end, "to" elsewhere.

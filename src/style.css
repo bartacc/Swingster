@@ -54,6 +54,8 @@ a { color: var(--c-accent); }
 .center { align-items: center; text-align: center; }
 .display { margin: 0; font: 400 clamp(28px, 5vw, 44px)/1.05 'Special Elite', monospace; }
 .lede { margin: 0; font-size: 17px; opacity: 0.85; max-width: 46ch; }
+/* The start screen's "N recordings left" line keeps two lines' height, so its wording changing doesn't move what's below. */
+#left { min-height: 3em; }
 .fine { margin: 0; font-size: 13px; opacity: 0.7; }
 .steps { text-align: left; max-width: 52ch; }
 code { background: var(--soft); border: 1px solid var(--line); padding: 1px 6px; border-radius: 6px; font-size: 0.9em; }
@@ -79,7 +81,10 @@ code { background: var(--soft); border: 1px solid var(--line); padding: 1px 6px;
 .genre-chip:has(input:focus-visible) { outline: 3px solid var(--c-accent); outline-offset: 2px; }
 .genre-chip.empty { opacity: 0.45; }
 .genre-name { font-weight: 700; }
-.genre-count { font-size: 12px; opacity: 0.8; font-variant-numeric: tabular-nums; }
+.genre-count { font-size: 12px; opacity: 0.8; font-variant-numeric: tabular-nums; display: inline-block; text-align: right; }
+/* Counts shrink as the year range narrows. An invisible copy of the all-years count (the widest it gets)
+   holds each chip at its full width, so the chips never re-wrap and the screen doesn't jump while dragging. */
+.genre-count::after { content: attr(data-max); display: block; height: 0; overflow: hidden; visibility: hidden; }
 
 /* Year range: two range inputs stacked on one track; only their thumbs take pointer events. */
 .years { border: 0; margin: 4px 0; padding: 0; width: 100%; max-width: 420px; }
