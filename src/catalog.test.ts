@@ -144,6 +144,34 @@ describe('Session', () => {
     expect(new Session().playedCount).toBe(0);
   });
 
+  it('lists the recordings heard in the order they were played, with their tunes', () => {
+    sessionStorage.setItem('swingster.played', JSON.stringify(['beta-goodman', 'no-such-recording', 'alpha-basie']));
+    const s = new Session();
+    s.markPlayed('gamma-oliver');
+    s.markPlayed('beta-goodman'); // heard again: keeps its first place
+    expect(s.history().map((p) => [p.song.id, p.recording.id])).toEqual([
+      ['beta', 'beta-goodman'],
+      ['alpha', 'alpha-basie'],
+      ['gamma', 'gamma-oliver'],
+    ]);
+  });
+
+  it('leaves recordings Spotify would not play out of the history, but never offers them again', () => {
+    const s = new Session();
+    s.markPlayed('alpha-basie');
+    s.markPlayed('beta-ella');
+    s.markUnplayable('alpha-basie');
+    expect(s.history().map((p) => p.recording.id)).toEqual(['beta-ella']);
+    // Not counted as heard, and not offered again this session.
+    expect(s.playedCount).toBe(1);
+    expect(s.chances().versions.get('alpha')!.has('alpha-basie')).toBe(false);
+    // Remembered across a reload, and forgotten with the session.
+    expect(new Session().history().map((p) => p.recording.id)).toEqual(['beta-ella']);
+    s.reset();
+    s.markPlayed('alpha-basie');
+    expect(new Session().history().map((p) => p.recording.id)).toEqual(['alpha-basie']);
+  });
+
   it('ignores corrupt or non-string stored data', () => {
     sessionStorage.setItem('swingster.played', '{not json');
     localStorage.setItem('swingster.excludedGenres', '{"Swing": true}');
@@ -173,7 +201,7 @@ describe('Session', () => {
     expect(() => s.setGenreSelected('Swing', false)).not.toThrow();
     expect(() => s.setYearRange(1930, 1940)).not.toThrow();
     expect(s.playedCount).toBe(1);
-    expect(() => s.markFailed('alpha-basie')).not.toThrow();
+    expect(() => s.markUnplayable('alpha-basie')).not.toThrow();
     expect(s.playedCount).toBe(0);
     expect(s.isGenreSelected('Swing')).toBe(false);
     expect(s.yearFrom).toBe(1930);
@@ -289,11 +317,11 @@ describe('Session: refused recordings', () => {
   it('takes a refused recording out of the heard list and the total until the session is reset', () => {
     const s = new Session();
     s.markPlayed('alpha-basie');
-    s.markFailed('alpha-basie');
+    s.markUnplayable('alpha-basie');
     expect(s.playedCount).toBe(0);
     expect(s.totalCount).toBe(4);
-    expect(JSON.parse(sessionStorage.getItem('swingster.failed')!)).toEqual(['alpha-basie']);
-    expect(JSON.parse(localStorage.getItem('swingster.history')!)).toEqual({});
+    expect(JSON.parse(sessionStorage.getItem('swingster.unplayable')!)).toEqual(['alpha-basie']);
+    expect(JSON.parse(localStorage.getItem('swingster.lastHeard')!)).toEqual({});
     // A reload keeps skipping it.
     expect(new Session().chances().versions.get('alpha')).toEqual(new Map([['alpha-blakey', 1]]));
     s.reset();
@@ -303,7 +331,7 @@ describe('Session: refused recordings', () => {
 
   it('drops a tune from the count when all its recordings were refused', () => {
     const s = new Session();
-    s.markFailed('gamma-oliver');
+    s.markUnplayable('gamma-oliver');
     expect(s.selectedSongCount).toBe(2);
   });
 });
@@ -425,7 +453,7 @@ describe('Session: weighted picks', () => {
     const s = new Session();
     s.markPlayed('alpha-basie');
     s.reset();
-    expect(JSON.parse(localStorage.getItem('swingster.history')!)).toEqual({ 'alpha-basie': t0 });
+    expect(JSON.parse(localStorage.getItem('swingster.lastHeard')!)).toEqual({ 'alpha-basie': t0 });
     vi.setSystemTime(t0 + day);
     const fresh = new Session();
     expect(versions(fresh, 'alpha').get('alpha-basie')).toBe(0);
@@ -440,12 +468,12 @@ describe('Session: weighted picks', () => {
     expect(versions(fresh, 'alpha').get('alpha-basie')).toBeCloseTo(2 ** -0.5 / (2 ** -0.5 + 1));
     // A new session forgets entries that no longer hold anything back.
     new Session().markPlayed('gamma-oliver');
-    expect(Object.keys(JSON.parse(localStorage.getItem('swingster.history')!))).toEqual(['gamma-oliver']);
+    expect(Object.keys(JSON.parse(localStorage.getItem('swingster.lastHeard')!))).toEqual(['gamma-oliver']);
   });
 
   it('ignores a corrupt or malformed history', () => {
     for (const bad of ['{oops', '[1, 2]', '"x"', JSON.stringify({ 'alpha-basie': 'yesterday' })]) {
-      localStorage.setItem('swingster.history', bad);
+      localStorage.setItem('swingster.lastHeard', bad);
       expect(versions(new Session(), 'alpha').get('alpha-basie')).toBeGreaterThan(0);
     }
   });

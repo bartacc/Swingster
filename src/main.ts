@@ -1,10 +1,13 @@
 import './style.css';
 import { handleCallback, hasClientId, hasScope, isLoggedIn, login, logout } from './auth';
 import { formatDate, genreStats, isPlayable, recordingYear, Session, songs, yearBounds, type Pick } from './catalog';
+import { rememberCover } from './covers';
+import { esc } from './html';
 import { iconImg } from './icons';
 import { parseLineup } from './lineup';
 import { DeviceGoneError, hasWidevine, listDevices, mediaActions, RemotePlayer, SwingPlayer, type Device, type PlaybackInfo, type Player } from './player';
 import { contrast, extractPalette, fetchCover, type Palette } from './theme';
+import { createWall, sleeve, type Wall } from './wall';
 
 const app = document.querySelector<HTMLDivElement>('#app')!;
 const session = new Session();
@@ -28,10 +31,6 @@ let previewPaused = false;
 
 // ---------- helpers ----------
 
-function esc(s: string): string {
-  return s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
-}
-
 function list(names: string[]): string {
   if (names.length <= 1) return names.join('');
   return `${names.slice(0, -1).join(', ')} & ${names[names.length - 1]}`;
@@ -52,6 +51,11 @@ function hostLabel(url: string): string {
 
 function plural(n: number, one: string, many = `${one}s`): string {
   return `${n} ${n === 1 ? one : many}`;
+}
+
+/** 1234 → "1,234". */
+function num(n: number): string {
+  return n.toLocaleString('en-US');
 }
 
 function mmss(ms: number): string {
@@ -105,6 +109,8 @@ function applyTheme(): void {
 function setCover(url: string | null): void {
   if (!url || url === coverUrl) return;
   coverUrl = url;
+  // Kept for the wall of sleeves; nothing shows it there before Reveal.
+  if (current) rememberCover(current.recording.spotifyId, url);
   palette = null;
   extractPalette(url)
     .then((p) => {
@@ -422,6 +428,7 @@ function startScreen(): void {
 }
 
 function doneScreen(): void {
+  closeWall();
   const filtered = session.isYearFiltered || genreStats().some((g) => !session.isGenreSelected(g.genre));
   shell(`
     <div class="panel center">
@@ -449,11 +456,18 @@ function renderTopRight(): void {
     remote?.deviceId
       ? `<button class="link-btn" id="device" title="Playing on ${esc(remote.deviceName)}. Choose where the music plays">♪ ${esc(remote.deviceName)}</button>`
       : ''
-  }<span class="counter" title="Recordings heard this session">${session.playedSelectedCount}<span class="of"> / ${session.totalCount}</span> heard</span>
+  }<button class="heard" id="history" title="The tunes you've heard this session" ${heardPicks().length ? '' : 'disabled'}>
+      <span class="heard-stack" aria-hidden="true"></span>
+      <span class="counter">${session.playedSelectedCount}<span class="of"> / ${session.totalCount}</span><span class="word"> heard</span></span>
+    </button>
     <button class="pill-btn" id="reset-session" ${session.playedCount === 0 ? 'disabled' : ''}
       title="Forget which recordings you've heard and start a fresh session">Reset<span class="wide-only"> session</span></button>
     <button class="pill-btn" id="logout">Log out</button>`;
   el.querySelector('#device')?.addEventListener('click', () => deviceScreen());
+  // The last three sleeves, newest on top.
+  const stack = el.querySelector('.heard-stack')!;
+  for (const p of heardPicks().slice(-3)) stack.append(sleeve(p));
+  el.querySelector('#history')!.addEventListener('click', openWall);
   el.querySelector('#reset-session')!.addEventListener('click', resetSession);
   el.querySelector('#logout')!.addEventListener('click', async () => {
     await player.pause().catch(() => {});
@@ -599,18 +613,42 @@ function lineupHtml({ recording: r }: Pick): string {
   return `${rows ? `<ul class="players">${rows}</ul>` : ''}${notes.length ? `<p class="muted small">${notes.map(esc).join(' · ')}</p>` : ''}`;
 }
 
-function drawerHtml(p: Pick): string {
+/** A tune from the wall: where it is in the session, and whether the wall has one before and after it. */
+interface WallPlace {
+  heard: number;
+  of: number;
+  prev: boolean;
+  next: boolean;
+}
+
+function drawerHtml(p: Pick, place?: WallPlace): string {
   const { song, recording: r } = p;
   const v = firstVerdict(p);
   const fr = song.firstRecording;
   const writers = song.lyrics.length
     ? `Music by <b>${esc(list(song.music))}</b>, lyrics by <b>${esc(list(song.lyrics))}</b>`
     : `Written by <b>${esc(list(song.music))}</b>`;
+  const ago = place && place.of - place.heard;
   return `
     <header class="d-head">
       <h2>${esc(song.title)}</h2>
       <button class="close" id="close" aria-label="Close">✕</button>
     </header>
+    ${
+      place
+        ? `<div class="d-place">
+        <span class="d-cover"></span>
+        <div class="d-where">
+          <p class="d-performer">${esc(r.performer)} · ${recordingYear(r)}</p>
+          <p class="d-count">#${num(place.heard)} of ${num(place.of)} heard${ago ? ` · ${ago === 1 ? '1 tune' : `${num(ago)} tunes`} ago` : ' · the latest'}</p>
+        </div>
+        <div class="d-steps">
+          <button class="close" id="d-prev" aria-label="Previous on the wall" ${place.prev ? '' : 'disabled'}>‹</button>
+          <button class="close" id="d-after" aria-label="Next on the wall" ${place.next ? '' : 'disabled'}>›</button>
+        </div>
+      </div>`
+        : ''
+    }
     <section>
       <h3>This recording</h3>
       <dl>
@@ -647,26 +685,94 @@ function drawerHtml(p: Pick): string {
         <a href="https://open.spotify.com/track/${esc(r.spotifyId)}" target="_blank" rel="noopener">Open in Spotify ↗</a>
       </p>
     </section>
-    <button class="big wide" id="d-next">Next tune <kbd>N</kbd></button>`;
+    ${place ? '' : '<button class="big wide" id="d-next">Next tune <kbd>N</kbd></button>'}`;
 }
 
 /** Only reachable once a tune is revealed: the More button and the I key exist only then. */
 function openDrawer(): void {
   drawerOpener = document.activeElement as HTMLElement | null;
-  drawer.innerHTML = drawerHtml(current!);
+  showDrawer(drawerHtml(current!));
+  drawer.querySelector('#d-next')!.addEventListener('click', () => nextTune());
+}
+
+/** `focus`: the button to focus once it's open (the close button unless given). */
+function showDrawer(html: string, focus = '#close'): void {
+  drawer.innerHTML = html;
   drawer.hidden = scrim.hidden = false;
   drawer.scrollTop = 0;
   requestAnimationFrame(() => document.documentElement.classList.add('drawer-open'));
   drawer.querySelector('#close')!.addEventListener('click', closeDrawer);
-  drawer.querySelector('#d-next')!.addEventListener('click', () => nextTune());
-  drawer.querySelector<HTMLButtonElement>('#close')!.focus();
+  // Stepping to the end of the wall disables the button just pressed: the focus goes to ✕ instead.
+  const target = drawer.querySelector<HTMLButtonElement>(focus)!;
+  (target.disabled ? drawer.querySelector<HTMLButtonElement>('#close')! : target).focus();
 }
 
 function closeDrawer(): void {
   if (drawer.hidden) return;
+  storyAt = null;
   document.documentElement.classList.remove('drawer-open');
   drawer.hidden = scrim.hidden = true;
   if (drawerOpener?.isConnected) drawerOpener.focus();
+}
+
+// ---------- the wall of sleeves: the tunes heard this session ----------
+
+let wall: Wall | null = null;
+let wallPicks: Pick[] = [];
+/** The wall tune the drawer shows, as an index into wallPicks; null when it shows the tune playing (or is shut). */
+let storyAt: number | null = null;
+
+/** The tunes heard this session, oldest first, leaving out the one playing until it's revealed. */
+function heardPicks(): Pick[] {
+  const picks = session.history();
+  const hidden = !revealed && current?.recording.id;
+  return hidden ? picks.filter((p) => p.recording.id !== hidden) : picks;
+}
+
+function openWall(): void {
+  if (wall || !heardPicks().length) return;
+  wallPicks = heardPicks();
+  wall = createWall({
+    parent: document.body,
+    picks: wallPicks,
+    onStory: (i, el) => {
+      drawerOpener = el;
+      showStory(i);
+    },
+    onClose: closeWall,
+  });
+  // Everything behind the wall is out of reach of the mouse, Tab and screen readers until it closes.
+  app.inert = true;
+  document.documentElement.classList.add('wall-open');
+  wall.el.querySelector<HTMLButtonElement>('#wall-close')!.focus();
+}
+
+function closeWall(): void {
+  if (!wall) return;
+  closeDrawer();
+  wall.destroy();
+  wall = null;
+  app.inert = false;
+  document.documentElement.classList.remove('wall-open');
+  document.querySelector<HTMLButtonElement>('#history')?.focus();
+}
+
+/** The full story of a tune from the wall, with ‹ › to step through the wall in its order. */
+function showStory(i: number, focus?: string): void {
+  storyAt = i;
+  const p = wallPicks[i];
+  showDrawer(drawerHtml(p, { heard: i + 1, of: wallPicks.length, prev: wall!.step(i, -1) !== null, next: wall!.step(i, 1) !== null }), focus);
+  drawer.querySelector('.d-cover')!.append(sleeve(p));
+  drawer.querySelector('#d-prev')!.addEventListener('click', () => stepStory(-1));
+  drawer.querySelector('#d-after')!.addEventListener('click', () => stepStory(1));
+}
+
+/** The tune before or after on the wall, which scrolls along so closing lands on it. */
+function stepStory(d: number): void {
+  const i = wall!.step(storyAt!, d);
+  if (i === null) return;
+  drawerOpener = wall!.show(i);
+  showStory(i, d < 0 ? '#d-prev' : '#d-after');
 }
 
 // ---------- confirm dialog ----------
@@ -750,6 +856,7 @@ function reveal(): void {
 
 /** Clear everything the last tune left on screen, so nothing from it shows before the next Reveal. */
 function startPick(pick: Pick): void {
+  closeWall();
   current = pick;
   revealed = false;
   coverUrl = null;
@@ -775,7 +882,7 @@ async function nextTune(): Promise<void> {
       startPick(pick);
       if (await player.play(pick.recording.spotifyId)) return;
       // Not heard after all: skipped for the rest of the session, retried in the next one.
-      session.markFailed(pick.recording.id);
+      session.markUnplayable(pick.recording.id);
       console.warn('Skipping unplayable recording', pick.recording.id);
     }
     showError('Spotify could not play several recordings in a row. Check your connection and try again.');
@@ -795,8 +902,14 @@ function previewNext(pick = session.next()): void {
 }
 
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') return closeDrawer();
-  if (e.target instanceof HTMLInputElement || e.metaKey || e.ctrlKey || e.altKey || !current) return;
+  if (e.key === 'Escape') return drawer.hidden ? closeWall() : closeDrawer();
+  if (storyAt !== null && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) {
+    e.preventDefault();
+    return stepStory(e.key === 'ArrowLeft' ? -1 : 1);
+  }
+  if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement || e.metaKey || e.ctrlKey || e.altKey || !current) return;
+  // Behind the wall only play/pause reaches the tune: R, N and I would change what's on screen under it.
+  if (wall && e.key !== ' ') return;
   if (e.key === 'r' || e.key === 'R') reveal();
   else if ((e.key === 'n' || e.key === 'N') && revealed) nextTune();
   else if ((e.key === 'i' || e.key === 'I') && revealed) (drawer.hidden ? openDrawer() : closeDrawer());
@@ -824,7 +937,7 @@ document.addEventListener('visibilitychange', () => {
 
 async function boot(): Promise<void> {
   document.title = 'Swingster';
-  // Dev-only layout preview without Spotify: /?preview (optionally &song=<id>&rec=<n>&reveal), or /?preview=start
+  // Dev-only layout preview without Spotify: /?preview (optionally &song=<id>&rec=<n>&reveal&heard=<n>), or /?preview=start
   const params = new URLSearchParams(location.search);
   if (params.has('remote')) sessionStorage.setItem(REMOTE_KEY, params.get('remote') === '0' ? '0' : '1');
   if (import.meta.env.DEV && params.get('preview') === 'start') return startScreen();
@@ -837,6 +950,12 @@ async function boot(): Promise<void> {
   }
   if (import.meta.env.DEV && params.has('preview')) {
     preview = true;
+    // &heard=<n>: a session that has already heard n tunes, for the wall of sleeves.
+    for (let n = Number(params.get('heard')); n > 0; n--) {
+      const pick = session.next();
+      if (!pick) break;
+      session.markPlayed(pick.recording.id);
+    }
     // A tune with no playable recording yet falls back to a random pick instead of crashing.
     const song = songs.find((s) => s.id === params.get('song'));
     const recs = song?.recordings.filter(isPlayable) ?? [];

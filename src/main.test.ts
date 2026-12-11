@@ -632,7 +632,7 @@ describe('playing a tune', () => {
     expect(warn).toHaveBeenCalledWith('Skipping unplayable recording', 'alpha-basie');
     // The refused recording isn't counted as heard, and drops out of this session's total.
     expect(text('.counter')).toBe('1 / 4 heard');
-    expect(JSON.parse(sessionStorage.getItem('swingster.failed')!)).toEqual(['alpha-basie']);
+    expect(JSON.parse(sessionStorage.getItem('swingster.unplayable')!)).toEqual(['alpha-basie']);
   });
 
   it('gives up after five recordings in a row fail', async () => {
@@ -992,6 +992,179 @@ describe('More about the tune & band', () => {
   });
 });
 
+// ---------- the wall of sleeves ----------
+
+describe('the wall of sleeves', () => {
+  // A one-pick tune cooldown lets Alpha and Beta take turns, so the order below holds with Math.random() = 0.
+  beforeEach(async () => {
+    (await import('./catalog')).PICK_TUNING.tuneCooldown = 1;
+  });
+
+  /** Plays and reveals `n` tunes: Alpha (Basie), Beta (Ella), Alpha (Blakey), Beta (Goodman), Gamma. */
+  async function hear(n: number): Promise<InstanceType<typeof h.FakeSwing>> {
+    const player = await startPlaying();
+    for (let i = 1; i < n; i++) {
+      await click('#reveal');
+      await click('#next');
+    }
+    await click('#reveal');
+    return player;
+  }
+  const wallTitles = () => [...document.querySelectorAll('.wall-t')].map((t) => t.textContent);
+
+  it('opens from the heard count, and never shows the tune playing before Reveal', async () => {
+    await startPlaying();
+    expect($<HTMLButtonElement>('#history')!.disabled).toBe(true);
+    expect($('.heard-stack')!.children).toHaveLength(0);
+    expect(text('#history')).toBe('1 / 5 heard');
+    await click('#reveal');
+    expect($<HTMLButtonElement>('#history')!.disabled).toBe(false);
+    expect(text('.heard-stack .sleeve')).toBe('Alpha Stomp');
+    await click('#history');
+    expect($('.wall')).not.toBeNull();
+    expect($('#app')!.inert).toBe(true);
+    expect(document.documentElement.classList.contains('wall-open')).toBe(true);
+    expect(document.activeElement!.id).toBe('wall-close');
+    expect(wallTitles()).toEqual(['Alpha Stomp']);
+  });
+
+  it('lists the tunes newest first, and fans the last three out on the heard count', async () => {
+    await hear(4);
+    expect([...document.querySelectorAll('.heard-stack .sleeve')].map((s) => s.textContent)).toEqual([
+      'Beta Blues With A Rather Long Title',
+      'Alpha Stomp',
+      'Beta Blues With A Rather Long Title',
+    ]);
+    await click('#history');
+    expect(text('#wall-title')).toBe('This session 4 tunes heard');
+    expect(wallTitles()).toEqual(['Beta Blues With A Rather Long Title', 'Alpha Stomp', 'Beta Blues With A Rather Long Title', 'Alpha Stomp']);
+    // A second click (the button is behind the wall, but still) doesn't open another.
+    await click('#history');
+    expect(document.querySelectorAll('.wall')).toHaveLength(1);
+  });
+
+  it('tells the full story of a sleeve, stepping through the wall with ‹ › and the arrow keys', async () => {
+    await hear(3);
+    await click('#history');
+    await click('.wall-item');
+    expect($('.drawer')!.hidden).toBe(false);
+    expect(text('.drawer h2')).toBe('Alpha Stomp');
+    expect(text('.d-where')).toBe('Art Blakey’s Jazz Messengers · 1958 #3 of 3 heard · the latest');
+    expect($('.d-cover .sleeve')).not.toBeNull();
+    expect($<HTMLButtonElement>('#d-prev')!.disabled).toBe(true);
+    expect($('#d-next')).toBeNull();
+    expect(document.activeElement!.id).toBe('close');
+
+    await click('#d-after');
+    expect(text('.drawer h2')).toBe('Beta Blues With A Rather Long Title');
+    expect(text('.d-count')).toBe('#2 of 3 heard · 1 tune ago');
+    expect(document.activeElement!.id).toBe('d-after');
+
+    await key('ArrowRight');
+    expect(text('.d-count')).toBe('#1 of 3 heard · 2 tunes ago');
+    // The end of the wall: › is off, so the focus moves to ✕.
+    expect($<HTMLButtonElement>('#d-after')!.disabled).toBe(true);
+    expect(document.activeElement!.id).toBe('close');
+    expect((await key('ArrowRight')).defaultPrevented).toBe(true);
+    expect(text('.d-count')).toBe('#1 of 3 heard · 2 tunes ago');
+
+    await key('ArrowLeft');
+    expect(text('.d-count')).toBe('#2 of 3 heard · 1 tune ago');
+    expect(document.activeElement!.id).toBe('d-prev');
+    await click('#d-prev');
+    expect(text('.d-count')).toBe('#3 of 3 heard · the latest');
+
+    // Closing lands on the sleeve of the tune last shown.
+    await key('ArrowRight');
+    await click('#close');
+    expect($('.drawer')!.hidden).toBe(true);
+    expect(document.activeElement!.getAttribute('aria-label')).toContain('Number 2 heard');
+  });
+
+  it('closes the story first with Escape, then the wall, and gives the focus back to the heard count', async () => {
+    await hear(2);
+    await click('#history');
+    await click('.wall-item');
+    await key('Escape');
+    expect($('.drawer')!.hidden).toBe(true);
+    expect($('.wall')).not.toBeNull();
+    await key('ArrowLeft'); // no story open: nothing to step
+    await key('Escape');
+    expect($('.wall')).toBeNull();
+    expect($('#app')!.inert).toBe(false);
+    expect(document.documentElement.classList.contains('wall-open')).toBe(false);
+    expect(document.activeElement!.id).toBe('history');
+  });
+
+  it('closes from its Back button, even when the heard count is gone', async () => {
+    await hear(1);
+    await click('#history');
+    $('#history')!.remove();
+    await click('#wall-close');
+    expect($('.wall')).toBeNull();
+  });
+
+  it('lets only play/pause through to the tune behind it', async () => {
+    const player = await hear(1);
+    await click('#history');
+    await key('n');
+    await key('i');
+    expect(player.play).toHaveBeenCalledTimes(1);
+    expect($('.drawer')!.hidden).toBe(true);
+    await key(' ');
+    expect(player.togglePlay).toHaveBeenCalledTimes(1);
+  });
+
+  it('ignores the game keys pressed in a drop-down', async () => {
+    await startPlaying();
+    const select = document.createElement('select');
+    document.body.append(select);
+    await key('r', {}, select);
+    expect(text('h1')).toBe('Name that standard.');
+  });
+
+  it('goes away when the next tune starts', async () => {
+    await hear(1);
+    await click('#history');
+    h.mediaActions.next!();
+    await flush();
+    expect($('.wall')).toBeNull();
+    expect($('#app')!.inert).toBe(false);
+  });
+
+  it('goes away when the crate is empty', async () => {
+    await hear(5);
+    await click('#history');
+    h.mediaActions.next!();
+    await flush();
+    expect($('.wall')).toBeNull();
+    expect(text('h1')).toBe("That's the whole crate.");
+  });
+
+  it('keeps the covers of the tunes played, for the wall', async () => {
+    const player = await startPlaying();
+    player.emit({ coverUrl: 'basie.jpg' });
+    expect(JSON.parse(sessionStorage.getItem('swingster.covers')!)).toEqual({ 'sp-alpha-basie': 'basie.jpg' });
+    // Not on the heard count before Reveal.
+    expect($('.heard-stack img')).toBeNull();
+    await click('#reveal');
+    expect($('.heard-stack img')!.getAttribute('src')).toBe('basie.jpg');
+    await click('#history');
+    expect($('.wall-item img')!.getAttribute('src')).toBe('basie.jpg');
+  });
+
+  it('leaves out recordings Spotify would not play', async () => {
+    await boot();
+    h.FakeSwing.last.playResults = [false];
+    await click('#start');
+    await click('#reveal');
+    await click('#history');
+    // Basie was refused, so Alpha's other version (Blakey) played instead: only that one is on the wall.
+    expect(wallTitles()).toEqual(['Alpha Stomp']);
+    expect(text('.wall-item')).toContain('Art Blakey');
+  });
+});
+
 // ---------- dev previews ----------
 
 describe('dev previews', () => {
@@ -1032,6 +1205,17 @@ describe('dev previews', () => {
     useCatalog((songs) => (songs.find((s) => s.id === 'beta')!.recordings[0].recorded = '1945'));
     await boot('?preview&song=beta&rec=0&reveal');
     expect(text('.day')).toBe('Released');
+  });
+
+  it('starts with tunes already heard, for the wall', async () => {
+    await boot('?preview&heard=2&reveal');
+    expect(document.querySelectorAll('.heard-stack .sleeve')).toHaveLength(3);
+  });
+
+  it('stops at the whole crate when asked for more tunes heard than there are', async () => {
+    await boot('?preview&heard=9');
+    expect(text('h1')).toBe("That's the whole crate.");
+    expect(text('.counter')).toBe('5 / 5 heard');
   });
 
   it('falls back to the first playable recording for an unknown recording number', async () => {

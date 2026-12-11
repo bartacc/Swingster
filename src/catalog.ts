@@ -164,9 +164,9 @@ export function genreStats(include: (r: Recording) => boolean = () => true): Gen
 
 const PLAYED_KEY = 'swingster.played';
 /** Recordings Spotify refused to play this session: skipped until Reset session or a new tab, not counted as heard. */
-const FAILED_KEY = 'swingster.failed';
+const UNPLAYABLE_KEY = 'swingster.unplayable';
 /** When each recording was last heard, across sessions ({ id: epoch ms }), so the picker can let recent ones rest. */
-const HISTORY_KEY = 'swingster.history';
+const LAST_HEARD_KEY = 'swingster.lastHeard';
 /** Genres the player switched off. Stored as exclusions so genres added later are on by default. */
 const EXCLUDED_GENRES_KEY = 'swingster.excludedGenres';
 /**
@@ -242,15 +242,12 @@ interface Recent {
   decadeRun: number | null;
 }
 
-let index: Map<string, { song: Song; recording: Recording }> | undefined;
+let index: Map<string, Pick> | undefined;
 
-/** Every recording by id, with its tune. */
-function byId(id: string): { song: Song; recording: Recording } | undefined {
-  if (!index) {
-    index = new Map();
-    for (const song of songs) for (const recording of song.recordings) index.set(recording.id, { song, recording });
-  }
-  return index.get(id);
+/** Every recording in the catalog by id, with its tune. */
+function pickIndex(): Map<string, Pick> {
+  index ??= new Map(songs.flatMap((song) => song.recordings.map((recording) => [recording.id, { song, recording }] as const)));
+  return index;
 }
 
 function decadeOf(r: Recording): number {
@@ -263,24 +260,24 @@ function decadeOf(r: Recording): number {
  */
 export class Session {
   private played: Set<string>;
-  private failed: Set<string>;
-  private history: Map<string, number>;
+  private unplayable: Set<string>;
+  private lastHeard: Map<string, number>;
   private excluded: Set<string>;
   private yearRange: StoredYearRange;
   private cache: Filtered | null = null;
 
   constructor() {
     this.played = new Set(readJson(() => sessionStorage, PLAYED_KEY));
-    this.failed = new Set(readJson(() => sessionStorage, FAILED_KEY));
-    this.history = readHistory(Date.now());
+    this.unplayable = new Set(readJson(() => sessionStorage, UNPLAYABLE_KEY));
+    this.lastHeard = readLastHeard(Date.now());
     this.excluded = new Set(readJson(() => localStorage, EXCLUDED_GENRES_KEY));
     this.yearRange = readYearRange();
   }
 
   private persist(): void {
     writeJson(() => sessionStorage, PLAYED_KEY, [...this.played]);
-    writeJson(() => sessionStorage, FAILED_KEY, [...this.failed]);
-    writeJson(() => localStorage, HISTORY_KEY, Object.fromEntries(this.history));
+    writeJson(() => sessionStorage, UNPLAYABLE_KEY, [...this.unplayable]);
+    writeJson(() => localStorage, LAST_HEARD_KEY, Object.fromEntries(this.lastHeard));
   }
 
   /**
@@ -348,16 +345,22 @@ export class Session {
   /** Marks a recording as heard: this session (so it won't come up again) and in the history across sessions. */
   markPlayed(recordingId: string): void {
     this.played.add(recordingId);
-    this.history.set(recordingId, Date.now());
+    this.lastHeard.set(recordingId, Date.now());
     this.persist();
   }
 
   /** Spotify refused a recording: it doesn't count as heard, and is skipped until the next session. */
-  markFailed(recordingId: string): void {
+  markUnplayable(recordingId: string): void {
     this.played.delete(recordingId);
-    this.history.delete(recordingId);
-    this.failed.add(recordingId);
+    this.lastHeard.delete(recordingId);
+    this.unplayable.add(recordingId);
     this.persist();
+  }
+
+  /** The recordings heard this session, oldest first: the order they were played in. */
+  history(): Pick[] {
+    const picks = pickIndex();
+    return [...this.played].flatMap((id) => picks.get(id) ?? []);
   }
 
   /** Tunes and recordings that pass the filters, worked out once per filter change. */
@@ -377,7 +380,7 @@ export class Session {
 
   /** Recordings matching the filters, minus those Spotify refused this session. */
   private selected(): Recording[] {
-    return this.filtered().songs.flatMap((s) => s.recordings.filter((r) => !this.failed.has(r.id)));
+    return this.filtered().songs.flatMap((s) => s.recordings.filter((r) => !this.unplayable.has(r.id)));
   }
 
   /** Recordings heard this session, across all genres (what Reset session clears). */
@@ -397,20 +400,20 @@ export class Session {
 
   /** Tunes with at least one recording matching the filters. */
   get selectedSongCount(): number {
-    return this.filtered().songs.filter((s) => s.recordings.some((r) => !this.failed.has(r.id))).length;
+    return this.filtered().songs.filter((s) => s.recordings.some((r) => !this.unplayable.has(r.id))).length;
   }
 
   /** Starts a fresh session: everything heard or refused can come up again (the history across sessions stays). */
   reset(): void {
     this.played.clear();
-    this.failed.clear();
+    this.unplayable.clear();
     this.persist();
   }
 
   /** The tunes and performers of the last few picks this session, whatever the filters are now. */
   private recent(): Recent {
     const t = PICK_TUNING;
-    const picks = [...this.played].flatMap((id) => byId(id) ?? []);
+    const picks = this.history();
     const last = (n: number) => picks.slice(Math.max(0, picks.length - n));
     const decades = last(t.decadeRun).map((p) => decadeOf(p.recording));
     return {
@@ -423,7 +426,7 @@ export class Session {
   /** How much a recording heard in an earlier session still holds it back: 0 while it rests, then rising to 1. */
   private rested(r: Recording, now: number, leftOut: number): number {
     const t = PICK_TUNING;
-    const heard = this.history.get(r.id);
+    const heard = this.lastHeard.get(r.id);
     if (heard === undefined) return 1;
     const days = (now - heard) / DAY;
     if (days < t.restDays) return leftOut;
@@ -456,7 +459,7 @@ export class Session {
     const t = PICK_TUNING;
     const tunes: Candidate[] = [];
     for (const { song, recordings } of this.filtered().songs) {
-      const left = recordings.filter((r) => !this.played.has(r.id) && !this.failed.has(r.id));
+      const left = recordings.filter((r) => !this.played.has(r.id) && !this.unplayable.has(r.id));
       if (left.length === 0) continue;
       const heard = recordings.filter((r) => this.played.has(r.id)).length;
       const rest = left.reduce((sum, r) => sum + this.rested(r, now, leftOut), 0) / left.length;
@@ -517,20 +520,20 @@ function weightedPick<T>(items: T[], weight: (x: T) => number): T {
   return items[last];
 }
 
-function readHistory(now: number): Map<string, number> {
-  const history = new Map<string, number>();
+function readLastHeard(now: number): Map<string, number> {
+  const lastHeard = new Map<string, number>();
   try {
-    const v: unknown = JSON.parse(localStorage.getItem(HISTORY_KEY) ?? '{}');
+    const v: unknown = JSON.parse(localStorage.getItem(LAST_HEARD_KEY) ?? '{}');
     if (v && typeof v === 'object' && !Array.isArray(v)) {
       for (const [id, at] of Object.entries(v)) {
-        // Entries past fullDays no longer hold anything back, so they're dropped to keep the history small.
-        if (typeof at === 'number' && now - at < PICK_TUNING.fullDays * DAY) history.set(id, at);
+        // Entries past fullDays no longer hold anything back, so they're dropped to keep this small.
+        if (typeof at === 'number' && now - at < PICK_TUNING.fullDays * DAY) lastHeard.set(id, at);
       }
     }
   } catch {
     /* ignore */
   }
-  return history;
+  return lastHeard;
 }
 
 function readJson(storage: () => Storage, key: string): string[] {
