@@ -29,5 +29,16 @@ export default defineConfig(({ mode }) => {
     define: {
       __SPOTIFY_CLIENT_ID__: JSON.stringify(env.SPOTIFY_CLIENT_ID ?? ''),
     },
+    // `npm run test:coverage` measures the player's code (src/) and writes coverage/; CI shows the summary on PRs.
+    test: {
+      coverage: {
+        provider: 'v8',
+        include: ['src/**/*.ts'],
+        // The song batch files are researched data, not logic: counting them would only dilute the numbers.
+        exclude: ['src/**/*.test.ts', 'src/**/*.d.ts', 'src/data/songs-*.ts'],
+        reporter: ['text', 'json-summary', 'html'],
+        reportOnFailure: true,
+      },
+    },
   };
 });
