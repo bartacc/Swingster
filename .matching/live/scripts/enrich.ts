@@ -1,16 +1,16 @@
 // Adds a concert date and venue to each candidate: MB disambiguation, else MB "recorded at" relationships,
 // else the release group's Wikipedia infobox. Resumable; output: enriched.jsonl.
 import { appendFileSync, existsSync, readFileSync } from 'node:fs';
-const [inp, outp] = process.argv.slice(2);
+const [inp, outp, mode] = process.argv.slice(2); // mode 'fast': only candidates MB already dates, no requests
 const done = new Set(existsSync(outp) ? readFileSync(outp, 'utf8').trim().split('\n').filter(Boolean).map((l) => JSON.parse(l).mbid) : []);
 const UA = 'swingster-catalog/0.1 (jazz quiz research script)';
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 async function mb(path: string): Promise<any> {
   for (let i = 0; i < 6; i++) {
-    await sleep(1500);
+    await sleep(2000);
     try {
       const r = await fetch(`https://musicbrainz.org/ws/2/${path}`, { headers: { 'User-Agent': UA, Accept: 'application/json' } });
-      if (r.status === 503 || r.status === 429) { await sleep(6000 * (i + 1)); continue; }
+      if (r.status === 503 || r.status === 429) { await sleep(4000 + 3000 * i); continue; }
       return r.ok ? r.json() : { err: r.status };
     } catch { await sleep(10000); }
   }
@@ -42,6 +42,14 @@ for (const row of rows) {
   let date = '', venue = '', how = '', wiki = '', release = '';
   const dm = c.dis.match(/live,?\s*((?:19|20)\d\d(?:-\d\d(?:-\d\d)?)?)(?:[^:]*):?\s*(.*)$/);
   if (dm) { date = dm[1]; venue = dm[2].trim(); how = 'mb-dis'; }
+  if (mode === 'fast') {
+    if (!dm) continue;
+    // Earliest dated release from the harvest's release list stands in for the album hint.
+    const rels = c.rels.split(' ; ').map((x: string) => x.match(/^(.*) \[(.*)\]$/)).filter(Boolean).filter((m: any) => m[2]);
+    rels.sort((a: any, b: any) => a[2].localeCompare(b[2]));
+    release = rels[0] ? `${rels[0][1]} (${rels[0][2].slice(0, 4)})` : '';
+    appendFileSync(outp, JSON.stringify({ ...c, date, venue, how, wiki, release }) + '\n'); continue;
+  }
   const rec = await mb(`recording/${c.mbid}?fmt=json&inc=place-rels+event-rels+releases+release-groups`);
   if (!rec.err) {
     for (const rel of rec.relations ?? []) {

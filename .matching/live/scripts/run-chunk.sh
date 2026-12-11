@@ -9,6 +9,7 @@ N=${1:-170}
 export NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=${NODE_EXTRA_CA_CERTS:-/root/.ccr/ca-bundle.crt}
 mkdir -p $L/search
 touch $L/searched.txt
+node --experimental-strip-types --no-warnings $L/scripts/queries.ts  # picks up newly dated candidates
 grep -hoE '^## L[0-9]+-[0-9]+' $L/search/*.txt 2>/dev/null | cut -c4- | sort -u > $L/searched.txt
 TODO=$(grep -vFf <(sed 's/$/ |/' $L/searched.txt) $L/queries-all.txt | head -n "$N")
 [ -z "$TODO" ] && { echo "ALL QUERY LINES SEARCHED"; exit 0; }
