@@ -6,7 +6,7 @@ set -uo pipefail
 cd "$(dirname "$0")/../../.."
 L=.matching/live
 N=${1:-170}
-export NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=${NODE_EXTRA_CA_CERTS:-/root/.ccr/ca-bundle.crt}
+export SPOTIFY_DAILY_CAP=${SPOTIFY_DAILY_CAP:-700} NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=${NODE_EXTRA_CA_CERTS:-/root/.ccr/ca-bundle.crt}
 mkdir -p $L/search
 touch $L/searched.txt
 node --experimental-strip-types --no-warnings $L/scripts/queries.ts  # picks up newly dated candidates

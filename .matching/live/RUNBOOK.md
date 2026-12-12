@@ -17,7 +17,14 @@ never a reissue date; never a doubtful match; stop on DAILY CAP / RATE LIMITED /
 
 ## Each day (one session)
 
-1. `git pull` the branch. Never call Spotify other than through the scripts below.
+0. Fresh container: `git fetch origin claude/bold-davinci-8b3jt8 && git checkout claude/bold-davinci-8b3jt8`, then `npm ci`.
+   If `enriched.jsonl` has fewer lines than `candidates.tsv` minus 1, resume the concert-date lookup in the
+   background (MusicBrainz and Wikipedia only, resumable, slow because MusicBrainz answers this IP with 503s):
+   `cd .matching/live && NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt nohup bash scripts/pipeline.sh >> pipeline.log 2>&1 &`
+   Each chunk picks up whatever it has dated so far. Commit `enriched.jsonl` with each chunk.
+1. `git pull` the branch. Never call Spotify other than through the scripts below. Spotify's quota is a rolling
+   24 h window: the throttle state in /tmp is lost with the container, so start no earlier than 24 h after the
+   previous day's first request (the scheduled run starts at 13:40 UTC).
 2. Run, as a background Bash task (timeout 2 h):
 
    ```bash
@@ -30,7 +37,16 @@ never a reissue date; never a doubtful match; stop on DAILY CAP / RATE LIMITED /
    `src/data` (`apply.ts`), typechecks and runs `tracks:verify` on the new tracks (from the cache).
 3. When it finishes, read only its last ~10 lines. If verify flags something, remove that recording
    (or add a `KNOWN_OK` reason in `scripts/spotify-tracks.mjs` if the flag is a known credit quirk).
-   Commit (`search/`, `matched.jsonl`, `unmatched.tsv`, `src/data`) and push.
+   Review the recordings the chunk added (`git diff -U0 src/data | grep "id:"`, and their key, album, venue and
+   disambiguation from `matched.jsonl`). Reject, by adding `<key> # reason` to `rejects.txt` and removing the
+   recording from `src/data`:
+   - a studio venue (Capitol Studios, Plaza Sound, Van Gelder, etc.) or an album known to be a studio record,
+     even when MusicBrainz tags it live (e.g. Chet Baker in Paris 1955, Tony Bennett In Person! 1958);
+   - a Spotify album that is plainly a different, studio record from the concert's release;
+   - a year-only date with nothing showing a concert, or a disambiguation saying "unverified";
+   - a second release of a performance the tune already has (apply.ts already skips same tune + same full date).
+   Audience recordings in a studio (MTV Unplugged, Dinah Jams) and broadcasts from a ballroom or club count as live.
+   Then `npx tsc --noEmit && npx vitest run`, commit (`.matching/live`, `src/data`) and push.
 4. Repeat step 2 until the output says DAILY CAP (stop for the day) or ALL QUERY LINES SEARCHED.
    About 3–4 chunks a day: Spotify stopped us with QUOTA_EXCEEDED at 718 requests on 2026-12-11, so plan ~700 a day.
 5. Append one line to `tracker.txt` below: date, lines searched, recordings added.
