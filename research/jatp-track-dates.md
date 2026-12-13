@@ -105,6 +105,107 @@ Sources: [JD] jazzdisco.org Verve/Pablo discography pages; [W] Wikipedia raw wik
 - our tunes: Cottontail, Air Mail Special, The Man I Love, Seven Come Eleven, I Cover The Waterfront.
 - verdict: SKIP (exact date unresolvable; year 1953 only is safe; every tune has a dated performance on J01/J07/J09)
 
-## Out-of-range notes (J29, J30; not blocks)
-- Debut (J29) [JD]: I Only Have Eyes For You and Fine And Dandy are live 1949-09-18 Carnegie Hall; Tea For Two is live 1950-09-16 Carnegie Hall (not on J11). Studio duo tracks not examined.
-- Violins No End (J30) [JD]: live 1957-05-02 Salle Pleyel, Paris (How High The Moon, Moonlight In Vermont); studio Barclay session 1957-05-04 for the Grappelli/Smith sextet (the studio medley includes Moonlight In Vermont, Nearness Of You, Embraceable You, but is unissued on Pablo 2310-907).
+### J16 Jazz At The Philharmonic At The Montreux Jazz Festival 1975 (Pablo 2310-748)
+- default: 1975-07-16 | Montreux Jazz Festival, Montreux, Switzerland | [JD] (Pablo 2310-748; OJCCD-932-2, 1997; also on "The Montreux Collection" 2625-707). Single source for the date; nothing in [W] contradicts it (JATP overview only says intermittent Europe/Japan concerts after 1957).
+- differing tracks: none. Same-day Pablo sets by sub-groups (Oscar Peterson Big 6, Dizzy Gillespie Big 7, Trumpet Kings) are separate albums, not this one. Joe Pass solo (17/18 July) is not JATP.
+- our tunes (confirmed): For You, Autumn Leaves, If I Had You, I Never Knew, Sunday.
+- verdict: ADD
+
+### J17 Norman Granz' Jazz At The Philharmonic Vol. 18 (Clef 1955)
+- default: 1955-10-02 | Opera House, Chicago | [JD] (all tracks, incl. the Peterson Trio and Krupa Quartet segments). [W] tour list: 16th National Tour, Fall 1955 (consistent).
+- differing tracks: none.
+- our tunes (confirmed): Anything Goes, Easy Does It, Sunday (Peterson Trio); Sing, Sing, Sing, Drum Boogie (Krupa Quartet). Not ours: Baby Baby All The Time, Budo, By The Sleepy Lagoon, the blues/modern/swing sets.
+- verdict: ADD (same performance as J01 disc 6 tr3-8 and the 1955 half of disc 5/6: take the tunes above from J17; ballad-medley components I Didn't Know What Time It Was / All Of Me / Tenderly / I Can't Get Started / My Old Flame exist only on J01 [MB], not on J17's own JD track list)
+
+### J18 Carnegie Blues: Jazz At The Philharmonic (Lester Young, Verve 825 101-1, 1985)
+- default: none (three 1946 Carnegie concerts plus one 1957 track).
+- differing tracks: `Tea For Two | 1946-06-03 | Carnegie Hall, NYC | JD`; `I Got Rhythm (with "Blues", same set) | 1946-06-17 | Carnegie Hall, NYC | JD`; `Polka Dots And Moonbeams (medley) | UNCERTAIN: JD 1957-10-19 Opera House, Chicago; but see J21 | JD`. Carnegie Blues itself is 1946-05-27 (not ours).
+- our tunes (confirmed): Tea For Two, I Got Rhythm. Polka Dots And Moonbeams is a 1957 medley with no firm date (see J21).
+- verdict: ADD-PARTIAL (Tea For Two 1946-06-03; I Got Rhythm 1946-06-17; single-source [JD]). I Got Rhythm here (Young/Clayton/Trummy Young, June) is a different performance from J08's 1946-04-22 one. Oh Lady Be Good and I Can't Get Started from 1946-05-27 are on Jazz Archives JA 18, not here (I Can't Get Started also on J25).
+
+### J19 The Exciting Battle: J.A.T.P. Stockholm '55 (Pablo 2310-713, 1974)
+- default: 1955-02-02 | Stockholm, Sweden (JD says "live in Stockholm", no venue) | [JD] only. [W] tour list gives "4th European Tour: Spring, 1955" (loose; an early-February Scandinavian leg is plausible but unconfirmed). [MB] only confirms title/1974.
+- differing tracks: none.
+- our tunes (confirmed): ballad medley The Man I Love / I'll Never Be The Same / Skylark / My Old Flame (JD lists the four components). Not ours: Little David, Ow!/Sticks drum medley, Birks.
+- verdict: ADD (venue not stated; single source). Different performance from the medleys on J01 discs 5-6 (1954/1955 US concerts).
+
+### J20 The Modern Jazz Quartet And The Oscar Peterson Trio At The Opera House (Verve MGV-8269)
+- default: UNCERTAIN | 1957, Chicago and/or Los Angeles | sources conflict.
+- differing tracks: `Now's The Time, 'Round About Midnight, D & E Blues (MJQ) | 1957-10-19 | Opera House, Chicago | JD`; `Indiana, Joy Spring (and Should I, Big Fat Mama, Elevation) (Peterson Trio) | 1957-10-09 | Shrine Auditorium, Los Angeles | JD`. [W] article on this LP says the album was recorded 1957-10-19 at the Opera House, Chicago (appears derived from JD; it also contradicts JD's own Oct 9 LA for the Peterson half). The [W] pages for the sister LPs (Ella "At the Opera House"; Getz/Johnson) cite CD liner notes for 1957-09-29 Civic Opera House Chicago (stereo) and 1957-10-07 Shrine Auditorium LA (mono), which disagrees with JD's 10-19 / 10-25 for the same albums. JD separately lists a Peterson Trio set at the Opera House on 1957-09-29, which fits the liner-note dates.
+- our tunes: Now's The Time, 'Round Midnight (as 'Round About Midnight), Indiana, Joy Spring.
+- verdict: SKIP (day unresolvable: Oct 19 vs Sep 29 / Oct 7 among sources, and city for the Peterson half conflicts; year 1957 is the only safe fact. J01 discs 8-10 have the same problem.)
+
+### J21 The JATP All-Stars At The Opera House (Verve MGV-8267)
+- default: UNCERTAIN | 1957, Chicago Opera House and/or Shrine Auditorium, Los Angeles | same conflict as J20.
+- differing tracks: `Polka Dots And Moonbeams (medley), Stompin' At The Savoy, Them There Eyes | 1957-10-19 per JD (Chicago) vs 1957-09-29 per [W] liner-note dates for the stereo/Chicago half | Opera House | JD`; `The Slow Blues, Merry Go Round, and a second Polka Dots/drum medley (mislabelled Stuffy) | 1957-10-25 per JD (Shrine, LA) vs 1957-10-07 per [W] | JD`. JD's unissued 1957-10-20 Chicago set (Now's The Time, Autumn In New York, Wee, 'Round Midnight, Dear Old Stockholm) is not on this LP (Hall of Fame JG 630 only).
+- our tunes: Polka Dots And Moonbeams, Stompin' At The Savoy, Them There Eyes (the last two feature Ella and are also on her Opera House LP, already covered).
+- verdict: SKIP (day unresolvable; Ella items are covered elsewhere; J18's Polka Dots medley has the same uncertainty)
+
+### J22 Bird & Pres: Carnegie Hall 1949 (Verve 815 150-1)
+- default: 1949-09-18 | Carnegie Hall, NYC | [JD] (Mercury/Clef Vols. 12-13, Clef MG VOL.7). [MB]/[JD] differ on release year only (1983 vs 1984). Fall 1949 matches [W] "9th National Tour, Fall 1949". [W] Parker discography lists the 1949 Verve JATP issue but gives no date.
+- differing tracks: none.
+- our tunes (confirmed): Lester Leaps In (Parts 1-3), Embraceable You (Parts 1-3). The Opener/The Closer are not ours.
+- verdict: ADD (single-source day; Parker/Young/Eldridge/Phillips line-up). Different from J12's 1944 Lester Leaps In.
+
+### J23 Intermission Riff (Sonny Criss, Pablo 2310-929, 1988)
+- default: 1951-10-12 | Shrine Auditorium, Los Angeles | [JD] only ("Sonny Criss Septet At JATP"). [W] tour list: 11th National Tour, Fall 1951 (consistent).
+- differing tracks: none.
+- our tunes (confirmed): How High The Moon, Perdido, Body And Soul. Not ours: Intermission Riff, High Jump.
+- verdict: ADD
+
+### J24 The Coleman Hawkins Set - Jazz At The Philharmonic (Verve 815 148-1, 1983)
+- default: 1949-09-18 | Carnegie Hall, NYC | [JD].
+- differing tracks: none. (Stuffy and Blues from the same set are "Clef unissued" per JD; they surface only on the Verve box, see J32.)
+- our tunes (confirmed): Body And Soul, Sophisticated Lady. Rifftide is not on our list.
+- verdict: ADD (same concert as J22/J13/J29 but a different performance, so no duplicate). Hawkins' Sophisticated Lady on J01 disc 2 is the 1952 performance.
+
+### J25 The Rarest Concerts: Jazz At The Philharmonic (Verve 815 149-1, 1983)
+- default: none (three tracks, two concerts).
+- differing tracks: `I've Found A New Baby | 1946-04-22 | Embassy Auditorium, Los Angeles | JD (Hawkins/Young/Clayton/Smith/Kersey/Rich)`; `I Can't Get Started | 1946-05-27 | Carnegie Hall, NYC | JD`. [MB] track list for the release: Concert Blues, I Found A New Baby, I Can't Get Started (3 tracks; MB-only for the track list). "Concert Blues" is not ours and JD does not assign it to this album.
+- our tunes (confirmed): I've Found A New Baby, I Can't Get Started.
+- verdict: ADD (single-source [JD]); I Can't Get Started here (1946-05-27) differs from J08's 1946-01-28 version.
+
+### J26 Bean Stalkin' (Coleman Hawkins & Friends, Pablo 2310-933, 1988)
+- default: none.
+- differing tracks: `Stompin' At The Savoy, Crazy Rhythm (also Bean Stalkin', Indian Summer) | UNCERTAIN, "October 1960" | live in Zurich, Switzerland (Hawkins, Eldridge on one track, Levy/Ellis/Bennett/G. Johnson) | JD`; `Take The "A" Train, Indiana | UNCERTAIN, "November 1960" | live in Paris | JD`.
+- Open item: Zurich Oct 1960 is NOT labelled JATP in JD (heading "Coleman Hawkins & Friends") and [W]'s JATP tour list ends with the Spring 1959 European tour, with no 1960 tour; so no evidence that Zurich was a JATP date. A Train / Indiana: same line-up as the Verve JATP-in-Europe tracks 63VK368/373 (Eldridge, Carter, Byas, Hawkins, Schifrin, A. Davis, Jo Jones), which JD dates 1960-11-21, Konserthuset, Stockholm (J10). Almost certainly the same performance; the "Paris" label is likely a location error, but unproven.
+- our tunes: Take The "A" Train, Indiana, Stompin' At The Savoy, Crazy Rhythm.
+- verdict: SKIP (Zurich pair not JATP and undated; A Train/Indiana belong to J10's 1960 Stockholm/Paris question, take from J10 only and keep UNCERTAIN there)
+
+### J27 Charlie Ventura's Carnegie Hall Concert (Norgran MGN-1041, 1955)
+- default: 1947-04-05 | Carnegie Hall, NYC | [JD] (headed "Charlie Ventura All Stars At JATP" and "Hank Jones Trio At JATP"). [W] Ventura page lists the album (Norgran, 1955) but no date. [W] tour list: 4th National Tour, Spring 1947 (consistent).
+- differing tracks: none.
+- our tunes (confirmed): (I Don't Stand A) Ghost Of A Chance, Just You Just Me (Ventura All Stars); Summertime (Hank Jones Trio with Shavers/Catlett). Not ours: Characteristically B.H., Ralph Burns Up, Sid Flips His Lid.
+- verdict: ADD (JATP tie rests on JD's headings; the album title does not say JATP. The box in J32 holds a medley with the same Ghost/Just You titles, likely this concert but unproven.)
+
+### J28 Berlin '65 / Paris '67 - Norman Granz' Jazz at the Philharmonic (Duke Ellington, Pablo PACD-5304-2, 1997)
+- default: none.
+- differing tracks: `Midriff, Ad Lib On Nippon, Chelsea Bridge, Happy-Go-Lucky Local | 1965-02-03 | Philharmonie, Berlin | JD`; `Blood Count, Harmony In Harlem, Things Ain't What They Used To Be, Drag, Rockin' In Rhythm, Second Portrait Of The Lion | 1967-03-10 | Theatre des Champs-Elysees, Paris | JD`.
+- our tunes (confirmed): Chelsea Bridge, Happy-Go-Lucky Local (Berlin); Blood Count, Things Ain't What They Used To Be, Rockin' In Rhythm (Paris).
+- verdict: SKIP (not JATP concerts: JD files both under "Duke Ellington And His Orchestra", and only the 1967-03-26 Carnegie Hall concert is headed "At JATP" (see J02). The "Jazz at the Philharmonic" in the title is Granz's CD branding. The dates are firm per JD if the catalog wants Ellington tour concerts as plain concerts; Blood Count / Things Ain't / Rockin' are already dated from J02.)
+
+### J29 Debut: The Clef/Mercury Duo Recordings 1949-1951 (Oscar Peterson, Verve B0012950-02)
+- default: none (mostly STUDIO; a few live tracks).
+- differing tracks: `I Only Have Eyes For You, Fine And Dandy (and Carnegie Blues) | 1949-09-18 | Carnegie Hall, NYC | JD (Peterson Duo with Brown/Rich)`; `Tea For Two (also Gai, Ray's Blues) | 1950-09-16 | Carnegie Hall, NYC | JD (the CD does not carry it from the Midnight Jazz LP; JD's "-" notation implies the Debut CD)`; all other tracks | STUDIO | NYC studio, 1950-51 | JD (e.g. Lover Come Back To Me 1950-03, Little White Lies and Exactly Like You 1950-05-08, Easy To Love 1950-08, Smoke Gets In Your Eyes, I'll Remember April).
+- our tunes (live, confirmed): I Only Have Eyes For You, Fine And Dandy, Tea For Two. STUDIO ours (do not use): Lover Come Back To Me, Little White Lies, Exactly Like You, Easy To Love, I'll Remember April, Smoke Gets In Your Eyes, Caravan, What's New, etc.
+- verdict: ADD-PARTIAL (the three live tracks only; year of this CD is not given by JD/MB, not needed for dating)
+
+### J30 Violins No End (Grappelli / Stuff Smith, Pablo 2310-907, 1984)
+- default: none (live + studio mixed).
+- differing tracks: `Desert Sands, How High The Moon, Moonlight In Vermont | 1957-05-02 | Salle Pleyel, Paris | JD ("Stuff Smith With Oscar Peterson Quartet At JATP")`; `Don't Get Around Much Anymore (the only studio track issued on 2310-907 per JD) | STUDIO | 1957-05-04 | Studio Barclay, Paris | JD`.
+- our tunes (live, confirmed): How High The Moon, Moonlight In Vermont. The studio medley that contains Moonlight In Vermont / The Nearness Of You / Embraceable You (1957-05-04) is not on this album per JD (Verve MGV-8270, unreleased).
+- verdict: ADD-PARTIAL (the two live 1957-05-02 tracks; [W] tour list shows the 6th European Tour in Spring 1957, consistent; single source for the day)
+
+### J31 What Is This Thing Called Soul (Cannonball and Nat Adderley Quintet in Europe, Pablo Live 2308-238, 1984)
+- default: UNCERTAIN, "November 1960" | Paris, Goteborg and Stockholm (no per-track assignment) | [JD] ("Cannonball Adderley - Nat Adderley Quintet At JATP"). [MB] release group is "Live in Europe: What Is This Thing Called Soul" 1994; no recording dates. The JATP Stockholm concert in the same month is 1960-11-21 (J10) but JD does not tie the quintet to it.
+- differing tracks: none assignable.
+- our tunes: What Is This Thing Called Love (only one).
+- verdict: SKIP (day and city unresolvable; one tune)
+
+### J32 The Complete Jazz at the Philharmonic on Verve 1944-1949 (10-CD box)
+- default: none (10 discs, 1944-1949 concerts and radio broadcasts). [MB] release group "The Complete Jazz at the Philharmonic on Verve 1944-1949", Various Artists, release 2006 (US, jewel case, barcode 602498360873), plus a 2016 "Milestones of Legends" reissue; 10 discs, about 129 tracks incl. announcements [MB only]. [W] JATP page: the 1944-1949 recordings were issued as a "Deluxe 10-CD Box Set" (no title/year given there). My recollection of an original 1998 Verve release is unverified. Not checked whether it is on Spotify (Spotify not called).
+- differing tracks: not assignable per track from sources. [JD] does not list the box, and [MB] has no recording dates, so any disc-to-concert mapping is title-matching only. Inferred (flag as such): D1-2 = 1944-07-02 and 1944-07-30 Philharmonic Auditorium (J12 plus unissued); D3-5 = 1946-01-28 Philharmonic Auditorium and 1946-04-22 Embassy Auditorium (J08/J12 disc 2 material); D6-7 = various 1946-47 Carnegie/Chicago/Detroit concerts; D7 end/D8 = 1947-09-27 Carnegie (Perdido, Mordido, Endido, I Surrender Dear) and 1949-09-18 Carnegie (The Opener, Lester Leaps In, Embraceable You, The Closer, Robbin's Nest, Ella set); D9 = 1949-09-18 Carnegie (Peterson duo, Hawkins set incl. unissued Stuffy, Old Man River, Air Mail Special, Ella Lady Be Good, Black Coffee); D10 = Ella/all-stars 1949-09-18 plus 1947-04-05 Carnegie (Characteristically B.H., Summertime, Sid Flips His Lid, a Lover Come Back To Me / Ghost Of A Chance / Just You Just Me medley).
+- Unissued items that [JD] places at identifiable sessions and that may appear only here (title inference): Stuffy and Old Man River (1949-09-18), a Hawkins Ol' Man River; Ghost/Just You medley and Summertime (1947-04-05, already on J27); Billie Holiday with Bobby Tucker, There Is No Greater Love and I Cover The Waterfront (1947-05-24 Carnegie, JD lists them on a Japanese Billie box).
+- Lover Come Back To Me, 1946-01-28 Philharmonic Auditorium (open item): [JD] lists Parts 1-4 (matrix 150-153, Gillespie/Parker/Young/Ventura front line) as Clef unissued. The box track list has no standalone Lover Come Back To Me from 1946, only the 1940s medley on D10 (not that session). So no album carries it: treat as unissued, do not attribute. The tune's issued JATP performances are on J14 (1949, probable Feb 11) and, outside this range, the 1975 Gillespie Big 7 set.
+- our tunes (in the box, title level): Lester Leaps In, Tea For Two, Body And Soul, Rosetta, I've Found A New Baby, C Jam Blues, Sweet Lorraine, The Man I Love, One O'Clock Jump, Oh Lady Be Good, Stompin' At The Savoy, Strange Fruit, Ghost Of A Chance, How High The Moon, I Can't Get Started, After You've Gone, Idaho, Crazy Rhythm, Sweet Georgia Brown, I Got Rhythm, I Surrender Dear, All Of Me, Gee Baby Ain't I Good To You, It's The Talk Of The Town, Just You Just Me, My Blue Heaven, I Cried For You, Fine And Mellow, Flying Home, Travelin' Light, Perdido, Embraceable You, Somebody Loves Me, Basin Street Blues, Black Coffee, Fine And Dandy, I Only Have Eyes For You, Sophisticated Lady, Stuffy, Air Mail Special, Summertime, Lover Come Back To Me (medley), Dark Eyes, Honeysuckle Rose, There Is No Greater Love, I Cover The Waterfront. Every one is either already on a J01-J31 album with a dated performance or cannot be dated without the box's liner notes.
+- verdict: SKIP as a separate J album (no per-track dates obtainable; the dated performances are already on J08, J12, J13, J22, J24, J27, J29). Revisit only if the box liner notes/Discogs (not fetched) give per-disc dates, which would add unissued 1944-07-30, 1946 and 1947 performances.
