@@ -1,0 +1,28 @@
+# Proposal concerts (research/live-concert-proposals.md), approved by the user 2026-12-13.
+# key | album title | artist | earliest plausible year
+P01 | Live in Japan | Sarah Vaughan | 1973
+P02 | At Fargo 1940 | Duke Ellington | 1978
+P03 | The Complete Concert by the Sea | Erroll Garner | 2015
+P04 | Sinatra at the Sands | Frank Sinatra | 1966
+P05 | A Night at the Village Vanguard | Sonny Rollins | 1957
+P06 | The Complete Ella in Berlin | Ella Fitzgerald | 1960
+P07a | Waltz for Debby | Bill Evans | 1962
+P07b | Sunday at the Village Vanguard | Bill Evans | 1961
+P08a | My Funny Valentine | Miles Davis | 1965
+P08b | Four & More | Miles Davis | 1966
+P09 | At the Opera House | Ella Fitzgerald | 1958
+P10 | Live at the Plugged Nickel | Miles Davis | 1976
+P11 | A Night at Birdland | Art Blakey | 1954
+P12 | At the Pershing: But Not for Me | Ahmad Jamal | 1958
+P13 | Thelonious Monk Quartet with John Coltrane at Carnegie Hall | Thelonious Monk | 2005
+P14 | Misterioso | Thelonious Monk | 1958
+P15 | Jazz at Oberlin | Dave Brubeck | 1953
+P16 | Jazz Goes to College | Dave Brubeck | 1954
+P17 | Satchmo at Symphony Hall | Louis Armstrong | 1951
+P18 | From Spirituals to Swing | Various | 1959
+P19 | Piano Starts Here | Art Tatum | 1968
+P20 | Live! at the Village Vanguard | John Coltrane | 1962
+P21 | Live at Birdland | John Coltrane | 1964
+P22 | Smokin' at the Half Note | Wes Montgomery | 1965
+P23 | The Cannonball Adderley Quintet in San Francisco | Cannonball Adderley | 1959
+P24 | Mingus at Antibes | Charles Mingus | 1976

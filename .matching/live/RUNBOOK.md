@@ -55,8 +55,12 @@ Don't read `mb-live.jsonl`, `enriched.jsonl` or the search outputs in full: they
 
 ## When all query lines are searched
 
-Stop and report to the user. Next candidates need their approval: the concerts in
-`research/live-concert-proposals.md` (whole albums via `npm run tracks:album`, two requests each).
+Approved by the user on 2026-12-13: add every concert in `research/live-concert-proposals.md`
+(`albums2.txt`, keys P01–P24), then the Jazz at the Philharmonic albums in `research/jatp-concerts.md`
+("Ready to fetch" lines). Whole albums go through `npm run tracks:album` (two requests each), then the
+day-1 album workflow: `albummatch.ts` lists the tracks that match our tunes, a picks jsonl (like
+`album-picks.jsonl`) adds the concert date, venue and sources, and `apply.ts <picks>` writes them.
+Skip studio tracks on part-studio albums and performances a tune already has, then review as above.
 
 ## Tracker
 
