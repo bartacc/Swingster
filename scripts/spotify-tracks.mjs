@@ -58,6 +58,7 @@ const catalog = { songs };
 
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
+  'ja-da--count-basie-big-band-live-1978': 'Spotify title "Ja-Da - Live"; the hyphen in Ja-Da trips the live-suffix strip.',
   'the-things-that-i-used-to-do--freddie-king-1970': 'Common variant title "The Things I Used to Do"; same Guitar Slim song.',
   'the-things-that-i-used-to-do--van-morrison-and-joey-defrancesco-2018': 'Common variant title "The Things I Used to Do"; same Guitar Slim song.',
   'i-got-a-woman-charles--the-southern-tones-1954': 'Gospel source song "It Must Be Jesus", issued before Ray Charles adapted it.',

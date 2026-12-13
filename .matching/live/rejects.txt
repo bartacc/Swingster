@@ -23,3 +23,11 @@ L400-02 # Spotify album is Laren 1975, MB date is Tokyo 1973: different performa
 L409-01 # Aretha 1965 Columbia: studio session (audience overdub)
 L432-01 # Spotify album Symphony Hall Boston, MB date Carnegie Hall: mismatch
 L444-02 # Sarah Vaughan Linger Awhile compilation: date unverified
+L505-01 # Maynard Ferguson Newport Suite: studio album (Capitol Studios)
+L530-01 # Spotify album Live in Japan 1973, MB date Monterey 1971: mismatch
+L571-02 # Benny Goodman Alone Together 1978: studio (Mediasound)
+L602-02 # Spotify album Louis in London (BBC 1968), MB date Monterey 1958: mismatch
+L623-01 # Spotify album In Warsaw 1965, MB venue Olympia Paris: mismatch
+L630-01 # Spotify album Twelve Nights in Hollywood, MB date Concertgebouw 1961: mismatch
+L666-01 # Sarah Vaughan Linger Awhile compilation: date unverified
+L555-01 # Billie Holiday compilation, 1947 Carnegie Hall date unverified

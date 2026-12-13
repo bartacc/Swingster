@@ -434,6 +434,18 @@ export const songs: Song[] = [
         note: 'Live at Tivoli Gardens, Copenhagen, on July 18 or 21, 1963.',
         sources: ['https://en.wikipedia.org/wiki/Sassy_Swings_the_Tivoli'],
       },
+      {
+        id: 'the-ladys-in-love-with-you--ella-fitzgerald-live-1962',
+        spotifyId: '0T1SMJLuthRTOSl0s1fQef',
+        performer: 'Ella Fitzgerald',
+        recorded: '1962-06-29',
+        originalRelease: 'Twelve Nights in Hollywood',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz (live)',
+        live: true,
+        note: 'Concert date from the album’s Wikipedia article; Spotify: Twelve Nights In Hollywood, 99.',
+        sources: ['https://musicbrainz.org/recording/045eb494-a88d-4cf3-82f1-de780e020f82', 'https://en.wikipedia.org/wiki/Twelve_Nights_in_Hollywood'],
+      },
     ],
   },
 
