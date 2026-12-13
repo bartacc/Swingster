@@ -17,3 +17,9 @@ L279-01 # Ella, It's All Right With Me: Spotify track is on the studio Cole Port
 L328-01 # Oscar Peterson: album At Zardi's (1955) but date/place Newport 1957; doesn't add up
 L246-02 # Bud Powell, My Heart Stood Still: not confirmed in the Massey Hall set; hits compilation
 L292-03 # Directions in Music, My Ship: MusicBrainz gives a studio (Wonderland, Nyack)
+L380-02 # Woody Herman Philips 1963: no venue, live status unverified
+L388-01 # Dinah Washington compilation, Aug 1954 date; not confirmed as a Dinah Jams track
+L400-02 # Spotify album is Laren 1975, MB date is Tokyo 1973: different performances
+L409-01 # Aretha 1965 Columbia: studio session (audience overdub)
+L432-01 # Spotify album Symphony Hall Boston, MB date Carnegie Hall: mismatch
+L444-02 # Sarah Vaughan Linger Awhile compilation: date unverified
