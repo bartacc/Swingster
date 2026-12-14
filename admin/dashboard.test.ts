@@ -89,11 +89,13 @@ describe('tabs', () => {
     expect($('#view-artists')!.hidden).toBe(false);
     expect(document.activeElement!.id).toBe('tab-artists');
     tabs.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowRight' }));
+    expect($('#view-albums')!.hidden).toBe(false);
+    tabs.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowRight' }));
     expect($('#view-songs')!.hidden).toBe(false);
     tabs.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowLeft' }));
-    expect($('#view-artists')!.hidden).toBe(false);
+    expect($('#view-albums')!.hidden).toBe(false);
     tabs.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter' }));
-    expect($('#view-artists')!.hidden).toBe(false);
+    expect($('#view-albums')!.hidden).toBe(false);
   });
 
   it('jumps to the current tab’s search with /', async () => {
@@ -468,6 +470,100 @@ describe('Artists tab', () => {
   });
 });
 
+describe('Albums tab', () => {
+  /** The fixture catalog with releases: two albums, one 78 and recordings with no release. */
+  async function withReleases(): Promise<Song[]> {
+    const songs = await fixtureCatalog();
+    const recs = Object.fromEntries(songs.flatMap((s) => s.recordings).map((r) => [r.id, r]));
+    recs['alpha-blakey'].originalRelease = 'Moanin’ Live (Blue Note, 1959)';
+    recs['alpha-blakey'].location = 'Birdland, New York';
+    recs['beta-ella'].originalRelease = 'Verve (Ella Swings, 1945)';
+    recs['beta-goodman'].originalRelease = 'Ella Swings (1945)';
+    // A fourth artist on Ella Swings, with no venue; King Oliver's recording names no release.
+    songs[2].recordings.push({ id: 'gamma-hardin', spotifyId: 'sp-gh', performer: 'Lil Hardin', recorded: '1945', originalRelease: 'Ella Swings (1945)', genre: 'Swing', style: 'Swing', sources: [] });
+    return songs;
+  }
+  const rows = () => $$('#album-list summary').map((s) => s.textContent!.replace(/\s+/g, ' ').trim());
+
+  beforeEach(() => {
+    useCatalog(withReleases);
+  });
+
+  it('lists the albums with most songs first, and says what it leaves out', async () => {
+    await load('?view=albums');
+    expect($('#tab-albums')!.textContent).toBe('Albums');
+    expect(text('#album-count')).toBe(
+      '2 albums with playable recordings. Not listed: 1 recording from singles or label-only releases, 1 recording with no release named.',
+    );
+    expect(rows()).toEqual([
+      '1 Ella SwingsBenny Goodman, Count Basie, Ella Fitzgerald and 1 more 2 3 1936–1945',
+      '2 Moanin’ LiveArt Blakey 1 1 1958',
+    ]);
+  });
+
+  it('opens an album to show its releases, venues and tracks', async () => {
+    await load('?view=albums');
+    const d = open('#album-list details[data-key="moanin live"]');
+    expect(text('#album-list details[data-key="moanin live"] .detail')).toBe(
+      'Released as Moanin’ Live (Blue Note, 1959)Recorded at Birdland, New York 1958 Alpha Stomp · Art Blakey’s Jazz Messengers live Hard bop · Spotify',
+    );
+    open('#album-list details[data-key="ella swings"]');
+    expect(text('#album-list details[data-key="ella swings"] .detail')).toBe(
+      'Released as Ella Swings (1945) · Verve (Ella Swings, 1945) 1936 Beta Blues With A Rather Long Title · Benny Goodman Trio Swing · Spotify 1945 Gamma Shuffle · Lil Hardin Swing · Spotify 1945 Beta Blues With A Rather Long Title · Ella Fitzgerald with Count Basie and His Orchestra (Joe Williams, vocal) Bebop · Spotify',
+    );
+    // Clicks in the list other than "Show all" do nothing.
+    click('#album-list .head');
+    // Opening it again doesn't rebuild it.
+    d.querySelector('.detail')!.innerHTML = 'kept';
+    d.dispatchEvent(new Event('toggle'));
+    expect(d.querySelector('.detail')!.innerHTML).toBe('kept');
+    // A closed row or an unknown key is left alone.
+    const other = $<HTMLDetailsElement>('#album-list details[data-key="ella swings"]')!;
+    other.open = false;
+    delete other.dataset.filled;
+    other.dispatchEvent(new Event('toggle'));
+    expect(other.dataset.filled).toBeUndefined();
+    other.dataset.key = 'nope';
+    open('#album-list details[data-key="nope"]');
+    expect(other.dataset.filled).toBeUndefined();
+  });
+
+  it('searches titles, artists, venues and songs, and keeps the search in the URL', async () => {
+    await load('?view=albums');
+    type('#aq', 'birdland');
+    expect(rows()).toEqual(['1 Moanin’ LiveArt Blakey 1 1 1958']);
+    expect(text('#album-count')).toBe('1 album match “birdland”');
+    expect(params().aq).toBe('birdland');
+    type('#aq', 'beta blues');
+    expect(rows().map((r) => r.slice(0, 13))).toEqual(['1 Ella Swings']);
+    type('#aq', 'nothing like it');
+    expect(text('#album-list')).toBe('No albums match.');
+    $('#aq')!.dispatchEvent(new KeyboardEvent('keydown', { key: 'a' }));
+    expect($<HTMLInputElement>('#aq')!.value).toBe('nothing like it');
+    $('#aq')!.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }));
+    expect($<HTMLInputElement>('#aq')!.value).toBe('');
+    expect(rows()).toHaveLength(2);
+  });
+
+  it('sorts by title and by year', async () => {
+    await load('?view=albums&asort=title');
+    expect($('[data-asort="title"]')!.getAttribute('aria-checked')).toBe('true');
+    expect(rows().map((r) => r.slice(2, 8))).toEqual(['Ella S', 'Moanin']);
+    click('[data-asort="year"]');
+    expect(params().asort).toBe('year');
+    expect(rows().map((r) => r.slice(2, 8))).toEqual(['Ella S', 'Moanin']);
+    click('[data-asort="songs"]');
+    expect(params().asort).toBeUndefined();
+  });
+
+  it('lists live albums only when the live switch is on', async () => {
+    await load('?view=albums&live=1');
+    expect($('#tab-albums')!.textContent).toBe('Live albums');
+    expect(text('#album-count')).toBe('1 live album with playable recordings');
+    expect(rows()).toEqual(['1 Moanin’ LiveArt Blakey 1 1 1958']);
+  });
+});
+
 describe('long lists', () => {
   /** 120 songs, one recording each, by 120 different artists. */
   function bigCatalog(): Song[] {
@@ -481,7 +577,7 @@ describe('long lists', () => {
       firstRecording: null,
       facts: [],
       sources: [],
-      recordings: [{ id: `r${i}`, spotifyId: 'x', performer: `Player Number${String.fromCharCode(65 + (i % 26))}${i}`, recorded: '1950', genre: 'Swing', style: 'Swing', sources: [] }],
+      recordings: [{ id: `r${i}`, spotifyId: 'x', performer: `Player Number${String.fromCharCode(65 + (i % 26))}${i}`, recorded: '1950', originalRelease: `Album ${i} Sessions`, genre: 'Swing', style: 'Swing', sources: [] }],
     }));
   }
 
@@ -504,6 +600,16 @@ describe('long lists', () => {
     // A new search goes back to the first page.
     type('#q', 'player');
     expect($$('#list details')).toHaveLength(100);
+  });
+
+  it('shows the first 100 albums, and all on request', async () => {
+    await load('?view=albums');
+    expect($$('#album-list details')).toHaveLength(100);
+    click('[data-asort="year"]');
+    click('#show-all-albums');
+    expect($$('#album-list details')).toHaveLength(120);
+    type('#aq', 'album');
+    expect($$('#album-list details')).toHaveLength(100);
   });
 });
 

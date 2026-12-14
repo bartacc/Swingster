@@ -121,7 +121,7 @@ function splitNames(text: string): string[] {
 }
 
 /** Artists billed in a performer string, ignoring its parentheses. */
-function billedNames(performer: string): string[] {
+export function billedNames(performer: string): string[] {
   const text = performer
     .replace(/\([^)]*\)/g, ' ')
     .replace(/,?\s+as\s+.*$/i, '') // "Ben Selvin as the Broadway Nitelites", "…, as “C Blues”"

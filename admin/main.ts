@@ -1,10 +1,12 @@
 // Read-only admin dashboard. Served by its own Vite config (vite.admin.config.ts); the player app neither links
-// to it nor serves it. Three tabs:
+// to it nor serves it. Four tabs:
 // - Songs: recordings per song, first recordings on Spotify, and one song's recording years.
 // - Years & genres: recordings by year and by genre, each chart filtering the other.
 // - Artists: supported songs per artist.
+// - Albums: the albums the recordings come from (live albums when the live switch is on).
 
 import './style.css';
+import { mountAlbums } from './albums.ts';
 import { mountArtists } from './artists.ts';
 import { attachTooltips } from './charts.ts';
 import { mountExplore } from './explore.ts';
@@ -15,6 +17,7 @@ const TABS: { view: View; label: string }[] = [
   { view: 'songs', label: 'Songs' },
   { view: 'dist', label: 'Years & genres' },
   { view: 'artists', label: 'Artists' },
+  { view: 'albums', label: state.live ? 'Live albums' : 'Albums' },
 ];
 
 const root = document.querySelector<HTMLDivElement>('#admin')!;
@@ -53,6 +56,7 @@ const onSearch = () => {
 const songsView = mountSongs(viewEl('songs'));
 const explore = mountExplore(viewEl('dist'), onSearch);
 const artists = mountArtists(viewEl('artists'), onSearch);
+const albumsView = mountAlbums(viewEl('albums'));
 for (const t of TABS) attachTooltips(viewEl(t.view));
 
 function show(view: View): void {
@@ -91,4 +95,5 @@ document.addEventListener('keydown', (e) => {
 
 onSearch();
 songsView.update();
+albumsView.update();
 show(state.view);

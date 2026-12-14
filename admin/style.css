@@ -51,7 +51,7 @@ a { color: var(--c-accent); }
 .seg button:hover { border-color: var(--c-ink); color: var(--c-ink); }
 .seg button[aria-checked='true'] { background: var(--c-ink); border-style: solid; border-color: var(--c-ink); color: var(--c-bg); }
 .seg button[aria-checked='true']::before { content: '✓ '; }
-.seg button:focus-visible, .more:focus-visible, .all-songs > summary:focus-visible, #list summary.row:focus-visible { outline: 3px solid var(--c-accent); outline-offset: 2px; }
+.seg button:focus-visible, .more:focus-visible, .all-songs > summary:focus-visible, #list summary.row:focus-visible, #album-list summary.row:focus-visible { outline: 3px solid var(--c-accent); outline-offset: 2px; }
 
 /* The "?" next to the switch: explains both modes in a popover shown on hover or keyboard focus. */
 .help { position: relative; }
@@ -88,10 +88,10 @@ a { color: var(--c-accent); }
 .row.head { font: 700 12px/1 Inter, sans-serif; text-transform: uppercase; letter-spacing: 0.2em; color: var(--c-accent); border-bottom: 2px solid var(--c-accent); }
 .pos { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 13px; }
 .num { text-align: right; font-variant-numeric: tabular-nums; }
-#list details { border-bottom: 1px solid var(--line); }
-#list summary.row { cursor: pointer; list-style: none; border-radius: 10px; }
-#list summary.row::-webkit-details-marker { display: none; }
-#list summary.row:hover, #list details[open] > summary.row { background: var(--soft); }
+#list details, #album-list details { border-bottom: 1px solid var(--line); }
+#list summary.row, #album-list summary.row { cursor: pointer; list-style: none; border-radius: 10px; }
+#list summary.row::-webkit-details-marker, #album-list summary.row::-webkit-details-marker { display: none; }
+#list summary.row:hover, #list details[open] > summary.row, #album-list summary.row:hover, #album-list details[open] > summary.row { background: var(--soft); }
 .name { font-weight: 700; min-width: 0; }
 .name small { display: block; font-weight: 400; color: var(--muted); font-size: 12px; }
 .row > .num:nth-child(3) { font: 400 17px/1 'Archivo Black', sans-serif; color: var(--c-accent); }
@@ -209,6 +209,7 @@ button.card:focus-visible { outline: 3px solid var(--c-accent); outline-offset: 
 /* The songs table. */
 .row.songrow { grid-template-columns: 52px 1fr 56px 96px 120px; }
 .songrow .orig { text-align: right; }
+.row.albumrow { grid-template-columns: 40px 1fr 60px 50px 96px; }
 .status { font-size: 12px; font-weight: 700; padding: 3px 8px; border-radius: 999px; white-space: nowrap; border: 1px solid var(--line); color: var(--muted); }
 .status.spotify { background: var(--c-accent); border-color: var(--c-accent); color: var(--c-bg); }
 .status.unknown { border-style: dashed; }
@@ -239,6 +240,9 @@ button.card:focus-visible { outline: 3px solid var(--c-accent); outline-offset: 
   .detail { padding: 4px 4px 16px 36px; }
   .row.songrow { grid-template-columns: 44px 1fr 40px; }
   .songrow .span, .songrow .orig { display: none; }
+  .row.albumrow { grid-template-columns: 28px 1fr 52px 52px; }
+  .tabs button { padding: 14px 10px 13px; }
+  .albumrow .span { display: none; }
   .recs li { grid-template-columns: 40px 1fr; }
   .recs .meta { grid-column: 2; }
   .meta { white-space: normal; }

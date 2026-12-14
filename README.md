@@ -112,7 +112,7 @@ it, its dev server returns 404 for `/admin`, and `npm run build` leaves it out.
 npm run admin
 ```
 
-Open <http://127.0.0.1:5175>. It has three tabs, and every filter is kept in the URL so views can be bookmarked:
+Open <http://127.0.0.1:5175>. It has four tabs, and every filter is kept in the URL so views can be bookmarked:
 
 - **Songs**: how many songs have how many recordings (a histogram; click a column to list those songs), how many
   songs have their original recording on Spotify (the first recording is one of the song's playable recordings), and
@@ -127,6 +127,11 @@ Open <http://127.0.0.1:5175>. It has three tabs, and every filter is kept in the
   ("Art Blakey’s Jazz Messengers", "Art Blakey Quintet" → Art Blakey). **Billed** counts the artists named in the
   performer credit. **Billed + featured** also counts singers and sidemen in parentheses or in `personnel`
   ("Artie Shaw and His Orchestra (Billie Holiday, vocal)").
+- **Albums**: every album the playable recordings were first released on, with its songs, recordings and recording
+  years; sort by most songs, title or oldest, and search by album, artist, venue or song. Open an album to see its
+  tracks. The album comes from each recording's `originalRelease`, with label, catalog number, format and year taken
+  off ("Columbia (Concert by the Sea, 1956)" → Concert by the Sea). Singles and releases that name only a label and
+  number ("Victor 26304 (78)") aren't listed. With **Live recordings only** on, the tab becomes **Live albums**.
 
 `npm run admin:build` writes a static copy to `dist-admin/`.
 
