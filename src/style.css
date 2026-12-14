@@ -88,22 +88,37 @@ code { background: var(--soft); border: 1px solid var(--line); padding: 1px 6px;
 /* All and None sit beside the heading, in body type, to keep the start screen short enough not to scroll. */
 .genre-tools { display: inline-flex; gap: 14px; margin-left: 16px; font: 400 13px/1 Inter, sans-serif; letter-spacing: 0; text-transform: none; color: var(--c-ink); }
 .genre-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
-:is(.genre-chip, .live-chip) {
+.genre-chip {
   position: relative; display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; cursor: pointer;
   border: 2px solid var(--line); color: var(--c-ink); font-size: 14px; user-select: none;
 }
-:is(.genre-chip, .live-chip) input { position: absolute; opacity: 0; pointer-events: none; }
+.genre-chip input { position: absolute; opacity: 0; pointer-events: none; }
 /* Off: a faint dashed outline and dimmed text with a "+". On: solid cream with dark text and a tick.
    Gold stays reserved for the Drop the needle button. */
-:is(.genre-chip, .live-chip) { border-style: dashed; color: color-mix(in srgb, var(--c-ink) 55%, transparent); }
-:is(.genre-chip, .live-chip) .genre-name::before { content: '+'; display: inline-block; width: 1em; font-weight: 700; }
-:is(.genre-chip, .live-chip):hover { border-color: var(--c-ink); color: var(--c-ink); }
-:is(.genre-chip, .live-chip):has(input:checked) { background: var(--c-ink); border-style: solid; border-color: var(--c-ink); color: var(--c-bg); }
-:is(.genre-chip, .live-chip):has(input:checked) .genre-name::before { content: '✓'; }
-:is(.genre-chip, .live-chip):has(input:focus-visible) { outline: 3px solid var(--c-accent); outline-offset: 2px; }
-:is(.genre-chip, .live-chip).empty { opacity: 0.45; }
+.genre-chip { border-style: dashed; color: color-mix(in srgb, var(--c-ink) 55%, transparent); }
+.genre-chip .genre-name::before { content: '+'; display: inline-block; width: 1em; font-weight: 700; }
+.genre-chip:hover { border-color: var(--c-ink); color: var(--c-ink); }
+.genre-chip:has(input:checked) { background: var(--c-ink); border-style: solid; border-color: var(--c-ink); color: var(--c-bg); }
+.genre-chip:has(input:checked) .genre-name::before { content: '✓'; }
+.genre-chip:has(input:focus-visible) { outline: 3px solid var(--c-accent); outline-offset: 2px; }
+.genre-chip.empty { opacity: 0.45; }
 .genre-name { font-weight: 700; }
-.live-row { display: flex; justify-content: center; }
+/* Live only is a separate filter from the genres, so it is a switch below a thin rule rather than one more pill. */
+.live-row { display: flex; justify-content: center; align-self: center; width: min(420px, 100%); padding-top: 12px; border-top: 1px solid var(--line); }
+.live-switch {
+  position: relative; display: inline-flex; align-items: center; gap: 10px; cursor: pointer; user-select: none;
+  font-size: 14px; color: color-mix(in srgb, var(--c-ink) 70%, transparent);
+}
+.live-switch input { position: absolute; opacity: 0; pointer-events: none; }
+.switch-track { position: relative; flex: none; width: 40px; height: 22px; border-radius: 999px; border: 2px solid var(--line); transition: background-color 0.15s, border-color 0.15s; }
+.switch-knob { position: absolute; top: 2px; left: 2px; width: 14px; height: 14px; border-radius: 50%; background: color-mix(in srgb, var(--c-ink) 55%, transparent); transition: left 0.15s, background-color 0.15s; }
+.live-label { font-weight: 600; }
+.live-switch:hover, .live-switch:has(input:checked) { color: var(--c-ink); }
+.live-switch:hover .switch-track { border-color: var(--c-ink); }
+.live-switch:has(input:checked) .switch-track { background: var(--c-ink); border-color: var(--c-ink); }
+.live-switch:has(input:checked) .switch-knob { left: 20px; background: var(--c-bg); }
+.live-switch:has(input:focus-visible) .switch-track { outline: 3px solid var(--c-accent); outline-offset: 2px; }
+.live-switch.empty { opacity: 0.45; }
 .live-tag { letter-spacing: 0.22em; }
 .genre-count { font-size: 12px; opacity: 0.8; font-variant-numeric: tabular-nums; display: inline-block; text-align: right; }
 /* Counts shrink as the year range narrows. An invisible copy of the all-years count (the widest it gets)

@@ -439,7 +439,7 @@ describe('start screen', () => {
     hardBop.checked = false;
     hardBop.dispatchEvent(new Event('change'));
     expect(text('#live-count')).toBe('0 tunes');
-    expect($('.live-chip')!.classList.contains('empty')).toBe(true);
+    expect($('.live-switch')!.classList.contains('empty')).toBe(true);
     expect(text('#left')).toBe('No recordings match. Widen the years, turn off live only or pick more genres.');
   });
 
