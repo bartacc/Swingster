@@ -119,7 +119,6 @@ Q13	*	1968-06-15	Casino de Montreux, Montreux	Bill Evans at the Montreux Jazz Fe
 Q14	*	1962	Moscow	Benny Goodman in Moscow (1962)	https://en.wikipedia.org/wiki/Benny_Goodman_in_Moscow
 Q15	*	1989-10-15	Kölner Philharmonie, Cologne	Tribute (1990)	https://en.wikipedia.org/wiki/Tribute_(Keith_Jarrett_album)
 Q16	*	1977-07-28	Village Vanguard, New York	The Complete Village Vanguard Sessions	https://www.jazzdisco.org/
-Q16	you go to my head|anthropology|foolish things|stella by starlight|goodbye	1977-07-29	Village Vanguard, New York
 Q17	*	1958-10-29	Alhambra Theatre, Paris	Duke Ellington at the Alhambra (1958)	https://en.wikipedia.org/wiki/Duke_Ellington_at_the_Alhambra
 Q18	*	1963-07-27	Festival Mondial du Jazz, Antibes (Juan-les-Pins)	Miles Davis in Europe (1964)	https://en.wikipedia.org/wiki/Miles_Davis_in_Europe
 Q19	*	1951-10-28	Storyville, Boston	At Storyville (Stan Getz)	https://www.jazzdisco.org/
@@ -136,3 +135,6 @@ Q29	*	1959-09-12	The Town Hall, New York	Nina Simone at Town Hall (1959)	https:/
 Q30	*	1976-12	Village Vanguard, New York	Homecoming: Live at the Village Vanguard (1977)	https://en.wikipedia.org/wiki/Homecoming:_Live_at_the_Village_Vanguard
 Q31	*	1961-03-04	Carnegie Hall, New York	Carnegie Hall Concert (1961)	https://www.jazzdisco.org/
 Q32	*	1961-06	Birdland, New York	Basie at Birdland (1961)	https://en.wikipedia.org/wiki/Basie_at_Birdland
+Q16	July 29, 1977	1977-07-29	Village Vanguard, New York
+Q16	July 30, 1977	1977-07-30	Village Vanguard, New York
+Q32	@^1-(6|17)$	SKIP	-
