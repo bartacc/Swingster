@@ -59,6 +59,7 @@ const catalog = { songs };
 // Mismatches that were checked by hand and are correct.
 const KNOWN_OK = {
   'ow--lionel-hampton-and-the-golden-men-of-jaz-live-1991': 'Spotify title carries the venue and dates after "Ow! - Live At The Blue Note".',
+  'sister-kate--kid-ory-his-creole-band-live-1947': 'Spotify credits "Kid Ory"; the band is Kid Ory & His Creole Band.',
   'ja-da--count-basie-big-band-live-1978': 'Spotify title "Ja-Da - Live"; the hyphen in Ja-Da trips the live-suffix strip.',
   'the-things-that-i-used-to-do--freddie-king-1970': 'Common variant title "The Things I Used to Do"; same Guitar Slim song.',
   'the-things-that-i-used-to-do--van-morrison-and-joey-defrancesco-2018': 'Common variant title "The Things I Used to Do"; same Guitar Slim song.',

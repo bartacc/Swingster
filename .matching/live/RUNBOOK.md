@@ -71,3 +71,4 @@ concerts in `research/live-concert-proposals-2.md`.
 2026-12-11 day 1: code, 636 existing tagged, 64 album recordings; MB harvest done (2,327 candidates), dating partly done; 569 of 1,292 dated lines searched, 326 recordings added after review (rejects.txt); Spotify QUOTA_EXCEEDED at 718 requests.
 2026-12-12 day 2: scheduled run started in a separate session that could not push; its work was lost when that task was deleted. Runs now fire into the main session.
 2026-12-13 day 3: 3 chunks, searched lines 739 → 1,079 of 1,425; 281 recordings added after review (20 rejected); stopped at 671 Spotify requests (24 h).
+2026-12-14 day 4: 2 chunks, searched lines 1,079 → 1,425 of 1,425 (search phase done); 178 recordings added after review (19 rejected); 671 Spotify requests (24 h). Next: album phase, P01–P24.

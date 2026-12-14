@@ -163,6 +163,18 @@ export const songs: Song[] = [
         note: 'From Elvis At The Movies; 3:03.',
         sources: [],
       },
+      {
+        id: 'whatd-i-say--etta-james-live-1963',
+        spotifyId: '5VnVt9BKsjg3bZef8hN6ND',
+        performer: 'Etta James',
+        recorded: '1963-09-27',
+        originalRelease: 'Rocks the House',
+        genre: 'Vocal jazz',
+        style: 'Vocal jazz (live)',
+        live: true,
+        note: 'Concert date from the album’s Wikipedia article; Spotify: Rocks The House, 196.',
+        sources: ['https://musicbrainz.org/recording/1c580d46-dee5-43b4-be1f-cac1a16e6130', 'https://en.wikipedia.org/wiki/Etta_James_Rocks_the_House'],
+      },
     ],
   },
   // ───────────────────────────── 1227. I Got a Woman ─────────────────────────────
