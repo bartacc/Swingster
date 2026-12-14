@@ -91,3 +91,10 @@ Q28 | Smokin' in Seattle: Live at the Penthouse | Wynton Kelly Trio with Wes Mon
 Q29 | At Town Hall | Nina Simone | 1959
 Q30 | Homecoming: Live at the Village Vanguard | Dexter Gordon | 1977
 Q31 | Carnegie Hall Concert | Dizzy Gillespie Big Band | 1961
+Q32 | Basie at Birdland | Count Basie | 1961
+
+## Approval (2026-12-14)
+
+The user approved adding all of Q01–Q31 (Q07 is P17, already queued) plus Q32 *Basie at Birdland* (Birdland, NYC, June 1961; 2 of our tunes: One O'Clock Jump, Whirly-Bird).
+Q11 *Ella in Hollywood* is a subset of Q01 *Twelve Nights in Hollywood*: take each performance from one release only.
+Order: after P01–P24 and the JATP albums (research/jatp-track-dates.md).

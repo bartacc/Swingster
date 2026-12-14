@@ -61,6 +61,10 @@ Approved by the user on 2026-12-13: add every concert in `research/live-concert-
 day-1 album workflow: `albummatch.ts` lists the tracks that match our tunes, a picks jsonl (like
 `album-picks.jsonl`) adds the concert date, venue and sources, and `apply.ts <picks>` writes them.
 Skip studio tracks on part-studio albums and performances a tune already has, then review as above.
+Order: P01–P24 (dates: `research/proposal-track-dates.md`), then JATP albums with verdict ADD/ADD-PARTIAL
+(`research/jatp-track-dates.md`), then Q01–Q32 (approved 2026-12-14; `research/live-concert-proposals-2.md`,
+dates in `research/proposal-2-track-dates.md`). Afterwards, propose a research plan for the "Not researched"
+concerts in `research/live-concert-proposals-2.md`.
 
 ## Tracker
 
