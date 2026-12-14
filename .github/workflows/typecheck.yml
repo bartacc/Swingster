@@ -1,0 +1,27 @@
+# Type-checks the player, the admin dashboard and the Vite configs (`npm run typecheck`, i.e. `tsc --noEmit`)
+# on every pull request: a type error fails the job. What gets checked is set by `include` in tsconfig.json.
+# The deploy workflow already type-checks on main, since `npm run build` and `npm run admin:build` run tsc first.
+name: Typecheck
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: typecheck-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  typecheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
