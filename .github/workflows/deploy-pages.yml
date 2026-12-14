@@ -1,5 +1,5 @@
-# Builds the player and publishes it to GitHub Pages on every push to main.
-# Only the player's build (dist/) is published: the admin dashboard (admin/, dist-admin/) is never built here.
+# Builds the player and the admin dashboard and publishes them to GitHub Pages on every push to main.
+# The player is at the site's root (/Swingster/), the admin dashboard under admin/ (/Swingster/admin/).
 name: Deploy to GitHub Pages
 
 on:
@@ -35,12 +35,18 @@ jobs:
           SPOTIFY_CLIENT_ID: ${{ vars.SPOTIFY_CLIENT_ID }}
           # "/Swingster" for a project site, empty with a custom domain.
           BASE_PATH: ${{ steps.pages.outputs.base_path }}/
-      - name: Check the admin dashboard is not in the build
+      - name: Check the player doesn't link to the admin dashboard
         run: |
           if [ -e dist/admin ] || grep -rqi 'admin' dist/index.html; then
-            echo "The admin dashboard must not be published." >&2
+            echo "The player's build must not contain or link to the admin dashboard." >&2
             exit 1
           fi
+      - run: npm run admin:build
+        env:
+          # The same base path as the player's: the admin config adds "admin/" to it.
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}/
+      - name: Put the admin dashboard under admin/
+        run: cp -r dist-admin dist/admin
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
