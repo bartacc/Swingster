@@ -31,3 +31,12 @@ L623-01 # Spotify album In Warsaw 1965, MB venue Olympia Paris: mismatch
 L630-01 # Spotify album Twelve Nights in Hollywood, MB date Concertgebouw 1961: mismatch
 L666-01 # Sarah Vaughan Linger Awhile compilation: date unverified
 L555-01 # Billie Holiday compilation, 1947 Carnegie Hall date unverified
+L721-02 # Spotify album One World Concert (Seattle 1963), MB date Carmel 1955: mismatch
+L728-02 # Shirley Horn Violets for Your Furs 1981: studio album
+L732-02 # Johnny Hodges: album "Live in Paris", MB venue Berlin: mismatch
+L738-01 # Johnny Hodges: album "Live at Storyville", MB venue Berlin: mismatch
+L748-01 # Parker/Gillespie West Coast Time compilation: Carnegie 1947 date unverified for this tune
+L783-01 # Smokin' at the Half Note bonus dated 1965-09-22 (Van Gelder studio date): conflict
+L815-01 # Ella: album Live in Paris Vol. 3, MB venue Concertgebouw: mismatch
+L841-01 # Sinatra: album Live in Paris, MB venue Melbourne 1959: mismatch
+L834-01 # Ellington: album At the Hurricane (1943), MB venue Portland 1954: mismatch
