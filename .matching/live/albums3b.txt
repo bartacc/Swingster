@@ -1,0 +1,21 @@
+P14 | spotify:album:6BRZLnJXeSWPq9IxGpsAZ7
+P19 | spotify:album:7uTKNGm7rNWmPf4BROspnm
+J01 | Jam Sessions 1950-1957 | Jazz At The Philharmonic | 2020
+J02 | Greatest Jazz Concert In The World | Duke Ellington | 1975
+J03 | Return To Happiness | Jazz At The Philharmonic | 1986
+J04 | Tokyo | Jazz At The Philharmonic | 1977
+J05 | Santa Monica Civic | Ella Fitzgerald | 1972
+J06 | Philharmonic Vol. 17 | Jazz At The Philharmonic | 1954
+J07 | Trio At JATP | Oscar Peterson | 1953
+J08 | Bird And Pres | Charlie Parker | 1977
+J09 | Philharmonic Vol. 16 | Jazz At The Philharmonic | 1954
+J10 | In Europe | Jazz At The Philharmonic | 1963
+J11 | Midnight Jazz At Carnegie Hall | Jazz At The Philharmonic | 1953
+J12 | Historic Recordings | Jazz At The Philharmonic | 1976
+J14 | Carnegie Hall 1949 | Jazz At The Philharmonic | 1980
+J16 | Montreux Jazz Festival 1975 | Jazz At The Philharmonic | 1975
+J17 | Philharmonic Vol. 18 | Jazz At The Philharmonic | 1955
+J22 | Carnegie Hall 1949 | Charlie Parker | 1983
+J24 | Coleman Hawkins Set | Coleman Hawkins | 1983
+J25 | Rarest Concerts | Lester Young | 1983
+J27 | Carnegie Hall Concert | Charlie Ventura | 1955
