@@ -71,9 +71,10 @@ Spotify again. Add `?remote` to the address to use remote mode in a browser that
 
 ### Hosting on GitHub Pages
 
-`.github/workflows/deploy-pages.yml` builds the player and publishes it on every push to `main` (or by hand from the
-Actions tab). It publishes only `dist/`, so the admin dashboard never goes online, and the job fails if it finds
-the admin dashboard in the build. One-time setup:
+`.github/workflows/deploy-pages.yml` builds the player and the admin dashboard and publishes them on every push to
+`main` (or by hand from the Actions tab): the player at `https://bartacc.github.io/Swingster/`, the admin dashboard
+at `https://bartacc.github.io/Swingster/admin/`. They are still two separate builds: the job fails if the player's
+own build contains or links to the admin dashboard. One-time setup:
 
 1. In the repository settings, set **Pages → Source** to **GitHub Actions**.
 2. Under **Secrets and variables → Actions → Variables**, add `SPOTIFY_CLIENT_ID`. It is a variable, not a secret,
@@ -106,7 +107,8 @@ own app.
 ### Admin dashboard
 
 A separate, read-only dashboard about the catalog. It is its own Vite app in `admin/`. The player doesn't link to
-it, its dev server returns 404 for `/admin`, and `npm run build` leaves it out.
+it, its dev server returns 404 for `/admin`, and `npm run build` leaves it out. The deploy workflow publishes it
+on its own at `https://bartacc.github.io/Swingster/admin/` (unlisted, with `noindex`, but not password-protected).
 
 ```bash
 npm run admin
@@ -133,7 +135,20 @@ Open <http://127.0.0.1:5175>. It has four tabs, and every filter is kept in the 
   off ("Columbia (Concert by the Sea, 1956)" → Concert by the Sea). Singles and releases that name only a label and
   number ("Victor 26304 (78)") aren't listed. With **Live recordings only** on, the tab becomes **Live albums**.
 
-`npm run admin:build` writes a static copy to `dist-admin/`.
+`npm run admin:build` writes a static copy to `dist-admin/`, for the site's base path plus `admin/`. To try it
+locally under the Pages path, build both and put the dashboard inside the player's build:
+
+```bash
+BASE_PATH=/Swingster/ npm run build
+```
+
+```bash
+BASE_PATH=/Swingster/ npm run admin:build
+```
+
+```bash
+cp -r dist-admin dist/admin
+```
 
 ### Troubleshooting
 
