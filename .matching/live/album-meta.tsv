@@ -140,11 +140,12 @@ Q16	July 30, 1977	1977-07-30	Village Vanguard, New York
 Q32	@^1-(6|17)$	SKIP	-
 Q09b	*	1983-03	The Canteen, Covent Garden, London	Live in London, Vol. II (2018)	https://www.jazzdisco.org/
 # R albums (from research/not-researched-track-dates.md)
-R01	*	1966-07-28	Jazz à Juan, Juan-les-Pins, France	Ella and Duke at the Cote D'Azur (1967)	https://www.jazzdisco.org/
-R01	rio grande|diminuendo	1966-07-26	Jazz à Juan, Juan-les-Pins, France
-R01	matador	1966-07-27	Jazz à Juan, Juan-les-Pins, France
-R01	misty|don.?t mean a thing|all too soon|squeeze me|jive jam|the trip	1966-07-29	Jazz à Juan, Juan-les-Pins, France
-R01	things ain	SKIP	-
+R01	*	1966-07-28	Jazz à Juan, Juan-les-Pins, France	The Cote d'Azur Concerts on Verve (1998)	https://www.jazzdisco.org/
+R01	@^1-	1966-07-26	Jazz à Juan, Juan-les-Pins, France
+R01	@^[23]-	1966-07-27	Jazz à Juan, Juan-les-Pins, France
+R01	@^[45]-	1966-07-28	Jazz à Juan, Juan-les-Pins, France
+R01	@^[67]-	1966-07-29	Jazz à Juan, Juan-les-Pins, France
+R01	@^8-	SKIP	-
 R02	*	1975-07-17	Montreux Jazz Festival, Montreux	Montreux '75 (1975)	https://en.wikipedia.org/wiki/Montreux_%2775
 R03	*	1947-05-17	Town Hall, New York	The Complete Town Hall Concert	https://en.wikipedia.org/wiki/Louis_Armstrong_discography
 R05	*	1958-07-06	Newport Jazz Festival, Newport, Rhode Island	Newport '58 (1959)	https://en.wikipedia.org/wiki/Newport_%2758
