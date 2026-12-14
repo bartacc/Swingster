@@ -155,3 +155,15 @@ R07	evidence|i mean you|sweet and lovely|bright mississippi	1963-09-22	Monterey 
 R08	*	1963-09-20	Monterey Jazz Festival, Monterey, California	Live at the 1963 Monterey Jazz Festival (2007)	https://en.wikipedia.org/wiki/Live_at_the_1963_Monterey_Jazz_Festival
 R09	*	1964-09-20	Monterey Jazz Festival, Monterey, California	Live at the 1964 Monterey Jazz Festival	https://en.wikipedia.org/wiki/Thelonious_Monk_discography
 R10	*	1978	Carnegie Hall, New York	Live at Carnegie Hall: 40th Anniversary Concert	https://en.wikipedia.org/wiki/Benny_Goodman_discography
+# A albums (from research/live-albums-3.md)
+A01	*	1975	Geneva, Switzerland	A Night at the Popcorn (Geneva, Switzerland 1975)	https://open.spotify.com/album/57pBZtEvsmO4XSMRDyoEK5
+A02	*	1956-07-07	Freebody Park, Newport, Rhode Island	Ellington at Newport 1956 (Complete) (1999)	https://en.wikipedia.org/wiki/Ellington_at_Newport
+A02	@^2-([9]|1\d)$	STUDIO	-
+A03	*	1958-08-10	Mister Kelly's, Chicago	Ella Fitzgerald Live at Mister Kelly's (2007)	https://en.wikipedia.org/wiki/Live_at_Mister_Kelly%27s
+A04	*	1971-04	Ronnie Scott's Jazz Club, London	Genius at Work! (1971)	https://en.wikipedia.org/wiki/Illinois_Jacquet
+A05	*	1966-03	Lennie's on the Turnpike, West Peabody, Massachusetts	Go Power! (1966)	https://en.wikipedia.org/wiki/Illinois_Jacquet
+A06	*	1973	Town Hall, New York (Newport Jazz Festival)	Jazz at Town Hall, Vol. 1 (1973)	https://en.wikipedia.org/wiki/Illinois_Jacquet
+A07	*	1978-03-18	Schaffhausen, Switzerland	Live at Schaffhausen, Switzerland: March 18, 1978	https://en.wikipedia.org/wiki/Illinois_Jacquet
+A08	*	1987	Village Vanguard, New York	The Jacquet Files: Big Band Live at the Village Vanguard	https://en.wikipedia.org/wiki/Illinois_Jacquet
+A09	*	2004		Swingin' Live with Illinois Jacquet: His Final Performance (2006)	https://en.wikipedia.org/wiki/Illinois_Jacquet
+A08b	*	1987	Village Vanguard, New York	The Jacquet Files Vol. 4: Big Band Live at the Village Vanguard	https://en.wikipedia.org/wiki/Illinois_Jacquet
