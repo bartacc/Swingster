@@ -212,13 +212,21 @@ export async function spotifyGet(path, token) {
     }
     if (!res.ok) return { err: `${res.status} ${body}` };
     const j = await res.json();
-    cacheTracks(j.tracks?.items ?? (j.type === 'track' ? [j] : []));
+    // An album's own tracks come without their album: attach it, so a cached track looks like one from /tracks.
+    if (j.type === 'album') cacheAlbumTracks(j, j.tracks?.items ?? []);
+    else cacheTracks(j.tracks?.items ?? (j.type === 'track' ? [j] : []));
     return j;
   }
   return { err: 'too many retries' };
 }
 
 let cache;
+
+/** Caches tracks listed on an album page (which leaves the album out of each track) with their album attached. */
+export function cacheAlbumTracks(album, tracks) {
+  const { tracks: _, ...bare } = album;
+  cacheTracks(tracks.map((t) => ({ ...t, album: bare, is_playable: t.is_playable })));
+}
 
 function cacheTracks(tracks) {
   if (!tracks.length) return;

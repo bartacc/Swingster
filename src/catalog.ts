@@ -48,6 +48,11 @@ export interface Recording {
   /** Free-text description of the style, more detailed than the genre (e.g. "Hard bop (live)"). */
   style: string;
   isFirstRecording?: boolean;
+  /**
+   * True for a recording made in front of an audience: a concert, festival, club or ballroom date, or a
+   * broadcast from one. Studio sessions, studio broadcasts and transcriptions without an audience are not live.
+   */
+  live?: boolean;
   note?: string;
   /** Where the recording date/details come from. */
   sources: string[];
@@ -174,6 +179,8 @@ const EXCLUDED_GENRES_KEY = 'swingster.excludedGenres';
  * at an end keeps covering recordings added later outside the current bounds.
  */
 const YEAR_RANGE_KEY = 'swingster.yearRange';
+/** "1" when the player wants live recordings only. */
+const LIVE_ONLY_KEY = 'swingster.liveOnly';
 
 const DAY = 24 * 60 * 60 * 1000;
 
@@ -264,6 +271,7 @@ export class Session {
   private lastHeard: Map<string, number>;
   private excluded: Set<string>;
   private yearRange: StoredYearRange;
+  private live: boolean;
   private cache: Filtered | null = null;
 
   constructor() {
@@ -272,6 +280,7 @@ export class Session {
     this.lastHeard = readLastHeard(Date.now());
     this.excluded = new Set(readJson(() => localStorage, EXCLUDED_GENRES_KEY));
     this.yearRange = readYearRange();
+    this.live = readFlag(LIVE_ONLY_KEY);
   }
 
   private persist(): void {
@@ -286,7 +295,21 @@ export class Session {
    * and the counts and every weight of the picker follow it.
    */
   matches(r: Recording): boolean {
-    return isPlayable(r) && !this.excluded.has(r.genre) && this.inYearRange(r);
+    return isPlayable(r) && !this.excluded.has(r.genre) && this.inYearRange(r) && this.inLiveFilter(r);
+  }
+
+  /** Whether a recording passes the live-only switch (every recording does while it's off). */
+  inLiveFilter(r: Recording): boolean {
+    return !this.live || r.live === true;
+  }
+
+  /** Whether the game plays live recordings only. */
+  get liveOnly(): boolean {
+    return this.live;
+  }
+
+  setLiveOnly(on: boolean): void {
+    this.changeFilters(() => (this.live = on));
   }
 
   /** Whether a recording was made within the selected years (ignores the genre filter). */
@@ -302,6 +325,12 @@ export class Session {
     this.cache = null;
     writeJson(() => localStorage, EXCLUDED_GENRES_KEY, [...this.excluded]);
     writeJson(() => localStorage, YEAR_RANGE_KEY, this.yearRange);
+    try {
+      if (this.live) localStorage.setItem(LIVE_ONLY_KEY, '1');
+      else localStorage.removeItem(LIVE_ONLY_KEY);
+    } catch {
+      /* ignore */
+    }
   }
 
   /** First year of the selected range, clamped to the catalog's bounds. */
@@ -542,6 +571,14 @@ function readJson(storage: () => Storage, key: string): string[] {
     return Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string') : [];
   } catch {
     return [];
+  }
+}
+
+function readFlag(key: string): boolean {
+  try {
+    return localStorage.getItem(key) === '1';
+  } catch {
+    return false;
   }
 }
 

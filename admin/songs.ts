@@ -225,7 +225,7 @@ function songDetail(s: SongInfo): string {
         (r) => `
       <li>
         <span class="yr">${recordingYear(r)}</span>
-        <span>${esc(r.performer)}${r.isFirstRecording ? ' <span class="status spotify">first recording</span>' : ''}</span>
+        <span>${esc(r.performer)}${r.isFirstRecording ? ' <span class="status spotify">first recording</span>' : ''}${r.live ? ' <span class="status live">live</span>' : ''}</span>
         <span class="meta">${esc(r.genre)} · <a href="https://open.spotify.com/track/${esc(r.spotifyId)}" target="_blank" rel="noreferrer">Spotify</a></span>
       </li>`,
       )

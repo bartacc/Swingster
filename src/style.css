@@ -88,21 +88,23 @@ code { background: var(--soft); border: 1px solid var(--line); padding: 1px 6px;
 /* All and None sit beside the heading, in body type, to keep the start screen short enough not to scroll. */
 .genre-tools { display: inline-flex; gap: 14px; margin-left: 16px; font: 400 13px/1 Inter, sans-serif; letter-spacing: 0; text-transform: none; color: var(--c-ink); }
 .genre-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
-.genre-chip {
+:is(.genre-chip, .live-chip) {
   position: relative; display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; cursor: pointer;
   border: 2px solid var(--line); color: var(--c-ink); font-size: 14px; user-select: none;
 }
-.genre-chip input { position: absolute; opacity: 0; pointer-events: none; }
+:is(.genre-chip, .live-chip) input { position: absolute; opacity: 0; pointer-events: none; }
 /* Off: a faint dashed outline and dimmed text with a "+". On: solid cream with dark text and a tick.
    Gold stays reserved for the Drop the needle button. */
-.genre-chip { border-style: dashed; color: color-mix(in srgb, var(--c-ink) 55%, transparent); }
-.genre-chip .genre-name::before { content: '+'; display: inline-block; width: 1em; font-weight: 700; }
-.genre-chip:hover { border-color: var(--c-ink); color: var(--c-ink); }
-.genre-chip:has(input:checked) { background: var(--c-ink); border-style: solid; border-color: var(--c-ink); color: var(--c-bg); }
-.genre-chip:has(input:checked) .genre-name::before { content: '✓'; }
-.genre-chip:has(input:focus-visible) { outline: 3px solid var(--c-accent); outline-offset: 2px; }
-.genre-chip.empty { opacity: 0.45; }
+:is(.genre-chip, .live-chip) { border-style: dashed; color: color-mix(in srgb, var(--c-ink) 55%, transparent); }
+:is(.genre-chip, .live-chip) .genre-name::before { content: '+'; display: inline-block; width: 1em; font-weight: 700; }
+:is(.genre-chip, .live-chip):hover { border-color: var(--c-ink); color: var(--c-ink); }
+:is(.genre-chip, .live-chip):has(input:checked) { background: var(--c-ink); border-style: solid; border-color: var(--c-ink); color: var(--c-bg); }
+:is(.genre-chip, .live-chip):has(input:checked) .genre-name::before { content: '✓'; }
+:is(.genre-chip, .live-chip):has(input:focus-visible) { outline: 3px solid var(--c-accent); outline-offset: 2px; }
+:is(.genre-chip, .live-chip).empty { opacity: 0.45; }
 .genre-name { font-weight: 700; }
+.live-row { display: flex; justify-content: center; }
+.live-tag { letter-spacing: 0.22em; }
 .genre-count { font-size: 12px; opacity: 0.8; font-variant-numeric: tabular-nums; display: inline-block; text-align: right; }
 /* Counts shrink as the year range narrows. An invisible copy of the all-years count (the widest it gets)
    holds each chip at its full width, so the chips never re-wrap and the screen doesn't jump while dragging. */

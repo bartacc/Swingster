@@ -1,0 +1,6 @@
+R02 | At The Montreux Jazz Festival 1975 | Ella Fitzgerald | 1975
+R03 | Town Hall | Louis Armstrong | 1947
+R07 | Monterey | Thelonious Monk | 1963
+R08 | Monterey | Miles Davis | 1963
+R09 | Live at the 1964 Monterey Jazz Festival | Thelonious Monk | 1964
+R10 | Carnegie Hall | Benny Goodman | 1978

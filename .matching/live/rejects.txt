@@ -1,0 +1,52 @@
+# Matches reviewed and turned down; apply.ts skips these keys. "<key> # reason"
+L26-03 # Chet Baker in Paris Vol. 2 (1955): studio sessions for Barclay, MusicBrainz tags them live
+L29-01 # Chet Baker in Paris Vol. 2 (1955): studio sessions
+L42-02 # Chet Baker in Paris Vol. 2 (1955): studio sessions
+L121-01 # Chet Baker in Paris Vol. 2 (1955): studio sessions
+L61-02 # Sonny Criss, At the Crossroads (1959): no source beyond MusicBrainz that it is a concert
+L122-03 # Bill Evans, Time Remembered: this take is from the 1962 Plaza Sound studio session
+L136-03 # Tony Bennett & Basie, In Person! (1958): not accepted as a concert in the earlier review
+L137-03 # Tony Bennett, In Person! (1958): as above
+L180-03 # Cab Calloway 1950: MusicBrainz marks the date "unverified source"
+L236-03 # Maynard Ferguson, Newport Suite (1960): recorded at Capitol Studios
+L216-01 # Ella, Wave: Spotify track is on the studio album Ella Abraça Jobim, not the 1975 concert
+L218-02 # Ben Webster & MJQ 1953: year-only date, nothing shows it is a concert
+L284-01 # Chet Baker in Paris 1955: Studio Pathé-Magellan
+L332-01 # Keith Jarrett, Late at Night: MusicBrainz gives a studio as the place
+L279-01 # Ella, It's All Right With Me: Spotify track is on the studio Cole Porter Song Book
+L328-01 # Oscar Peterson: album At Zardi's (1955) but date/place Newport 1957; doesn't add up
+L246-02 # Bud Powell, My Heart Stood Still: not confirmed in the Massey Hall set; hits compilation
+L292-03 # Directions in Music, My Ship: MusicBrainz gives a studio (Wonderland, Nyack)
+L380-02 # Woody Herman Philips 1963: no venue, live status unverified
+L388-01 # Dinah Washington compilation, Aug 1954 date; not confirmed as a Dinah Jams track
+L400-02 # Spotify album is Laren 1975, MB date is Tokyo 1973: different performances
+L409-01 # Aretha 1965 Columbia: studio session (audience overdub)
+L432-01 # Spotify album Symphony Hall Boston, MB date Carnegie Hall: mismatch
+L444-02 # Sarah Vaughan Linger Awhile compilation: date unverified
+L505-01 # Maynard Ferguson Newport Suite: studio album (Capitol Studios)
+L530-01 # Spotify album Live in Japan 1973, MB date Monterey 1971: mismatch
+L571-02 # Benny Goodman Alone Together 1978: studio (Mediasound)
+L602-02 # Spotify album Louis in London (BBC 1968), MB date Monterey 1958: mismatch
+L623-01 # Spotify album In Warsaw 1965, MB venue Olympia Paris: mismatch
+L630-01 # Spotify album Twelve Nights in Hollywood, MB date Concertgebouw 1961: mismatch
+L666-01 # Sarah Vaughan Linger Awhile compilation: date unverified
+L555-01 # Billie Holiday compilation, 1947 Carnegie Hall date unverified
+L721-02 # Spotify album One World Concert (Seattle 1963), MB date Carmel 1955: mismatch
+L728-02 # Shirley Horn Violets for Your Furs 1981: studio album
+L732-02 # Johnny Hodges: album "Live in Paris", MB venue Berlin: mismatch
+L738-01 # Johnny Hodges: album "Live at Storyville", MB venue Berlin: mismatch
+L748-01 # Parker/Gillespie West Coast Time compilation: Carnegie 1947 date unverified for this tune
+L783-01 # Smokin' at the Half Note bonus dated 1965-09-22 (Van Gelder studio date): conflict
+L815-01 # Ella: album Live in Paris Vol. 3, MB venue Concertgebouw: mismatch
+L841-01 # Sinatra: album Live in Paris, MB venue Melbourne 1959: mismatch
+L834-01 # Ellington: album At the Hurricane (1943), MB venue Portland 1954: mismatch
+L893-02 # A Taste of Honey: BBC radio studio session, not a concert
+L905-01 # What Kind of Fool Am I: Some Other Time is an MPS studio session
+L909-01 # At Long Last Love: Spotify track is Golden Nugget 1987, MB says Melbourne 1959: mismatch
+L960-02 # I Want to Talk About You: playlist compilation, source unclear
+L993-02 # Goody Goody: album Live in Paris, MB venue Chicago 1962: mismatch
+L1008-01 # String of Pearls: Essential Glenn Miller compilation, likely the 1941 studio take
+L1020-01 # Skyliner: Carmen McRae masters compilation, live take unconfirmed
+L1122-01 # My Babe: Cadillac Records soundtrack, date unconfirmed
+L1169-01 # Limbo Jazz: Piano Jazz radio studio broadcast, not a concert
+L1211-02 # Shake Rattle and Roll: Fat Tuesday Celebration, MB release differs: unconfirmed

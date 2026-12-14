@@ -1,6 +1,7 @@
 // The dashboard's state, shared by all tabs and kept in the URL so every view can be bookmarked or shared.
 
 import type { Mode } from './credits.ts';
+import { liveOnly } from './scope.ts';
 
 export type View = 'songs' | 'dist' | 'artists';
 export type Bucket = 'decade' | 'year';
@@ -31,6 +32,8 @@ export const state = {
   count: (p.get('n') ?? '') as CountFilter,
   orig: oneOf(p.get('orig'), ['', 'spotify', 'missing', 'unknown'] as const, '') as OrigFilter,
   showAllSongs: false,
+  /** Every tab counts live recordings only (set from the header; changing it reloads the page). */
+  live: liveOnly,
 };
 
 /** Writes the state into the URL, leaving defaults out. */
@@ -47,5 +50,6 @@ export function saveUrl(): void {
   set('sort', state.sort, 'most');
   set('n', state.count);
   set('orig', state.orig);
+  set('live', state.live ? '1' : '');
   history.replaceState(null, '', url);
 }

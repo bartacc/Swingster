@@ -1,0 +1,9 @@
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+(node:2347) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+EXIT 0
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+(node:3017) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

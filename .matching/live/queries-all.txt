@@ -1,0 +1,1425 @@
+L1-01 | Body and Soul | Billie Holiday | Billie Holiday at Jazz at the Philharmonic | 1945
+L1-02 | Body and Soul | John Coltrane | The Inner Man | 1962
+L1-03 | Body and Soul | Louis Armstrong |  | 1947
+L1-04 | Body and Soul | Thelonious Monk |  | 1961
+L2-01 | All the Things You Are | Charlie Parker | Jazz at Massey Hall | 1953
+L2-03 | All the Things You Are | Ahmad Jamal Trio | Jamal at the Pershing, Vol. 2 | 1958
+L2-04 | All the Things You Are | Stan Getz |  | 1959
+L3-01 | Summertime | Miles Davis | Miles & Quincy Live at Montreux | 1991
+L3-02 | Summertime | Sarah Vaughan |  | 1973
+L3-04 | Summertime | George Benson |  | 1975
+L4-01 | ’Round Midnight | Thelonious Monk Quartet | Blues Five Spot | 1958
+L4-04 | ’Round Midnight | Charlie Parker | Complete Live at Birdland | 1950
+L5-03 | I Can’t Get Started | Ella Fitzgerald |  | 1954
+L5-04 | I Can’t Get Started | The Count Basie Orchestra | Digital III at Montreux | 1979
+L6-01 | My Funny Valentine | Ella Fitzgerald | Live at Mister Kelly’s | 1958
+L6-02 | My Funny Valentine | Stan Getz |  | 1957
+L6-03 | My Funny Valentine | McCoy Tyner | Live at Newport | 1963
+L7-02 | Lover Man | Ella Fitzgerald | It Happened One Night in 1947 at Carnegie Hall | 1947
+L7-03 | Lover Man | Kenny Burrell | At The Five Spot Cafe | 1959
+L8-01 | What Is This Thing Called Love? | Sonny Rollins | A Night at the "Village Vanguard" Volume 2 | 1957
+L8-03 | What Is This Thing Called Love? | The Cannonball Adderley Quintet | At the Lighthouse | 1960
+L8-04 | What Is This Thing Called Love? | Keith Jarrett | Whisper Not | 1999
+L9-01 | Yesterdays | Stan Getz Quintet | Live at Storyville, Boston 28 October 1951 | 1951
+L9-03 | Yesterdays | Art Tatum | Gene Norman Presents an Art Tatum Concert | 1949
+L10-01 | Stella by Starlight | Miles Davis | My Funny Valentine: Miles Davis in Concert | 1964
+L10-02 | Stella by Starlight | Bill Evans Trio | At Shelly’s Manne‐Hole, Hollywood, California | 1963
+L10-04 | Stella by Starlight | Chet Baker | Chet Baker Live in Tokyo | 1987
+L11-01 | Autumn Leaves | Miles Davis | Miles in Berlin | 1964
+L11-02 | Autumn Leaves | John Coltrane | The Complete Graz Concert '62 | 1962
+L11-03 | Autumn Leaves | Bill Evans | Quiet Now | 1969
+L11-04 | Autumn Leaves | Ahmad Jamal | À l’Olympia | 2000
+L12-01 | Star Dust | Ella Fitzgerald | Newport Jazz Festival Live at Carnegie Hall, July 5, 1973 | 1973
+L12-03 | Star Dust | Duke Ellington | Live at Carnegie Hall Dec. 11, 1943 | 1943
+L12-04 | Star Dust | Louis Armstrong | Satchmo at Pasadena | 1951
+L13-01 | Willow Weep for Me | Frank Sinatra | Frank Sinatra - Live in Australia With the Red Norvo Quintet (1959) | 1959
+L13-02 | Willow Weep for Me | Oscar Peterson | A Tribute to Oscar Peterson: Live at the Town Hall | 1996
+L13-03 | Willow Weep for Me | Art Tatum | Gene Norman Presents an Art Tatum Concert | 1949
+L13-04 | Willow Weep for Me | Joe Pass | Joe Pass at the Montreux Jazz Festival 1975 | 1975
+L14-01 | What’s New? | Miles Davis Quintet | The Complete Amsterdam Concert | 1957
+L14-02 | What’s New? | Ahmad Jamal | Ahmad Jamal at the Pershing: But Not for Me | 1958
+L14-04 | What’s New? | Dizzy Gillespie | The Dizzy Gillespie Big 7 at the Montreux Jazz Festival 1975 | 1975
+L15-01 | Honeysuckle Rose | Benny Goodman | The Famous 1938 Carnegie Hall Jazz Concert | 1938
+L15-02 | Honeysuckle Rose | Sarah Vaughan | Sarah Vaughan at Mister Kelly's | 1957
+L15-03 | Honeysuckle Rose | Duke Ellington | Live at Carnegie Hall Dec. 11, 1943 | 1943
+L15-04 | Honeysuckle Rose | Ella Fitzgerald | A Perfect Match: Ella and Basie | 1979
+L16-01 | Sweet Georgia Brown | Ella Fitzgerald | Ella in London | 1974
+L16-03 | Sweet Georgia Brown | Louis Armstrong |  | 1957
+L16-04 | Sweet Georgia Brown | The Oscar Peterson Trio | A Night On The Town With The Oscar Peterson Trio | 1958
+L17-01 | Caravan | Duke Ellington | The Duke Ellington Carnegie Hall Concerts: January 1946 | 1946
+L17-02 | Caravan | Ella Fitzgerald | Ella in Rome: The Birthday Concert | 1958
+L18-01 | The Man I Love | Billie Holiday | Compact Jazz: Billie Holiday Live | 1946
+L18-02 | The Man I Love | Ella Fitzgerald | Ella in Berlin: Mack the Knife | 1960
+L18-03 | The Man I Love | Benny Goodman | Carnegie Hall Jazz Concert | 1938
+L19-01 | In a Sentimental Mood | Bill Evans | Montreux III | 1975
+L19-02 | In a Sentimental Mood | Duke Ellington | In the Uncommon Market | 1963
+L19-04 | In a Sentimental Mood | Art Blakey | Keystone 3 | 1982
+L20-01 | St. Louis Blues | Duke Ellington | Fargo North Dakota November 7, 1940 (disc 2) | 1940
+L20-03 | St. Louis Blues | Cab Calloway | Legendary Radio Broadcasts | 1945
+L21-01 | How High the Moon | The Dave Brubeck Quartet | Jazz at Oberlin | 1953
+L21-02 | How High the Moon | Louis Armstrong | Satchmo at Symphony Hall | 1965
+L21-03 | How High the Moon | Charlie Parker | Bird at the Roost, the Savoy Years: The Complete Royal Roost Performances, Volume One | 1948
+L21-04 | How High the Moon | Jimmy Smith | A Date With Jimmy Smith, Volume 1 | 1957
+L22-02 | Oh, Lady Be Good! | Ella Fitzgerald | Ella Fitzgerald at the Opera House | 1957
+L22-03 | Oh, Lady Be Good! | Benny Goodman | Berlin 1980 | 1980
+L22-04 | Oh, Lady Be Good! | Count Basie | Complete Live Recordings | 1939
+L23-01 | Take the "A" Train | Ella Fitzgerald | Ella Returns to Berlin | 1961
+L23-02 | Take the "A" Train | The Dave Brubeck Quartet | Jazz Goes to College | 1954
+L23-03 | Take the "A" Train | Oscar Peterson | Exclusively for My Friends, Volume 4: My Favorite Instrument | 1968
+L23-04 | Take the "A" Train | Johnny Hodges | At Sportpalast, Berlin | 1961
+L24-01 | Embraceable You | Sarah Vaughan | Sarah Vaughan at Mister Kelly’s | 1957
+L24-02 | Embraceable You | Charles Mingus | The Greatest Jazz Concert Ever | 1953
+L24-03 | Embraceable You | Miles Davis | The Last Bebop Session – Live at Birdland, June 30, 1950 | 1950
+L24-04 | Embraceable You | Charlie Parker | Jazz at Massey Hall | 1953
+L25-01 | On Green Dolphin Street | Miles Davis Quintet | En Concert Avec Europe 1 | 1960
+L25-02 | On Green Dolphin Street | Sarah Vaughan | Sassy Swings the Tivoli | 1963
+L25-03 | On Green Dolphin Street | Bill Evans | Bill Evans Live In Tokyo | 1973
+L25-04 | On Green Dolphin Street | The Oscar Peterson Trio | The Sound Of The Trio | 1961
+L26-01 | Tenderly | Miles Davis | Live at Birdland 1951 – 1953 | 1953
+L26-02 | Tenderly | Ella Fitzgerald | Ella in Berlin: Mack The Knife | 1957
+L26-03 | Tenderly | Chet Baker Quartet | Chet in Paris, Volume 2 | 1955
+L27-01 | The Way You Look Tonight | The Dave Brubeck Quartet | Jazz at Oberlin | 1953
+L27-02 | The Way You Look Tonight | Keith Jarrett | Standards Live | 1985
+L28-01 | These Foolish Things | The Dave Brubeck Quartet | Jazz at Oberlin | 1953
+L28-02 | These Foolish Things | Louis Armstrong | Live at the 1958 Monterey Jazz Festival | 1958
+L28-03 | These Foolish Things | Sarah Vaughan | One Night Stand: The Town Hall Concert 1947 | 1947
+L28-04 | These Foolish Things | Lee Konitz | At Storyville | 1954
+L29-01 | I’ll Remember April | Chet Baker Quartet | Chet in Paris, Volume 2 | 1955
+L29-02 | I’ll Remember April | Dinah Washington | Dinah Jams | 1954
+L29-03 | I’ll Remember April | Stan Getz | Stan Getz at The Shrine | 1954
+L29-04 | I’ll Remember April | Ahmad Jamal Trio | Jamal at the Pershing, Vol. 2 | 1958
+L30-01 | Love for Sale | Ella Fitzgerald | Ella in Berlin: Mack The Knife | 1957
+L30-04 | Love for Sale | Miles Davis | At Newport 1958 Expanded Edition | 1958
+L31-01 | Sophisticated Lady | Ella Fitzgerald | Mack the Knife: Ella in Berlin | 1960
+L31-02 | Sophisticated Lady | Charles Mingus | Complete Live in Amsterdam | 1964
+L32-01 | Ain’t Misbehavin’ | Louis Armstrong | Louis Armstrong at Town Hall: “The Complete Town Hall Concert” 17 May 1947 | 1947
+L32-03 | Ain’t Misbehavin’ | Keith Jarrett | My Foolish Heart: Live at Montreux | 2001
+L33-01 | Night and Day | Ella Fitzgerald | Ella à Nice | 1971
+L33-02 | Night and Day | Frank Sinatra | Live in Australia, 1959 | 1959
+L33-04 | Night and Day | Stan Getz | Stan Getz at Large | 1960
+L34-03 | After You’ve Gone | Louis Armstrong | Newport 1956 & 1958 | 1958
+L34-04 | After You’ve Gone | Judy Garland | Judy at Carnegie Hall | 1961
+L35-01 | Laura | The Cal Tjader Sextet | Cal Tjader’s Concert by the Sea | 1959
+L35-02 | Laura | Charlie Parker | Bird With Strings: Live at the Apollo, Carnegie Hall and Birdland | 1951
+L35-04 | Laura | The Dave Brubeck Quartet | Jazz at the College of the Pacific | 1953
+L36-01 | Lush Life | Duke Ellington | Carnegie Hall, November 13, 1948 | 1948
+L37-01 | Sweet Lorraine | Nat King Cole | Live in Paris: Nat King Cole & The Quincy Jones Big Band, 19 avril 1960 | 1960
+L37-03 | Sweet Lorraine | Thelonious Monk | After Hours at Minton’s | 1941
+L38-01 | Don’t Blame Me | Charlie Parker | Charlie Parker at Storyville | 1953
+L38-03 | Don’t Blame Me | Thelonious Monk | Paris 1969 | 1969
+L38-04 | Don’t Blame Me | Eddie “Lockjaw” Davis | Jaws & Stitt at Birdland | 1954
+L39-01 | Cherokee | Charles Mingus | The Greatest Jazz Concert Ever | 1953
+L39-02 | Cherokee | Charlie Parker | Jazz at Massey Hall | 1953
+L39-03 | Cherokee | Stan Getz | Live in Paris: Stan Getz 1959 | 1959
+L39-04 | Cherokee | Ahmad Jamal Trio | Jamal at the Pershing, Vol. 2 | 1958
+L40-01 | Night in Tunisia | Miles Davis Quintet | The Complete Amsterdam Concert | 1957
+L40-02 | Night in Tunisia | The Art Blakey Quintet | A Night at Birdland, Volume 1 | 1954
+L40-03 | Night in Tunisia | Cal Tjader Quintet | Concert By The Sea, Volume 2 | 1959
+L41-02 | Indiana | Miles Davis | European Tour ’56: With the Modern Jazz Quartet & Lester Young | 1956
+L41-03 | Indiana | The Count Basie Orchestra featuring Joe Williams | A Night at Count Basie’s | 1956
+L42-01 | You Go to My Head | Miles Davis | Quintet and Sextet | 1948
+L42-02 | You Go to My Head | Chet Baker Quartet | Chet in Paris, Volume 2 | 1955
+L42-03 | You Go to My Head | Judy Garland | Judy at Carnegie Hall | 1961
+L42-04 | You Go to My Head | The Dave Brubeck Trio | Jazz at Storyville | 1952
+L43-01 | There Will Never Be Another You | Sonny Rollins | Our Man in Jazz | 1962
+L43-03 | There Will Never Be Another You | Sarah Vaughan | The Complete Sarah Vaughan Live in Japan | 1973
+L43-04 | There Will Never Be Another You | Tony Bennett | Get Happy With the London Philharmonic Orchestra | 1971
+L44-01 | Georgia on My Mind | Ray Charles |  | 1966
+L44-02 | Georgia on My Mind | James Brown | Cold Sweat: The Best of James Brown Live | 1985
+L44-04 | Georgia on My Mind | Louis Armstrong | Blueberry Hill | 1962
+L45-02 | Satin Doll | Ella Fitzgerald | Ella Fitzgerald at the Montreux Jazz Festival 1975 | 1975
+L45-03 | Satin Doll | Johnny Hodges | At Sportpalast, Berlin | 1961
+L45-04 | Satin Doll | Duke Ellington | Live at the Whitney | 1972
+L46-01 | Prelude to a Kiss | Keith Jarrett | Whisper Not | 1999
+L46-04 | Prelude to a Kiss | Duke Ellington | Côte d’Azur Concerts on Verve | 1966
+L47-01 | I Should Care | Oscar Peterson | Exclusively for My Friends, Volume 4: My Favorite Instrument | 1968
+L47-02 | I Should Care | Bill Evans Trio | Bill Evans at Town Hall, Volume One | 1966
+L47-03 | I Should Care | The Modern Jazz Quartet | In a Crowd | 1963
+L47-04 | I Should Care | Dizzy Gillespie | "Afro Cuban Bop" at the Royal Roost | 1948
+L48-01 | Stompin’ at the Savoy | The Benny Goodman Sextet | Swing Concert: Carnegie Hall Concerts 1938/39 | 1939
+L48-02 | Stompin’ at the Savoy | Louis Armstrong | Satchmo Live in Berlin Friedrichstadtpalast: The Legendary Berlin Concert, Part II | 1965
+L48-04 | Stompin’ at the Savoy | The Ahmad Jamal Trio | Volume IV | 1958
+L49-01 | How Deep Is the Ocean? | Ella Fitzgerald | Ella at the Hollywood Bowl: The Irving Berlin Songbook | 1958
+L49-02 | How Deep Is the Ocean? | Ahmad Jamal | À l’Olympia | 2000
+L49-03 | How Deep Is the Ocean? | Bill Evans | Jazzhouse | 1969
+L49-04 | How Deep Is the Ocean? | Keith Jarrett | At the Blue Note: The Complete Recordings (disc 4: Saturday, June 4th 1994, 2nd Set) | 1994
+L50-01 | I Cover the Waterfront | Billie Holiday | The Essential Billie Holiday - Carnegie Hall Concert | 1956
+L51-01 | Come Rain or Come Shine | Ella Fitzgerald | Montreux ’77 | 1977
+L51-02 | Come Rain or Come Shine | Judy Garland | Judy at Carnegie Hall | 1961
+L51-03 | Come Rain or Come Shine | Gerry Mulligan | At the Village Vanguard | 1960
+L51-04 | Come Rain or Come Shine | Dinah Washington | Dinah Jams | 1954
+L52-01 | There Is No Greater Love | Billie Holiday | Compact Jazz: Billie Holiday Live | 1947
+L52-02 | There Is No Greater Love | Dinah Washington | Dinah Jams | 1954
+L52-03 | There Is No Greater Love | Aretha Franklin | 1 heure avec Aretha Franklin | 1965
+L52-04 | There Is No Greater Love | Sarah Vaughan | The Complete Sarah Vaughan Live in Japan | 1973
+L53-01 | You Don’t Know What Love Is | Ella Fitzgerald | Live at Mister Kelly’s | 1958
+L53-02 | You Don’t Know What Love Is | Bill Evans | Solo Piano at Carnegie Hall 1973-78 | 1978
+L53-03 | You Don’t Know What Love Is | Eric Dolphy | The Complete Last Recordings · In Hilversum & Paris 1964 | 1964
+L53-04 | You Don’t Know What Love Is | Ahmad Jamal Trio | Portfolio of Ahmad Jamal | 1958
+L54-01 | But Not for Me | Anita O’Day | Anita O'Day at Mister Kelly's | 1958
+L54-02 | But Not for Me | Miles Davis | The Complete Amsterdam Concert | 1957
+L54-03 | But Not for Me | Bill Evans Trio | Turn Out the Stars: The Final Village Vanguard Sessions | 1980
+L54-04 | But Not for Me | Oscar Peterson | Live: Olympia 1963 - Th. Champs-Élysées 1964 | 1963
+L55-01 | On the Sunny Side of the Street | Louis Armstrong | Satchmo at Symphony Hall | 1947
+L55-03 | On the Sunny Side of the Street | Johnny Hodges | At Sportpalast, Berlin | 1961
+L55-04 | On the Sunny Side of the Street | Dizzy Gillespie | Pleyel 53 | 1953
+L56-01 | Misty | Ella Fitzgerald | Mack the Knife: Ella in Berlin | 1960
+L56-02 | Misty | Aretha Franklin | 1 heure avec Aretha Franklin | 1965
+L56-03 | Misty | Erroll Garner | Concert by the Sea | 1955
+L56-04 | Misty | Count Basie Big Band | Live in Berlin 1963 | 1963
+L57-02 | Love Is Here to Stay | Lionel Hampton | Apollo Hall Concert 1954 | 1954
+L57-03 | Love Is Here to Stay | Ella Fitzgerald | Twelve Nights in Hollywood | 1962
+L58-01 | Perdido | Duke Ellington | Live! At the Newport Jazz Festival '59 | 1959
+L58-02 | Perdido | Oscar Peterson | Exclusively for My Friends, Volume 4: My Favorite Instrument | 1968
+L58-04 | Perdido | Charles Mingus | Mingus at Carnegie Hall | 1974
+L58-03 | Perdido | Charlie Parker | Jazz at Massey Hall | 1953
+L59-01 | Tea for Two | Louis Armstrong | Satchmo at Symphony Hall | 1947
+L59-02 | Tea for Two | Anita O’Day | Anita O'Day at Mister Kelly's | 1958
+L59-03 | Tea for Two | Nat King Cole | Jazz at the Philharmonic | 1944
+L59-04 | Tea for Two | Tony Bennett | Get Happy With the London Philharmonic Orchestra | 1971
+L60-01 | It Could Happen to You | Miles Davis Sextet | Quintet and Sextet | 1952
+L60-02 | It Could Happen to You | The Bud Powell Trio | Birdland 1953 | 1953
+L60-03 | It Could Happen to You | Bill Evans | Some Other Time: The Lost Session From the Black Forest | 1968
+L60-04 | It Could Happen to You | Ahmad Jamal | Ahmad’s Blues | 1958
+L61-01 | I Got It Bad | Zoot Sims | Recorded Live at E.J's | 1981
+L61-02 | I Got It Bad | Sonny Criss | At the Crossroads | 1959
+L62-01 | Skylark | Keith Jarrett | At the Blue Note: The Complete Recordings (disc 2: Friday, June 3rd 1994, 2nd Set) | 1994
+L62-04 | Skylark | The Lionel Hampton Big Band | Lionel (March, 29th, 1983 Kongress Hall, Dresden) | 1983
+L63-01 | Over the Rainbow | Judy Garland | Judy at Carnegie Hall | 1961
+L63-02 | Over the Rainbow | Barbra Streisand | One Voice | 1986
+L63-03 | Over the Rainbow | The Dave Brubeck Trio | Jazz at Storyville | 1952
+L63-04 | Over the Rainbow | Sarah Vaughan | The Complete Sarah Vaughan Live in Japan | 1973
+L64-01 | The Nearness of You | Sarah Vaughan | The Complete Sarah Vaughan Live in Japan | 1973
+L64-02 | The Nearness of You | Lionel Hampton | Apollo Hall Concert 1954 | 1954
+L64-03 | The Nearness of You | Erroll Garner | The Complete Concert by the Sea | 1955
+L64-04 | The Nearness of You | Coleman Hawkins | At The Opera House | 1957
+L65-01 | If I Had You | Benny Goodman | Berlin 1980 | 1980
+L65-02 | If I Had You | Lee Konitz | At Storyville | 1954
+L66-01 | Ghost of a Chance | Sarah Vaughan | One Night Stand: The Town Hall Concert 1947 | 1947
+L66-02 | Ghost of a Chance | Lester Young | Live at the Birdland | 1951
+L67-01 | Angel Eyes | Frank Sinatra | Sinatra at the Sands | 1966
+L67-02 | Angel Eyes | Ella Fitzgerald | Ella in Berlin: Mack The Knife | 1957
+L67-03 | Angel Eyes | Eddie "Lockjaw" Davis | Montreux '77 | 1977
+L68-01 | Out of Nowhere | Charlie Parker | Charlie Parker at Storyville | 1953
+L68-02 | Out of Nowhere | The Dave Brubeck Quartet | Jazz Goes to College | 1954
+L68-03 | Out of Nowhere | Chet Baker Quartet | Out Of Nowhere (Chet Baker Quartet Live - Volume 2) | 1954
+L68-04 | Out of Nowhere | Earl Hines | Live at the Village Vanguard | 1965
+L69-01 | Lover Come Back to Me | Ella Fitzgerald | Mack the Knife: Ella in Berlin | 1960
+L69-02 | Lover Come Back to Me | Louis Armstrong | Satchmo Live in Berlin Friedrichstadtpalast: The Legendary Berlin Concert, Part II | 1965
+L69-03 | Lover Come Back to Me | Dinah Washington | Dinah Jams | 1954
+L69-04 | Lover Come Back to Me | Cal Tjader Quintet | Concert By The Sea, Volume 2 | 1959
+L70-01 | Darn That Dream | Dinah Washington | Dinah Jams | 1954
+L70-02 | Darn That Dream | Oscar Peterson | Oscar Peterson et Joe Pass à la Salle Pleyel | 1975
+L71-01 | All of Me | Billie Holiday | Billie Holiday at Jazz at the Philharmonic | 1946
+L71-02 | All of Me | Count Basie | Sinatra at the Sands | 1966
+L71-04 | All of Me | Johnny Hodges | At Sportpalast, Berlin | 1961
+L72-01 | More Than You Know | Dexter Gordon | Live at Carnegie Hall | 1978
+L72-02 | More Than You Know | Joe Pass | Joe Pass at the Montreux Jazz Festival 1975 | 1975
+L72-04 | More Than You Know | Frank Sinatra | Standing Room Only | 1987
+L73-01 | I Got Rhythm | Benny Goodman | The Famous 1938 Carnegie Hall Jazz Concert | 1938
+L73-04 | I Got Rhythm | Tony Bennett | Tony Bennett Celebrates 90: The Deluxe Edition | 2016
+L74-01 | Just One of Those Things | Sarah Vaughan | Sarah Vaughan at Mister Kelly's | 1957
+L74-02 | Just One of Those Things | Ella Fitzgerald | The Complete Ella in Berlin: Mack the Knife | 1956
+L75-01 | Mean to Me | Ella Fitzgerald | Live at Mister Kelly’s | 1953
+L75-02 | Mean to Me | The Modern Jazz Quartet | In a Crowd | 1963
+L75-04 | Mean to Me | Milt Jackson | Milt Jackson, Ray Brown Jam Montreux '77 | 1977
+L76-02 | September Song | Cab Calloway | The Cab Calloway Show: Live in Freiburg, 21. Juni 1989 | 1989
+L77-01 | Someone to Watch Over Me | Oscar Peterson | Exclusively for My Friends, Volume 4: My Favorite Instrument | 1968
+L77-03 | Someone to Watch Over Me | Benny Goodman | Live at Carnegie Hall: 40th Anniversary Concert | 1978
+L77-04 | Someone to Watch Over Me | Frank Sinatra | Live at the Meadowlands | 1986
+L78-01 | I’ve Found a New Baby | Nat King Cole | Jazz at the Philharmonic | 1944
+L78-02 | I’ve Found a New Baby | Benny Goodman | Live at Carnegie Hall: 40th Anniversary Concert | 1978
+L78-04 | I’ve Found a New Baby | Thelonious Monk | After Hours at Minton’s | 1941
+L79-01 | Polka Dots and Moonbeams | Bud Powell | The Greatest Jazz Concert Ever | 1953
+L79-02 | Polka Dots and Moonbeams | Bill Evans Trio | Turn Out the Stars: The Final Village Vanguard Sessions | 1980
+L79-03 | Polka Dots and Moonbeams | Stan Getz | Stan Getz at The Shrine | 1954
+L79-04 | Polka Dots and Moonbeams | Sarah Vaughan | Sassy Swings the Tivoli | 1963
+L80-03 | Easy Living | Lee Konitz | From Newport to Nice | 1956
+L80-04 | Easy Living | Ahmad Jamal | Live in Paris 92 | 1992
+L81-01 | Pennies from Heaven | Louis Armstrong | New York Town Hall | 1947
+L81-02 | Pennies from Heaven | Tony Bennett | At Carnegie Hall: The Complete Concert | 1962
+L81-03 | Pennies from Heaven | Frank Sinatra | Sinatra in Japan - Concert April 26 1985 - Budokan, Tokyo | 1985
+L82-02 | I Didn’t Know What Time It Was | Sarah Vaughan | Linger Awhile: Live at Newport and More | 1978
+L82-03 | I Didn’t Know What Time It Was | Bill Evans | Tales: Live In Copenhagen (1964) | 1964
+L82-04 | I Didn’t Know What Time It Was | The Bobby Timmons Trio | In Person: Recorded "Live" at the Village Vanguard | 1961
+L83-01 | Memories of You | The Benny Goodman Sextet | Swing Concert: Carnegie Hall Concerts 1938/39 | 1939
+L83-02 | Memories of You | Louis Armstrong | Satchmo Live in Berlin Friedrichstadtpalast: The Legendary Berlin Concert | 1965
+L83-03 | Memories of You | Thelonious Monk | Live At the Jazz Workshop: Complete | 1964
+L84-02 | It Don’t Mean a Thing | Duke Ellington | The Treasury Shows, Volume 4 | 1945
+L84-03 | It Don’t Mean a Thing | Carmen McRae | The Carmen McRae-Betty Carter Duets | 1987
+L85-01 | Just Friends | Charlie Parker | Bird With Strings: Live at the Apollo, Carnegie Hall and Birdland | 1951
+L85-02 | Just Friends | Sarah Vaughan | Linger Awhile: Live at Newport and More | 1978
+L85-03 | Just Friends | Bill Evans | Live at the Half Note | 1959
+L86-01 | They Can’t Take That Away from Me | Dizzy Gillespie Sextet | Paris Concert | 1953
+L86-02 | They Can’t Take That Away from Me | Tony Bennett | MTV Unplugged | 1994
+L86-03 | They Can’t Take That Away from Me | Ella Fitzgerald | Ella in London | 1974
+L86-04 | They Can’t Take That Away from Me | Frank Sinatra | Legendary Concerts, Vol. 1 | 1957
+L87-01 | Star Eyes | Anita O’Day | Anita O'Day at Mister Kelly's | 1958
+L88-01 | A Foggy Day | Tony Bennett | MTV Unplugged | 1994
+L88-02 | A Foggy Day | Judy Garland | Judy at Carnegie Hall | 1961
+L88-03 | A Foggy Day | Miles Davis Quintet | At Peacock Alley | 1957
+L88-04 | A Foggy Day | Frank Sinatra | Legendary Concerts, Vol. 1 | 1957
+L89-01 | Alone Together | Dinah Washington | Dinah Jams | 1954
+L89-02 | Alone Together | Judy Garland | Judy at Carnegie Hall | 1961
+L89-04 | Alone Together | Keith Jarrett | At the Blue Note: The Complete Recordings (disc 2: Friday, June 3rd 1994, 2nd Set) | 1994
+L90-01 | Just You, Just Me | Thelonious Monk | Live at the It Club - Complete | 1964
+L90-02 | Just You, Just Me | Judy Garland | Judy at Carnegie Hall | 1961
+L90-03 | Just You, Just Me | Sarah Vaughan | One Night Stand: The Town Hall Concert 1947 | 1947
+L90-04 | Just You, Just Me | Oscar Peterson | Oscar Peterson et Joe Pass à la Salle Pleyel | 1975
+L91-02 | My Romance | Keith Jarrett | At the Blue Note: The Complete Recordings | 1994
+L91-03 | My Romance | Art Blakey | Buttercorn Lady | 1966
+L91-04 | My Romance | Ben Webster | Ben Webster's First Concert in Denmark | 1965
+L92-01 | Things Ain’t What They Used to Be | Duke Ellington | The Duke Ellington Carnegie Hall Concerts: December 1944 | 1944
+L92-02 | Things Ain’t What They Used to Be | Oscar Peterson | Montreux '77: Oscar Peterson Jam | 1977
+L92-04 | Things Ain’t What They Used to Be | Johnny Hodges | At Sportpalast, Berlin | 1961
+L93-01 | Do Nothin’ Till You Hear from Me | Johnny Hodges | At Sportpalast, Berlin | 1961
+L94-01 | Blue Moon | Ella Fitzgerald | Ella in Hollywood | 1961
+L94-02 | Blue Moon | Elvis Presley | Tupelo Mississippi Flash | 1954
+L94-03 | Blue Moon | Louis Armstrong |  | 1957
+L94-04 | Blue Moon | Johnny Hodges | At Sportpalast, Berlin | 1961
+L95-01 | I Surrender Dear | Louis Armstrong | The Katanga Concert | 1960
+L95-02 | I Surrender Dear | Woody Herman | Woody Herman (and the Herd) at Carnegie Hall 1946 | 1946
+L95-04 | I Surrender Dear | Roy Eldridge | Montreux '77 | 1977
+L96-01 | You Stepped Out of a Dream | Lee Konitz | Live At Birdland | 2009
+L96-03 | You Stepped Out of a Dream | Bill Evans | Live at the Half Note | 1959
+L97-01 | My One and Only Love | Kenny Burrell | Midnight at the Village Vanguard | 1993
+L97-04 | My One and Only Love | Joshua Redman Quartet | Spirit of the Moment - Live at the Village Vanguard | 1995
+L98-01 | ’S Wonderful! | Diana Krall | Live in Paris | 2001
+L98-02 | ’S Wonderful! | Ella Fitzgerald | Live at Mister Kelly’s | 1958
+L99-04 | Smoke Gets in Your Eyes | Kurt Elling | Live In Chicago | 1999
+L100-01 | Here’s That Rainy Day | Ella Fitzgerald | Ella in Hamburg | 1965
+L100-03 | Here’s That Rainy Day | Stan Getz | Getz/Gilberto #2 | 1964
+L100-04 | Here’s That Rainy Day | Benny Goodman | Berlin 1980 | 1980
+L102-02 | Everything Happens to Me | Chet Baker Quartet | My Old Flame (Chet Baker Quartet Live - Volume 3) | 1954
+L103-01 | My Foolish Heart | Carmen McRae | Live at Bubba’s | 1981
+L103-02 | My Foolish Heart | Ahmad Jamal | À l’Olympia | 2000
+L103-03 | My Foolish Heart | Keith Jarrett | My Foolish Heart: Live at Montreux | 2001
+L104-01 | Don’t Get Around Much Anymore | Duke Ellington | The Duke Ellington Carnegie Hall Concerts: January 1943 | 1943
+L105-01 | Undecided | Ella Fitzgerald |  | 1957
+L105-03 | Undecided | Ella Fitzgerald | Jazz at the Hollywood Bowl | 1956
+L106-01 | Stormy Weather | Judy Garland | Judy at Carnegie Hall | 1961
+L106-02 | Stormy Weather | Cab Calloway | Get With It | 1944
+L107-01 | The Very Thought of You | Ella Fitzgerald | Ella in London | 1974
+L107-02 | The Very Thought of You | Joe Pass | Joe Pass at the Montreux Jazz Festival 1975 | 1975
+L108-01 | I Thought About You | Miles Davis | My Funny Valentine: Miles Davis in Concert | 1964
+L108-02 | I Thought About You | Keith Jarrett | Somewhere | 2009
+L108-03 | I Thought About You | Stan Getz | Anniversary! | 1987
+L109-01 | Avalon | Benny Goodman | Carnegie Hall Jazz Concert | 1938
+L110-02 | Mack the Knife | Louis Armstrong |  | 1957
+L110-03 | Mack the Knife | Frank Sinatra | Live at the Meadowlands | 1986
+L111-01 | For All We Know | Dexter Gordon | The Montmartre Collection Vol. 1 | 1967
+L111-02 | For All We Know | Chet Baker | Four: Chet Baker in Tokyo | 1987
+L111-03 | For All We Know | Barbra Streisand | The Concert | 1994
+L112-01 | Billie’s Bounce | Count Basie | Jam Session at the Montreux Jazz Festival 1975 | 1975
+L112-02 | Billie’s Bounce | Stan Getz | At The Opera House | 1957
+L112-03 | Billie’s Bounce | Eddie “Lockjaw” Davis | Live at Minton's | 1961
+L113-01 | Exactly Like You | Nina Simone | Nina Simone At Town Hall | 1959
+L113-02 | Exactly Like You | Ella Fitzgerald | Live at Mister Kelly’s | 1958
+L114-01 | It Might As Well Be Spring | Ahmad Jamal Trio | Jamal at the Pershing, Vol. 2 | 1958
+L114-03 | It Might As Well Be Spring | Billy Eckstine | No Cover, No Minimum | 1960
+L115-01 | Nature Boy | John Coltrane Quartet | The New Wave in Jazz | 1965
+L115-02 | Nature Boy | Miles Davis | Unissued at Birdland 1952-59 | 1957
+L116-01 | I Remember You | Diana Krall | Live in Paris | 2001
+L116-02 | I Remember You | Sarah Vaughan | Live at the 1971 Monterey Jazz Festival | 1971
+L116-03 | I Remember You | The Dave Brubeck Quartet | The Art of Dave Brubeck | 1953
+L117-01 | Goodbye | Benny Goodman | Live at Carnegie Hall: 40th Anniversary Concert | 1978
+L117-02 | Goodbye | Art Pepper | The Complete Village Vanguard Sessions | 1977
+L119-01 | I Love You | Bill Evans | Montreux III | 1975
+L119-02 | I Love You | Billy Eckstine | No Cover, No Minimum | 1960
+L119-03 | I Love You | Lee Konitz | Standards Live ~ At the Village Vanguard | 2009
+L120-01 | Speak Low | Tony Bennett | MTV Unplugged | 1994
+L120-02 | Speak Low | Sarah Vaughan | After Hours at the London House | 1958
+L120-03 | Speak Low | Cal Tjader | Best of Cal Tjader: Live at the Monterey Jazz Festival, 1958-1980 | 1980
+L121-01 | Autumn in New York | Chet Baker Quartet | Chet in Paris, Volume 2 | 1955
+L121-02 | Autumn in New York | The Ahmad Jamal Trio | Ahmad’s Blues | 1958
+L121-03 | Autumn in New York | Frank Sinatra | The Main Event | 1974
+L122-02 | Easy to Love | Cannonball Adderley | The Japanese Concerts | 1963
+L122-03 | Easy to Love | Bill Evans Trio | Time Remembered | 1962
+L123-01 | This Can’t Be Love | Eddie "Lockjaw" Davis | Montreux '77 | 1977
+L124-01 | Little Girl Blue | Oscar Peterson | Exclusively for My Friends, Volume 4: My Favorite Instrument | 1968
+L124-02 | Little Girl Blue | Ella Fitzgerald | Jazz at the Hollywood Bowl | 1956
+L124-03 | Little Girl Blue | Keith Jarrett | Standards in Norway | 1989
+L125-01 | East of the Sun | Charlie Parker | Bird at the Roost, the Savoy Years: The Complete Royal Roost Performances, Volume One | 1949
+L126-01 | Bye Bye Blackbird | Miles Davis Sextet | Miles & Coltrane | 1958
+L126-02 | Bye Bye Blackbird | Nina Simone | At the Village Gate | 1961
+L126-03 | Bye Bye Blackbird | John Coltrane | Bye Bye Blackbird | 1962
+L127-01 | If You Could See Me Now | Wynton Kelly Trio | Smokin’ at the Half Note | 1965
+L127-02 | If You Could See Me Now | Kenny Burrell | On View at the Five Spot Cafe | 1959
+L127-03 | If You Could See Me Now | Bill Evans Trio | Turn Out the Stars: The Final Village Vanguard Sessions | 1980
+L128-01 | Moonglow | Tony Bennett | MTV Unplugged | 1994
+L128-03 | Moonglow | Benny Goodman | Live at Carnegie Hall: 40th Anniversary Concert | 1978
+L129-01 | Blue Skies | Duke Ellington | The Duke Ellington Carnegie Hall Concerts: December 1944 | 1944
+L129-03 | Blue Skies | The Stan Getz Quartet | Live In Paris | 1995
+L130-03 | April in Paris | Tadd Dameron’s Big Ten | Miles Davis With Tadd Dameron Revisited | 1949
+L131-01 | Time After Time | Miles Davis | Live Around the World | 1989
+L131-02 | Time After Time | Sarah Vaughan | One Night Stand: The Town Hall Concert 1947 | 1947
+L131-03 | Time After Time | Keith Jarrett | At the Blue Note: The Complete Recordings | 1994
+L132-01 | Softly As in a Morning Sunrise | Miles Davis | In Person – Saturday Night at the Blackhawk, San Francisco, Complete, Volume II | 1961
+L132-02 | Softly As in a Morning Sunrise | Stan Getz | Live in Paris: Stan Getz 1959 | 1959
+L133-01 | But Beautiful | Bill Evans | Montreux III | 1975
+L134-03 | Dinah | Cab Calloway | Live at the Café Zanzibar | 1945
+L135-01 | Days of Wine and Roses | Bill Evans Trio | Turn Out the Stars: The Final Village Vanguard Sessions | 1980
+L135-02 | Days of Wine and Roses | Keith Jarrett | Keith Jarrett at the Blue Note – Saturday, June 4th 1994, 1st Set | 1994
+L135-03 | Days of Wine and Roses | Benny Goodman | Live in Hamburg 1981 | 1981
+L136-03 | Solitude | Tony Bennett | In Person! | 1958
+L137-01 | When I Fall in Love | Miles Davis | The Complete Live at the Plugged Nickel 1965 | 1965
+L137-02 | When I Fall in Love | Bill Evans | Getting Sentimental: Live at the Village Vanguard | 1978
+L137-03 | When I Fall in Love | Tony Bennett | In Person! | 1958
+L138-03 | I Remember Clifford | Keith Jarrett | Still Live | 1986
+L139-01 | I Get a Kick Out of You | Frank Sinatra | Frank Sinatra - Live in Australia With the Red Norvo Quintet (1959) | 1959
+L140-02 | In a Mellotone | Duke Ellington | Togo Brava Suite | 1971
+L140-03 | In a Mellotone | Charles Mingus | The Complete Town Hall Concert | 1962
+L141-01 | Moonlight in Vermont | Ella Fitzgerald | Ella Fitzgerald at the Opera House | 1957
+L141-02 | Moonlight in Vermont | Frank Sinatra | Frank Sinatra - Live in Australia With the Red Norvo Quintet (1959) | 1959
+L141-03 | Moonlight in Vermont | The Oscar Peterson Trio | A Night On The Town With The Oscar Peterson Trio | 1958
+L142-01 | Sweet and Lovely | Thelonious Monk Quartet | At Carnegie Hall | 1957
+L142-02 | Sweet and Lovely | McCoy Tyner | One Night With Blue Note Preserved, Volume 2 | 1985
+L142-03 | Sweet and Lovely | Bill Evans | Tales: Live In Copenhagen (1964) | 1964
+L143-01 | Gone with the Wind | Ahmad Jamal Trio | Jamal at the Pershing, Vol. 2 | 1958
+L143-02 | Gone with the Wind | Bill Evans | California Here I Come | 1967
+L144-01 | Old Folks | Miles Davis Quintet | So What – The Complete 1960 Amsterdam Concerts | 1960
+L144-02 | Old Folks | Oscar Peterson | Digital at Montreux | 1979
+L145-01 | Three Little Words | Sarah Vaughan | After Hours at the London House | 1958
+L145-02 | Three Little Words | Sonny Rollins | There Will Never Be Another You | 1965
+L146-01 | Flamingo | The Dave Brubeck Quartet | Newport 1958 | 1958
+L146-02 | Flamingo | The Oscar Peterson Trio | At the Stratford Shakespearean Festival | 1956
+L146-03 | Flamingo | Stan Getz | Stan Getz at The Shrine | 1954
+L147-01 | Like Someone in Love | Eric Dolphy | Eric Dolphy at the Five Spot, Volume 2 | 1961
+L147-02 | Like Someone in Love | Bill Evans Trio | Turn Out the Stars: The Final Village Vanguard Sessions | 1980
+L147-03 | Like Someone in Love | Sarah Vaughan | The Complete Sarah Vaughan Live in Japan | 1973
+L148-01 | C Jam Blues | Duke Ellington | Live at Carnegie Hall Dec. 11, 1943 | 1943
+L148-02 | C Jam Blues | Johnny Hodges | At Sportpalast, Berlin | 1961
+L148-03 | C Jam Blues | Earl Hines Trio | Grand Reunion: The Earl Hines Trio Recorded Live at the Village Vanguard | 1965
+L149-01 | Sometimes I’m Happy | Sarah Vaughan | Sarah Vaughan at Mister Kelly’s | 1957
+L149-02 | Sometimes I’m Happy | The Oscar Peterson Trio | The Trio: Live From Chicago | 1961
+L149-03 | Sometimes I’m Happy | Carmen McRae | Woman Talk: Live at the Village Gate | 1965
+L150-01 | Gee Baby, Ain’t I Good to You | Billie Holiday | Compact Jazz: Billie Holiday Live | 1946
+L150-03 | Gee Baby, Ain’t I Good to You | Jimmy Witherspoon | Olympia Concert | 1961
+L151-02 | Come Sunday | Cannonball Adderley | The Japanese Concerts | 1963
+L151-03 | Come Sunday | Oscar Peterson | The Trio | 1973
+L152-01 | I Let a Song Go Out of My Heart | Ella Fitzgerald | Montreux ’77 | 1977
+L152-02 | I Let a Song Go Out of My Heart | Jimmy Smith | A Date With Jimmy Smith, Volume 2 | 1957
+L153-01 | Lullaby of Birdland | Charlie Parker | Quintet of the Year | 1953
+L153-02 | Lullaby of Birdland | Lee Konitz | Live At Birdland | 2009
+L153-03 | Lullaby of Birdland | Duke Ellington | The Duke Box 2 | 1952
+L154-02 | It’s Only a Paper Moon | Nat King Cole | Live in Paris: Nat King Cole & The Quincy Jones Big Band, 19 avril 1960 | 1960
+L154-03 | It’s Only a Paper Moon | Art Blakey | En concert avec Europe 1: Olympia, 13 Mai 1961 | 1961
+L156-01 | Time on My Hands | Keith Jarrett | The Carnegie Hall Concert | 2005
+L156-03 | Time on My Hands | The Ahmad Jamal Trio | The Complete 1961 Alhambra Performances | 1961
+L157-01 | Between the Devil and the Deep Blue Sea | Frank Sinatra | Frank Sinatra - Live in Australia With the Red Norvo Quintet (1959) | 1959
+L157-02 | Between the Devil and the Deep Blue Sea | Keith Jarrett | Somewhere | 2009
+L159-01 | The Song Is You | Anita O’Day | Anita O'Day at Mister Kelly's | 1958
+L159-02 | The Song Is You | The Dave Brubeck Quartet | Jazz Goes to College | 1954
+L160-01 | I’ve Got You Under My Skin | Diana Krall | Live in Paris | 2001
+L160-02 | I’ve Got You Under My Skin | Frank Sinatra | Standing Room Only | 1966
+L160-03 | I’ve Got You Under My Skin | Bud Powell Trio | Complete Jazz at Massey Hall | 1953
+L161-01 | Mood Indigo | Duke Ellington | The Duke Ellington Carnegie Hall Concerts: January 1943 | 1943
+L161-03 | Mood Indigo | Joe Jackson | Summer in the City: Live in New York | 1999
+L162-01 | I Can’t Give You Anything but Love | Louis Armstrong | Louis Armstrong at Town Hall: “The Complete Town Hall Concert” 17 May 1947 | 1947
+L162-02 | I Can’t Give You Anything but Love | Judy Garland | Judy at Carnegie Hall | 1961
+L163-01 | Straight No Chaser | Thelonious Monk | Monk in Tokyo | 1963
+L163-02 | Straight No Chaser | Eddie "Lockjaw" Davis | The Tenor Scene | 1961
+L163-03 | Straight No Chaser | Cannonball Adderley | In San Francisco | 1959
+L164-01 | My Melancholy Baby | Bill Evans | Live at the Half Note | 1959
+L164-02 | My Melancholy Baby | Thelonious Monk | After Hours at Minton’s | 1941
+L166-03 | I Can’t Believe That You’re in Love with Me | Duke Ellington | The Treasury Shows, Volume 12 | 1945
+L167-01 | Stairway to the Stars | Sarah Vaughan | Sarah Vaughan at Mister Kelly's | 1957
+L167-02 | Stairway to the Stars | Ella Fitzgerald | It Happened One Night in 1947 at Carnegie Hall | 1947
+L168-01 | Yardbird Suite | Stan Getz | Live in Paris: Stan Getz 1959 | 1959
+L168-02 | Yardbird Suite | The Modern Jazz Quartet | The Modern Jazz Quartet at Music Inn, Volume 2 | 1958
+L169-01 | Get Happy | Dizzy Gillespie | Dizzy Gillespie Jam: Montreux '77 | 1977
+L169-02 | Get Happy | Tony Bennett | Get Happy With the London Philharmonic Orchestra | 1971
+L170-02 | God Bless the Child | Eric Dolphy | At the Five Spot: Complete Edition | 1961
+L170-03 | God Bless the Child | Freddie Hubbard | At Jazz Jamboree Warszawa ’91: A Tribute to Miles | 1991
+L171-02 | Squeeze Me | Duke Ellington | Ella & Duke at the Côte d'Azur | 1966
+L172-01 | Somebody Loves Me | Sarah Vaughan | Live at Rosy’s | 1978
+L172-03 | Somebody Loves Me | Zoot Sims | Solo for Zoot | 1961
+L173-01 | Woody’n You | Miles Davis | The Complete Amsterdam Concert | 1957
+L173-02 | Woody’n You | Ahmad Jamal | Ahmad Jamal at the Pershing: But Not for Me | 1958
+L173-03 | Woody’n You | The Bud Powell Trio | Birdland 1953 | 1953
+L175-02 | One O’clock Jump | Glenn Miller | The Glenn Miller Carnegie Hall Concert | 1939
+L176-01 | I’m Getting Sentimental Over You | Thelonious Monk | At the Blackhawk | 1960
+L176-02 | I’m Getting Sentimental Over You | Jimmy Smith | A Date With Jimmy Smith, Volume 2 | 1957
+L176-03 | I’m Getting Sentimental Over You | Bill Evans | Getting Sentimental: Live at the Village Vanguard | 1978
+L177-01 | Don’t Worry ’Bout Me | Frank Sinatra | Sinatra at the Sands | 1966
+L177-02 | Don’t Worry ’Bout Me | The Dave Brubeck Quartet | Jazz Goes to College | 1954
+L177-03 | Don’t Worry ’Bout Me | Duke Ellington | Happy Birthday, Duke! | 1953
+L178-02 | Imagination | Frank Sinatra | Sinatra and Sextet: Live in Paris | 1962
+L178-03 | Imagination | Keith Jarrett | At the Blue Note: The Complete Recordings (disc 4: Saturday, June 4th 1994, 2nd Set) | 1994
+L180-01 | That Old Black Magic | Ella Fitzgerald | Mack the Knife: Ella in Berlin | 1960
+L180-03 | That Old Black Magic | Cab Calloway | Get With It | 1950
+L181-01 | It Never Entered My Mind | Anita O’Day | Anita O'Day at Mister Kelly's | 1958
+L181-02 | It Never Entered My Mind | Stan Getz | At The Opera House | 1957
+L182-01 | Basin Street Blues | Louis Armstrong | Complete New York Town Hall & Boston Symphony Hall Concerts | 1947
+L183-01 | Don’t Be That Way | The Count Basie Trio | Swing Concert: Carnegie Hall Concerts 1938/39 | 1938
+L183-02 | Don’t Be That Way | Ella Fitzgerald | The Moment of Truth: Ella at The Coliseum | 1967
+L184-01 | I’ve Got the World on a String | Ella Fitzgerald | Ella in Hollywood | 1961
+L184-03 | I’ve Got the World on a String | Tony Bennett | At Carnegie Hall: The Complete Concert | 1962
+L185-01 | Blue Monk | Dexter Gordon | At Montreux | 1970
+L185-03 | Blue Monk | Tommy Flanagan | Live in Marciac 1993 | 1993
+L186-01 | Groovin’ High | Charlie Parker | Charlie Parker at Storyville | 1953
+L186-02 | Groovin’ High | Keith Jarrett | Whisper Not | 1999
+L186-03 | Groovin’ High | Bud Powell | Live at Birdland 1957 | 1957
+L187-01 | Cheek to Cheek | Ella Fitzgerald | Ella at the Hollywood Bowl: The Irving Berlin Songbook | 1958
+L187-02 | Cheek to Cheek | The Ahmad Jamal Trio | Ahmad’s Blues | 1958
+L188-02 | You’d Be So Nice to Come Home To | Keith Jarrett | At the Blue Note: The Complete Recordings | 1994
+L188-03 | You’d Be So Nice to Come Home To | Wes Montgomery featuring The Eddie Higgins Trio | One Night in Indy | 1959
+L189-01 | Liza | Charlie Parker | Inglewood Jam 6-16-52 | 1952
+L190-01 | Wrap Your Troubles in Dreams | Bill Evans | California Here I Come | 1967
+L191-01 | I Only Have Eyes for You | Frank Sinatra | Live & Cool | 1963
+L191-03 | I Only Have Eyes for You | Lionel Hampton | The Complete 1953 Paris Session | 1953
+L192-01 | She’s Funny That Way | Joe Pass | Montreux '77 | 1977
+L192-02 | She’s Funny That Way | Sammy Davis Jr. | The Best of the Rat Pack | 1962
+L194-01 | Donna Lee | Eric Dolphy | Vintage Dolphy | 1963
+L194-02 | Donna Lee | Oscar Peterson | The Paris Concert | 1978
+L194-03 | Donna Lee | The George Shearing Quintet | Back to Birdland | 2000
+L195-01 | I’m in the Mood for Love | Fats Domino | Tonite: Live in Concert | 1977
+L196-01 | Poor Butterfly | Sarah Vaughan | Sarah Vaughan at Mister Kelly’s | 1957
+L196-03 | Poor Butterfly | Ahmad Jamal Trio | Jamal at the Pershing, Vol. 2 | 1958
+L197-01 | Since I Fell for You | Louis Armstrong | Satchmo at Symphony Hall | 1947
+L197-03 | Since I Fell for You | Cannonball Adderley | Live Session! | 1964
+L198-01 | Blue Lou | Eddie "Lockjaw" Davis | Montreux '77 | 1977
+L198-03 | Blue Lou | Oscar Peterson | The Paris Concert | 1978
+L199-01 | Rose Room | Louis Armstrong | The California Concerts | 1955
+L200-02 | Jitterbug Waltz | Vince Guaraldi | In Person | 1962
+L201-01 | Love Walked In | Kenny Burrell | On View at the Five Spot Cafe - The Complete Masters | 1959
+L201-02 | Love Walked In | George Benson | Members Edition | 1973
+L201-03 | Love Walked In | The Dave Brubeck Quartet | Jazz: Red Hot and Cool | 1954
+L202-01 | Makin’ Whoopee | Dinah Washington | A Night at Birdland | 1960
+L202-03 | Makin’ Whoopee | Oscar Peterson | Skol | 1979
+L203-01 | Rosetta | Earl Hines Trio | Grand Reunion: The Earl Hines Trio Recorded Live at the Village Vanguard | 1965
+L204-01 | Royal Garden Blues | Louis Armstrong | Satchmo at Symphony Hall | 1947
+L204-03 | Royal Garden Blues | Sidney Bechet | Le soir où... l'on cassa l'Olympia | 1955
+L205-02 | Baby Won’t You Please Come Home | Louis Armstrong | Satchmo at Symphony Hall | 1947
+L205-03 | Baby Won’t You Please Come Home | Sarah Vaughan | Jazz Jamboree 75 | 1962
+L206-02 | Love Me or Leave Me | Cal Tjader Quintet | Concert By The Sea, Volume 2 | 1959
+L206-03 | Love Me or Leave Me | Louis Armstrong | Louis Armstrong in Canada | 1951
+L207-01 | Blues in the Night | Nat King Cole | Live in Paris: Nat King Cole & The Quincy Jones Big Band, 19 avril 1960 | 1960
+L207-02 | Blues in the Night | Ella Fitzgerald | Ella at Juan-Les-Pins | 1964
+L207-03 | Blues in the Night | Cal Tjader Quartet | Jazz at the Blackhawk | 1957
+L208-01 | Where or When | Frank Sinatra | Sinatra at the Sands | 1966
+L208-03 | Where or When | Erroll Garner | Concert by the Sea | 1955
+L210-03 | I’ll Never Be the Same | Lee Morgan | Truly Madly Deeplee Morgan | 1967
+L211-01 | Django | Bill Evans | Montreux III | 1975
+L211-02 | Django | Chet Baker | My Favorite Songs: The Last Great Concert | 1988
+L211-03 | Django | The Oscar Peterson Trio | Eloquence | 1965
+L212-01 | Tangerine | The Dave Brubeck Quartet | The Great Concerts | 1963
+L213-01 | How Long Has This Been Going On? | Judy Garland | Judy at Carnegie Hall | 1961
+L213-02 | How Long Has This Been Going On? | Carmen McRae | Live at Bubba’s | 1981
+L213-03 | How Long Has This Been Going On? | Joe Pass | Joe Pass at the Montreux Jazz Festival 1975 | 1975
+L214-01 | Taking a Chance on Love | Tony Bennett | At Carnegie Hall: The Complete Concert | 1962
+L215-01 | I Want to Be Happy | Bud Powell Trio | The Greatest Jazz Concert Ever | 1953
+L216-01 | Wave | Ella Fitzgerald | Ella Fitzgerald at the Montreux Jazz Festival 1975 | 1975
+L216-02 | Wave | Tony Bennett | Get Happy With the London Philharmonic Orchestra | 1971
+L216-03 | Wave | Oscar Peterson | The Good Life | 1973
+L217-01 | When Your Lover Has Gone | Frank Sinatra | The Best of the Rat Pack | 1962
+L217-03 | When Your Lover Has Gone | Ella Fitzgerald | Twelve Nights in Hollywood | 1962
+L218-02 | Confirmation | Ben Webster | 1953: An Exceptional Encounter | 1953
+L218-03 | Confirmation | Tommy Flanagan | Live in Marciac 1993 | 1993
+L219-01 | Lester Leaps In | Charlie Parker | Jazz at the Philharmonic 1949 | 1949
+L219-02 | Lester Leaps In | Nat King Cole | Jazz at the Philharmonic | 1944
+L219-03 | Lester Leaps In | Sarah Vaughan | One Night Stand: The Town Hall Concert 1947 | 1947
+L220-01 | Ev’ry Time We Say Goodbye | John Coltrane | Visit to Scandinavia | 1962
+L220-03 | Ev’ry Time We Say Goodbye | George Shearing | Walkin': Live at the Blue Note | 1992
+L221-01 | Chelsea Bridge | Keith Jarrett | Whisper Not | 1999
+L221-03 | Chelsea Bridge | Duke Ellington | En concert avec Europe 1: Théâtre des Champs-Élysées, 29-30 Janvier 1965 | 1965
+L222-01 | Have You Met Miss Jones | Anita O’Day | Anita O'Day at Mister Kelly's | 1958
+L222-03 | Have You Met Miss Jones | Joe Williams | A Swingin' Night at Birdland | 1962
+L223-01 | In Your Own Sweet Way | Bill Evans Trio | Turn Out the Stars: The Final Village Vanguard Sessions | 1980
+L223-02 | In Your Own Sweet Way | Chet Baker | My Favorite Songs: The Last Great Concert | 1988
+L224-01 | Bugle Call Rag | Nat King Cole | Jazz at the Philharmonic | 1944
+L224-03 | Bugle Call Rag | Ella Fitzgerald |  | 1957
+L225-01 | When You’re Smiling | The Dave Brubeck Quartet | At Storyville 1954 | 1954
+L225-02 | When You’re Smiling | Louis Armstrong | The California Concerts | 1955
+L225-03 | When You’re Smiling | Lester Young | In Washington, DC | 1956
+L226-01 | I’m Coming Virginia | Count Basie Big Band | Live in Berlin 1963 | 1963
+L227-01 | I Hear a Rhapsody | Bill Evans | Montreux II | 1970
+L227-02 | I Hear a Rhapsody | Keith Jarrett | Standards in Norway | 1989
+L227-03 | I Hear a Rhapsody | The Dave Brubeck Quartet | For Iola | 1984
+L228-01 | Spring Is Here | Bill Evans Trio | Bill Evans at Town Hall, Volume One | 1966
+L228-02 | Spring Is Here | Nina Simone | Ne me quitte pas | 1954
+L228-03 | Spring Is Here | Ella Fitzgerald | Live in Paris: Ella Fitzgerald 1957–1962 | 1962
+L229-01 | I’m Beginning to See the Light | Ella Fitzgerald | Mack the Knife: Ella in Berlin | 1960
+L229-03 | I’m Beginning to See the Light | Gerry Mulligan | Jazz at the Concertgebouw: Western Reunion | 1956
+L230-01 | Just in Time | Tony Bennett | Tony Bennett at Carnegie Hall | 1962
+L230-02 | Just in Time | Ella Fitzgerald | Ella in Hollywood | 1961
+L230-03 | Just in Time | Oscar Peterson | Montreux '77: Oscar Peterson Jam | 1977
+L231-01 | Just Squeeze Me | Ella Fitzgerald | Ella in Rome: The Birthday Concert | 1958
+L231-02 | Just Squeeze Me | Duke Ellington | The Duke Box 2 | 1952
+L231-03 | Just Squeeze Me | Charlie Byrd | In Greenwich Village | 1960
+L233-02 | Cottontail | Count Basie Orchestra | Live at Manchester Craftsmen’s Guild | 1996
+L233-03 | Cottontail | Kenny Burrell | Midnight at the Village Vanguard | 1993
+L234-01 | Ill Wind | Ella Fitzgerald | Ella Fitzgerald at the Opera House | 1957
+L234-02 | Ill Wind | The Oscar Peterson Trio | The Sound Of The Trio | 1961
+L235-01 | You and the Night and the Music | Bill Evans Trio | Stockholm 1965 | 1965
+L235-02 | You and the Night and the Music | Stan Getz | But Beautiful | 1974
+L235-03 | You and the Night and the Music | Art Blakey | Live at Kimball's | 1985
+L236-01 | Ol’ Man River | Tony Bennett | Tony Bennett at Carnegie Hall | 1962
+L236-02 | Ol’ Man River | Frank Sinatra | Sinatra and Sextet: Live in Paris | 1962
+L236-03 | Ol’ Man River | Maynard Ferguson | Newport Suite | 1960
+L237-01 | Day Dream | Duke Ellington | The Duke Ellington Carnegie Hall Concerts: January 1943 | 1943
+L237-03 | Day Dream | Tony Bennett | Tony Bennett Celebrates 90: The Deluxe Edition | 2016
+L238-01 | Stars Fell on Alabama | Keith Jarrett | Somewhere | 2009
+L238-02 | Stars Fell on Alabama | Cannonball Adderley | Radio Nights | 1967
+L239-01 | St. James Infirmary | Cab Calloway | The Cab Calloway Show: Live in Freiburg, 21. Juni 1989 | 1989
+L239-02 | St. James Infirmary | Stan Kenton | Live at Butler University | 1972
+L240-01 | Someday My Prince Will Come | Bill Evans | At the Montreux Jazz Festival | 1968
+L240-02 | Someday My Prince Will Come | Miles Davis | Miles Davis at Carnegie Hall | 1961
+L241-02 | We’ll Be Together Again | The Cal Tjader Sextet | Cal Tjader’s Concert by the Sea | 1959
+L241-03 | We’ll Be Together Again | McCoy Tyner | Forces of Nature: Live at Slugs' | 1966
+L242-01 | Old Devil Moon | Tony Bennett | MTV Unplugged | 1994
+L242-02 | Old Devil Moon | Ella Fitzgerald | Sunshine of Your Love | 1968
+L242-03 | Old Devil Moon | Barney Kessel | Yesterday | 1973
+L243-01 | You’re Driving Me Crazy | Billie Holiday | Compact Jazz: Billie Holiday Live | 1947
+L244-01 | That Old Feeling | Gerry Mulligan Quartet | At Storyville | 1956
+L245-01 | I Cried for You | Billie Holiday | Jazz at the Philharmonic | 1946
+L245-02 | I Cried for You | Louis Armstrong | Complete New York Town Hall & Boston Symphony Hall Concerts | 1947
+L245-03 | I Cried for You | Sarah Vaughan | Sassy Swings the Tivoli | 1963
+L246-01 | My Heart Stood Still | Frank Sinatra | Live & Cool | 1963
+L246-02 | My Heart Stood Still | Bud Powell Trio | The Greatest Jazz Concert Ever | 1953
+L247-02 | Begin the Beguine | Ella Fitzgerald | Jazz at the Santa Monica Civic ’72 | 1972
+L248-01 | All Blues | George Benson | Jazz On A Sunday Afternoon Vol. I | 1973
+L248-02 | All Blues | Chet Baker | My Favorite Songs: The Last Great Concert | 1988
+L248-03 | All Blues | Milt Jackson | At the Kosei Nenkin | 1976
+L249-01 | Moten Swing | Count Basie | Breakfast Dance and Barbecue | 1959
+L249-02 | Moten Swing | Gerry Mulligan | Olympia 19 Novembre 1960, Part 2 | 1960
+L249-03 | Moten Swing | Earl Hines | Live at the Village Vanguard | 1965
+L250-02 | I’m Old Fashioned | Keith Jarrett | At the Blue Note: The Complete Recordings (disc 2: Friday, June 3rd 1994, 2nd Set) | 1994
+L251-01 | Lullaby of the Leaves | Dizzy Gillespie | Live at the Village Vanguard | 1967
+L251-02 | Lullaby of the Leaves | Chet Baker Quartet | My Old Flame (Chet Baker Quartet Live - Volume 3) | 1954
+L251-03 | Lullaby of the Leaves | The Joe Pass Trio | Live at Donte's | 1974
+L252-01 | Invitation | Ahmad Jamal featuring Yusef Lateef | Live at the Olympia - June 27, 2012 | 2012
+L252-02 | Invitation | Lee Konitz | Live at the Berlin Jazz Days 1980 | 1980
+L254-02 | Giant Steps | McCoy Tyner | Warsaw Concert 1991 | 1991
+L254-03 | Giant Steps | John Coltrane | The Tiberi Tapes: A Preview of the Mythic Recordings | 1960
+L255-02 | It’s the Talk of the Town | Coleman Hawkins | Hawkins! Eldridge! Hodges! Alive! At The Village Gate! | 1962
+L256-01 | Flying Home | The Benny Goodman Sextet | Swing Concert: Carnegie Hall Concerts 1938/39 | 1939
+L256-02 | Flying Home | Ella Fitzgerald | Digital III at Montreux | 1979
+L259-01 | Tiger Rag | Louis Armstrong | Louis Armstrong at Town Hall: “The Complete Town Hall Concert” 17 May 1947 | 1947
+L259-02 | Tiger Rag | Duke Ellington | Eastbourne Performance | 1973
+L260-01 | Crazy Rhythm | Stan Getz | At The Opera House | 1957
+L260-02 | Crazy Rhythm | Ella Fitzgerald | Ella in Budapest | 1970
+L261-01 | That’s All | Oscar Peterson | Digital at Montreux | 1979
+L261-02 | That’s All | Sarah Vaughan | Linger Awhile: Live at Newport and More | 1978
+L261-03 | That’s All | Ahmad Jamal | Ahmad’s Blues | 1958
+L262-03 | Once in a While | Louis Armstrong | In Chicago 1962 | 1962
+L263-01 | Naima | Herbie Hancock | Directions in Music: Live at Massey Hall | 2001
+L263-02 | Naima | McCoy Tyner | McCoy Tyner plays John Coltrane: Live at the Village Vanguard | 1997
+L263-03 | Naima | Eric Dolphy | Serene | 1964
+L264-01 | Them There Eyes | Ella Fitzgerald | Ella Fitzgerald at the Opera House | 1957
+L265-01 | Almost Like Being in Love | Ella Fitzgerald | It Happened One Night in 1947 at Carnegie Hall | 1947
+L265-02 | Almost Like Being in Love | Lester Young | In Washington, D.C. 1956 Volume Two | 1956
+L266-01 | As Time Goes By | Ella Fitzgerald | Ella in Budapest | 1970
+L266-02 | As Time Goes By | Carmen McRae | As Time Goes By: Carmen McRae Alone Live at the Dug | 1973
+L268-01 | Margie | Ray Charles | Live in Concert | 1964
+L268-02 | Margie | Louis Armstrong | Chicago Concert - 1956 | 1956
+L269-02 | Sugar | Stanley Turrentine | Live! at Blues Alley | 1991
+L269-03 | Sugar | Joe Williams | Live at Orchestra Hall, Detroit | 1992
+L270-01 | I Loves You Porgy | Nina Simone | Nina Simone in Concert | 1964
+L270-03 | I Loves You Porgy | Ray Brown | SuperBass 2 | 2000
+L271-02 | Scrapple from the Apple | Bill Evans | Live at the Half Note | 1959
+L271-03 | Scrapple from the Apple | Lee Konitz | Live At The Half Note | 1959
+L272-01 | I’ll Be Around | Marian McPartland | Live at Maybeck Recital Hall, Volume Nine | 1991
+L273-01 | The Night Has a Thousand Eyes | John Coltrane | Live at the Jazz Gallery | 1960
+L274-01 | September in the Rain | Lionel Hampton | The Complete 1953 Paris Session | 1953
+L274-02 | September in the Rain | Joe Williams | A Swingin' Night at Birdland | 1962
+L275-02 | Jingle Bells | Barbra Streisand | Barbra: The Music … The Mem’ries … The Magic! | 2016
+L276-01 | The Shadow of Your Smile | Frank Sinatra | Sinatra at the Sands | 1966
+L276-03 | The Shadow of Your Smile | Carmen McRae | Woman Talk: Live at the Village Gate | 1965
+L277-01 | Good Bait | Dizzy Gillespie Sextet | The Legendary Masters Unissued or Rare 1951-65 | 1951
+L277-02 | Good Bait | Tadd Dameron’s Big Ten | Miles Davis With Tadd Dameron Revisited | 1949
+L278-01 | Thou Swell | Stan Getz Quintet | Live at Storyville, Boston 28 October 1951 | 1951
+L278-03 | Thou Swell | Ella Fitzgerald | Côte d’Azur Concerts on Verve | 1966
+L279-01 | It’s All Right with Me | Ella Fitzgerald | Ella Fitzgerald at the Montreux Jazz Festival 1975 | 1975
+L279-02 | It’s All Right with Me | Oscar Peterson | Oscar Peterson et Joe Pass à la Salle Pleyel | 1975
+L280-01 | Oleo | Lee Konitz | Live At Birdland | 2009
+L280-02 | Oleo | George Benson | San Francisco 1972 | 1973
+L280-03 | Oleo | Joe Pass | Digital III at Montreux | 1979
+L282-01 | When the Saints Go Marching In | Fats Domino | His Greatest Hits | 1985
+L282-02 | When the Saints Go Marching In | Charles Mingus | The Jazz Workshop Concerts 1964–65 | 1965
+L282-03 | When the Saints Go Marching In | B.B. King | Live at the Royal Albert Hall 2011 | 2011
+L283-03 | A Time for Love | Milt Jackson | High Fly | 1980
+L284-01 | There’s a Small Hotel | Chet Baker Quartet | Chet in Paris, Volume 2 | 1955
+L285-01 | I Know That You Know | Art Tatum | Gene Norman Presents an Art Tatum Concert | 1949
+L286-01 | I Hadn’t Anyone Till You | Sarah Vaughan | Linger Awhile: Live at Newport and More | 1978
+L287-02 | Milestones | The Joe Pass Trio | Live at Donte's | 1974
+L287-03 | Milestones | Stan Getz | The Stockholm Concerts | 1983
+L289-01 | Falling in Love with Love | The Oscar Peterson Trio | At the Stratford Shakespearean Festival | 1956
+L289-02 | Falling in Love with Love | Jimmy Smith | A Date With Jimmy Smith, Volume 1 | 1957
+L289-03 | Falling in Love with Love | Joe Williams | A Swingin' Night at Birdland | 1962
+L290-02 | I Concentrate on You | Carmen McRae | Jazz Masters | 1981
+L291-02 | Li’l Darlin’ | Joe Pass | Joe Pass at the Montreux Jazz Festival 1975 | 1975
+L291-03 | Li’l Darlin’ | Ella Fitzgerald | Live in Paris: Ella Fitzgerald 1957–1962 | 1961
+L292-01 | My Ship | Miles Davis | Miles & Quincy Live at Montreux | 1991
+L292-02 | My Ship | Tony Bennett | At Carnegie Hall: The Complete Concert | 1962
+L292-03 | My Ship | Herbie Hancock | Directions in Music: Live at Massey Hall | 2001
+L293-03 | Airegin | Bill Evans | The Secret Sessions | 1967
+L294-01 | Besame Mucho | The Beatles | 1962 Live at Star Club in Hamburg | 1962
+L294-02 | Besame Mucho | The Dave Brubeck Quartet | Bravo! Brubeck! Recorded Live In Mexico | 1967
+L294-03 | Besame Mucho | Art Pepper | In Copenhagen 1981 | 1981
+L295-01 | Deep Purple | Ella Fitzgerald | Twelve Nights in Hollywood | 1962
+L295-02 | Deep Purple | Chet Baker Quartet | Out Of Nowhere (Chet Baker Quartet Live - Volume 2) | 1954
+L297-01 | Whisper Not | Art Blakey’s Jazz Messengers | 1958–Paris Olympia | 1958
+L297-02 | Whisper Not | The Oscar Peterson Trio | The Trio: Live From Chicago | 1961
+L297-03 | Whisper Not | Dizzy Gillespie | Live in Hi-Fi From Birdland Summer 1956 | 1956
+L298-01 | Close Your Eyes | Keith Jarrett | At the Blue Note: The Complete Recordings | 1994
+L298-02 | Close Your Eyes | Tony Bennett | Tony Bennett Celebrates 90: The Deluxe Edition | 2016
+L300-01 | I Fall in Love Too Easily | Miles Davis | The Complete Live at the Plugged Nickel 1965 | 1965
+L300-02 | I Fall in Love Too Easily | Lee Konitz | Live At Birdland | 2009
+L300-03 | I Fall in Love Too Easily | Chet Baker | My Favorite Songs: The Last Great Concert | 1988
+L301-02 | Con Alma | Dizzy Gillespie Quintet | Jazzbühne Berlin '81, Vol. 13 | 1981
+L302-01 | Always | Tony Bennett | Tony Bennett at Carnegie Hall | 1962
+L303-01 | I Never Knew | The Benny Goodman Sextet | Live 1939 - 1941 | 1940
+L304-01 | I’ve Grown Accustomed to Her Face | Wes Montgomery | Full House | 1962
+L306-01 | King Porter Stomp | Benny Goodman | Live at Carnegie Hall: 40th Anniversary Concert | 1978
+L307-01 | My Shining Hour | Barbra Streisand | Live in Concert 2006 | 2006
+L307-02 | My Shining Hour | Bill Charlap Trio | Live at the Village Vanguard | 2003
+L308-02 | Jeepers Creepers | Dave Brubeck Quartet Featuring Paul Desmond | Jazz at the Blackhawk | 1953
+L309-02 | Love Letters | Diana Krall | Live in Paris | 2001
+L310-01 | You Took Advantage of Me | Gerry Mulligan | Olympia 19 Novembre 1960, Part 1 | 1960
+L311-01 | Secret Love | Carmen McRae | Live at Bubba’s | 1981
+L311-02 | Secret Love | Oscar Peterson | The Trio | 1973
+L312-01 | I Wish I Knew | Lionel Hampton | Live at the Blue Note | 1991
+L312-02 | I Wish I Knew | Ray Brown | The 20th Concord Festival All Stars | 1988
+L313-01 | Well You Needn’t | Thelonious Monk | Two Hours With Thelonious (European Concerts by Thelonious Monk) | 1961
+L313-02 | Well You Needn’t | Miles Davis | In Person – Saturday Night at the Blackhawk, San Francisco, Complete, Volume II | 1961
+L314-01 | Soft Winds | Oscar Peterson | Digital at Montreux | 1979
+L314-02 | Soft Winds | Dinah Washington | Dinah Washington And Her Trio Live at Birdland 1962 | 1961
+L315-01 | This Is Always | Cab Calloway | Get With It | 1944
+L316-02 | Good Morning Heartache | George Shearing | An Evening With George Shearing & Mel Tormé | 1982
+L317-02 | Until the Real Thing Comes Along | Fats Waller | Legendary Radio Broadcasts | 1936
+L318-02 | The More I See You | Sarah Vaughan | Sassy Swings the Tivoli | 1963
+L319-01 | I’m a Fool to Want You | Chet Baker | Four: Chet Baker in Tokyo | 1987
+L319-02 | I’m a Fool to Want You | The Kenny Burrell Trio | A Night at the Vanguard | 1959
+L321-01 | Bemsha Swing | Thelonious Monk | Tokyo Concerts - Vol. 1 | 1963
+L321-02 | Bemsha Swing | Kenny Burrell | Midnight at the Village Vanguard | 1993
+L322-02 | Please Send Me Someone to Love | Count Basie Orchestra | Live at Manchester Craftsmen’s Guild | 1996
+L323-02 | A Child Is Born | Tommy Flanagan | Live in Marciac 1993 | 1993
+L324-01 | Born to Be Blue | Wes Montgomery | Full House | 1962
+L324-02 | Born to Be Blue | George Shearing | An Evening With George Shearing & Mel Tormé | 1982
+L325-01 | Midnight Sun | Ella Fitzgerald | Ella in Rome: The Birthday Concert | 1958
+L325-02 | Midnight Sun | Lionel Hampton Big Band | En concert avec Europe 1: Olympia 1961-1966 | 1961
+L326-01 | Winter Wonderland | Wynton Marsalis Septet | A Carnegie Hall Christmas Concert | 1991
+L327-01 | Blue and Sentimental | Benny Goodman | The Benny Goodman Yale Archives, Volume 2: Live at Basin Street | 1955
+L328-01 | Will You Still Be Mine | The Oscar Peterson Trio | The Oscar Peterson Trio and the Gerry Mulligan Quartet at Newport | 1957
+L328-02 | Will You Still Be Mine | The Kenny Burrell Trio | A Night at the Vanguard | 1959
+L329-01 | Fascinating Rhythm | Sarah Vaughan | Live at Rosy’s | 1978
+L331-01 | When It’s Sleepy Time Down South | Louis Armstrong | The Essential Louis Armstrong | 1965
+L332-01 | Never Let Me Go | Keith Jarrett | Tokyo '96 | 1996
+L332-02 | Never Let Me Go | Carmen McRae | At The Great American Music Hall | 1976
+L333-01 | My Favorite Things | Brad Mehldau | 10 Years Solo Live | 2004
+L334-01 | Poinciana | Keith Jarrett | Whisper Not | 1999
+L334-02 | Poinciana | Glenn Miller featuring Major Glenn Miller’s American Band of the Allied Expeditionary Forces | The Missing Chapters, Volume Four: The Red Cavalry March | 1945
+L335-01 | Bewitched | Frank Sinatra | Live at the Meadowlands | 1986
+L336-01 | The Lady Is a Tramp | Frank Sinatra | The Main Event | 1974
+L337-01 | Isn’t It Romantic | The Ahmad Jamal Trio | Ahmad Jamal's Alhambra | 1961
+L337-02 | Isn’t It Romantic | Chet Baker Quartet | Boston 1954 | 1954
+L338-01 | ‘Deed I Do | Diana Krall | Live in Paris | 2001
+L339-01 | Can’t Help Lovin’ Dat Man | Louis Armstrong | The Essential Louis Armstrong | 1965
+L341-01 | Walkin’ | Freddie Hubbard | The Night of the Cookers: Live at Club La Marchal, Volume 1 | 1965
+L341-02 | Walkin’ | Lee Morgan | Monday Night at Birdland | 1958
+L342-01 | Muskrat Ramble | Louis Armstrong | Satchmo at Symphony Hall | 1947
+L342-02 | Muskrat Ramble | Charles Mingus | Music Written for Monterey 1965 Not Heard… Played in Its Entirety at UCLA | 1965
+L343-01 | Bags’ Groove | Miles Davis Sextet | Miles Davis All Stars feat. John Coltrane with Cannonball Adderley | 1959
+L343-02 | Bags’ Groove | Oscar Peterson | A Tribute to Oscar Peterson: Live at the Town Hall | 1996
+L344-01 | Too Marvelous for Words | Frank Sinatra | Sinatra and Sextet: Live in Paris | 1962
+L344-02 | Too Marvelous for Words | The Count Basie Orchestra featuring Joe Williams | A Night at Count Basie’s | 1956
+L345-02 | They Say It’s Wonderful | Sonny Rollins | Road Shows, Vol. 2 | 2010
+L346-01 | Epistrophy | Thelonious Monk | Live at Newport 1958 & 1963 | 1963
+L347-01 | Rhythm-A-Ning | Dexter Gordon | At Montreux | 1970
+L347-02 | Rhythm-A-Ning | McCoy Tyner | Lady From Caracas | 1991
+L349-01 | When Lights Are Low | John Coltrane | Evenings at the Village Gate | 1961
+L349-02 | When Lights Are Low | The Oscar Peterson Trio | A Night On The Town With The Oscar Peterson Trio | 1958
+L350-01 | Work Song | The Cannonball Adderley Sextet | The Cannonball Adderley Collection, Volume 7: Cannonball In Europe! | 1962
+L350-02 | Work Song | Nina Simone | At Newport, at The Village Gate, and Elsewhere… | 1963
+L352-01 | Fly Me to the Moon | Diana Krall | Live in Paris | 2001
+L352-02 | Fly Me to the Moon | Frank Sinatra | Sinatra At The Sands | 1966
+L353-01 | Where Are You | Dexter Gordon Quartet | I Want More | 1964
+L353-02 | Where Are You | Ahmad Jamal | Chicago Revisited | 1992
+L354-01 | Now’s the Time | Miles Davis | Miles Davis at Newport: 1955–1975: The Bootleg Series, Vol. 4 | 1955
+L354-02 | Now’s the Time | Charlie Parker | Charlie Parker at Storyville | 1953
+L355-01 | Ruby My Dear | Thelonious Monk | At Newport 1963 & 1965 | 1965
+L355-02 | Ruby My Dear | Kenny Burrell | Midnight at the Village Vanguard | 1993
+L356-01 | All of You | Bill Evans Trio featuring Scott LaFaro | Sunday at the Village Vanguard | 1961
+L356-02 | All of You | Tony Bennett | MTV Unplugged | 1994
+L357-01 | I’m Glad There Is You | Joe Pass | Joe Pass at the Montreux Jazz Festival 1975 | 1975
+L358-01 | Fine and Dandy | Coleman Hawkins | Supreme | 1966
+L359-01 | On the Alamo | Louis Armstrong | The Essential Louis Armstrong | 1965
+L359-02 | On the Alamo | The Dave Brubeck Quartet | At Storyville 1954 | 1954
+L360-01 | I Want a Little Girl | Count Basie Big Band | Live in Berlin 1963 | 1963
+L361-01 | It Had to Be You | Ray Charles | À l'Olympia | 2000
+L361-02 | It Had to Be You | Tony Bennett | MTV Unplugged | 1994
+L362-01 | Remember | Joshua Redman Quartet | Spirit of the Moment - Live at the Village Vanguard | 1995
+L362-02 | Remember | Lennie Tristano Quintet | Live at Birdland | 1949
+L363-01 | I’m Just a Lucky So and So | Duke Ellington | The Duke Ellington Carnegie Hall Concerts: January 1946 | 1946
+L363-02 | I’m Just a Lucky So and So | Tony Bennett | Tony Bennett at Carnegie Hall | 1962
+L366-01 | Broadway | The Kenny Burrell Trio | A Night at the Vanguard | 1959
+L367-01 | What a Difference a Day Made | LaVern Baker | Live in Hollywood 1991 | 1991
+L369-01 | Rockin’ in Rhythm | Duke Ellington | The Duke Ellington Carnegie Hall Concerts: January 1943 | 1943
+L369-02 | Rockin’ in Rhythm | Johnny Hodges | At Sportpalast, Berlin | 1961
+L370-01 | Without a Song | Tony Bennett | At Carnegie Hall: The Complete Concert | 1962
+L370-02 | Without a Song | Louis Armstrong | Satchmo Live in Berlin Friedrichstadtpalast: The Legendary Berlin Concert | 1965
+L371-01 | St. Thomas | Sonny Rollins | Sonny Rollins in Japan | 1973
+L371-02 | St. Thomas | Milt Jackson | At the Kosei Nenkin | 1976
+L372-01 | It’s You or No One | Dexter Gordon | Homecoming: Live at the Village Vanguard | 1976
+L372-02 | It’s You or No One | Ahmad Jamal Trio | Jamal at the Pershing, Vol. 2 | 1958
+L373-01 | What Am I Here For | The Oscar Peterson Trio | In Tokyo (Live at the Palace Hotel) | 1972
+L374-02 | You’re My Thrill | Diana Krall | Live in Rio | 2008
+L375-01 | You Can Depend on Me | Anita O’Day | Essential O’Day: Basin Street West 1964 | 1964
+L377-01 | Why Was I Born | Sonny Rollins Quintet | Without a Song - The 9/11 Concert | 2001
+L377-02 | Why Was I Born | Charlie Byrd | In Greenwich Village | 1960
+L378-01 | Keepin’ Out of Mischief Now | Barbra Streisand | Live at the Bon Soir | 1962
+L380-01 | Jazz Me Blues | Louis Armstrong | The Katanga Concert | 1962
+L380-02 | Jazz Me Blues | Woody Herman | Encore: Woody Herman – 1963 | 1963
+L381-01 | Soon | Oscar Peterson | Apr. 25th & 26, 1964 - Mar. 20th, 1965 Théâtre Des Champs-Elysées / Mar. 29th, 1966 - Pleyel | 1964
+L383-01 | Hot House | Charlie Parker | The Greatest Jazz Concert Ever | 1953
+L384-01 | Hallelujah | Charlie Parker | Jazz at Massey Hall | 1953
+L386-01 | I Wished on the Moon | Billie Holiday | Compact Jazz: Billie Holiday Live | 1958
+L386-02 | I Wished on the Moon | Eddie "Lockjaw" Davis | Montreux '77 | 1977
+L387-01 | All or Nothing At All | Frank Sinatra | Sinatra in Japan - Concert April 26 1985 - Budokan, Tokyo | 1985
+L387-02 | All or Nothing At All | George Shearing | Live At The Forum, Bath 1992 | 1992
+L388-01 | Crazy He Calls Me | Dinah Washington | Dinah Jams | 1954
+L390-01 | From This Moment On | Count Basie featuring Eddie “Cleanhead” Vinson | Paris Jazz Concert, Salle Pleyel, 17 Avril 1972 | 1972
+L392-01 | The End of a Love Affair | Dexter Gordon | Live at Carnegie Hall | 1978
+L393-01 | You’re My Everything | Gene Harris | Live at Town Hall, N.Y.C. | 1989
+L393-02 | You’re My Everything | The Ray Brown Trio | Live at Scullers | 1996
+L394-01 | Bernie’s Tune | Ella Fitzgerald | Ella at Zardi’s | 1956
+L394-02 | Bernie’s Tune | Erroll Garner | The Complete Concert by the Sea | 1955
+L395-01 | You’ve Changed | Ella Fitzgerald | A Perfect Match: Ella and Basie | 1979
+L395-02 | You’ve Changed | Keith Jarrett | The Out-of-Towners | 2001
+L396-02 | The Masquerade Is Over | Keith Jarrett | After the Fall | 1998
+L398-02 | A Flower Is a Lovesome Thing | Jimmy Heath Big Band | Togetherness: Live at the Blue Note | 2011
+L400-01 | Watch What Happens | Ella Fitzgerald | Sunshine of Your Love | 1968
+L400-02 | Watch What Happens | Sarah Vaughan | The Complete Sarah Vaughan Live in Japan | 1973
+L402-01 | Solar | Lee Konitz | Live At Birdland | 2009
+L402-02 | Solar | Miles Davis Quintet | In Concert Live at the Olympia, Paris 1957 | 1957
+L403-01 | Greensleeves | John Coltrane | “Live” at the Village Vanguard 11‐03 & 05‐1961 | 1961
+L403-02 | Greensleeves | Ray Bryant | Alone at Montreux | 1972
+L404-01 | White Christmas | Charlie Parker | Bird at the Roost, the Savoy Years: The Complete Royal Roost Performances, Volume One | 1948
+L405-01 | Some of These Days | Lee Konitz | From Newport to Nice | 1958
+L406-02 | My Blue Heaven | Frank Sinatra | Royal Festival Hall | 1962
+L407-01 | Coquette | Louis Armstrong | Louis Armstrong Live in Europe | 1952
+L409-01 | Trouble in Mind | Aretha Franklin | 1 heure avec Aretha Franklin | 1965
+L409-02 | Trouble in Mind | The Cannonball Adderley Sextet | The Cannonball Adderley Collection, Volume 7: Cannonball In Europe! | 1962
+L410-01 | Get Out of Town | Carmen McRae | Ronnie Scott's Presents Carmen McRae 'Live' | 1977
+L410-02 | Get Out of Town | Anita O’Day | Essential O’Day: Basin Street West 1964 | 1964
+L412-01 | Raincheck | Kenny Burrell | Be Yourself: Live at Dizzy’s Club Coca‐Cola | 2008
+L413-01 | Farewell Blues | Glenn Miller featuring Major Glenn Miller’s American Band of the Allied Expeditionary Forces | The Missing Chapters, Volume Four: The Red Cavalry March | 1945
+L413-02 | Farewell Blues | Miles Davis |  | 1949
+L414-01 | I Hear Music | The Oscar Peterson Trio | In Tokyo (Live at the Palace Hotel) | 1972
+L415-01 | I Ain’t Got Nobody | The Count Basie Trio | Swing Concert: Carnegie Hall Concerts 1938/39 | 1938
+L416-01 | This Time the Dream’s on Me | Ella Fitzgerald | Live in Paris: Ella Fitzgerald 1957–1962 | 1961
+L417-01 | Santa Claus Is Coming to Town | Keith Jarrett | After the Fall | 1998
+L418-02 | Nica’s Dream | Cal Tjader | Cal Tjader Plugs In | 1969
+L419-01 | Who Cares? | Tony Bennett | Tony Bennett Celebrates 90 | 2016
+L419-02 | Who Cares? | Kenny Dorham | 'Round about midnight at the cafe Bohemia | 1956
+L421-02 | Shiny Stockings | Ella Fitzgerald | Ella at Juan-Les-Pins | 1964
+L422-01 | Baubles, Bangles and Beads | Sarah Vaughan | Sassy Swings the Tivoli | 1963
+L423-01 | Cry Me a River | Ella Fitzgerald | Ella at Zardi’s | 1956
+L423-02 | Cry Me a River | Barbra Streisand | Timeless: Live in Concert | 1999
+L424-01 | Stablemates | Miles Davis Quintet | The Unissued Café Bohemia Broadcasts | 1956
+L424-02 | Stablemates | Stan Getz | People Time | 1991
+L425-01 | Travelin’ Light | Billie Holiday | Compact Jazz: Billie Holiday Live | 1946
+L425-02 | Travelin’ Light | Carmen McRae | Alive | 1965
+L426-02 | Blue in Green | Pat Martino | Live at Yoshi's | 2001
+L427-01 | A Fine Romance | Ella Fitzgerald | Ella at Zardi’s | 1956
+L427-02 | A Fine Romance | Marian McPartland | Live at Maybeck Recital Hall, Volume Nine | 1991
+L428-01 | I’ll Never Smile Again | The Dave Brubeck Quartet | Jazz at the College of the Pacific | 1953
+L428-02 | I’ll Never Smile Again | Frank Sinatra | Sinatra: New York | 1955
+L431-02 | Why Do I Love You? | Dave Brubeck | At Wilshire-Ebell | 1953
+L432-01 | Black and Blue | Louis Armstrong | Carnegie Hall Concert 1947 | 1947
+L432-02 | Black and Blue | The Dave Brubeck Quartet | Concord on a Summer Night | 1982
+L433-01 | 52nd Street Theme | Miles Davis Quintet | Quintet and Sextet | 1948
+L433-02 | 52nd Street Theme | Charlie Parker | Bird at the Roost, the Savoy Years: The Complete Royal Roost Performances, Volume One | 1948
+L434-01 | Out of This World | John Coltrane | Live in Seattle | 1965
+L434-02 | Out of This World | Gerry Mulligan | Olympia 19 Novembre 1960, Part 1 | 1960
+L435-02 | So What | Dexter Gordon | Heartaches: Live Montmatre Jazzhouse 1965 | 1965
+L437-01 | Rockin’ Chair | Louis Armstrong | New York Town Hall | 1947
+L437-02 | Rockin’ Chair | Ray Bryant | Alone at Montreux | 1972
+L438-01 | Frenesi | Gerry Mulligan Quartet | At Storyville | 1956
+L438-02 | Frenesi | Chet Baker Quartet | My Old Flame (Chet Baker Quartet Live - Volume 3) | 1954
+L439-01 | Something to Live For | Ella Fitzgerald | Côte d’Azur Concerts on Verve | 1966
+L439-02 | Something to Live For | Duke Ellington | The Stockholm Concert, 1966 | 1966
+L440-01 | Be-Bop | Charlie Parker | Bird at the Roost, the Savoy Years: The Complete Royal Roost Performances, Volume One | 1949
+L441-01 | Chloe | Duke Ellington | Fargo, North Dakota, November 7, 1940 | 1940
+L442-01 | Dream | Sarah Vaughan | Sarah Vaughan at Mister Kelly’s | 1957
+L444-01 | Teach Me Tonight | Ella Fitzgerald | Ella Fitzgerald at the Montreux Jazz Festival 1975 | 1975
+L444-02 | Teach Me Tonight | Sarah Vaughan | Linger Awhile: Live at Newport and More | 1978
+L445-01 | The Night We Called It a Day | The Oscar Peterson Trio | The Trio: Live From Chicago | 1961
+L445-02 | The Night We Called It a Day | Keith Jarrett | Solo Tribute: The 100th Performance in Japan (1987) | 1987
+L446-02 | They Didn’t Believe Me | The Bobby Timmons Trio | In Person: Recorded "Live" at the Village Vanguard | 1961
+L447-01 | The Breeze and I | Eddie "Lockjaw" Davis | Montreux '77 | 1977
+L447-02 | The Breeze and I | The Ahmad Jamal Trio | Ahmad Jamal's Alhambra | 1961
+L448-01 | Air Mail Special | Ella Fitzgerald | Ella Fitzgerald, Billie Holiday, and Carmen McRae at Newport | 1957
+L448-02 | Air Mail Special | Teddy Wilson Trio | At Newport | 1957
+L449-01 | You Are Too Beautiful | Junior Mance | At The Village Vanguard | 1961
+L450-01 | How About You | The Oscar Peterson Trio | At the Stratford Shakespearean Festival | 1956
+L450-02 | How About You | Bill Evans | Live at the Half Note | 1959
+L452-01 | Don’t You Know I Care? | Duke Ellington | Eastbourne Performance | 1973
+L452-02 | Don’t You Know I Care? | Kenny Burrell | Live at the Village Vanguard | 1978
+L453-02 | I’ll Be Seeing You | Glenn Miller featuring Major Glenn Miller’s American Band of the Allied Expeditionary Forces | The Missing Chapters, Volume Four: The Red Cavalry March | 1945
+L454-02 | Who’s Sorry Now? | Harry James Orchestra |  | 1946
+L455-01 | I Could Write a Book | Dinah Washington | Dinah Washington And Her Trio Live at Birdland 1962 | 1961
+L455-02 | I Could Write a Book | Sonny Rollins | Our Man in Jazz | 1962
+L456-01 | For Heaven’s Sake | Keith Jarrett | At the Blue Note: The Complete Recordings | 1994
+L456-02 | For Heaven’s Sake | Bill Evans | Live at Ronnie Scotts | 1968
+L459-01 | All Too Soon | Duke Ellington | Ella & Duke at the Côte d'Azur | 1966
+L460-02 | Fools Rush In | Billy Eckstine | No Cover, No Minimum | 1960
+L461-01 | Just A-Sittin’ and A-Rockin’ | The Kenny Burrell Trio | A Night at the Vanguard | 1959
+L462-01 | Ornithology | Charlie Parker | Charlie Parker at Storyville | 1953
+L462-02 | Ornithology | The Bud Powell Trio | Birdland 1953 | 1953
+L463-01 | Beale Street Blues | Duke Ellington | The Great Chicago Concerts | 1946
+L465-01 | I’ve Never Been in Love Before | Cal Tjader Quartet | Jazz at the Blackhawk | 1957
+L465-02 | I’ve Never Been in Love Before | Ahmad Jamal | Live at Bubba's | 1980
+L466-01 | If I Were a Bell | Miles Davis | In Person – Saturday Night at the Blackhawk, San Francisco, Complete, Volume II | 1961
+L466-02 | If I Were a Bell | Oscar Peterson | Montreux '77: Oscar Peterson Jam | 1977
+L467-01 | Our Delight | Eddie “Lockjaw” Davis | Live at Minton's | 1961
+L467-02 | Our Delight | Ahmad Jamal Trio | Portfolio of Ahmad Jamal | 1958
+L468-01 | See See Rider | Elvis Presley | Aloha From Hawaii via Satellite | 1973
+L468-02 | See See Rider | Horace Parlan | Swing Low, Live in Zurich | 1991
+L469-01 | Russian Lullaby | Ella Fitzgerald | Ella at the Hollywood Bowl: The Irving Berlin Songbook | 1958
+L469-02 | Russian Lullaby | Cab Calloway | Legendary Radio Broadcasts | 1945
+L470-01 | The Good Life | Oscar Peterson | The Good Life | 1973
+L470-02 | The Good Life | Ahmad Jamal | Live at Bubba's | 1980
+L471-01 | The Folks Who Live on the Hill | Brad Mehldau Trio | Progression: Art of the Trio, Volume 5 | 2000
+L471-02 | The Folks Who Live on the Hill | Carmen McRae | At The Great American Music Hall | 1976
+L472-01 | My Man | Ella Fitzgerald | Montreux ’77 | 1977
+L472-02 | My Man | Louis Armstrong | Satchmo Live in Berlin Friedrichstadtpalast: The Legendary Berlin Concert, Part II | 1965
+L474-01 | The Touch of Your Lips | The Oscar Peterson Trio | At Baker’s Keyboard Lounge: The Complete Recordings | 1960
+L474-02 | The Touch of Your Lips | Chet Baker Quartet Featuring Karl Ratzer | Conception | 1980
+L475-01 | Ask Me Now | Joe Henderson | The State of the Tenor, Volume 1 | 1985
+L477-01 | Soul Eyes | Stan Getz | People Time | 1991
+L477-02 | Soul Eyes | Kenny Burrell | Guiding Spirit | 1989
+L478-01 | Swing Low, Sweet Chariot | Sonny Rollins | The Cutting Edge | 1974
+L478-02 | Swing Low, Sweet Chariot | Glenn Miller featuring Major Glenn Miller’s American Band of the Allied Expeditionary Forces | The Missing Chapters, Volume Four: The Red Cavalry March | 1945
+L479-01 | The Girl from Ipanema | Ella Fitzgerald | Ella Fitzgerald at the Montreux Jazz Festival 1975 | 1975
+L480-01 | Let’s Fall in Love | Diana Krall | Live in Paris | 2001
+L481-01 | My Man’s Gone Now | Miles Davis | We Want Miles | 1981
+L481-02 | My Man’s Gone Now | Sarah Vaughan | Gershwin Live! | 1982
+L484-02 | Misterioso | J.J. Johnson | Standards: Live at the Village Vanguard | 1988
+L485-02 | When the Sun Comes Out | Cal Tjader Quartet | Jazz at the Blackhawk | 1957
+L486-02 | Am I Blue | Carmen McRae | The Carmen McRae-Betty Carter Duets | 1987
+L487-01 | I’ve Got a Crush on You | Frank Sinatra | Sinatra at the Sands | 1966
+L488-01 | Parker’s Mood | Kenny Burrell | Midnight at the Village Vanguard | 1993
+L489-01 | Manhattan | John Pizzarelli Trio | Live at Birdland | 2002
+L490-02 | Manteca | Cal Tjader | Best of Cal Tjader: Live at the Monterey Jazz Festival, 1958-1980 | 1972
+L491-01 | If Dreams Come True | Benny Goodman | The Famous 1938 Carnegie Hall Jazz Concert | 1938
+L494-01 | Pannonica | Barry Harris | Live From Soundscape Series: Interpretations of Monk | 1981
+L494-02 | Pannonica | Steve Lacy | School Days - A 1963 Live Session Released for the First Time | 1963
+L495-01 | In Walked Bud | Art Blakey | Keystone 3 | 1982
+L495-02 | In Walked Bud | Eddie “Lockjaw” Davis | Live at Minton's | 1961
+L497-02 | Evidence | Art Blakey | Au Club St Germain 1958 | 1958
+L499-01 | Bye Bye Blues | Oscar Peterson | Montreux '77: Oscar Peterson Jam | 1977
+L501-01 | Birth of the Blues | Gerry Mulligan Quartet | At Storyville | 1956
+L502-01 | Main Stem | Kenny Burrell Quartet | Guiding Spirit | 1989
+L503-01 | Day In, Day Out | Sarah Vaughan | Sassy Swings the Tivoli | 1963
+L503-02 | Day In, Day Out | Frank Sinatra | Royal Festival Hall | 1962
+L504-01 | Nuages | Oscar Peterson | Skol | 1979
+L504-02 | Nuages | Joe Pass | Joe Pass at the Montreux Jazz Festival 1975 | 1975
+L505-01 | Sometimes I feel Like a Motherless Child | Maynard Ferguson | Newport Suite | 1960
+L505-02 | Sometimes I feel Like a Motherless Child | Ray Bryant | Montreux ’77 | 1977
+L506-01 | Emily | Bill Evans Trio | Turn Out the Stars: The Final Village Vanguard Sessions | 1980
+L507-01 | Everybody Loves My Baby | Glenn Miller featuring Major Glenn Miller’s American Band of the Allied Expeditionary Forces | The Missing Chapters, Volume Four: The Red Cavalry March | 1945
+L508-01 | People | Oscar Peterson | Montreux '77: Oscar Peterson and the Bassists | 1977
+L508-02 | People | Barbra Streisand | One Voice | 1986
+L509-01 | All Through the Night | Glenn Miller featuring The Band of the Army Air Forces Training Command Under the Direction of Captain Glenn Miller | The Missing Chapters, Volume Six: Blue Champagne | 1944
+L509-02 | All Through the Night | Shirley Horn | I Love You, Paris | 1992
+L511-01 | Joy Spring | The George Shearing Quintet | Back to Birdland | 2000
+L514-01 | Frankie and Johnny | Duke Ellington | The Duke Ellington Carnegie Hall Concerts: December 1944 | 1944
+L515-01 | I’m Gonna Sit Right Down and Write Myself a Letter | Sarah Vaughan | Sarah Vaughan at Mister Kelly’s | 1957
+L515-02 | I’m Gonna Sit Right Down and Write Myself a Letter | Fats Waller | Legendary Radio Broadcasts | 1936
+L517-01 | When Sunny Gets Blue | Donald Byrd | At the Half Note Cafe, Volumes 1 & 2 | 1960
+L517-02 | When Sunny Gets Blue | Mel Tormé | A Vintage Year | 1987
+L518-01 | There’s No You | Duke Ellington | The Treasury Shows, Volume 8 | 1945
+L526-02 | Last Night When We Were Young | Bill Charlap Trio | Live at the Village Vanguard | 2003
+L527-01 | It’s Easy to Remember | Louis Armstrong | Jazz in Paris: The Best Live Concert, Volume 2 | 1965
+L528-01 | I Gotta Right to Sing the Blues | Oscar Peterson | Oscar Peterson et Joe Pass à la Salle Pleyel | 1975
+L528-02 | I Gotta Right to Sing the Blues | Judy Garland | Live at Carnegie Hall April 23 1961 | 1961
+L529-01 | Bouncin’ with Bud | Keith Jarrett | After the Fall | 1998
+L530-01 | The Lamp Is Low | Sarah Vaughan | Live at the 1971 Monterey Jazz Festival | 1971
+L530-02 | The Lamp Is Low | The Oscar Peterson Trio | Ljubljana, 1964 | 1964
+L531-01 | I’ll Get By | Johnny Hodges | At Sportpalast, Berlin | 1961
+L531-02 | I’ll Get By | Woody Herman | Woody Herman (and the Herd) at Carnegie Hall 1946 | 1946
+L532-01 | Afternoon in Paris | Kenny Burrell | Live at the Village Vanguard | 1959
+L533-01 | One Note Samba | Ella Fitzgerald | Montreux ’77 | 1977
+L533-02 | One Note Samba | Dizzy Gillespie | En Concert Avec Europe 1 - Olympia 24 Novembre • 1965 | 1965
+L534-01 | What a Little Moonlight Can Do | Nina Simone | The Montreux Years | 1990
+L534-02 | What a Little Moonlight Can Do | Ella Fitzgerald | In Concert | 1957
+L535-01 | Goin’ to Chicago Blues | Joe Williams | A Swingin' Night at Birdland | 1962
+L537-01 | Four | Sonny Rollins | A Night At The "Village Vanguard" Volume 3 | 1957
+L537-02 | Four | Chet Baker | Four: Chet Baker in Tokyo | 1987
+L539-01 | Bess, You Is My Woman Now | Cal Tjader Quintet | Concert By The Sea, Volume 2 | 1959
+L541-02 | Chicago | Frank Sinatra | The Best of the Rat Pack | 1962
+L543-01 | Blues in the Closet | Stan Getz | At The Opera House | 1957
+L543-02 | Blues in the Closet | Bud Powell | Hawk in Germany | 1960
+L544-01 | Sister Sadie | The Gil Evans Orchestra | 1976 - 2005: 30 Years North Sea Jazz Festival | 1960
+L545-01 | Alfie | Ella Fitzgerald | The Moment of Truth: Ella at The Coliseum | 1967
+L545-02 | Alfie | Sonny Rollins | Sonny Rollins in Japan | 1973
+L546-02 | Warm Valley | Stan Getz | Soul Eyes | 1989
+L548-02 | Blue ’N’ Boogie | Art Blakey | Live at the 1972 Monterey Jazz Festival | 1972
+L549-01 | Cabin in the Sky | ‘Rahsaan’ Roland Kirk | In Europe 1962-1967 | 1962
+L551-01 | Then I’ll Be Tired of You | Cal Tjader Quintet | Concert on the Campus | 1960
+L551-02 | Then I’ll Be Tired of You | Keith Jarrett | Solo Tribute: The 100th Performance in Japan (1987) | 1987
+L552-01 | How Insensitive | Ahmad Jamal | At the Top: Poinciana Revisited | 1968
+L553-01 | I Love Paris | Frank Sinatra | Sinatra and Sextet: Live in Paris | 1962
+L553-02 | I Love Paris | Coleman Hawkins | The Hawk in Paris | 1956
+L555-01 | You Better Go Now | Billie Holiday | Compact Jazz: Billie Holiday Live | 1947
+L555-02 | You Better Go Now | Carmen McRae | "Live" & Wailing | 1966
+L556-01 | Struttin’ with Some Barbecue | Louis Armstrong | Louis Armstrong at Town Hall: “The Complete Town Hall Concert” 17 May 1947 | 1947
+L557-01 | Blue Bossa | George Benson | San Francisco 1972 | 1973
+L557-02 | Blue Bossa | The Joe Henderson Quintet | At the Lighthouse - "If You're Not Part of the Solution, You're Part of the Problem" | 1970
+L561-01 | Young and Foolish | Brad Mehldau Trio | The Art of the Trio, Volume 2: Live at the Village Vanguard | 1997
+L562-01 | Seven Come Eleven | Benny Goodman | Live at Carnegie Hall: 40th Anniversary Concert | 1978
+L563-01 | Canadian Sunset | The Count Basie Orchestra featuring Joe Williams | A Night at Count Basie’s | 1956
+L565-01 | Moanin’ | Art Blakey’s Jazz Messengers | Olympia Concert | 1958
+L565-02 | Moanin’ | Charles Mingus | Live in Europe 1975 | 1959
+L566-01 | Drop Me off in Harlem | The George Shearing Quintet | Back to Birdland | 2000
+L567-01 | Love You Madly | The Oscar Peterson Trio | At the Stratford Shakespearean Festival | 1956
+L567-02 | Love You Madly | Ella Fitzgerald | Sunshine of Your Love | 1968
+L568-01 | You Rascal You | Louis Armstrong | Carnegie Hall Concert 1947 | 1947
+L570-01 | All the Way | Frank Sinatra | Frank Sinatra - Live in Australia With the Red Norvo Quintet (1959) | 1959
+L570-02 | All the Way | Harry Connick | In Concert on Broadway | 2010
+L571-01 | That’s a Plenty | Louis Armstrong | Satchmo at Pasadena | 1951
+L571-02 | That’s a Plenty | Benny Goodman | Live at Carnegie Hall: 40th Anniversary Concert | 1978
+L572-02 | Detour Ahead | Sarah Vaughan | After Hours at the London House | 1958
+L573-01 | Dedicated to You | Keith Jarrett | Standards in Norway | 1989
+L575-01 | A-Tisket, A-Tasket | Ella Fitzgerald | Newport Jazz Festival Live at Carnegie Hall, July 5, 1973 | 1973
+L575-02 | A-Tisket, A-Tasket | Sarah Vaughan | Live at Rosy’s | 1978
+L578-01 | Alexander’s Ragtime Band | Ella Fitzgerald | Ella at the Hollywood Bowl: The Irving Berlin Songbook | 1958
+L578-02 | Alexander’s Ragtime Band | Ray Charles |  | 1966
+L579-02 | Everything I Have Is Yours | Betty Carter | The Audience With Betty Carter | 1979
+L580-02 | Penthouse Serenade | Gene Harris | Maybeck Recital Hall Series, Volume Twenty-Three | 1992
+L581-01 | Lulu’s Back in Town | Oscar Peterson | Exclusively for My Friends, Volume 4: My Favorite Instrument | 1968
+L581-02 | Lulu’s Back in Town | Thelonious Monk | Monk in Paris: Live at the Olympia | 1966
+L584-01 | My Heart Belongs to Daddy | Ella Fitzgerald | Mack the Knife: Ella in Berlin | 1960
+L585-01 | Cocktails for Two | Louis Armstrong | The Essential Louis Armstrong | 1965
+L585-02 | Cocktails for Two | Coleman Hawkins | At The Opera House | 1957
+L587-01 | My Little Suede Shoes | Chet Baker Quartet | My Old Flame (Chet Baker Quartet Live - Volume 3) | 1954
+L588-01 | Christopher Columbus | Dizzy Gillespie | Digital at Montreux, 1980 | 1980
+L589-01 | Dear Old Southland | Louis Armstrong | Louis Armstrong at Town Hall: “The Complete Town Hall Concert” 17 May 1947 | 1947
+L591-01 | Maria | Sarah Vaughan | Sarah’s Blues | 1963
+L591-02 | Maria | The Maynard Ferguson Big Band | Live in Italy | 1969
+L592-02 | Beautiful Love | Joe Pass | Virtuoso Live! | 1990
+L595-01 | Dearly Beloved | Sonny Rollins | Our Man in Jazz | 1962
+L596-01 | You Must Believe in Spring | Bill Evans | Solo Piano at Carnegie Hall 1973-78 | 1978
+L597-01 | 9:20 Special | Cab Calloway | Cruisin’ With Cab | 1945
+L597-02 | 9:20 Special | Junior Mance | At The Village Vanguard | 1961
+L598-02 | The Song Is Ended | Ella Fitzgerald | Ella at the Hollywood Bowl: The Irving Berlin Songbook | 1958
+L599-02 | The Preacher | Woody Herman | Woody’s Winners | 1965
+L600-01 | Red Sails in the Sunset | Fats Domino | Live in Europe | 1977
+L600-02 | Red Sails in the Sunset | The Beatles | Live! at the Star-Club In Hamburg, Germany; 1962 | 1962
+L601-01 | Shaw Nuff | Charlie Parker | Complete Live at Birdland | 1950
+L601-02 | Shaw Nuff | Bud Powell | Hawk in Germany | 1960
+L602-02 | Blueberry Hill | Louis Armstrong | Live at the 1958 Monterey Jazz Festival | 1958
+L603-01 | Birk’s Works | Dizzy Gillespie Septet | The Legendary Masters Unissued or Rare 1951-65 | 1951
+L604-01 | Love Dance | Carmen McRae | The Carmen McRae-Betty Carter Duets | 1987
+L605-01 | The Peacocks | Bill Evans | Getting Sentimental: Live at the Village Vanguard | 1978
+L605-02 | The Peacocks | Stan Getz | But Beautiful | 1974
+L606-02 | Sunny | James Brown | Live At The Olympia Paris 1971 [Complete Edition] | 1971
+L608-01 | The Summer Knows | Bill Evans | Montreux III | 1975
+L609-01 | Watermelon Man | Miles Davis | The Lost Concert | 1991
+L609-02 | Watermelon Man | Herbie Hancock | Flood | 1975
+L610-02 | Goodbye Pork Pie Hat | Gil Evans | Live at Sweet Basil | 1984
+L611-01 | Girl Talk | Shirley Scott | Queen Talk: Live at the Left Bank | 1972
+L612-01 | Cherry | Big Maybelle |  | 1958
+L612-02 | Cherry | Milt Jackson | Centerpiece: At the Kosei Nenkin, Volume 2 | 1976
+L614-01 | Tin Roof Blues | Louis Armstrong | Louis Armstrong Live in Europe | 1952
+L614-02 | Tin Roof Blues | Earl Hines | Live Broadcasts From the Hangover Club | 1954
+L615-02 | Tico Tico | Stan Kenton | Live at Redlands University | 1970
+L616-01 | Let’s Face the Music and Dance | Ella Fitzgerald | Ella at the Hollywood Bowl: The Irving Berlin Songbook | 1958
+L618-01 | Footprints | Miles Davis | Miles Davis at Newport: 1955–1975: The Bootleg Series, Vol. 4 | 1967
+L619-01 | Yesterday | Benny Goodman | Live at Carnegie Hall: 40th Anniversary Concert | 1978
+L619-02 | Yesterday | Elvis Presley | On Stage | 1969
+L620-01 | Too Late Now | Ahmad Jamal Trio | Jamal at the Pershing, Vol. 2 | 1958
+L621-01 | ’Tis Autumn | Carmen McRae | Live at Midem | 1979
+L622-01 | Nancy | Frank Sinatra | The Best of the Rat Pack | 1962
+L622-02 | Nancy | The Paul Desmond Quartet | Live | 1975
+L623-01 | Tin Tin Deo | Dizzy Gillespie | En Concert Avec Europe 1 - Olympia 24 Novembre • 1965 | 1965
+L623-02 | Tin Tin Deo | Tommy Flanagan | Sunset and the Mockingbird | 1997
+L624-01 | Sing, Sing, Sing | Benny Goodman | Carnegie Hall, January 16th, 1938: The Complete Concert | 1938
+L624-02 | Sing, Sing, Sing | Gene Krupa | Gene Krupa Live at the New School | 1973
+L625-01 | I Mean You | Dizzy Gillespie | Unissued in Europe 1971 (Live in Warsaw, Böblingen & Milan) | 1971
+L625-02 | I Mean You | Kenny Burrell | From Vanguard With Love | 1993
+L628-01 | Killer Joe | Milt Jackson | At the Kosei Nenkin | 1976
+L630-01 | On a Slow Boat to China | Ella Fitzgerald | The 1961 Amsterdam Concert | 1961
+L630-02 | On a Slow Boat to China | Charlie Parker | Bird at the Roost, the Savoy Years: The Complete Royal Roost Performances, Volume One | 1949
+L631-01 | Some Other Spring | Ella Fitzgerald | A Perfect Match: Ella and Basie | 1979
+L631-02 | Some Other Spring | The Charlie Byrd Trio | In Greenwich Village | 1963
+L633-01 | Nardis | Chet Baker | The Legacy, Volume 2: I Remember You | 1985
+L633-02 | Nardis | The Michel Petrucciani Trio | Live at the Village Vanguard | 1984
+L634-02 | Please Don’t Talk About Me When I’m Gone | Ella Fitzgerald | A Perfect Match: Ella and Basie | 1979
+L635-01 | Wonder Why | Bill Evans Trio | At Shelly’s Manne‐Hole, Hollywood, California | 1963
+L636-01 | I’m Thru with Love | Nat King Cole Trio | Live at the Circle Room & More | 1946
+L639-01 | Say It Isn’t So | Sarah Vaughan | Sassy Swings the Tivoli | 1963
+L640-02 | You’re Blase | The Ahmad Jamal Trio | The Complete 1961 Alhambra Performances | 1961
+L641-01 | On the Trail | Dizzy Gillespie | Live at the Village Vanguard | 1967
+L641-02 | On the Trail | Wynton Kelly Trio | Complete Recordings | 1968
+L642-01 | Baia | Ahmad Jamal | Live at Bubba's | 1980
+L643-01 | Lazy Afternoon | Tony Bennett | Tony Bennett at Carnegie Hall | 1962
+L643-02 | Lazy Afternoon | Barbra Streisand | The Concert | 1994
+L646-01 | The Second Time Around | Frank Sinatra | Sinatra and Sextet: Live in Paris | 1962
+L647-01 | Trinkle Tinkle | Thelonious Monk Quartet | Live at the Five Spot Discovery! | 1958
+L647-02 | Trinkle Tinkle | Joshua Redman | Trios Live | 2009
+L649-01 | Danny Boy | Bill Evans Trio | Time Remembered | 1962
+L649-02 | Danny Boy | Ben Webster | 1953: An Exceptional Encounter | 1953
+L652-01 | Tune Up | Miles Davis Quintet | The Legendary Masters Unissued or Rare 1951-65 | 1956
+L654-02 | Jordu | Oscar Peterson | Apr. 25th & 26, 1964 - Mar. 20th, 1965 Théâtre Des Champs-Elysées / Mar. 29th, 1966 - Pleyel | 1964
+L656-01 | Take Five | The Dave Brubeck Quartet | The Dave Brubeck Quartet at Carnegie Hall | 1963
+L657-01 | Nobody Else but Me | Sonny Rollins | Don’t Stop the Carnival | 1978
+L657-02 | Nobody Else but Me | Brad Mehldau Trio | The Art of the Trio, Volume 1 | 1996
+L658-01 | Ja-Da | Count Basie Big Band | Live in Japan '78 | 1978
+L659-01 | No More | Carmen McRae | Woman Talk: Live at the Village Gate | 1965
+L660-02 | You Turned the Tables on Me | Anita O’Day | At Vine St. Live | 1991
+L661-01 | I Get Along Without You Very Well | Diana Krall | Live in Paris | 2001
+L661-02 | I Get Along Without You Very Well | Frank Sinatra | Standing Room Only | 1974
+L663-01 | Try a Little Tenderness | Carmen McRae | As Time Goes By: Carmen McRae Alone Live at the Dug | 1973
+L664-02 | Sonny Boy | Al Jolson | Body & Soul | 1965
+L665-01 | The Lady’s in Love with You | Ella Fitzgerald | Twelve Nights in Hollywood | 1962
+L665-02 | The Lady’s in Love with You | Tony Bennett | Tony Bennett Celebrates 90: The Deluxe Edition | 2016
+L666-01 | Linger Awhile | Sarah Vaughan | Linger Awhile: Live at Newport and More | 1978
+L668-01 | Humoresque | Duke Ellington | Carnegie Hall, November 13, 1948 | 1948
+L668-02 | Humoresque | Art Tatum | Gene Norman Presents an Art Tatum Concert | 1949
+L669-01 | Wolverine Blues | Charles Mingus | Epitaph | 1989
+L670-01 | Prisoner of Love | James Brown | Live at the Apollo | 1967
+L670-02 | Prisoner of Love | Perry Como | In Person at The International Hotel, Las Vegas | 1970
+L671-01 | Dancing on the Ceiling | Charlie Parker | Charlie Parker at Storyville | 1953
+L674-01 | Gloomy Sunday | Woody Herman | Live at the Peacock Lane 1958 | 1958
+L679-01 | Tickle Toe | Nat King Cole | Live in Paris: Nat King Cole & The Quincy Jones Big Band, 19 avril 1960 | 1960
+L680-01 | Little White Lies | Ella Fitzgerald | Twelve Nights in Hollywood, Vols. 1 & 2 | 1961
+L681-01 | Strange Fruit | Billie Holiday | Billie Holiday at Jazz at the Philharmonic | 1945
+L682-01 | Lazy River | Louis Armstrong | Carnegie Hall Concert 1947 | 1947
+L683-01 | Once I Loved | Vince Guaraldi Quartet | An Afternoon With the Vince Guaraldi Quartet | 1967
+L684-01 | Moon River | Count Basie Big Band | Live in Berlin 1963 | 1963
+L684-02 | Moon River | Brad Mehldau Trio | The Art of the Trio, Volume 2: Live at the Village Vanguard | 1997
+L685-01 | Meditation | Stan Getz | Getz/Gilberto #2 | 1964
+L686-01 | I’m Crazy ’Bout My Baby | Fats Waller | Legendary Radio Broadcasts | 1936
+L687-01 | Do You Know What It Means to Miss New Orleans | Louis Armstrong | Louis Armstrong at Town Hall: “The Complete Town Hall Concert” 17 May 1947 | 1947
+L688-01 | Lost in the Stars | Tony Bennett | Tony Bennett at Carnegie Hall | 1962
+L691-01 | Doxy | Sonny Rollins | Our Man in Jazz | 1962
+L691-02 | Doxy | Dexter Gordon | The Montmartre Collection Vol. 1 | 1967
+L692-01 | Stuffy | Bud Powell | Hawk in Germany | 1960
+L692-02 | Stuffy | Coleman Hawkins | At The Opera House | 1957
+L694-01 | Dindi | Carmen McRae | At The Great American Music Hall | 1976
+L694-02 | Dindi | Antonio Carlos Jobim | Rio Revisited | 1987
+L695-01 | Day by Day | Ella Fitzgerald | Montreux ’77 | 1977
+L696-02 | Tuxedo Junction | Jimmy Smith | The Boss | 1968
+L697-01 | Please Be Kind | Frank Sinatra | Live & Cool | 1963
+L697-02 | Please Be Kind | Carmen McRae | As Time Goes By: Carmen McRae Alone Live at the Dug | 1973
+L698-01 | The Look of Love | Diana Krall | Live in Paris | 2001
+L699-01 | Moose the Mooche | The Bud Powell Trio | Birdland 1953 | 1953
+L699-02 | Moose the Mooche | Barry Harris | Barry Harris at The Jazz Workshop | 1960
+L701-01 | A Sleepin’ Bee | Bill Evans | At the Montreux Jazz Festival | 1968
+L701-02 | A Sleepin’ Bee | Tony Bennett | At Carnegie Hall: The Complete Concert | 1962
+L704-01 | The Party’s Over | The Ahmad Jamal Trio | Ahmad Jamal's Alhambra | 1961
+L704-02 | The Party’s Over | Mel Tormé | Live at the Maisonette | 1974
+L705-01 | Witchcraft | George Benson | Lil Darlin’ | 1973
+L705-02 | Witchcraft | Bill Evans | Live at Art D'Lugoff's Top of the Gate | 1968
+L706-02 | Reflections | Joe Lovano | Quartets: Live at the Village Vanguard | 1995
+L707-01 | Send in the Clowns | Carmen McRae | Live at Bubba’s | 1981
+L707-02 | Send in the Clowns | Sarah Vaughan | Live at Rosy’s | 1978
+L709-01 | Strollin’ | Chet Baker | Strollin' | 1985
+L709-02 | Strollin’ | Keith Jarrett | Yesterdays | 2001
+L712-01 | Jumpin’ with Symphony Sid | Stan Getz Quintet | Live at Storyville, Boston 28 October 1951 | 1951
+L714-01 | The Mooche | Duke Ellington | Fargo, North Dakota, November 7, 1940 | 1940
+L714-02 | The Mooche | Dizzy Gillespie Quintet | An Electrifying Evening With the Dizzy Gillespie Quintet | 1961
+L716-01 | Candy | Ella Fitzgerald | Twelve Nights in Hollywood | 1962
+L716-02 | Candy | Duke Ellington | The Treasury Shows, Volume 8 | 1945
+L717-01 | What Are You Doing the Rest of Your Life | Bill Evans | Evans in England | 1969
+L719-01 | Somewhere | Barbra Streisand | One Voice | 1986
+L720-02 | Estate | George Shearing | Live At The Forum, Bath 1992 | 1992
+L721-01 | Happiness Is a Thing Called Joe | Ella Fitzgerald | Twelve Nights in Hollywood | 1962
+L721-02 | Happiness Is a Thing Called Joe | Erroll Garner | Concert by the Sea | 1955
+L722-01 | Unforgettable | Dinah Washington | A Night at Birdland | 1960
+L724-01 | Be My Love | Ahmad Jamal | Chicago Revisited | 1992
+L725-01 | Memphis Blues | Duke Ellington | The Great Chicago Concerts | 1946
+L726-01 | I Can’t Escape from You | Carmen McRae | As Time Goes By: Carmen McRae Alone Live at the Dug | 1973
+L728-01 | Violets for Your Furs | Frank Sinatra | Legendary Concerts, Vol. 1 | 1957
+L728-02 | Violets for Your Furs | Shirley Horn Trio | Violets for Your Furs | 1981
+L730-02 | Meaning of the Blues | The Buddy Rich Big Band | Buddy & Soul | 1969
+L731-02 | Amazing Grace | Jerry Lee Lewis | Old Time Religion (Rare Recordings of Jerry Lee Lewis in Church: Preachin’, Shoutin’ and Singin’) | 1970
+L732-01 | Rose of the Rio Grande | Duke Ellington | The Duke Ellington Carnegie Hall Concerts: January 1943 | 1943
+L732-02 | Rose of the Rio Grande | Johnny Hodges | At Sportpalast, Berlin | 1961
+L733-01 | Big Foot | Charlie Parker | Bird at the Roost, the Savoy Years: The Complete Royal Roost Performances, Volume One | 1948
+L735-01 | I’ll Walk Alone | Charlie Parker | Charlie Parker at Storyville | 1953
+L736-01 | Organ Grinder’s Swing | Milt Jackson | Centerpiece: At the Kosei Nenkin, Volume 2 | 1976
+L738-01 | Jeep Is Jumpin’ | Johnny Hodges | At Sportpalast, Berlin | 1961
+L738-02 | Jeep Is Jumpin’ | Duke Ellington | The Treasury Shows, Volume 3 | 1945
+L739-01 | One for My Baby | Tony Bennett | Tony Bennett at Carnegie Hall | 1962
+L739-02 | One for My Baby | Ella Fitzgerald | Twelve Nights in Hollywood, Vols. 1 & 2 | 1961
+L742-01 | Dolphin Dance | Bill Evans | The Secret Sessions | 1974
+L742-02 | Dolphin Dance | Ahmad Jamal | Freeflight | 1971
+L747-01 | You Brought a New Kind of Love to Me | Ella Fitzgerald | Twelve Nights in Hollywood, Vols. 1 & 2 | 1961
+L748-01 | Relaxin’ At Camarillo | Charlie Parker | Diz ’n Bird at Carnegie Hall | 1947
+L748-02 | Relaxin’ At Camarillo | Dizzy Gillespie | "Afro Cuban Bop" at the Royal Roost | 1948
+L754-01 | Anything Goes | Ella Fitzgerald | Live at Mister Kelly’s | 1958
+L755-01 | Spring Can Really Hang You Up the Most | Barbra Streisand | One Night Only: Barbra Streisand and Quartet at the Village Vanguard - September 26, 2009 | 2009
+L755-02 | Spring Can Really Hang You Up the Most | Ella Fitzgerald | Jazz at the Santa Monica Civic ’72 | 1972
+L758-02 | Hello Dolly | Ella Fitzgerald | Ella at Juan-Les-Pins | 1964
+L759-01 | Guilty | Barbra Streisand | One Voice | 1986
+L760-01 | The Thrill Is Gone | B.B. King | Live at the Apollo | 1990
+L760-02 | The Thrill Is Gone | Nina Simone | Ne me quitte pas | 1970
+L761-01 | Everything Must Change | Sarah Vaughan | Live at Rosy’s | 1978
+L761-02 | Everything Must Change | Barbra Streisand | Barbra: The Music … The Mem’ries … The Magic! | 2016
+L763-01 | Isn’t She Lovely | Stevie Wonder | Live at Last: A Wonder Summer’s Night | 2008
+L764-01 | Young at Heart | Brad Mehldau | The Art Of The Trio - Volume Three: Songs | 1998
+L768-01 | West Coast Blues | Wynton Kelly Trio | Smokin’ in Seattle: Live at the Penthouse | 1966
+L771-01 | Impressions | Wynton Kelly Trio | Smokin’ at the Half Note | 1965
+L772-01 | Afro Blue | Rahsaan Roland Kirk | Brotherman in the Fatherland | 1972
+L773-01 | Ev’rything I Love | Bill Evans | The Secret Sessions | 1968
+L775-01 | In the Mood | The Lionel Hampton Big Band | Lionel (March, 29th, 1983 Kongress Hall, Dresden) | 1983
+L775-02 | In the Mood | Billy May | The Original Reunion of the Glenn Miller Band | 1954
+L778-01 | It’s a Wonderful World | Count Basie | 1960-03-29 Live at Palais De Chaillot | 1960
+L779-01 | The Hour of Parting | Glenn Miller | Live at the Glen Island Casino 1939 | 1939
+L781-01 | Just a Closer Walk with Thee | Wynton Marsalis | Play the Blues: Live From Jazz at Lincoln Center | 2011
+L783-01 | Oh You Crazy Moon | Wynton Kelly Trio | Smokin’ at the Half Note | 1965
+L785-01 | The Things We Did Last Summer | Freddie Hubbard | Without a Song: Live in Europe 1969 | 1969
+L785-02 | The Things We Did Last Summer | Horace Silver Quartet With Lou Donaldson | Live in New York 1953 | 1953
+L787-02 | Careless Love | Benny Goodman | Live in Hamburg 1981 | 1981
+L788-02 | If I Loved You | Rahsaan Roland Kirk | Bright Moments | 1973
+L789-01 | The Best Thing for You | Ahmad Jamal | Ahmad Jamal at the Blackhawk | 1961
+L790-02 | Centerpiece | Milt Jackson | Centerpiece: At the Kosei Nenkin, Volume 2 | 1976
+L792-01 | Sentimental Journey | Fats Domino | Antoine 'Fats' Domino | 1989
+L792-02 | Sentimental Journey | Duke Ellington | The Treasury Shows, Volume 3 | 1945
+L793-01 | Un Poco Loco | The Bud Powell Trio | Birdland 1953 | 1953
+L796-01 | Salt Peanuts | Charlie Parker | The Greatest Jazz Concert Ever | 1953
+L796-02 | Salt Peanuts | Dizzy Gillespie Quintet | An Electrifying Evening With the Dizzy Gillespie Quintet | 1961
+L797-01 | Let’s Do It | Ella Fitzgerald | Ella Fitzgerald at the Montreux Jazz Festival 1975 | 1975
+L797-02 | Let’s Do It | Duke Ellington | The Stockholm Concert, 1966 | 1966
+L798-01 | Monk’s Dream | Thelonious Monk | Mønk | 1963
+L798-02 | Monk’s Dream | Brad Mehldau Trio | The Art of the Trio, Volume 2: Live at the Village Vanguard | 1997
+L799-01 | Chasin’ the Bird | Miles Davis | Quintet and Sextet | 1948
+L799-02 | Chasin’ the Bird | Charlie Parker | Bird at the Roost, the Savoy Years: The Complete Royal Roost Performances, Volume One | 1948
+L800-01 | On a Clear Day | Sarah Vaughan | The Complete Sarah Vaughan Live in Japan | 1973
+L800-02 | On a Clear Day | Oscar Peterson | The Good Life | 1973
+L801-01 | Jersey Bounce | Benny Goodman | Live at Carnegie Hall: 40th Anniversary Concert | 1978
+L803-01 | Five O’clock Whistle | Duke Ellington | Fargo North Dakota November 7, 1940 (disc 2) | 1940
+L804-02 | A Nightingale Sang in Berkeley Square | Sonny Rollins Quintet | Without a Song - The 9/11 Concert | 2001
+L811-01 | Everything but You | Duke Ellington | The Treasury Shows, Volume 4 | 1945
+L812-01 | At Sundown | Glenn Miller | Live at the Glen Island Casino 1939 | 1939
+L813-01 | Sugar Foot Stomp | Benny Goodman | Bangkok 1956 | 1956
+L814-01 | Roll ’Em | Louis Armstrong | Carnegie Hall Concert 1947 | 1947
+L814-02 | Roll ’Em | Benny Goodman | Live at Carnegie Hall: 40th Anniversary Concert | 1978
+L815-01 | Heart and Soul | Ella Fitzgerald | The 1961 Amsterdam Concert | 1961
+L815-02 | Heart and Soul | Betty Carter | At the Village Vanguard | 1970
+L816-01 | Sent for You Yesterday | The Count Basie Orchestra featuring Joe Williams | A Night at Count Basie’s | 1956
+L819-01 | What Will I Tell My Heart | The Dave Brubeck Quartet | Double Live From the U.S.A. & U.K. | 1995
+L820-01 | Lament | Keith Jarrett | At the Blue Note: The Complete Recordings | 1994
+L820-02 | Lament | Chet Baker | Live in Sweden | 1983
+L821-02 | Love Is Just Around the Corner | Mel Tormé | Two Classic Albums from Mel Tormé: At the Red Hill / Live at the Maisonette | 1962
+L822-01 | Exodus | The Cannonball Adderley Quintet | At the Lighthouse | 1960
+L823-02 | Fidgety Feet | Edmond Hall featuring Bobby Hackett | Edmond Hall's Last Concert | 1967
+L824-01 | That Old Devil Called Love | Shirley Horn | I Love You, Paris | 1992
+L824-02 | That Old Devil Called Love | Zoot Sims | Recorded Live at E.J's | 1981
+L825-01 | Glad to Be Unhappy | Frank Sinatra | Legendary Concerts, Vol. 1 | 1957
+L826-01 | Shim-Me-Sha-Wabble | Eddie Condon | Jazz at the New School | 1972
+L827-02 | By Myself | Julie London | In Person At The Americana | 1964
+L828-02 | After Hours | Ray Bryant | Alone at Montreux | 1972
+L829-01 | Star Crossed Lovers | Duke Ellington | The Great Paris Concert | 1963
+L831-02 | Sometime Ago | Irene Kral | Second Chance | 1975
+L832-01 | Don’t Go to Strangers | Gene Ammons | Left Bank Encores | 1973
+L833-01 | The Duke | Miles Davis | Miles & Quincy Live at Montreux | 1991
+L833-02 | The Duke | George Shearing | I Hear a Rhapsody | 1992
+L834-01 | Johnny Come Lately | Duke Ellington | Happy Birthday, Duke! | 1954
+L836-01 | Deep Night | Betty Carter | The Audience With Betty Carter | 1979
+L837-01 | Black and Tan Fantasy | Kenny Burrell | From Vanguard With Love | 1993
+L837-02 | Black and Tan Fantasy | Earl Hines | Live at "Ratso's" | 1976
+L838-01 | Marie | Red Garland | At the Prelude, Volume 1 | 1959
+L839-01 | Summer Night | Keith Jarrett | Tokyo '96 | 1996
+L839-02 | Summer Night | Stan Getz | The Song Is You | 1969
+L841-01 | I Could Have Danced All Night | Frank Sinatra | Frank Sinatra - Live in Australia With the Red Norvo Quintet (1959) | 1959
+L844-01 | I’ll String Along with You | Sarah Vaughan | After Hours at the London House | 1958
+L849-01 | South | Kid Ory | Live at the Beverly Cavern: 1949 Discs 1 & 2 | 1949
+L850-01 | Taboo | The Ahmad Jamal Trio | Ahmad’s Blues | 1958
+L850-02 | Taboo | Dizzy Gillespie | "Afro Cuban Bop" at the Royal Roost | 1948
+L851-01 | Sippin’ at Bells | Chet Baker | The Last Great Concert: My Favorite Songs, Vol. I & II | 1988
+L853-01 | Stolen Moments | Carmen McRae | The Carmen McRae-Betty Carter Duets | 1987
+L853-02 | Stolen Moments | Milt Jackson | At the Kosei Nenkin | 1976
+L854-01 | Walk on By | Diana Krall | Live in Rio | 2008
+L855-01 | Red Top | Erroll Garner | Concert by the Sea | 1955
+L855-02 | Red Top | Woody Herman | Woody Herman (and the Herd) at Carnegie Hall 1946 | 1946
+L856-01 | Fever | Elvis Presley | Aloha From Hawaii via Satellite | 1973
+L857-01 | Blame It on My Youth | Brad Mehldau Trio | The Art of the Trio, Volume 1 | 1996
+L858-01 | Ow! | Miles Davis | The Last Bebop Session – Live at Birdland, June 30, 1950 | 1950
+L858-02 | Ow! | Lionel Hampton | Live at the Blue Note | 1991
+L860-01 | The Man That Got Away | Judy Garland | Judy at Carnegie Hall | 1961
+L860-02 | The Man That Got Away | Barbra Streisand | The Concert | 1994
+L861-01 | Wild Man Blues | Sidney Bechet | Le soir où... l'on cassa l'Olympia | 1955
+L865-01 | I’ll Close My Eyes | Keith Jarrett | At the Blue Note: The Complete Recordings (disc 4: Saturday, June 4th 1994, 2nd Set) | 1994
+L866-01 | I Waited for You | Tommy Flanagan | Sunset and the Mockingbird | 1997
+L870-02 | Jim | The Oscar Peterson Trio | The Sound of the Trio | 1961
+L871-01 | Yours Is My Heart Alone | The Oscar Peterson Trio | The Berlin Concert | 1985
+L873-01 | My Honey’s Lovin’ Arms | Barbra Streisand | Live at the Bon Soir | 1962
+L874-01 | The World Is Waiting for the Sunrise | Benny Goodman | Berlin 1980 | 1980
+L875-01 | Bohemia After Dark | Phil Woods Quintet | Live at the Deer Head Inn | 2014
+L876-01 | Off Minor | The Thelonious Monk Orchestra | The Thelonious Monk Orchestra at Town Hall | 1959
+L876-02 | Off Minor | Barry Harris | Live From Soundscape Series: Interpretations of Monk | 1981
+L878-01 | The Best Is Yet to Come | Tony Bennett | At Carnegie Hall: The Complete Concert | 1962
+L878-02 | The Best Is Yet to Come | Nancy Wilson | Ultra-Lounge: Divas Las Vegas! | 1963
+L879-01 | Triste | Oscar Peterson | World Tour | 1969
+L880-02 | Haunted Heart | Bill Evans Trio | The Last Waltz | 1980
+L883-01 | Goin’ Out of My Head | Frank Sinatra |  | 1968
+L883-02 | Goin’ Out of My Head | Hank Mobley | The Complete Hank Mobley Blue Note Sessions 1963-70 | 1968
+L886-01 | Lotus Blossom | Duke Ellington | Live at the Whitney | 1972
+L888-01 | I Ain’t Got Nothin’ but the Blues | Ella Fitzgerald | Montreux ’77 | 1977
+L888-02 | I Ain’t Got Nothin’ but the Blues | Duke Ellington | The Treasury Shows, Volume 3 | 1945
+L890-01 | Make Someone Happy | Bill Evans Trio | Bill Evans at Town Hall, Volume One | 1966
+L890-02 | Make Someone Happy | Barbra Streisand | One Night Only: Barbra Streisand and Quartet at the Village Vanguard - September 26, 2009 | 2009
+L891-02 | Serenata | Cal Tjader | A Fuego Vivo | 1981
+L892-01 | Black Coffee | Sarah Vaughan | Linger Awhile: Live at Newport and More | 1978
+L893-02 | A Taste of Honey | The Beatles | Live at the BBC | 1963
+L894-01 | Half Nelson | Miles Davis Quintet | Quintet and Sextet | 1948
+L895-01 | Cheryl | Joe Henderson | The State of the Tenor - Live at the Village Vanguard, Volume Two | 1985
+L895-02 | Cheryl | Charlie Parker | Bird at the Roost, the Savoy Years: The Complete Royal Roost Performances, Volume One | 1949
+L898-01 | Baby, It’s Cold Outside | Louis Armstrong | Satchmo at Pasadena | 1951
+L899-01 | Route 66 | Ray Charles | À l'Olympia | 2000
+L899-02 | Route 66 | Nat King Cole | Live in Paris: Nat King Cole & The Quincy Jones Big Band, 19 avril 1960 | 1960
+L900-01 | Snowfall | The Ahmad Jamal Trio | Ahmad Jamal's Alhambra | 1961
+L902-01 | I See Your Face Before Me | Hank Mobley | The Complete Hank Mobley Blue Note Sessions 1963-70 | 1965
+L903-01 | Equinox | Frank Morgan | City Nights | 2003
+L904-02 | I’ve Got My Love to Keep Me Warm | Ella Fitzgerald | Ella at the Hollywood Bowl: The Irving Berlin Songbook | 1958
+L905-01 | I Want to Talk About You | McCoy Tyner | McCoy Tyner plays John Coltrane: Live at the Village Vanguard | 1997
+L907-01 | Moonlight Becomes You | John Pizzarelli Trio | Live at Birdland | 2002
+L908-01 | Wait Till You See Her | Joe Pass | Montreux '77 | 1977
+L909-01 | At Long Last Love | Frank Sinatra | Frank Sinatra - Live in Australia With the Red Norvo Quintet (1959) | 1959
+L909-02 | At Long Last Love | The Oscar Peterson Trio | In Tokyo, 1964 | 1964
+L910-02 | Dream Dancing | George Shearing | An Evening at Charlie's | 1983
+L915-01 | Do It Again | Sarah Vaughan | Gershwin Live! | 1982
+L918-02 | All Alone | Mal Waldron | Searching in Grenoble: The 1978 Solo Piano Concert | 1978
+L919-01 | You Are My Sunshine | Milt Jackson | Milt Jackson, Ray Brown Jam Montreux '77 | 1977
+L919-02 | You Are My Sunshine | Mose Allison | Lessons in Living | 1982
+L920-02 | I Can’t Stop Loving You | Elvis Presley | As Recorded at Madison Square Garden | 1972
+L922-01 | My Baby Just Cares for Me | Nina Simone |  | 1957
+L922-02 | My Baby Just Cares for Me | Julie London | In Person At The Americana | 1964
+L923-01 | Peace | Oscar Peterson | Oscar in Paris: Oscar Peterson Live at the Salle Pleyel | 1996
+L924-02 | There’s a Lull in My Life | Ahmad Jamal | Ahmad Jamal à Paris | 1996
+L925-02 | Stormy Monday Blues | B.B. King | Live At the BBC | 1998
+L926-01 | Change Partners | Frank Sinatra | Live at the Meadowlands | 1986
+L928-01 | Hello Young Lovers | Ella Fitzgerald | Ella in Budapest | 1970
+L929-02 | Kansas City | James Brown | Live at the Apollo | 1967
+L930-02 | Roll ’Em Pete | Jimmy Witherspoon | The 'Spoon Concerts | 1959
+L932-01 | Ring Dem Bells | Duke Ellington | Live at Carnegie Hall Dec. 11, 1943 | 1943
+L933-01 | Rocks in My Bed | Duke Ellington | The Treasury Shows, Volume 8 | 1945
+L934-01 | Let Me Off Uptown | Benny Goodman Orchestra | Bigbands Live Benny Goodman Orchestra feat. Anita O'Day | 1959
+L935-01 | Jump for Joy | The Dave Brubeck Quartet | Newport 1958 | 1958
+L936-01 | Make Believe | Benny Goodman | The Complete Legendary 1938 Carnegie Hall Concert | 1938
+L937-01 | It All Depends on You | Ella Fitzgerald | Ella at Zardi’s | 1956
+L939-01 | Rosalie | Fats Domino | Antoine ‘Fats’ Domino | 1989
+L940-01 | You’re the Top | Barbra Streisand | Back to Brooklyn | 2012
+L941-01 | Fine and Mellow | Billie Holiday | Jazz at the Philharmonic | 1946
+L941-02 | Fine and Mellow | Ella Fitzgerald | A Perfect Match: Ella and Basie | 1979
+L945-02 | What a Wonderful World | Lionel Hampton | His Golden Men of Jazz | 1993
+L947-02 | You Made Me Love You | Louis Armstrong | Newport 1956 & 1958 | 1956
+L951-01 | Straighten Up and Fly Right | Ella Fitzgerald | Live in Paris: Ella Fitzgerald 1957–1962 | 1961
+L952-01 | Maiden Voyage | Herbie Hancock | V.S.O.P. | 1976
+L956-01 | Sweethearts on Parade | Louis Armstrong | Louis Armstrong at Town Hall: “The Complete Town Hall Concert” 17 May 1947 | 1947
+L956-02 | Sweethearts on Parade | Herb Ellis | Doggin’ Around | 1988
+L957-01 | Temptation | Diana Krall | Live at the Montreal Jazz Festival | 2004
+L957-02 | Temptation | Perry Como | Live on Tour | 1980
+L958-01 | Auld Lang Syne | Barbra Streisand | Timeless: Live in Concert | 1999
+L959-01 | Heat Wave | Ella Fitzgerald | Ella at the Hollywood Bowl: The Irving Berlin Songbook | 1958
+L959-02 | Heat Wave | Tommy Flanagan Trio | Montreux '77 | 1977
+L960-02 | String of Pearls | The Glenn Miller Orchestra | The Original Reunion of the Glenn Miller Band | 1954
+L961-02 | Smooth Sailing | Arnett Cobb | Live in Paris 1974 | 1974
+L963-01 | I Believe in You | Charles McPherson | Live at the Five Spot | 1966
+L967-01 | Bei Mir Bist Du Schoen | Benny Goodman | Berlin 1980 | 1980
+L968-01 | Stranger in Paradise | Tony Bennett | Tony Bennett at Carnegie Hall | 1962
+L969-01 | Echoes of Harlem | Duke Ellington | The Great Paris Concert | 1963
+L971-01 | I Left My Heart in San Francisco | Tony Bennett | Tony Bennett at Carnegie Hall | 1962
+L971-02 | I Left My Heart in San Francisco | Louis Armstrong | Satchmo Live in Berlin Friedrichstadtpalast: The Legendary Berlin Concert, Part II | 1965
+L972-01 | Too Young to Go Steady | Keith Jarrett | Standards Live | 1985
+L976-01 | Every Day I Have the Blues | B.B. King | Live at the Regal | 1964
+L976-02 | Every Day I Have the Blues | The Count Basie Orchestra | Breakfast Dance and Barbecue | 1959
+L980-02 | Wham | Clark Terry | Wham | 1976
+L985-01 | Riverboat Shuffle | Sidney Bechet | In Concert: Olympia 8 décembre 1954 - Paris | 1954
+L986-02 | All By Myself | Fats Domino | Live From Austin TX | 1986
+L988-01 | Charleston | Sidney Bechet | Le soir où... l'on cassa l'Olympia | 1955
+L991-01 | Superstition | Mel Tormé | Live at the Maisonette | 1974
+L991-02 | Superstition | Stevie Wonder | Natural Wonder | 1995
+L992-01 | Lullaby of Broadway | Tony Bennett | In Person! | 1958
+L993-02 | What Kind of Fool Am I? | Bill Evans | Some Other Time: The Lost Session From the Black Forest | 1968
+L996-01 | Wives and Lovers | Ella Fitzgerald | Côte d’Azur Concerts on Verve | 1966
+L996-02 | Wives and Lovers | Duke Ellington | The Stockholm Concert, 1966 | 1966
+L997-01 | This Is All I Ask | Frank Sinatra | Sinatra: New York | 1984
+L997-02 | This Is All I Ask | Carmen McRae | Live at Sugar Hill, San Francisco | 1962
+L999-02 | I Won’t Dance | Frank Sinatra | Legendary Concerts, Vol. 1 | 1957
+L1001-01 | Benny’s Bugle | The Benny Goodman Sextet | Complete Live Recordings | 1941
+L1001-02 | Benny’s Bugle | Oscar Peterson | The Paris Concert | 1978
+L1007-01 | Minnie the Moocher | Cab Calloway | The Cab Calloway Show: Live in Freiburg, 21. Juni 1989 | 1989
+L1007-02 | Minnie the Moocher | Robbie Williams | Live: Take the Crown Stadium Tour 2013: 07.08.2013 Olympiastadion Munich | 2013
+L1008-01 | Limbo Jazz | Marian McPartland | Marian McPartland’s Piano Jazz | 2002
+L1012-01 | Bourbon Street Parade | Harry Connick | In Concert on Broadway | 2010
+L1020-01 | Goody Goody | Frank Sinatra | Live in Chicago | 1962
+L1021-01 | Minor Swing | Stéphane Grappelli | Live 1992 | 1992
+L1023-01 | Sermonette | The Cannonball Adderley Quintet | The George Shearing / Cannonball Adderley Quintets at Newport 1957 | 1957
+L1024-01 | Puttin’ on the Ritz | Ella Fitzgerald | Ella at the Hollywood Bowl: The Irving Berlin Songbook | 1958
+L1026-01 | Let the Good Times Roll | Ray Charles |  | 1966
+L1026-02 | Let the Good Times Roll | B.B. King | Live at San Quentin | 1990
+L1034-01 | Baby Face | Dean Martin | Live From Las Vegas | 1967
+L1036-01 | Ida! Sweet as Apple Cider | The Benny Goodman Sextet | Complete Live Recordings | 1941
+L1037-01 | Me and My Shadow | Frank Sinatra | The Best of the Rat Pack | 1962
+L1037-02 | Me and My Shadow | Judy Garland | Live at Carnegie Hall April 23 1961 | 1961
+L1038-02 | I'm Looking Over a Four Leaf Clover | Kid Ory | Live at the Beverly Cavern: 1949 Discs 1 & 2 | 1949
+L1040-01 | Hard-Hearted Hannah | Ella Fitzgerald | Twelve Nights in Hollywood | 1962
+L1044-01 | Singin' the Blues | Ella Fitzgerald | Live in Paris: Ella Fitzgerald 1957–1962 | 1957
+L1045-01 | Happy Days Are Here Again | Barbra Streisand | A Happening in Central Park | 1967
+L1047-01 | The Dipsy Doodle | Glenn Miller featuring The Band of the Army Air Forces Training Command Under the Direction of Captain Glenn Miller | The Missing Chapters, Volume Six: Blue Champagne | 1944
+L1049-01 | It's a Sin to Tell a Lie | Fats Waller | Legendary Radio Broadcasts | 1936
+L1054-01 | Yes, Indeed! | Ray Charles | In Person | 1959
+L1058-01 | Mr. Five by Five | Count Basie Big Band | Live in Berlin 1963 | 1963
+L1069-01 | Ac-Cent-Tchu-Ate the Positive | Ella Fitzgerald | Twelve Nights in Hollywood | 1962
+L1070-01 | The Frim Fram Sauce | John Pizzarelli Trio | Live at Birdland | 2002
+L1076-01 | Ain't That Just Like a Woman | Fats Domino | Fats Domino / Chris Montez / Shocking Blue / The El Dorados | 1969
+L1083-01 | I Wonder | Ray Charles |  | 1966
+L1084-01 | Old Maid Boogie | Etta James | The Late Show | 1986
+L1088-01 | Tomorrow Night | LaVern Baker | Live in Hollywood 1991 | 1991
+L1093-01 | Bewildered | James Brown | Revolution of the Mind | 1971
+L1095-01 | The Hucklebuck | Louis Armstrong | Satchmo at Pasadena | 1951
+L1097-01 | Baby Get Lost | B.B. King | Blues Is King | 1966
+L1097-02 | Baby Get Lost | Dinah Washington | Queen of the Juke Box “Live” (1949–1955) | 1951
+L1110-01 | Lawdy Miss Clawdy | Elvis Presley | Recorded Live on Stage in Memphis | 1974
+L1110-02 | Lawdy Miss Clawdy | Fats Domino | On Stage! | 1969
+L1112-01 | Five Long Years | B.B. King | Live At the BBC | 1998
+L1116-01 | Hound Dog | Elvis Presley | As Recorded at Madison Square Garden | 1972
+L1116-02 | Hound Dog | Jerry Lee Lewis | “Live” at the Star‐Club, Hamburg | 1964
+L1122-01 | My Babe | Elvis Presley | From Memphis to Vegas / From Vegas to Memphis | 1969
+L1126-01 | Drown in My Own Tears | Ray Charles | In Person | 1959
+L1126-02 | Drown in My Own Tears | Etta James | Recorded Live At Montreux Jazz Festival, 1975 | 1975
+L1127-01 | Honky Tonk | Miles Davis | In Concert: Live at Philharmonic Hall | 1972
+L1128-01 | Send for Me | Julie London | In Person At The Americana | 1964
+L1128-02 | Send for Me | John Pizzarelli | Live at Foxwoods Resort Casino featuring The Wonder of it All | 2002
+L1130-01 | Green Onions | Charles Lloyd | 8: Kindred Spirits (Live From the Lobero) | 2018
+L1131-01 | Hit the Road Jack | Ray Charles |  | 1966
+L1133-02 | Sister Kate | Kid Ory | At the Green Room, Volume 2 | 1947
+L1138-01 | For Dancers Only | Junior Mance Trio | Live at Café Loup | 2007
+L1146-02 | Cute | Oscar Peterson | The London Concert | 1978
+L1150-01 | Jumpin' Punkins | Duke Ellington | The Duke Ellington Carnegie Hall Concerts: January 1943 | 1943
+L1151-01 | Harlem Air Shaft | Duke Ellington | The Treasury Shows, Volume 7 | 1945
+L1152-01 | Jack the Bear | Duke Ellington | The Duke Ellington Carnegie Hall Concerts: January 1943 | 1943
+L1159-01 | Down South Camp Meeting | Benny Goodman | Bangkok 1956 | 1956
+L1167-02 | Pennsylvania 6-5000 | Billy May | The Original Reunion of the Glenn Miller Band | 1954
+L1168-01 | Little Brown Jug | Glenn Miller | The Glenn Miller Carnegie Hall Concert | 1939
+L1168-02 | Little Brown Jug | Billy May | The Original Reunion of the Glenn Miller Band | 1954
+L1169-01 | Skyliner | Carmen McRae | Ella Fitzgerald, Billie Holiday, and Carmen McRae at Newport | 1957
+L1171-01 | Drum Boogie | Gene Krupa Trio | The Drum Battle - Gene Krupa and Buddy Rich at JATP | 1952
+L1175-01 | Ride, Red, Ride | Duke Ellington | The Great Chicago Concerts | 1946
+L1185-01 | The Joint Is Jumpin' | Fats Waller | Fats Waller on the Air: 1938 Broadcasts | 1938
+L1186-01 | Your Feet's Too Big | The Beatles | Live! at the Star-Club In Hamburg, Germany; 1962 | 1962
+L1188-01 | Big Butter and Egg Man | Louis Armstrong | Louis Armstrong at Town Hall: “The Complete Town Hall Concert” 17 May 1947 | 1947
+L1189-01 | Hit That Jive, Jack | Sun Ra | Live In Roma 1980 | 1980
+L1189-02 | Hit That Jive, Jack | John Pizzarelli | Live at Foxwoods Resort Casino featuring The Wonder of it All | 2002
+L1191-01 | Buona Sera | Louis Prima | The King of Clubs | 1963
+L1193-01 | Hurry On Down | Joe Williams | Live at Orchestra Hall, Detroit | 1992
+L1202-01 | Early in the Mornin' | B.B. King | The Montreux Years | 2000
+L1206-01 | Buzz Me | B.B. King | Blues Is King | 1966
+L1208-01 | Good Rockin' Tonight | Jimmy Witherspoon | At the Monterey Jazz Festival | 1959
+L1208-02 | Good Rockin' Tonight | Elvis Presley | Raw Live | 1955
+L1211-02 | Shake, Rattle and Roll | Fats Domino | His Greatest Hits | 1985
+L1212-02 | Flip, Flop and Fly | Jerry Lee Lewis | Live at The International, Las Vegas | 1970
+L1213-01 | Honey Hush | Big Joe Turner | Super Black Blues, Volume II | 1970
+L1215-01 | Bad, Bad Whiskey | The Three Sounds | Live at the Lighthouse | 1967
+L1218-01 | Hey! Ba-Ba-Re-Bop | Lionel Hampton Big Band | En concert avec Europe 1: Olympia 1961-1966 | 1961
+L1226-02 | What'd I Say | Etta James | Rocks the House | 1963
+L1227-01 | I Got a Woman | Ray Charles | Ray Charles at Newport | 1958
+L1227-02 | I Got a Woman | The Beatles | Live at the BBC | 1963
+L1232-02 | Corrine, Corrina | Wynton Marsalis | Play the Blues: Live From Jazz at Lincoln Center | 2011
+L1241-01 | Truckin' | Fats Waller | Legendary Radio Broadcasts | 1936

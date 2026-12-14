@@ -537,6 +537,32 @@ function genrePicker(): string {
     </fieldset>`;
 }
 
+/** Tunes and recordings that are live and pass the genre and year filters (whether or not live-only is on). */
+function liveStats(): { songs: number; recordings: number } {
+  let tunes = 0;
+  let recordings = 0;
+  for (const song of songs) {
+    const n = song.recordings.filter(
+      (r) => r.live && isPlayable(r) && session.isGenreSelected(r.genre) && session.inYearRange(r),
+    ).length;
+    if (n) tunes++;
+    recordings += n;
+  }
+  return { songs: tunes, recordings };
+}
+
+function livePicker(): string {
+  if (!songs.some((s) => s.recordings.some((r) => r.live && isPlayable(r)))) return '';
+  return `
+    <div class="live-row">
+      <label class="live-chip" title="Concerts, festivals, clubs and ballrooms: recorded in front of an audience">
+        <input type="checkbox" id="live-only" ${session.liveOnly ? 'checked' : ''} />
+        <span class="genre-name">Live recordings only</span>
+        <span class="genre-count" id="live-count"></span>
+      </label>
+    </div>`;
+}
+
 function yearPicker(): string {
   const b = yearBounds();
   if (!b || b.min === b.max) return '';
@@ -563,6 +589,7 @@ function startScreen(): void {
       <h1 class="display">Ready when you are.</h1>
       <p class="lede" id="left"></p>
       ${genrePicker()}
+      ${livePicker()}
       <div class="start-go">
         ${yearPicker()}
         <button class="big start" id="start"><span class="needle" aria-hidden="true"></span>Drop the needle</button>
@@ -575,18 +602,19 @@ function startScreen(): void {
   const toInput = document.querySelector<HTMLInputElement>('#year-to');
   const fromPick = document.querySelector<HTMLSelectElement>('#year-from-pick');
   const toPick = document.querySelector<HTMLSelectElement>('#year-to-pick');
+  const liveBox = document.querySelector<HTMLInputElement>('#live-only');
   const update = () => {
     const left = session.totalCount - session.playedSelectedCount;
     const anyGenre = boxes.some((b) => b.checked);
     document.querySelector('#left')!.textContent = !anyGenre
       ? 'Pick at least one genre.'
       : session.totalCount === 0
-        ? 'No recordings match. Widen the years or pick more genres.'
+        ? `No recordings match. Widen the years${session.liveOnly ? ', turn off live only' : ''} or pick more genres.`
         : left === 0
           ? `You've heard all ${plural(session.totalCount, 'recording')} that match. Widen your filters or reset the session.`
           : `${plural(left, 'recording')} of ${plural(session.selectedSongCount, 'tune')} left in this session.`;
-    // Genre counts follow the year range, so players see what each genre holds in the years they picked.
-    const counts = new Map(genreStats((r) => session.inYearRange(r)).map((g) => [g.genre, g]));
+    // Genre counts follow the year range and the live switch, so players see what each genre holds in what they picked.
+    const counts = new Map(genreStats((r) => session.inYearRange(r) && session.inLiveFilter(r)).map((g) => [g.genre, g]));
     for (const box of boxes) {
       const g = counts.get(box.value);
       const chip = box.closest<HTMLElement>('.genre-chip')!;
@@ -611,9 +639,18 @@ function startScreen(): void {
       slider.style.setProperty('--from', `${((from - min) / span) * 100}%`);
       slider.style.setProperty('--to', `${((to - min) / span) * 100}%`);
     }
+    if (liveBox) {
+      const live = liveStats();
+      document.querySelector('#live-count')!.textContent = plural(live.songs, 'tune');
+      liveBox.closest<HTMLElement>('.live-chip')!.classList.toggle('empty', live.songs === 0);
+    }
     document.querySelector<HTMLButtonElement>('#start')!.disabled = left === 0;
     renderTopRight();
   };
+  liveBox?.addEventListener('change', () => {
+    session.setLiveOnly(liveBox.checked);
+    update();
+  });
   const setAll = (on: boolean) => {
     for (const box of boxes) {
       box.checked = on;
@@ -664,7 +701,8 @@ function startScreen(): void {
 
 function doneScreen(): void {
   closeWall();
-  const filtered = session.isYearFiltered || genreStats().some((g) => !session.isGenreSelected(g.genre));
+  const filtered =
+    session.liveOnly || session.isYearFiltered || genreStats().some((g) => !session.isGenreSelected(g.genre));
   shell(`
     <div class="panel center">
       ${pack(null, true)}
@@ -768,7 +806,7 @@ function playingScreen(): void {
         ${pack(coverUrl)}
         <div class="info">
           <div class="head">
-            <p class="eyebrow">${esc(r.genre)}</p>
+            <p class="eyebrow">${esc(r.genre)}${r.live ? ' · <span class="live-tag">Live</span>' : ''}</p>
             <h1 class="title ${song.title.length > 22 ? 'long' : ''}">${esc(song.title)}</h1>
             <p class="performer">${esc(r.performer)}</p>
           </div>
@@ -891,7 +929,7 @@ function drawerHtml(p: Pick, place?: WallPlace): string {
       <h3>This recording</h3>
       <dl>
         <dt>Billed as</dt><dd><b>${esc(r.performer)}</b></dd>
-        <dt>${r.dateIsRelease ? 'Released' : 'Recorded'}</dt><dd>${esc(formatDate(r.recorded))}${r.dateIsRelease ? ' (recording date unknown)' : ''}${r.location ? `, ${esc(r.location)}` : ''}</dd>
+        <dt>${r.dateIsRelease ? 'Released' : r.live ? 'Recorded live' : 'Recorded'}</dt><dd>${esc(formatDate(r.recorded))}${r.dateIsRelease ? ' (recording date unknown)' : ''}${r.location ? `, ${esc(r.location)}` : ''}</dd>
         ${r.originalRelease ? `<dt>First released on</dt><dd>${esc(r.originalRelease)}</dd>` : ''}
         <dt>Style</dt><dd>${esc(r.genre)}${r.style !== r.genre ? ` · ${esc(r.style)}` : ''}</dd>
       </dl>

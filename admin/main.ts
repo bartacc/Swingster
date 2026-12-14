@@ -22,14 +22,26 @@ const root = document.querySelector<HTMLDivElement>('#admin')!;
 root.innerHTML = `
   <header class="top">
     <div class="brand">Swingster <span>admin</span></div>
-    <span class="badge">Read-only</span>
+    <span class="top-tools">
+      <label class="live-switch" title="Count only recordings made in front of an audience, in every tab">
+        <input type="checkbox" id="live-only" ${state.live ? 'checked' : ''} /> Live recordings only
+      </label>
+      <span class="badge">Read-only</span>
+    </span>
   </header>
   <nav class="tabs" role="tablist" aria-label="Dashboard views">
     ${TABS.map((t) => `<button type="button" role="tab" id="tab-${t.view}" aria-controls="view-${t.view}" data-view="${t.view}">${t.label}</button>`).join('')}
   </nav>
   ${TABS.map((t) => `<div class="view" role="tabpanel" id="view-${t.view}" aria-labelledby="tab-${t.view}"></div>`).join('')}
-  <footer class="foot">Counts include only recordings the game can play (matched on Spotify). Band names are grouped under their leader: “Count Basie and His Orchestra” and “Count Basie’s Kansas City Seven” both count for Count Basie.</footer>
+  <footer class="foot">${state.live ? '<b>Live recordings only.</b> ' : ''}Counts include only recordings the game can play (matched on Spotify). Band names are grouped under their leader: “Count Basie and His Orchestra” and “Count Basie’s Kansas City Seven” both count for Count Basie.</footer>
 `;
+
+// The live switch changes every count on every tab, so it reloads the page with the new setting in the URL.
+root.querySelector<HTMLInputElement>('#live-only')!.addEventListener('change', (e) => {
+  state.live = (e.target as HTMLInputElement).checked;
+  saveUrl();
+  location.reload();
+});
 
 const viewEl = (v: View) => root.querySelector<HTMLElement>(`#view-${v}`)!;
 

@@ -11,7 +11,8 @@
 // - featured: named in the performer string's parentheses ("Artie Shaw and His Orchestra (Billie Holiday,
 //   vocal)") or in the recording's `personnel` list.
 
-import { isPlayable, songs, type Recording, type Song } from '../src/catalog.ts';
+import { songs, type Recording, type Song } from '../src/catalog.ts';
+import { inScope } from './scope.ts';
 
 export type CreditKind = 'billed' | 'featured';
 
@@ -165,7 +166,7 @@ function parentheticals(performer: string): string[] {
 
 /** Every artist credited on a playable recording, most songs first. */
 export function buildArtists(catalog: Song[] = songs): Artist[] {
-  const playable = catalog.flatMap((song) => song.recordings.filter(isPlayable).map((recording) => ({ song, recording })));
+  const playable = catalog.flatMap((song) => song.recordings.filter(inScope).map((recording) => ({ song, recording })));
 
   const known = new Set<string>();
   for (const { recording } of playable) for (const n of billedNames(recording.performer)) known.add(normalize(n));
@@ -223,7 +224,7 @@ export function matchedCredits(q: string, artistCredits: Credit[], mode: Mode): 
   for (const c of artistCredits) if (!byRecording.has(c.recording.id) || c.kind === 'billed') byRecording.set(c.recording.id, c);
   for (const song of songs) {
     for (const recording of song.recordings) {
-      if (!isPlayable(recording) || byRecording.has(recording.id)) continue;
+      if (!inScope(recording) || byRecording.has(recording.id)) continue;
       const text = mode === 'billed' ? recording.performer.replace(/\([^)]*\)/g, '') : `${recording.performer} ${recording.personnel ?? ''}`;
       if (matchesQuery(text, q)) byRecording.set(recording.id, { song, recording, kind: 'billed' });
     }

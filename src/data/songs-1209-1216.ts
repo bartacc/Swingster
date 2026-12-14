@@ -181,7 +181,21 @@ export const songs: Song[] = [
       { label: 'jazzdisco.org: Atlantic Records discography 1955', url: 'https://www.jazzdisco.org/atlantic-records/discography-1955/' },
       { label: 'originals.be: Flip, Flop & Fly', url: 'https://www.originals.be/en/originals/1853' },
     ],
-    recordings: [], // no Spotify match (2026-12-08); see research note
+    recordings: [
+      {
+        id: 'flip-flop-and-fly--jerry-lee-lewis-live-1970',
+        spotifyId: '5zBOjHmlSCRVIEXaq3drLd',
+        performer: 'Jerry Lee Lewis',
+        recorded: '1970-05-23',
+        location: 'show 2, International Hotel, Las Vegas, NV, USA',
+        originalRelease: 'Live at The International, Las Vegas (1970)',
+        genre: 'Other',
+        style: 'Other (live)',
+        live: true,
+        note: 'Concert date from MusicBrainz (crowd-edited); Spotify: Live At The International, Las Vegas, 123.',
+        sources: ['https://musicbrainz.org/recording/3102fecb-52ef-4ed3-883d-63706f3f93c2'],
+      },
+    ],
   },
   // ───────────────────────────── 1213. Honey Hush ─────────────────────────────
   {
@@ -348,6 +362,19 @@ export const songs: Song[] = [
         style: 'Blues',
         note: 'No session date found; original release 2016. From Blue Highways; 3:59.',
         sources: ['https://en.wikipedia.org/wiki/Bad,_Bad_Whiskey'],
+      },
+      {
+        id: 'bad-bad-whiskey--the-three-sounds-live-1967',
+        spotifyId: '3n8Nfq4PZ2FViogq4THhiM',
+        performer: 'The Three Sounds',
+        recorded: '1967-06-09',
+        location: 'The Lighthouse Cafe, Hermosa Beach',
+        originalRelease: 'Live at the Lighthouse (2000)',
+        genre: 'Soul jazz',
+        style: 'Soul jazz (live)',
+        live: true,
+        note: 'Concert date from MusicBrainz (crowd-edited); Spotify: Live At The Lighthouse, 122.',
+        sources: ['https://musicbrainz.org/recording/fb2ca4d0-d571-4872-8b93-ab00b6c46002'],
       },
     ],
   },

@@ -18,6 +18,7 @@
     "tracks:find": "node --env-file-if-exists=.env scripts/spotify-tracks.mjs find",
     "tracks:verify": "node --env-file-if-exists=.env scripts/spotify-tracks.mjs verify",
     "tracks:search": "node --env-file-if-exists=.env scripts/spotify-search.mjs",
+    "tracks:album": "node --env-file-if-exists=.env scripts/spotify-album.mjs",
     "picks:simulate": "node --no-warnings=ExperimentalWarning scripts/simulate-picks.ts"
   },
   "devDependencies": {
