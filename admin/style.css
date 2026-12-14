@@ -188,6 +188,7 @@ button.card:focus-visible { outline: 3px solid var(--c-accent); outline-offset: 
 
 /* Columns with their value printed on top (the recordings-per-song histogram). */
 .cols.valued { padding-top: 20px; background: none; }
+.cols.valued .max { display: none; }
 .col i { position: relative; }
 .col i em { position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); margin-bottom: 3px; font: 700 11px/1 Inter, sans-serif; font-style: normal; color: var(--c-ink); font-variant-numeric: tabular-nums; }
 
@@ -227,16 +228,34 @@ button.card:focus-visible { outline: 3px solid var(--c-accent); outline-offset: 
 @media (max-width: 720px) {
   .charts, .charts.two { grid-template-columns: 1fr; }
   .cards { grid-template-columns: 1fr 1fr; }
+  /* Long axes: every other label, and no printed values (tap a column to see its count). */
+  .cols .tick.alt { display: none; }
+  .cols.dense .col i em { display: none; }
+  /* …with the max gridline back instead, as on the other column charts. */
+  .cols.valued.dense { padding-top: 18px; background: linear-gradient(var(--line), var(--line)) 0 18px / 100% 1px no-repeat; }
+  .cols.valued.dense .max { display: block; }
+}
+
+/* Shift-click needs a keyboard and a mouse. */
+@media (hover: none) {
+  .pointer-only { display: none; }
 }
 
 @media (max-width: 560px) {
   #admin { padding: 0 16px 24px; }
+  .wide-only { display: none; }
+  .brand { font-size: 20px; gap: 8px; }
+  .brand::before { width: 20px; height: 20px; }
+  .top { gap: 8px; }
+  .live-switch { gap: 5px; }
+  /* Sticky search and buttons would cover a quarter of a phone screen; only the tabs stay. */
+  .controls { position: static; }
   .badge { display: none; }
   .seg:not(.small) { flex: 1 1 0; }
   .seg button { flex: 1; padding: 0 10px; }
   .row { grid-template-columns: 28px 1fr 52px 52px; gap: 8px; padding: 10px 4px; }
-  .row.head .num:last-child { font-size: 0; }
-  .row.head .num:last-child::after { content: 'Recs'; font-size: 12px; }
+  .row.head .num:last-child { font-size: 0; letter-spacing: 0; }
+  .row.head .num:last-child::after { content: 'Recs'; font-size: 12px; letter-spacing: 0.2em; }
   .detail { padding: 4px 4px 16px 36px; }
   .row.songrow { grid-template-columns: 44px 1fr 40px; }
   .songrow .span, .songrow .orig { display: none; }

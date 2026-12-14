@@ -27,7 +27,7 @@ root.innerHTML = `
     <div class="brand">Swingster <span>admin</span></div>
     <span class="top-tools">
       <label class="live-switch" title="Count only recordings made in front of an audience, in every tab">
-        <input type="checkbox" id="live-only" ${state.live ? 'checked' : ''} /> Live recordings only
+        <input type="checkbox" id="live-only" ${state.live ? 'checked' : ''} /> Live <span class="wide-only">recordings </span>only
       </label>
       <span class="badge">Read-only</span>
     </span>

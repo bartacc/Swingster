@@ -29,7 +29,7 @@ export function mountExplore(el: HTMLElement, onSearch: () => void): { update():
   el.innerHTML = `
     <section class="controls">
       <label class="search"><span class="sr">Only recordings by an artist</span>
-        <input id="dq" type="search" placeholder="All artists (or type one, e.g. Count Basie)" autocomplete="off" spellcheck="false" /></label>
+        <input id="dq" type="search" placeholder="All artists, or type one: Count Basie" autocomplete="off" spellcheck="false" /></label>
       <div class="seg" role="radiogroup" aria-label="Group years by">
         <button type="button" data-bucket="decade" role="radio">Decade</button>
         <button type="button" data-bucket="year" role="radio">Year</button>
@@ -48,7 +48,7 @@ export function mountExplore(el: HTMLElement, onSearch: () => void): { update():
       </figure>
     </section>
     <p class="hint">Click genres to see when they were recorded, and decades or years to see their genres. Click again to
-      deselect; shift-click a column to select a range.</p>
+      deselect<span class="pointer-only">; shift-click a column to select a range</span>.</p>
     <section id="dist-songs"></section>`;
 
   const input = el.querySelector<HTMLInputElement>('#dq')!;
