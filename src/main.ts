@@ -555,9 +555,10 @@ function livePicker(): string {
   if (!songs.some((s) => s.recordings.some((r) => r.live && isPlayable(r)))) return '';
   return `
     <div class="live-row">
-      <label class="live-chip" title="Concerts, festivals, clubs and ballrooms: recorded in front of an audience">
-        <input type="checkbox" id="live-only" ${session.liveOnly ? 'checked' : ''} />
-        <span class="genre-name">Live recordings only</span>
+      <label class="live-switch" title="Concerts, festivals, clubs and ballrooms: recorded in front of an audience">
+        <input type="checkbox" role="switch" id="live-only" ${session.liveOnly ? 'checked' : ''} />
+        <span class="switch-track" aria-hidden="true"><span class="switch-knob"></span></span>
+        <span class="live-label">Live recordings only</span>
         <span class="genre-count" id="live-count"></span>
       </label>
     </div>`;
@@ -642,7 +643,7 @@ function startScreen(): void {
     if (liveBox) {
       const live = liveStats();
       document.querySelector('#live-count')!.textContent = plural(live.songs, 'tune');
-      liveBox.closest<HTMLElement>('.live-chip')!.classList.toggle('empty', live.songs === 0);
+      liveBox.closest<HTMLElement>('.live-switch')!.classList.toggle('empty', live.songs === 0);
     }
     document.querySelector<HTMLButtonElement>('#start')!.disabled = left === 0;
     renderTopRight();
