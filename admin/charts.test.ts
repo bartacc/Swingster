@@ -65,8 +65,21 @@ describe('columnChart', () => {
 
   it('prints values instead of the gridline when asked', () => {
     const el = render(columnChart([bar('1', 3), bar('2', 0)], false, { values: true }));
-    expect(el.querySelector('.max')).toBeNull();
+    // The gridline's label is kept for phones, where a long axis hides the values (see style.css).
+    expect(el.querySelector('.cols')!.className).toContain('valued');
     expect([...el.querySelectorAll('.col em')].map((e) => e.textContent)).toEqual(['3']);
+  });
+
+  it('marks every other labelled tick, ending on the last, and long axes as dense', () => {
+    const ticked = (n: number, every = 1) =>
+      Array.from({ length: n }, (_, i) => ({ ...bar(String(i), 1), tick: i % every === 0 ? String(i) : '' }));
+    const short = render(columnChart(ticked(8), false));
+    expect(short.querySelectorAll('.tick.alt')).toHaveLength(0);
+    expect(short.querySelector('.cols')!.classList.contains('dense')).toBe(false);
+    const long = render(columnChart(ticked(25, 2), false));
+    // Labelled ticks 0, 2 … 24: the last one (24) is kept, so 22, 18 … 2 are dropped.
+    expect([...long.querySelectorAll('.tick.alt')].map((t) => t.textContent)).toEqual(['2', '6', '10', '14', '18', '22']);
+    expect(long.querySelector('.cols')!.classList.contains('dense')).toBe(true);
   });
 
   it('renders selectable marks as toggle buttons and dims the rest', () => {

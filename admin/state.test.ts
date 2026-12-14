@@ -29,12 +29,15 @@ describe('dashboard state', () => {
       count: '',
       orig: '',
       showAllSongs: false,
+      albumQuery: '',
+      albumSort: 'songs',
+      showAllAlbums: false,
       live: false,
     });
   });
 
   it('reads every setting from the URL', async () => {
-    const { state } = await loadAt('?view=artists&q=basie&mode=all&by=year&g=Swing,Bebop&y=1937,x,1941&sq=blue&sort=rank&n=3&orig=missing');
+    const { state } = await loadAt('?view=artists&q=basie&mode=all&by=year&g=Swing,Bebop&y=1937,x,1941&sq=blue&sort=rank&n=3&orig=missing&aq=paris&asort=year');
     expect(state).toMatchObject({
       view: 'artists',
       query: 'basie',
@@ -46,12 +49,14 @@ describe('dashboard state', () => {
       sort: 'rank',
       count: '3',
       orig: 'missing',
+      albumQuery: 'paris',
+      albumSort: 'year',
     });
   });
 
   it('falls back to the defaults for unknown values', async () => {
-    const { state } = await loadAt('?view=nope&mode=x&by=century&sort=x&orig=x');
-    expect(state).toMatchObject({ view: 'songs', mode: 'billed', bucket: 'decade', sort: 'most', orig: '' });
+    const { state } = await loadAt('?view=nope&mode=x&by=century&sort=x&orig=x&asort=x');
+    expect(state).toMatchObject({ view: 'songs', mode: 'billed', bucket: 'decade', sort: 'most', orig: '', albumSort: 'songs' });
   });
 
   it('writes the state back to the URL, leaving defaults and blanks out', async () => {
@@ -59,7 +64,7 @@ describe('dashboard state', () => {
     saveUrl();
     expect(location.search).toBe('?view=dist&other=keep');
 
-    Object.assign(state, { view: 'songs', query: '  basie ', mode: 'all', bucket: 'year', sort: 'fewest', count: '0', orig: 'spotify', songQuery: ' ' });
+    Object.assign(state, { view: 'songs', query: '  basie ', mode: 'all', bucket: 'year', sort: 'fewest', count: '0', orig: 'spotify', songQuery: ' ', albumQuery: ' sands ', albumSort: 'title' });
     state.genres = new Set(['Swing', 'Bebop']);
     state.years = new Set([1941, 1937]);
     saveUrl();
@@ -73,6 +78,8 @@ describe('dashboard state', () => {
       sort: 'fewest',
       n: '0',
       orig: 'spotify',
+      aq: 'sands',
+      asort: 'title',
     });
   });
 });

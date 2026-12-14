@@ -73,15 +73,19 @@ const selClass = (o: ChartOptions) => `${o.selectable ? ' selectable' : ''}${o.s
 /** Vertical columns with a recessive max gridline; each column's full-height hit area carries the tooltip. */
 export function columnChart(data: Bar[], wide: boolean, o: ChartOptions = {}): string {
   const max = Math.max(...data.map((b) => b.value), 1);
+  // On a phone only every other labelled tick fits; counting back from the last keeps the axis's end labelled.
+  const labelled = data.filter((b) => b.tick);
+  const alt = new Set(labelled.filter((_, i) => labelled.length > 8 && (labelled.length - 1 - i) % 2 === 1).map((b) => b.key));
+  const dense = data.length > 20 ? ' dense' : '';
   return `
-    <div class="cols${wide ? ' wide' : ''}${o.values ? ' valued' : ''}${selClass(o)}" style="--n:${data.length}" ${o.selectable ? 'role="group"' : 'role="list"'}>
-      ${o.values ? '' : `<span class="max">${max}</span>`}
+    <div class="cols${wide ? ' wide' : ''}${o.values ? ' valued' : ''}${dense}${selClass(o)}" style="--n:${data.length}" ${o.selectable ? 'role="group"' : 'role="list"'}>
+      <span class="max">${max}</span>
       ${data
         .map((b) =>
           mark(
             b,
             'col',
-            `<i style="height:${(b.value / max) * 100}%">${o.values && b.value ? `<em>${b.value}</em>` : ''}</i><span class="tick">${esc(b.tick)}</span>`,
+            `<i style="height:${(b.value / max) * 100}%">${o.values && b.value ? `<em>${b.value}</em>` : ''}</i><span class="tick${alt.has(b.key) ? ' alt' : ''}">${esc(b.tick)}</span>`,
             o,
           ),
         )
