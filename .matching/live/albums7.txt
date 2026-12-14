@@ -1,0 +1,9 @@
+R01 | Cote D'Azur | Ella Fitzgerald | 1967
+R02 | Montreux '75 | Ella Fitzgerald | 1975
+R03 | Town Hall Concert | Louis Armstrong | 1977
+R05 | Newport '58 | Dinah Washington | 1958
+R06 | Mingus at Monterey | Charles Mingus | 1965
+R07 | Monterey Jazz Festival 1963 | Thelonious Monk | 1993
+R08 | 1963 Monterey Jazz Festival | Miles Davis | 2007
+R09 | 1964 Monterey Jazz Festival | Thelonious Monk | 2005
+R10 | 40th Anniversary Concert | Benny Goodman | 1978
