@@ -1,0 +1,10 @@
+A01 | spotify:album:57pBZtEvsmO4XSMRDyoEK5
+A02 | Ellington at Newport 1956 | Duke Ellington | 1999
+A03 | Live at Mister Kelly's | Ella Fitzgerald | 2007
+A04 | Genius at Work | Illinois Jacquet | 1971
+A05 | Go Power | Illinois Jacquet | 1966
+A06 | Jazz at Town Hall | Illinois Jacquet | 1973
+A07 | Schaffhausen | Illinois Jacquet | 1978
+A08 | Village Vanguard | Illinois Jacquet | 2000
+A08b | Jacquet Files Vol. 4 | Illinois Jacquet | 2000
+A09 | Swingin' Live | Illinois Jacquet | 2006
