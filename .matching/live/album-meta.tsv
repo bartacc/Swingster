@@ -1,0 +1,27 @@
+# key	* or track regex	date|STUDIO|SKIP	venue	release	sources (space-separated)
+P01	*	1973-09-24	Nakano Sun Plaza Hall, Tokyo	Live in Japan (1973)	https://en.wikipedia.org/wiki/Live_in_Japan_(Sarah_Vaughan_album)
+P02	*	1940-11-07	Crystal Ballroom, Fargo, North Dakota	At Fargo, 1940 Live (1978)	https://en.wikipedia.org/wiki/Duke_Ellington_at_Fargo,_1940_Live
+P03	*	1955-09-19	Sunset Center, Carmel-by-the-Sea, California	Concert by the Sea (1955)	https://en.wikipedia.org/wiki/Concert_by_the_Sea
+P04	*	1966	Copa Room, Sands Hotel, Las Vegas	Sinatra at the Sands (1966)	https://en.wikipedia.org/wiki/Sinatra_at_the_Sands
+P05	*	1957-11-03	Village Vanguard, New York	A Night at the "Village Vanguard" (1958)	https://en.wikipedia.org/wiki/A_Night_at_the_%22Village_Vanguard%22
+P06	*	1960-02-13	Deutschlandhalle, Berlin	Ella in Berlin: Mack the Knife (1960)	https://en.wikipedia.org/wiki/Ella_in_Berlin:_Mack_the_Knife
+P07a	*	1961-06-25	Village Vanguard, New York	Waltz for Debby (1962)	https://en.wikipedia.org/wiki/Waltz_for_Debby
+P07b	*	1961-06-25	Village Vanguard, New York	Sunday at the Village Vanguard (1961)	https://en.wikipedia.org/wiki/Sunday_at_the_Village_Vanguard
+P08a	*	1964-02-12	Philharmonic Hall, Lincoln Center, New York	My Funny Valentine (1965)	https://en.wikipedia.org/wiki/My_Funny_Valentine_(Miles_Davis_album)
+P08b	*	1964-02-12	Philharmonic Hall, Lincoln Center, New York	"Four" & More (1966)	https://en.wikipedia.org/wiki/Four_%26_More
+P09	*	1957-09-29	Civic Opera House, Chicago	Ella Fitzgerald at the Opera House (1958)	https://en.wikipedia.org/wiki/At_the_Opera_House
+P10	*	1965-12-22	Plugged Nickel, Chicago	Live at the Plugged Nickel (1976)	https://en.wikipedia.org/wiki/Live_at_the_Plugged_Nickel
+P11	*	1954-02-21	Birdland, New York	A Night at Birdland (1954)	https://en.wikipedia.org/wiki/A_Night_at_Birdland
+P12	*	1958-01-16	Pershing Lounge, Chicago	But Not for Me: Ahmad Jamal at the Pershing (1958)	https://en.wikipedia.org/wiki/But_Not_for_Me:_Ahmad_Jamal_at_the_Pershing
+P13	*	1957-11-29	Carnegie Hall, New York	Thelonious Monk Quartet with John Coltrane at Carnegie Hall (2005)	https://en.wikipedia.org/wiki/Thelonious_Monk_Quartet_with_John_Coltrane_at_Carnegie_Hall
+P14	*	1958-08-07	Five Spot Café, New York	Misterioso (1958)	https://en.wikipedia.org/wiki/Misterioso_(Thelonious_Monk_album)
+P15	*	1953-03-02	Finney Chapel, Oberlin College, Ohio	Jazz at Oberlin (1953)	https://en.wikipedia.org/wiki/Jazz_at_Oberlin
+P16	*	1954	University of Michigan, Ann Arbor	Jazz Goes to College (1954)	https://en.wikipedia.org/wiki/Jazz_Goes_to_College
+P17	*	1947-11-30	Symphony Hall, Boston	Satchmo at Symphony Hall (1951)	
+P18	*	1938-12-23	Carnegie Hall, New York	From Spirituals to Swing	https://en.wikipedia.org/wiki/From_Spirituals_to_Swing
+P19	*	1949	Shrine Auditorium, Los Angeles	Piano Starts Here (1968)	
+P20	*	1961-11-02	Village Vanguard, New York	Live! at the Village Vanguard (1962)	https://en.wikipedia.org/wiki/Coltrane_%22Live%22_at_the_Village_Vanguard
+P21	*	1963-10-08	Birdland, New York	Live at Birdland (1964)	https://en.wikipedia.org/wiki/Live_at_Birdland_(John_Coltrane_album)
+P22	*	1965-06-24	Half Note, New York	Smokin' at the Half Note (1965)	https://en.wikipedia.org/wiki/Smokin%27_at_the_Half_Note
+P23	*	1959-10	The Jazz Workshop, San Francisco	The Cannonball Adderley Quintet in San Francisco (1959)	https://en.wikipedia.org/wiki/The_Cannonball_Adderley_Quintet_in_San_Francisco
+P24	*	1960-07-13	Jazz à Juan, Juan-les-Pins, France	Mingus at Antibes (1976)	https://en.wikipedia.org/wiki/Mingus_at_Antibes
