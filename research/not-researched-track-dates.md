@@ -48,3 +48,60 @@ Prepared 2026-12-14. Spotify not called. Sources: **W** = Wikipedia raw wikitext
 - our tunes (3 of 6, confirmed by W + MB): Lover, Come Back to Me, Backwater Blues (catalog "Back Water Blues"), All of Me. Not ours: Crazy Love, Backstage Blues, Julie and Jake (the last two are instrumentals).
 - note: Spotify title is almost certainly "Newport '58" (EmArcy MG-36141, 1958/59; MB: "Newport '58", 1959). No album titled "Dinah Washington at Newport" found on W or MB. Date source is W only (single source).
 - verdict: ADD (3 tunes, all 1958-07-06).
+
+---
+
+# Batch R part 2 (R06-R12), prepared 2026-12-14. Same sources and conventions as above. Our-tune matching also tolerates a leading "A" (catalog "Night in Tunisia") and "I've" vs "I" (catalog "I Got It Bad"). Candidates checked and not chosen: Forest Flower (Charles Lloyd, 1966-09-18 Monterey + 1966-09-08 NYC studio-style tracks per W; only 1 of ours, East of the Sun); Dizzy Gillespie "Live at the 1965 Monterey Jazz Festival" (MB; 1 of ours, A Night in Tunisia); Dizzy "A Musical Safari - Live at the 1961 Monterey Jazz Festival" (MB; 1 of ours, Desafinado); no Coltrane or Witherspoon or Ellington Monterey album found on W category "Albums recorded at the Monterey Jazz Festival" or MB.
+
+### R06 Mingus at Monterey (Charles Mingus)
+- default: 1964-09-20 | Monterey Jazz Festival, Monterey, California | W (infobox "recorded September 20, 1964"; track list note "Recorded at the Monterey Jazz Festival in California on September 20, 1964") + JD (Mingus catalog JWS 001/002, "Monterey Jazz Festival, Monterey, CA, September 20, 1964"); agree
+- differing tracks: none; all live, one set, double LP issued in sides/parts (A Train, Orange Was the Color..., Meditations on Integration each split into Part I / Part II). No STUDIO tracks.
+- our tunes (6, confirmed by W + JD): Duke Ellington Medley pieces: I Got It Bad (and That Ain't Good) (listed as "I've Got It Bad"), In a Sentimental Mood, All Too Soon, Mood Indigo, Sophisticated Lady, Take the "A" Train (Parts I and II). Not ours: Orange Was the Color of Her Dress, Then Blue Silk; Meditations on Integration. Note: the 5 short Ellington items are medley segments (0:59 to 4:14), the A Train is 13:54 plus Part II.
+- note: Spotify likely "Mingus at Monterey" (Jazz Workshop / Prestige / Fantasy issues; may be split as Vol. 1 / Vol. 2). Tracks may be titled "Duke Ellington Medley: ..." which needs alias handling.
+- verdict: ADD (6 tunes, all 1964-09-20; medley segments are short).
+
+### R07 Live at Monterey Jazz Festival '63 (Thelonious Monk Quartet)
+- default: UNCERTAIN, 1963-09-21 or 1963-09-22 per track (see below) | Monterey Jazz Festival, Monterey, California | JD (Monk catalog: "Live At Monterey Jazz Festival 1963", Jazz Unlimited JUCD 2045/46, 1993) + W (Monk discography: "Live at Monterey Jazz Festival '63", Storyville 1994, recorded 1963-09-21, -22)
+- differing tracks (JD per-session dates; `track | date | source`):
+  - `I'm Getting Sentimental Over You, Well You Needn't, Light Blue, Criss Cross, Epistrophy | 1963-09-21 | JD`
+  - `Evidence, I Mean You, Sweet and Lovely, Bright Mississippi | 1963-09-22 | JD`
+  - No STUDIO tracks.
+  - Track-order conflict: MB (1994 release "Vol. 1 . 2") has disc 1 = Sentimental, Well You Needn't, Evidence, I Mean You and disc 2 = Light Blue, Criss Cross, Epistrophy, Sweet and Lovely, Bright Mississippi, so MB's disc split does not follow JD's two nights; use JD dates. MB groups the 1994 release as "Live at Monterey Jazz Festival, 1963, Volume 1 . 2" and the 1996-97 CDs as "Volume 1" / "Volume 2" [MB only for those groupings].
+- our tunes (6, confirmed by JD + MB; W date-only): I'm Getting Sentimental Over You, Well You Needn't, Epistrophy, Evidence, I Mean You, Sweet and Lovely. Not ours: Light Blue, Criss Cross, Bright Mississippi.
+- note: Spotify likely "Live at Monterey Jazz Festival 1963" / "Live at Monterey Jazz Festival '63" (possibly "Volume 1" and "Volume 2" as separate albums) and a 2026 MB release "The 1963 Monterey Jazz Festival" (MB first-release 2026; contents not checked). Possible other 1963-09 set from Monterey on separate Spotify albums; not verified.
+- verdict: ADD (6 tunes) with per-track dates 1963-09-21 / 1963-09-22 above; default UNCERTAIN only because the album spans two nights.
+
+### R08 Live at the 1963 Monterey Jazz Festival (Miles Davis Quintet)
+- default: 1963-09-20 | Monterey Jazz Festival, Monterey, California | W (album article infobox and lead: "recorded on September 20, 1963"); W only (JD Miles Davis page not fetched; MB not used for the date)
+- differing tracks: none; one set (Davis, George Coleman, Herbie Hancock, Ron Carter, Tony Williams). Track 1 "Waiting for Miles" (0:41) is an announcement/intro. No STUDIO tracks.
+- our tunes (4, W only): Autumn Leaves, So What, Stella by Starlight, Walkin'. Not ours: The Theme; Waiting for Miles (spoken intro).
+- note: Spotify likely "Live at the 1963 Monterey Jazz Festival" (Monterey Jazz Festival Records, 2007; released 2007-07-31 per W). Recorded 1963, not 2007.
+- verdict: ADD (4 tunes, all 1963-09-20; single source for date).
+
+### R09 Live at the 1964 Monterey Jazz Festival (Thelonious Monk)
+- default: 1964-09-20 | Monterey Jazz Festival, Monterey, California | W (Monk discography table: "Live at the 1964 Monterey Jazz Festival", Monterey Jazz Festival Records, 1964-09-20) [JD Monk catalog has no 1964 Monterey session; MB has no recording date]
+- differing tracks: none known; 6 tracks, one set (Monk Quartet). No STUDIO tracks. Conflict note: W discography lists release year 2007, MB lists the first release as 2005-03 (US) and 2007 (Europe, barcode 0888072303126); irrelevant to the recording date.
+- our tunes (4; titles from MB [MB only], date from W): Blue Monk, Evidence, Rhythm-a-ning, Straight No Chaser. Not ours: Bright Mississippi, Think of One.
+- note: Spotify likely "Live at the 1964 Monterey Jazz Festival" (Monterey Jazz Festival Records / Thelonious Monk). Track list from MB only; the date from W's discography table only.
+- verdict: ADD (4 tunes, all 1964-09-20; track list [MB only], date W only).
+
+### R10 Live at Carnegie Hall: 40th Anniversary Concert (Benny Goodman)
+- default: UNCERTAIN, 1978-01-17 as given in the request, not confirmed by any source I could read | Carnegie Hall, New York City | W (Benny Goodman discography lists only "1978 Benny Goodman Live at Carnegie Hall: 40th Anniversary Concert"; no day, no venue) ; MB has the release group with first-release 1986 (London/GB CD, 21 tracks, 2 discs) and no recording date or venue on the release or recordings [MB only for tracks]. JD has no Goodman page (404). The Wikipedia articles "The Famous 1938 Carnegie Hall Jazz Concert" and "Benny Goodman" do not mention the 1978 concert. Do not use 1986 (reissue date).
+- differing tracks: none known. All 21 tracks appear to be one concert (MB titles, no studio flag), but no source states per-track dates/venues. Studio tracks: none identified (unverified).
+- our tunes (17, [MB only] track list): Let's Dance, I've Found a New Baby, Send in the Clowns, Stardust (catalog "Star Dust"), Roll 'Em, King Porter Stomp, Yesterday, That's a Plenty, How High the Moon, Moonglow, Oh! Lady Be Good (catalog "Oh, Lady Be Good!"), Jersey Bounce, Seven Come Eleven, Someone to Watch Over Me, Please Don't Talk About Me When I'm Gone, Sing, Sing, Sing / Christopher Columbus (both ours, combined track), Goodbye. Not ours: Loch Lomond, I Love a Piano, Rocky Raccoon, Benny Goodman Medley (contents unknown).
+- note: Spotify likely "Live at Carnegie Hall: 40th Anniversary Concert" (London / Decca 1986 CD, 2 discs) or "Benny Goodman Live at Carnegie Hall - 40th Anniversary Concert". The 1938 and 1939 Carnegie sets are different concerts (MB: "Live at the Carnegie Hall 6 October 1939", 1990).
+- verdict: ADD-PARTIAL / hold on the date: tune list is solid (17 tunes), but the date 1978-01-17 comes only from the request. Use year 1978 (W) unless a second source for the day is found.
+
+### R11 Dizzy Gillespie and his Legendary Big Band Live at Carnegie Hall 1947 (Dizzy Gillespie) [Arco "Dizzy Gillespie at Carnegie Hall 1947" big-band set]
+- default: UNCERTAIN, 1947-09-29 only for the 5 tracks JD lists | Carnegie Hall, New York City | JD (Dizzy Gillespie catalog: Arco AL 8, "Dizzy Gillespie And His Orchestra", 1947 LP: big-band session "Carnegie Hall, NYC, September 29, 1947": Festival In Cuba, Panic In Puerto Rico, Bop Salad, A Serenade In Fifths, To Be Sure). The same LP also carries 1945-01-09 NYC studio tracks (Salt Peanuts as "Salted Peanuts", Be-Bop as "Dizzy's Fingers", I Can't Get Started, Good Bait per JD; these are STUDIO, not Carnegie).
+- differing tracks: MB release "Dizzy Gillespie and his Legendary Big Band Live at Carnegie Hall 1947" (US, no date; 10 tracks) [MB only]: Cool Breeze, Relaxin' at Camarillo, One Bass Hit, Nearness, Salt Peanuts, Afro-Cuban Drum Suite (Cubana Be-Cubana Bop), Hot House, Toccata for Trumpet, Oo-Pa-Pa-Da, Things to Come. CONFLICT: none of these 10 titles is in JD's 5-track 1947-09-29 big-band list, and JD gives no other big-band Carnegie 1947 session; JD's Carnegie 1947-09-29 quintet session (Savoy SJL 1177, Diz 'n Bird: A Night In Tunisia Pts 1-2, Dizzy Atmosphere, Groovin' High Pts 1-2, Confirmation) is the separate Parker set. No per-track date or venue found for the MB titles; W has no article on this album (fetch of the Diz 'n Bird article returned an error).
+- our tunes: JD set: 0 of 5. MB list [MB only, 3 certain]: Relaxin' at Camarillo, Salt Peanuts, Hot House; "Nearness" is probably "The Nearness of You" but unverified, not counted. Not ours: Cool Breeze, One Bass Hit, Afro-Cuban Drum Suite, Toccata for Trumpet, Oo-Pa-Pa-Da, Things to Come, Festival in Cuba, Panic in Puerto Rico, Bop Salad, A Serenade in Fifths, To Be Sure. (Catalog has "Night in Tunisia", "Groovin' High", "Dizzy Atmosphere", "Confirmation" but those are on the quintet Diz 'n Bird set, not this one.)
+- note: Spotify title probably "Dizzy Gillespie and His Legendary Big Band: Live at Carnegie Hall 1947" or similar bootleg-type reissue. Wikipedia's lead article on the concert not found.
+- verdict: SKIP (hold). The only claim of 3 tunes is [MB only] and conflicts with JD's track list for that night; date and per-track performance dates are not verifiable. Revisit only if a second source ties Salt Peanuts / Hot House / Relaxin' at Camarillo to 1947-09-29 Carnegie Hall.
+
+### R12 Further Adventures of Jimmy and Wes (Jimmy Smith and Wes Montgomery)
+- default: 1966-09-21 and 1966-09-28 (STUDIO) | Van Gelder Studio, Englewood Cliffs, New Jersey | W (infobox: type "studio", "recorded September 21 & 28, 1966", Van Gelder Studio; released 1968) + JD (Jimmy Smith / Wes Montgomery discography: Verve V6-8766, sessions "Van Gelder Studio, Englewood Cliffs, NJ, September 28, 1966": OGD, Call Me, Maybe September, Mellow Mood, King of the Road; September 21, 1966 is the Oliver Nelson Orchestra session); agree
+- differing tracks: none live. ALL tracks STUDIO: King of the Road, Maybe September, O.G.D. (Road Song), Call Me, Milestones, Mellow Mood, plus 'Round Midnight (bonus track on the CD). (Note JD dates the five V6-8766 tracks above to 1966-09-28; JD per-track dates for Milestones and 'Round Midnight not extracted.) It is a leftover from the sessions that produced "Jimmy & Wes: The Dynamic Duo" (Verve 1966); W says both were recorded in 1966 and this one was held until 1968.
+- our tunes (2, W): Milestones, 'Round Midnight (bonus track). Not ours: King of the Road, Maybe September, O.G.D., Call Me, Mellow Mood.
+- note: Spotify likely "Further Adventures of Jimmy and Wes" (Verve; 1968 release, W; JD 1969). Release-year conflict W 1968 vs JD 1969 is irrelevant to recording date.
+- verdict: SKIP (no live track; all studio, 1966-09-21/28 at Van Gelder Studio).
