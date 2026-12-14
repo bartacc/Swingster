@@ -50,6 +50,9 @@ summary and writes an HTML report to `coverage/index.html`; every pull request r
 Unit tests workflow, which fails on a failing test and posts the coverage report as a comment on the PR (updated on
 each push).
 
+Types: `npm run typecheck` (`tsc --noEmit` over the player, the admin dashboard and the Vite configs). Every pull
+request runs it in the Typecheck workflow, which fails on a type error; on `main` the deploy's builds run it too.
+
 Keyboard: `Space` play/pause · `R` reveal · `N` next tune and `I` more about the tune & band (after reveal).
 
 Dev-only layout preview without Spotify: `http://127.0.0.1:5173/?preview&song=caravan&rec=0&reveal`
