@@ -95,3 +95,44 @@
 ## A07  [Schaffhausen / Illinois Jacquet / 1978]
 
 ## A08  [Village Vanguard / Illinois Jacquet / 2000]
+  album 9 3eBJ6SREwgtQ8bWcFo6PE1 | The Jacquet Files, Vol. 9 (Big Band Live at the Village Vanguard 1987) | Illinois Jacquet | 2018-12-07 | 14 tracks
+  album 9 6Phq91t1hiSKSUjmuNtyK2 | The Jacquet Files, Vol. 1: Big Band Live at the Village Vanguard 1986 | Illinois Jacquet | 2017-09-29 | 14 tracks
+  album 9 1fggAFdk6Cz80TIdc3FgW8 | The Jacquet Files, Vol. 5 (Big Band Live at the Village Vanguard 1987) | Illinois Jacquet | 2018-02-16 | 11 tracks
+  album 9 1kXhk3Y19qQpYkWfI6A2vK | The Jacquet Files, Vol. 4 (Big Band Live at the Village Vanguard 1987) | Illinois Jacquet | 2018-02-17 | 15 tracks
+  album 9 0BS0iytTIq6Evm7djrd0UI | The Jacquet Files, Vol, 3 (Big Band Live at the Village Vanguard 1987) | Illinois Jacquet | 2018-02-16 | 13 tracks
+  TRACKS of 3eBJ6SREwgtQ8bWcFo6PE1 | The Jacquet Files, Vol. 9 (Big Band Live at the Village Vanguard 1987) (2018-12-07) | Squatty Roo Records
+  0YzKW9qoI1BU8cliEF6E1L | 1-1 Robbin’s Nest | Illinois Jacquet | 3:58
+  4yA34lZpxw6oWdhK10ov03 | 1-2 You Got It | Illinois Jacquet | 5:03
+  70GhIsMJtpcNRd8vWva8WD | 1-3 Smooth Sailing | Illinois Jacquet | 8:09
+  1v3j39JkSe945RIjyhVHOF | 1-4 Old Man River | Illinois Jacquet | 4:24
+  3hJFKheXeK6OKpY6iwYpFS | 1-5 More Than You Know | Illinois Jacquet | 5:25
+  1nPfpFRS8M7k2uBUJP0QPu | 1-6 Stompin’ at the Savoy | Illinois Jacquet | 4:51
+  6GOJHMFli8hOsAehpAxnY1 | 1-7 Bubbles | Illinois Jacquet | 6:32
+  2Ymsg9vCRCkyWJTMIKPoUe | 1-8 Blues for Louisiana | Illinois Jacquet | 4:44
+  7a4lTB1AWaFSDF2hd2A24Z | 1-9 Perdido | Illinois Jacquet | 16:35
+  6smCFxhMbVzHUbMsyG81Rl | 1-10 Flying Home | Illinois Jacquet | 3:55
+  7q3GbWlTBUzTP11plGpqtb | 1-11 Tickle Toe | Illinois Jacquet | 7:18
+  3FUoXAxI49jjDpwkX7VEwr | 1-12 Port of Rico | Illinois Jacquet | 5:00
+  5ChO6KcaoLLKvvK4Li1Zqt | 1-13 One O’clock Jump | Illinois Jacquet | 4:51
+  286cZ7O4hWJyMS54Ezp4F2 | 1-14 Robbin’s Nest (Outro) [Live] | Illinois Jacquet | 1:32
+
+## A08b  [Jacquet Files Vol. 4 / Illinois Jacquet / 2000]
+  album 9 1kXhk3Y19qQpYkWfI6A2vK | The Jacquet Files, Vol. 4 (Big Band Live at the Village Vanguard 1987) | Illinois Jacquet | 2018-02-17 | 15 tracks
+  TRACKS of 1kXhk3Y19qQpYkWfI6A2vK | The Jacquet Files, Vol. 4 (Big Band Live at the Village Vanguard 1987) (2018-02-17) | Squatty Roo Records
+  5QbsShQGBAvmErpuaPOWYs | 1-1 Three Buckets of Jive (Live) | Illinois Jacquet | 5:39
+  3E8MOtkpuKexJvCGRtPz8Q | 1-2 On the Sunny Side of the Street (Live) | Illinois Jacquet | 7:43
+  1krvAn5JaOcjweVmaCVmOd | 1-3 Old Man River (Live) | Illinois Jacquet | 3:06
+  05OZjVd2A1nCiAf4t13Q1V | 1-4 April in Paris (Live) | Illinois Jacquet | 4:33
+  1mOYAOf7mXrtNCmgqggxIx | 1-5 A Night in Tunisia (Live) | Illinois Jacquet | 7:48
+  4ASWgooUR9LR3u6fZlWzBl | 1-6 The Man I Love (Live) | Illinois Jacquet | 7:21
+  3BLpM0fwZXTZ2jEMQASBad | 1-7 Stompin’ at the Savoy (Live) | Illinois Jacquet | 4:58
+  1w3Bv8WCQVKXvzEjyvG5pE | 1-8 Sweet Georgia Brown (Live) | Illinois Jacquet | 15:33
+  3voXyOlGyOZfwswNHQAbm8 | 1-9 Blues for Louisiana (Live) | Illinois Jacquet | 5:17
+  3segfytPHkultVq5pFRNU0 | 1-10 How Insensitive (Live) | Illinois Jacquet | 6:26
+  3Iw6t8bnnJuWwQBc2soNft | 1-11 Take the 'A’ Train (Live) | Illinois Jacquet | 9:47
+  12U3NdYxQvy7po1ieyCXYZ | 1-12 Woody N’ You (Live) | Illinois Jacquet | 3:18
+  0idtNwOzNmYO4Ov8eeYvrd | 1-13 Harvard Blues (Live) | Illinois Jacquet | 5:52
+  4JjeSJHZjPt8eObHzb6LRf | 1-14 One O’ Clock Jump (Live) | Illinois Jacquet | 7:33
+  2XoiaZFzj7XMNbvQb5bN0u | 1-15 Robbin’s Nest (Live) | Illinois Jacquet | 2:49
+
+## A09  [Swingin' Live / Illinois Jacquet / 2006]
