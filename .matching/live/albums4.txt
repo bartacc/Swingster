@@ -1,0 +1,31 @@
+Q01 | Twelve Nights in Hollywood | Ella Fitzgerald | 2009
+Q02 | London House Sessions | Oscar Peterson | 1996
+Q03 | Ella in Rome | Ella Fitzgerald | 1988
+Q04 | Great Paris Concert | Duke Ellington | 1963
+Q05 | Mister Kelly's | Sarah Vaughan | 1958
+Q06 | Carnegie Hall Concert | Billie Holiday | 1961
+Q08 | Still Live | Keith Jarrett | 1988
+Q09 | Live in London | Chet Baker | 2016
+Q10 | At Storyville | Charlie Parker | 1985
+Q11 | Ella in Hollywood | Ella Fitzgerald | 1961
+Q12 | At Carnegie Hall | Miles Davis | 1962
+Q13 | Montreux Jazz Festival | Bill Evans | 1968
+Q14 | Goodman in Moscow | Benny Goodman | 1962
+Q15 | Tribute | Keith Jarrett | 1990
+Q16 | Village Vanguard | Art Pepper | 1980
+Q17 | Alhambra | Duke Ellington | 1958
+Q18 | Miles Davis in Europe | Miles Davis | 1964
+Q19 | At Storyville | Stan Getz | 1951
+Q20 | Montreux '77 | Ella Fitzgerald | 1977
+Q21 | Stratford Shakespearean Festival | Oscar Peterson | 1956
+Q22 | At Town Hall | Bill Evans | 1967
+Q23 | Bill Evans Live | Bill Evans | 1971
+Q24 | Ronnie Scott's | Chet Baker | 1987
+Q25 | At Carnegie Hall | Dave Brubeck | 1963
+Q26 | Diz 'n Bird in Concert | Dizzy Gillespie | 1959
+Q27 | Standards Live | Keith Jarrett | 1986
+Q28 | Smokin' in Seattle | Wes Montgomery | 2017
+Q29 | At Town Hall | Nina Simone | 1959
+Q30 | Homecoming | Dexter Gordon | 1977
+Q31 | Carnegie Hall Concert | Dizzy Gillespie | 1961
+Q32 | Basie at Birdland | Count Basie | 1961
