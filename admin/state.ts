@@ -3,9 +3,10 @@
 import type { Mode } from './credits.ts';
 import { liveOnly } from './scope.ts';
 
-export type View = 'songs' | 'dist' | 'artists';
+export type View = 'songs' | 'dist' | 'artists' | 'albums';
 export type Bucket = 'decade' | 'year';
 export type SongSort = 'most' | 'fewest' | 'rank';
+export type AlbumSort = 'songs' | 'title' | 'year';
 /** Which songs the Songs table lists: '' = songs with recordings, 'all', or an exact recording count ('0', '5'…). */
 export type CountFilter = string;
 /** Songs by the status of their first recording: on Spotify, known but not on Spotify, or not known. */
@@ -16,7 +17,7 @@ const list = (k: string) => (p.get(k) ?? '').split(',').filter(Boolean);
 const oneOf = <T extends string>(v: string | null, options: readonly T[], fallback: T): T => (options.includes(v as T) ? (v as T) : fallback);
 
 export const state = {
-  view: oneOf(p.get('view'), ['songs', 'dist', 'artists'] as const, 'songs') as View,
+  view: oneOf(p.get('view'), ['songs', 'dist', 'artists', 'albums'] as const, 'songs') as View,
   // Artists (also filters Years & genres)
   query: p.get('q') ?? '',
   mode: (p.get('mode') === 'all' ? 'all' : 'billed') as Mode,
@@ -32,6 +33,10 @@ export const state = {
   count: (p.get('n') ?? '') as CountFilter,
   orig: oneOf(p.get('orig'), ['', 'spotify', 'missing', 'unknown'] as const, '') as OrigFilter,
   showAllSongs: false,
+  // Albums
+  albumQuery: p.get('aq') ?? '',
+  albumSort: oneOf(p.get('asort'), ['songs', 'title', 'year'] as const, 'songs') as AlbumSort,
+  showAllAlbums: false,
   /** Every tab counts live recordings only (set from the header; changing it reloads the page). */
   live: liveOnly,
 };
@@ -50,6 +55,8 @@ export function saveUrl(): void {
   set('sort', state.sort, 'most');
   set('n', state.count);
   set('orig', state.orig);
+  set('aq', state.albumQuery.trim());
+  set('asort', state.albumSort, 'songs');
   set('live', state.live ? '1' : '');
   history.replaceState(null, '', url);
 }
