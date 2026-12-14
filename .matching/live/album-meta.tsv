@@ -45,3 +45,47 @@ P10	December 23, 1965	1965-12-23	Plugged Nickel, Chicago
 P09	goody,? goody	1957-10-07	Shrine Auditorium, Los Angeles
 P18	flying home	1939-12-24	Carnegie Hall, New York
 P18	don.?t be that way|ain.?t got nobody	SKIP	-
+# JATP albums (from research/jatp-track-dates.md; source: jazzdisco.org unless noted)
+J01	*	SKIP		Classic Jazz At The Philharmonic Jam Sessions (1950-1957)	https://www.jazzdisco.org/
+J01	@^1-[3-9]$	1950-09-16	Carnegie Hall, New York
+J01	@^(1-1[01]|2-\d+)$	1952-09-13	Carnegie Hall, New York
+J01	@^(3-\d+|4-([1-9]|1[0-2]))$	1953-09-19	Carnegie Hall, New York
+J01	@^(4-14|5-\d+|6-1)$	1954-09-17	Bushnell Memorial Auditorium, Hartford, Connecticut
+J01	@^6-[3-8]$	1955-10-02	Civic Opera House, Chicago
+J02	*	SKIP		The Greatest Jazz Concert in the World (1975)	https://www.jazzdisco.org/
+J02	blood count|rockin|satin doll|mood indigo|got it bad|things ain|cotton ?tail	1967-03-26	Carnegie Hall, New York
+J02	a.? train|prelude to a kiss	1967-07-01	Hollywood Bowl, Los Angeles
+J03	*	1983-10-28	Yoyogi National Stadium, Tokyo	Return to Happiness: JATP, Yoyogi National Stadium, Tokyo, 1983 (1986)	https://www.jazzdisco.org/
+J04	*	1953-11	Nichigeki Theatre, Tokyo	J.A.T.P. in Tokyo: Live at the Nichigeki Theatre 1953 (1977)	https://www.jazzdisco.org/
+J05	*	1972-06-02	Civic Auditorium, Santa Monica, California	Jazz at the Santa Monica Civic '72 (1972)	https://www.jazzdisco.org/
+J06	*	1954-09-17	Bushnell Memorial Auditorium, Hartford, Connecticut	Norman Granz' Jazz at the Philharmonic Vol. 17 (1954)	https://www.jazzdisco.org/
+J07	*	1952-09-13	Carnegie Hall, New York	The Oscar Peterson Trio at JATP	https://www.jazzdisco.org/
+J08	*	SKIP		Bird and Pres: The '46 Concerts (1977)	https://www.jazzdisco.org/
+J08	i got rhythm	1946-04-22	Embassy Auditorium, Los Angeles
+J08	crazy rhythm|sweet georgia|man i love|get started|lady be good|after you.?ve gone	1946-01-28	Philharmonic Auditorium, Los Angeles
+J09	*	1953-09-19	Carnegie Hall, New York	Norman Granz' Jazz at the Philharmonic Vol. 16 (1954)	https://www.jazzdisco.org/
+J10	*	1960-11-21	Konserthuset, Stockholm	Jazz at the Philharmonic in Europe (1963)	https://www.jazzdisco.org/
+J10	a.? train|indiana|medley	SKIP	-
+J11	*	1950-09-16	Carnegie Hall, New York	Midnight Jazz at Carnegie Hall	https://www.jazzdisco.org/
+J12	*	1944-07-02	Philharmonic Auditorium, Los Angeles	The Historic Recordings (1976)	https://www.jazzdisco.org/
+J12	@^2-	SKIP	-
+J13	*	1949-09-18	Carnegie Hall, New York	The Ella Fitzgerald Set: Jazz at the Philharmonic (1983)	https://www.jazzdisco.org/
+J14	*	1949-02-11	Carnegie Hall, New York	J.A.T.P. at Carnegie Hall 1949 (2002)	https://www.jazzdisco.org/
+J16	*	1975-07-16	Montreux Jazz Festival, Montreux	Jazz at the Philharmonic at the Montreux Jazz Festival 1975 (1975)	https://www.jazzdisco.org/
+J17	*	1955-10-02	Civic Opera House, Chicago	Norman Granz' Jazz at the Philharmonic Vol. 18 (1955)	https://www.jazzdisco.org/
+J18	*	SKIP		Carnegie Blues: Jazz at the Philharmonic (1985)	https://www.jazzdisco.org/
+J18	tea for two	1946-06-03	Carnegie Hall, New York
+J18	i got rhythm	1946-06-17	Carnegie Hall, New York
+J19	*	1955-02-02	Stockholm, Sweden	The Exciting Battle: J.A.T.P. Stockholm '55 (1974)	https://www.jazzdisco.org/
+J22	*	1949-09-18	Carnegie Hall, New York	Bird & Pres: Carnegie Hall 1949 (1983)	https://www.jazzdisco.org/
+J23	*	1951-10-12	Shrine Auditorium, Los Angeles	Intermission Riff (1988)	https://www.jazzdisco.org/
+J24	*	1949-09-18	Carnegie Hall, New York	The Coleman Hawkins Set: Jazz at the Philharmonic (1983)	https://www.jazzdisco.org/
+J25	*	SKIP		The Rarest Concerts: Jazz at the Philharmonic (1983)	https://www.jazzdisco.org/
+J25	new baby	1946-04-22	Embassy Auditorium, Los Angeles
+J25	get started	1946-05-27	Carnegie Hall, New York
+J27	*	1947-04-05	Carnegie Hall, New York	Charlie Ventura's Carnegie Hall Concert (1955)	https://www.jazzdisco.org/
+J29	*	SKIP		Debut: The Clef/Mercury Duo Recordings 1949-1951	https://www.jazzdisco.org/
+J29	only have eyes|fine and dandy	1949-09-18	Carnegie Hall, New York
+J29	tea for two	1950-09-16	Carnegie Hall, New York
+J30	*	SKIP		Violins No End (1984)	https://www.jazzdisco.org/
+J30	how high the moon|moonlight in vermont	1957-05-02	Salle Pleyel, Paris
