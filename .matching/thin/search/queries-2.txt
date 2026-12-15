@@ -1,3 +1,31 @@
+492-f1 | Swanee River | Hugh Laurie | Let Them Talk | 2010
+492-f2 | Swanee River | Alvin and the Chipmunks | Sing Again with The Chipmunks | 1959
+520-f1 | Swingin' the Blues | Count Basie | Sing Along with Basie | 1958
+520-f2 | Swingin' the Blues | Count Basie | Kansas City Powerhouse | 1947
+520-f3 | Swingin' the Blues | Count Basie | Columbia Years | 1939
+556-f1 | Struttin' with Some Barbecue | Louis Armstrong | | 1954
+556-f2 | Struttin' with Some Barbecue | Lawson-Haggart Jazz Band | | 1953
+677-f1 | Ballin' the Jack | Sidney DeParis | | 1944
+677-f2 | Ballin' the Jack | Danny Kaye | | 1947
+677-f3 | Ballin' the Jack | Louisiana Rhythm Kings | | 1929
+677-f4 | Ballin' the Jack | Georgia Gibbs | | 1950
+872-f1 | The Bad and the Beautiful | Sam Taylor | Plays The Bad and the Beautiful | 1962
+917-f1 | Away in a Manger | Dave Brubeck | A Dave Brubeck Christmas | 1996
+917-f2 | Away in a Manger | Carla Bley | Carla's Christmas Carols | 2008
+931-f1 | Every Tub | Count Basie | Sing Along with Basie | 1958
+931-f2 | Every Tub | Count Basie | Birdland 1956 | 1956
+931-f3 | Every Tub | Count Basie | Stars of Birdland | 1955
+931-f4 | Every Tub | Count Basie | Live 1953 At Birdland | 1953
+931-f5 | Every Tub | Count Basie | At the Auditorium 1946 | 1946
+936-f1 | Make Believe | Monty Alexander | Steamin' | 1994
+938-f1 | Mambo Inn | Grant Green | The Latin Bit | 1962
+940-f1 | You're the Top | Louis Armstrong | I've Got the World on a String | 1957
+940-f2 | You're the Top | Hal Kemp | | 1934
+944-f1 | Time Out | Count Basie | Columbia Years | 1939
+948-f1 | Opus One | Gene Krupa | | 1945
+948-f2 | Opus One | Sy Oliver | | 1958
+989-f1 | It Came Upon a Midnight Clear | Carla Bley | Carla's Christmas Carols | 2008
+989-f2 | It Came Upon a Midnight Clear | Harold Danko | Jazz City Christmas | 1989
 1010-f1 | Bolero at the Savoy | Gene Krupa | Complete Jazz Series 1941-1942 | 1941
 1052-f1 | Carelessly | Lennie Hayton | | 1937
 1052-f2 | Carelessly | Kay Thompson | | 1937
