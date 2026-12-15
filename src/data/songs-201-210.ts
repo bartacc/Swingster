@@ -1624,7 +1624,7 @@ export const songs: Song[] = [
         originalRelease: 'Time (LP)',
         genre: 'Hard bop',
         style: 'Piano trio',
-        danceable: true,
+        danceable: false,
         sources: [cjs('blues-in-the-night').url],
       },
       {

@@ -242,7 +242,7 @@ export const songs: Song[] = [
         recorded: '1958-09',
         genre: 'Hard bop',
         style: 'Hard bop',
-        danceable: true,
+        danceable: false,
         sources: ['https://en.wikipedia.org/wiki/Chet_Baker_in_New_York'],
       },
       {
@@ -1822,7 +1822,7 @@ export const songs: Song[] = [
         originalRelease: 'Prestige (Work Time)',
         genre: 'Hard bop',
         style: 'Hard bop',
-        danceable: true,
+        danceable: false,
         sources: ['https://en.wikipedia.org/wiki/Work_Time'],
       },
       {

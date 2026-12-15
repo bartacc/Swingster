@@ -231,7 +231,7 @@ export const songs: Song[] = [
         originalRelease: 'EmArcy MG 36037, 1955',
         genre: 'Hard bop',
         style: 'Hard bop',
-        danceable: true,
+        danceable: false,
         isFirstRecording: true,
         note: 'From the original EmArcy album. From Study In Brown; 4:57.',
         sources: ['https://jazzomat.hfm-weimar.de/dbformat/synopsis/solo94.html', 'https://www.radioswissjazz.ch/en/music-database/title/82047fd325928101e79420c3cca79229c82', 'https://en.wikipedia.org/wiki/Study_in_Brown'],

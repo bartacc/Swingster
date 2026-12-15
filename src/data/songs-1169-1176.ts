@@ -248,7 +248,7 @@ export const songs: Song[] = [
         originalRelease: 'Kenny Burrell, Prestige PRLP 7088, 1957 (reissued as Blue Moods, 1964)',
         genre: 'Hard bop',
         style: 'Hard bop',
-        danceable: true,
+        danceable: false,
         note: 'From Kenny Burrell; 9:17.',
         sources: [],
       },

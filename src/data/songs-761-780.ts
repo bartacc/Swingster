@@ -608,7 +608,7 @@ export const songs: Song[] = [
         originalRelease: 'EmArcy MG-26043, Clifford Brown and Max Roach (1955)',
         genre: 'Hard bop',
         style: 'Hard bop',
-        danceable: true,
+        danceable: false,
         isFirstRecording: true,
         note: 'Master 10880 from the 6 August 1954 session; the album article gives an album range of 3 and 6 August.',
         sources: ['https://www.jazzdisco.org/max-roach/discography/', 'https://en.wikipedia.org/wiki/Daahoud'],

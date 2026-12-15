@@ -895,7 +895,7 @@ export const songs: Song[] = [
         originalRelease: 'Max Roach + 4 (EmArcy)',
         genre: 'Hard bop',
         style: 'Hard bop',
-        danceable: true,
+        danceable: false,
         sources: [CJS('just-one-of-those-things')],
       },
       {
@@ -1895,7 +1895,7 @@ export const songs: Song[] = [
         originalRelease: 'Contemporary',
         genre: 'Hard bop',
         style: 'West Coast hard bop',
-        danceable: true,
+        danceable: false,
         note: 'This is the master take; an alternate take of 4:21 also exists.',
         sources: [WIKI('Sonny_Rollins_and_the_Contemporary_Leaders')],
       },

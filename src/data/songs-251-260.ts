@@ -245,7 +245,7 @@ export const songs: Song[] = [
         originalRelease: 'Art Blakey!!!!! Jazz Messengers!!!!! (Impulse!, 1961)',
         genre: 'Hard bop',
         style: 'Hard bop',
-        danceable: true,
+        danceable: false,
         note: 'From the album sessions of June 13–14, 1961; the day of this track is not stated.',
         sources: ['https://en.wikipedia.org/wiki/Art_Blakey_and_the_Jazz_Messengers_(1961_album)', 'https://thejazztome.info/art-blakey-impulse-art-blakey-jazz-messengers'],
       },

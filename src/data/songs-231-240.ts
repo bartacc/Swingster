@@ -368,7 +368,7 @@ export const songs: Song[] = [
         originalRelease: 'The Sound of Sonny (Riverside, 1957)',
         genre: 'Hard bop',
         style: 'Hard bop',
-        danceable: true,
+        danceable: false,
         sources: ['https://en.wikipedia.org/wiki/The_Sound_of_Sonny'],
       },
       {

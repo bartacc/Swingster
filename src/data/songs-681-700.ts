@@ -1230,7 +1230,7 @@ export const songs: Song[] = [
         originalRelease: 'Debut, Mingus at the Bohemia',
         genre: 'Hard bop',
         style: 'Live quintet',
-        danceable: true,
+        danceable: false,
         live: true,
         note: 'Live at the Café Bohemia (6:02).',
         sources: ['https://en.wikipedia.org/wiki/Mingus_at_the_Bohemia'],

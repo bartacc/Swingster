@@ -52,6 +52,22 @@ spread is why tempo isn't a criterion.
 | 1920s classic blues singers (piano or small band, no drums) | yes | Blues dancing |
 | 1950s rock and roll and rockabilly | yes | Boogie Woogie dancing |
 
+A second round looked at hard bop and mainstream jazz:
+
+| Recording | Danceable | Why |
+| --- | --- | --- |
+| Miles Davis Quintet, *It Could Happen to You* (1956) | yes | Medium swing, walking bass, steady drums |
+| Red Garland Trio, *A Foggy Day* (1956) | yes | Light, bluesy, swinging trio |
+| Lou Donaldson Quintet, *Stella by Starlight* (1958) | yes | Relaxed, bluesy groove leaning toward soul jazz |
+| Lee Morgan, *The Sidewinder* (1963) | no | Straight-eighth boogaloo groove, not swing |
+| Miles Davis, *Autumn Leaves* (live, 1964) | no | Tony Williams era: the time stretches and breaks |
+| Clifford Brown–Max Roach, *Stompin’ at the Savoy* (1954) | no | Busy, melodic drumming up front |
+| Cannonball Adderley, *Love for Sale* (1958) | no | Latin-vamp sections, fast blowing |
+| Johnny Griffin, *All the Things You Are* (1957) | no | Blowing session, dense solos |
+| Ahmad Jamal Trio, Erroll Garner Trio | yes | Steady trio pulse (Garner's strummed left hand) |
+| Illinois Jacquet, Arnett Cobb | yes | Texas tenor riffs over swing-to-R&B grooves |
+| Joe Pass, Tommy Flanagan trios | yes | Light, but the time is steady |
+
 The project owner also noted that **most bebop and instrumental cool jazz is not good for dancing**. Only big
 bands and medium blues or riff tunes in those genres count.
 
@@ -66,7 +82,7 @@ Take the first rule that applies.
 3. **Not a 4/4 swing or shuffle feel**: no. That covers waltzes and other 3/4 or 6/8 pieces (*Someday My Prince Will
    Come*, *My Favorite Things*, *All Blues*, *Afro Blue*, *Footprints*, *West Coast Blues*), 5/4 (*Take Five*),
    bossa nova and samba (*Blue Bossa*, *Desafinado*, *Corcovado*, *Wave*…) and modal vamps (*So What*,
-   *Impressions*, *Maiden Voyage*, *Dolphin Dance*, *Nardis*). Exception: Afro-Cuban, mambo and boogaloo
+   *Impressions*, *Maiden Voyage*, *Dolphin Dance*, *Nardis*) and straight-eighth boogaloo (*The Sidewinder*). Exception: Afro-Cuban and mambo
    grooves (conga-driven, big band) are danceable.
 4. **Genre "Other"** (rock, pop, folk, stage and film): yes for rock and roll, rockabilly, jump, R&B, blues,
    soul, funk, gospel with a band, western swing, gypsy jazz, ska, twist and dance bands. No for opera, art
@@ -83,7 +99,15 @@ Take the first rule that applies.
 7. **Modern genres** (everything else): no for ballads (a tune almost always played slow, such as *Body and Soul*,
    *’Round Midnight*, *Lush Life* or *Misty*, or a style saying "ballad" or "torch"), recordings with strings, and
    duos. Otherwise by genre:
-   - **Hard bop, Soul jazz, Mainstream jazz**: yes. Their rhythm sections play steady time and grooves.
+   - **Soul jazz, Mainstream jazz**: yes. Their rhythm sections play steady time and grooves.
+   - **Hard bop**: yes for relaxed, medium swing over a walking bass with drums that stay in the background
+     (Miles Davis 1955–62, Red Garland, Lou Donaldson, Dexter Gordon, Kenny Burrell, Wes Montgomery, Horace
+     Silver), and for blues or groove tunes (*Moanin’*, *Walkin’*, *Work Song*, *The Preacher*). No when the
+     drums are busy or interactive, for blowing sessions, and over straight-eighth funk or boogaloo grooves:
+     Max Roach and Clifford Brown, Sonny Rollins, Johnny Griffin, Lee Morgan, Freddie Hubbard, Jackie McLean,
+     Booker Ervin, Joe Henderson, Elvin Jones, Mingus, Monk's quartets, Miles Davis from 1963 and Art Blakey from
+     1961. Also no for tunes hard-bop groups play with Latin-vamp sections (*Night in Tunisia*, *Love for
+     Sale*, *Caravan*, *On Green Dolphin Street*, *Con Alma*, *Poinciana*, *Bésame Mucho*, *Cherokee*).
    - **Vocal jazz**: yes with a swinging band, big band, trio or combo. No for cool or chamber vocals and cabaret.
    - **Bebop**: no, *except* big bands and medium blues or riff tunes (*Now's the Time*, *Billie's Bounce*,
      *Blue Monk*, *Straight, No Chaser*, *Bags' Groove*, *Au Privave*, *Cheryl*…).
@@ -101,7 +125,7 @@ not laws.
 
 ## In the catalog (December 2026)
 
-6,644 of 10,108 recordings are danceable. The first pass applied the rules above from each recording's genre,
-style, personnel, notes and tune, then the owner's calibration examples were checked against it. The admin
+6,422 of 10,108 recordings are danceable. The first pass applied the rules above from each recording's genre,
+style, personnel, notes and tune, then the owner's two rounds of calibration examples were checked against it. The admin
 dashboard tags every danceable recording in its Songs and Albums lists, so mistakes are easy to find and fix
 by hand.

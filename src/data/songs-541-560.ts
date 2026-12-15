@@ -1034,7 +1034,7 @@ export const songs: Song[] = [
         originalRelease: 'Impulse! A-22 (Cabin in the Sky)',
         genre: 'Hard bop',
         style: 'Trombone with big group; Manny Albam arrangements',
-        danceable: true,
+        danceable: false,
         note: 'Title track of Fuller’s Impulse! album, recorded April 24-25, 1962.',
         sources: ['https://en.wikipedia.org/wiki/Cabin_in_the_Sky_(Curtis_Fuller_album)'],
       },

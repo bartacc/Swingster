@@ -137,7 +137,7 @@ export const songs: Song[] = [
         originalRelease: 'Blue Note, Dippin\' (1966)',
         genre: 'Hard bop',
         style: 'Hard bop quintet',
-        danceable: true,
+        danceable: false,
         sources: ['https://en.wikipedia.org/wiki/Dippin%27'],
       },
       {

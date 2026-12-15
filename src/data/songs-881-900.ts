@@ -1792,7 +1792,7 @@ export const songs: Song[] = [
         originalRelease: 'Contemporary, Way Out West (1957)',
         genre: 'Hard bop',
         style: 'Saxophone trio, western theme',
-        danceable: true,
+        danceable: false,
         note: 'One search snippet says March 16; Wikipedia says March 7.',
         sources: ['https://en.wikipedia.org/wiki/Way_Out_West_(Sonny_Rollins_album)'],
       },

@@ -848,7 +848,7 @@ export const songs: Song[] = [
         originalRelease: 'Prestige PRLP 7201',
         genre: 'Hard bop',
         style: 'Prestige blowing session / jam session',
-        danceable: true,
+        danceable: false,
         note: 'jazzdisco session date; originalRelease from its listing. Spotify: Groove Blues (2000), 11:35.',
         sources: ['https://www.jazzdisco.org/gene-ammons/discography/'],
       },
@@ -1725,7 +1725,7 @@ export const songs: Song[] = [
         originalRelease: 'Cool Struttin’ (Blue Note, bonus track)',
         genre: 'Hard bop',
         style: 'Hard bop',
-        danceable: true,
+        danceable: false,
         sources: [CJS('lover')],
       },
       {
@@ -2011,7 +2011,7 @@ export const songs: Song[] = [
         originalRelease: 'Peckin’ Time (Blue Note BLP 1574)',
         genre: 'Hard bop',
         style: 'Hard bop',
-        danceable: true,
+        danceable: false,
         sources: [WIKI('Peckin%27_Time')],
       },
       {

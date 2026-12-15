@@ -156,7 +156,7 @@ export const songs: Song[] = [
         originalRelease: 'Blue Note BST 84154 (Idle Moments)',
         genre: 'Hard bop',
         style: 'Guitar-led sextet',
-        danceable: true,
+        danceable: false,
         note: 'The issued LP take; an even longer alternate from November 4 was added on CD.',
         sources: [
           'https://en.wikipedia.org/wiki/Idle_Moments',
@@ -1439,7 +1439,7 @@ export const songs: Song[] = [
         originalRelease: 'Prestige (Tenor Madness)',
         genre: 'Hard bop',
         style: 'Hard bop quartet',
-        danceable: true,
+        danceable: false,
         note: 'Rollins with Miles Davis’s rhythm section of the day.',
         sources: [
           'https://en.wikipedia.org/wiki/Tenor_Madness',
@@ -1678,7 +1678,7 @@ export const songs: Song[] = [
         originalRelease: 'Blue Note (A Night at Birdland)',
         genre: 'Hard bop',
         style: 'Hard bop quintet, live',
-        danceable: true,
+        danceable: false,
         live: true,
         note: 'From the February 1954 Birdland night with Clifford Brown and Lou Donaldson.',
         sources: [

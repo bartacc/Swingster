@@ -1187,7 +1187,7 @@ export const songs: Song[] = [
         originalRelease: 'There Will Never Be Another You',
         genre: 'Hard bop',
         style: 'Hard bop (live)',
-        danceable: true,
+        danceable: false,
         live: true,
         note: 'Concert date from the album’s Wikipedia article; Spotify: There Will Never Be Another You (Live At The Museum Of Modern Art, New York, 1965), 549.',
         sources: ['https://musicbrainz.org/recording/6bc9d225-4a06-4ead-b942-cabf60dda1e3', 'https://en.wikipedia.org/wiki/There_Will_Never_Be_Another_You_(album)'],
@@ -1510,7 +1510,7 @@ export const songs: Song[] = [
         originalRelease: 'Like Someone in Love (Blue Note, issued later)',
         genre: 'Hard bop',
         style: 'Hard bop',
-        danceable: true,
+        danceable: false,
         sources: ['https://www.jazzdisco.org/art-blakey/discography/'],
       },
       {
@@ -1991,7 +1991,7 @@ export const songs: Song[] = [
         originalRelease: 'Blows His Horn (Prestige)',
         genre: 'Hard bop',
         style: 'Hard bop with Latin percussion',
-        danceable: true,
+        danceable: false,
         sources: [CJS('sometimes-i-m-happy')],
       },
       {
@@ -2246,7 +2246,7 @@ export const songs: Song[] = [
         originalRelease: 'Impulse!',
         genre: 'Hard bop',
         style: 'Hard bop',
-        danceable: true,
+        danceable: false,
         sources: [CJS('gee-baby-ain-t-i-good-to-you'), 'https://www.jazzdisco.org/art-blakey/discography/'],
       },
       {

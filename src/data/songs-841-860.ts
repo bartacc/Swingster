@@ -941,7 +941,7 @@ export const songs: Song[] = [
         originalRelease: 'Blue Note (LP, 1958)',
         genre: 'Hard bop',
         style: 'Hard bop',
-        danceable: true,
+        danceable: false,
         sources: ['https://en.wikipedia.org/wiki/Cool_Struttin%27'],
       },
       {
@@ -1149,7 +1149,7 @@ export const songs: Song[] = [
         originalRelease: 'Pacific Jazz (LP, 1967)',
         genre: 'Hard bop',
         style: 'Hard bop',
-        danceable: true,
+        danceable: false,
         sources: ['https://en.wikipedia.org/wiki/Structurally_Sound'],
       },
       {

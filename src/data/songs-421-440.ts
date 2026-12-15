@@ -543,7 +543,7 @@ export const songs: Song[] = [
         originalRelease: 'United Artists (Benny Golson and the Philadelphians, 1958)',
         genre: 'Hard bop',
         style: 'The composer\'s own hard bop version',
-        danceable: true,
+        danceable: false,
         sources: ['https://en.wikipedia.org/wiki/Benny_Golson_and_the_Philadelphians'],
       },
       {
@@ -555,7 +555,7 @@ export const songs: Song[] = [
         originalRelease: 'Blue Note (Swing, Swang, Swingin\', 1960)',
         genre: 'Hard bop',
         style: 'Hard bop quartet',
-        danceable: true,
+        danceable: false,
         sources: ['https://en.wikipedia.org/wiki/Swing,_Swang,_Swingin%27'],
       },
       {

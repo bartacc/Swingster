@@ -68,7 +68,7 @@ export const songs: Song[] = [
         originalRelease: 'Riverside, 1957-04',
         genre: 'Hard bop',
         style: 'Hard bop',
-        danceable: true,
+        danceable: false,
         sources: ['https://en.wikipedia.org/wiki/Brilliant_Corners'],
       },
       {
@@ -1797,7 +1797,7 @@ export const songs: Song[] = [
         originalRelease: 'Candid CJM 8014, 1961',
         genre: 'Hard bop',
         style: 'Hard bop',
-        danceable: true,
+        danceable: false,
         note: 'Parlan is credited on the original LP under the pseudonym Felix Krull.',
         sources: ['https://www.jazzdisco.org/booker-ervin/discography'],
       },

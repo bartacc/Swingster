@@ -1492,7 +1492,7 @@ export const songs: Song[] = [
         originalRelease: 'RCA Victor (The Bridge, 1962)',
         genre: 'Hard bop',
         style: 'Pianoless quartet',
-        danceable: true,
+        danceable: false,
         sources: ['https://en.wikipedia.org/wiki/The_Bridge_(Sonny_Rollins_album)'],
       },
       {
@@ -2285,7 +2285,7 @@ export const songs: Song[] = [
         originalRelease: 'Prestige (4, 5 and 6, 1956)',
         genre: 'Hard bop',
         style: 'Hard bop',
-        danceable: true,
+        danceable: false,
         note: 'Recorded at the sessions of July 13 and 20, 1956; the track date is not given.',
         sources: ['https://en.wikipedia.org/wiki/4,_5_and_6'],
       },

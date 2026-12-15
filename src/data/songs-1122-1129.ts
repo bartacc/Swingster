@@ -462,7 +462,7 @@ export const songs: Song[] = [
         originalRelease: 'In Concert: Live at Philharmonic Hall (1997)',
         genre: 'Hard bop',
         style: 'Hard bop (live)',
-        danceable: true,
+        danceable: false,
         live: true,
         note: 'Concert date from MusicBrainz (crowd-edited); Spotify: Miles Davis In Concert: Live At Philharmonic Hall, 558.',
         sources: ['https://musicbrainz.org/recording/8ace6b85-df50-4086-bd77-b7851cb12169'],

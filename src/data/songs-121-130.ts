@@ -1863,7 +1863,7 @@ export const songs: Song[] = [
         originalRelease: 'Blue Note (The Magnificent Thad Jones)',
         genre: 'Hard bop',
         style: 'Hard bop',
-        danceable: true,
+        danceable: false,
         sources: [CJS('april-in-paris')],
       },
       {

@@ -1783,7 +1783,7 @@ export const songs: Song[] = [
         originalRelease: 'Soul Groove (Atlantic LP 1431, 1964)',
         genre: 'Hard bop',
         style: 'Tenor and trombone sextet',
-        danceable: true,
+        danceable: false,
         sources: ['https://www.jazzdisco.org/atlantic-records/discography-1963/#630516'],
       },
       {

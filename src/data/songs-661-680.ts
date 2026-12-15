@@ -1683,7 +1683,7 @@ export const songs: Song[] = [
         location: 'New York',
         genre: 'Hard bop',
         style: 'Two-tenor hard bop',
-        danceable: true,
+        danceable: false,
         note: 'Recorded at Plaza Sound Studios, New York, on November 4 and 10, 1960.',
         sources: ['https://en.wikipedia.org/wiki/Tough_Tenors'],
       },
