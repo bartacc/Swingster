@@ -1989,7 +1989,7 @@ export const songs: Song[] = [
         originalRelease: 'Great Jazz Standards (World Pacific, 1959)',
         genre: 'Cool jazz',
         style: 'Cool jazz, big-band arrangement',
-        danceable: false,
+        danceable: true,
         note: 'Recorded in early 1959; Wikipedia does not give the track’s own date.',
         sources: ['https://en.wikipedia.org/wiki/Great_Jazz_Standards'],
       },

@@ -51,7 +51,7 @@ export const songs: Song[] = [
         originalRelease: 'Norgran MGN 1003 (LP)',
         genre: 'Latin jazz',
         style: 'Afro-Cuban bop',
-        danceable: false,
+        danceable: true,
         isFirstRecording: true,
         note: 'The Afro album was made in two 1954 sessions (May 24 and June 3), and Wikipedia does not say which one produced this track.',
         sources: ['https://en.wikipedia.org/wiki/Afro_(album)'],

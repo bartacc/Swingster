@@ -1248,7 +1248,7 @@ export const songs: Song[] = [
         originalRelease: 'The Latin Side of Vince Guaraldi (Fantasy, 1964)',
         genre: 'Latin jazz',
         style: 'Latin jazz',
-        danceable: false,
+        danceable: true,
         note: 'Year only.',
         sources: [
           'https://en.wikipedia.org/wiki/What_Kind_of_Fool_Am_I%3F',

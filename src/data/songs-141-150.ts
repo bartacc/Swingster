@@ -1378,7 +1378,7 @@ export const songs: Song[] = [
         originalRelease: 'The Latin Connection (Contemporary)',
         genre: 'Latin jazz',
         style: 'Latin jazz',
-        danceable: false,
+        danceable: true,
         sources: [CJS('flamingo')],
       },
       {

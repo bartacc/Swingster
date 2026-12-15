@@ -464,7 +464,7 @@ export const songs: Song[] = [
         originalRelease: 'Verve (Soul Bird: Whiffenpoof)',
         genre: 'Latin jazz',
         style: 'Latin vibes quintet',
-        danceable: false,
+        danceable: true,
         note: 'Titled “Soul Bird (Tin Tin Deo)” on Soul Bird: Whiffenpoof (2:38).',
         sources: ['https://en.wikipedia.org/wiki/Soul_Bird:_Whiffenpoof'],
       },

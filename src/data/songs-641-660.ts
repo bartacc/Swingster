@@ -205,7 +205,7 @@ export const songs: Song[] = [
         originalRelease: 'Hep (transcriptions issued decades later)',
         genre: 'Cool jazz',
         style: 'Cool-school big-band transcription',
-        danceable: false,
+        danceable: true,
         note: 'A 1948 radio transcription (2:05) first issued on the Hep CD The 1948 Transcription Performances; the year comes from a Gerry Mulligan site snippet (“recorded NYC 1948”).',
         sources: ['https://gerrymulligan.com/?p=713'],
       },

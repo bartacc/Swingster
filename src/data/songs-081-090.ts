@@ -1562,7 +1562,7 @@ export const songs: Song[] = [
         originalRelease: 'La Onda Va Bien (Concord Picante)',
         genre: 'Latin jazz',
         style: 'Latin-tinged vibraphone jazz',
-        danceable: false,
+        danceable: true,
         sources: [CJS('star-eyes')],
       },
       {

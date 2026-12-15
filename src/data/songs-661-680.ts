@@ -344,7 +344,7 @@ export const songs: Song[] = [
         recorded: '1965-06-22',
         genre: 'Latin jazz',
         style: 'Latin vibes jazz',
-        danceable: false,
+        danceable: true,
         note: 'Recorded for Soul Bird: Whiffenpoof.',
         sources: ['https://www.radioswissjazz.ch/en/music-database/title/7303d58a092bdb47670a5ddd60f5b34671e7', 'https://en.wikipedia.org/wiki/Soul_Bird:_Whiffenpoof'],
       },

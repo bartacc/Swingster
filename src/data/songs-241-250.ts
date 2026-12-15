@@ -1263,7 +1263,7 @@ export const songs: Song[] = [
         recorded: '1935-09-05',
         genre: 'Latin jazz',
         style: 'Latin dance band',
-        danceable: false,
+        danceable: true,
         isFirstRecording: true,
         note: 'From a compilation of Cugat’s 1933–1942 Waldorf-Astoria orchestra records.',
         sources: ['https://www.classicjazzstandards.com/songs/begin-the-beguine/'],

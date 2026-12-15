@@ -1668,7 +1668,7 @@ export const songs: Song[] = [
         originalRelease: 'Victor 20-2480 (78)',
         genre: 'Bebop',
         style: 'Big-band bebop',
-        danceable: false,
+        danceable: true,
         isFirstRecording: true,
         note: 'Recorded at the same session as “Oop-Pop-A-Da”.',
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/300009588'],

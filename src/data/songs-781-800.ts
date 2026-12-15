@@ -2614,7 +2614,7 @@ export const songs: Song[] = [
         originalRelease: 'El Sonido Nuevo (Verve V6-8651, 1966)',
         genre: 'Latin jazz',
         style: 'Latin vibes and piano',
-        danceable: false,
+        danceable: true,
         sources: ['https://www.jazzdisco.org/verve-records/discography-1966/#660525'],
       },
       {

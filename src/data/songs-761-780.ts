@@ -1713,7 +1713,7 @@ export const songs: Song[] = [
         originalRelease: "Fantasy 3295, Cal Tjader's Concert by the Sea (1959)",
         genre: 'Latin jazz',
         style: 'Latin jazz (live)',
-        danceable: false,
+        danceable: true,
         live: true,
         isFirstRecording: true,
         sources: ['https://www.jazzdisco.org/fantasy-records/discography-1959-1960', 'https://en.wikipedia.org/wiki/Afro_Blue'],
@@ -1768,7 +1768,7 @@ export const songs: Song[] = [
         originalRelease: 'Verve V6-8614, Soul Sauce (1965)',
         genre: 'Latin jazz',
         style: 'Latin jazz',
-        danceable: false,
+        danceable: true,
         sources: ['https://en.wikipedia.org/wiki/Soul_Sauce'],
       },
       {

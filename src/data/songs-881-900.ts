@@ -713,7 +713,7 @@ export const songs: Song[] = [
         originalRelease: 'Limelight, Soul Español (1966)',
         genre: 'Latin jazz',
         style: 'Piano quartet with congas',
-        danceable: true,
+        danceable: false,
         note: 'Recorded on December 12 and 14, 1966.',
         sources: ['https://en.wikipedia.org/wiki/Soul_Espa%C3%B1ol'],
       },

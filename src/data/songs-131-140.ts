@@ -1998,7 +1998,7 @@ export const songs: Song[] = [
         originalRelease: 'Uno Dos Tres 1•2•3 (Verve)',
         genre: 'Latin jazz',
         style: 'Latin jazz',
-        danceable: false,
+        danceable: true,
         sources: [WIKI('Uno_Dos_Tres_1%E2%80%A22%E2%80%A23')],
       },
       {

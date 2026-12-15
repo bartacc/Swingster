@@ -2313,7 +2313,7 @@ export const songs: Song[] = [
         originalRelease: 'Jazzheads (2018)',
         genre: 'Latin jazz',
         style: 'Live Latin jazz big band',
-        danceable: false,
+        danceable: true,
         live: true,
         note: 'Live at Dizzy\'s Club, New York (3:55); date from a search snippet of AllMusic.',
         sources: ['https://www.allmusic.com/album/west-side-story-reimagined-mw0003180309'],

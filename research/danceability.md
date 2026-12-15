@@ -116,8 +116,11 @@ Take the first rule that applies.
    - **Modal & post-bop**: no, except on the same blues or groove tunes.
    - **Contemporary jazz**: yes for organ groups, big bands, neo-traditional, New Orleans, hard bop, blues, soul and
      funk. No for fusion, piano trios and the rest.
-   - **Latin jazz**: yes for Afro-Cuban, mambo and conga-driven or big-band Latin jazz. No for bossa nova, samba
-     and Brazilian-flavoured pieces.
+   - **Latin jazz**: decided before rules 3 and 7, because the Latin percussion keeps a strong pulse. Yes,
+     ballads and 6/8 grooves (*Afro Blue*) included: Afro-Cuban, mambo, Cal Tjader's vibes groups, Latin big
+     bands. No for bossa nova, samba and Brazilian-flavoured pieces, solo, duos and strings. The owner's rule:
+     Latin-jazz takes on tunes like *Night in Tunisia* or *Caravan* are danceable. Hard bop and bebop small-group
+     versions of the same tunes stay not danceable (see Hard bop and Bebop).
 
 When a recording is known to break the rule for its category (an uptempo romp on a "ballad" tune, a
 solo-piano stride piece, a bebop track with an unusually steady groove), decide by ear. The rules are defaults,
@@ -125,7 +128,7 @@ not laws.
 
 ## In the catalog (December 2026)
 
-6,422 of 10,108 recordings are danceable. The first pass applied the rules above from each recording's genre,
+6,443 of 10,108 recordings are danceable. The first pass applied the rules above from each recording's genre,
 style, personnel, notes and tune, then the owner's two rounds of calibration examples were checked against it. The admin
 dashboard tags every danceable recording in its Songs and Albums lists, so mistakes are easy to find and fix
 by hand.

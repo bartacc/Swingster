@@ -2315,7 +2315,7 @@ export const songs: Song[] = [
         originalRelease: 'Dizzy Gillespie at Newport (Verve, 1957)',
         genre: 'Bebop',
         style: 'Big-band bebop (live)',
-        danceable: false,
+        danceable: true,
         live: true,
         sources: ['https://en.wikipedia.org/wiki/Dizzy_Gillespie_at_Newport'],
       },

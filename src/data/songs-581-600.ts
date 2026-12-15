@@ -1371,7 +1371,7 @@ export const songs: Song[] = [
         originalRelease: 'Fantasy 3310 (1961)',
         genre: 'Latin jazz',
         style: 'Vibraphone with Clare Fischer arrangements',
-        danceable: false,
+        danceable: true,
         note: 'From Cal Tjader’s West Side Story (2:49); Wikipedia says 18 October 1960 and jazzdisco November 1960, so only the year is kept.',
         sources: ['https://en.wikipedia.org/wiki/West_Side_Story_(Cal_Tjader_album)'],
       },
