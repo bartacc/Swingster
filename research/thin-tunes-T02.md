@@ -19,6 +19,9 @@ In catalog: McKinney's Cotton Pickers 1928-07-12; Miff Mole's Little Molers 1928
 
 Dated candidates: 7 (Benson Orchestra 1923, Oriole Orchestra and Nichols-era others have no date in any snippet).
 
+### Spotify matching
+Matched: Bechet Blue Note Jazzmen 1950 (Blue Note CD Vol. 2, 2:46); Original Wolverines 1927 (Chicago Style 1927-30, 2:50); Ted Lewis 1928 (Classic Sessions 1928-29, 3:06, matched by compilation and length); Zutty Singleton 1940 (New Orleans Jazz, recorded in 1940, 3:10); Don Redman 1940 (Complete Jazz Series 1930-1940, title dated 01-17-40, 2:52). Left out: Red Nichols 1930 (several Nichols versions on Spotify, none tied to the 1930 session); Gumin (not queried).
+
 ## 839 Summer Night
 In catalog: Miles Davis 1963-04-17; Joe Pass 1989-12. (First, not on Spotify: Guy Lombardo 1936-11-24.)
 
@@ -32,6 +35,9 @@ In catalog: Miles Davis 1963-04-17; Joe Pass 1989-12. (First, not on Spotify: Gu
 | Chick Corea Akoustic Band, Belgrade | | 1987-10-01 (one snippet; the live album is called a bootleg) | Wikipedia Summer Night: Live (search snippet) | Summer Night: Live | | 10:16 | Not counted |
 
 Dated candidates: 5 plus the two earlier-searched ones (fewer than 6 new: 1936 film song, little documented jazz repertoire; the web-search quota ended before more could be checked).
+
+### Spotify matching
+Matched: Jarrett (Bye Bye Blackbird, 6:38); Getz (The Master, 9:59); Purim (Butterfly Dreams 1973 original, 5:51). Left out: Owens, Lyman, Corea (not found/not queried).
 
 ## 845 My Monday Date
 In catalog: Armstrong Hot Five 1928-06-27 (first); Armstrong All Stars 1951-01-30.
@@ -47,6 +53,9 @@ In catalog: Armstrong Hot Five 1928-06-27 (first); Armstrong All Stars 1951-01-3
 
 Dated candidates: 5 new (Bob Crosby, Bolling and Hines Plays Hines have no date; Hines solo 1928 has an identical-compilation problem).
 
+### Spotify matching
+Matched: Armstrong 1939 'Our Monday Date' (The Decca Singles 1935-1946, 2:24). Left out: Hines 1961 (no album hit); Hines 1928 solo (OKeh and QRS takes cannot be told apart on the compilations); Noone 1928 ('A Monday Date' and 'My Monday Date' tracks on Spotify, dates 07-23 and 08-23 conflict).
+
 ## 872 Bad and the Beautiful (Theme from the)
 In catalog: Bennett and Evans 1976-09; Haden Quartet West 1991-10. (First: Percy Faith 1953-04-16, not on Spotify.)
 
@@ -58,6 +67,9 @@ In catalog: Bennett and Evans 1976-09; Haden Quartet West 1991-10. (First: Percy
 | Sam "The Man" Taylor | | 1962-02-20 (snippet, source not named: not counted) | | | Plays The Bad and the Beautiful | | Not queried |
 
 Dated candidates: 1 new (the web-search quota ended; Raksin, Jackson, Malone, Hyman, Bennett solo remain undated).
+
+### Spotify matching
+Matched (searches 872-1, 872-f1): Sun Ra (Bad and Beautiful, 2:45; Wikipedia lists the title track as the film theme, session Nov/Dec 1961); Sam Taylor 1962 (Plays the Bad and the Beautiful, 3:57). Left out: Taylor reissues, Victor Young/Collette (not queried).
 
 ## 917 Away in a Manger
 In catalog: Ella Fitzgerald 1967-07; Dennis Day 1950-07-12. (First, not on Spotify: Trapp Family Choir 1940-02-21.)
@@ -71,9 +83,15 @@ In catalog: Ella Fitzgerald 1967-07; Dennis Day 1950-07-12. (First, not on Spoti
 
 Dated candidates: 2 new (the carol was recorded in few jazz versions; the quota ended before more could be checked).
 
+### Spotify matching
+Matched: Burrell (Have Yourself a Soulful Little Christmas, 3:02); Loretta Lynn (Country Christmas, '2005 Edit' of the original, 2:22); Brubeck (A Dave Brubeck Christmas, 5:03); Bley (Carla's Christmas Carols, 5:52). Left out: Burrell and Brubeck compilation/anniversary duplicates.
+
 ## 931 Every Tub
 In catalog: Basie 1938-02-16 (first); Basie 1952-01-25.
 No new dated candidate found: the only searches possible found nothing beyond Basie 1938, 1952 and the 1960 remake (The Count Basie Story, 1960-06/07, already in the notes, left out earlier because no track could be tied). Dated candidates: 0 new.
+
+### Spotify matching
+Matched: Basie Decca 1938-02-16 as the first recording (The Complete Decca Recordings, 3:15, the label compilation). Left out: Birdland/Auditorium/Sing Along candidates (searches found no track tied to those sessions); Verve Jazz Masters 2 (2:47) is probably the 1952 Clef session already in the catalog; the 1937 Olympic date stays unconfirmed, firstRecording unchanged.
 
 ## 936 Make Believe
 In catalog: Whiteman/Crosby 1928-01-27 (first); Tony Martin 1946-12-21.
@@ -89,6 +107,9 @@ In catalog: Whiteman/Crosby 1928-01-27 (first); Tony Martin 1946-12-21.
 
 Dated candidates: 5 (jazz versions with a documented date are scarce; web-search quota ended).
 
+### Spotify matching
+Matched (release years only, dateIsRelease): Streisand (The Third Album, 2:39); Steve Lawrence (Steve Lawrence Sound, 1:59). Left out: Young Jessie (search found only an unrelated Jessie Rathbun track); Burl Ives (album year 1964 vs Spotify 1965); Monty Alexander (Spotify hit is Steaming Hot 1985, not Steamin'); Hawkins 1944 (date from a snippet with unconfirmed title).
+
 ## 938 Mambo Inn
 In catalog: Basie 1956-01-05; Shearing Quintet 1958. (No first recording.)
 
@@ -98,6 +119,9 @@ In catalog: Basie 1956-01-05; Shearing Quintet 1958. (No first recording.)
 | Howard Lanin | | 1957-05-16 | DAHR Decca, per notes | Decca | | | Dance band (not queried) |
 
 Dated candidates: 2 (the Machito year is weak; no other dated version found).
+
+### Spotify matching
+Matched: Grant Green, The Latin Bit, 1962-04-26 (Wikipedia: tracks 1-7, Mambo Inn is track 1; 5:52). Left out: Machito (year-only, weak date). No first recording set.
 
 ## 940 You're the Top
 In catalog: Whiteman 1934-10-26 (first); Ella Fitzgerald 1956; Streisand live 2012.
@@ -111,9 +135,16 @@ In catalog: Whiteman 1934-10-26 (first); Ella Fitzgerald 1956; Streisand live 20
 
 Dated candidates: 2 new queried, 2 earlier ones (jazz versions with dates are scarce; quota ended).
 
+### Spotify matching
+Matched: Louis Armstrong (I've Got the World on a String, 2:33). Left out: Anita O'Day (hits are compilations, bonus track's own session unknown); Streisand/O'Neal (1991 compilation, 4:08 not the soundtrack); Hal Kemp (date from a bot-checked snippet, lengths 2:20/3:19 inconsistent).
+
 ## 944 Time Out
 In catalog: Basie 1937-08-09 (first); Basie 1960-07-13. Re-read of freddiegreen.org shows only the 1960 version.
 No new dated candidate found (a rarely recorded Basie original; Basie in London 1956 does not contain it). Dated candidates: 0 new.
+
+### Spotify matching
+
+Matched: none new. The 1939 Basie date is flagged in the notes (same source and date as another title) and the other Spotify Basie hits (Basie's Best 3:04, World's Greatest Jazz Collection 3:02, Listen My Children 3:09) are reissues of the 1937 Decca master already in the catalog. Search 944-f1 only; no 1939 album track found.
 
 ## 948 Opus One
 In catalog: Tommy Dorsey 1944-11-14 (as "Opus No. 1").
@@ -124,3 +155,7 @@ In catalog: Tommy Dorsey 1944-11-14 (as "Opus No. 1").
 | Gene Krupa and Anita O'Day | | 1945-08-21 (one source 08-02; no URL) | 78rpm listing | Columbia 37224 | | | Not counted |
 
 Dated candidates: 1 new (few dated versions found; web-search quota ended).
+
+### Spotify matching
+
+Matched: Gene Krupa with Anita O'Day, 1945-08-21 (gkrp.net: Columbia 37224, matrix CO-35110-1, 2:55), Spotify Let Me Off Uptown: The Best of Anita O'Day, 2:55. Left out: Krupa 1956 'Opus 1' (Compact Jazz: Best of the Big Bands, 3:34; the Drummer Man track list and date could not be confirmed, only the session date from musicfactsdb); Sy Oliver 1958 Sentimental Sy (release year from an unfetched SecondHandSongs snippet, no source stating the issue date); other Krupa compilations carry the same 1945 master.

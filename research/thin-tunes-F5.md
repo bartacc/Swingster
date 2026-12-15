@@ -22,17 +22,29 @@ In catalog: Louis Jordan and His Tympany Five 1949-04-12 (1).
 
 Dated candidates: 1 (no other cover found; Wikipedia names none; a search for blues-revival and Chris Barber versions found only a Shazam title "Louis Jordan & Chris Barber" not shown to hold this song)
 
+### Spotify matching
+
+No Spotify candidate was available: the notes name no cover except Joe Morris 1949 (query 1199-f1), which is in queries-4 and was not run (search-4.txt is empty). 1 → 1; query 1199-f1 still to run.
+
 ## 1203 Salt Pork, West Virginia
 
 In catalog: Louis Jordan 1945-07-16 and 1956-10-29 (2).
 
 Dated candidates: 0 new (Wikipedia and a web search name only Ramblin' Jack Elliott live in 1975-76; no studio cover or album)
 
+### Spotify matching
+
+No candidates and no queries. 2 → 2.
+
 ## 1204 Boogie Woogie Blue Plate
 
 In catalog: Louis Jordan and His Tympany Five 1947-04-23 (1).
 
 Dated candidates: 0 new (Wikipedia and a web search show no cover or album by anyone else)
+
+### Spotify matching
+
+No candidates and no queries. 1 → 1.
 
 ## 1217 R.M. Blues
 
@@ -120,6 +132,10 @@ In catalog: none (0). First-pass candidates: Lutcher 1947, Ruth Brown 1964, Benn
 | Nellie Lutcher on Marian McPartland's Piano Jazz | Lutcher piano and vocal; McPartland piano | broadcast spring 1986 (taping date not confirmed; an eTree entry says a taping of 1985-12-16 that aired 1986-04-24, not tied to this episode) | WFDD https://wfdd.org/story/nellie-lutcher-piano-jazz and NPR https://www.npr.org/2016/11/18/502487319/nellie-lutcher-on-piano-jazz (snippets) | Marian McPartland's Piano Jazz with Nellie Lutcher, Jazz Alliance | Piano Jazz with Nellie Lutcher | | Live radio session, flagged: date unconfirmed |
 
 Dated candidates: 4 (3 from the first pass plus this flagged one; no other cover found)
+
+### Spotify matching
+
+Matched: Nellie Lutcher 1947-04-10, Real Gone Gal (Capitol, 2002 compilation of her Capitol sides), 2:24, the length of the 78 (now the first recording, 1 recording). Left out: Ruth Brown (search found only a 1972 album, not Ruth Brown '65); Benny Waters 1981 (Hurry On Down, Storyville, 3:59: not confirmed to be Lutcher's song); other Lutcher compilation tracks (same master, one session kept); the McPartland Piano Jazz query (1193-f1) was not run (search-4 is empty).
 
 ## 1210 All She Wants to Do Is Rock
 

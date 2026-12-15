@@ -17,6 +17,10 @@ In catalog: Louis Jordan and His Tympany Five (1947-04-23), Chuck Brown and the 
 
 Dated candidates: 4 (fewer than 6: Dave Guard and the Calypsonians' version is on The Capitol Years, 2:32, but the compilation spans 1957-1964 and gives no date for the track; Joe Jackson, Ella Fitzgerald and Five Guys Named Moe versions were looked for and not found)
 
+### Spotify matching
+
+Matched: Randy Weston, The Modern Art of Jazz (original 1957 album track, 3:39; the 1998 and 2015 reissues were not used); Chuck Berry, Fresh Berry's (2:16; Spotify's 1965-01-01 date is a placeholder, session 1-2 September 1965); The Neville Brothers, Fiyo on the Bayou (3:34, dated by release April 1981); Dirty Dozen Brass Band, Buck Jump (4:10, dated by release 25 May 1999). Left out: Chuck Berry on the 2009 Complete Chess compilation (same track, a later issue).
+
 ## 1079 Blue Light Boogie
 
 In catalog: Louis Jordan and His Tympany Five (1950-06), Taj Mahal (1993).
@@ -26,6 +30,10 @@ In catalog: Louis Jordan and His Tympany Five (1950-06), Taj Mahal (1993).
 | Magic Sam | | released 1961 (snippet, SecondHandSongs listing; the Wikipedia singles table does not show the year clearly) | https://en.wikipedia.org/wiki/Magic_Sam (Chief C7033A, composer Jessie Mae Robinson) | Chief C7033 (single), 1961 | Magic Sam compilations (Cobra/Chief sides, e.g. With a Feeling) | | Chicago blues |
 
 Dated candidates: 1 (fewer than 6: SecondHandSongs lists about 30 covers (Del Rey and the Blues Gators 1985, Crowbar 1986, Texana Dames 1990, Mary Coughlan 2002, Gary Clark Jr., Peter Tork and Shoe Suede Blues 2013, Black Sorrows 2015, Bill Wyman's Rhythm Kings 2018) but only as snippet years with no album, so no query lines). DAHR matrix 120080 is a re-edited single-part version from the same 1950-06-26 session, not a separate recording.
+
+### Spotify matching
+
+Matched: none new. Left out: all six Magic Sam hits (Spotify has only compilations of Cobra/Chief sides of uncertain provenance, 2:27-2:41, and the 1961 Chief single length is unknown).
 
 ## 1080 Tippin' In
 
@@ -40,39 +48,75 @@ In catalog: Erskine Hawkins and His Orchestra (1945-01-10).
 
 Dated candidates: 4 (fewer than 6: Billy Vaughn 1960, King Curtis 1961, Wild Bill Davis 1965 and Shirley Scott 1966 appear in a SecondHandSongs snippet with years only and no album, and the search quota ran out before they could be checked; Bobby Smith's own 1950 version, Ralph Flanagan 1952 and Erskine Hawkins Sextet 1960 are already candidates in the notes)
 
+### Spotify matching
+
+Matched: Jack McDuff, Tough 'Duff (original 1960 album, 5:22); Lou Donaldson, Rough House Blues (5:22 on Spotify against 4:50 in the album listing; single session, so kept; Spotify dates the album 1964-01-01, a placeholder); Johnny Hodges and Earl Hines, Stride Right (3:12; the Spotify album is the 2005 reissue of the 1966 album). Left out: Jack McDuff alternates (5:40 listing with Jimmy Forrest, the 2019 remaster, and the compilations: same session, one track kept); Pete Fountain (no hit).
+
 ## 1081 Who Threw the Whiskey in the Well
 
 In catalog: Lucky Millinder (Wynonie Harris) 1944-05-25.
 
 No new candidates. Wikipedia lists only Millinder, Louis Prima (already a noted candidate, no date) and Bull Moose Jackson's answer song "I Know Who Threw the Whiskey in the Well" (1945-12-19, Queen 4116), which is a different song. Dated candidates: 0 new (no other cover found in sources read; search quota ran out).
 
+### Spotify matching
+
+No candidates from this batch. Still 1 recording.
+
 ## 1085 (Opportunity Knocks But Once) Snatch and Grab It
 
 In catalog: Julia Lee and Her Boy Friends (released 1947). Wikipedia lists no covers. Dated candidates: 0 new (the revival rows already in the notes were searched earlier; Fia Sco's album is dated 2015 on Spotify against 2014 in the notes, which is a date issue, not a bad query).
+
+### Spotify matching
+
+No candidates: the research found 0 new dated covers and no search lines were run; recordings unchanged (1).
 
 ## 1086 King Size Papa
 
 In catalog: Julia Lee and Her Boy Friends (1947-11-11). Wikipedia lists no covers. Dated candidates: 0 new (Dana Gillespie's version was found earlier only on a 1996 album).
 
+### Spotify matching
+
+No candidates: the research found 0 new dated covers and no search lines were run; recordings unchanged (1).
+
 ## 1087 I Love You Yes I Do
 
 In catalog: Bull Moose Jackson (1947-08), plus one other. Wikipedia (https://en.wikipedia.org/wiki/I_Love_You,_Yes_I_Do) lists only the Jackson 1947 and 1961 versions and James Brown. The James Brown live version of 1962-10-24 sits inside the 6:27 medley "Please, Please, Please / You've Got the Power / ... / I Love You, Yes I Do / ..." on Live at the Apollo (https://en.wikipedia.org/wiki/Live_at_the_Apollo_(1963_album)), so a title search for the tune cannot find it. Dated candidates: 0 new.
+
+### Spotify matching
+
+No candidates: 0 new dated covers; James Brown's live version sits inside a 6:27 medley track, not a separate tune track. No search lines run; recordings unchanged (2).
 
 ## 1089 Long Gone (Parts I and II)
 
 In catalog: Sonny Thompson (1947-11). Dated candidates: 0 new (the Wikipedia page for the song was not found and no dated cover turned up before the search quota ran out).
 
+### Spotify matching
+
+No candidates: 0 new dated covers; no search lines run; recordings unchanged (1).
+
 ## 1090 Corn Bread
 
 In catalog: Hal Singer Sextette (1948) and one other. Wikipedia (Corn Bread and Hal Singer articles) names no covers or remakes. Dated candidates: 0 new.
+
+### Spotify matching
+
+No candidates: 0 new dated covers; no search lines run; recordings unchanged (2).
 
 ## 1091 Am I Asking Too Much
 
 In catalog: Dinah Washington (1947). No song article found. Dated candidates: 0 new.
 
+### Spotify matching
+
+No candidates: 0 new dated covers; no search lines run; recordings unchanged (1).
+
 ## 1092 Blues After Hours
 
 In catalog: Pee Wee Crayton (1948). Wikipedia lists no covers. Dated candidates: 0 new.
+
+### Spotify matching
+
+No candidates: 0 new dated covers; no search lines run; recordings unchanged (1).
 
 ## Earlier first recordings
 

@@ -14,6 +14,10 @@ No new candidate. Wikipedia's Andy Kirk page and the search results list no othe
 
 Dated candidates: 0 new (no cover or remake found in any source read)
 
+### Spotify matching
+
+No candidates; no search run. Stays at 1 recording (Kirk).
+
 ## 1063 A Slip of the Lip (Can Sink a Ship)
 
 In catalog: Duke Ellington and His Famous Orchestra (Ray Nance), 1942-07-28 (first).
@@ -21,6 +25,10 @@ In catalog: Duke Ellington and His Famous Orchestra (Ray Nance), 1942-07-28 (fir
 No new candidate. The only other version is Ellington's World Transcriptions remake of November 1943 (already in the earlier notes, left out because Spotify cannot tell it from the Victor side). No cover or tribute recording was found.
 
 Dated candidates: 0 new (no cover found)
+
+### Spotify matching
+
+Ellington 1943-05-01 Treasury Show candidate (F2): its search line 1063-f1 was not run (search-4 stopped by RATE LIMITED, QUOTA_EXCEEDED); rerun later. The November 1943 transcription stays out (indistinguishable from the Victor side).
 
 ## 1065 That Ain't Right
 
@@ -34,6 +42,10 @@ In catalog: King Cole Trio, 1941-10 (first); Frankie Laine, 1957.
 
 Dated candidates: 2 new (fewer than 6: Kathi McDonald, Andrea Gylfa and Seth Sharp, Martin Lechner and a Bunny Banks Trio cover exist but no year or date could be found; Wikipedia and the Nat King Cole discography list no later Cole recording). Mildred Bailey is not re-queried: Spotify's tracks carry other dates than DAHR's.
 
+### Spotify matching
+
+Matched: Claes Janson, Rune Gustafsson, Hans Backenroth, Nat King Cole Forever (Spotify date 2011-01-01), 3:57; dated by album release 2000 (dateIsRelease, SecondHandSongs). Left out: Fats Waller hits (Last Testament 2:59, Complete Recorded Works Vol. 6 3:02, V-Disc 3:21, Honeysuckle Rose 3:21): none credits Ada Brown or the 1943 Stormy Weather soundtrack, so they cannot be tied to the film session of 1943-01-23. Mildred Bailey: not searched (Spotify dates differ from DAHR).
+
 ## 1066 When My Man Comes Home
 
 In catalog: Buddy Johnson and His Orchestra (Ella Johnson), 1942-07-30 (first); Etta Jones with Houston Person, listed as 1998.
@@ -46,6 +58,10 @@ Dated candidates: 1 new (fewer than 6: Wikipedia lists no covers; WhoSampled and
 
 Catalog note: Wikipedia's page for the album My Buddy: Etta Jones Sings the Songs of Buddy Johnson gives the recording date as 1997-12-11 (M & I Recording Studios, New York; HighNote HCD 7026, released 1998-05-19), with Etta Jones vocals, Houston Person tenor saxophone, Norman Simmons piano, John Webber bass, Kenny Washington drums; the catalog row has only "1998". https://en.wikipedia.org/wiki/My_Buddy:_Etta_Jones_Sings_the_Songs_of_Buddy_Johnson
 
+### Spotify matching
+
+Matched: Brittany Howard and Ruby Amanfu, I Wonder (2013), 2:47 (length fits a 1940s blues ballad, not Memphis Minnie); dated by single release 2013-03-12 (dateIsRelease). Correction applied to the existing Etta Jones recording: recorded 1997-12-11, New York (Wikipedia album article, session date), dateIsRelease removed.
+
 ## 1071 What's the Use of Getting Sober (When You Gonna Get Drunk Again)
 
 In catalog: Louis Jordan and His Tympany Five, 1942-07-21 (first); Joe Jackson, 1981.
@@ -53,6 +69,10 @@ In catalog: Louis Jordan and His Tympany Five, 1942-07-21 (first); Joe Jackson, 
 No new candidate. Wikipedia's song page names only Jordan and Joe Jackson (Jumpin' Jive, 1981); no other cover was found.
 
 Dated candidates: 0 new (no other recording found)
+
+### Spotify matching
+
+Jumping Jivers candidate (F2): search line 1071-f1 was not run (RATE LIMITED, QUOTA_EXCEEDED); rerun later. Stays at 2 recordings.
 
 ## 1072 Ration Blues
 
@@ -62,6 +82,10 @@ No new candidate. Wikipedia lists only the Decca single and the 1944 short film 
 
 Dated candidates: 0 new (no other recording found)
 
+### Spotify matching
+
+No candidates; no search run. Stays at 1 recording (Jordan).
+
 ## 1073 Mop! Mop!
 
 In catalog: Louis Jordan and His Tympany Five, 1944-03-15 (first); Louis Armstrong and His All-Stars, 1955-01-21.
@@ -70,6 +94,10 @@ No new candidate. Search results show only Jordan's single, its reissues, and th
 
 Dated candidates: 0 new (no other recording found)
 
+### Spotify matching
+
+No candidates; no search run. Stays at 2 recordings.
+
 ## 1074 Don't Worry 'bout That Mule
 
 In catalog: Louis Jordan and His Tympany Five, 1945-07-18 (first).
@@ -77,6 +105,10 @@ In catalog: Louis Jordan and His Tympany Five, 1945-07-18 (first).
 No new candidate. Wikipedia mentions only film performances (Beware, Swing Parade of 1946, both 1946; no separate recording dates found). DAHR also lists a second Decca matrix, 72978, for the title (seen in a search result; not read), probably another take. The 1976 album Louis Jordan Swings! lists the tune, probably a reissue.
 
 Dated candidates: 0 new (no cover found)
+
+### Spotify matching
+
+No candidates, nothing searched. Still 1 recording.
 
 ## 1075 Stone Cold Dead in the Market (He Had It Coming)
 
@@ -90,6 +122,10 @@ In catalog: Wilmoth Houdini, 1939 (first); Ella Fitzgerald and Louis Jordan, 194
 
 Dated candidates: 2 new with firm dates (fewer than 6: the four calypso/dance-band covers have only a year from originals.be and no album, so they are not queried; Maya Angelou was already searched, Spotify dates her album earlier than the notes).
 
+### Spotify matching
+
+Matched: Jimmy Smith with Stanley Turrentine, Prayer Meetin' (Blue Note original album, Spotify 1965-07-13), 3:43 (the 2004 reissue track was not used). Left out: The King Sisters (Spotify credits only "The King Sisters" on compilations, 2:40; cannot confirm it is the Billy May Victor session of 1946-07-02); Maya Angelou (Spotify dates Miss Calypso August 1956, before the November 1956 session in the notes); the year-only calypso covers (not searched).
+
 ## 1076 Ain't That Just Like a Woman (They'll Do It Every Time)
 
 In catalog: Louis Jordan and His Tympany Five, 1946-01-23 (first); Pat Flowers and His Rhythm, 1946-07-15.
@@ -100,6 +136,10 @@ In catalog: Louis Jordan and His Tympany Five, 1946-01-23 (first); Pat Flowers a
 
 Dated candidates: 1 new (fewer than 6: Fats Domino 1961 was left out earlier because the two Spotify tracks cannot be told apart; Ronnie Hawkins 1964 and Robert Palmer appear only in a crowd-edited cover database).
 
+### Spotify matching
+
+Matched: B.B. King, Let the Good Times Roll: The Music of Louis Jordan (1999), 3:30, dated by release (no session date). Left out: the 2022 re-upload of the same album, and the 3:15-3:16 tracks titled "(Ain't That) Just Like a Woman" on other B.B. King albums (a different, earlier B.B. King song; not this tune's Jordan version) and a 10:03 live track.
+
 ## 1077 Texas and Pacific
 
 In catalog: Louis Jordan and His Tympany Five, 1946-10-10 (first).
@@ -107,6 +147,10 @@ In catalog: Louis Jordan and His Tympany Five, 1946-10-10 (first).
 No new candidate. The Wikipedia song page lists only the Decca single and Jordan's performance in the 1947 film Reet, Petite, and Gone; no cover was found.
 
 Dated candidates: 0 new (no cover found)
+
+### Spotify matching
+
+No hit to match; no candidates from this batch. Still 1 recording.
 
 ## Earlier first recordings
 

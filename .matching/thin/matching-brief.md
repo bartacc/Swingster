@@ -30,3 +30,9 @@ Follow `.matching/extras/match-brief.md` exactly (matching rules, recording form
 
 Per tune: recordings before → after; tunes still at 0; doubtful matches left out; verify exceptions
 (`recording-id: reason`); any correction applied.
+
+## Verify: only your new ids (coordinator, 2026-12-15 16:00)
+Don't run `tracks:verify -- <range>`: it fetches every uncached track of the range from Spotify and spends the
+shared quota. Write your new spotifyIds (one per line) to `.matching/thin/verify-<group>.txt` and run
+`npm run -s tracks:verify -- @.matching/thin/verify-<group>.txt`; if it doesn't finish within 5 minutes, stop it
+(kill only that process's PID, never pkill) and leave verification to the coordinator.

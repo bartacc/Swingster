@@ -44,6 +44,10 @@ No new candidate. Searches for covers, tributes and revival-band versions return
 
 Dated candidates: 0 (no other recording found)
 
+### Spotify matching
+
+No candidates; no search run. Stays at 1 recording (Millinder).
+
 ## 1061 Take It and Git
 
 In catalog: Andy Kirk and His Twelve Clouds of Joy 1942-07-31 (first).
@@ -51,6 +55,10 @@ In catalog: Andy Kirk and His Twelve Clouds of Joy 1942-07-31 (first).
 No new candidate. Search results list only DAHR matrix 71240, the Acrobat 2005 reissue and Kirk's separate 1936 "Git"; no cover found.
 
 Dated candidates: 0 (no cover found)
+
+### Spotify matching
+
+No candidates; no search run. Stays at 1 recording (Kirk).
 
 ## 1063 A Slip of the Lip (Can Sink a Ship)
 
@@ -62,6 +70,10 @@ In catalog: Duke Ellington and His Famous Orchestra (Ray Nance) 1942-07-28 (firs
 
 Dated candidates: 1 (fewer than 6: Wikipedia lists only the 1942 Victor side and the 1943 transcription; no cover or tribute found). The date is from one crowd-edited database; treat as lower confidence. Earlier first recording: none.
 
+### Spotify matching
+
+Ellington 1943-05-01 Treasury Show candidate (F2): its search line 1063-f1 was not run (search-4 stopped by RATE LIMITED, QUOTA_EXCEEDED); rerun later. The November 1943 transcription stays out (indistinguishable from the Victor side).
+
 ## 1071 What's the Use of Getting Sober (When You Gonna Get Drunk Again)
 
 In catalog: Louis Jordan 1942-07-21 (first), Joe Jackson 1981.
@@ -72,6 +84,10 @@ In catalog: Louis Jordan 1942-07-21 (first), Joe Jackson 1981.
 
 Dated candidates: 1 (release-only, fewer than 6: no other cover surfaced in searches; the B.B. King 1999 Jordan tribute does not contain it).
 
+### Spotify matching
+
+Jumping Jivers candidate (F2): search line 1071-f1 was not run (RATE LIMITED, QUOTA_EXCEEDED); rerun later. Stays at 2 recordings.
+
 ## 1072 Ration Blues
 
 In catalog: Louis Jordan 1943-10-04 (first).
@@ -80,6 +96,10 @@ No new candidate. Wikipedia, DAHR and general searches list only Jordan's Decca 
 
 Dated candidates: 0 (no other recording found)
 
+### Spotify matching
+
+No candidates; no search run. Stays at 1 recording (Jordan).
+
 ## 1073 Mop! Mop!
 
 In catalog: Louis Jordan 1944-03-15 (first), Louis Armstrong 1955-01-21.
@@ -87,6 +107,10 @@ In catalog: Louis Jordan 1944-03-15 (first), Louis Armstrong 1955-01-21.
 No new candidate. Searches and the B.B. King, Jumping Jivers, Jivewires and RJ Spangler tribute track lists (all read) do not contain it; no studio cover found.
 
 Dated candidates: 0 (no other recording found)
+
+### Spotify matching
+
+No candidates; no search run. Stays at 2 recordings.
 
 ## 1074 Don't Worry 'bout That Mule
 

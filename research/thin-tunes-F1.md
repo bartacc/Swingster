@@ -17,6 +17,10 @@ Already in catalog: Bunny Berigan 1937-05-13 (as Swanee River), Armstrong with t
 
 Dated candidates: 2 new (6 with the first pass). Not more: Lunceford (Decca matrix 39997) and Dorsey (Victor PBS-055112) exist but DAHR refused my fetches and the snippets give no dates; Django, Ted Heath, Muggsy Spanier undated. A MacEwan hit I checked (28 Feb 1940, LA 2163-C) is Lunceford's "What's Your Story, Morning Glory?", not this tune.
 
+### Spotify matching
+
+Matched: Brubeck Quartet 1959-04 (Gone with the Wind, 5:52, titled 'Swanee River - Live' on Spotify but a studio album); Ray Charles 1957 release (Swanee River Rock, Yes Indeed!, 2:22); Kenny Ball 1962 release (The Pye Jazz Anthology, 2:38); Tony Sheridan 1962 release (My Bonnie, 2:54); Hugh Laurie 2010 (Let Them Talk, 2:43); Alvin and the Chipmunks 1959 (Sing Again with the Chipmunks, 1:47). All as 'Swanee River'. The Ray Charles, Ball and Sheridan dates are release years (dateIsRelease). Unchanged: first recording (Weaver 1895; the Len Spencer 1892 year-only claim is not sourced).
+
 ## 520 Swinging the Blues
 
 Already in catalog: Count Basie 1938-02-16. First pass queried Shorty Rogers 1954 and Max Roach/Lighthouse 1957.
@@ -29,6 +33,10 @@ Already in catalog: Count Basie 1938-02-16. First pass queried Shorty Rogers 195
 | Count Basie (live, "Jazz in the Round") | | 1958-08-05 | freddiegreen.org (same page; CACD 1011) | | | | Swing (live, unlikely on Spotify; not queried) |
 
 Dated candidates: 3 new queried, 1 not queried (5 with the first pass). Fewer than 6: Basie's own remakes are the only other versions I could source.
+
+### Spotify matching
+
+Matched: Count Basie 1947-05-20 (Kansas City Powerhouse, 3:12; date from freddiegreen.org). Left out: Shorty Rogers 1954 and Max Roach/Lighthouse 1957 (no hit); Basie 1958 Sing Along (no hit from that album); Basie 1939-07-15 (flagged date, no identifiable track).
 
 ## 556 Struttin' with Some Barbecue
 
@@ -45,6 +53,10 @@ Already in catalog: Armstrong Hot Five 1927-12-09, Big Bad Voodoo Daddy (release
 
 Dated candidates: 4 new (3 queried) (fewer than 6: other versions in JazzStandards (Hodes, Murphy, Lewis, Konitz, Barber) have no date I could source; DAHR was unreachable for fetches). Wikipedia's "Struttin' with Some Barbecue" address redirects to Armstrong's biography and has no recordings list.
 
+### Spotify matching
+
+Matched: Louis Armstrong with Gary Crosby 1955-01-18 (compilation 'Louis Satchmo Armstrong & Friends', 2:50; Gary Crosby credit ties it to the session). Left out: Armstrong 1938 and All-Stars 1954 (the hits run 5:58 or are undated compilation tracks); Lawson-Haggart 1953 (only a Limitless Jazz budget compilation, 2:16, provenance unclear).
+
 ## 677 Ballin' the Jack
 
 Already in catalog: Chicago Footwarmers (catalog 1928-12-03). Note: the DAHR snippet for OKeh W82000 (Chicago Footwarmers) reads 12/2/1927 in Chicago, which conflicts with the catalog date; worth a check (not changed). The first pass searched and dropped Prince's Band, Victor Military Band, Morton, Mole and Ory (no queries).
@@ -58,6 +70,10 @@ Already in catalog: Chicago Footwarmers (catalog 1928-12-03). Note: the DAHR sni
 | Lenny Dee, Jan Garber, Eddie Condon | | undated | DAHR snippets / AllAboutJazz (403) | | | | Not counted |
 
 Dated candidates: 4 (fewer than 6: the Wikipedia article names only the 1914 cylinder; DAHR was unreachable for fetches).
+
+### Spotify matching
+
+Matched: Louisiana Rhythm Kings 1929-04-23 (Complete Jazz Series 1929-1930, 3:14, title carries the date); Danny Kaye 1947-12-18 (Danny Kaye! 1941-1952, 2:24, Johnny Green credited). Left out: Sidney DeParis 1944 (no hit); Georgia Gibbs 1950 (year only, several different lengths). The DAHR date conflict for the Chicago Footwarmers (12/2/1927 vs catalog 1928-12-03) was not examined or changed.
 
 ## 872 Bad and the Beautiful (Theme from the)
 

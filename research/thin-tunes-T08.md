@@ -35,6 +35,9 @@ Already in catalog: Lambert, Hendricks and Ross 1957; Basie 1960.
 
 Dated candidates: 5 (the Capp-Pierce row is release-only; the Clayton row is unconfirmed; Basie alone recorded it before 1957. The notes' Barry Manilow version has no date.)
 
+### Spotify matching
+Matched: Basie Columbia 1945-02-26 from Swinging the Blues (2000 remaster), 3:09 (only Columbia version of the tune, expected about 3:10), first recording; Jimmy McGriff, The Big Band, 1966 (2:58). Left out: McGriff remasters/reissues (same session); Basie tracks on The Jubilee Alternatives, a 2021 and a 2019 compilation (broadcast or unknown provenance); Old Manuscripts 1944 broadcast, Capp-Pierce and Buck Clayton (no Spotify result).
+
 ## 1149 Red Bank Boogie
 Already in catalog: Basie 1944-12-06 (Columbia) and 1960-06-22.
 
@@ -44,6 +47,9 @@ Already in catalog: Basie 1944-12-06 (Columbia) and 1960-06-22.
 | Count Basie and His Orchestra (relist) | | 1946-07-26 | Pettersen (live) | Count Basie at the Auditorium 1946, Jazz Unlimited 201 2086 | Count Basie at the Auditorium 1946 | | Big-band swing (live) |
 
 Dated candidates: 2 (Pettersen lists only Basie recordings of the tune: 1944-01-10, 1944-12-06, 1946-07-26, 1960-06-22; no cover found)
+
+### Spotify matching
+Matched: Basie Lang-Worth transcription 1944-01-10, from Circus in Rhythm (Radio Transcriptions and Service V-Discs, 1944-1945), 2:19 (title adds the alias G. I. Stomp; length matches; moderate confidence, no other 1944 non-Columbia version is listed by Pettersen). Left out: 1946 Auditorium (no matching album on Spotify); other hits are the Columbia 1944 side or compilations of unknown provenance.
 
 ## 1151 Harlem Air Shaft
 Already in catalog: Lincoln Center Jazz Orchestra 1998.
@@ -59,15 +65,24 @@ Already in catalog: Lincoln Center Jazz Orchestra 1998.
 
 Dated candidates: 6 (the last two are release-only)
 
+### Spotify matching
+Matched: Ellington 1940-07-22 (Never No Lament: The Blanton-Webster Band, 2:57), first recording. Left out: Fargo 1940, Carnegie 1947 and the 1945 V-Disc (not found on Spotify); Alan Barnes Octet 2008 (6:48 found, but no citable page for its release date); Clark Terry 2007 (not found). Seen but not added without a sourced date: Ellington with Clark Terry, Stratford Festival 1956 (3:35) and the 1961 Piano in the Background remake (about 4:03).
+
 ## 1155 Spinnin' the Webb
 Already in catalog: Webb 1938-05-03. Nothing new: DAHR and library listings show only reissues of the Decca side (GRP/MCA 1994, Vanilla OMP 2008). A catalogue credit "Ella Fitzgerald" on one compilation is a credit on the Webb record, not a separate session.
 
 Dated candidates: 0 (no other recording of the tune found)
 
+### Spotify matching
+No search lines; nothing to match.
+
 ## 1156 Harlem Congo
 Already in catalog: Webb 1937-11-01. Nothing new: only Webb's Decca side (a second take dated 1937-11-10) and later reissues (Jazz League Music 2016) turned up; no cover.
 
 Dated candidates: 0
+
+### Spotify matching
+No search lines; nothing to match.
 
 ## 1157 Benny Rides Again
 Already in catalog: Goodman 1940-11-13.
@@ -78,6 +93,9 @@ Already in catalog: Goodman 1940-11-13.
 
 Dated candidates: 1 (year only; the 1940 alternate take is on the same session)
 
+### Spotify matching
+Matched: none new. The only extra hit is an alternate take of the 1940 session (The Different Version Vol. 2, 4:38), left out as a second track of a session already present. The 1958 Chess remake was not found.
+
 ## 1158 Wrappin' It Up
 Already in catalog: Henderson 1934, Goodman 1938.
 
@@ -87,6 +105,9 @@ Already in catalog: Henderson 1934, Goodman 1938.
 | Benny Goodman and His Orchestra | | 1951-04 | notebeast aggregator snippet (no session details) | | | | Big-band swing remake |
 
 Dated candidates: 2 (both unconfirmed; search budget ran out before more could be checked)
+
+### Spotify matching
+Matched: none new. Frank Tanner's Rhythm Kings (Spotify 3:19 / 2:57 / 2:59 tracks) left out: not shown to be Henderson's tune, so the 1936-10-24 DAHR date cannot be tied to it. Goodman 1951: no track with a 1951 album found (hits are the 1938 session or 1935 transcriptions with no sourced date).
 
 ## 1159 Down South Camp Meeting
 Already in catalog: Goodman 1936.
@@ -99,6 +120,9 @@ Already in catalog: Goodman 1936.
 
 Dated candidates: 3
 
+### Spotify matching
+Matched: Fletcher Henderson, Decca 1934-09-12, from the Decca compilation Wild Party! (1994), 2:58, first recording. Left out: Goodman 1955 (no Benny Goodman Story track found); California Ramblers (odd 1937 compilation, 2:40, release-only, identity of tune unconfirmed); other Henderson hits are 1938 Grand Terrace/other-session tracks or undated compilations of the same side.
+
 ## 1160 Solo Flight
 Already in catalog: Goodman 1941-03-04.
 
@@ -109,3 +133,6 @@ Already in catalog: Goodman 1941-03-04.
 Dated candidates: 1 (Bucky Pizzarelli's 1986 album Solo Flight is not shown to contain the tune)
 
 No earlier first recording found for any tune.
+
+### Spotify matching
+Matched: none new. Search 1160-1 found only the 78 rpm side (1941-03-04, already in catalog as 058CgFSSAnYWVwEydfxuaJ) and an alternate take of the same session (Different Version Vol. 3, 2:50), left out as a second track of a session already present. The 1941-03-03 broadcast album was not found.

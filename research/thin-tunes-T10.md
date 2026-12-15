@@ -21,6 +21,9 @@ Already in the catalog: Wycliffe Gordon (2011).
 
 Dated candidates: 8 (plus Susannah McCorkle released 1989, already in the earlier notes but only a different live album was found). Not listed: Vic Dickenson "Swing That Music" album (Black & Blue, recorded 1976-07-27 per AllMusic snippet) because the title track may not be this tune; Doc Cheatham 1984 and Jon Hendricks 1990 (no album found).
 
+### Spotify matching
+Matched: Armstrong 1936-05-18 ('1936 Single Version', Best of the Decca Years Vol. 2, 2:51, first recording); Armstrong with Jimmy Dorsey 1936-08-07 ('1940 Single Version', Decca Singles 1935-1946, 2:50); Billy Butterfield Jazz Band 1954 (Steve Allen's All Star Jazz Concert, 6:47, live); Bobby Hackett, Hello Louis! (1964, 1:53, release year). Left out: Heart Full of Rhythm and other copies of the May 1936 side (same session); Canadian Brass and Down for the Count (not found); Dutch Swing College Band 7:00 (no source).
+
 ## 1193 Hurry On Down
 
 Already in the catalog: none (0 recordings).
@@ -32,6 +35,10 @@ Already in the catalog: none (0 recordings).
 | Benny Waters | Waters clarinet, alto and tenor saxophone, vocal; Paul Sealey guitar, Erica Howard bass, John Cox drums | 1981-04-21 / 04-28 | Storyville Bandcamp https://storyvillerecords.bandcamp.com/album/hurry-on-down | Hurry On Down, Storyville, released 1997 (track 1, 3:59; that it is Lutcher's song is not confirmed) | Hurry On Down | 3:59 | Mainstream jazz |
 
 Dated candidates: 3 (no further covers with a sourced date or album were found; Wikipedia and web snippets name no other cover, and the Bette Midler, Mel Torme, Claudine Longet and Dee Dee Sharp versions in the earlier notes could not be tied to this song or to an album and year).
+
+### Spotify matching
+
+Matched: Nellie Lutcher 1947-04-10, Real Gone Gal (Capitol, 2002 compilation of her Capitol sides), 2:24, the length of the 78 (now the first recording, 1 recording). Left out: Ruth Brown (search found only a 1972 album, not Ruth Brown '65); Benny Waters 1981 (Hurry On Down, Storyville, 3:59: not confirmed to be Lutcher's song); other Lutcher compilation tracks (same master, one session kept); the McPartland Piano Jazz query (1193-f1) was not run (search-4 is empty).
 
 ## 1196 Saturday Night Fish Fry
 
@@ -48,6 +55,10 @@ Already in the catalog: Louis Jordan and His Tympany Five (1949-08-09), Five Guy
 | Vince Weber | Piano | released 1987 | Wikipedia https://en.wikipedia.org/wiki/Vince_Weber | Boogie On a Blue Song, Rüssl Räckords, 1987 | | | Boogie-woogie |
 
 Dated candidates: 7 new (all release-only; no new session dates). Gay Crosse 1949-08-16 (earlier pass: no hit) not relisted.
+
+### Spotify matching
+
+Matched: B.B. King 1999 (Let The Good Times Roll: The Music Of Louis Jordan, 4:23, release date only); Buddy Guy 1998 (Heavy Love, 5:28, release only); Charlie Byrd 1979 (Bluebyrd, 2:32, release only). 2 → 5. Left out: Frankie Ford 1961 (only compilations, Complete Releases 1958-62 and Cruising, found; not shown to be the 1961 single); Louis Jordan 1964 Tangerine remake (no match; the 1958 Man, We're Wailin' track was not shown to be that remake); Les Welch, Vince Weber (not found).
 
 ## 1198 Ain't Nobody Here but Us Chickens
 
@@ -66,6 +77,10 @@ Already in the catalog: Louis Jordan and His Tympany Five (1946-06-26), Five Guy
 
 Dated candidates: 8 (1 session date and 1 session range; the rest are release years).
 
+### Spotify matching
+
+Matched: James Brown 1964-03-24 (Showtime, 2:59); B.B. King 1999 (Let The Good Times Roll tribute, 2:52); Pat Boone 1957 (Pat, 2:25 against the 2:17 in the notes; release only); Louis Jordan 1956 Mercury remake (Somebody Up There Digs Me, 2:32; release year only). 2 → 6. Left out: Mark Murphy (no hits), Lisa Stansfield (search returned unrelated covers), Asleep at the Wheel and Harvey and the Wallbangers (not queried).
+
 ## 1199 Beans and Cornbread
 
 Already in the catalog: Louis Jordan and His Tympany Five (1949-04-12).
@@ -73,6 +88,10 @@ Already in the catalog: Louis Jordan and His Tympany Five (1949-04-12).
 No new candidate could be sourced: Wikipedia names no other recording; the 1992 Malcolm X soundtrack (Qwest/Reprise, track 7, 2:51) carries Jordan's own recording, not a new one; the web-search allowance ran out before other covers could be checked. Jordan's Wikipedia discography lists no remake.
 
 Dated candidates: 0 new.
+
+### Spotify matching
+
+No Spotify candidate was available: the notes name no cover except Joe Morris 1949 (query 1199-f1), which is in queries-4 and was not run (search-4.txt is empty). 1 → 1; query 1199-f1 still to run.
 
 ## 1200 Jack, You're Dead
 
@@ -85,6 +104,10 @@ Already in the catalog: Louis Jordan and His Tympany Five (1946-10-10), Joe Jack
 
 Dated candidates: 2 new (Wikipedia lists no other covers; the Aristokats 1948 version is not on the Wikipedia page).
 
+### Spotify matching
+
+Matched: B.B. King 1999 (Let The Good Times Roll tribute, 2:09; release only). 2 → 3. Left out: Dave Van Ronk 1990 (Hummin' to Myself, no hits).
+
 ## 1201 Reet, Petite and Gone
 
 Already in the catalog: Louis Jordan and His Tympany Five (1946-10-10), The Mannish Boys (2008).
@@ -95,17 +118,29 @@ Already in the catalog: Louis Jordan and His Tympany Five (1946-10-10), The Mann
 
 Dated candidates: 1 new (Wikipedia full-text search returned no album covering this song; the other versions in the earlier notes were searched and not found).
 
+### Spotify matching
+
+Matched: none new. Left out: the 1991 London cast (only a three-song cabaret medley, 2:32, which also holds other songs; the Broadway cast's 'The Cabaret' track is a different cast with no sourced date). 2 → 2.
+
 ## 1203 Salt Pork, West Virginia
 
 Already in the catalog: Louis Jordan and His Tympany Five (1945-07-16), Louis Jordan (1956-10-29).
 
 Dated candidates: 0 new. Wikipedia names only Ramblin' Jack Elliott live on the 1975-76 Rolling Thunder Revue (no studio record) and no album covers.
 
+### Spotify matching
+
+No candidates and no queries. 2 → 2.
+
 ## 1204 Boogie Woogie Blue Plate
 
 Already in the catalog: Louis Jordan and His Tympany Five (1947-04-23).
 
 Dated candidates: 0 new. A Wikipedia full-text search found no album by another artist (Carl Hogan and "Ska stroke" pages mention the song, not a cover); no search allowance was left to look further.
+
+### Spotify matching
+
+No candidates and no queries. 1 → 1.
 
 ## 1205 G.I. Jive
 
@@ -119,6 +154,10 @@ Already in the catalog: Louis Jordan and His Tympany Five (1944-03-15), Rosemary
 
 Dated candidates: 3 new (relisted or release-only).
 
+### Spotify matching
+
+Matched: Johnny Mercer with Paul Weston, 1943-10-15 (Capitol Collectors Series, 3:21; the same 3:21 master is on Accentuate The Positive! and The Capitol Vaults Collection, not added; now the first recording). 2 → 3. Left out: the Squadronaires (no hit; a Woody Herman G.I. Jive turned up on It Must Be Jelly and G.I. Jukebox but has no sourced session date, so it is not added); Swing! cast (no hit).
+
 ## 1206 Buzz Me
 
 Already in the catalog: Louis Jordan and His Tympany Five (1945-01-19), B.B. King live (1966-11-05).
@@ -129,6 +168,10 @@ Already in the catalog: Louis Jordan and His Tympany Five (1945-01-19), B.B. Kin
 | Henry "Red" Allen and His Orchestra (from the earlier notes, no Spotify result recorded) | J. C. Higginbotham trombone | 1946-01-14 | DAHR https://adp.library.ucsb.edu/index.php/matrix/refer/300004411 (snippet); 45worlds https://mail.45worlds.com/78rpm/record/201808 | Victor 20-1808 (78), 1946-01-28 | | | Swing |
 
 Dated candidates: 2 new. Ella Mae Morse (Capitol 226) still has no sourced session date.
+
+### Spotify matching
+
+Matched: B.B. King 1999 (Let The Good Times Roll tribute, 2:52; release only); Henry Red Allen 1946-01-14 (Complete Jazz Series 1944-1947, track titled Buzz Me (01-14-46), 2:44). 2 → 4. Left out: other Red Allen compilations of the same side (Collection Vol. 6, Quadromania, one session kept); Ella Mae Morse (no sourced date).
 
 ## Earlier first recordings
 

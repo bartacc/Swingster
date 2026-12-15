@@ -16,10 +16,16 @@ Already in catalog: Little Walter 1952-05-12.
 
 Dated candidates: 4 (Paul Butterfield, Carey Bell, James Cotton 1988 and Houston Stovall are named but no date found; Horton's own 1972 Alligator album and Carey Bell's two albums do not contain the song per Wikipedia track lists)
 
+### Spotify matching
+Matched: Billy Branch & The Sons of Blues, Roots and Branches (3:19), 2019 release date (dateIsRelease). Left out: Charlie Musselwhite (only compilations found, Stand Back not among hits; date crowd-edited); George Harmonica Smith (undated compilations); Big Walter Horton (no hit).
+
 ## 1113 5-10-15 Hours
 Already in catalog: Ruth Brown 1952-02-13.
 No new dated candidate. Wikipedia names no other recording; a search snippet (originals.be) names Val Bennett and Ry Cooder with David Lindley but gives no dates. Ruth Brown's 1959 single (Itty Bitty Girl / 5-10-15 Hours) appears to be a re-issue, not a new session (not confirmed).
 Dated candidates: 0 new (no source with a date for any cover)
+
+### Spotify matching
+No candidate, no search lines; nothing added.
 
 ## 1114 I Don't Know
 Already in catalog: Willie Mabon 1952-10, The Blues Brothers 1978-09-09.
@@ -81,3 +87,11 @@ Already in catalog: Erskine Hawkins 1939-04-08. Wikipedia's Erskine Hawkins page
 Dated candidates: 0 new
 
 No earlier first recording was found for any tune.
+
+### Spotify matching (M08, 1114-1144)
+- 1114 I Don't Know: added Freddie King, My Feeling for the Blues (Cotillion 1970), 3:06, dated by album year (Wikipedia discography). Left out: Freddie King on Stumble: The Cotillion Years (2019 compilation of the same track, duplicate); Mose Allison and Johnny Rivers (no Spotify hit).
+- 1125 Rock Around the Clock: added Telex (Looking for Saint-Tropez, 3:53) and Sex Pistols/Edward Tudor-Pole (Great Rock 'n' Roll Swindle, 2:03), both dated by release year. Left out: Haley 1960 remake, 1968 Sonet live and 1955 Cleveland live (no Spotify hit that fits the album; the 2011 Live Explosive Rock N' Roll 2:59 has unknown provenance), Haley 1979 Royal Variety (no hit).
+- 1120, 1124, 1132, 1134, 1135, 1137: no candidate with a search hit (Donna Hightower query 1124-f1 was never run).
+- 1130 Green Onions: Basie (1130-1) search returned nothing; Kooper/Bloomfield and Machito queries (1130-f1, f2) were not run.
+- 1140 Lunceford Special: American Jazz Orchestra not found; the only hit is Lunceford's own 1939 side.
+- 1141 White Heat: no candidate.

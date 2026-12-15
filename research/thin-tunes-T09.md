@@ -34,6 +34,9 @@ No new candidates. Schaap (https://philschaapjazz.com/essays/fellow-swingology-s
 
 Dated candidates: 0 new (no later version found)
 
+### Spotify matching
+Nothing to match: no new candidates (1 recording, unchanged).
+
 ## 1177 Well, Git It!
 In catalog: Tommy Dorsey 1942 (1).
 
@@ -41,12 +44,18 @@ No new candidates with a date. Seen but undated or not retail: Dorsey's band in 
 
 Dated candidates: 0 new (only undated or non-retail versions found)
 
+### Spotify matching
+Nothing to match: no dated candidates (1 recording, unchanged).
+
 ## 1179 Are You Hep to the Jive?
 In catalog: Cab Calloway 1940 (1).
 
 No new candidates; the planned search for covers was not run (search budget exhausted). Search results showed only Calloway's 1994 Legacy compilation of the same name and Joe Jackson's unrelated Jumpin' Jive album.
 
 Dated candidates: 0 new
+
+### Spotify matching
+Nothing to match: no candidates (1 recording, unchanged).
 
 ## 1180 Pickin' the Cabbage
 In catalog: Cab Calloway 1940 (1).
@@ -56,6 +65,9 @@ In catalog: Cab Calloway 1940 (1).
 | Dave Douglas | Dave Douglas trumpet; Dave Adewumi trumpet; Fabian Almazan piano; Matt Stevens guitar; Carmen Rothwell bass; Joey Baron drums | released 2020-05-01 (session 2 September at The Bunker Studios, Brooklyn; year not stated in the review) | https://www.textura.org/archives/d/douglas_dizzyatmosphere.htm; Greenleaf Music release page https://greenleafmusic.com/?p=90941 (search snippet) | Dizzy Atmosphere: Dizzy Gillespie at Zero Gravity, Greenleaf Music, 2020 | Dizzy Atmosphere | | Contemporary jazz |
 
 Dated candidates: 1 (fewer than 6: a lesser-known Gillespie theme; only one later recording found)
+
+### Spotify matching
+Matched: Dave Douglas, Dizzy Atmosphere (2020), 4:45 (release year used, dateIsRelease).
 
 ## 1181 Reefer Man
 In catalog: Cab Calloway 1932, Harlan Lattimore 1932 (2).
@@ -67,6 +79,9 @@ In catalog: Cab Calloway 1932, Harlan Lattimore 1932 (2).
 
 Dated candidates: 2 (fewer than 6: no other later retail version has a source with a date; Taj Mahal's version (compilation, 2007) could not be read, a 1994 BBVD debut listing rests on one discography, Murphy's Law was not found, and Don Redman is not supported)
 
+### Spotify matching
+Matched: Baron Lee and His Blue Rhythm Band, Mills Blue Rhythm Band 1931-32 (Classics), 2:43 (release month 1932-09); Big Bad Voodoo Daddy, How Big Can You Get? (2009), 2:54. Left out: five other compilation copies of the Baron Lee side (same recording).
+
 ## 1183 Joseph! Joseph!
 In catalog: The Andrews Sisters 1938 (1).
 
@@ -75,6 +90,9 @@ In catalog: The Andrews Sisters 1938 (1).
 | Ruby Braff and Dick Hyman (track titled "Joseph!") | Ruby Braff cornet; Dick Hyman piano | 1994-07-02 (a recording listing seen in a search snippet, probably MusicBrainz: crowd-edited, sole source for the day) | Album and 1996 release: SecondHandSongs https://secondhandsongs.com/release/331966 (search snippet, Arbors, 1996-10-01); jazzmusicarchives (1996) | Ruby Braff and Dick Hyman Play Nice Tunes, Arbors, 1996 | Play Nice Tunes | 4:29 | Mainstream jazz duo |
 
 Dated candidates: 1 (fewer than 6: the other later versions found (Stanley Black, Glenn Miller with the Andrews Sisters, Nino Ferrer 1977) had no album or date source; the Barry Sisters were not tied to the song)
+
+### Spotify matching
+Matched: Ruby Braff and Dick Hyman, Play Nice Tunes (1996), 4:29 (release year; the 1994 session date rests on crowd-edited data without a URL).
 
 ## 1185 The Joint Is Jumpin'
 In catalog: Fats Waller 1937, Hank Jones 1978 (2).
@@ -88,6 +106,8 @@ In catalog: Fats Waller 1937, Hank Jones 1978 (2).
 
 Dated candidates: 4 (fewer than 6: Clark Terry 1979 and the Cherry Poppin' Daddies 2016 were searched in the earlier pass without a hit; the Hanna 1998, Eight to the Bar 1981 and Stan Mark 1987 albums share the title with no track list or date read)
 
+### Spotify matching
+Matched: Bob Barnard and Ralph Sutton, The Joint Is Jumpin' (3:22); Original Broadway Cast, Ain't Misbehavin' (1978), 2:16; Jason Moran, All Rise (2014), 5:10. Left out: Steve Allee Big Band (Spotify credit John Von Ohlen, Chuck Carter, Steve Allee; 2001 vs 1999 date conflict, album not confirmed); other cast recordings (no dated source).
 
 ## 1186 Your Feet's Too Big
 In catalog: Ink Spots 1935 first recording not on Spotify; 1 recording in catalog.
@@ -101,3 +121,7 @@ In catalog: Ink Spots 1935 first recording not on Spotify; 1 recording in catalo
 | George Melly | Melly vocal | released 1979 | rarevinyl dealer listing (Ain't Misbehavin', Pye NSPL 18602; track 5; year from the dealer) | Ain't Misbehavin', 1979 | Ain't Misbehavin' / Sings Fats Waller | | Vocal jazz |
 
 Dated candidates: 5 (fewer than 6: Clark Terry 1979 was searched in the earlier pass and not found; the Beatles Star-Club version is unreleased per Wikipedia; Chubby Checker, Hot Sardines, Ruben Studdard, Mos Def and others have no album or date in any source read; the Ink Spots first recording is not on Spotify)
+
+### Spotify matching
+No match added. Left out: Aki Takase (two Spotify tracks, 2:57 and 2:07, on albums with conflicting credits and years; not clear which is the 2004 Berlin live set); Kenny Ball (date range from a crowd-edited mirror only); George Melly (only a Pye anthology copy, year from a dealer); Leon Redbone (not found on Spotify).
+

@@ -11,7 +11,7 @@
 // - Recording dates are ORIGINAL session dates, never reissue dates. Where only a year or a release year is known,
 //   the research note says so.
 // - Rank 1100 Double Crossing Blues is credited to Johnny Otis but was written by Jessie Mae Robinson (settled 1950).
-// - Spotify matched 2026-12-07: 14 recordings; #1100 and #1105 have none yet. See the research note's "Spotify matching" section.
+// - Spotify matched 2026-12-07; thin-tune pass 2026-12-15 (cached searches only) added #1098, #1100, #1102; #1105 has none. See the research note's "Spotify matching" section.
 
 import type { Song } from '../catalog.ts';
 
@@ -69,6 +69,32 @@ export const songs: Song[] = [
         danceable: true,
         note: 'From The Complete Capitol Recordings Of The Nat King Cole Trio; 2:26.',
         sources: ['https://patsyclinediscography.com/natkingcole/nat-king-cole-capitol-1948-1952.php'],
+      },
+      {
+        id: 'for-you-my-love--james-brown-and-his-orchestra-1964',
+        spotifyId: '4ZfkoZm0Dg05ZdFRqPDd7y',
+        performer: 'James Brown and His Orchestra',
+        recorded: '1964-03-24',
+        location: 'New York',
+        originalRelease: 'Showtime (Smash, Apr 1964)',
+        genre: 'Rhythm and blues',
+        style: 'R&B / soul',
+        danceable: true,
+        note: 'From Showtime; 2:24. Recorded at Bell Sound for the album.',
+        sources: ['https://en.wikipedia.org/wiki/Showtime_(James_Brown_album)'],
+      },
+      {
+        id: 'for-you-my-love--pat-boyack-and-the-prowlers-1997',
+        spotifyId: '3vMoBQsF2S0Kk5WZwEg4B5',
+        performer: 'Pat Boyack & The Prowlers',
+        recorded: '1997',
+        dateIsRelease: true,
+        originalRelease: 'Super Blue & Funky (Bullseye Blues, 1997)',
+        genre: 'Rhythm and blues',
+        style: 'Texas blues',
+        danceable: true,
+        note: 'No session date found; original album released 8 July 1997. From Super Blue & Funky; 3:43.',
+        sources: ['https://mail.45worlds.com/cdalbum/cd/cdbb9587'],
       },
     ],
   },
@@ -215,7 +241,36 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Double Crossing Blues', url: 'https://en.wikipedia.org/wiki/Double_Crossing_Blues' },
       { label: 'Spontaneous Lunacy: Double Crossing Blues, Savoy 731', url: 'https://www.spontaneouslunacy.net/johnny-otis-ft-little-esther-the-robins-double-crossing-blues-savoy-731/' },
     ],
-    recordings: [], // no Spotify match (2026-12-07); see research note
+    recordings: [
+      {
+        id: 'double-crossing-blues--little-esther-johnny-otis-1949',
+        spotifyId: '1BrdQhQ3QItrCnqyHSVnce',
+        performer: 'Little Esther with the Johnny Otis Quintette and the Robins',
+        recorded: '1949-12-01',
+        location: 'Los Angeles',
+        originalRelease: 'Savoy 731 (78), Jan 1950',
+        genre: 'Rhythm and blues',
+        style: 'R&B blues shouter',
+        danceable: true,
+        isFirstRecording: true,
+        note: 'From The Master Recordings, Vol. 2 - Savoy On Central Ave., credited to Johnny Otis, Little Esther & The Robins; 2:49.',
+        sources: ['https://www.uncamarvy.com/LittleEsther/littleesther.html', 'https://en.wikipedia.org/wiki/Double_Crossing_Blues'],
+      },
+      {
+        id: 'double-crossing-blues--esther-phillips-and-jimmy-ricks-1964',
+        spotifyId: '5TwLVwibhPhRko8z2k2vIG',
+        performer: 'Little Esther (Esther Phillips) with Jimmy Ricks',
+        personnel: 'Esther Phillips vocal; Jimmy Ricks vocal',
+        recorded: '1964',
+        dateIsRelease: true,
+        originalRelease: 'Atlantic, 1964',
+        genre: 'Rhythm and blues',
+        style: 'R&B remake',
+        danceable: true,
+        note: 'Remake of her 1949 hit; no session date found. From Brand New Day: The Lenox / Atlantic & Roulette Recordings (1962-1970); 2:40.',
+        sources: ['https://www.uncamarvy.com/LittleEsther/littleesther.html'],
+      },
+    ],
   },
   // ───────────────────────────── 1101. Cupid's Boogie ─────────────────────────────
   {
@@ -228,9 +283,9 @@ export const songs: Song[] = [
     origin: 'Rhythm-and-blues jump number credited to Johnny Otis, sung by Little Esther and Mel Walker with the Johnny Otis Orchestra for Savoy in 1950 (Savoy 750); it went to number one on the R&B chart.',
     firstRecording: {
       performer: 'Johnny Otis Orchestra with Little Esther and Mel Walker',
-      recorded: '1950',
+      recorded: '1950-02-27',
       certainty: 'documented',
-      note: 'Wikipedia and a Savoy listing place the record in 1950 (issued about May or June 1950 on Savoy 750); no session date was found. No earlier version is known.',
+      note: 'Marv Goldberg\'s Little Esther discography gives the Savoy session as Los Angeles, 27 February 1950 (issued about May 1950 on Savoy 750). No earlier version is known.',
     },
     facts: [
       'Wikipedia credits Johnny Otis as writer; Little Esther and Mel Walker are the vocalists.',
@@ -247,15 +302,15 @@ export const songs: Song[] = [
         spotifyId: '6teIx8Iea9uLnSTodv7Dr2',
         performer: 'Johnny Otis Orchestra with Little Esther and Mel Walker',
         personnel: 'Little Esther vocal; Mel Walker vocal',
-        recorded: '1950',
-        dateIsRelease: true,
+        recorded: '1950-02-27',
+        location: 'Los Angeles',
         originalRelease: 'Savoy 750 (78), 1950',
         genre: 'Rhythm and blues',
         style: 'R&B jump boogie',
         danceable: true,
         isFirstRecording: true,
-        note: 'No session date found; original release 1950. From Still Stompin’ at the Savoy; 2:32.',
-        sources: ['https://en.wikipedia.org/wiki/Cupid%27s_Boogie'],
+        note: 'From Still Stompin’ at the Savoy; 2:32.',
+        sources: ['https://www.uncamarvy.com/LittleEsther/littleesther.html', 'https://en.wikipedia.org/wiki/Cupid%27s_Boogie'],
       },
     ],
   },
@@ -310,6 +365,19 @@ export const songs: Song[] = [
         danceable: true,
         note: 'From Rushing Lullabies; 2:39.',
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000728127'],
+      },
+      {
+        id: 'pink-champagne--georgie-fame-and-the-blue-flames-1964',
+        spotifyId: '6vLnCWybZ07P1lRXVZMIWy',
+        performer: 'Georgie Fame and the Blue Flames',
+        recorded: '1964',
+        dateIsRelease: true,
+        originalRelease: 'Fame at Last (Columbia, Oct 1964)',
+        genre: 'Rhythm and blues',
+        style: 'R&B / mod jazz',
+        danceable: true,
+        note: 'No session date found; original album released October 1964. From Fame At Last; 3:54.',
+        sources: ['https://en.wikipedia.org/wiki/Georgie_Fame_discography'],
       },
     ],
   },
@@ -423,6 +491,6 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Anytime, Any Place, Anywhere', url: 'https://en.wikipedia.org/wiki/Anytime,_Any_Place,_Anywhere' },
       { label: 'DAHR: Atlantic matrix 463 (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000494610' },
     ],
-    recordings: [], // no Spotify match (2026-12-07); see research note
+    recordings: [], // No Spotify match: Joe Morris/Faye Adams versions not found in cached searches (retry lines 1105-f1/f2 not run, quota)
   },
 ];
