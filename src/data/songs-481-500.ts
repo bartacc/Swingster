@@ -1511,18 +1511,6 @@ export const songs: Song[] = [
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000290436'],
       },
       {
-        id: 'old-folks-at-home--alvin-and-the-chipmunks-1959',
-        spotifyId: '6QSHPt8Nu0JgWpon7qAd6G',
-        performer: 'Alvin and the Chipmunks (David Seville)',
-        recorded: '1959',
-        originalRelease: 'Liberty (Sing Again with the Chipmunks, 1960)',
-        genre: 'Other',
-        style: 'Novelty vocal',
-        danceable: false,
-        note: 'Year only: Wikipedia puts the album sessions between June and October 1959. As “Swanee River”, 1:47.',
-        sources: ['https://en.wikipedia.org/wiki/Sing_Again_with_The_Chipmunks'],
-      },
-      {
         id: 'old-folks-at-home--dave-brubeck-1959',
         spotifyId: '3RTGZADFh9oS6AlujLVClK',
         performer: 'Dave Brubeck Quartet',
