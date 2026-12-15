@@ -9,3 +9,9 @@ from the catalog any tune that still has 0 recordings on Spotify. Branch `ccr-a5
    13:41 UTC. The 226 lines not yet searched are in `search/queries-3.txt` → `search/search-3.txt`.
 3. Matching (Sonnet agents, `.matching/extras/match-brief.md` rules), grouped by data file so no two agents edit one file.
 4. Remove tunes still at 0 recordings; update README counts; tsc + vitest; commit and push.
+
+## Done (2026-12-15)
+Searches finished (search-1..4). Matching groups M01–M13 plus second pass P1. 139 recordings added; review removed
+three (a Chipmunks novelty, Ray Charles's own "Swanee River Rock", an unsourced live McNeely track). No tune is
+left at 0, so none was removed. `verify-all.txt` / `verify-all.out`: all 139 new tracks ok (KNOWN_OK entries for
+title and credit quirks). tsc and the full test suite pass.

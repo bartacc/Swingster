@@ -194,6 +194,12 @@ top-up pass went back over #1–#210, which were matched first, under the same r
 the thinnest tunes and replaced first recordings that were not issued at the time (such as rehearsals
 and concert tapes released decades later).
 
+A thin-tunes pass (December 2026) went back over the 129 tunes that had 0–2 playable recordings, under
+the same rules, and added 139 recordings. The five tunes that had none (Double Crossing Blues; Anytime, Any
+Place, Anywhere; Hurry On Down; All She Wants to Do Is Rock; Shout and Feel It) all have at least one now, so
+every tune in the catalog is playable. The research is in `research/thin-tunes-*.md`, the work files in
+`.matching/thin/`.
+
 ### How dates and versions were checked
 
 - **Recording dates are session dates.** They come from the dated recording lists on

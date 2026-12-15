@@ -93,7 +93,7 @@ Dated candidates: 4 (fewer than 6: Wikipedia and JazzStandards give years only; 
 
 ### Spotify matching
 
-Matched: Brubeck Quartet 1959-04 (Gone with the Wind, 5:52, titled 'Swanee River - Live' on Spotify but a studio album); Ray Charles 1957 release (Swanee River Rock, Yes Indeed!, 2:22); Kenny Ball 1962 release (The Pye Jazz Anthology, 2:38); Tony Sheridan 1962 release (My Bonnie, 2:54); Hugh Laurie 2010 (Let Them Talk, 2:43). All as 'Swanee River'. The Ray Charles, Ball and Sheridan dates are release years (dateIsRelease). Unchanged: first recording (Weaver 1895; the Len Spencer 1892 year-only claim is not sourced). Alvin and the Chipmunks 1959 (Sing Again with the Chipmunks) was matched but removed in review: a novelty record, not a jazz version.
+Matched: Brubeck Quartet 1959-04 (Gone with the Wind, 5:52, titled 'Swanee River - Live' on Spotify but a studio album); Kenny Ball 1962 release (The Pye Jazz Anthology, 2:38); Tony Sheridan 1962 release (My Bonnie, 2:54); Hugh Laurie 2010 (Let Them Talk, 2:43). All as 'Swanee River'. The Ball and Sheridan dates are release years (dateIsRelease). Unchanged: first recording (Weaver 1895; the Len Spencer 1892 year-only claim is not sourced). Alvin and the Chipmunks 1959 (Sing Again with the Chipmunks) was matched but removed in review: a novelty record, not a jazz version. Ray Charles, Swanee River Rock (1957) was matched but removed in review: his own song (credited to Charles), not Foster's.
 
 ## 520 Swinging the Blues
 Already in catalog: Count Basie 1938-02-16.
