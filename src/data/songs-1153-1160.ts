@@ -417,6 +417,21 @@ export const songs: Song[] = [
     ],
     recordings: [
       {
+        id: 'down-south-camp-meeting--fletcher-henderson-and-his-orchestra-1934',
+        spotifyId: '56GSb5uC8hJd1A8UYzt1cm',
+        performer: 'Fletcher Henderson and His Orchestra',
+        personnel: 'Ben Webster, tenor saxophone; Buster Bailey, clarinet; Henry Allen, trumpet',
+        recorded: '1934-09-12',
+        location: 'New York',
+        originalRelease: 'Decca 213 (78)',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        danceable: true,
+        isFirstRecording: true,
+        note: 'The first recording of the tune, for Decca (matrix 38603). From the Decca compilation Wild Party!; 2:58.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000286716', 'https://musicfactsdb.com/Recording/Index/1246851'],
+      },
+      {
         id: 'down-south-camp-meeting--benny-goodman-and-his-orchestra-1936',
         spotifyId: '3b5EAAIoUwlOAT1wZofsOp',
         performer: 'Benny Goodman and His Orchestra',

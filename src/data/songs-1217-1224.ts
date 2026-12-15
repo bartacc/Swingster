@@ -1,3 +1,4 @@
+// Spotify matching of the thin tunes (ranks 1221-1223) done 2026-12-15 from cached search output.
 // Swingster catalog, tunes #1217–#1224: swing-dance tunes added from outside JazzStandards.com's top 1000
 // (no jazzStandardsUrl). Eight jump blues, early R&B and swing numbers that dancers use for Lindy hop and blues:
 // Roy Milton's R.M. Blues, Lionel Hampton's Hey! Ba-Ba-Re-Bop, two Tiny Bradshaw numbers (The Train Kept A-Rollin';
@@ -331,7 +332,21 @@ export const songs: Song[] = [
       { label: 'Masterworks Broadway: Swing! cast recording notes', url: 'https://masterworksbroadway.com/music/swing-original-broadway-cast-recording-1999/' },
       { label: 'Wikipedia: Swing!', url: 'https://en.wikipedia.org/wiki/Swing!' },
     ],
-    recordings: [], // no Spotify match (2026-12-09); see research note
+    recordings: [
+      {
+        id: 'shout-and-feel-it--count-basie-1937',
+        spotifyId: '75o8P3ficSMvh5CraNyqJ6',
+        performer: 'Count Basie',
+        recorded: '1937-06-30',
+        location: 'Savoy Ballroom, New York',
+        genre: 'Swing',
+        style: 'Big-band swing',
+        danceable: true,
+        live: true,
+        note: 'WOR broadcast from the Savoy Ballroom, first issued decades later (Everest FS 318), so not a first recording. Spotify album is a compilation of unclear provenance; the 2:24 length matches the broadcast.',
+        sources: ['https://m.freddiegreen.org/discog_cbo_date.html'],
+      },
+    ],
   },
   // ───────────────────────────── 1223. (Mama) He Treats Your Daughter Mean ─────────────────────────────
   {
@@ -383,6 +398,19 @@ export const songs: Song[] = [
         danceable: true,
         note: 'No session date found; original release 1998. From Just Won’t Burn (25th Anniversary Deluxe Edition); 4:43.',
         sources: ['https://en.wikipedia.org/wiki/Just_Won%27t_Burn'],
+      },
+      {
+        id: 'mama-he-treats-your-daughter-mean--koko-taylor-1975',
+        spotifyId: '6wDoSPfCGqbJuaRzpO8Hqb',
+        performer: 'Koko Taylor',
+        recorded: '1975',
+        dateIsRelease: true,
+        originalRelease: 'I Got What It Takes, Alligator, 1975',
+        genre: 'Rhythm and blues',
+        style: 'Chicago blues',
+        danceable: true,
+        note: 'Year is the release year (Wikipedia gives the year only). Spotify: I Got What It Takes; 3:05.',
+        sources: ['https://en.wikipedia.org/wiki/(Mama)_He_Treats_Your_Daughter_Mean'],
       },
     ],
   },

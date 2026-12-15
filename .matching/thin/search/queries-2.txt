@@ -1,0 +1,65 @@
+492-f1 | Swanee River | Hugh Laurie | Let Them Talk | 2010
+492-f2 | Swanee River | Alvin and the Chipmunks | Sing Again with The Chipmunks | 1959
+520-f1 | Swingin' the Blues | Count Basie | Sing Along with Basie | 1958
+520-f2 | Swingin' the Blues | Count Basie | Kansas City Powerhouse | 1947
+520-f3 | Swingin' the Blues | Count Basie | Columbia Years | 1939
+556-f1 | Struttin' with Some Barbecue | Louis Armstrong | | 1954
+556-f2 | Struttin' with Some Barbecue | Lawson-Haggart Jazz Band | | 1953
+677-f1 | Ballin' the Jack | Sidney DeParis | | 1944
+677-f2 | Ballin' the Jack | Danny Kaye | | 1947
+677-f3 | Ballin' the Jack | Louisiana Rhythm Kings | | 1929
+677-f4 | Ballin' the Jack | Georgia Gibbs | | 1950
+872-f1 | The Bad and the Beautiful | Sam Taylor | Plays The Bad and the Beautiful | 1962
+917-f1 | Away in a Manger | Dave Brubeck | A Dave Brubeck Christmas | 1996
+917-f2 | Away in a Manger | Carla Bley | Carla's Christmas Carols | 2008
+931-f1 | Every Tub | Count Basie | Sing Along with Basie | 1958
+931-f2 | Every Tub | Count Basie | Birdland 1956 | 1956
+931-f3 | Every Tub | Count Basie | Stars of Birdland | 1955
+931-f4 | Every Tub | Count Basie | Live 1953 At Birdland | 1953
+931-f5 | Every Tub | Count Basie | At the Auditorium 1946 | 1946
+936-f1 | Make Believe | Monty Alexander | Steamin' | 1994
+938-f1 | Mambo Inn | Grant Green | The Latin Bit | 1962
+940-f1 | You're the Top | Louis Armstrong | I've Got the World on a String | 1957
+940-f2 | You're the Top | Hal Kemp | | 1934
+944-f1 | Time Out | Count Basie | Columbia Years | 1939
+948-f1 | Opus One | Gene Krupa | | 1945
+948-f2 | Opus One | Sy Oliver | | 1958
+989-f1 | It Came Upon a Midnight Clear | Carla Bley | Carla's Christmas Carols | 2008
+989-f2 | It Came Upon a Midnight Clear | Harold Danko | Jazz City Christmas | 1989
+1010-f1 | Bolero at the Savoy | Gene Krupa | Complete Jazz Series 1941-1942 | 1941
+1052-f1 | Carelessly | Lennie Hayton | | 1937
+1052-f2 | Carelessly | Kay Thompson | | 1937
+1052-f3 | Carelessly | Ted Mack | | 1937
+1063-f1 | A Slip of the Lip | Duke Ellington | Treasury Shows | 1943
+1071-f1 | What's the Use of Getting Sober | The Jumping Jivers | Hey Louis | 1991
+1077-f1 | Texas and Pacific | The Jivewires | Jives Do Jordan | 2011
+1081-f1 | Who Threw the Whiskey in the Well | Champion Jack Dupree | Scoobydoobydoo | 1969
+1081-f2 | Who Threw the Whiskey in the Well | Buster Poindexter | Buster Goes Berserk | 1989
+1081-f3 | Who Threw the Whiskey in the Well | Doc Wheeler | | 1942
+1090-f1 | Corn Bread | Erskine Hawkins | | 1948
+1100-f1 | Double Crossing Blues (Single Version) | Little Esther | | 1949
+1100-f2 | Double Crossing Blues | The Robins | | 1949
+1100-f3 | Double Crossing Blues | Johnny Otis Quintette | | 1949
+1100-f4 | Double Crossing Blues | Little Esther | | 1964
+1101-f1 | Cupid's Boogie | Little Esther | | 1950
+1104-f1 | Blue Shadows | B.B. King | Blue Shadows | 1962
+1104-f2 | Blue Shadows | B.B. King | The Jungle | 1962
+1105-f1 | Anytime, Any Place, Anywhere | Faye Adams | | 1956
+1105-f2 | Anytime, Anyplace, Anywhere | Joe Morris | | 1950
+1108-f1 | I Got Loaded | Earl Bostic | | 1951
+1124-f1 | Hands Off | Donna Hightower | | 1955
+1130-f1 | Green Onions | Al Kooper | The Live Adventures of Mike Bloomfield and Al Kooper | 1968
+1130-f2 | Green Onions | Machito | Machito Goes Memphis | 1968
+1166-f1 | Shout, Sister, Shout | Sister Rosetta Tharpe | Shout, Sister, Shout (Live 1957-1971) | 1957
+1199-f1 | Beans and Cornbread | Joe Morris | | 1949
+1217-f1 | R.M. Blues | Roy Milton | Instant Groove | 1977
+1218-f1 | Hey! Ba-Ba-Re-Bop | Lionel Hampton | Newport Uproar | 1967
+1221-f1 | The Deacon's Hop | Big Jay McNeely | Live in Vienna | 2013
+1221-f2 | Deacon's Hop | Big Jay McNeely | Plays a Rhythm and Blues Concert | 1955
+1222-f1 | Shout and Feel It | Count Basie | At the Savoy Ballroom | 1937
+1238-f1 | Black Bottom | Victor Arden | | 1926
+1238-f2 | Black Bottom | Harold Stern | | 1926
+1238-f3 | Black Bottom | Joe Candullo | | 1926
+1242-f1 | The Big Apple | Ozzie Nelson | | 1937
+1193-f1 | Hurry On Down | Marian McPartland | Piano Jazz Nellie Lutcher | 1985
+1210-f1 | All She Wants to Do Is Rock | Wynonie Harris | | 1949

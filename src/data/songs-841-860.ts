@@ -436,6 +436,18 @@ export const songs: Song[] = [
         note: 'Recorded live, with Earl Hines at the piano.',
         sources: ['https://en.wikipedia.org/wiki/Satchmo_at_Pasadena', 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000310710'],
       },
+      {
+        id: 'my-monday-date--louis-armstrong-1939',
+        spotifyId: '16iRLCCJ9wQVfpA9LIAB2a',
+        performer: 'Louis Armstrong and His Orchestra (“Our Monday Date”)',
+        recorded: '1939-04-25',
+        originalRelease: 'Decca (78)',
+        genre: 'Swing',
+        style: 'Swing big band',
+        danceable: true,
+        note: 'Issued as “Our Monday Date”; date from a single DAHR search snippet (matrix 65461).',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000293574'],
+      },
     ],
   },
 

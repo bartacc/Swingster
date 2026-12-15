@@ -2584,6 +2584,18 @@ export const songs: Song[] = [
         note: 'Decca matrix 63289-A; 2:45 on a remastered Basie compilation.',
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000291402'],
       },
+      {
+        id: 'swinging-the-blues--count-basie-1947',
+        spotifyId: '50mFOcfajipWfDIgflp8Bp',
+        performer: 'Count Basie and His Orchestra',
+        recorded: '1947-05-20',
+        originalRelease: 'RCA Victor',
+        genre: 'Swing',
+        style: 'Swing big band remake',
+        danceable: true,
+        note: 'Date from the freddiegreen.org session list, which names the Bluebird compilation Kansas City Powerhouse (3:12 on Spotify, longer than the 1938 Decca side).',
+        sources: ['https://m.freddiegreen.org/discog_cbo_date.html'],
+      },
     ],
   },
 

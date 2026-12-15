@@ -21,6 +21,8 @@
 //   month is disputed (September or October 1946), and a Walter Brown record for Signature is also dated only 1946.
 //   Rank 1208: Roy Brown's session was in July 1947 (day not found); Wynonie Harris recorded it on 28 December 1947.
 // - Spotify matched 2026-12-08: 21 recordings; see the research note's "Spotify matching" section.
+// - Thin-tunes pass 2026-12-15: 3 more recordings added for ranks 1205 and 1206 from the stored search output
+//   (research/thin-tunes-T10.md, "Spotify matching" lines).
 
 import type { Song } from '../catalog.ts';
 
@@ -356,6 +358,20 @@ export const songs: Song[] = [
         note: 'From Sings The Lyrics Of Johnny Mercer; 5:28.',
         sources: ['https://www.prestoclassical.co.uk/jazz/products/8505328--sings-the-lyrics-of-johnny-mercer'],
       },
+      {
+        id: 'gi-jive--johnny-mercer-and-paul-weston-1943',
+        spotifyId: '6pVVgJa4svQtXqxuHzDJ4w',
+        performer: 'Johnny Mercer with Paul Weston and His Orchestra',
+        personnel: 'Johnny Mercer, vocal',
+        recorded: '1943-10-15',
+        originalRelease: 'Capitol 141 (78), December 1943',
+        genre: 'Swing',
+        style: 'Vocal novelty with orchestra',
+        danceable: true,
+        isFirstRecording: true,
+        note: "Mercer's own song, cut for Capitol, the label he co-founded. From Capitol Collectors Series; 3:21.",
+        sources: ['https://en.wikipedia.org/wiki/G.I._Jive'],
+      },
     ],
   },
   // ───────────────────────────── 1206. Buzz Me ─────────────────────────────
@@ -411,6 +427,33 @@ export const songs: Song[] = [
         live: true,
         note: 'Concert date from MusicBrainz (crowd-edited); Spotify: Blues Is King (Live At The International Club, Chicago/1966), 255.',
         sources: ['https://musicbrainz.org/recording/73f090d6-84f4-4fe6-be09-6a629368807e'],
+      },
+      {
+        id: 'buzz-me--b-b-king-1999',
+        spotifyId: '4xBhdaaFYaMABYoIN1vlGv',
+        performer: 'B.B. King',
+        personnel: 'Dr. John, piano; Hank Crawford, alto saxophone; David "Fathead" Newman, tenor saxophone; Marcus Belgrave, trumpet; Earl Palmer, drums',
+        recorded: '1999-10-05',
+        dateIsRelease: true,
+        originalRelease: 'Let the Good Times Roll: The Music of Louis Jordan, MCA, released 1999-10-05',
+        genre: 'Jump blues',
+        style: 'Jump blues revival',
+        danceable: true,
+        note: 'No session date found; original release 5 October 1999 (tribute album, Cello Studios, Los Angeles). From Let The Good Times Roll: The Music Of Louis Jordan; 2:52.',
+        sources: ['https://en.wikipedia.org/wiki/Let_the_Good_Times_Roll_(album)'],
+      },
+      {
+        id: 'buzz-me--henry-red-allen-and-his-orchestra-1946',
+        spotifyId: '5T8wmmFE8KBd2yavumByMX',
+        performer: 'Henry "Red" Allen and His Orchestra',
+        personnel: 'J. C. Higginbotham, trombone',
+        recorded: '1946-01-14',
+        originalRelease: 'Victor 20-1808 (78), released 1946-01-28',
+        genre: 'Swing',
+        style: 'Swing',
+        danceable: true,
+        note: 'New York session of 14 January 1946. From Complete Jazz Series 1944-1947 (track titled "Buzz Me (01-14-46)"); 2:44.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/300004411'],
       },
     ],
   },
