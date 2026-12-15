@@ -58,3 +58,21 @@ candidates, sources, MusicBrainz, DAHR, being gentle with websites, never gettin
 
 Per tune: new dated candidates found; tunes where nothing new could be found and why; any earlier first
 recording found; sites that refused requests.
+
+## Follow-up pass (F1–F5)
+
+The first pass ran out of web searches (a limit shared by all agents running at once), so many tunes got only
+a Wikipedia read. `.matching/thin/followup.tsv` lists the ranks each follow-up agent covers. For each tune:
+read the first pass's notes for it (`research/thin-tunes-T*.md`, same rank) and its query lines
+(`.matching/thin/T*/queries.txt`) so you don't repeat them, then look further.
+
+- **Web searches are scarce and shared: use at most 3 web searches per tune.** Prefer direct page fetches,
+  which are not limited: Wikipedia song, artist and album pages; jazzdisco.org artist and label
+  discographies (find the right page from its index rather than guessing a URL); Bandcamp album pages of
+  revival and swing-dance bands; label discographies (e.g. bsnpubs.com for R&B labels).
+- Good leads for jump/R&B tunes: blues revival bands (Roomful of Blues, Mitch Woods, Duke Robillard,
+  Kim Wilson, the Fabulous Thunderbirds), swing revival bands (Big Bad Voodoo Daddy, Royal Crown Revue,
+  Brian Setzer), modern swing-dance bands (Gordon Webster, Jonathan Stout, Naomi & Her Handsome Devils,
+  the Swing Shouters, Hot Sugar Band), and the original artist's later remakes and live albums.
+- Write `research/thin-tunes-<F#>.md` (same format) and `.matching/thin/<F#>/queries.txt` (same line
+  format, same per-tune limits counting the first pass's lines, keys `<rank>-f<n>`).
