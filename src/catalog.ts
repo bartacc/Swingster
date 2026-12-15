@@ -53,6 +53,12 @@ export interface Recording {
    * broadcast from one. Studio sessions, studio broadcasts and transcriptions without an audience are not live.
    */
   live?: boolean;
+  /**
+   * Whether swing and blues dancers (Lindy Hop, Balboa, Collegiate Shag, Boogie Woogie, blues) can dance to it:
+   * a strong, steady rhythm section (bass, drums or rhythm guitar) keeping a 4/4 pulse from start to end. Tempo
+   * doesn't matter. Every recording says yes or no; research/danceability.md has the rules for deciding.
+   */
+  danceable: boolean;
   note?: string;
   /** Where the recording date/details come from. */
   sources: string[];
@@ -181,6 +187,8 @@ const EXCLUDED_GENRES_KEY = 'swingster.excludedGenres';
 const YEAR_RANGE_KEY = 'swingster.yearRange';
 /** "1" when the player wants live recordings only. */
 const LIVE_ONLY_KEY = 'swingster.liveOnly';
+/** "1" when the player wants danceable recordings only. */
+const DANCEABLE_ONLY_KEY = 'swingster.danceableOnly';
 
 const DAY = 24 * 60 * 60 * 1000;
 
@@ -272,6 +280,7 @@ export class Session {
   private excluded: Set<string>;
   private yearRange: StoredYearRange;
   private live: boolean;
+  private dance: boolean;
   private cache: Filtered | null = null;
 
   constructor() {
@@ -281,6 +290,7 @@ export class Session {
     this.excluded = new Set(readJson(() => localStorage, EXCLUDED_GENRES_KEY));
     this.yearRange = readYearRange();
     this.live = readFlag(LIVE_ONLY_KEY);
+    this.dance = readFlag(DANCEABLE_ONLY_KEY);
   }
 
   private persist(): void {
@@ -295,7 +305,7 @@ export class Session {
    * and the counts and every weight of the picker follow it.
    */
   matches(r: Recording): boolean {
-    return isPlayable(r) && !this.excluded.has(r.genre) && this.inYearRange(r) && this.inLiveFilter(r);
+    return isPlayable(r) && !this.excluded.has(r.genre) && this.inYearRange(r) && this.inLiveFilter(r) && this.inDanceFilter(r);
   }
 
   /** Whether a recording passes the live-only switch (every recording does while it's off). */
@@ -310,6 +320,20 @@ export class Session {
 
   setLiveOnly(on: boolean): void {
     this.changeFilters(() => (this.live = on));
+  }
+
+  /** Whether a recording passes the danceable-only switch (every recording does while it's off). */
+  inDanceFilter(r: Recording): boolean {
+    return !this.dance || r.danceable;
+  }
+
+  /** Whether the game plays danceable recordings only. */
+  get danceableOnly(): boolean {
+    return this.dance;
+  }
+
+  setDanceableOnly(on: boolean): void {
+    this.changeFilters(() => (this.dance = on));
   }
 
   /** Whether a recording was made within the selected years (ignores the genre filter). */
@@ -328,6 +352,8 @@ export class Session {
     try {
       if (this.live) localStorage.setItem(LIVE_ONLY_KEY, '1');
       else localStorage.removeItem(LIVE_ONLY_KEY);
+      if (this.dance) localStorage.setItem(DANCEABLE_ONLY_KEY, '1');
+      else localStorage.removeItem(DANCEABLE_ONLY_KEY);
     } catch {
       /* ignore */
     }

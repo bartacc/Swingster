@@ -254,6 +254,16 @@ An end of the range left at its limit is stored as open, so recordings added lat
 limits are still included; a range the player narrowed is clamped to the catalog's limits when they change.
 The genre counts on the start screen follow the selected years.
 
+### Danceable recordings
+
+Every recording has `danceable: true` or `false`: whether swing and blues dancers (Lindy Hop, Balboa, Collegiate
+Shag, Boogie Woogie, blues) can dance to it. What counts is a strong, steady rhythm section; tempo doesn't. The
+**Danceable only** switch on the start screen, next to **Live recordings only**, limits the game to danceable
+recordings. Each switch's tune count and the genre counts follow the other filters. The admin dashboard has the same
+switch (`?dance=1`) and tags danceable recordings in its lists. TypeScript requires the field, so a new recording
+can't be added without a decision. The rules, with the examples they were calibrated on, are in
+[`research/danceability.md`](research/danceability.md).
+
 The research behind each tune's first recording is in [`research/`](research/), one file per batch
 (for example [`research/first-recordings-001-020.md`](research/first-recordings-001-020.md)): what each
 source says, where sources disagree, why each pick is labelled "documented" or "earliest known", which

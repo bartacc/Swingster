@@ -439,8 +439,35 @@ describe('start screen', () => {
     hardBop.checked = false;
     hardBop.dispatchEvent(new Event('change'));
     expect(text('#live-count')).toBe('0 tunes');
-    expect($('.live-switch')!.classList.contains('empty')).toBe(true);
+    expect($('#live-only')!.closest('.live-switch')!.classList.contains('empty')).toBe(true);
     expect(text('#left')).toBe('No recordings match. Widen the years, turn off live only or pick more genres.');
+  });
+
+  it('plays danceable recordings only from a switch, with the counts following it', async () => {
+    await boot();
+    expect(text('#dance-count')).toBe('3 tunes');
+    const dance = $<HTMLInputElement>('#dance-only')!;
+    expect(dance.checked).toBe(false);
+    dance.checked = true;
+    dance.dispatchEvent(new Event('change'));
+    expect(text('#left')).toBe('4 recordings of 3 tunes left in this session.');
+    expect(localStorage.getItem('swingster.danceableOnly')).toBe('1');
+    const counts = Object.fromEntries(
+      [...document.querySelectorAll('.genre-chip')].map((c) => [c.querySelector('.genre-name')!.textContent, c.querySelector('.genre-count')!.textContent]),
+    );
+    expect(counts).toEqual({ 'Early jazz': '1 tune', Swing: '2 tunes', Bebop: '0 tunes', 'Hard bop': '1 tune' });
+    // The live count follows the danceable switch, and the danceable count follows the live switch.
+    expect(text('#live-count')).toBe('1 tune');
+    const live = $<HTMLInputElement>('#live-only')!;
+    live.checked = true;
+    live.dispatchEvent(new Event('change'));
+    expect(text('#dance-count')).toBe('1 tune');
+    expect(text('#left')).toBe('1 recording of 1 tune left in this session.');
+    const hardBop = $<HTMLInputElement>('.genre-chip input[value="Hard bop"]')!;
+    hardBop.checked = false;
+    hardBop.dispatchEvent(new Event('change'));
+    expect($('#dance-only')!.closest('.live-switch')!.classList.contains('empty')).toBe(true);
+    expect(text('#left')).toBe('No recordings match. Widen the years, turn off danceable only, turn off live only or pick more genres.');
   });
 
   it('switches genres on and off, and remembers them', async () => {

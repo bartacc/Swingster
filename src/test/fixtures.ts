@@ -7,6 +7,7 @@ import type { Recording, Song } from '../catalog.ts';
 const rec = (r: Partial<Recording> & Pick<Recording, 'id' | 'performer' | 'recorded' | 'genre'>): Recording => ({
   spotifyId: `sp-${r.id}`,
   style: r.genre,
+  danceable: true,
   sources: ['https://www.jazzstandards.com/x.htm'],
   ...r,
 });
@@ -60,6 +61,7 @@ export function fixtureSongs(): Song[] {
           personnel: 'Hank Jones, George Mraz',
           recorded: '1945-07',
           genre: 'Bebop',
+          danceable: false,
           dateIsRelease: true,
         }),
         rec({ id: 'beta-goodman', performer: 'Benny Goodman Trio', personnel: 'Teddy Wilson, piano; Gene Krupa, drums', recorded: '1936', genre: 'Swing' }),

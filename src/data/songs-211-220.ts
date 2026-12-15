@@ -58,6 +58,7 @@ export const songs: Song[] = [
         originalRelease: 'Prestige PRLP 170 (10-inch LP)',
         genre: 'Cool jazz',
         style: 'Chamber jazz',
+        danceable: false,
         isFirstRecording: true,
         note: 'Lewis’s memorial to Django Reinhardt, cut at the quartet’s second Prestige session.',
         sources: [
@@ -74,6 +75,7 @@ export const songs: Song[] = [
         originalRelease: 'Fantasy (Vince Guaraldi Trio)',
         genre: 'Cool jazz',
         style: 'Piano–guitar–bass trio',
+        danceable: false,
         note: 'From the drummerless trio’s 1956 Fantasy album.',
         sources: [
           'https://en.wikipedia.org/wiki/Vince_Guaraldi_Trio_(album)',
@@ -89,6 +91,7 @@ export const songs: Song[] = [
         originalRelease: 'World Pacific (Great Jazz Standards)',
         genre: 'Cool jazz',
         style: 'Arranged big band',
+        danceable: false,
         note: 'Evans’s long, brooding arrangement fills 8 minutes; Wikipedia gives only “early 1959” for this track’s session.',
         sources: [
           'https://en.wikipedia.org/wiki/Great_Jazz_Standards',
@@ -104,6 +107,7 @@ export const songs: Song[] = [
         originalRelease: 'Atlantic 1325 (Pyramid)',
         genre: 'Cool jazz',
         style: 'Chamber jazz',
+        danceable: false,
         note: 'A tighter, faster remake with Connie Kay on drums, five years after the first recording.',
         sources: [
           'https://www.jazzdisco.org/the-modern-jazz-quartet/discography/',
@@ -119,6 +123,7 @@ export const songs: Song[] = [
         originalRelease: 'Capitol ST-1394 (Standards in Silhouette)',
         genre: 'Mainstream jazz',
         style: 'Progressive big band (ballads)',
+        danceable: false,
         note: 'Bill Mathieu’s slow, dark arrangement from an album of ballads for the Kenton band.',
         sources: [
           'https://en.wikipedia.org/wiki/Standards_in_Silhouette',
@@ -134,6 +139,7 @@ export const songs: Song[] = [
         originalRelease: 'Atlantic LP 1385 (European Concert)',
         genre: 'Cool jazz',
         style: 'Chamber jazz, live',
+        danceable: false,
         live: true,
         note: 'Opens the quartet’s live album from its 1960 Swedish tour.',
         sources: [
@@ -150,6 +156,7 @@ export const songs: Song[] = [
         originalRelease: 'Blue Note BST 84154 (Idle Moments)',
         genre: 'Hard bop',
         style: 'Guitar-led sextet',
+        danceable: true,
         note: 'The issued LP take; an even longer alternate from November 4 was added on CD.',
         sources: [
           'https://en.wikipedia.org/wiki/Idle_Moments',
@@ -165,6 +172,7 @@ export const songs: Song[] = [
         originalRelease: 'Pacific Jazz (For Django)',
         genre: 'Mainstream jazz',
         style: 'Guitar quartet',
+        danceable: true,
         note: 'Opening track of Pass’s tribute album to Django Reinhardt.',
         sources: [
           'https://en.wikipedia.org/wiki/For_Django',
@@ -180,6 +188,7 @@ export const songs: Song[] = [
         originalRelease: 'Fantasy (Montreux III)',
         genre: 'Modal & post-bop',
         style: 'Piano duo, live',
+        danceable: false,
         live: true,
         note: 'Live duo reading of Lewis’s tune from the Montreux festival.',
         sources: [
@@ -196,6 +205,7 @@ export const songs: Song[] = [
         originalRelease: 'Atlantic SD 2-909 (The Last Concert)',
         genre: 'Cool jazz',
         style: 'Chamber jazz, live',
+        danceable: false,
         live: true,
         note: 'From the Lincoln Center concert billed as the quartet’s last.',
         sources: [
@@ -212,6 +222,7 @@ export const songs: Song[] = [
         originalRelease: 'My Favorite Songs: The Last Great Concert (1988)',
         genre: 'Cool jazz',
         style: 'Cool jazz (live)',
+        danceable: false,
         live: true,
         note: 'Concert date from MusicBrainz (crowd-edited); Spotify: My Favourite Songs - The Last Great Concert, 354.',
         sources: ['https://musicbrainz.org/recording/3ec5e42f-f23a-45d0-8739-9339c4475301'],
@@ -225,6 +236,7 @@ export const songs: Song[] = [
         originalRelease: 'Eloquence (1965)',
         genre: 'Mainstream jazz',
         style: 'Mainstream jazz (live)',
+        danceable: true,
         live: true,
         note: 'Concert date from MusicBrainz (crowd-edited); Spotify: Oscar Peterson Trio Live at the Tivoli Gardens May 29th. 1965 (Restauración 2023), 443.',
         sources: ['https://musicbrainz.org/recording/696d244f-817f-4ae9-8039-4de2fba0e95c'],
@@ -271,6 +283,7 @@ export const songs: Song[] = [
         originalRelease: 'Decca 4123 (78)',
         genre: 'Swing',
         style: 'Big band (vocal duo)',
+        danceable: false,
         isFirstRecording: true,
         note: 'The hit record that preceded the film, six weeks at number one; this is a compilation issue of the Decca side.',
         sources: [
@@ -287,6 +300,7 @@ export const songs: Song[] = [
         originalRelease: 'Bluebird B-11433 (78)',
         genre: 'Swing',
         style: 'Dance band (vocal)',
+        danceable: true,
         note: 'A rival cover cut eight days after Jimmy Dorsey’s; the date comes from a DAHR search snippet.',
         sources: [
           'https://adp.library.ucsb.edu/index.php/matrix/refer/200052884',
@@ -302,6 +316,7 @@ export const songs: Song[] = [
         originalRelease: 'Prestige PRLP 138 (10-inch LP)',
         genre: 'Cool jazz',
         style: 'Two-tenor bop',
+        danceable: false,
         note: 'JazzStandards.com counts it among the first jazz performances of the tune.',
         sources: [
           'https://jazzdisco.org/prestige-records/discography-1952',
@@ -317,6 +332,7 @@ export const songs: Song[] = [
         originalRelease: 'King LP 532, 1957',
         genre: 'Rhythm and blues',
         style: 'Organ-combo instrumental',
+        danceable: true,
         note: 'Dame Dreaming tracks 2-12 were recorded in Cincinnati on December 20 and 21, 1956 (Wikipedia); individual day not documented. Spotify (2019 reissue) lengths match LP timings.',
         sources: ['https://en.wikipedia.org/wiki/Dame_Dreaming'],
       },
@@ -330,6 +346,7 @@ export const songs: Song[] = [
         originalRelease: 'Verve (Coleman Hawkins Encounters Ben Webster)',
         genre: 'Mainstream jazz',
         style: 'Swing tenor summit',
+        danceable: true,
         note: 'The two great swing-era tenors trade choruses with the Oscar Peterson rhythm section.',
         sources: [
           'https://en.wikipedia.org/wiki/Coleman_Hawkins_Encounters_Ben_Webster',
@@ -345,6 +362,7 @@ export const songs: Song[] = [
         originalRelease: 'Prestige PRLP 7154 "Jaws", 1959',
         genre: 'Soul jazz',
         style: 'Organ quartet',
+        danceable: true,
         note: 'Spotify 4:55.',
         sources: ['https://www.jazzdisco.org/shirley-scott/discography/', 'https://en.wikipedia.org/wiki/Jaws_(album)'],
       },
@@ -358,6 +376,7 @@ export const songs: Song[] = [
         originalRelease: 'Blue Note BLP 4025 (The Time Is Right), 1960',
         genre: 'Hard bop',
         style: 'Hard bop sextet',
+        danceable: true,
         sources: ['https://www.jazzdisco.org/lou-donaldson/discography/'],
       },
       {
@@ -370,6 +389,7 @@ export const songs: Song[] = [
         originalRelease: 'Prestige PRLP 7192 (Jug)',
         genre: 'Soul jazz',
         style: 'Soul jazz tenor with congas',
+        danceable: true,
         sources: [
           'https://en.wikipedia.org/wiki/Jug_(album)',
         ],
@@ -384,6 +404,7 @@ export const songs: Song[] = [
         originalRelease: 'Prestige PRLP 7236 (Main Stem)',
         genre: 'Hard bop',
         style: 'Hard bop sextet',
+        danceable: true,
         sources: [
           'https://en.wikipedia.org/wiki/Main_Stem_(Oliver_Nelson_album)',
         ],
@@ -398,6 +419,7 @@ export const songs: Song[] = [
         originalRelease: 'Prestige PR 10091 (Tangerine, 1975)',
         genre: 'Hard bop',
         style: 'Post-bop quintet',
+        danceable: true,
         note: 'Title track of an album that sat in the Prestige vaults until 1975.',
         sources: [
           'https://en.wikipedia.org/wiki/Tangerine_(Dexter_Gordon_album)',
@@ -412,6 +434,7 @@ export const songs: Song[] = [
         originalRelease: 'CTI (She Was Too Good to Me)',
         genre: 'Cool jazz',
         style: 'CTI cool jazz',
+        danceable: false,
         note: 'Baker’s comeback album for CTI, with Paul Desmond; Wikipedia gives three 1974 sessions without per-track dates.',
         sources: [
           'https://en.wikipedia.org/wiki/She_Was_Too_Good_to_Me',
@@ -427,6 +450,7 @@ export const songs: Song[] = [
         originalRelease: 'Pablo 2310 806 The Tenor Giants Featuring Oscar Peterson, 1975',
         genre: 'Mainstream jazz',
         style: 'Live tenor duel with the Oscar Peterson trio',
+        danceable: true,
         live: true,
         note: 'Wikipedia: recorded October 10-16, 1975; each track was taken from a different city (live). Personnel is the usual Peterson trio of that tour; check against the album if needed; Live recording; the Spotify track title names the city; Spotify 9:03.',
         sources: ['https://en.wikipedia.org/wiki/The_Tenor_Giants_Featuring_Oscar_Peterson'],
@@ -439,6 +463,7 @@ export const songs: Song[] = [
         originalRelease: 'The Great Concerts',
         genre: 'Cool jazz',
         style: 'Cool jazz (live)',
+        danceable: false,
         live: true,
         note: 'Concert date from the album’s Wikipedia article; Spotify: The Great Concerts...Amsterdam, Copenhagen, Carnegie Hall, 616.',
         sources: ['https://musicbrainz.org/recording/e143013f-69b6-4b4a-be84-becb78a46a86', 'https://en.wikipedia.org/wiki/The_Great_Concerts'],
@@ -485,6 +510,7 @@ export const songs: Song[] = [
         originalRelease: 'Liberty Music Shop (Gershwin album set)',
         genre: 'Vocal jazz',
         style: 'Vocal with small Dixieland band',
+        danceable: true,
         note: 'From Wiley’s pioneering album of Gershwin songs; the blog that documents the set calls it apparently the song’s first commercial recording, but the sources disagree on November or December 1939.',
         sources: [
           'https://big10inchrecord.blogspot.com/2024/01/lee-wiley-sings-gershwin.html',
@@ -499,6 +525,7 @@ export const songs: Song[] = [
         originalRelease: 'OKeh 6544 (78)',
         genre: 'Swing',
         style: 'Big band (vocal)',
+        danceable: true,
         note: 'One of Peggy Lee’s first records, made a few months after she joined Goodman.',
         sources: [
           'https://www.peggylee.com/original-vinyl-releases/the-early-years-with-benny-goodman-1941-1943/',
@@ -514,6 +541,7 @@ export const songs: Song[] = [
         originalRelease: 'Capitol T 656 (Duet)',
         genre: 'Vocal jazz',
         style: 'Voice and piano duet',
+        danceable: false,
         note: 'Wikipedia lists the track under both the May 7 and May 19 sessions, so only the month is given.',
         sources: [
           'https://en.wikipedia.org/wiki/Duet_(Stan_Kenton_and_June_Christy_album)',
@@ -529,6 +557,7 @@ export const songs: Song[] = [
         originalRelease: 'Mode MOD LP 107',
         genre: 'Cool jazz',
         style: 'West Coast trombone ballad',
+        danceable: false,
         sources: [
           'https://jazzmusicarchives.com/album/frank-rosolino/quintet-aka-the-legend-of-frank-rosolino',
           'https://outletjazz.blogspot.com/2024/02/frank-rosolino-quintet.html',
@@ -544,6 +573,7 @@ export const songs: Song[] = [
         originalRelease: 'Prestige PRLP 7137, 1958',
         genre: 'Mainstream jazz',
         style: 'Piano trio',
+        danceable: true,
         sources: ['https://www.jazzdisco.org/mose-allison/discography/'],
       },
       {
@@ -556,6 +586,7 @@ export const songs: Song[] = [
         originalRelease: 'Riverside RLP 1120 (Chet Baker Sings: It Could Happen to You)',
         genre: 'Cool jazz',
         style: 'Cool vocal',
+        danceable: false,
         note: 'From the Riverside album; Riverside’s catalogue gives one August 1958 date for the whole LP.',
         sources: [
           'https://www.jazzdisco.org/riverside-records/catalog-stereo-1100-series/',
@@ -571,6 +602,7 @@ export const songs: Song[] = [
         originalRelease: 'Verve (Ella Fitzgerald Sings the George and Ira Gershwin Song Book)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz with orchestra',
+        danceable: true,
         note: 'From the Gershwin Song Book with Nelson Riddle; Wikipedia gives sessions in January, March and July 1959 without per-track dates.',
         sources: [
           'https://en.wikipedia.org/wiki/Ella_Fitzgerald_Sings_the_George_and_Ira_Gershwin_Song_Book',
@@ -586,6 +618,7 @@ export const songs: Song[] = [
         originalRelease: 'Blue Note, unissued until the 1980s (Complete Blue Note 45 Sessions)',
         genre: 'Soul jazz',
         style: 'Organ quintet with Earl Van Dyke',
+        danceable: true,
         sources: ['https://www.jazzdisco.org/blue-note-records/discography-1961-1962/'],
       },
       {
@@ -598,6 +631,7 @@ export const songs: Song[] = [
         originalRelease: 'Pablo (Ella and Oscar)',
         genre: 'Vocal jazz',
         style: 'Voice and piano duet',
+        danceable: false,
         sources: [
           'https://en.wikipedia.org/wiki/Ella_and_Oscar',
         ],
@@ -611,6 +645,7 @@ export const songs: Song[] = [
         originalRelease: 'Pablo (How Long Has This Been Going On?)',
         genre: 'Vocal jazz',
         style: 'Vocal with all-star quartet',
+        danceable: true,
         note: 'Title track of Vaughan’s Pablo album with Oscar Peterson and Joe Pass.',
         sources: [
           'https://en.wikipedia.org/wiki/How_Long_Has_This_Been_Going_On%3F_(Sarah_Vaughan_album)',
@@ -626,6 +661,7 @@ export const songs: Song[] = [
         originalRelease: 'Blue Note (Plays George Gershwin: The American Soul)',
         genre: 'Contemporary jazz',
         style: 'Piano trio',
+        danceable: false,
         note: 'The library catalogue gives February 7–9, 2005 for the album, without saying which day produced this track; guests on other tracks include Phil Woods and Frank Wess.',
         sources: [
           'https://librarycatalog.ecu.edu/catalog/3846768',
@@ -640,6 +676,7 @@ export const songs: Song[] = [
         originalRelease: 'Live at Mister Kelly’s (Verve, 2007)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz (live, nightclub)',
+        danceable: true,
         live: true,
         note: 'A nightclub set with Lou Levy’s trio, left in the vaults for almost fifty years. Date from MusicBrainz (crowd-edited).',
         sources: ['https://musicbrainz.org/release/da09ecc8-3498-4efa-b6e4-5f53fcbdad9b'],
@@ -653,6 +690,7 @@ export const songs: Song[] = [
         originalRelease: 'Judy at Carnegie Hall (1989)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz (live)',
+        danceable: true,
         live: true,
         note: 'Concert date from MusicBrainz (crowd-edited); Spotify: Judy At Carnegie Hall, 248.',
         sources: ['https://musicbrainz.org/recording/b306921a-8443-489e-8bc8-edae1a392c3a'],
@@ -666,6 +704,7 @@ export const songs: Song[] = [
         originalRelease: 'Live at Bubba’s (1988)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz (live)',
+        danceable: true,
         live: true,
         note: 'Concert date from MusicBrainz (crowd-edited); Spotify: Live at Bubba\'s 1981, 285.',
         sources: ['https://musicbrainz.org/recording/90d0f45c-c770-40b4-a4de-a6e0d525a161'],
@@ -678,6 +717,7 @@ export const songs: Song[] = [
         originalRelease: 'Joe Pass at the Montreux Jazz Festival 1975',
         genre: 'Mainstream jazz',
         style: 'Mainstream jazz (live)',
+        danceable: true,
         live: true,
         note: 'Concert date from the album’s Wikipedia article; Spotify: Joe Pass At The Montreux Jazz Festival 1975 (Live At The Montreux Jazz Festival, Montreux, CH / July 17 & 18, 1975), 283.',
         sources: ['https://musicbrainz.org/recording/a0b4ee90-a47e-4e53-9bf2-fcf56f64a2a8', 'https://en.wikipedia.org/wiki/Joe_Pass_at_the_Montreux_Jazz_Festival_1975'],
@@ -691,6 +731,7 @@ export const songs: Song[] = [
         originalRelease: 'Twelve Nights in Hollywood (2009)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz (live)',
+        danceable: true,
         live: true,
         note: 'Concert 1962-06, The Crescendo, West Hollywood; from Twelve Nights in Hollywood (2009). Spotify track 2:49.',
         sources: ['https://en.wikipedia.org/wiki/Twelve_Nights_in_Hollywood'],
@@ -704,6 +745,7 @@ export const songs: Song[] = [
         originalRelease: 'The Cote d\'Azur Concerts on Verve (1998)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz (live)',
+        danceable: true,
         live: true,
         note: 'Concert 1966-07-28, Jazz à Juan, Juan-les-Pins, France; from The Cote d\'Azur Concerts on Verve (1998). Spotify track 3:10.',
         sources: ['https://www.jazzdisco.org/'],
@@ -749,6 +791,7 @@ export const songs: Song[] = [
         originalRelease: 'Bluebird B-11016 (78)',
         genre: 'Swing',
         style: 'Dance band (vocal)',
+        danceable: true,
         note: 'One of the first dance-band covers after the show opened; Spotify has it only on a compilation, matched by title, band and a 78-length running time.',
         sources: [
           'https://adp.library.ucsb.edu/index.php/matrix/refer/200048039',
@@ -763,6 +806,7 @@ export const songs: Song[] = [
         originalRelease: 'Prestige (first issued 1956)',
         genre: 'Bebop',
         style: 'Bebop quartet',
+        danceable: false,
         note: 'A brisk bebop reading with Bud Powell, about two and a half minutes long.',
         sources: [
           'https://musicfactsdb.com/Recording/Index/11620174',
@@ -778,6 +822,7 @@ export const songs: Song[] = [
         originalRelease: 'Capitol (Modern Sounds)',
         genre: 'Cool jazz',
         style: 'West Coast tentet',
+        danceable: false,
         note: 'Mulligan’s ten-piece West Coast group, with Chet Baker among the trumpets.',
         sources: [
           'https://musicfactsdb.com/Recording/Index/14353200',
@@ -793,6 +838,7 @@ export const songs: Song[] = [
         originalRelease: 'Columbia/Legacy CD reissue of Jazz: Red Hot and Cool (bonus track, 2001)',
         genre: 'Cool jazz',
         style: 'Cool jazz, live',
+        danceable: false,
         live: true,
         note: 'Recorded live at Basin Street but left off the 1955 LP; it first came out as a CD bonus track.',
         sources: [
@@ -809,6 +855,7 @@ export const songs: Song[] = [
         originalRelease: 'Verve MGV-8205 (Pres and Teddy)',
         genre: 'Mainstream jazz',
         style: 'Swing reunion quartet',
+        danceable: true,
         sources: [
           'https://en.wikipedia.org/wiki/Pres_and_Teddy',
         ],
@@ -823,6 +870,7 @@ export const songs: Song[] = [
         originalRelease: 'Verve (Anita Sings the Most)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz, uptempo',
+        danceable: true,
         sources: [
           'https://en.wikipedia.org/wiki/Anita_Sings_the_Most',
         ],
@@ -837,6 +885,7 @@ export const songs: Song[] = [
         originalRelease: 'Columbia CS 8104 (In Person!)',
         genre: 'Vocal jazz',
         style: 'Big band vocal',
+        danceable: true,
         note: 'Re-recorded in the studio after the tape of a planned live album proved unusable, though the LP kept the title In Person!.',
         sources: [
           'https://discography.bloggingtonybennett.com/?p=2200',
@@ -853,6 +902,7 @@ export const songs: Song[] = [
         originalRelease: 'Live at 30th Street (LP, 1962)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz, live in the studio',
+        danceable: true,
         live: true,
         sources: [
           'https://musicfactsdb.com/Recording/Index/25668077',
@@ -867,6 +917,7 @@ export const songs: Song[] = [
         originalRelease: 'Newport Jazz Festival: Live at Carnegie Hall (Columbia, 1973)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz (live)',
+        danceable: true,
         live: true,
         note: 'The 1973 Newport festival, held in New York, with a reunion of Chick Webb’s band and her own trio.',
         sources: ['https://en.wikipedia.org/wiki/Newport_Jazz_Festival:_Live_at_Carnegie_Hall'],
@@ -880,6 +931,7 @@ export const songs: Song[] = [
         originalRelease: 'At Carnegie Hall: The Complete Concert (1997)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz (live)',
+        danceable: true,
         live: true,
         note: 'Concert date from MusicBrainz (crowd-edited); Spotify: Tony Bennett At Carnegie Hall - The Complete Concert, 93.',
         sources: ['https://musicbrainz.org/recording/96eb997f-ed29-442f-9c29-36260fb7c3d6'],
@@ -893,6 +945,7 @@ export const songs: Song[] = [
         originalRelease: 'Twelve Nights in Hollywood (2009)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz (live)',
+        danceable: true,
         live: true,
         note: 'Concert 1962-06, The Crescendo, West Hollywood; from Twelve Nights in Hollywood (2009). Spotify track 2:23.',
         sources: ['https://en.wikipedia.org/wiki/Twelve_Nights_in_Hollywood'],
@@ -939,6 +992,7 @@ export const songs: Song[] = [
         originalRelease: 'Decca 15039 (12-inch 78)',
         genre: 'Swing',
         style: 'Big band (vocal)',
+        danceable: true,
         note: 'A long 12-inch side, so it runs past four and a half minutes.',
         sources: [
           'https://en.wikipedia.org/wiki/I_Want_to_Be_Happy',
@@ -952,6 +1006,7 @@ export const songs: Song[] = [
         originalRelease: 'Bluebird (78, B-side of “In the Mood”)',
         genre: 'Swing',
         style: 'Swing big band',
+        danceable: true,
         note: 'Wikipedia gives only the year; from RCA’s complete Glenn Miller set.',
         sources: [
           'https://en.wikipedia.org/wiki/I_Want_to_Be_Happy',
@@ -966,6 +1021,7 @@ export const songs: Song[] = [
         location: 'Radio Recorders, Hollywood',
         genre: 'Swing',
         style: 'Piano trio, instrumental',
+        danceable: true,
         note: 'An instrumental from a Capitol date, issued on the Complete Capitol Recordings set (also found on a transcriptions collection).',
         sources: [
           'https://musicfactsdb.com/Recording/Index/4628314',
@@ -981,6 +1037,7 @@ export const songs: Song[] = [
         originalRelease: 'Blue Note (The Amazing Bud Powell, Vol. 2)',
         genre: 'Bebop',
         style: 'Bebop piano trio',
+        danceable: false,
         sources: [
           'https://en.wikipedia.org/wiki/The_Amazing_Bud_Powell,_Vol._2',
           'https://musicfactsdb.com/Recording/Index/1589618',
@@ -996,6 +1053,7 @@ export const songs: Song[] = [
         originalRelease: 'Columbia (Jazz Goes to College)',
         genre: 'Cool jazz',
         style: 'Cool jazz, live',
+        danceable: false,
         live: true,
         note: 'Recorded at the University of Michigan for the 1954 campus-concert album; Wikipedia says the date of this track is unknown, so only the year is given.',
         sources: [
@@ -1013,6 +1071,7 @@ export const songs: Song[] = [
         originalRelease: 'Verve MGV 8251',
         genre: 'Cool jazz',
         style: 'Cool / bop quartet',
+        danceable: false,
         note: 'Opens the album, a 7-minute workout produced by Norman Granz.',
         sources: [
           'https://en.wikipedia.org/wiki/Stan_Getz_and_the_Oscar_Peterson_Trio',
@@ -1028,6 +1087,7 @@ export const songs: Song[] = [
         originalRelease: 'Capitol (Fair and Warmer!)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz with orchestra',
+        danceable: true,
         note: 'A brisk opener under a minute and a half; the album was cut on January 3, 15 and 21, 1957.',
         sources: [
           'https://en.wikipedia.org/wiki/Fair_and_Warmer!',
@@ -1041,6 +1101,7 @@ export const songs: Song[] = [
         originalRelease: 'The Greatest Jazz Concert Ever',
         genre: 'Bebop',
         style: 'Bebop (live)',
+        danceable: false,
         live: true,
         note: 'Concert date from the album’s Wikipedia article; Spotify: All the Greatest Hits Ever Made, 295.',
         sources: ['https://musicbrainz.org/recording/16389d5f-bbf8-40bf-a902-3f29f1f4a21e', 'https://en.wikipedia.org/wiki/Jazz_at_Massey_Hall'],
@@ -1086,6 +1147,7 @@ export const songs: Song[] = [
         originalRelease: 'A&M (Wave)',
         genre: 'Latin jazz',
         style: 'Bossa nova',
+        danceable: false,
         isFirstRecording: true,
         note: 'Title track of the album; the Wikipedia album article gives the sessions as May 22–24 and June 15, 1967, without saying which produced this track.',
         sources: [
@@ -1101,6 +1163,7 @@ export const songs: Song[] = [
         originalRelease: 'Reprise (Sinatra & Company, 1971)',
         genre: 'Vocal jazz',
         style: 'Vocal bossa nova',
+        danceable: false,
         note: 'Sung to Jobim’s English lyric; it waited two years for release on Sinatra & Company.',
         sources: [
           'https://en.wikipedia.org/wiki/Wave_(Ant%C3%B4nio_Carlos_Jobim_song)',
@@ -1117,6 +1180,7 @@ export const songs: Song[] = [
         originalRelease: 'Blue Note LT-1095 (Ain’t No Way, 1981)',
         genre: 'Soul jazz',
         style: 'Soul jazz tenor quartet',
+        danceable: false,
         note: 'Unissued for twelve years; Spotify has it as a bonus track on the expanded Easy Walker.',
         sources: [
           'https://www.jazzdisco.org/stanley-turrentine/discography/',
@@ -1132,6 +1196,7 @@ export const songs: Song[] = [
         originalRelease: 'Impulse! (The Awakening)',
         genre: 'Modal & post-bop',
         style: 'Piano trio',
+        danceable: false,
         note: 'The album was recorded on February 2 and 3, 1970; Wikipedia does not say which day produced this track.',
         sources: [
           'https://en.wikipedia.org/wiki/The_Awakening_(Ahmad_Jamal_album)',
@@ -1147,6 +1212,7 @@ export const songs: Song[] = [
         originalRelease: 'Mainstream (Live in Japan)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz, live',
+        danceable: false,
         live: true,
         sources: [
           'https://en.wikipedia.org/wiki/Live_in_Japan_(Sarah_Vaughan_album)',
@@ -1162,6 +1228,7 @@ export const songs: Song[] = [
         originalRelease: 'SteepleChase SCS 1068 Swingin’ Till the Girls Come Home',
         genre: 'Mainstream jazz',
         style: 'Tenor with piano trio',
+        danceable: false,
         note: 'Spotify 6:23.',
         sources: ['https://en.wikipedia.org/wiki/Swingin%27_Till_the_Girls_Come_Home'],
       },
@@ -1175,6 +1242,7 @@ export const songs: Song[] = [
         originalRelease: 'Pablo 2310 779 Straight Ahead, 1976',
         genre: 'Mainstream jazz',
         style: 'Tenor with Tommy Flanagan trio',
+        danceable: false,
         note: 'Spotify 5:22.',
         sources: ['https://en.wikipedia.org/wiki/Straight_Ahead_(Eddie_%22Lockjaw%22_Davis_album)'],
       },
@@ -1188,6 +1256,7 @@ export const songs: Song[] = [
         originalRelease: 'Milestone (Supertrios)',
         genre: 'Modal & post-bop',
         style: 'Post-bop piano trio',
+        danceable: false,
         note: 'From the half of Supertrios recorded with Ron Carter and Tony Williams on April 9–10, 1977.',
         sources: [
           'https://en.wikipedia.org/wiki/Supertrios',
@@ -1202,6 +1271,7 @@ export const songs: Song[] = [
         originalRelease: 'The Good Life (1991)',
         genre: 'Mainstream jazz',
         style: 'Mainstream jazz (live)',
+        danceable: false,
         live: true,
         note: 'Concert date from MusicBrainz (crowd-edited); Spotify: The Good Life, 652.',
         sources: ['https://musicbrainz.org/recording/9ab784cf-7149-49d0-8272-e1ba8a5547ae'],
@@ -1215,6 +1285,7 @@ export const songs: Song[] = [
         originalRelease: 'Montreux \'75 (1975)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz (live)',
+        danceable: false,
         live: true,
         note: 'Concert 1975-07-17, Montreux Jazz Festival, Montreux; from Montreux \'75 (1975). Spotify track 5:11.',
         sources: ['https://en.wikipedia.org/wiki/Montreux_%2775'],
@@ -1261,6 +1332,7 @@ export const songs: Song[] = [
         originalRelease: 'Victor 22635 (78)',
         genre: 'Vocal jazz',
         style: 'Crooner vocal with orchestra',
+        danceable: true,
         isFirstRecording: true,
         note: 'The chart version (No. 10); tied with Benny Goodman’s orchestra, which recorded the song the same day, as the earliest known recording.',
         sources: [
@@ -1276,6 +1348,7 @@ export const songs: Song[] = [
         originalRelease: 'Columbia 2409-D (78)',
         genre: 'Vocal jazz',
         style: 'Early jazz vocal',
+        danceable: true,
         note: 'Cut five days after the first versions; the Spotify track title carries the session date.',
         sources: [
           'https://adp.library.ucsb.edu/index.php/matrix/refer/2000040843',
@@ -1291,6 +1364,7 @@ export const songs: Song[] = [
         originalRelease: 'OKeh 41498 (78)',
         genre: 'Swing',
         style: 'Hot jazz big band',
+        danceable: true,
         note: 'DAHR gives April 29 and Wikipedia April 28, 1931; JazzStandards.com calls it the first jazz recording of the song. Spotify has it on the Classics chronological volume.',
         sources: [
           'https://adp.library.ucsb.edu/index.php/matrix/refer/2000213948',
@@ -1306,6 +1380,7 @@ export const songs: Song[] = [
         originalRelease: 'Decca 18555 (78)',
         genre: 'Swing',
         style: 'Small-band swing vocal',
+        danceable: true,
         note: 'The Spotify track title carries the session date.',
         sources: [
           'https://en.wikipedia.org/wiki/When_Your_Lover_Has_Gone',
@@ -1321,6 +1396,7 @@ export const songs: Song[] = [
         originalRelease: 'Capitol, 1949',
         genre: 'Jump blues',
         style: 'Boogie-flavoured small-combo vocal',
+        danceable: true,
         note: 'Kansas City session of 24 April 1949 (Marv Goldberg session list). Personnel partial; Tommy Douglas not on this day.',
         sources: ['https://www.uncamarvy.com/JuliaLee/julialee.html'],
       },
@@ -1334,6 +1410,7 @@ export const songs: Song[] = [
         originalRelease: 'Capitol (In the Wee Small Hours)',
         genre: 'Vocal jazz',
         style: 'Ballad concept album',
+        danceable: false,
         note: 'From the late-night concept album, not Sinatra’s earlier Columbia recording of the song.',
         sources: [
           'https://en.wikipedia.org/wiki/In_the_Wee_Small_Hours',
@@ -1348,6 +1425,7 @@ export const songs: Song[] = [
         originalRelease: 'King LP 531, 1956',
         genre: 'Rhythm and blues',
         style: 'Organ-combo instrumental of a standard',
+        danceable: true,
         note: 'Wikipedia: track 9 recorded in New York on January 12, 1956.',
         sources: ['https://en.wikipedia.org/wiki/Everybody_Dance_the_Honky_Tonk'],
       },
@@ -1361,6 +1439,7 @@ export const songs: Song[] = [
         originalRelease: 'Prestige (Tenor Madness)',
         genre: 'Hard bop',
         style: 'Hard bop quartet',
+        danceable: true,
         note: 'Rollins with Miles Davis’s rhythm section of the day.',
         sources: [
           'https://en.wikipedia.org/wiki/Tenor_Madness',
@@ -1376,6 +1455,7 @@ export const songs: Song[] = [
         originalRelease: 'Atlantic 1312, October 1959',
         genre: 'Vocal jazz',
         style: 'Vocal with big band; arranged by Al Cohn',
+        danceable: true,
         note: 'Big-band side of the album, cut on 23 and 26 June 1959; no source assigns this title to one day. Spotify length 2:49.',
         sources: ['https://raycharlesvideomuseum.blogspot.com/2014/10/when-your-lover-has-gone.html', 'https://en.wikipedia.org/wiki/The_Genius_of_Ray_Charles'],
       },
@@ -1389,6 +1469,7 @@ export const songs: Song[] = [
         originalRelease: 'Verve (Ben Webster Meets Oscar Peterson)',
         genre: 'Mainstream jazz',
         style: 'Tenor ballad with piano trio',
+        danceable: false,
         sources: [
           'https://en.wikipedia.org/wiki/Ben_Webster_Meets_Oscar_Peterson',
         ],
@@ -1403,6 +1484,7 @@ export const songs: Song[] = [
         originalRelease: 'Prestige PRLP 7178 Bacalao, 1960',
         genre: 'Soul jazz',
         style: 'Organ sextet with Latin percussion',
+        danceable: true,
         note: 'Spotify 6:23.',
         sources: ['https://www.jazzdisco.org/shirley-scott/discography/', 'https://en.wikipedia.org/wiki/Bacalao_(album)'],
       },
@@ -1416,6 +1498,7 @@ export const songs: Song[] = [
         originalRelease: 'Verve V-4054 (Ella Swings Brightly with Nelson)',
         genre: 'Vocal jazz',
         style: 'Swinging vocal with big band',
+        danceable: true,
         note: 'Wikipedia gives sessions on November 13–15 and December 27, 1961, without per-track dates.',
         sources: [
           'https://en.wikipedia.org/wiki/Ella_Swings_Brightly_with_Nelson',
@@ -1430,6 +1513,7 @@ export const songs: Song[] = [
         originalRelease: 'Mercury 1961',
         genre: 'Vocal jazz',
         style: 'Swing vocal with orchestra',
+        danceable: true,
         note: 'Jazzdisco: ’late 1961’.',
         sources: ['https://www.jazzdisco.org/mercury-records/discography-1961/'],
       },
@@ -1443,6 +1527,7 @@ export const songs: Song[] = [
         originalRelease: 'Pablo (Ella and Oscar)',
         genre: 'Vocal jazz',
         style: 'Voice and piano duet',
+        danceable: false,
         sources: [
           'https://en.wikipedia.org/wiki/Ella_and_Oscar',
         ],
@@ -1456,6 +1541,7 @@ export const songs: Song[] = [
         originalRelease: 'Pablo (How Long Has This Been Going On?)',
         genre: 'Vocal jazz',
         style: 'Vocal with all-star quartet',
+        danceable: true,
         note: 'A brisk reading on the same album as Vaughan’s “How Long Has This Been Going On?”.',
         sources: [
           'https://en.wikipedia.org/wiki/How_Long_Has_This_Been_Going_On%3F_(Sarah_Vaughan_album)',
@@ -1471,6 +1557,7 @@ export const songs: Song[] = [
         originalRelease: 'Muse MR 5195 The Heavy Hitter, 1979',
         genre: 'Mainstream jazz',
         style: 'Tenor with piano trio',
+        danceable: true,
         note: 'Spotify 4:33.',
         sources: ['https://en.wikipedia.org/wiki/The_Heavy_Hitter'],
       },
@@ -1482,6 +1569,7 @@ export const songs: Song[] = [
         originalRelease: 'I Remember Brother Ray (HighNote, 2005)',
         genre: 'Mainstream jazz',
         style: 'Mainstream jazz tribute to Ray Charles',
+        danceable: true,
         note: 'Album recording date per Wikipedia album page; album sessions within the same year/month. Spotify length 5:05.',
         sources: ['https://en.wikipedia.org/wiki/David_%22Fathead%22_Newman'],
       },
@@ -1493,6 +1581,7 @@ export const songs: Song[] = [
         originalRelease: 'Twelve Nights in Hollywood',
         genre: 'Vocal jazz',
         style: 'Vocal jazz (live)',
+        danceable: true,
         live: true,
         note: 'Concert date from the album’s Wikipedia article; Spotify: Twelve Nights In Hollywood, 130.',
         sources: ['https://musicbrainz.org/recording/695d94da-adbd-4164-bcb8-77d2c522c157', 'https://en.wikipedia.org/wiki/Twelve_Nights_in_Hollywood'],
@@ -1537,6 +1626,7 @@ export const songs: Song[] = [
         originalRelease: 'Dial 1004 (78)',
         genre: 'Bebop',
         style: 'Bebop small group',
+        danceable: false,
         isFirstRecording: true,
         note: 'The first recording, made for Ross Russell’s Dial label at a session Parker failed to attend; the Spotify title (“Confirmation ’46”) and the Tempo Jazz Men credit tie it to this date.',
         sources: [
@@ -1554,6 +1644,7 @@ export const songs: Song[] = [
         originalRelease: 'Debut DEP 37 (Bird at St. Nick’s, 1958)',
         genre: 'Bebop',
         style: 'Bebop quintet, live',
+        danceable: false,
         live: true,
         note: 'A live date at St. Nicholas Arena, first issued by Debut in 1958.',
         sources: [
@@ -1569,6 +1660,7 @@ export const songs: Song[] = [
         originalRelease: 'Verve (Now’s the Time)',
         genre: 'Bebop',
         style: 'Bebop quartet',
+        danceable: false,
         note: 'Parker’s only studio recording of his own tune; sources disagree between July 30 and August 4, 1953.',
         sources: [
           'https://www.jazzstandards.com/compositions-2/confirmation.htm',
@@ -1586,6 +1678,7 @@ export const songs: Song[] = [
         originalRelease: 'Blue Note (A Night at Birdland)',
         genre: 'Hard bop',
         style: 'Hard bop quintet, live',
+        danceable: true,
         live: true,
         note: 'From the February 1954 Birdland night with Clifford Brown and Lou Donaldson.',
         sources: [
@@ -1602,6 +1695,7 @@ export const songs: Song[] = [
         originalRelease: 'Blue Note LT-992',
         genre: 'Soul jazz',
         style: 'Organ soul jazz',
+        danceable: true,
         note: 'Spotify has an edit of the take.',
         sources: ['https://www.jazzdisco.org/jimmy-smith/discography/'],
       },
@@ -1615,6 +1709,7 @@ export const songs: Song[] = [
         originalRelease: 'Blue Note BLP 4012 (LD+3), 1959',
         genre: 'Hard bop',
         style: 'Hard bop with the Three Sounds piano trio',
+        danceable: true,
         sources: ['https://www.jazzdisco.org/lou-donaldson/discography/'],
       },
       {
@@ -1627,6 +1722,7 @@ export const songs: Song[] = [
         originalRelease: 'Prestige PRLP 7180 (Boss Tenor)',
         genre: 'Soul jazz',
         style: 'Soul jazz tenor with congas',
+        danceable: true,
         sources: [
           'https://en.wikipedia.org/wiki/Boss_Tenor',
         ],
@@ -1641,6 +1737,7 @@ export const songs: Song[] = [
         originalRelease: 'Verve (The London House Sessions, 1996)',
         genre: 'Mainstream jazz',
         style: 'Piano trio, live',
+        danceable: true,
         live: true,
         note: 'A ten-minute club performance from the run taped between July 27 and August 6, 1961; Spotify has it from the 1996 box set.',
         sources: [
@@ -1657,6 +1754,7 @@ export const songs: Song[] = [
         originalRelease: 'Atlantic SD 1418 (Stitt Plays Bird)',
         genre: 'Bebop',
         style: 'Bebop tribute',
+        danceable: false,
         note: 'From Stitt’s album of Parker tunes, with John Lewis and Jim Hall.',
         sources: [
           'https://en.wikipedia.org/wiki/Stitt_Plays_Bird',
@@ -1672,6 +1770,7 @@ export const songs: Song[] = [
         originalRelease: 'Atlantic SD 2-909 (The Last Concert)',
         genre: 'Cool jazz',
         style: 'Chamber jazz, live',
+        danceable: false,
         live: true,
         sources: [
           'https://www.jazzdisco.org/the-modern-jazz-quartet/discography/',
@@ -1688,6 +1787,7 @@ export const songs: Song[] = [
         originalRelease: 'Timeless SJP 153, 1982',
         genre: 'Hard bop',
         style: 'Live-in-concert bop quartet',
+        danceable: true,
         live: true,
         note: 'Spotify reissue of Forgotten Man (2008).',
         sources: ['https://www.jazzdisco.org/lou-donaldson/discography/'],
@@ -1701,6 +1801,7 @@ export const songs: Song[] = [
         originalRelease: 'Live in Marciac 1993 (2009)',
         genre: 'Mainstream jazz',
         style: 'Mainstream jazz (live)',
+        danceable: true,
         live: true,
         note: 'Concert date from MusicBrainz (crowd-edited); Spotify: Live in Mariac 1993 (Live In Marciac 1993), 384.',
         sources: ['https://musicbrainz.org/recording/2bf05446-8909-4bc9-b112-d83fadf95d6f'],
@@ -1746,6 +1847,7 @@ export const songs: Song[] = [
         originalRelease: 'Vocalion 5118 (78)',
         genre: 'Swing',
         style: 'Small-group swing',
+        danceable: true,
         isFirstRecording: true,
         note: 'The original small-group recording, the issued 78-rpm master take.',
         sources: [
@@ -1763,6 +1865,7 @@ export const songs: Song[] = [
         originalRelease: 'Capitol ET B-158 (transcription), 1946',
         genre: 'Swing',
         style: 'Instrumental trio jam on the Lester Young riff tune',
+        danceable: true,
         note: 'Transcription ET799-3 (instrumental); Spotify 2:30.',
         sources: ['https://www.jazzdisco.org/nat-king-cole/discography/'],
       },
@@ -1775,6 +1878,7 @@ export const songs: Song[] = [
         originalRelease: 'MetroJazz, 1958 (Jazz for Commuters)',
         genre: 'Mainstream jazz',
         style: 'Small-group tenor sax session; saxophone-tribute LP',
+        danceable: true,
         note: 'Original LP title "For Lester Young: Lester Leaps In". Year is the LP release year; session date not found. Spotify album is a 1959/2012 reissue.',
         sources: ['https://en.wikipedia.org/wiki/Sam_%22The_Man%22_Taylor', 'https://musicbrainz.org/release-group/17c40aed-11ac-4908-80ea-49d54599d694'],
       },
@@ -1788,6 +1892,7 @@ export const songs: Song[] = [
         originalRelease: 'World Pacific (New Bottle, Old Wine)',
         genre: 'Mainstream jazz',
         style: 'Arranged big band',
+        danceable: true,
         note: 'Evans’s big-band recasting with Cannonball Adderley as the featured soloist.',
         sources: [
           'https://en.wikipedia.org/wiki/New_Bottle,_Old_Wine',
@@ -1803,6 +1908,7 @@ export const songs: Song[] = [
         originalRelease: 'Verve (Count Basie at Newport)',
         genre: 'Swing',
         style: 'Big band, live',
+        danceable: true,
         live: true,
         note: 'Young rejoins his old band for his tune at the Newport Jazz Festival, eighteen years after the first recording.',
         sources: [
@@ -1819,6 +1925,7 @@ export const songs: Song[] = [
         originalRelease: 'Prestige PRLP 7167 Very Saxy, 1959',
         genre: 'Mainstream jazz',
         style: 'Four-tenor jam session (The Prestige All Stars)',
+        danceable: true,
         note: 'Spotify 6:13.',
         sources: ['https://www.jazzdisco.org/shirley-scott/discography/', 'https://en.wikipedia.org/wiki/Very_Saxy'],
       },
@@ -1832,6 +1939,7 @@ export const songs: Song[] = [
         originalRelease: 'Up Tight!',
         genre: 'Soul jazz',
         style: 'Soul jazz tenor ballad/groove',
+        danceable: true,
         note: 'jazzdisco session date Spotify: Up Tight! (1994), 4:13.',
         sources: ['https://www.jazzdisco.org/gene-ammons/discography/'],
       },
@@ -1845,6 +1953,7 @@ export const songs: Song[] = [
         originalRelease: 'Argo LPS-735, 1964',
         genre: 'Mainstream jazz',
         style: 'Long quintet blowing version',
+        danceable: true,
         note: 'Length 7:38 matches MusicBrainz 458146 ms. The 9:04 ’Lester Leaps In’ on Spotify compilations is a different (1940s-50s) performance, not used.',
         sources: ['https://en.wikipedia.org/wiki/Desert_Winds', 'https://www.jazzarcheology.com/artists/illinois_jacquet.pdf'],
       },
@@ -1858,6 +1967,7 @@ export const songs: Song[] = [
         originalRelease: 'West 54 WLW 8001 (World of Trombones)',
         genre: 'Mainstream jazz',
         style: 'Trombone choir',
+        danceable: true,
         note: 'Hampton’s nine-trombone ensemble; the album was cut on January 8 and 9, 1979.',
         sources: [
           'https://en.wikipedia.org/wiki/World_of_Trombones',
@@ -1873,6 +1983,7 @@ export const songs: Song[] = [
         originalRelease: 'Storyville (Recorded Live at E.J.’s, 2003)',
         genre: 'Mainstream jazz',
         style: 'Tenor quartet, live',
+        danceable: true,
         live: true,
         note: 'A club set first released in 2003; local tenor player Rick Bell sits in on the closing numbers, this one among them.',
         sources: [
@@ -1890,6 +2001,7 @@ export const songs: Song[] = [
         originalRelease: 'Jammin’ The Blues, 2003',
         genre: 'Swing (modern)',
         style: 'Small-group swing, Kansas City / Lindy-hop style (Basie-Jacquet-era repertoire)',
+        danceable: true,
         note: '2:42.',
         sources: ['https://musicbrainz.org/release/a5168279-7ee5-4d8a-808c-95eb20d48ede'],
       },
@@ -1902,6 +2014,7 @@ export const songs: Song[] = [
         originalRelease: 'Jazz at the Philharmonic 1949 (1993)',
         genre: 'Bebop',
         style: 'Bebop (live)',
+        danceable: true,
         live: true,
         note: 'Concert date from MusicBrainz (crowd-edited); Spotify: Jazz At The Philharmonic 1949, 734.',
         sources: ['https://musicbrainz.org/recording/a4214513-7ffd-4180-8bcd-22aae260a541'],
@@ -1915,6 +2028,7 @@ export const songs: Song[] = [
         originalRelease: 'Jazz at the Philharmonic (2001)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz (live)',
+        danceable: true,
         live: true,
         note: 'Concert date from MusicBrainz (crowd-edited); Spotify: The Complete Jazz At The Philharmonic On Verve 1944-1949 (Live), 552.',
         sources: ['https://musicbrainz.org/recording/848a563d-db87-42bb-a573-1d9fd8bc9327'],
@@ -1960,6 +2074,7 @@ export const songs: Song[] = [
         originalRelease: 'Columbia (78)',
         genre: 'Swing',
         style: 'Small-group swing (vocal)',
+        danceable: true,
         isFirstRecording: true,
         note: 'Cut three weeks before Seven Lively Arts opened.',
         sources: [
@@ -1975,6 +2090,7 @@ export const songs: Song[] = [
         originalRelease: 'Verve (Cole Porter Song Book)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz with strings',
+        danceable: false,
         note: 'From the Cole Porter Song Book with Buddy Bregman’s orchestra.',
         sources: [
           'https://www.classicjazzstandards.com/songs/ev-ry-time-we-say-goodbye/',
@@ -1989,6 +2105,7 @@ export const songs: Song[] = [
         originalRelease: 'EmArcy (The Swingin’ Miss “D”)',
         genre: 'Vocal jazz',
         style: 'Vocal jazz with big band',
+        danceable: true,
         note: 'Ballad with Quincy Jones’s large studio orchestra.',
         sources: [
           'https://www.classicjazzstandards.com/songs/ev-ry-time-we-say-goodbye/',
@@ -2003,6 +2120,7 @@ export const songs: Song[] = [
         originalRelease: 'Riverside (The Sound of Sonny)',
         genre: 'Hard bop',
         style: 'Hard bop ballad',
+        danceable: false,
         note: 'Rollins’s tenor ballad version; the date is from CJS.',
         sources: [
           'https://www.classicjazzstandards.com/songs/ev-ry-time-we-say-goodbye/',
@@ -2017,6 +2135,7 @@ export const songs: Song[] = [
         originalRelease: 'Decca',
         genre: 'Vocal jazz',
         style: 'Intimate vocal with guitar trio',
+        danceable: true,
         note: 'Spotify has it on her later Decca LP Southern Hospitality, credited with the Dave Barbour Trio as on the 1954 session.',
         sources: [
           'https://www.classicjazzstandards.com/songs/ev-ry-time-we-say-goodbye/',
@@ -2031,6 +2150,7 @@ export const songs: Song[] = [
         originalRelease: 'Capitol (Duet)',
         genre: 'Vocal jazz',
         style: 'Voice and piano duet',
+        danceable: false,
         note: 'Voice-and-piano duet from the Duet album.',
         sources: [
           'https://www.classicjazzstandards.com/songs/ev-ry-time-we-say-goodbye/',
@@ -2046,6 +2166,7 @@ export const songs: Song[] = [
         originalRelease: 'Atlantic (My Favorite Things, 1961)',
         genre: 'Modal & post-bop',
         style: 'Soprano saxophone ballad',
+        danceable: false,
         note: 'Coltrane plays it on soprano saxophone; it stayed in his book for years. CJS gives October 26; Wikipedia lists the album sessions as October 21, 24 and 26.',
         sources: [
           'https://www.classicjazzstandards.com/songs/ev-ry-time-we-say-goodbye/',
@@ -2062,6 +2183,7 @@ export const songs: Song[] = [
         originalRelease: 'Contemporary (At the Manne-Hole)',
         genre: 'Hard bop',
         style: 'West Coast hard bop, live',
+        danceable: true,
         live: true,
         note: 'Live at Manne’s Hollywood club.',
         sources: [
@@ -2078,6 +2200,7 @@ export const songs: Song[] = [
         originalRelease: 'ABC-Paramount 385, July 1961',
         genre: 'Vocal jazz',
         style: 'Duet with Marty Paich orchestra',
+        danceable: false,
         note: 'Sessions on 13 and 14 June 1961 at United/Radio Recorders, Hollywood; sources give no per-track day ("13 or 14"). Existing Baby, It’s Cold Outside uses 1961. Spotify length 4:39.',
         sources: ['https://raycharlesvideomuseum.blogspot.com/2014/11/evry-time-we-say-goodbye-with-betty.html', 'https://en.wikipedia.org/wiki/Ray_Charles_and_Betty_Carter'],
       },
@@ -2090,6 +2213,7 @@ export const songs: Song[] = [
         originalRelease: 'Roulette (After Hours)',
         genre: 'Vocal jazz',
         style: 'Voice, guitar and bass',
+        danceable: true,
         note: 'Spare trio accompaniment from the After Hours album.',
         sources: [
           'https://www.classicjazzstandards.com/songs/ev-ry-time-we-say-goodbye/',
@@ -2104,6 +2228,7 @@ export const songs: Song[] = [
         originalRelease: 'Limelight (In a New Setting)',
         genre: 'Hard bop',
         style: 'Vibraphone quintet ballad',
+        danceable: false,
         note: 'Jackson’s vibraphone ballad with flute by Jimmy Heath.',
         sources: [
           'https://www.classicjazzstandards.com/songs/ev-ry-time-we-say-goodbye/',
@@ -2118,6 +2243,7 @@ export const songs: Song[] = [
         originalRelease: 'Crosscurrents (Fantasy)',
         genre: 'Cool jazz',
         style: 'Cool-school quartet',
+        danceable: false,
         note: 'One of Evans’s late reunions with Marsh from the Tristano school.',
         sources: [
           'https://www.classicjazzstandards.com/songs/ev-ry-time-we-say-goodbye/',
@@ -2133,6 +2259,7 @@ export const songs: Song[] = [
         originalRelease: 'All the Way (Sire, 1992)',
         genre: 'Vocal jazz',
         style: 'Slow vocal ballad with Kenny Barron/Ron Carter/Grady Tate rhythm section',
+        danceable: false,
         note: 'No session dates found (produced by Tommy LiPuma, Power Station NYC); album release 1992 used, set dateIsRelease true.',
         sources: ['https://www.austinchronicle.com/music/jimmy-scott-always-all-the-way-12092247/', 'https://musicbrainz.org/release-group/864d87ac-538c-33a0-89df-850ea1e1df7b'],
       },
@@ -2145,6 +2272,7 @@ export const songs: Song[] = [
         originalRelease: 'Blue Note (This Time It’s Love)',
         genre: 'Vocal jazz',
         style: 'Contemporary jazz vocal',
+        danceable: true,
         sources: [
           'https://www.classicjazzstandards.com/songs/ev-ry-time-we-say-goodbye/',
         ],
@@ -2158,6 +2286,7 @@ export const songs: Song[] = [
         originalRelease: 'Walkin\': Live at the Blue Note (1995)',
         genre: 'Cool jazz',
         style: 'Cool jazz (live)',
+        danceable: false,
         live: true,
         note: 'Concert date from MusicBrainz (crowd-edited); Spotify: Walkin\' (Live At The Blue Note, New York City, NY / February 27-29, 1992), 273.',
         sources: ['https://musicbrainz.org/recording/87648a07-372f-430a-b057-aed9842c7334'],
