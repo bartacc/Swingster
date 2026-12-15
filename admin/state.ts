@@ -1,7 +1,7 @@
 // The dashboard's state, shared by all tabs and kept in the URL so every view can be bookmarked or shared.
 
 import type { Mode } from './credits.ts';
-import { liveOnly } from './scope.ts';
+import { danceableOnly, liveOnly } from './scope.ts';
 
 export type View = 'songs' | 'dist' | 'artists' | 'albums';
 export type Bucket = 'decade' | 'year';
@@ -39,6 +39,8 @@ export const state = {
   showAllAlbums: false,
   /** Every tab counts live recordings only (set from the header; changing it reloads the page). */
   live: liveOnly,
+  /** Every tab counts danceable recordings only (set from the header; changing it reloads the page). */
+  dance: danceableOnly,
 };
 
 /** Writes the state into the URL, leaving defaults out. */
@@ -58,5 +60,6 @@ export function saveUrl(): void {
   set('aq', state.albumQuery.trim());
   set('asort', state.albumSort, 'songs');
   set('live', state.live ? '1' : '');
+  set('dance', state.dance ? '1' : '');
   history.replaceState(null, '', url);
 }

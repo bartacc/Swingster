@@ -13,7 +13,7 @@ import {
   redirectUri,
   setCustomClientId,
 } from './auth';
-import { formatDate, genreStats, isPlayable, recordingYear, Session, songs, yearBounds, type Pick } from './catalog';
+import { formatDate, genreStats, isPlayable, recordingYear, Session, songs, yearBounds, type Pick, type Recording } from './catalog';
 import { rememberCover } from './covers';
 import { esc } from './html';
 import { iconImg } from './icons';
@@ -537,30 +537,57 @@ function genrePicker(): string {
     </fieldset>`;
 }
 
-/** Tunes and recordings that are live and pass the genre and year filters (whether or not live-only is on). */
-function liveStats(): { songs: number; recordings: number } {
-  let tunes = 0;
-  let recordings = 0;
-  for (const song of songs) {
-    const n = song.recordings.filter(
-      (r) => r.live && isPlayable(r) && session.isGenreSelected(r.genre) && session.inYearRange(r),
-    ).length;
-    if (n) tunes++;
-    recordings += n;
-  }
-  return { songs: tunes, recordings };
+/** The on/off filters under the genre list. Each counts the tunes it would leave, within every other filter. */
+const SWITCHES = [
+  {
+    id: 'dance-only',
+    label: 'Danceable only',
+    title: 'Tunes with a steady rhythm section that swing and blues dancers can dance to',
+    has: (r: Recording) => r.danceable,
+    on: () => session.danceableOnly,
+    set: (on: boolean) => session.setDanceableOnly(on),
+    otherFilters: (r: Recording) => session.inLiveFilter(r),
+  },
+  {
+    id: 'live-only',
+    label: 'Live recordings only',
+    title: 'Concerts, festivals, clubs and ballrooms: recorded in front of an audience',
+    has: (r: Recording) => r.live === true,
+    on: () => session.liveOnly,
+    set: (on: boolean) => session.setLiveOnly(on),
+    otherFilters: (r: Recording) => session.inDanceFilter(r),
+  },
+];
+
+/** Tunes that have a recording passing a switch and the genre, year and other switches' filters (whether or not the switch is on). */
+function switchTunes(sw: (typeof SWITCHES)[number]): number {
+  return songs.filter((song) =>
+    song.recordings.some(
+      (r) => sw.has(r) && isPlayable(r) && session.isGenreSelected(r.genre) && session.inYearRange(r) && sw.otherFilters(r),
+    ),
+  ).length;
 }
 
-function livePicker(): string {
-  if (!songs.some((s) => s.recordings.some((r) => r.live && isPlayable(r)))) return '';
+/** Switches with at least one playable recording to switch to. */
+function availableSwitches(): typeof SWITCHES {
+  return SWITCHES.filter((sw) => songs.some((s) => s.recordings.some((r) => sw.has(r) && isPlayable(r))));
+}
+
+function switchPicker(): string {
+  const switches = availableSwitches();
+  if (!switches.length) return '';
   return `
-    <div class="live-row">
-      <label class="live-switch" title="Concerts, festivals, clubs and ballrooms: recorded in front of an audience">
-        <input type="checkbox" role="switch" id="live-only" ${session.liveOnly ? 'checked' : ''} />
+    <div class="live-row">${switches
+      .map(
+        (sw) => `
+      <label class="live-switch" title="${esc(sw.title)}">
+        <input type="checkbox" role="switch" id="${sw.id}" ${sw.on() ? 'checked' : ''} />
         <span class="switch-track" aria-hidden="true"><span class="switch-knob"></span></span>
-        <span class="live-label">Live recordings only</span>
-        <span class="genre-count" id="live-count"></span>
-      </label>
+        <span class="live-label">${esc(sw.label)}</span>
+        <span class="genre-count" id="${sw.id.replace('-only', '')}-count"></span>
+      </label>`,
+      )
+      .join('')}
     </div>`;
 }
 
@@ -590,7 +617,7 @@ function startScreen(): void {
       <h1 class="display">Ready when you are.</h1>
       <p class="lede" id="left"></p>
       ${genrePicker()}
-      ${livePicker()}
+      ${switchPicker()}
       <div class="start-go">
         ${yearPicker()}
         <button class="big start" id="start"><span class="needle" aria-hidden="true"></span>Drop the needle</button>
@@ -603,19 +630,21 @@ function startScreen(): void {
   const toInput = document.querySelector<HTMLInputElement>('#year-to');
   const fromPick = document.querySelector<HTMLSelectElement>('#year-from-pick');
   const toPick = document.querySelector<HTMLSelectElement>('#year-to-pick');
-  const liveBox = document.querySelector<HTMLInputElement>('#live-only');
+  const switches = availableSwitches().map((sw) => ({ sw, box: document.querySelector<HTMLInputElement>(`#${sw.id}`)! }));
   const update = () => {
     const left = session.totalCount - session.playedSelectedCount;
     const anyGenre = boxes.some((b) => b.checked);
     document.querySelector('#left')!.textContent = !anyGenre
       ? 'Pick at least one genre.'
       : session.totalCount === 0
-        ? `No recordings match. Widen the years${session.liveOnly ? ', turn off live only' : ''} or pick more genres.`
+        ? `No recordings match. Widen the years${session.danceableOnly ? ', turn off danceable only' : ''}${session.liveOnly ? ', turn off live only' : ''} or pick more genres.`
         : left === 0
           ? `You've heard all ${plural(session.totalCount, 'recording')} that match. Widen your filters or reset the session.`
           : `${plural(left, 'recording')} of ${plural(session.selectedSongCount, 'tune')} left in this session.`;
-    // Genre counts follow the year range and the live switch, so players see what each genre holds in what they picked.
-    const counts = new Map(genreStats((r) => session.inYearRange(r) && session.inLiveFilter(r)).map((g) => [g.genre, g]));
+    // Genre counts follow the year range and the switches, so players see what each genre holds in what they picked.
+    const counts = new Map(
+      genreStats((r) => session.inYearRange(r) && session.inLiveFilter(r) && session.inDanceFilter(r)).map((g) => [g.genre, g]),
+    );
     for (const box of boxes) {
       const g = counts.get(box.value);
       const chip = box.closest<HTMLElement>('.genre-chip')!;
@@ -640,18 +669,20 @@ function startScreen(): void {
       slider.style.setProperty('--from', `${((from - min) / span) * 100}%`);
       slider.style.setProperty('--to', `${((to - min) / span) * 100}%`);
     }
-    if (liveBox) {
-      const live = liveStats();
-      document.querySelector('#live-count')!.textContent = plural(live.songs, 'tune');
-      liveBox.closest<HTMLElement>('.live-switch')!.classList.toggle('empty', live.songs === 0);
+    for (const { sw, box } of switches) {
+      const tunes = switchTunes(sw);
+      box.closest<HTMLElement>('.live-switch')!.querySelector('.genre-count')!.textContent = plural(tunes, 'tune');
+      box.closest<HTMLElement>('.live-switch')!.classList.toggle('empty', tunes === 0);
     }
     document.querySelector<HTMLButtonElement>('#start')!.disabled = left === 0;
     renderTopRight();
   };
-  liveBox?.addEventListener('change', () => {
-    session.setLiveOnly(liveBox.checked);
-    update();
-  });
+  for (const { sw, box } of switches) {
+    box.addEventListener('change', () => {
+      sw.set(box.checked);
+      update();
+    });
+  }
   const setAll = (on: boolean) => {
     for (const box of boxes) {
       box.checked = on;
@@ -703,7 +734,7 @@ function startScreen(): void {
 function doneScreen(): void {
   closeWall();
   const filtered =
-    session.liveOnly || session.isYearFiltered || genreStats().some((g) => !session.isGenreSelected(g.genre));
+    session.liveOnly || session.danceableOnly || session.isYearFiltered || genreStats().some((g) => !session.isGenreSelected(g.genre));
   shell(`
     <div class="panel center">
       ${pack(null, true)}

@@ -26,6 +26,9 @@ root.innerHTML = `
   <header class="top">
     <div class="brand">Swingster <span>admin</span></div>
     <span class="top-tools">
+      <label class="live-switch" title="Count only recordings swing and blues dancers can dance to, in every tab">
+        <input type="checkbox" id="dance-only" ${state.dance ? 'checked' : ''} /> Danceable <span class="wide-only">recordings </span>only
+      </label>
       <label class="live-switch" title="Count only recordings made in front of an audience, in every tab">
         <input type="checkbox" id="live-only" ${state.live ? 'checked' : ''} /> Live <span class="wide-only">recordings </span>only
       </label>
@@ -36,12 +39,17 @@ root.innerHTML = `
     ${TABS.map((t) => `<button type="button" role="tab" id="tab-${t.view}" aria-controls="view-${t.view}" data-view="${t.view}">${t.label}</button>`).join('')}
   </nav>
   ${TABS.map((t) => `<div class="view" role="tabpanel" id="view-${t.view}" aria-labelledby="tab-${t.view}"></div>`).join('')}
-  <footer class="foot">${state.live ? '<b>Live recordings only.</b> ' : ''}Counts include only recordings the game can play (matched on Spotify). Band names are grouped under their leader: “Count Basie and His Orchestra” and “Count Basie’s Kansas City Seven” both count for Count Basie.</footer>
+  <footer class="foot">${state.dance ? '<b>Danceable recordings only.</b> ' : ''}${state.live ? '<b>Live recordings only.</b> ' : ''}Counts include only recordings the game can play (matched on Spotify). Band names are grouped under their leader: “Count Basie and His Orchestra” and “Count Basie’s Kansas City Seven” both count for Count Basie.</footer>
 `;
 
-// The live switch changes every count on every tab, so it reloads the page with the new setting in the URL.
+// The switches change every count on every tab, so they reload the page with the new setting in the URL.
 root.querySelector<HTMLInputElement>('#live-only')!.addEventListener('change', (e) => {
   state.live = (e.target as HTMLInputElement).checked;
+  saveUrl();
+  location.reload();
+});
+root.querySelector<HTMLInputElement>('#dance-only')!.addEventListener('change', (e) => {
+  state.dance = (e.target as HTMLInputElement).checked;
   saveUrl();
   location.reload();
 });

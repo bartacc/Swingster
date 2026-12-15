@@ -22,7 +22,7 @@ function catalog(...recs: (string | [string, string])[]): Song[] {
       firstRecording: null,
       facts: [],
       sources: [],
-      recordings: [{ id: `${id}-r`, spotifyId: 'x', performer, personnel, recorded: '1940', genre: 'Swing', style: 'Swing', sources: [] } as Recording],
+      recordings: [{ id: `${id}-r`, spotifyId: 'x', performer, personnel, recorded: '1940', genre: 'Swing', style: 'Swing', danceable: true, sources: [] } as Recording],
     };
   });
 }

@@ -247,6 +247,27 @@ describe('Session', () => {
     expect(s.totalCount).toBe(5);
   });
 
+  it('plays danceable recordings only when asked, and remembers it across sessions', () => {
+    const s = new Session();
+    expect(s.danceableOnly).toBe(false);
+    expect(s.matches(recording('beta-ella'))).toBe(true);
+    s.setDanceableOnly(true);
+    expect(s.matches(recording('beta-ella'))).toBe(false);
+    expect(s.matches(recording('beta-goodman'))).toBe(true);
+    expect(s.inDanceFilter(recording('beta-ella'))).toBe(false);
+    expect(s.totalCount).toBe(4);
+    expect(localStorage.getItem('swingster.danceableOnly')).toBe('1');
+    expect(new Session().danceableOnly).toBe(true);
+    // Both switches together: live and danceable.
+    s.setLiveOnly(true);
+    expect(s.totalCount).toBe(1);
+    s.setLiveOnly(false);
+    s.setDanceableOnly(false);
+    expect(localStorage.getItem('swingster.danceableOnly')).toBeNull();
+    expect(new Session().danceableOnly).toBe(false);
+    expect(s.totalCount).toBe(5);
+  });
+
   it('never matches an unplayable recording', () => {
     expect(new Session().matches(recording('alpha-unmatched'))).toBe(false);
   });

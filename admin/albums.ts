@@ -145,7 +145,7 @@ function albumDetail(a: Album): string {
         ({ song, recording: r }) => `
       <li>
         <span class="yr">${esc(r.recorded.slice(0, 4))}</span>
-        <span><b>${esc(song.title)}</b> <span class="muted">· ${esc(r.performer)}</span>${r.live ? ' <span class="status live">live</span>' : ''}</span>
+        <span><b>${esc(song.title)}</b> <span class="muted">· ${esc(r.performer)}</span>${r.live ? ' <span class="status live">live</span>' : ''}${r.danceable ? ' <span class="status dance">danceable</span>' : ''}</span>
         <span class="meta">${esc(r.genre)} · <a href="https://open.spotify.com/track/${esc(r.spotifyId)}" target="_blank" rel="noreferrer">Spotify</a></span>
       </li>`,
       )

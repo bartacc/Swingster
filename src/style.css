@@ -104,7 +104,7 @@ code { background: var(--soft); border: 1px solid var(--line); padding: 1px 6px;
 .genre-chip.empty { opacity: 0.45; }
 .genre-name { font-weight: 700; }
 /* Live only is a separate filter from the genres, so it is a switch below a thin rule rather than one more pill. */
-.live-row { display: flex; justify-content: center; align-self: center; width: min(420px, 100%); padding-top: 12px; border-top: 1px solid var(--line); }
+.live-row { display: grid; justify-content: center; justify-items: start; gap: 10px; align-self: center; width: min(420px, 100%); padding-top: 12px; border-top: 1px solid var(--line); }
 .live-switch {
   position: relative; display: inline-flex; align-items: center; gap: 10px; cursor: pointer; user-select: none;
   font-size: 14px; color: color-mix(in srgb, var(--c-ink) 70%, transparent);
