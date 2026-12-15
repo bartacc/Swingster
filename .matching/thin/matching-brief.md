@@ -9,7 +9,7 @@ Follow `.matching/extras/match-brief.md` exactly (matching rules, recording form
 
 - The candidates are in `research/thin-tunes-T*.md` and `research/thin-tunes-F*.md` (find each tune's `## <rank>`
   sections in both). The Spotify search output is ALREADY done: `.matching/thin/search/search-1.txt`,
-  `search-2.txt` and `search-3.txt`, one `## <key>` section per query line (keys `<rank>-<n>` and `<rank>-f<n>`).
+  `search-2.txt`, `search-3.txt` and `search-4.txt`, one `## <key>` section per query line (keys `<rank>-<n>` and `<rank>-f<n>`).
   Use grep to find your keys; don't read the files whole.
 - **Do not run `npm run tracks:search`** or call Spotify in any other way: the day's quota is shared and nearly spent.
   `npm run -s tracks:verify -- <first rank>-<last rank>` reads the cache and is fine (run it once at the end; if it
