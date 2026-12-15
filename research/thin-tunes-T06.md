@@ -1,0 +1,83 @@
+# Thin tunes, batch T06: more dated candidates (December 2026)
+
+## Method
+
+Web research only. Read the three briefs, the notes and data files for #1094, 1096, 1098, 1100-1105, 1107, 1108, and searched the web per tune. Pages read: Wikipedia song and album articles, originals.be (cover list for For You My Love), Radio Swiss Jazz database (Lou Rawls session date), UCSB DAHR search snippets (Decca matrix 74936, Victor matrix D9AB-2285). **The web-search budget ran out part-way through the batch** (after the For You My Love, Trouble Blues, Pink Champagne, Hard Luck Blues, Double Crossing Blues and Cupid's Boogie searches), so #1103, 1104, 1105, 1107 and 1108 were checked only against their Wikipedia articles, which list no other recordings; these tunes may well have more versions that a further search would find. Refused: SecondHandSongs (403), AllMusic (403), DAHR page fetches (405), Spontaneous Lunacy (bot check; not bypassed). Wikipedia articles for Fame at Last and Rushing Lullabies returned 404 (not retried at other addresses).
+
+## 1094 Roomin' House Boogie
+In catalog: Amos Milburn and His Aladdin Chickenshackers, 1949-07-13.
+
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
+|---|---|---|---|---|---|---|---|
+| Cab Calloway (Cab Jivers) "Rooming house boogie" | not read | 1949-09-29 | DAHR Victor matrix D9AB-2285 (search snippet, which names Jessie Mae Robinson as writer; same tune is likely but not confirmed) https://adp.library.ucsb.edu/index.php/matrix/refer/300014401 | Victor (78), 1949 | Cab Calloway: Victor sides 1949 / The Chronological Cab Calloway | | Jump blues |
+
+Dated candidates: 1 (fewer than 6: no cover with a sourced date found; Wikipedia and a general search name none)
+
+## 1096 Trouble Blues
+In catalog: Charles Brown Trio, 1949-01-14.
+
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
+|---|---|---|---|---|---|---|---|
+| Herman Ray | J. T. Brown tenor saxophone (DAHR; 45worlds says J. T. Smith) | 1949-05-20 | DAHR Decca matrix 74936 (search snippet) https://adp.library.ucsb.edu/index.php/matrix/refer/2000303153 ; 45worlds Decca 48105 https://mail.45worlds.com/78rpm/record/48107 (New York) | Decca 48105 (78), 1949 | Herman Ray: Decca sides 1949 | | R&B cover (that it covers Brown's song is not confirmed; the same session cut other R&B covers) |
+
+Dated candidates: 1 (fewer than 6: Brown's remakes and the Hammond version are already listed in the notes; no other cover with a source found. The 1999 "Live" and the Catfish "Trouble Blues" compilation carry no recording dates in what was read)
+
+## 1098 For You My Love
+In catalog: 2 (Larry Darnell 1949-09; Nellie Lutcher and Nat King Cole 1950-01-05).
+
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
+|---|---|---|---|---|---|---|---|
+| Lou Rawls | not read | 1964-10-27 | Radio Swiss Jazz https://www.radioswissjazz.ch/en/music-database/title/4364e6b0e3e68f80524caa8232d5ce4bd65d (Los Angeles; AllMusic gives the CD compilation's range as 1964-10-27 to 1968-11-27) | Capitol (a 1994 CD compilation; original 1960s LP not identified) | For You My Love | | Soul-blues vocal |
+| James Brown and His Orchestra | not read | 1964-03-24 (album session) | Wikipedia Showtime https://en.wikipedia.org/wiki/Showtime_(James_Brown_album) (Bell Sound, New York) | Smash, Apr 1964 | Showtime | 2:24 | R&B / soul |
+| Pat Boyack & The Prowlers | not read | released 1997 | AllMusic via search snippet (8 July 1997); 45worlds https://mail.45worlds.com/cdalbum/cd/cdbb9587 | Bullseye Blues, 1997 | Super Blue & Funky | 3:42 | Texas blues |
+
+Also seen but not listed: Melvin Price and His Santa Fe Rangers (hillbilly, 1949, originals.be, year only, may predate Darnell's September 1949 session: unverified), Robert Jr. Lockwood (track on Just the Blues, a 1999 compilation; original album not identified), Duke Robillard 2009 (unverified), Zombies BBC 1965 (no date).
+
+Dated candidates: 3 new (fewer than 6: other versions seen only as year-only or compilation entries)
+
+## 1100 Double Crossing Blues
+In catalog: none playable. The earlier search found no hit for Johnny Otis Quintette with Little Esther and the Robins; likely the query used a combined artist. The session date 1949-12-01 is also shown by a Last.fm track title "Double Crossing Blues (12-01-49)" on Johnny Otis, 1949-1950 (search snippet).
+
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
+|---|---|---|---|---|---|---|---|
+| Little Esther (same recording, credited under her own name) | Johnny Otis Quintette, the Robins | 1949-12-01 | Spontaneous Lunacy snippet; Last.fm https://www.last.fm/music/Johnny+Otis/1949-1950/Double+Crossing+Blues+(12-01-49) | Savoy 731 (78), 1950 | Little Esther compilations (Savoy sides) | | R&B blues shouter |
+| Johnny Otis (same recording, credited to him) | as above | 1949-12-01 | as above | Savoy 731 | Johnny Otis: 1949-1950 / Double Crossing Blues | | R&B |
+| Esther Phillips (same recording, later name) | as above | 1949-12-01 | as above | Savoy 731 | Esther Phillips: Release Me / early years | | R&B |
+
+Dated candidates: 1 distinct recording searched under three credits (no later cover or remake found in Wikipedia, Etta James/Esther Phillips searches)
+
+## 1101 Cupid's Boogie
+In catalog: Johnny Otis Orchestra with Little Esther and Mel Walker (1950).
+Earlier-session note: a search snippet of a Little Esther discography gives the session as Los Angeles, 27 February 1950 (Mistrustin' Blues and Cupid's Boogie); the page itself was behind a bot check and not read. Could refine the catalog date.
+Dated candidates: 0 new (no cover found; nothing else with a source)
+
+## 1102 Pink Champagne
+In catalog: Joe Liggins 1950-01-20; Jimmy Rushing 1959-06-11.
+
+| Performer | Key personnel | Session date | Date source | Original release | Likely Spotify album | Expected length | Style |
+|---|---|---|---|---|---|---|---|
+| Georgie Fame and the Blue Flames | not read | released 1964 (session date not found) | Wikipedia Georgie Fame discography https://en.wikipedia.org/wiki/Georgie_Fame_discography (Fame at Last!, Oct 1964, UK) | Columbia, Oct 1964 | Fame at Last | | R&B / mod jazz |
+
+Notes: Rushing's album is Rushing Lullabies (NYPL: recorded New York, 11, 17, 19 June 1959; the notes' "Little Jimmy Rushing and the Big Brass" album hint may be wrong). Ralph Flanagan (1950-06-20, already in notes) had no Spotify hit earlier. Waybackattack mentions 1945 hits by Jimmie Lunceford and Roosevelt Sykes (unclear, possibly another song; not listed).
+Dated candidates: 1 new (fewer than 6: search budget ran out; other versions unconfirmed)
+
+## 1103 Hard Luck Blues
+In catalog: Roy Brown, 1950-04-19.
+Seen: Amos Milburn's Aladdin "Hard Luck Blues" appears on compilations (Mosaic set), with no session date or confirmation it is the same song; not listed.
+Dated candidates: 0 new (no sourced cover found)
+
+## 1104 Blue Shadows
+In catalog: Lowell Fulson (1950). Wikipedia's category tags Blue Shadows as a B.B. King song but gives no date or album; not listed.
+Dated candidates: 0 new (search budget exhausted)
+
+## 1105 Anytime, Any Place, Anywhere
+In catalog: none playable. Faye Adams's Herald version is undated; Wikipedia gives original release 12 Aug 1950. No new candidates.
+Dated candidates: 0 (the earlier search found no hit for the Morris/Tate record; no other versions could be sourced)
+
+## 1107 Chica Boo
+In catalog: Lloyd Glenn (1951-03). Wikipedia lists albums Chica-Boo (Aladdin, 1956) and Chica Boo (Night Train International, 1994); whether they hold remakes is unknown, so not listed.
+Dated candidates: 0 new
+
+## 1108 I Got Loaded
+In catalog: Peppermint Harris (1951). Wikipedia lists no covers.
+Dated candidates: 0 new
