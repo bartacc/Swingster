@@ -1,0 +1,130 @@
+batch	rank	id	title	recordings	dataFile	researchFile
+T01	359	on-the-alamo	On the Alamo	1	src/data/songs-341-360.ts	research/first-recordings-341-360.md
+T01	367	what-a-difference-a-day-made	What a Difference a Day Made	1	src/data/songs-361-380.ts	research/first-recordings-361-380.md
+T01	446	they-didnt-believe-me	They Didn’t Believe Me	2	src/data/songs-441-460.ts	research/first-recordings-441-460.md
+T01	483	anthropology	Anthropology	2	src/data/songs-481-500.ts	research/first-recordings-481-500.md
+T01	492	old-folks-at-home	Old Folks at Home	2	src/data/songs-481-500.ts	research/first-recordings-481-500.md
+T01	520	swinging-the-blues	Swinging the Blues	1	src/data/songs-501-520.ts	research/first-recordings-501-520.md
+T01	556	struttin-with-some-barbecue	Struttin’ with Some Barbecue	2	src/data/songs-541-560.ts	research/first-recordings-541-560.md
+T01	677	ballin-the-jack	Ballin’ the Jack	1	src/data/songs-661-680.ts	research/first-recordings-661-680.md
+T01	688	lost-in-the-stars	Lost in the Stars	2	src/data/songs-681-700.ts	research/first-recordings-681-700.md
+T01	700	allens-alley	Allen’s Alley	2	src/data/songs-681-700.ts	research/first-recordings-681-700.md
+T01	727	sidewinder	Sidewinder	1	src/data/songs-721-740.ts	research/first-recordings-721-740.md
+T02	826	shim-me-sha-wabble	Shim-Me-Sha-Wabble	2	src/data/songs-821-840.ts	research/first-recordings-821-840.md
+T02	839	summer-night	Summer Night	2	src/data/songs-821-840.ts	research/first-recordings-821-840.md
+T02	845	my-monday-date	My Monday Date	2	src/data/songs-841-860.ts	research/first-recordings-841-860.md
+T02	872	bad-and-the-beautiful-theme-from-the	Bad and the Beautiful (Theme from the)	2	src/data/songs-861-880.ts	research/first-recordings-861-880.md
+T02	917	away-in-a-manger	Away in a Manger	2	src/data/songs-901-920.ts	research/first-recordings-901-920.md
+T02	931	every-tub	Every Tub	1	src/data/songs-921-940.ts	research/first-recordings-921-940.md
+T02	936	make-believe	Make Believe	1	src/data/songs-921-940.ts	research/first-recordings-921-940.md
+T02	938	mambo-inn	Mambo Inn	2	src/data/songs-921-940.ts	research/first-recordings-921-940.md
+T02	940	youre-the-top	You’re the Top	2	src/data/songs-921-940.ts	research/first-recordings-921-940.md
+T02	944	time-out	Time Out	2	src/data/songs-941-960.ts	research/first-recordings-941-960.md
+T02	948	opus-one	Opus One	1	src/data/songs-941-960.ts	research/first-recordings-941-960.md
+T03	960	string-of-pearls	String of Pearls	1	src/data/songs-941-960.ts	research/first-recordings-941-960.md
+T03	978	red-cross	Red Cross	1	src/data/songs-961-980.ts	research/first-recordings-961-980.md
+T03	983	maybe	Maybe	1	src/data/songs-981-1000.ts	research/first-recordings-981-1000.md
+T03	987	they-say	They Say	2	src/data/songs-981-1000.ts	research/first-recordings-981-1000.md
+T03	989	it-came-upon-a-midnight-clear	It Came Upon a Midnight Clear	1	src/data/songs-981-1000.ts	research/first-recordings-981-1000.md
+T03	990	lets-dance	Let’s Dance	2	src/data/songs-981-1000.ts	research/first-recordings-981-1000.md
+T03	1003	big-shoe	Big Shoe	2	src/data/songs-1001-1008.ts	research/first-recordings-1001-1008.md
+T03	1008	limbo-jazz	Limbo Jazz	2	src/data/songs-1001-1008.ts	research/first-recordings-1001-1008.md
+T03	1010	bolero-at-the-savoy	Bolero at the Savoy	2	src/data/songs-1009-1016.ts	research/first-recordings-1009-1016.md
+T03	1052	carelessly	Carelessly	2	src/data/songs-1050-1057.ts	research/first-recordings-1050-1057.md
+T03	1060	apollo-jump	Apollo Jump	1	src/data/songs-1058-1065.ts	research/first-recordings-1058-1065.md
+T04	1061	take-it-and-git	Take It and Git	1	src/data/songs-1058-1065.ts	research/first-recordings-1058-1065.md
+T04	1063	a-slip-of-the-lip	A Slip of the Lip (Can Sink a Ship)	1	src/data/songs-1058-1065.ts	research/first-recordings-1058-1065.md
+T04	1065	that-aint-right	That Ain't Right	2	src/data/songs-1058-1065.ts	research/first-recordings-1058-1065.md
+T04	1066	when-my-man-comes-home	When My Man Comes Home	2	src/data/songs-1066-1073.ts	research/first-recordings-1066-1073.md
+T04	1071	whats-the-use-of-getting-sober	What's the Use of Getting Sober (When You Gonna Get Drunk Again)	2	src/data/songs-1066-1073.ts	research/first-recordings-1066-1073.md
+T04	1072	ration-blues	Ration Blues	1	src/data/songs-1066-1073.ts	research/first-recordings-1066-1073.md
+T04	1073	mop-mop	Mop! Mop!	2	src/data/songs-1066-1073.ts	research/first-recordings-1066-1073.md
+T04	1074	dont-worry-bout-that-mule	Don't Worry 'bout That Mule	1	src/data/songs-1074-1081.ts	research/first-recordings-1074-1081.md
+T04	1075	stone-cold-dead-in-the-market	Stone Cold Dead in the Market (He Had It Coming)	2	src/data/songs-1074-1081.ts	research/first-recordings-1074-1081.md
+T04	1076	aint-that-just-like-a-woman	Ain't That Just Like a Woman (They'll Do It Every Time)	2	src/data/songs-1074-1081.ts	research/first-recordings-1074-1081.md
+T04	1077	texas-and-pacific	Texas and Pacific	1	src/data/songs-1074-1081.ts	research/first-recordings-1074-1081.md
+T05	1078	run-joe	Run Joe	2	src/data/songs-1074-1081.ts	research/first-recordings-1074-1081.md
+T05	1079	blue-light-boogie	Blue Light Boogie	2	src/data/songs-1074-1081.ts	research/first-recordings-1074-1081.md
+T05	1080	tippin-in	Tippin' In	1	src/data/songs-1074-1081.ts	research/first-recordings-1074-1081.md
+T05	1081	who-threw-the-whiskey-in-the-well	Who Threw the Whiskey in the Well	1	src/data/songs-1074-1081.ts	research/first-recordings-1074-1081.md
+T05	1085	snatch-and-grab-it	(Opportunity Knocks But Once) Snatch and Grab It	1	src/data/songs-1082-1089.ts	research/first-recordings-1082-1089.md
+T05	1086	king-size-papa	King Size Papa	1	src/data/songs-1082-1089.ts	research/first-recordings-1082-1089.md
+T05	1087	i-love-you-yes-i-do	I Love You Yes I Do	2	src/data/songs-1082-1089.ts	research/first-recordings-1082-1089.md
+T05	1089	long-gone	Long Gone (Parts I and II)	1	src/data/songs-1082-1089.ts	research/first-recordings-1082-1089.md
+T05	1090	corn-bread	Corn Bread	2	src/data/songs-1090-1097.ts	research/first-recordings-1090-1097.md
+T05	1091	am-i-asking-too-much	Am I Asking Too Much	1	src/data/songs-1090-1097.ts	research/first-recordings-1090-1097.md
+T05	1092	blues-after-hours	Blues After Hours	1	src/data/songs-1090-1097.ts	research/first-recordings-1090-1097.md
+T06	1094	roomin-house-boogie	Roomin' House Boogie	1	src/data/songs-1090-1097.ts	research/first-recordings-1090-1097.md
+T06	1096	trouble-blues	Trouble Blues	1	src/data/songs-1090-1097.ts	research/first-recordings-1090-1097.md
+T06	1098	for-you-my-love	For You My Love	2	src/data/songs-1098-1105.ts	research/first-recordings-1098-1105.md
+T06	1100	double-crossing-blues	Double Crossing Blues	0	src/data/songs-1098-1105.ts	research/first-recordings-1098-1105.md
+T06	1101	cupids-boogie	Cupid's Boogie	1	src/data/songs-1098-1105.ts	research/first-recordings-1098-1105.md
+T06	1102	pink-champagne	Pink Champagne	2	src/data/songs-1098-1105.ts	research/first-recordings-1098-1105.md
+T06	1103	hard-luck-blues	Hard Luck Blues	1	src/data/songs-1098-1105.ts	research/first-recordings-1098-1105.md
+T06	1104	blue-shadows	Blue Shadows	1	src/data/songs-1098-1105.ts	research/first-recordings-1098-1105.md
+T06	1105	anytime-any-place-anywhere	Anytime, Any Place, Anywhere	0	src/data/songs-1098-1105.ts	research/first-recordings-1098-1105.md
+T06	1107	chica-boo	Chica Boo	1	src/data/songs-1106-1113.ts	research/first-recordings-1106-1113.md
+T06	1108	i-got-loaded	I Got Loaded	1	src/data/songs-1106-1113.ts	research/first-recordings-1106-1113.md
+T07	1111	juke	Juke	1	src/data/songs-1106-1113.ts	research/first-recordings-1106-1113.md
+T07	1113	5-10-15-hours	5-10-15 Hours	1	src/data/songs-1106-1113.ts	research/first-recordings-1106-1113.md
+T07	1114	i-dont-know	I Don't Know	2	src/data/songs-1114-1121.ts	research/first-recordings-1114-1121.md
+T07	1120	mambo-baby	Mambo Baby	1	src/data/songs-1114-1121.ts	research/first-recordings-1114-1121.md
+T07	1124	hands-off	Hands Off	1	src/data/songs-1122-1129.ts	research/first-recordings-1122-1129.md
+T07	1125	rock-around-the-clock	Rock Around the Clock	2	src/data/songs-1122-1129.ts	research/first-recordings-1122-1129.md
+T07	1130	green-onions	Green Onions	2	src/data/songs-1130-1136.ts	research/first-recordings-1130-1136.md
+T07	1132	i-didnt-like-it-the-first-time	I Didn't Like It the First Time (The Spinach Song)	1	src/data/songs-1130-1136.ts	research/first-recordings-1130-1136.md
+T07	1134	madame-dynamite	Madame Dynamite	1	src/data/songs-1130-1136.ts	research/first-recordings-1130-1136.md
+T07	1135	jump-through-the-window	Jump Through the Window	1	src/data/songs-1130-1136.ts	research/first-recordings-1130-1136.md
+T07	1137	swing-out	Swing Out	1	src/data/songs-1137-1144.ts	research/first-recordings-1137-1144.md
+T08	1140	lunceford-special	Lunceford Special	1	src/data/songs-1137-1144.ts	research/first-recordings-1137-1144.md
+T08	1141	white-heat	White Heat	2	src/data/songs-1137-1144.ts	research/first-recordings-1137-1144.md
+T08	1148	avenue-c	Avenue C	2	src/data/songs-1145-1152.ts	research/first-recordings-1145-1152.md
+T08	1149	red-bank-boogie	Red Bank Boogie	2	src/data/songs-1145-1152.ts	research/first-recordings-1145-1152.md
+T08	1151	harlem-air-shaft	Harlem Air Shaft	1	src/data/songs-1145-1152.ts	research/first-recordings-1145-1152.md
+T08	1155	spinnin-the-webb	Spinnin' the Webb	1	src/data/songs-1153-1160.ts	research/first-recordings-1153-1160.md
+T08	1156	harlem-congo	Harlem Congo	1	src/data/songs-1153-1160.ts	research/first-recordings-1153-1160.md
+T08	1157	benny-rides-again	Benny Rides Again	1	src/data/songs-1153-1160.ts	research/first-recordings-1153-1160.md
+T08	1158	wrappin-it-up	Wrappin' It Up	2	src/data/songs-1153-1160.ts	research/first-recordings-1153-1160.md
+T08	1159	down-south-camp-meeting	Down South Camp Meeting	1	src/data/songs-1153-1160.ts	research/first-recordings-1153-1160.md
+T08	1160	solo-flight	Solo Flight	1	src/data/songs-1153-1160.ts	research/first-recordings-1153-1160.md
+T09	1164	gin-mill-special	Gin Mill Special	1	src/data/songs-1161-1168.ts	research/first-recordings-1161-1168.md
+T09	1165	little-john-special	Little John Special	1	src/data/songs-1161-1168.ts	research/first-recordings-1161-1168.md
+T09	1166	shout-sister-shout	Shout, Sister, Shout	1	src/data/songs-1161-1168.ts	research/first-recordings-1161-1168.md
+T09	1176	swingin-at-the-daisy-chain	Swingin' at the Daisy Chain	1	src/data/songs-1169-1176.ts	research/first-recordings-1169-1176.md
+T09	1177	well-git-it	Well, Git It!	1	src/data/songs-1177-1184.ts	research/first-recordings-1177-1184.md
+T09	1179	are-you-hep-to-the-jive	Are You Hep to the Jive?	1	src/data/songs-1177-1184.ts	research/first-recordings-1177-1184.md
+T09	1180	pickin-the-cabbage	Pickin' the Cabbage	1	src/data/songs-1177-1184.ts	research/first-recordings-1177-1184.md
+T09	1181	reefer-man	Reefer Man	2	src/data/songs-1177-1184.ts	research/first-recordings-1177-1184.md
+T09	1183	joseph-joseph	Joseph! Joseph!	1	src/data/songs-1177-1184.ts	research/first-recordings-1177-1184.md
+T09	1185	the-joint-is-jumpin	The Joint Is Jumpin'	2	src/data/songs-1185-1192.ts	research/first-recordings-1185-1192.md
+T09	1186	your-feets-too-big	Your Feet's Too Big	1	src/data/songs-1185-1192.ts	research/first-recordings-1185-1192.md
+T10	1187	swing-that-music	Swing That Music	1	src/data/songs-1185-1192.ts	research/first-recordings-1185-1192.md
+T10	1193	hurry-on-down	Hurry On Down	0	src/data/songs-1193-1200.ts	research/first-recordings-1193-1200.md
+T10	1196	saturday-night-fish-fry	Saturday Night Fish Fry	2	src/data/songs-1193-1200.ts	research/first-recordings-1193-1200.md
+T10	1198	aint-nobody-here-but-us-chickens	Ain't Nobody Here but Us Chickens	2	src/data/songs-1193-1200.ts	research/first-recordings-1193-1200.md
+T10	1199	beans-and-cornbread	Beans and Cornbread	1	src/data/songs-1193-1200.ts	research/first-recordings-1193-1200.md
+T10	1200	jack-youre-dead	Jack, You're Dead	2	src/data/songs-1193-1200.ts	research/first-recordings-1193-1200.md
+T10	1201	reet-petite-and-gone	Reet, Petite and Gone	2	src/data/songs-1201-1208.ts	research/first-recordings-1201-1208.md
+T10	1203	salt-pork-west-virginia	Salt Pork, West Virginia	2	src/data/songs-1201-1208.ts	research/first-recordings-1201-1208.md
+T10	1204	boogie-woogie-blue-plate	Boogie Woogie Blue Plate	1	src/data/songs-1201-1208.ts	research/first-recordings-1201-1208.md
+T10	1205	gi-jive	G.I. Jive	2	src/data/songs-1201-1208.ts	research/first-recordings-1201-1208.md
+T10	1206	buzz-me	Buzz Me	2	src/data/songs-1201-1208.ts	research/first-recordings-1201-1208.md
+T11	1209	bloodshot-eyes	Bloodshot Eyes	1	src/data/songs-1209-1216.ts	research/first-recordings-1209-1216.md
+T11	1210	all-she-wants-to-do-is-rock	All She Wants to Do Is Rock	0	src/data/songs-1209-1216.ts	research/first-recordings-1209-1216.md
+T11	1212	flip-flop-and-fly	Flip, Flop and Fly	1	src/data/songs-1209-1216.ts	research/first-recordings-1209-1216.md
+T11	1214	chicken-shack-boogie	Chicken Shack Boogie	2	src/data/songs-1209-1216.ts	research/first-recordings-1209-1216.md
+T11	1216	the-honeydripper	The Honeydripper	2	src/data/songs-1209-1216.ts	research/first-recordings-1209-1216.md
+T11	1217	rm-blues	R.M. Blues	2	src/data/songs-1217-1224.ts	research/first-recordings-1217-1224.md
+T11	1218	hey-ba-ba-re-bop	Hey! Ba-Ba-Re-Bop	2	src/data/songs-1217-1224.ts	research/first-recordings-1217-1224.md
+T11	1220	well-oh-well	Well Oh Well	2	src/data/songs-1217-1224.ts	research/first-recordings-1217-1224.md
+T11	1221	deacons-hop	Deacon's Hop	1	src/data/songs-1217-1224.ts	research/first-recordings-1217-1224.md
+T11	1222	shout-and-feel-it	Shout and Feel It	0	src/data/songs-1217-1224.ts	research/first-recordings-1217-1224.md
+T11	1223	mama-he-treats-your-daughter-mean	Mama, He Treats Your Daughter Mean	2	src/data/songs-1217-1224.ts	research/first-recordings-1217-1224.md
+T12	1228	mess-around	Mess Around	2	src/data/songs-1225-1232.ts	research/first-recordings-1225-1232.md
+T12	1229	drifting-blues	Drifting Blues	1	src/data/songs-1225-1232.ts	research/first-recordings-1225-1232.md
+T12	1230	rag-mop	Rag Mop	2	src/data/songs-1225-1232.ts	research/first-recordings-1225-1232.md
+T12	1234	rocket-88	Rocket 88	2	src/data/songs-1233-1240.ts	research/first-recordings-1233-1240.md
+T12	1238	black-bottom	Black Bottom	1	src/data/songs-1233-1240.ts	research/first-recordings-1233-1240.md
+T12	1239	doctor-jazz	Doctor Jazz	2	src/data/songs-1233-1240.ts	research/first-recordings-1233-1240.md
+T12	1240	hindustan	Hindustan	1	src/data/songs-1233-1240.ts	research/first-recordings-1233-1240.md
+T12	1242	the-big-apple	The Big Apple	1	src/data/songs-1241-1243.ts	research/first-recordings-1241-1243.md
