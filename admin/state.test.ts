@@ -33,6 +33,7 @@ describe('dashboard state', () => {
       albumSort: 'songs',
       showAllAlbums: false,
       live: false,
+      dance: false,
     });
   });
 

@@ -145,6 +145,41 @@ describe('live recordings only', () => {
   });
 });
 
+describe('danceable recordings only', () => {
+  it('counts every playable recording until the switch is on', async () => {
+    await load();
+    expect($<HTMLInputElement>('#dance-only')!.checked).toBe(false);
+    expect(text('.foot')).not.toContain('Danceable recordings only.');
+  });
+
+  it('counts danceable recordings only on every tab when the URL asks for it', async () => {
+    await load('?dance=1');
+    expect($<HTMLInputElement>('#dance-only')!.checked).toBe(true);
+    expect(text('.foot')).toContain('Danceable recordings only.');
+    open('#song-list details[data-id="beta"]');
+    const recs = text('#song-list details[data-id="beta"] .recs');
+    expect(recs).toContain('Benny Goodman Trio');
+    expect(recs).not.toContain('Ella Fitzgerald');
+  });
+
+  it('combines with the live switch', async () => {
+    await load('?dance=1&live=1');
+    expect(text('.foot')).toContain('Danceable recordings only. Live recordings only.');
+    expect(text('.card')).toBe('1songs with recordingsof the 4 in the catalog');
+  });
+
+  it('reloads with the switch kept in the URL', async () => {
+    const reload = vi.fn();
+    vi.stubGlobal('location', Object.assign(new URL(location.href), { reload }));
+    await load();
+    const box = $<HTMLInputElement>('#dance-only')!;
+    box.checked = true;
+    box.dispatchEvent(new Event('change'));
+    expect(reload).toHaveBeenCalled();
+    expect(location.search).toContain('dance=1');
+  });
+});
+
 describe('Songs tab', () => {
   it('sums up the catalog on cards', async () => {
     await load();
@@ -266,8 +301,8 @@ describe('Songs tab', () => {
     );
     expect(alpha.querySelector('figcaption')!.textContent).toBe('2 recordings by decade recorded');
     expect([...alpha.querySelectorAll('.recs li')].map((li) => li.textContent!.replace(/\s+/g, ' ').trim())).toEqual([
-      '1930 Count Basie and His Orchestra first recording Swing · Spotify',
-      '1958 Art Blakey’s Jazz Messengers live Hard bop · Spotify',
+      '1930 Count Basie and His Orchestra first recording danceable Swing · Spotify',
+      '1958 Art Blakey’s Jazz Messengers live danceable Hard bop · Spotify',
     ]);
     expect(alpha.querySelector('.small a')!.textContent).toBe('JazzStandards.com page');
     // Filled once.
@@ -480,7 +515,7 @@ describe('Albums tab', () => {
     recs['beta-ella'].originalRelease = 'Verve (Ella Swings, 1945)';
     recs['beta-goodman'].originalRelease = 'Ella Swings (1945)';
     // A fourth artist on Ella Swings, with no venue; King Oliver's recording names no release.
-    songs[2].recordings.push({ id: 'gamma-hardin', spotifyId: 'sp-gh', performer: 'Lil Hardin', recorded: '1945', originalRelease: 'Ella Swings (1945)', genre: 'Swing', style: 'Swing', sources: [] });
+    songs[2].recordings.push({ id: 'gamma-hardin', spotifyId: 'sp-gh', performer: 'Lil Hardin', recorded: '1945', originalRelease: 'Ella Swings (1945)', genre: 'Swing', style: 'Swing', danceable: true, sources: [] });
     return songs;
   }
   const rows = () => $$('#album-list summary').map((s) => s.textContent!.replace(/\s+/g, ' ').trim());
@@ -505,11 +540,11 @@ describe('Albums tab', () => {
     await load('?view=albums');
     const d = open('#album-list details[data-key="moanin live"]');
     expect(text('#album-list details[data-key="moanin live"] .detail')).toBe(
-      'Released as Moanin’ Live (Blue Note, 1959)Recorded at Birdland, New York 1958 Alpha Stomp · Art Blakey’s Jazz Messengers live Hard bop · Spotify',
+      'Released as Moanin’ Live (Blue Note, 1959)Recorded at Birdland, New York 1958 Alpha Stomp · Art Blakey’s Jazz Messengers live danceable Hard bop · Spotify',
     );
     open('#album-list details[data-key="ella swings"]');
     expect(text('#album-list details[data-key="ella swings"] .detail')).toBe(
-      'Released as Ella Swings (1945) · Verve (Ella Swings, 1945) 1936 Beta Blues With A Rather Long Title · Benny Goodman Trio Swing · Spotify 1945 Gamma Shuffle · Lil Hardin Swing · Spotify 1945 Beta Blues With A Rather Long Title · Ella Fitzgerald with Count Basie and His Orchestra (Joe Williams, vocal) Bebop · Spotify',
+      'Released as Ella Swings (1945) · Verve (Ella Swings, 1945) 1936 Beta Blues With A Rather Long Title · Benny Goodman Trio danceable Swing · Spotify 1945 Gamma Shuffle · Lil Hardin danceable Swing · Spotify 1945 Beta Blues With A Rather Long Title · Ella Fitzgerald with Count Basie and His Orchestra (Joe Williams, vocal) Bebop · Spotify',
     );
     // Clicks in the list other than "Show all" do nothing.
     click('#album-list .head');
@@ -577,7 +612,7 @@ describe('long lists', () => {
       firstRecording: null,
       facts: [],
       sources: [],
-      recordings: [{ id: `r${i}`, spotifyId: 'x', performer: `Player Number${String.fromCharCode(65 + (i % 26))}${i}`, recorded: '1950', originalRelease: `Album ${i} Sessions`, genre: 'Swing', style: 'Swing', sources: [] }],
+      recordings: [{ id: `r${i}`, spotifyId: 'x', performer: `Player Number${String.fromCharCode(65 + (i % 26))}${i}`, recorded: '1950', originalRelease: `Album ${i} Sessions`, genre: 'Swing', style: 'Swing', danceable: true, sources: [] }],
     }));
   }
 
