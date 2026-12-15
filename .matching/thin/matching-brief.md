@@ -36,3 +36,9 @@ Don't run `tracks:verify -- <range>`: it fetches every uncached track of the ran
 shared quota. Write your new spotifyIds (one per line) to `.matching/thin/verify-<group>.txt` and run
 `npm run -s tracks:verify -- @.matching/thin/verify-<group>.txt`; if it doesn't finish within 5 minutes, stop it
 (kill only that process's PID, never pkill) and leave verification to the coordinator.
+
+## Second pass P1 (coordinator, 2026-12-15 16:45)
+Group P1 matches only the `search-4.txt` keys for ranks below 1209 (the first pass ran before they were searched):
+1052-f2 1052-f3 1063-f1 1071-f1 1077-f1 1081-f1 1081-f2 1081-f3 1090-f1 1100-f1..f4 1101-f1 1104-f1 1104-f2
+1105-f1 1105-f2 1108-f1 1124-f1 1130-f1 1130-f2 1166-f1 1199-f1 1193-f1. Read each tune's current recordings first
+(the first pass already added some) and its `### Spotify matching` notes, and append to those notes.
