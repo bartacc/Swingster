@@ -60,6 +60,8 @@ Dated candidates: 1 distinct recording searched under three credits (no later co
 ### Spotify matching
 Matched: Johnny Otis, Little Esther & The Robins, The Master Recordings Vol. 2 - Savoy On Central Ave. (2:49), the 1949-12-01 original (first recording); Esther Phillips with Jimmy Ricks, Brand New Day: Lenox/Atlantic & Roulette Recordings (2:40), 1964 remake (year only, flagged dateIsRelease). Left out: other Little Esther/Phillips/Otis compilations of the same 1949 session (one Spotify track per session); The Johnny Otis Show, Cuttin Up (1970, 2:55, undated remake).
 
+Second pass: 1100-f1..f4 only returned compilation tracks of the 1949-12-01 session already matched (2:48-2:49) and Esther Phillips tracks of 2:38-2:45 that cannot be tied to a different session; 1964 Jimmy Ricks remake already matched. Nothing added.
+
 ## 1101 Cupid's Boogie
 In catalog: Johnny Otis Orchestra with Little Esther and Mel Walker (1950).
 Earlier-session note: a search snippet of a Little Esther discography gives the session as Los Angeles, 27 February 1950 (Mistrustin' Blues and Cupid's Boogie); the page itself was behind a bot check and not read. Could refine the catalog date.
@@ -67,6 +69,8 @@ Dated candidates: 0 new (no cover found; nothing else with a source)
 
 ### Spotify matching
 No new recording (1101-f1 not run: quota). Applied the Goldberg session date 1950-02-27 (Los Angeles) to the existing recording and the firstRecording (named source, issued at the time).
+
+Second pass: 1101-f1 hits (Little Blues, Cupid's Boogie, The Best of Esther Phillips etc., 2:35-2:38) are reissues of the 1950-02-27 session already matched; nothing added.
 
 ## 1102 Pink Champagne
 In catalog: Joe Liggins 1950-01-20; Jimmy Rushing 1959-06-11.
@@ -96,12 +100,16 @@ Dated candidates: 0 new (search budget exhausted)
 ### Spotify matching
 Line 1104-f1/f2 (B.B. King) were NOT run (quota); nothing added.
 
+Second pass: matched B.B. King, The Jungle (Kent LP, 3:48), year 1962 approximate (sources say c. 1962, Kent sessions 1958-62). Left out: In London (1971, 5:09, no sourced date), other compilations of the same Kent side. Now 2.
+
 ## 1105 Anytime, Any Place, Anywhere
 In catalog: none playable. Faye Adams's Herald version is undated; Wikipedia gives original release 12 Aug 1950. No new candidates.
 Dated candidates: 0 (the earlier search found no hit for the Morris/Tate record; no other versions could be sourced)
 
 ### Spotify matching
 Search lines 1105-f1 (Faye Adams) and 1105-f2 (Joe Morris) were NOT run (quota); no cached result. Still 0 recordings.
+
+Second pass: matched Joe Morris Orchestra with Laurie Tate, Atlantic's Rockin' 40s and 50s (3:01), Atlantic matrix 463, 1950-06 (DAHR). 1105-f1 (Faye Adams) found nothing. Now 1.
 
 ## 1107 Chica Boo
 In catalog: Lloyd Glenn (1951-03). Wikipedia lists albums Chica-Boo (Aladdin, 1956) and Chica Boo (Night Train International, 1994); whether they hold remakes is unknown, so not listed.
@@ -116,3 +124,6 @@ Dated candidates: 0 new
 
 ### Spotify matching
 Not searched (the F3 line 1108-f1 for Earl Bostic was not run: quota). Nothing added.
+
+Second pass: matched Earl Bostic, Let's Ball Tonight! (2:32), King 4491, Oct 1951 (release month, dateIsRelease). Now 2.
+

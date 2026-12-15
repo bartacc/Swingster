@@ -62,6 +62,10 @@ Already in catalog: Millinder with Sister Rosetta Tharpe 1941 (DAHR Decca 69707,
 The 2003 M.C. Records tribute album Shout, Sister, Shout (Maria Muldaur and others) was searched; its track list could not be read, so it is not listed. The Ford's Theatre page's "1944" date is unsupported (DAHR gives 1941).
 Dated candidates: 1 (weak, release-year only)
 
+### Spotify matching
+
+Second pass: 1166-f1 hits are all Millinder/Tharpe 1941 Decca reissues (the live 1957-1971 album was not found); nothing added. Stays at 1.
+
 ## 1176 Swingin' at the Daisy Chain
 Already in catalog: Basie 1937 (DAHR Decca 61544, 1937-01-21). A Coral UK LP of 1972 (CP.75) and Vanilla OMP 2008 "Swingin' at the Daisy Chain" are reissues of the same 1937 side; the 1937-02-10 live version is not issued.
 Dated candidates: 0

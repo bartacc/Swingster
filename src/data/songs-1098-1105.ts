@@ -464,6 +464,19 @@ export const songs: Song[] = [
         note: 'No session date found; original release 1950. From Blue Shadows / Low Society Blues; 3:46.',
         sources: ['https://en.wikipedia.org/wiki/Blue_Shadows', 'https://mail.45worlds.com/78rpm/record/226'],
       },
+      {
+        id: 'blue-shadows--b-b-king-1962',
+        spotifyId: '4N2l9e4JCJ1xgDv99OBozf',
+        performer: 'B.B. King',
+        recorded: '1962',
+        location: 'Los Angeles',
+        originalRelease: 'Kent single, 1965; The Jungle (Kent LP), 1967',
+        genre: 'Rhythm and blues',
+        style: 'Electric blues',
+        danceable: true,
+        note: 'Kent session produced by Maxwell Davis, dated about 1962 (sources differ between 1961 and 1962, so the year is approximate). On Spotify from The Jungle; 3:48.',
+        sources: ['https://jasobrecht.substack.com/p/bb-kings-live-at-the-regal', 'https://jazzjournal.co.uk/2022/06/30/b-b-king-blue-shadows-underrated-kent-singles-1958-1962/'],
+      },
     ],
   },
   // ───────────────────────────── 1105. Anytime, Any Place, Anywhere ─────────────────────────────
@@ -491,6 +504,20 @@ export const songs: Song[] = [
       { label: 'Wikipedia: Anytime, Any Place, Anywhere', url: 'https://en.wikipedia.org/wiki/Anytime,_Any_Place,_Anywhere' },
       { label: 'DAHR: Atlantic matrix 463 (search snippet)', url: 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000494610' },
     ],
-    recordings: [], // No Spotify match: Joe Morris/Faye Adams versions not found in cached searches (retry lines 1105-f1/f2 not run, quota)
+    recordings: [
+      {
+        id: 'anytime-any-place-anywhere--joe-morris-and-his-orchestra-1950',
+        spotifyId: '4Jipjz8hK0DH0MEMxREXpj',
+        performer: 'Joe Morris and His Orchestra with Laurie Tate',
+        personnel: 'Joe Morris, trumpet; Laurie Tate, vocal',
+        recorded: '1950-06',
+        originalRelease: 'Atlantic 914 (78), August 1950',
+        genre: 'Rhythm and blues',
+        style: 'Rhythm and blues',
+        danceable: true,
+        note: 'Atlantic matrix 463, June 1950; Spotify title spells it "Anytime, Anyplace, Anywhere". 3:01.',
+        sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000494610'],
+      },
+    ],
   },
 ];

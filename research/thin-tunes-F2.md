@@ -74,6 +74,8 @@ Dated candidates: 1 (fewer than 6: Wikipedia lists only the 1942 Victor side and
 
 Ellington 1943-05-01 Treasury Show candidate (F2): its search line 1063-f1 was not run (search-4 stopped by RATE LIMITED, QUOTA_EXCEEDED); rerun later. The November 1943 transcription stays out (indistinguishable from the Victor side).
 
+Second pass: 1063-f1 (Ellington Treasury Show 1943-05-01) found only the 1942 Victor side (2:55, three compilations) and a 2:21 Ray Nance track on the compilation 'Noire - The L.A. Tracks', whose session is undocumented; left out. Stays at 1.
+
 ## 1071 What's the Use of Getting Sober (When You Gonna Get Drunk Again)
 
 In catalog: Louis Jordan 1942-07-21 (first), Joe Jackson 1981.
@@ -87,6 +89,8 @@ Dated candidates: 1 (release-only, fewer than 6: no other cover surfaced in sear
 ### Spotify matching
 
 Jumping Jivers candidate (F2): search line 1071-f1 was not run (RATE LIMITED, QUOTA_EXCEEDED); rerun later. Stays at 2 recordings.
+
+Second pass: matched The Jumping Jivers, Hey Louis! A Salute to Louis Jordan (2:53), release year 1991 (dateIsRelease). Now 3.
 
 ## 1072 Ration Blues
 

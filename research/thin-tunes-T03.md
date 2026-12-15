@@ -141,6 +141,8 @@ Already in catalog: Billie Holiday 1937-03-31 (first), Bunny Berigan 1937-04-01.
 
 Matched: none new. Ted Mack, Kay Thompson and Lennie Hayton found nothing on Spotify (the Hayton query returned only unrelated tracks).
 
+Second pass (search-4): 1052-f2 (Kay Thompson) found only Summertime with Hal Kemp, not this song; 1052-f3 (Ted Mack) found nothing relevant. Nothing added; stays at 2.
+
 ## 1060 Apollo Jump
 
 Already in catalog: Lucky Millinder 1941-09-05 (first). Wikipedia's Apollo Jump page is a stub with no other versions. Dated candidates: 0.

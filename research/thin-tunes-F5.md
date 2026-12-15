@@ -26,6 +26,8 @@ Dated candidates: 1 (no other cover found; Wikipedia names none; a search for bl
 
 No Spotify candidate was available: the notes name no cover except Joe Morris 1949 (query 1199-f1), which is in queries-4 and was not run (search-4.txt is empty). 1 → 1; query 1199-f1 still to run.
 
+Second pass: matched Joe Morris and His Orchestra, 1946-1949 (Classics-style set; title carries 05-11-49; 2:53), 1949-05-11. Left out: Best of the Early Years and Anytime, Anyplace, Anywhere (same session, one track). Now 2.
+
 ## 1203 Salt Pork, West Virginia
 
 In catalog: Louis Jordan 1945-07-16 and 1956-10-29 (2).
@@ -136,6 +138,8 @@ Dated candidates: 4 (3 from the first pass plus this flagged one; no other cover
 ### Spotify matching
 
 Matched: Nellie Lutcher 1947-04-10, Real Gone Gal (Capitol, 2002 compilation of her Capitol sides), 2:24, the length of the 78 (now the first recording, 1 recording). Left out: Ruth Brown (search found only a 1972 album, not Ruth Brown '65); Benny Waters 1981 (Hurry On Down, Storyville, 3:59: not confirmed to be Lutcher's song); other Lutcher compilation tracks (same master, one session kept); the McPartland Piano Jazz query (1193-f1) was not run (search-4 is empty).
+
+Second pass: 1193-f1 (McPartland Piano Jazz) found nothing. Stays at 1.
 
 ## 1210 All She Wants to Do Is Rock
 

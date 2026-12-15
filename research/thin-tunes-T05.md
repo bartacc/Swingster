@@ -62,6 +62,8 @@ No new candidates. Wikipedia lists only Millinder, Louis Prima (already a noted 
 
 No candidates from this batch. Still 1 recording.
 
+Second pass: matched Buster Poindexter, Buster Goes Berserk (3:22), release year 1989 (Wikipedia album page, dateIsRelease). Left out: Champion Jack Dupree (1081-f1, no hit), 'Doc' Wheeler (1081-f3, only Preservation Hall, Bull Moose Jackson's answer song and Wynonie Harris/Millinder 2:58 reissue, not Wheeler). Now 2.
+
 ## 1085 (Opportunity Knocks But Once) Snatch and Grab It
 
 In catalog: Julia Lee and Her Boy Friends (released 1947). Wikipedia lists no covers. Dated candidates: 0 new (the revival rows already in the notes were searched earlier; Fia Sco's album is dated 2015 on Spotify against 2014 in the notes, which is a date issue, not a bad query).
@@ -101,6 +103,8 @@ In catalog: Hal Singer Sextette (1948) and one other. Wikipedia (Corn Bread and 
 ### Spotify matching
 
 No candidates: 0 new dated covers; no search lines run; recordings unchanged (2).
+
+Second pass: 1090-f1 hits are Erskine Hawkins compilation tracks of the 1948-12-21 session already in the catalog (one Spotify track per session); nothing added. Stays at 2.
 
 ## 1091 Am I Asking Too Much
 

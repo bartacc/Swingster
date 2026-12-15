@@ -84,6 +84,10 @@ In catalog: Priscilla Bowman with Jay McShann 1955 (Goldberg gives the Chicago s
 
 Dated candidates: 1 (no other cover found).
 
+### Spotify matching
+
+Second pass: matched Donna Hightower, Hands Off! The 1950-1956 Modern Studio Recordings (2:53), year 1955 (release, dateIsRelease). Now 2.
+
 ## 1130 Green Onions
 In catalog: Booker T. and the M.G.'s 1962, Henry Mancini 1963; Basie (1967-08-15) is queued from the first pass.
 
@@ -93,6 +97,10 @@ In catalog: Booker T. and the M.G.'s 1962, Henry Mancini 1963; Basie (1967-08-15
 | Machito and His Orchestra | not read | released 1968 (session not found) | covermesongs https://www.covermesongs.com/2021/11/five-good-covers-green-onions-booker-t-the-mgs.html; release year from Discogs/jazzmusicarchives snippets (RCA Victor LSP-3944) | RCA Victor, 1968 | Machito Goes Memphis | | Latin big band |
 
 Others named without dates (not listed): Mongo Santamaria (no source for a date), Downliners Sect, Michaela Rae, Vassar Clements, Tom Petty, Dave Edmunds, Bruce Johnston. Harry James 1965 and Dick Hyman 1969 remain in the first pass's notes. Dated candidates: 2 new.
+
+### Spotify matching
+
+Second pass: matched Mike Bloomfield and Al Kooper, The Live Adventures of Mike Bloomfield and Al Kooper (live, 5:20, Fillmore West 1968-09), and Machito, Machito Goes Memphis (2:33, release 1968). Left out: Al Kooper 'Black Coffee' (6:23) and Notodden festival (7:01), undated; Machito 1:49 compilation edit.
 
 ## Earlier first recordings
 None found.

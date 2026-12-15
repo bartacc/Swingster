@@ -172,6 +172,7 @@ const KNOWN_OK = {
   'early-autumn--sun-ra-1960': 'Credited to "Sun Ra and His Arkestra", which Spotify lists as Sun Ra alone.',
   'what-a-difference-a-day-made--esther-phillips-1975': 'Spotify spells the title "What a Diff\'rence a Day Makes".',
   'anthropology--phil-woods-sextet-1957': 'Spotify credits the album to Leonard Feather featuring George Wallington; the session is the Phil Woods Sextet\'s.',
+  'flip-flop-and-fly--downchild-blues-band-1974': 'Spotify titles it "Flip, Flop & Fly".',
   'bad-and-the-beautiful-theme-from-the--sun-ra-1961': 'Credited to "Sun Ra and His Arkestra", which Spotify lists as Sun Ra alone.',
   'what-a-difference-a-day-made--dinah-washington-1959': 'Spotify spells the title "What A Diff\'rence A Day Made".',
   'st-thomas--randy-weston-1955': 'Recorded under the title "Fire Down There".',
