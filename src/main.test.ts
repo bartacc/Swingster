@@ -470,6 +470,33 @@ describe('start screen', () => {
     expect(text('#left')).toBe('No recordings match. Widen the years, turn off danceable only, turn off live only or pick more genres.');
   });
 
+  it('plays Christmas recordings only from a switch with a Santa cap, with the counts following it', async () => {
+    await boot();
+    expect(text('#christmas-count')).toBe('1 tune');
+    const xmas = $<HTMLInputElement>('#christmas-only')!;
+    expect(xmas.checked).toBe(false);
+    expect(xmas.closest('.live-switch')!.querySelector('svg.switch-icon')).not.toBeNull();
+    // The other switches have no icon.
+    expect($('#live-only')!.closest('.live-switch')!.querySelector('.switch-icon')).toBeNull();
+    xmas.checked = true;
+    xmas.dispatchEvent(new Event('change'));
+    expect(text('#left')).toBe('1 recording of 1 tune left in this session.');
+    expect(localStorage.getItem('swingster.christmasOnly')).toBe('1');
+    const counts = Object.fromEntries(
+      [...document.querySelectorAll('.genre-chip')].map((c) => [c.querySelector('.genre-name')!.textContent, c.querySelector('.genre-count')!.textContent]),
+    );
+    expect(counts).toEqual({ 'Early jazz': '0 tunes', Swing: '1 tune', Bebop: '0 tunes', 'Hard bop': '0 tunes' });
+    // The other switches count within the Christmas filter.
+    expect(text('#live-count')).toBe('0 tunes');
+    expect(text('#dance-count')).toBe('1 tune');
+    const live = $<HTMLInputElement>('#live-only')!;
+    live.checked = true;
+    live.dispatchEvent(new Event('change'));
+    expect(text('#christmas-count')).toBe('0 tunes');
+    expect(xmas.closest('.live-switch')!.classList.contains('empty')).toBe(true);
+    expect(text('#left')).toBe('No recordings match. Widen the years, turn off Christmas only, turn off live only or pick more genres.');
+  });
+
   it('switches genres on and off, and remembers them', async () => {
     await boot();
     const swing = $<HTMLInputElement>('.genre-chip input[value="Swing"]')!;

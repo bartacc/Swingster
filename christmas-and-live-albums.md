@@ -2,11 +2,11 @@
 
 Generated 2026-12-19 from `src/data/` (10247 recordings). Genre = the Swingster genre of the album's tracks (the most common one when they differ).
 
-## 1. Christmas albums (41)
+## 1. Christmas albums (42)
 
 ### By genre
 
-**Vocal jazz** (16)
+**Vocal jazz** (17)
 - *A Winter Romance (winter/holiday-season album)* — Dean Martin (Capitol, 1959): Let It Snow! Let It Snow! Let It Snow!; The Things We Did Last Summer; Baby, It’s Cold Outside; Rudolph the Red-Nosed Reindeer
 - *Christmas Songs* — Diana Krall (Verve, 2005): The Christmas Song; Winter Wonderland; White Christmas; Santa Claus Is Coming to Town; Have Yourself a Merry Little Christmas; Let It Snow! Let It Snow! Let It Snow!; Christmas Time Is Here; What Are You Doing New Year’s Eve?
 - *The Doris Day Christmas Album* — Doris Day (Columbia, 1964): Snowfall
@@ -17,6 +17,7 @@ Generated 2026-12-19 from `src/data/` (10247 recordings). Genre = the Swingster 
 - *Merry Christmas* — Johnny Mathis (Columbia, 1958): It Came Upon a Midnight Clear
 - *Merry from Lena* — Lena Horne (United Artists, 1966): Let It Snow! Let It Snow! Let It Snow!; What Are You Doing New Year’s Eve?
 - *Merry Christmas Ho! Ho! Ho!* — Lou Rawls (Capitol, 1967): What Are You Doing New Year’s Eve?
+- *Jazz to the World (various artists)* — Lou Rawls and Dianne Reeves (Blue Note, 1995): Baby, It’s Cold Outside
 - *The Magic of Christmas* — Nat King Cole (Capitol, 1960): O Little Town of Bethlehem
 - *The Spirit of Christmas* — Ray Charles (Columbia, 1985): Winter Wonderland
 - *White Christmas* — Rosemary Clooney (Concord, 1996): Christmas Time Is Here
@@ -96,6 +97,7 @@ Generated 2026-12-19 from `src/data/` (10247 recordings). Genre = the Swingster 
 | Lena Horne | *Merry from Lena* (United Artists, 1966) | Vocal jazz | Let It Snow! Let It Snow! Let It Snow!; What Are You Doing New Year’s Eve? |
 | Loretta Lynn | *Country Christmas* (Decca, 1966) | Other | Away in a Manger |
 | Lou Rawls | *Merry Christmas Ho! Ho! Ho!* (Capitol, 1967) | Vocal jazz | What Are You Doing New Year’s Eve? |
+| Lou Rawls and Dianne Reeves | *Jazz to the World (various artists)* (Blue Note, 1995) | Vocal jazz | Baby, It’s Cold Outside |
 | Mahalia Jackson | *Silent Night: Songs for Christmas* (Columbia, 1962) | Other | O Little Town of Bethlehem |
 | Mark Shane’s X-Mas Allstars | *What Would Santa Say?* (Nagel-Heyer, 1999) | Swing | Silent Night, Holy Night |
 | Nat King Cole | *The Magic of Christmas* (Capitol, 1960) | Vocal jazz | O Little Town of Bethlehem |
