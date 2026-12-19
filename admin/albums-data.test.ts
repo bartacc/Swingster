@@ -35,7 +35,7 @@ describe('parseRelease', () => {
 const song = (id: string): Song => ({ id, rank: 1, title: id, year: 1950, music: [], lyrics: [], firstRecording: null, facts: [], sources: [], recordings: [] });
 const item = (id: string, performer: string, recorded: string, originalRelease?: string, location?: string) => ({
   song: song(id),
-  recording: { id, spotifyId: id, performer, recorded, originalRelease, location, genre: 'Swing', style: '', danceable: true, sources: [] } as Recording,
+  recording: { id, spotifyId: id, performer, recorded, originalRelease, location, genre: 'Swing', style: '', danceable: true, christmas: false, sources: [] } as Recording,
 });
 
 describe('buildAlbums', () => {

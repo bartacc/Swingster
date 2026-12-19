@@ -17,7 +17,7 @@ const TABS: { view: View; label: string }[] = [
   { view: 'songs', label: 'Songs' },
   { view: 'dist', label: 'Years & genres' },
   { view: 'artists', label: 'Artists' },
-  { view: 'albums', label: state.live ? 'Live albums' : 'Albums' },
+  { view: 'albums', label: [state.live && 'Live', state.xmas && 'Christmas', 'albums'].filter(Boolean).join(' ').replace(/^a/, 'A') },
 ];
 
 const root = document.querySelector<HTMLDivElement>('#admin')!;
@@ -32,6 +32,9 @@ root.innerHTML = `
       <label class="live-switch" title="Count only recordings made in front of an audience, in every tab">
         <input type="checkbox" id="live-only" ${state.live ? 'checked' : ''} /> Live <span class="wide-only">recordings </span>only
       </label>
+      <label class="live-switch" title="Count only Christmas recordings (holiday tunes, and anything recorded for a Christmas album or concert), in every tab">
+        <input type="checkbox" id="christmas-only" ${state.xmas ? 'checked' : ''} /> Christmas <span class="wide-only">recordings </span>only
+      </label>
       <span class="badge">Read-only</span>
     </span>
   </header>
@@ -39,7 +42,7 @@ root.innerHTML = `
     ${TABS.map((t) => `<button type="button" role="tab" id="tab-${t.view}" aria-controls="view-${t.view}" data-view="${t.view}">${t.label}</button>`).join('')}
   </nav>
   ${TABS.map((t) => `<div class="view" role="tabpanel" id="view-${t.view}" aria-labelledby="tab-${t.view}"></div>`).join('')}
-  <footer class="foot">${state.dance ? '<b>Danceable recordings only.</b> ' : ''}${state.live ? '<b>Live recordings only.</b> ' : ''}Counts include only recordings the game can play (matched on Spotify). Band names are grouped under their leader: “Count Basie and His Orchestra” and “Count Basie’s Kansas City Seven” both count for Count Basie.</footer>
+  <footer class="foot">${state.dance ? '<b>Danceable recordings only.</b> ' : ''}${state.live ? '<b>Live recordings only.</b> ' : ''}${state.xmas ? '<b>Christmas recordings only.</b> ' : ''}Counts include only recordings the game can play (matched on Spotify). Band names are grouped under their leader: “Count Basie and His Orchestra” and “Count Basie’s Kansas City Seven” both count for Count Basie.</footer>
 `;
 
 // The switches change every count on every tab, so they reload the page with the new setting in the URL.
@@ -50,6 +53,11 @@ root.querySelector<HTMLInputElement>('#live-only')!.addEventListener('change', (
 });
 root.querySelector<HTMLInputElement>('#dance-only')!.addEventListener('change', (e) => {
   state.dance = (e.target as HTMLInputElement).checked;
+  saveUrl();
+  location.reload();
+});
+root.querySelector<HTMLInputElement>('#christmas-only')!.addEventListener('change', (e) => {
+  state.xmas = (e.target as HTMLInputElement).checked;
   saveUrl();
   location.reload();
 });

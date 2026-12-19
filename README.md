@@ -270,6 +270,16 @@ switch (`?dance=1`) and tags danceable recordings in its lists. TypeScript requi
 can't be added without a decision. The rules, with the examples they were calibrated on, are in
 [`research/danceability.md`](research/danceability.md).
 
+### Christmas recordings
+
+Every recording also has `christmas: true` or `false`. It's `true` for a Christmas or holiday-season tune (carols,
+Santa, snow and New Year's songs such as “Jingle Bells”, “White Christmas” or “Auld Lang Syne”), and for any other tune
+recorded for a Christmas album or concert (Dean Martin's “Baby, It's Cold Outside” on *A Winter Romance*). The
+**Christmas only** switch on the start screen, the last of the switches and marked with a little Santa cap, limits the game to these: 125
+recordings of 22 tunes. The admin dashboard has the same switch (`?xmas=1`) and tags Christmas recordings in its
+lists. Like `danceable`, TypeScript requires the field. The rules, the tune list and the Christmas albums found in
+the catalog are in [`research/christmas.md`](research/christmas.md).
+
 The research behind each tune's first recording is in [`research/`](research/), one file per batch
 (for example [`research/first-recordings-001-020.md`](research/first-recordings-001-020.md)): what each
 source says, where sources disagree, why each pick is labelled "documented" or "earliest known", which

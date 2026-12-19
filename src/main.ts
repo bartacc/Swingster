@@ -537,8 +537,15 @@ function genrePicker(): string {
     </fieldset>`;
 }
 
+/** A little Santa Claus cap, drawn next to the Christmas switch. */
+const SANTA_CAP = `<svg class="switch-icon" viewBox="0 0 32 32" width="22" height="22" aria-hidden="true" focusable="false">
+  <path d="M5 24 C6 13 12 6 20 6 C25 6 28 10 28.5 15 L26 15.5 C25 12 23 11 21 11.5 C17 13 14 18 13 24 Z" fill="#c8262c" />
+  <rect x="3" y="22.5" width="17" height="5" rx="2.5" fill="#fbf8f2" stroke="#d9d2c4" stroke-width="0.8" />
+  <circle cx="27.5" cy="17.5" r="3" fill="#fbf8f2" stroke="#d9d2c4" stroke-width="0.8" />
+</svg>`;
+
 /** The on/off filters under the genre list. Each counts the tunes it would leave, within every other filter. */
-const SWITCHES = [
+const SWITCHES: { id: string; label: string; title: string; icon?: string; has: (r: Recording) => boolean; on: () => boolean; set: (on: boolean) => void }[] = [
   {
     id: 'dance-only',
     label: 'Danceable only',
@@ -546,7 +553,6 @@ const SWITCHES = [
     has: (r: Recording) => r.danceable,
     on: () => session.danceableOnly,
     set: (on: boolean) => session.setDanceableOnly(on),
-    otherFilters: (r: Recording) => session.inLiveFilter(r),
   },
   {
     id: 'live-only',
@@ -555,15 +561,27 @@ const SWITCHES = [
     has: (r: Recording) => r.live === true,
     on: () => session.liveOnly,
     set: (on: boolean) => session.setLiveOnly(on),
-    otherFilters: (r: Recording) => session.inDanceFilter(r),
+  },
+  {
+    id: 'christmas-only',
+    label: 'Christmas only',
+    title: 'Christmas and holiday tunes, and anything recorded for a Christmas album or concert',
+    icon: SANTA_CAP,
+    has: (r: Recording) => r.christmas,
+    on: () => session.christmasOnly,
+    set: (on: boolean) => session.setChristmasOnly(on),
   },
 ];
 
+/** Whether a recording passes every switch that's on. */
+const inSwitches = (r: Recording): boolean => session.inLiveFilter(r) && session.inDanceFilter(r) && session.inChristmasFilter(r);
+
 /** Tunes that have a recording passing a switch and the genre, year and other switches' filters (whether or not the switch is on). */
 function switchTunes(sw: (typeof SWITCHES)[number]): number {
+  const others = SWITCHES.filter((o) => o !== sw && o.on());
   return songs.filter((song) =>
     song.recordings.some(
-      (r) => sw.has(r) && isPlayable(r) && session.isGenreSelected(r.genre) && session.inYearRange(r) && sw.otherFilters(r),
+      (r) => sw.has(r) && isPlayable(r) && session.isGenreSelected(r.genre) && session.inYearRange(r) && others.every((o) => o.has(r)),
     ),
   ).length;
 }
@@ -582,7 +600,7 @@ function switchPicker(): string {
         (sw) => `
       <label class="live-switch" title="${esc(sw.title)}">
         <input type="checkbox" role="switch" id="${sw.id}" ${sw.on() ? 'checked' : ''} />
-        <span class="switch-track" aria-hidden="true"><span class="switch-knob"></span></span>
+        <span class="switch-track" aria-hidden="true"><span class="switch-knob"></span></span>${sw.icon ?? ''}
         <span class="live-label">${esc(sw.label)}</span>
         <span class="genre-count" id="${sw.id.replace('-only', '')}-count"></span>
       </label>`,
@@ -637,13 +655,13 @@ function startScreen(): void {
     document.querySelector('#left')!.textContent = !anyGenre
       ? 'Pick at least one genre.'
       : session.totalCount === 0
-        ? `No recordings match. Widen the years${session.danceableOnly ? ', turn off danceable only' : ''}${session.liveOnly ? ', turn off live only' : ''} or pick more genres.`
+        ? `No recordings match. Widen the years${session.danceableOnly ? ', turn off danceable only' : ''}${session.liveOnly ? ', turn off live only' : ''}${session.christmasOnly ? ', turn off Christmas only' : ''} or pick more genres.`
         : left === 0
           ? `You've heard all ${plural(session.totalCount, 'recording')} that match. Widen your filters or reset the session.`
           : `${plural(left, 'recording')} of ${plural(session.selectedSongCount, 'tune')} left in this session.`;
     // Genre counts follow the year range and the switches, so players see what each genre holds in what they picked.
     const counts = new Map(
-      genreStats((r) => session.inYearRange(r) && session.inLiveFilter(r) && session.inDanceFilter(r)).map((g) => [g.genre, g]),
+      genreStats((r) => session.inYearRange(r) && inSwitches(r)).map((g) => [g.genre, g]),
     );
     for (const box of boxes) {
       const g = counts.get(box.value);
@@ -734,7 +752,7 @@ function startScreen(): void {
 function doneScreen(): void {
   closeWall();
   const filtered =
-    session.liveOnly || session.danceableOnly || session.isYearFiltered || genreStats().some((g) => !session.isGenreSelected(g.genre));
+    session.liveOnly || session.danceableOnly || session.christmasOnly || session.isYearFiltered || genreStats().some((g) => !session.isGenreSelected(g.genre));
   shell(`
     <div class="panel center">
       ${pack(null, true)}

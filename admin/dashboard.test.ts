@@ -180,6 +180,46 @@ describe('danceable recordings only', () => {
   });
 });
 
+describe('Christmas recordings only', () => {
+  it('counts every playable recording until the switch is on', async () => {
+    await load();
+    expect($<HTMLInputElement>('#christmas-only')!.checked).toBe(false);
+    expect(text('.foot')).not.toContain('Christmas recordings only.');
+    expect(text('#tab-albums')).toBe('Albums');
+  });
+
+  it('counts Christmas recordings only on every tab when the URL asks for it', async () => {
+    await load('?xmas=1');
+    expect($<HTMLInputElement>('#christmas-only')!.checked).toBe(true);
+    expect(text('.foot')).toContain('Christmas recordings only.');
+    expect(text('#tab-albums')).toBe('Christmas albums');
+    expect(text('.card')).toBe('1songs with recordingsof the 4 in the catalog');
+    open('#song-list details[data-id="beta"]');
+    const recs = text('#song-list details[data-id="beta"] .recs');
+    expect(recs).toContain('Benny Goodman Trio');
+    expect(recs).toContain('Christmas');
+    expect(recs).not.toContain('Ella Fitzgerald');
+  });
+
+  it('combines with the other switches', async () => {
+    await load('?xmas=1&dance=1&live=1');
+    expect(text('.foot')).toContain('Danceable recordings only. Live recordings only. Christmas recordings only.');
+    expect(text('#tab-albums')).toBe('Live Christmas albums');
+    expect(text('.card')).toBe('0songs with recordingsof the 4 in the catalog');
+  });
+
+  it('reloads with the switch kept in the URL', async () => {
+    const reload = vi.fn();
+    vi.stubGlobal('location', Object.assign(new URL(location.href), { reload }));
+    await load();
+    const box = $<HTMLInputElement>('#christmas-only')!;
+    box.checked = true;
+    box.dispatchEvent(new Event('change'));
+    expect(reload).toHaveBeenCalled();
+    expect(location.search).toContain('xmas=1');
+  });
+});
+
 describe('Songs tab', () => {
   it('sums up the catalog on cards', async () => {
     await load();
@@ -515,7 +555,7 @@ describe('Albums tab', () => {
     recs['beta-ella'].originalRelease = 'Verve (Ella Swings, 1945)';
     recs['beta-goodman'].originalRelease = 'Ella Swings (1945)';
     // A fourth artist on Ella Swings, with no venue; King Oliver's recording names no release.
-    songs[2].recordings.push({ id: 'gamma-hardin', spotifyId: 'sp-gh', performer: 'Lil Hardin', recorded: '1945', originalRelease: 'Ella Swings (1945)', genre: 'Swing', style: 'Swing', danceable: true, sources: [] });
+    songs[2].recordings.push({ id: 'gamma-hardin', spotifyId: 'sp-gh', performer: 'Lil Hardin', recorded: '1945', originalRelease: 'Ella Swings (1945)', genre: 'Swing', style: 'Swing', danceable: true, christmas: false, sources: [] });
     return songs;
   }
   const rows = () => $$('#album-list summary').map((s) => s.textContent!.replace(/\s+/g, ' ').trim());
@@ -544,7 +584,7 @@ describe('Albums tab', () => {
     );
     open('#album-list details[data-key="ella swings"]');
     expect(text('#album-list details[data-key="ella swings"] .detail')).toBe(
-      'Released as Ella Swings (1945) · Verve (Ella Swings, 1945) 1936 Beta Blues With A Rather Long Title · Benny Goodman Trio danceable Swing · Spotify 1945 Gamma Shuffle · Lil Hardin danceable Swing · Spotify 1945 Beta Blues With A Rather Long Title · Ella Fitzgerald with Count Basie and His Orchestra (Joe Williams, vocal) Bebop · Spotify',
+      'Released as Ella Swings (1945) · Verve (Ella Swings, 1945) 1936 Beta Blues With A Rather Long Title · Benny Goodman Trio danceable Christmas Swing · Spotify 1945 Gamma Shuffle · Lil Hardin danceable Swing · Spotify 1945 Beta Blues With A Rather Long Title · Ella Fitzgerald with Count Basie and His Orchestra (Joe Williams, vocal) Bebop · Spotify',
     );
     // Clicks in the list other than "Show all" do nothing.
     click('#album-list .head');
@@ -612,7 +652,7 @@ describe('long lists', () => {
       firstRecording: null,
       facts: [],
       sources: [],
-      recordings: [{ id: `r${i}`, spotifyId: 'x', performer: `Player Number${String.fromCharCode(65 + (i % 26))}${i}`, recorded: '1950', originalRelease: `Album ${i} Sessions`, genre: 'Swing', style: 'Swing', danceable: true, sources: [] }],
+      recordings: [{ id: `r${i}`, spotifyId: 'x', performer: `Player Number${String.fromCharCode(65 + (i % 26))}${i}`, recorded: '1950', originalRelease: `Album ${i} Sessions`, genre: 'Swing', style: 'Swing', danceable: true, christmas: false, sources: [] }],
     }));
   }
 

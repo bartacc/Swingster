@@ -52,6 +52,7 @@ export const songs: Song[] = [
         genre: 'Other',
         style: 'Country pop novelty',
         danceable: false,
+        christmas: true,
         isFirstRecording: true,
         note: 'The record that made the song famous; the Spotify track is the Pinafores version from a Gene Autry Christmas compilation (3:06, matching the 78).',
         sources: [
@@ -66,6 +67,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Pop vocal',
         danceable: true,
+        christmas: true,
         note: 'Decca session with John Scott Trotter. The date comes from a DAHR search snippet (Decca L 5695); the page itself was not read.',
         sources: [
           'https://adp.library.ucsb.edu/index.php/matrix/refer/2000272118',
@@ -81,6 +83,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal pop, swing',
         danceable: true,
+        christmas: true,
         note: 'Year only; from the album A Winter Romance.',
         sources: [
           'https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer_(song)',
@@ -96,6 +99,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal jazz, Christmas',
         danceable: true,
+        christmas: true,
         note: 'Album recorded July 15–16 and August 5, 1960 in New York; the sources do not say which session has this track, so only the year is given.',
         sources: [
           'https://en.wikipedia.org/wiki/Ella_Wishes_You_a_Swinging_Christmas',
@@ -110,6 +114,7 @@ export const songs: Song[] = [
         genre: 'Other',
         style: 'Country pop novelty',
         danceable: false,
+        christmas: true,
         note: 'Autry re-recorded the song for Challenge in the fall of 1957 (year only in the source).',
         sources: [
           'https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer_(song)',
@@ -126,6 +131,7 @@ export const songs: Song[] = [
         genre: 'Swing (modern)',
         style: 'Revival jump/swing from the Southern California band',
         danceable: true,
+        christmas: true,
         sources: ['https://en.wikipedia.org/wiki/Big_Bad_Voodoo_Daddy_discography', 'https://musicbrainz.org/artist/d3118da8-ff3f-4396-9ddd-06168c875d56', 'https://musicbrainz.org/release-group/a4122142-4e53-4d18-afeb-0a62fbf4f3e8'],
       },
       {
@@ -139,6 +145,7 @@ export const songs: Song[] = [
         genre: 'Swing (modern)',
         style: 'Small-group swing, Kansas City / Lindy-hop style (Basie-Jacquet-era repertoire)',
         danceable: true,
+        christmas: true,
         note: '3:01.',
         sources: ['https://musicbrainz.org/release/67019dfa-f6c4-4d1d-9304-6386519e4a5a'],
       },
@@ -183,6 +190,7 @@ export const songs: Song[] = [
         genre: 'Early jazz',
         style: 'Classic blues',
         danceable: true,
+        christmas: false,
         isFirstRecording: true,
         note: 'Match rests on title, credit and length (3:15) of a reissue compilation; no better release turned up in the search.',
         sources: [
@@ -200,6 +208,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal blues with big band',
         danceable: true,
+        christmas: false,
         note: 'Recorded December 30, 1957 and January 20, 1958 (album article does not say which session), so the album’s release year is used. Spotify’s track is on a later compilation (4:55; album article gives 5:00).',
         sources: [
           'https://en.wikipedia.org/wiki/Dinah_Sings_Bessie_Smith',
@@ -216,6 +225,7 @@ export const songs: Song[] = [
         genre: 'Rhythm and blues',
         style: 'R&B vocal with jazz band (Phil Moore orchestra), Bessie Smith repertoire',
         danceable: true,
+        christmas: false,
         note: 'Session 29 Jan 1958 per jazzdisco; 4:45 (other Spotify copies 4:41).',
         sources: ['https://jazzdisco.org/atlantic-records/discography-1958'],
       },
@@ -230,6 +240,7 @@ export const songs: Song[] = [
         genre: 'Modal & post-bop',
         style: 'Post-bop duo',
         danceable: false,
+        christmas: false,
         sources: [
           'https://www.radioswissjazz.ch/en/music-database/title/1280f7f14483f6402eff65ae5a1e63c92638',
         ],
@@ -243,6 +254,7 @@ export const songs: Song[] = [
         genre: 'Other',
         style: 'Folk blues (live)',
         danceable: false,
+        christmas: false,
         live: true,
         note: 'Date from an AllMusic search snippet; the page itself was not read.',
         sources: [
@@ -259,6 +271,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal jazz (live)',
         danceable: true,
+        christmas: false,
         live: true,
         note: 'Concert 1958-07-06, Newport Jazz Festival, Newport, Rhode Island; from Newport \'58 (1959). Spotify track 6:01.',
         sources: ['https://en.wikipedia.org/wiki/Newport_%2758'],
@@ -306,6 +319,7 @@ export const songs: Song[] = [
         genre: 'Early jazz',
         style: 'Piano solo',
         danceable: false,
+        christmas: false,
         isFirstRecording: true,
         note: 'Columbia matrix W142932, issued on Columbia 812-D (DAHR matrix and release pages, seen in search results; IMSLP’s Gershwin recordings list independently gives November 1926). The Spotify track is from a Naxos Gershwin Plays Gershwin compilation (3:17); its match to this session is likely but not proven.',
         sources: [
@@ -325,6 +339,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Voice and piano duo',
         danceable: false,
+        christmas: false,
         note: 'From Ella Sings Gershwin (3:27), recorded 11 and 12 September 1950.',
         sources: ['https://en.wikipedia.org/wiki/Ella_Sings_Gershwin'],
       },
@@ -338,6 +353,7 @@ export const songs: Song[] = [
         genre: 'Early jazz',
         style: 'Theatre organ',
         danceable: false,
+        christmas: false,
         note: 'Solo theatre organ (3:19), from a compilation of early Gershwin recordings. Date from a DAHR matrix snippet (BVE-37033).',
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/800011286'],
       },
@@ -381,6 +397,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'French chanson',
         danceable: true,
+        christmas: false,
         note: 'The French original of the song; Wikipedia gives July 1943, which may be the release month, so it is shown as a release date. Spotify track is from a Trenet best-of (3:12).',
         sources: [
           'https://en.wikipedia.org/wiki/Que_reste-t-il_de_nos_amours_%3F',
@@ -396,6 +413,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'French chanson',
         danceable: true,
+        christmas: false,
         note: 'French original; March 1944 may be the release month. Spotify track is from a chronological 1930–1948 compilation (3:20).',
         sources: [
           'https://en.wikipedia.org/wiki/Que_reste-t-il_de_nos_amours_%3F',
@@ -410,6 +428,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal pop',
         danceable: true,
+        christmas: false,
         note: 'Album year only; Spotify track is from the bonus-track edition (3:45).',
         sources: [
           'https://en.wikipedia.org/wiki/Que_reste-t-il_de_nos_amours_%3F',
@@ -424,6 +443,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Soul-pop vocal with orchestra (Hugo & Luigi production)',
         danceable: true,
+        christmas: false,
         note: 'Album recorded on 23 August, 29 November and 14-16 December 1962; no per-track date, so only the year. Spotify length 2:26.',
         sources: ['https://en.wikipedia.org/wiki/Mr._Soul_(Sam_Cooke_album)'],
       },
@@ -465,6 +485,7 @@ export const songs: Song[] = [
         genre: 'Early jazz',
         style: 'Early jazz',
         danceable: true,
+        christmas: false,
         isFirstRecording: true,
         note: 'Spotify shows several transfers of the Gennett side; this one is on an album titled 1924 (2:34).',
         sources: [
@@ -480,6 +501,7 @@ export const songs: Song[] = [
         genre: 'Early jazz',
         style: 'Early jazz, with Bix Beiderbecke',
         danceable: true,
+        christmas: false,
         note: 'Wikipedia gives only the year; the Spotify title on a chronological series shows 05-09-27.',
         sources: [
           'https://en.wikipedia.org/wiki/Riverboat_Shuffle',
@@ -494,6 +516,7 @@ export const songs: Song[] = [
         genre: 'Early jazz',
         style: 'Dance band',
         danceable: true,
+        christmas: false,
         note: 'Year only; from a Chicago hot bands 1924–1928 compilation.',
         sources: [
           'https://en.wikipedia.org/wiki/Riverboat_Shuffle',
@@ -508,6 +531,7 @@ export const songs: Song[] = [
         genre: 'Early jazz',
         style: 'Dance band',
         danceable: true,
+        christmas: false,
         note: 'Year only; credited on Spotify as Jimmie’s Joys.',
         sources: [
           'https://en.wikipedia.org/wiki/Riverboat_Shuffle',
@@ -522,6 +546,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Swing',
         danceable: true,
+        christmas: false,
         note: 'Year only; from a chronological 1934–1938 volume.',
         sources: [
           'https://en.wikipedia.org/wiki/Riverboat_Shuffle',
@@ -536,6 +561,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Swing big band',
         danceable: true,
+        christmas: false,
         note: 'Year only.',
         sources: [
           'https://en.wikipedia.org/wiki/Riverboat_Shuffle',
@@ -549,6 +575,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Dixieland',
         danceable: true,
+        christmas: false,
         note: 'Year only; from a 1939–1944 chronological album.',
         sources: [
           'https://en.wikipedia.org/wiki/Riverboat_Shuffle',
@@ -564,6 +591,7 @@ export const songs: Song[] = [
         genre: 'Early jazz',
         style: 'Early jazz (live)',
         danceable: true,
+        christmas: false,
         live: true,
         note: 'Concert date from MusicBrainz (crowd-edited); Spotify: Olympia Concert 8 Decémbre 1954 (Live), 309.',
         sources: ['https://musicbrainz.org/recording/ee644afa-357e-4dd1-88d0-bb74fca1c6e1'],
@@ -607,6 +635,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Pop vocal',
         danceable: true,
+        christmas: false,
         isFirstRecording: true,
         note: 'Columbia matrix 79807; the track is labelled recorded 1921 on a compilation. Aileen Stanley’s Victor record has a conflicting 1921-04-21 or 05-16 date, so a tie is possible.',
         sources: [
@@ -622,6 +651,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Pop vocal',
         danceable: true,
+        christmas: false,
         note: 'DAHR sources disagree on the day (April 21 or May 16, 1921), so only the year is given.',
         sources: [
           'https://en.wikipedia.org/wiki/All_by_Myself_(Irving_Berlin_song)',
@@ -636,6 +666,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Dixieland swing',
         danceable: true,
+        christmas: false,
         note: 'From a chronological 1940 volume (2:56).',
         sources: [
           'https://en.wikipedia.org/wiki/All_by_Myself_(Irving_Berlin_song)',
@@ -651,6 +682,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Pop vocal',
         danceable: true,
+        christmas: false,
         sources: [
           'https://en.wikipedia.org/wiki/All_by_Myself_(Irving_Berlin_song)',
         ],
@@ -664,6 +696,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal jazz',
         danceable: true,
+        christmas: false,
         note: 'Year only.',
         sources: [
           'https://en.wikipedia.org/wiki/All_by_Myself_(Irving_Berlin_song)',
@@ -678,6 +711,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal jazz',
         danceable: true,
+        christmas: false,
         note: 'Year only (album year).',
         sources: [
           'https://en.wikipedia.org/wiki/All_by_Myself_(Irving_Berlin_song)',
@@ -693,6 +727,7 @@ export const songs: Song[] = [
         genre: 'Cool jazz',
         style: 'Blues vocal with the Dave Brubeck Quartet',
         danceable: false,
+        christmas: false,
         note: 'Recorded during album sessions January 29-August 4, 1960; no per-track date found (same treatment as existing Brubeck/Rushing entries).',
         sources: ['https://en.wikipedia.org/wiki/Brubeck_and_Rushing'],
       },
@@ -734,6 +769,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Swing vocal',
         danceable: true,
+        christmas: false,
         note: 'Date from a DAHR search snippet (Victor); the page was not read. Spotify track is from a 1938–1939 Jazz Archives volume.',
         sources: [
           'https://adp.library.ucsb.edu/index.php/matrix/refer/200034435',
@@ -748,6 +784,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Swing big band',
         danceable: true,
+        christmas: false,
         note: 'Date from a DAHR search snippet. Match is on title, artists and length (2:49) from a Helen Forrest compilation; less certain than most.',
         sources: [
           'https://adp.library.ucsb.edu/index.php/matrix/refer/200035159',
@@ -763,6 +800,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Swing vocal with big band',
         danceable: true,
+        christmas: false,
         note: 'Take 1 (matrix B23690-1, the take issued on Brunswick 8270), from the Complete Billie Holiday on Columbia set (3:10).',
         sources: ['https://billieholiday.be/song/0271_they_say.html'],
       },
@@ -776,6 +814,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'British dance band',
         danceable: true,
+        christmas: false,
         note: 'From a foxtrot compilation (3:24; several other Geraldo compilations carry the same master).',
         sources: ['https://albowlly.club/78s/they-say.html'],
       },
@@ -818,6 +857,7 @@ export const songs: Song[] = [
         genre: 'Early jazz',
         style: 'Dance band',
         danceable: true,
+        christmas: false,
         note: 'Date from a DAHR search snippet (Victor BVE-32576). Compilation track (2:42); matched on title, artist and length.',
         sources: [
           'https://adp.library.ucsb.edu/index.php/matrix/refer/800006837',
@@ -833,6 +873,7 @@ export const songs: Song[] = [
         genre: 'Early jazz',
         style: 'Early jazz',
         danceable: true,
+        christmas: false,
         note: 'Date from a DAHR search snippet (Brunswick 1130W). Taken from a Complete 1924–6 Sessions album (2:50).',
         sources: [
           'https://adp.library.ucsb.edu/index.php/matrix/refer/2000219940',
@@ -848,6 +889,7 @@ export const songs: Song[] = [
         genre: 'Early jazz',
         style: 'Stride piano',
         danceable: true,
+        christmas: false,
         note: 'From Complete Jazz Series 1944 - 1949; 2:26.',
         sources: [],
       },
@@ -862,6 +904,7 @@ export const songs: Song[] = [
         genre: 'Other',
         style: 'Instrumental guitar pop',
         danceable: false,
+        christmas: false,
         note: 'No session date found; original release 1961. From Honky Tonk Guitar; 1:44.',
         sources: [],
       },
@@ -905,6 +948,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal pop, Christmas',
         danceable: false,
+        christmas: true,
         note: 'The album was recorded July 10–17, 1957; the track’s exact day is not given.',
         sources: [
           'https://en.wikipedia.org/wiki/A_Jolly_Christmas_from_Frank_Sinatra',
@@ -919,6 +963,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal pop with orchestra',
         danceable: false,
+        christmas: true,
         note: 'From the original Merry Christmas album (3:08).',
         sources: ['https://en.wikipedia.org/wiki/Merry_Christmas_(Johnny_Mathis_album)'],
       },
@@ -931,6 +976,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal jazz with orchestra and chorus',
         danceable: false,
+        christmas: true,
         note: 'Sessions of 17 and 18 July 1967 with the Ralph Carmichael orchestra and chorus; 3:20.',
         sources: ['https://en.wikipedia.org/wiki/Ella_Fitzgerald%27s_Christmas'],
       },
@@ -944,6 +990,7 @@ export const songs: Song[] = [
         genre: 'Contemporary jazz',
         style: 'Jazz ensemble with brass quintet',
         danceable: false,
+        christmas: true,
         note: 'Recorded 4 to 9 December 2008 at La Buissonne Studios; 4:52.',
         sources: ['https://en.wikipedia.org/wiki/Carla%27s_Christmas_Carols'],
       },
@@ -985,6 +1032,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Swing big band',
         danceable: true,
+        christmas: false,
         isFirstRecording: true,
         note: 'Match from title and length (2:32) on a Sony compilation; not confirmed against a Columbia discography.',
         sources: [
@@ -1000,6 +1048,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Swing, hi-fi remake',
         danceable: true,
+        christmas: false,
         note: 'Capitol hi-fi remake; year only (Wikipedia, via search snippet).',
         sources: [
           'https://en.wikipedia.org/wiki/Let%27s_Dance_(Benny_Goodman_song)',
@@ -1046,6 +1095,7 @@ export const songs: Song[] = [
         genre: 'Other',
         style: 'Funk, soul',
         danceable: true,
+        christmas: false,
         isFirstRecording: true,
         note: 'Recorded in summer 1972; the source gives no exact day.',
         sources: [
@@ -1062,6 +1112,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal jazz (live)',
         danceable: true,
+        christmas: false,
         live: true,
         note: 'Concert date from MusicBrainz (crowd-edited); Spotify: Live At The Maisonette, 203.',
         sources: ['https://musicbrainz.org/recording/69d60b06-c679-43ad-8a73-7e2c24624f14'],
@@ -1075,6 +1126,7 @@ export const songs: Song[] = [
         genre: 'Other',
         style: 'Other (live)',
         danceable: false,
+        christmas: false,
         live: true,
         note: 'Concert date from MusicBrainz (crowd-edited); Spotify: Natural Wonder, 338.',
         sources: ['https://musicbrainz.org/recording/17169b82-4d44-443c-be01-688ea961c8a3'],
@@ -1118,6 +1170,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Dance band',
         danceable: true,
+        christmas: false,
         isFirstRecording: true,
         note: 'From a chronological volume of Himber’s 1934–1935 recordings (2:30).',
         sources: [
@@ -1133,6 +1186,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal swing',
         danceable: true,
+        christmas: false,
         note: 'From a budget compilation (2:47); matched on title, artists and length.',
         sources: [
           'https://en.wikipedia.org/wiki/Lullaby_of_Broadway_(song)',
@@ -1146,6 +1200,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Dance band',
         danceable: true,
+        christmas: false,
         note: 'Year only.',
         sources: [
           'https://en.wikipedia.org/wiki/Lullaby_of_Broadway_(song)',
@@ -1159,6 +1214,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Dance band',
         danceable: true,
+        christmas: false,
         note: 'Year only.',
         sources: [
           'https://en.wikipedia.org/wiki/Lullaby_of_Broadway_(song)',
@@ -1173,6 +1229,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal pop',
         danceable: true,
+        christmas: false,
         note: 'Spotify offers this as “Version 1” of the take.',
         sources: [
           'https://en.wikipedia.org/wiki/Lullaby_of_Broadway_(song)',
@@ -1188,6 +1245,7 @@ export const songs: Song[] = [
         genre: 'Mainstream jazz',
         style: 'Blues shouter with Buck Clayton’s orchestra',
         danceable: true,
+        christmas: false,
         note: 'Sessions November 6-8, 1956 per DAHR search listings; per-track day and track-to-album assignment (from MusicBrainz) not verified. Spotify length 3:24 matches the LP.',
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000728107', 'https://en.wikipedia.org/wiki/Jimmy_Rushing'],
       },
@@ -1200,6 +1258,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal jazz',
         danceable: true,
+        christmas: false,
         note: 'Album year only.',
         sources: [
           'https://en.wikipedia.org/wiki/Lullaby_of_Broadway_(song)',
@@ -1214,6 +1273,7 @@ export const songs: Song[] = [
         genre: 'Contemporary jazz',
         style: 'Contemporary vocal jazz',
         danceable: false,
+        christmas: false,
         note: 'Year only.',
         sources: [
           'https://en.wikipedia.org/wiki/Lullaby_of_Broadway_(song)',
@@ -1228,6 +1288,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal jazz (live)',
         danceable: true,
+        christmas: false,
         live: true,
         note: 'Concert date from the album’s Wikipedia article; Spotify: In Person!, 192.',
         sources: ['https://musicbrainz.org/recording/7f3e5ba0-2952-4475-84ab-0bc70f711d9e', 'https://en.wikipedia.org/wiki/In_Person!'],
@@ -1270,6 +1331,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal pop',
         danceable: false,
+        christmas: false,
         note: 'Year only.',
         sources: [
           'https://en.wikipedia.org/wiki/What_Kind_of_Fool_Am_I%3F',
@@ -1284,6 +1346,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal pop',
         danceable: false,
+        christmas: false,
         note: 'Album year only.',
         sources: [
           'https://en.wikipedia.org/wiki/What_Kind_of_Fool_Am_I%3F',
@@ -1298,6 +1361,7 @@ export const songs: Song[] = [
         genre: 'Other',
         style: 'Pop',
         danceable: false,
+        christmas: false,
         note: 'Album year only.',
         sources: [
           'https://en.wikipedia.org/wiki/What_Kind_of_Fool_Am_I%3F',
@@ -1312,6 +1376,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal pop',
         danceable: false,
+        christmas: false,
         note: 'Album year only.',
         sources: [
           'https://en.wikipedia.org/wiki/What_Kind_of_Fool_Am_I%3F',
@@ -1328,6 +1393,7 @@ export const songs: Song[] = [
         genre: 'Soul jazz',
         style: 'Organ soul jazz',
         danceable: false,
+        christmas: false,
         sources: ['https://www.jazzdisco.org/jimmy-smith/discography/'],
       },
       {
@@ -1339,6 +1405,7 @@ export const songs: Song[] = [
         genre: 'Latin jazz',
         style: 'Latin jazz',
         danceable: true,
+        christmas: false,
         note: 'Year only.',
         sources: [
           'https://en.wikipedia.org/wiki/What_Kind_of_Fool_Am_I%3F',
@@ -1353,6 +1420,7 @@ export const songs: Song[] = [
         genre: 'Soul jazz',
         style: 'Soul with big band',
         danceable: false,
+        christmas: false,
         note: 'Album year only.',
         sources: [
           'https://en.wikipedia.org/wiki/What_Kind_of_Fool_Am_I%3F',
@@ -1368,6 +1436,7 @@ export const songs: Song[] = [
         genre: 'Modal & post-bop',
         style: 'Solo piano',
         danceable: false,
+        christmas: false,
         sources: [
           'https://en.wikipedia.org/wiki/What_Kind_of_Fool_Am_I%3F',
         ],
@@ -1414,6 +1483,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Swing big band, blues',
         danceable: true,
+        christmas: false,
         isFirstRecording: true,
         note: 'Columbia matrix 31768, issued on Okeh 6564; Don Byas takes the tenor solo. Spotify track is the 2000 remaster on Swinging the Blues (3:17).',
         sources: [
@@ -1432,6 +1502,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Blues shouter with big band',
         danceable: true,
+        christmas: false,
         note: 'Session February 26-27, 1958 (DAHR matrices CO60476-60483); per-track day unverified. Harvard Blues is a different session from the catalog’s Basie 1941. Spotify length 3:10 matches the LP.',
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000728120', 'https://adp.library.ucsb.edu/index.php/matrix/refer/2000728117'],
       },
@@ -1445,6 +1516,7 @@ export const songs: Song[] = [
         genre: 'Mainstream jazz',
         style: 'Mainstream jazz (live)',
         danceable: true,
+        christmas: false,
         live: true,
         note: 'Concert 1987, Village Vanguard, New York; from The Jacquet Files Vol. 4: Big Band Live at the Village Vanguard. Spotify track 5:52.',
         sources: ['https://en.wikipedia.org/wiki/Illinois_Jacquet'],
@@ -1459,6 +1531,7 @@ export const songs: Song[] = [
         genre: 'Mainstream jazz',
         style: 'Mainstream jazz (live)',
         danceable: true,
+        christmas: false,
         live: true,
         note: 'Concert 1987, Village Vanguard, New York; from The Jacquet Files Vol. 3: Big Band Live at the Village Vanguard. Spotify track 5:57.',
         sources: ['https://en.wikipedia.org/wiki/Illinois_Jacquet'],
@@ -1502,6 +1575,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Swing big band',
         danceable: true,
+        christmas: false,
         isFirstRecording: true,
         note: 'From a Decca-era compilation (3:14); matched on title, artist and length.',
         sources: [
@@ -1518,6 +1592,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal jazz',
         danceable: true,
+        christmas: false,
         note: 'The album was recorded between 1956-07-26 and 1957-02-27, so the 1957 release year is given.',
         sources: [
           'https://en.wikipedia.org/wiki/Dream_of_You_(Helen_Merrill_album)',
@@ -1534,6 +1609,7 @@ export const songs: Song[] = [
         genre: 'Swing (modern)',
         style: 'Lindy-hop dance band (vocal), 1930s-40s swing repertoire',
         danceable: true,
+        christmas: false,
         note: '3:17.',
         sources: ['https://musicbrainz.org/release/bec01336-a23e-4473-a0e7-938b272f7bb7'],
       },
@@ -1578,6 +1654,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal pop',
         danceable: true,
+        christmas: false,
         isFirstRecording: true,
         note: 'Recorded in 1963 and released in September 1963; no exact session date found, so the year is the release year.',
         sources: [
@@ -1593,6 +1670,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Big band vocal',
         danceable: true,
+        christmas: false,
         note: 'Year only.',
         sources: [
           'https://en.wikipedia.org/wiki/Wives_and_Lovers',
@@ -1608,6 +1686,7 @@ export const songs: Song[] = [
         genre: 'Soul jazz',
         style: 'Soul jazz with big-band/orchestra arrangements',
         danceable: true,
+        christmas: false,
         note: 'Orchestra personnel: see jazzdisco.org session listing.',
         sources: ['https://www.jazzdisco.org/jimmy-smith/discography/'],
       },
@@ -1621,6 +1700,7 @@ export const songs: Song[] = [
         genre: 'Soul jazz',
         style: 'Soul jazz, post-bop',
         danceable: true,
+        christmas: false,
         note: 'Issued as a bonus track on the CD of Matador, not on the original LP.',
         sources: [
           'https://en.wikipedia.org/wiki/Matador_(Grant_Green_album)',
@@ -1636,6 +1716,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal jazz (live)',
         danceable: true,
+        christmas: false,
         live: true,
         note: 'Concert date from MusicBrainz (crowd-edited); Spotify: The Ella Fitzgerald & Duke Ellington Cote D\'Azur Concerts On Verve, 142.',
         sources: ['https://musicbrainz.org/recording/1c1a1c8b-ed03-453f-86d5-93ebb31bf061'],
@@ -1650,6 +1731,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Swing (live)',
         danceable: true,
+        christmas: false,
         live: true,
         note: 'Concert date from MusicBrainz (crowd-edited); Spotify: Stockholm Concert 1966, 133.',
         sources: ['https://musicbrainz.org/recording/1e5cb386-546e-4bfe-b379-70bd7dd7ed05'],
@@ -1693,6 +1775,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal jazz ballad',
         danceable: false,
+        christmas: false,
         isFirstRecording: true,
         note: 'The album was recorded on May 2, 6 and 8, 1958; the sources do not say which day. Spotify’s track is from the expanded edition (4:29; original album 4:34).',
         sources: [
@@ -1708,6 +1791,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal pop',
         danceable: false,
+        christmas: false,
         note: 'Year only.',
         sources: [
           'https://en.wikipedia.org/wiki/This_Is_All_I_Ask',
@@ -1722,6 +1806,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal pop',
         danceable: false,
+        christmas: false,
         note: 'Album year only.',
         sources: [
           'https://en.wikipedia.org/wiki/This_Is_All_I_Ask',
@@ -1736,6 +1821,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal pop',
         danceable: false,
+        christmas: false,
         note: 'Album year only.',
         sources: [
           'https://en.wikipedia.org/wiki/This_Is_All_I_Ask',
@@ -1750,6 +1836,7 @@ export const songs: Song[] = [
         genre: 'Contemporary jazz',
         style: 'CTI/Kudu-style crossover with strings and electric bass',
         danceable: false,
+        christmas: false,
         note: 'Date from Wikipedia album page (recording dates: September 21 & 28 and October 10, 1972); exact track session not confirmed. Spotify length 3:42.',
         sources: ['https://en.wikipedia.org/wiki/We_Got_a_Good_Thing_Going'],
       },
@@ -1762,6 +1849,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal pop',
         danceable: false,
+        christmas: false,
         note: 'Album year only.',
         sources: [
           'https://en.wikipedia.org/wiki/This_Is_All_I_Ask',
@@ -1776,6 +1864,7 @@ export const songs: Song[] = [
         genre: 'Contemporary jazz',
         style: 'Contemporary jazz',
         danceable: false,
+        christmas: false,
         note: 'Year only.',
         sources: [
           'https://en.wikipedia.org/wiki/This_Is_All_I_Ask',
@@ -1791,6 +1880,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal jazz (live)',
         danceable: false,
+        christmas: false,
         live: true,
         note: 'Concert date from MusicBrainz (crowd-edited); Spotify: New York, 229.',
         sources: ['https://musicbrainz.org/recording/5c82c132-b743-493a-b86c-7a330c8f25e8'],
@@ -1836,6 +1926,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Swing big band',
         danceable: true,
+        christmas: false,
         isFirstRecording: true,
         note: 'From The Complete Decca Recordings (3:04).',
         sources: [
@@ -1852,6 +1943,7 @@ export const songs: Song[] = [
         genre: 'Mainstream jazz',
         style: 'Jam session, Pablo',
         danceable: true,
+        christmas: false,
         note: 'Year only in the source; about 11 minutes long.',
         sources: [
           'https://en.wikipedia.org/wiki/Basie_Jam_2',
@@ -1868,6 +1960,7 @@ export const songs: Song[] = [
         genre: 'Swing (modern)',
         style: 'Small-group swing, Kansas City / Lindy-hop style (Basie-Jacquet-era repertoire)',
         danceable: true,
+        christmas: false,
         note: '3:08.',
         sources: ['https://musicbrainz.org/release/dcc62d0f-f8b2-4abc-93d7-816f2435b4f8'],
       },
@@ -1911,6 +2004,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Dance band',
         danceable: true,
+        christmas: false,
         isFirstRecording: true,
         note: 'Spotify track is on a budget compilation (3:01) and credits Lew Sherwood; matched on title, artist and length.',
         sources: [
@@ -1926,6 +2020,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal jazz',
         danceable: true,
+        christmas: false,
         note: 'Year only.',
         sources: [
           'https://en.wikipedia.org/wiki/I_Won%27t_Dance',
@@ -1940,6 +2035,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal jazz, swing',
         danceable: true,
+        christmas: false,
         note: 'Year only; from the expanded edition.',
         sources: [
           'https://en.wikipedia.org/wiki/I_Won%27t_Dance',
@@ -1954,6 +2050,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal jazz',
         danceable: true,
+        christmas: false,
         note: 'Album year only.',
         sources: [
           'https://en.wikipedia.org/wiki/I_Won%27t_Dance',
@@ -1968,6 +2065,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal pop',
         danceable: true,
+        christmas: false,
         note: 'Album year only.',
         sources: [
           'https://en.wikipedia.org/wiki/I_Won%27t_Dance',
@@ -1982,6 +2080,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal jazz',
         danceable: true,
+        christmas: false,
         note: 'Album year per Wikipedia; Spotify lists the album with a 1962 date.',
         sources: [
           'https://en.wikipedia.org/wiki/I_Won%27t_Dance',
@@ -1996,6 +2095,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Big band vocal',
         danceable: true,
+        christmas: false,
         note: 'Album year only.',
         sources: [
           'https://en.wikipedia.org/wiki/I_Won%27t_Dance',
@@ -2010,6 +2110,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal jazz',
         danceable: true,
+        christmas: false,
         note: 'Album year only.',
         sources: [
           'https://en.wikipedia.org/wiki/I_Won%27t_Dance',
@@ -2053,6 +2154,7 @@ export const songs: Song[] = [
         genre: 'Swing',
         style: 'Dance band',
         danceable: true,
+        christmas: false,
         isFirstRecording: true,
         note: 'Spotify track dated 1946 (3:01), not the later Mercury remake; the match to the Majestic record is likely but not proven.',
         sources: [
@@ -2068,6 +2170,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal pop',
         danceable: true,
+        christmas: false,
         note: 'Year only. Compilation track (3:09); less certain than most.',
         sources: [
           'https://en.wikipedia.org/wiki/To_Each_His_Own_(Jay_Livingston_and_Ray_Evans_song)',
@@ -2082,6 +2185,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal group',
         danceable: true,
+        christmas: false,
         note: 'Year only. Selected Favorites compilation (3:04); less certain than most.',
         sources: [
           'https://en.wikipedia.org/wiki/To_Each_His_Own_(Jay_Livingston_and_Ray_Evans_song)',
@@ -2096,6 +2200,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal group',
         danceable: true,
+        christmas: false,
         note: 'Year only. Anthology compilation (3:10); less certain than most.',
         sources: [
           'https://en.wikipedia.org/wiki/To_Each_His_Own_(Jay_Livingston_and_Ray_Evans_song)',
@@ -2110,6 +2215,7 @@ export const songs: Song[] = [
         genre: 'Vocal jazz',
         style: 'Vocal jazz',
         danceable: true,
+        christmas: false,
         note: 'Album year only.',
         sources: [
           'https://en.wikipedia.org/wiki/To_Each_His_Own_(Jay_Livingston_and_Ray_Evans_song)',

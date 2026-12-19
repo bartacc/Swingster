@@ -8,6 +8,7 @@ const rec = (r: Partial<Recording> & Pick<Recording, 'id' | 'performer' | 'recor
   spotifyId: `sp-${r.id}`,
   style: r.genre,
   danceable: true,
+  christmas: false,
   sources: ['https://www.jazzstandards.com/x.htm'],
   ...r,
 });
@@ -64,7 +65,7 @@ export function fixtureSongs(): Song[] {
           danceable: false,
           dateIsRelease: true,
         }),
-        rec({ id: 'beta-goodman', performer: 'Benny Goodman Trio', personnel: 'Teddy Wilson, piano; Gene Krupa, drums', recorded: '1936', genre: 'Swing' }),
+        rec({ id: 'beta-goodman', performer: 'Benny Goodman Trio', personnel: 'Teddy Wilson, piano; Gene Krupa, drums', recorded: '1936', genre: 'Swing', christmas: true }),
       ],
     },
     {

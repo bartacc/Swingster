@@ -268,6 +268,26 @@ describe('Session', () => {
     expect(s.totalCount).toBe(5);
   });
 
+  it('plays Christmas recordings only when asked, and remembers it across sessions', () => {
+    const s = new Session();
+    expect(s.christmasOnly).toBe(false);
+    s.setChristmasOnly(true);
+    expect(s.matches(recording('beta-goodman'))).toBe(true);
+    expect(s.matches(recording('beta-ella'))).toBe(false);
+    expect(s.inChristmasFilter(recording('alpha-basie'))).toBe(false);
+    expect(s.totalCount).toBe(1);
+    expect(localStorage.getItem('swingster.christmasOnly')).toBe('1');
+    expect(new Session().christmasOnly).toBe(true);
+    // With the live switch too: the only Christmas recording is a studio one.
+    s.setLiveOnly(true);
+    expect(s.totalCount).toBe(0);
+    s.setLiveOnly(false);
+    s.setChristmasOnly(false);
+    expect(localStorage.getItem('swingster.christmasOnly')).toBeNull();
+    expect(new Session().christmasOnly).toBe(false);
+    expect(s.totalCount).toBe(5);
+  });
+
   it('never matches an unplayable recording', () => {
     expect(new Session().matches(recording('alpha-unmatched'))).toBe(false);
   });

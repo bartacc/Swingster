@@ -59,6 +59,12 @@ export interface Recording {
    * doesn't matter. Every recording says yes or no; research/danceability.md has the rules for deciding.
    */
   danceable: boolean;
+  /**
+   * Whether it's a Christmas recording: a Christmas or holiday-season tune (carols, Santa and snow songs, New Year's
+   * songs), or any tune recorded for a Christmas album or concert. Every recording says yes or no;
+   * research/christmas.md has the rules for deciding.
+   */
+  christmas: boolean;
   note?: string;
   /** Where the recording date/details come from. */
   sources: string[];
@@ -189,6 +195,8 @@ const YEAR_RANGE_KEY = 'swingster.yearRange';
 const LIVE_ONLY_KEY = 'swingster.liveOnly';
 /** "1" when the player wants danceable recordings only. */
 const DANCEABLE_ONLY_KEY = 'swingster.danceableOnly';
+/** "1" when the player wants Christmas recordings only. */
+const CHRISTMAS_ONLY_KEY = 'swingster.christmasOnly';
 
 const DAY = 24 * 60 * 60 * 1000;
 
@@ -281,6 +289,7 @@ export class Session {
   private yearRange: StoredYearRange;
   private live: boolean;
   private dance: boolean;
+  private xmas: boolean;
   private cache: Filtered | null = null;
 
   constructor() {
@@ -291,6 +300,7 @@ export class Session {
     this.yearRange = readYearRange();
     this.live = readFlag(LIVE_ONLY_KEY);
     this.dance = readFlag(DANCEABLE_ONLY_KEY);
+    this.xmas = readFlag(CHRISTMAS_ONLY_KEY);
   }
 
   private persist(): void {
@@ -305,7 +315,7 @@ export class Session {
    * and the counts and every weight of the picker follow it.
    */
   matches(r: Recording): boolean {
-    return isPlayable(r) && !this.excluded.has(r.genre) && this.inYearRange(r) && this.inLiveFilter(r) && this.inDanceFilter(r);
+    return isPlayable(r) && !this.excluded.has(r.genre) && this.inYearRange(r) && this.inLiveFilter(r) && this.inDanceFilter(r) && this.inChristmasFilter(r);
   }
 
   /** Whether a recording passes the live-only switch (every recording does while it's off). */
@@ -336,6 +346,20 @@ export class Session {
     this.changeFilters(() => (this.dance = on));
   }
 
+  /** Whether a recording passes the Christmas-only switch (every recording does while it's off). */
+  inChristmasFilter(r: Recording): boolean {
+    return !this.xmas || r.christmas;
+  }
+
+  /** Whether the game plays Christmas recordings only. */
+  get christmasOnly(): boolean {
+    return this.xmas;
+  }
+
+  setChristmasOnly(on: boolean): void {
+    this.changeFilters(() => (this.xmas = on));
+  }
+
   /** Whether a recording was made within the selected years (ignores the genre filter). */
   inYearRange(r: Recording): boolean {
     const y = recordingYear(r);
@@ -354,6 +378,8 @@ export class Session {
       else localStorage.removeItem(LIVE_ONLY_KEY);
       if (this.dance) localStorage.setItem(DANCEABLE_ONLY_KEY, '1');
       else localStorage.removeItem(DANCEABLE_ONLY_KEY);
+      if (this.xmas) localStorage.setItem(CHRISTMAS_ONLY_KEY, '1');
+      else localStorage.removeItem(CHRISTMAS_ONLY_KEY);
     } catch {
       /* ignore */
     }

@@ -34,6 +34,7 @@ describe('dashboard state', () => {
       showAllAlbums: false,
       live: false,
       dance: false,
+      xmas: false,
     });
   });
 
