@@ -547,15 +547,6 @@ const SANTA_CAP = `<svg class="switch-icon" viewBox="0 0 32 32" width="22" heigh
 /** The on/off filters under the genre list. Each counts the tunes it would leave, within every other filter. */
 const SWITCHES: { id: string; label: string; title: string; icon?: string; has: (r: Recording) => boolean; on: () => boolean; set: (on: boolean) => void }[] = [
   {
-    id: 'christmas-only',
-    label: 'Christmas only',
-    title: 'Christmas and holiday tunes, and anything recorded for a Christmas album or concert',
-    icon: SANTA_CAP,
-    has: (r: Recording) => r.christmas,
-    on: () => session.christmasOnly,
-    set: (on: boolean) => session.setChristmasOnly(on),
-  },
-  {
     id: 'dance-only',
     label: 'Danceable only',
     title: 'Tunes with a steady rhythm section that swing and blues dancers can dance to',
@@ -570,6 +561,15 @@ const SWITCHES: { id: string; label: string; title: string; icon?: string; has: 
     has: (r: Recording) => r.live === true,
     on: () => session.liveOnly,
     set: (on: boolean) => session.setLiveOnly(on),
+  },
+  {
+    id: 'christmas-only',
+    label: 'Christmas only',
+    title: 'Christmas and holiday tunes, and anything recorded for a Christmas album or concert',
+    icon: SANTA_CAP,
+    has: (r: Recording) => r.christmas,
+    on: () => session.christmasOnly,
+    set: (on: boolean) => session.setChristmasOnly(on),
   },
 ];
 
@@ -655,7 +655,7 @@ function startScreen(): void {
     document.querySelector('#left')!.textContent = !anyGenre
       ? 'Pick at least one genre.'
       : session.totalCount === 0
-        ? `No recordings match. Widen the years${session.christmasOnly ? ', turn off Christmas only' : ''}${session.danceableOnly ? ', turn off danceable only' : ''}${session.liveOnly ? ', turn off live only' : ''} or pick more genres.`
+        ? `No recordings match. Widen the years${session.danceableOnly ? ', turn off danceable only' : ''}${session.liveOnly ? ', turn off live only' : ''}${session.christmasOnly ? ', turn off Christmas only' : ''} or pick more genres.`
         : left === 0
           ? `You've heard all ${plural(session.totalCount, 'recording')} that match. Widen your filters or reset the session.`
           : `${plural(left, 'recording')} of ${plural(session.selectedSongCount, 'tune')} left in this session.`;

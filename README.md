@@ -275,7 +275,7 @@ can't be added without a decision. The rules, with the examples they were calibr
 Every recording also has `christmas: true` or `false`. It's `true` for a Christmas or holiday-season tune (carols,
 Santa, snow and New Year's songs such as “Jingle Bells”, “White Christmas” or “Auld Lang Syne”), and for any other tune
 recorded for a Christmas album or concert (Dean Martin's “Baby, It's Cold Outside” on *A Winter Romance*). The
-**Christmas only** switch on the start screen, marked with a little Santa cap, limits the game to these: 125
+**Christmas only** switch on the start screen, the last of the switches and marked with a little Santa cap, limits the game to these: 125
 recordings of 22 tunes. The admin dashboard has the same switch (`?xmas=1`) and tags Christmas recordings in its
 lists. Like `danceable`, TypeScript requires the field. The rules, the tune list and the Christmas albums found in
 the catalog are in [`research/christmas.md`](research/christmas.md).

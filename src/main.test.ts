@@ -494,7 +494,7 @@ describe('start screen', () => {
     live.dispatchEvent(new Event('change'));
     expect(text('#christmas-count')).toBe('0 tunes');
     expect(xmas.closest('.live-switch')!.classList.contains('empty')).toBe(true);
-    expect(text('#left')).toBe('No recordings match. Widen the years, turn off Christmas only, turn off live only or pick more genres.');
+    expect(text('#left')).toBe('No recordings match. Widen the years, turn off live only, turn off Christmas only or pick more genres.');
   });
 
   it('switches genres on and off, and remembers them', async () => {

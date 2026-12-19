@@ -203,7 +203,7 @@ describe('Christmas recordings only', () => {
 
   it('combines with the other switches', async () => {
     await load('?xmas=1&dance=1&live=1');
-    expect(text('.foot')).toContain('Christmas recordings only. Danceable recordings only. Live recordings only.');
+    expect(text('.foot')).toContain('Danceable recordings only. Live recordings only. Christmas recordings only.');
     expect(text('#tab-albums')).toBe('Live Christmas albums');
     expect(text('.card')).toBe('0songs with recordingsof the 4 in the catalog');
   });
