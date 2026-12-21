@@ -1397,7 +1397,7 @@ export const songs: Song[] = [
         originalRelease: 'Columbia single (1960)',
         genre: 'Vocal jazz',
         style: 'Pop vocal',
-        danceable: true,
+        danceable: false,
         christmas: false,
         note: 'Recorded 6 November 1959 per Wikipedia; here on The Essential Johnny Mathis (3:47).',
         sources: ['https://en.wikipedia.org/wiki/Maria_(West_Side_Story_song)'],

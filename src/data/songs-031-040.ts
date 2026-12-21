@@ -1402,7 +1402,7 @@ export const songs: Song[] = [
         originalRelease: 'Prestige P-7862',
         genre: 'Soul jazz',
         style: 'Soul jazz tenor ballad/groove',
-        danceable: true,
+        danceable: false,
         christmas: false,
         note: 'jazzdisco session date; originalRelease from its listing. Spotify: Gentle Jug, Volume 3 (2000), 5:58.',
         sources: ['https://www.jazzdisco.org/gene-ammons/discography/'],

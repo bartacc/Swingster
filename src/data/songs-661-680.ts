@@ -339,7 +339,7 @@ export const songs: Song[] = [
         recorded: '1949-08-28',
         genre: 'Vocal jazz',
         style: 'Vocal jazz with orchestra',
-        danceable: true,
+        danceable: false,
         christmas: false,
         note: 'The date comes from a single discography listing, so it is flagged as a snippet.',
         sources: ['https://copaceticcomics.com/artists/Mel'],

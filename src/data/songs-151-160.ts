@@ -1657,7 +1657,7 @@ export const songs: Song[] = [
         recorded: '1986-09-25',
         genre: 'Mainstream jazz',
         style: 'Neo-bop',
-        danceable: true,
+        danceable: false,
         christmas: false,
         sources: [CJS('the-song-is-you')],
       },

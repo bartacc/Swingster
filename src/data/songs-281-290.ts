@@ -672,7 +672,7 @@ export const songs: Song[] = [
         originalRelease: 'Victor 20380 (78)',
         genre: 'Vocal jazz',
         style: 'Vocal quartet with piano',
-        danceable: true,
+        danceable: false,
         christmas: false,
         isFirstRecording: true,
         note: 'Issued under the title “I know, that you know”; taken from a Revelers hits compilation.',
