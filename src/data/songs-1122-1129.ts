@@ -709,7 +709,7 @@ export const songs: Song[] = [
         originalRelease: 'Groove (45), Nov 1956',
         genre: 'Rhythm and blues',
         style: 'R&B duet',
-        danceable: true,
+        danceable: false,
         christmas: false,
         isFirstRecording: true,
         note: 'Recorded in New York, 17 October 1956. 2:54.',

@@ -1080,7 +1080,7 @@ export const songs: Song[] = [
         originalRelease: 'Columbia (78), 1925',
         genre: 'Other',
         style: 'Vaudeville Charleston novelty vocal',
-        danceable: true,
+        danceable: false,
         christmas: false,
         isFirstRecording: true,
         note: 'From The Columbia Years: 1922-1940; 2:51.',

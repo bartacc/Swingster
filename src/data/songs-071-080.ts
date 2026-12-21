@@ -1769,7 +1769,7 @@ export const songs: Song[] = [
         originalRelease: 'Moodsville MVLP 18',
         genre: 'Soul jazz',
         style: 'Soul jazz tenor ballad/groove',
-        danceable: true,
+        danceable: false,
         christmas: false,
         note: 'jazzdisco session date; originalRelease from its listing. Spotify: Three Little Words (1961), 3:52.',
         sources: ['https://www.jazzdisco.org/gene-ammons/discography/'],

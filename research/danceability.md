@@ -71,6 +71,112 @@ A second round looked at hard bop and mainstream jazz:
 The project owner also noted that **most bebop and instrumental cool jazz is not good for dancing**. Only big
 bands and medium blues or riff tunes in those genres count.
 
+A third round (December 21, 2026) followed a game night where many tunes weren't danceable. The project owner listened to 83
+recordings marked danceable and voted on each: 51 yes, 13 no, 19 unsure.
+
+**No:**
+
+- *Poor Butterfly*, Victor Military Band (1916)
+- *Together*, Nick Lucas (1927)
+- *They Can’t Take That Away from Me*, Fred Astaire with Johnny Green and His Orchestra (1937)
+- *Willow Weep for Me*, Jimmy Smith Trio (1956)
+- *A Taste of Honey*, Stanley Turrentine (Oliver Nelson, arranger) (1965)
+- *Walkin’*, Miles Davis Quintet (1964)
+- *Take the "A" Train*, Joe Henderson (1991)
+- *My Shining Hour*, Bill Charlap Trio (2003)
+- *Autumn Leaves (Les Feuilles Mortes)*, Wynton Marsalis Quartet (1986)
+- *I’ve Got a Crush on You*, Frank Sinatra with Count Basie & His Orchestra (1966)
+- *Long Ago (and Far Away)*, Perry Como (1944)
+- *I Got It Bad (and That Ain’t Good)*, Shirley Horn (1987)
+- *Everything Must Change*, Billy Paul (1974)
+
+**Unsure (now marked not danceable, one recording at a time; similar recordings were left alone):**
+
+- *Tain’t Nobody’s Business If I Do*, Bessie Smith (Clarence Williams, piano) (1923)
+- *I Only Have Eyes for You*, Eddy Duchin and His Orchestra (1934)
+- *Gone with the Wind*, Art Tatum (1937)
+- *What Are You Doing New Year’s Eve?*, Big Bad Voodoo Daddy (2013)
+- *Cottage for Sale*, Tab Smith and His Orchestra (1952)
+- *Love Is Strange*, Mickey and Sylvia (1956)
+- *Now’s the Time*, Charlie Parker (1953)
+- *Speak Low*, Cal Tjader (1980)
+- *Begin the Beguine*, Xavier Cugat and His Waldorf-Astoria Orchestra (1935)
+- *Blues in the Closet*, Tal Farlow (1954)
+- *Oleo*, Wynton Kelly Trio (1966)
+- *You Better Go Now*, Gene Ammons Quintet (1962)
+- *Secret Love*, Jimmy McGriff (1971)
+- *Perdido*, Oliver Nelson, King Curtis and Jimmy Forrest (1960)
+- *C Jam Blues*, Jimmy Smith Quintet + (1989)
+- *Oh You Crazy Moon*, Tony Bennett (1964)
+- *Yesterdays*, Billie Holiday (1956)
+- *The Best Is Yet to Come*, Stacey Kent (2003)
+- *If You Knew Susie*, Eddie Cantor (1925)
+
+**Yes:**
+
+- *Fidgety Feet*, Original Dixieland Jass Band (1918)
+- *Nagasaki*, Ipana Troubadours (Sam Lanin, director; Irving Kaufman, vocal) (1928)
+- *Margie*, Louis Armstrong and His All-Stars (1954)
+- *The Nearness of You*, Glenn Miller and His Orchestra (1940)
+- *Body and Soul*, Benny Goodman Trio (1935)
+- *Tiger Rag*, Duke Ellington & His Orchestra (1973)
+- *Solitude*, Le Dancing Pepa Swing Band (2017)
+- *Diga Diga Doo*, Hot Club of Cowtown (2003)
+- *Jump, Jive an' Wail*, The Brian Setzer Orchestra (1998)
+- *Sentimental Journey*, Louis Prima, Keely Smith, Sam Butera and The Witnesses (1957)
+- *See See Rider*, Wee Bea Booze (1942)
+- *Tiger Rag*, Louis Prima, Sam Butera and The Witnesses (1958)
+- *Let the Good Times Roll*, B.B. King (1999)
+- *Harlem Nocturne*, Sam “The Man” Taylor and His Orchestra (1955)
+- *Sheik of Araby*, Earl Bostic and His Orchestra (1952)
+- *Since I Fell for You*, Dinah Washington (1961)
+- *Five Long Years*, Eddie Boyd (1952)
+- *Ain't That a Shame*, Fats Domino (1955)
+- *Blue ’N’ Boogie*, Dizzy Gillespie Sextet (1945)
+- *Our Delight*, Dizzy Gillespie and His Orchestra (1946)
+- *Serenade in Blue*, Billy Eckstine and His Orchestra (1947)
+- *Afro Blue*, Cal Tjader Sextet with Mongo Santamaría (1959)
+- *Mambo Inn*, Count Basie and His Orchestra (1956)
+- *Take the "A" Train*, The Dave Brubeck Quartet (1954)
+- *Bags’ Groove*, Modern Jazz Quartet with Sonny Rollins (1958)
+- *Jive at Five*, Bud Shank Quartet (1956)
+- *Straight No Chaser*, Cannonball Adderley (1959)
+- *Speak Low*, Sonny Clark (1957)
+- *Blue Moon*, Lou Donaldson with The Three Sounds (1959)
+- *Daahoud*, Ray Bryant Trio (1957)
+- *Willow Weep for Me*, Dexter Gordon (1963)
+- *All of You*, Shirley Scott Trio (1958)
+- *Don’t Get Around Much Anymore*, Eddie “Lockjaw” Davis featuring Shirley Scott (1958)
+- *Things Ain’t What They Used to Be*, Charles Mingus (1959)
+- *Let’s Call the Whole Thing Off*, Oscar Peterson Trio (1959)
+- *Stranger in Paradise*, Mose Allison (1958)
+- *It’s You or No One*, Ahmad Jamal Trio (1958)
+- *Out of Nowhere*, Zoot Sims and Eddie “Lockjaw” Davis with the Oscar Peterson Trio (The Tenor Giants) (1975)
+- *Take the "A" Train*, Johnny Hodges and the Ellington All-Stars (1956)
+- *Weary Blues*, Illinois Jacquet and His Orchestra (1951)
+- *Isn’t She Lovely*, Sonny Rollins (1977)
+- *Run Joe*, The Dirty Dozen Brass Band (1999)
+- *You Do Something to Me*, Ella Fitzgerald (Buddy Bregman, arranger) (1956)
+- *Mack the Knife*, Ella Fitzgerald (1961)
+- *On the Sunny Side of the Street*, Frank Sinatra (1961)
+- *Airegin*, Lambert, Hendricks & Ross (1959)
+- *Hound Dog*, Elvis Presley (1956)
+- *Route 66*, The Rolling Stones (1964)
+- *Walk on By*, Dionne Warwick (1963)
+- *Nobody Knows You When You’re Down and Out*, Eric Clapton (1992)
+- *Choo Choo Ch'Boogie*, Asleep at the Wheel (1974)
+
+What changed because of the votes:
+
+- **Slow vocal ballads, crooners and torch songs are out**, also with a big band or a steady trio behind the singer.
+- **Voice with a single instrument is out**, and so are solo guitar and piano or guitar duos. Blues, stride and boogie stay.
+- **1930s film-star vocals and 1910s military bands are out.** Early New Orleans jazz and 1920s hot dance bands stay.
+- **Modern small groups are out** (post-bop, neo-bop, contemporary trios), as are waltzes.
+- **Slow ballads by soul-jazz organ and tenor groups are out.** Slow blues and medium swing stay.
+- **1960s pop covers with a straight beat and soul or gospel ballads are out.** Rock and roll and R&B stay.
+
+These calls were made from the catalog's data and knowledge of the recordings, not by listening to each one.
+
 ## How to decide, in order
 
 Take the first rule that applies.
@@ -99,7 +205,8 @@ Take the first rule that applies.
 7. **Modern genres** (everything else): no for ballads (a tune almost always played slow, such as *Body and Soul*,
    *’Round Midnight*, *Lush Life* or *Misty*, or a style saying "ballad" or "torch"), recordings with strings, and
    duos. Otherwise by genre:
-   - **Soul jazz, Mainstream jazz**: yes. Their rhythm sections play steady time and grooves.
+   - **Soul jazz, Mainstream jazz**: yes. Their rhythm sections play steady time and grooves. No for slow ballads,
+     1960s pop covers with a straight beat, and modern (roughly 1985 on) post-bop-leaning small groups.
    - **Hard bop**: yes for relaxed, medium swing over a walking bass with drums that stay in the background
      (Miles Davis 1955–62, Red Garland, Lou Donaldson, Dexter Gordon, Kenny Burrell, Wes Montgomery, Horace
      Silver), and for blues or groove tunes (*Moanin’*, *Walkin’*, *Work Song*, *The Preacher*). No when the
@@ -108,14 +215,15 @@ Take the first rule that applies.
      Booker Ervin, Joe Henderson, Elvin Jones, Mingus, Monk's quartets, Miles Davis from 1963 and Art Blakey from
      1961. Also no for tunes hard-bop groups play with Latin-vamp sections (*Night in Tunisia*, *Love for
      Sale*, *Caravan*, *On Green Dolphin Street*, *Con Alma*, *Poinciana*, *Bésame Mucho*, *Cherokee*).
-   - **Vocal jazz**: yes with a swinging band, big band, trio or combo. No for cool or chamber vocals and cabaret.
+   - **Vocal jazz**: yes with a swinging band, big band, trio or combo. No for cool or chamber vocals, cabaret,
+     crooners, and slow ballads or torch songs whatever the band.
    - **Bebop**: no, *except* big bands and medium blues or riff tunes (*Now's the Time*, *Billie's Bounce*,
      *Blue Monk*, *Straight, No Chaser*, *Bags' Groove*, *Au Privave*, *Cheryl*…).
    - **Cool jazz**: no, *except* big bands and blues or riff tunes played by an instrumental group (not vocal,
      chamber or orchestral).
-   - **Modal & post-bop**: no, except on the same blues or groove tunes.
-   - **Contemporary jazz**: yes for organ groups, big bands, neo-traditional, New Orleans, hard bop, blues, soul and
-     funk. No for fusion, piano trios and the rest.
+   - **Modal & post-bop**: no, except big bands and Mingus on the same blues or groove tunes.
+   - **Contemporary jazz**: yes for organ groups, big bands, New Orleans, blues, soul and funk. No for fusion,
+     neo-traditional and hard-bop small groups, piano trios and the rest.
    - **Latin jazz**: decided before rules 3 and 7, because the Latin percussion keeps a strong pulse. Yes,
      ballads and 6/8 grooves (*Afro Blue*) included: Afro-Cuban, mambo, Cal Tjader's vibes groups, Latin big
      bands. No for bossa nova, samba and Brazilian-flavoured pieces, solo, duos and strings. The owner's rule:
@@ -128,7 +236,7 @@ not laws.
 
 ## In the catalog (December 2026)
 
-6,443 of 10,108 recordings are danceable. The first pass applied the rules above from each recording's genre,
+6,168 of 10,247 recordings are danceable, after the third round took the label off 376. The first pass applied the rules above from each recording's genre,
 style, personnel, notes and tune, then the owner's two rounds of calibration examples were checked against it. The admin
 dashboard tags every danceable recording in its Songs and Albums lists, so mistakes are easy to find and fix
 by hand.
