@@ -195,6 +195,8 @@ const YEAR_RANGE_KEY = 'swingster.yearRange';
 const LIVE_ONLY_KEY = 'swingster.liveOnly';
 /** "1" when the player wants danceable recordings only. */
 const DANCEABLE_ONLY_KEY = 'swingster.danceableOnly';
+/** Recordings the player marked as not danceable (ids, oldest first): Danceable only skips them in this browser. */
+const NOT_DANCEABLE_KEY = 'swingster.notDanceable';
 /** "1" when the player wants Christmas recordings only. */
 const CHRISTMAS_ONLY_KEY = 'swingster.christmasOnly';
 
@@ -289,6 +291,7 @@ export class Session {
   private yearRange: StoredYearRange;
   private live: boolean;
   private dance: boolean;
+  private flops: Set<string>;
   private xmas: boolean;
   private cache: Filtered | null = null;
 
@@ -300,6 +303,8 @@ export class Session {
     this.yearRange = readYearRange();
     this.live = readFlag(LIVE_ONLY_KEY);
     this.dance = readFlag(DANCEABLE_ONLY_KEY);
+    // Marks the catalog has caught up with (or whose recording is gone) are dropped.
+    this.flops = new Set(readJson(() => localStorage, NOT_DANCEABLE_KEY).filter((id) => pickIndex().get(id)?.recording.danceable));
     this.xmas = readFlag(CHRISTMAS_ONLY_KEY);
   }
 
@@ -332,9 +337,27 @@ export class Session {
     this.changeFilters(() => (this.live = on));
   }
 
-  /** Whether a recording passes the danceable-only switch (every recording does while it's off). */
+  /**
+   * Whether a recording passes the danceable-only switch (every recording does while it's off). One marked not
+   * danceable after it was heard this session still counts, so the heard count doesn't drop; Reset session ends that.
+   */
   inDanceFilter(r: Recording): boolean {
-    return !this.dance || r.danceable;
+    return !this.dance || this.isDanceable(r) || (r.danceable && this.played.has(r.id));
+  }
+
+  /** Whether a recording counts as danceable here: the catalog says so and the player hasn't marked it otherwise. */
+  isDanceable(r: Recording): boolean {
+    return r.danceable && !this.flops.has(r.id);
+  }
+
+  /** The recordings the player marked as not danceable, oldest first. */
+  notDanceable(): Pick[] {
+    return [...this.flops].flatMap((id) => pickIndex().get(id) ?? []);
+  }
+
+  /** Marks a recording as not danceable, or takes the mark back. Kept across sessions; Reset session leaves it. */
+  setNotDanceable(recordingId: string, on: boolean): void {
+    this.changeFilters(() => (on ? this.flops.add(recordingId) : this.flops.delete(recordingId)));
   }
 
   /** Whether the game plays danceable recordings only. */
@@ -373,6 +396,7 @@ export class Session {
     this.cache = null;
     writeJson(() => localStorage, EXCLUDED_GENRES_KEY, [...this.excluded]);
     writeJson(() => localStorage, YEAR_RANGE_KEY, this.yearRange);
+    writeJson(() => localStorage, NOT_DANCEABLE_KEY, [...this.flops]);
     try {
       if (this.live) localStorage.setItem(LIVE_ONLY_KEY, '1');
       else localStorage.removeItem(LIVE_ONLY_KEY);
@@ -488,6 +512,8 @@ export class Session {
   reset(): void {
     this.played.clear();
     this.unplayable.clear();
+    // The danceable filter lets marked recordings through while they're heard.
+    this.cache = null;
     this.persist();
   }
 

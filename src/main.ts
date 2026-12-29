@@ -550,7 +550,7 @@ const SWITCHES: { id: string; label: string; title: string; icon?: string; has: 
     id: 'dance-only',
     label: 'Danceable only',
     title: 'Tunes with a steady rhythm section that swing and blues dancers can dance to',
-    has: (r: Recording) => r.danceable,
+    has: (r: Recording) => session.isDanceable(r),
     on: () => session.danceableOnly,
     set: (on: boolean) => session.setDanceableOnly(on),
   },
@@ -609,6 +609,44 @@ function switchPicker(): string {
     </div>`;
 }
 
+/** The recordings marked as not danceable: take a mark back, or copy the list to correct the catalog with. */
+function renderFlops(onChange: () => void): void {
+  const el = document.querySelector<HTMLDetailsElement>('#flops')!;
+  const flops = session.notDanceable();
+  el.hidden = flops.length === 0;
+  const name = ({ song, recording: r }: Pick) => `${song.title}, ${r.performer} (${recordingYear(r)})`;
+  el.innerHTML = `
+    <summary>${plural(flops.length, 'recording')} you marked not danceable</summary>
+    <ul>${flops
+      .map((p) => `<li><span>${esc(name(p))}</span><button type="button" class="link-btn" data-id="${esc(p.recording.id)}" aria-label="Undo: ${esc(name(p))}">Undo</button></li>`)
+      .join('')}</ul>
+    <button type="button" class="pill-btn" id="copy-flops">Copy list</button>`;
+  el.querySelectorAll<HTMLButtonElement>('[data-id]').forEach((btn) =>
+    btn.addEventListener('click', () => {
+      session.setNotDanceable(btn.dataset.id!, false);
+      renderFlops(onChange);
+      onChange();
+      el.querySelector('summary')!.focus();
+    }),
+  );
+  const copy = el.querySelector<HTMLButtonElement>('#copy-flops')!;
+  copy.addEventListener('click', async () => {
+    const lines = flops.map((p) => `${p.recording.id}: ${name(p)}`).join('\n');
+    try {
+      await navigator.clipboard.writeText(lines);
+      copy.textContent = 'Copied';
+    } catch {
+      // No clipboard access: show the text, selected, to copy by hand.
+      const area = document.createElement('textarea');
+      area.readOnly = true;
+      area.value = lines;
+      area.setAttribute('aria-label', 'Recordings marked not danceable');
+      copy.replaceWith(area);
+      area.select();
+    }
+  });
+}
+
 function yearPicker(): string {
   const b = yearBounds();
   if (!b || b.min === b.max) return '';
@@ -636,6 +674,7 @@ function startScreen(): void {
       <p class="lede" id="left"></p>
       ${genrePicker()}
       ${switchPicker()}
+      <details class="flops" id="flops" hidden></details>
       <div class="start-go">
         ${yearPicker()}
         <button class="big start" id="start"><span class="needle" aria-hidden="true"></span>Drop the needle</button>
@@ -746,6 +785,7 @@ function startScreen(): void {
   document.querySelector('#genres-all')!.addEventListener('click', () => setAll(true));
   document.querySelector('#genres-none')!.addEventListener('click', () => setAll(false));
   document.querySelector('#start')!.addEventListener('click', () => nextTune());
+  renderFlops(update);
   update();
 }
 
@@ -819,8 +859,27 @@ function verdictPill(v: { kind: 'yes' | 'no' | 'unknown'; label: string }): stri
   return `<span class="verdict ${v.kind}"><span class="mark" aria-hidden="true">${mark}</span>${esc(v.label)}</span>`;
 }
 
+/** The "Not danceable" button, only while Danceable only is on: it's where a wrong label spoils the dancing. */
+const FLOP_BUTTON = '<button class="flop" id="flop"></button>';
+
+function renderFlop(): void {
+  const btn = document.querySelector('#flop');
+  if (!btn || !current) return;
+  const marked = !session.isDanceable(current.recording);
+  btn.innerHTML = marked ? '✓ Marked not danceable · <u>Undo</u>' : 'Not danceable <kbd>D</kbd>';
+  btn.classList.toggle('marked', marked);
+}
+
+/** Marks the tune playing as not danceable, or takes it back. It plays on, so the guess isn't spoiled. */
+function toggleFlop(): void {
+  if (!current || !document.querySelector('#flop')) return;
+  session.setNotDanceable(current.recording.id, session.isDanceable(current.recording));
+  renderFlop();
+}
+
 function playingScreen(): void {
   const p = current!;
+  const flop = session.danceableOnly ? FLOP_BUTTON : '';
   const transport = `
     <div class="transport">
       <button class="round" id="toggle" aria-label="Play/pause"></button>
@@ -841,6 +900,7 @@ function playingScreen(): void {
           </div>
           <div class="actions">
             <button class="big" id="reveal">Reveal <kbd>R</kbd></button>
+            ${flop}
           </div>
           ${transport}
         </div>
@@ -868,6 +928,7 @@ function playingScreen(): void {
           <div class="actions">
             <button class="big" id="next">Next tune <kbd>N</kbd></button>
             <button class="more" id="more">More about the tune &amp; band <kbd>I</kbd></button>
+            ${flop}
           </div>
           ${transport}
         </div>
@@ -877,11 +938,13 @@ function playingScreen(): void {
     document.querySelector('.info')!.classList.add('in');
   }
   renderTopRight();
+  renderFlop();
 
   document.querySelector('#toggle')!.addEventListener('click', togglePlay);
   document.querySelector('#reveal')?.addEventListener('click', reveal);
   document.querySelector('#next')?.addEventListener('click', () => nextTune());
   document.querySelector('#more')?.addEventListener('click', openDrawer);
+  document.querySelector('#flop')?.addEventListener('click', toggleFlop);
   const seek = document.querySelector<HTMLInputElement>('#seek')!;
   seek.addEventListener('change', () => {
     const info = player.info();
@@ -1259,9 +1322,10 @@ document.addEventListener('keydown', (e) => {
   if (party) wake();
   if ((e.key === 'b' || e.key === 'B') && !wall && drawer.hidden) return toggleParty();
   if (!current) return;
-  // Behind the wall only play/pause reaches the tune: R, N and I would change what's on screen under it.
+  // Behind the wall only play/pause reaches the tune: R, N, I and D would change what's on screen under it.
   if (wall && e.key !== ' ') return;
   if (e.key === 'r' || e.key === 'R') reveal();
+  else if ((e.key === 'd' || e.key === 'D') && drawer.hidden) toggleFlop();
   // A TV remote's OK button: Reveal, then Next tune. A focused button or link keeps Enter for itself.
   else if (e.key === 'Enter' && !(e.target instanceof HTMLButtonElement || e.target instanceof HTMLAnchorElement)) {
     if (!drawer.hidden) return;

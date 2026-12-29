@@ -270,6 +270,11 @@ switch (`?dance=1`) and tags danceable recordings in its lists. TypeScript requi
 can't be added without a decision. The rules, with the examples they were calibrated on, are in
 [`research/danceability.md`](research/danceability.md).
 
+While **Danceable only** is on, every tune has a **Not danceable** button (or press D), before and after Reveal. It
+keeps the recording out of **Danceable only** in that browser from then on (`swingster.notDanceable` in `localStorage`;
+Reset session leaves it), and the tune plays on. The start screen lists the marked recordings, to undo a mark or copy
+the list and correct the catalog with it. Once the catalog marks a recording `danceable: false`, it drops off the list.
+
 ### Christmas recordings
 
 Every recording also has `christmas: true` or `false`. It's `true` for a Christmas or holiday-season tune (carols,

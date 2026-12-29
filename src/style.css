@@ -185,6 +185,23 @@ code { background: var(--soft); border: 1px solid var(--line); padding: 1px 6px;
   background: transparent; color: var(--c-ink); border: 2px solid var(--c-ink); font: 700 14px/1 Inter, sans-serif;
 }
 .more:hover { background: var(--c-ink); color: var(--c-bg); }
+/* "Not danceable": quieter than Reveal, Next and More, but still a comfortable tap on a phone. */
+.flop {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 8px 16px; border-radius: 999px; cursor: pointer;
+  background: transparent; color: var(--c-ink); border: 1.5px solid var(--line); font: 500 14px/1.2 Inter, sans-serif;
+}
+.flop:hover { border-color: var(--c-ink); }
+.flop:focus-visible { outline: 3px solid var(--c-ink); outline-offset: 3px; }
+.flop.marked { background: var(--soft); }
+.flop u { margin-left: -4px; }
+/* The recordings marked that way, folded away on the start screen. */
+.flops { width: min(420px, 100%); align-self: center; font-size: 14px; }
+.flops summary { cursor: pointer; padding: 6px 0; }
+.flops ul { list-style: none; margin: 6px 0 12px; padding: 0; max-height: 220px; overflow-y: auto; text-align: left; }
+.flops li { display: flex; justify-content: space-between; align-items: center; gap: 12px; border-top: 1px solid var(--line); }
+.flops li span { padding: 8px 0; }
+.flops li .link-btn { flex: none; min-height: 40px; padding: 0 8px; }
+.flops textarea { width: 100%; height: 120px; font: 12px/1.4 ui-monospace, Menlo, monospace; }
 .big:focus-visible, .more:focus-visible, .round:focus-visible, .close:focus-visible, input:focus-visible { outline: 3px solid var(--c-ink); outline-offset: 3px; }
 /* Remote mode: the Spotify devices to play on. */
 .devices { display: flex; flex-direction: column; gap: 10px; align-self: stretch; max-width: 420px; margin: 0 auto; width: 100%; }
@@ -428,6 +445,8 @@ kbd { font: 600 10px/1 Inter, sans-serif; border: 1px solid currentColor; border
   /* Just "12 heard": the total doesn't fit beside Reset and Log out. */
   .top-right .counter .of { display: none; }
   .top-right { gap: 10px; }
+  /* The Not danceable button takes its row from the sleeve. */
+  .deck:has(#flop) { --cover: min(28vh - 52px, 60vw); }
   .deck { width: 100%; grid-template-columns: 1fr; justify-items: center; gap: 16px; }
   /* Everything in the column stretches to its full width (the year block included); text stays centred. */
   .info { --rhythm: 12px; width: 100%; max-width: 440px; justify-items: stretch; text-align: center; }
@@ -521,6 +540,7 @@ kbd { font: 600 10px/1 Inter, sans-serif; border: 1px solid currentColor; border
 .party .info .verdict .mark { width: 4.2vh; height: 4.2vh; font-size: 2.2vh; }
 .party .info .big { font-size: max(18px, 3.2vh); padding: 2vh 5vh; gap: 1.6vh; }
 .party .info .more { font-size: max(14px, 2.4vh); padding: 1.8vh 16px; border-width: 3px; }
+.party .info .flop { font-size: max(14px, 2.2vh); padding: 1.2vh 16px; }
 .party .transport { grid-template-columns: auto 1fr 12vw; gap: 0.4vh 2vh; }
 .party .round { width: max(38px, 6.4vh); height: max(38px, 6.4vh); font-size: max(13px, 2.2vh); border-width: 3px; }
 .party .times { font-size: max(11px, 1.9vh); }
