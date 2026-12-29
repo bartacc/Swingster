@@ -104,7 +104,7 @@ function result(match: Match<LinkedAlbum>): void {
         <p class="sub">Your album</p>
         <h1 class="display" tabindex="-1">${esc(a.title)}</h1>
         <p class="album-artist">${esc(a.artist)}</p>
-        <p class="album-meta">${a.released ? 'Released' : 'Recorded'} ${esc(a.years)} · ${esc(a.genre)}${a.live ? ' · Live' : ''}</p>
+        <p class="album-meta">${a.released ? 'Released' : 'Recorded'} ${esc(a.years)} · ${esc(a.genre)}${a.live ? ' · Live' : ''}${a.compilation ? ' · Compilation' : ''}</p>
         <p class="fine">Includes ${a.tunes.map((t) => `“${esc(t)}”`).join(', ')}</p>
         ${a.spotifyTitle ? `<p class="fine">On Spotify it’s part of “${esc(a.spotifyTitle)}”.</p>` : ''}
         ${closest(match)}

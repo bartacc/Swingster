@@ -15,6 +15,8 @@ export interface ExploreAlbum {
   released?: true;
   genre: string;
   live?: true;
+  /** A later collection of recordings, not an album of its time. */
+  compilation?: true;
   /** Up to four of its tunes that are in the game. */
   tunes: string[];
   /** One of its tracks, used to look up the album (scripts/album-links.mjs). */

@@ -82,32 +82,29 @@ a perfect match.
 
 #### Albums and recordings
 
-A recording first released on an album has an `albumId`, next to the free-text `originalRelease`. The id is that
-album's line in `src/data/album-tags.txt`, which holds its title, moods, occasions, sound and voice (rules in
-[`research/album-moods.md`](research/album-moods.md)). Recordings first released on a single, a 78 or a release that
-gives only a label and number have none.
+Every recording belongs to an album, a compilation or a single through its `albumId`, next to the free-text
+`originalRelease`. The id is a line in `src/data/album-tags.txt`, which holds the title, moods, occasions, sound and
+voice (rules in [`research/album-moods.md`](research/album-moods.md)). It's the original album when that is known, and
+else the release Spotify has the track on: for a 78 that's usually a compilation. Recordings still waiting for an
+`albumId` are listed in `src/data/album-pending.txt`.
 
-`src/data/albums.json` is generated from those two and `src/data/album-links.json`, one album per line, so the
-explore page doesn't load the whole song catalog. After changing any of them:
+`src/data/albums.json` is generated from these and `src/data/album-links.json`, one album per line, so the page doesn't
+have to load the whole catalog. After changing recordings, tags or links, run:
 
-```bash
-npm run albums:build
+```
+npm run albums:assign   # gives waiting recordings an albumId where it's known now, and updates the waiting list
+npm run albums:build    # writes albums.json
 ```
 
-For new recordings,
-
-```bash
-npm run albums:build -- --missing
-```
-
-lists releases that read like an album but have no `albumId`, with a suggested id. Give the recordings that id, or an
-existing one, and a new album a line in `album-tags.txt` (`id|-` when it isn't an album after all). Tests fail when an
-`albumId` is missing or unknown, an album has no recordings, or `albums.json` is out of date.
+`albums:assign` adds unknown albums to `album-tags.txt` with `?` for moods. They aren't suggested until someone replaces
+the `?` with tags; singles never are, and keep it. Tests fail when a recording has neither an `albumId` nor a place on
+the waiting list, an `albumId` is unknown, an album has no recordings, or `albums.json` is out of date.
 
 Only albums with a Spotify album id are suggested, so the link always opens an album. The ids in `album-links.json`
 come from Wikidata and MusicBrainz (each checked against the title Spotify gives) and from
 `npm run albums:links -- 200`, which looks up 200 more albums: one request each, through the shared throttle described
-under [Re-checking the Spotify IDs](#re-checking-the-spotify-ids). Run `albums:build` afterwards. When Spotify only has
+under [Re-checking the Spotify IDs](#re-checking-the-spotify-ids). It does albums without a link first, then the waiting
+recordings. Run `albums:assign` and `albums:build` afterwards. When Spotify only has
 the recordings on a reissue or compilation with another title, that one is linked and the page names it.
 
 The page takes its colours from the album cover, as the game does after Reveal.

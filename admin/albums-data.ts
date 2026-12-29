@@ -152,27 +152,27 @@ export interface Albums {
 const byCount = (m: Map<string, number>) => [...m].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([k]) => k);
 const count = (m: Map<string, number>, k: string) => m.set(k, (m.get(k) ?? 0) + 1);
 
-/** Groups recordings into albums by the title of their release. */
-export function buildAlbums(items: SongRecording[]): Albums {
+/** Groups recordings into albums, by `albumId` or else by the title of their release. `titles` names the albums with an id. */
+export function buildAlbums(items: SongRecording[], titles: ReadonlyMap<string, string> = new Map()): Albums {
   let noTitle = 0;
   let noRelease = 0;
   const byTitle = new Map<string, { item: SongRecording; title: string; year?: number; artists: Set<string> }[]>();
   for (const item of items) {
     const raw = item.recording.originalRelease;
-    if (!raw) {
+    const id = item.recording.albumId;
+    if (!raw && !id) {
       noRelease++;
       continue;
     }
-    const { title, year } = parseRelease(raw);
+    const { title, year }: Release = raw ? parseRelease(raw) : { title: null };
     // An albumId starts with "=" here so it can't equal a title.
-    const id = item.recording.albumId;
     const key = id ? `=${id}` : title && normalize(title);
     if (!key) {
       noTitle++;
       continue;
     }
     const list = byTitle.get(key) ?? [];
-    list.push({ item, title: title ?? raw, year, artists: new Set(billedNames(item.recording.performer).map(normalize)) });
+    list.push({ item, title: (id && titles.get(id)) ?? title ?? raw ?? id!, year, artists: new Set(billedNames(item.recording.performer).map(normalize)) });
     byTitle.set(key, list);
   }
 
@@ -192,21 +192,21 @@ export function buildAlbums(items: SongRecording[]): Albums {
     list.forEach((e, i) => groups.set(find(i), [...(groups.get(find(i)) ?? []), e]));
     let n = 0;
     for (const group of groups.values()) {
-      const titles = new Map<string, number>();
+      const names = new Map<string, number>();
       const artists = new Map<string, number>();
       const releases = new Map<string, number>();
       const locations = new Map<string, number>();
       for (const { item, title } of group) {
-        count(titles, title);
+        count(names, title);
         for (const a of billedNames(item.recording.performer)) count(artists, a);
-        count(releases, item.recording.originalRelease!);
+        if (item.recording.originalRelease) count(releases, item.recording.originalRelease);
         if (item.recording.location) count(locations, item.recording.location);
       }
       const sorted = group.map((e) => e.item).sort((a, b) => a.recording.recorded.localeCompare(b.recording.recorded));
       albums.push({
         key: groups.size > 1 ? `${key}#${++n}` : key,
         ...(sorted[0].recording.albumId ? { id: sorted[0].recording.albumId } : {}),
-        title: byCount(titles)[0],
+        title: byCount(names)[0],
         artists: byCount(artists),
         releases: byCount(releases),
         locations: byCount(locations),
