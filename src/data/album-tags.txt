@@ -41,7 +41,7 @@
 8-30--weather-report--1978|AHM|L|M|I
 a-blowin-session--johnny-griffin--1957|HA|L|C|I
 a-carnegie-hall-christmas-concert--wynton-marsalis--1991|HMR|G|M|X
-a-charlie-brown-christmas--vince-guaraldi--1965|MHR|GL|C|X
+a-charlie-brown-christmas--vince-guaraldi--1965|MHB|GL|C|X
 a-chip-off-the-old-block--stanley-turrentine--1963|MBH|GN|G|I
 a-classy-pair--count-basie--1979|HM|G|SC|V
 a-dave-brubeck-christmas--dave-brubeck--1996|MR|GN|M|I
@@ -59,7 +59,7 @@ a-little-touch-of-schmilsson-in-the-night--harry-nilsson--1973|RMB|NL|CM|V
 a-lolympia--ahmad-jamal--2000|MH|LG|M|I
 a-lot-of-dominos--fats-domino--1958|H|LG|G|V
 a-man-aint-supposed-to-cry--joe-williams--1957|BR|NL|C|V
-a-man-with-a-horn--lou-donaldson--1961|RM|NG|G|I
+a-man-with-a-horn--lou-donaldson--1961|MBR|NG|G|I
 a-map-of-jimmy-cleveland--jimmy-cleveland--1958|HMA|L|C|I
 a-night-at-birdland--art-blakey--1954|HA|L|C|I
 a-night-at-birdland-vol-1--art-blakey--1954|HA|L|C|I
@@ -92,7 +92,7 @@ a-tribute-to-fats-waller--jay-mcshann--1978|HM|GL|S|I
 a-tribute-to-oscar-peterson-live-at-the-town-hall--oscar-peterson--1996|HM|L|M|I
 a-tribute-to-the-great-nat-king-cole--marvin-gaye--1965|HR|G|G|V
 a-vintage-year--george-shearing--1987|MRH|LNG|C|V
-a-walkin-thing--shirley-scott--1992|H|LG|GM|I
+a-walkin-thing--shirley-scott--1992|MH|LG|GM|I
 a-winter-romance--dean-martin--1959|RHM|G|C|V
 a-woman-in-love--barbara-lea--1955|RMH|GLN|C|V
 a-wonderful-world--tony-bennett--2002|MRH|G|CM|V
@@ -280,7 +280,7 @@ at-the-prelude-volume-1--red-garland--1959|HMB|LG|C|I
 at-the-renaissance--ben-webster--1959|HBM|L|GC|V
 at-the-roundtable--jack-teagarden--1959|HM|LG|S|X
 at-the-stratford-shakespearean-festival--oscar-peterson--1956|HA|L|C|I
-at-the-top-poinciana-revisited--ahmad-jamal--1968|MR|GL|CG|I
+at-the-top-poinciana-revisited--ahmad-jamal--1968|MHR|GL|CG|I
 at-the-village-gate--nina-simone--1961|AB|L|C|V
 at-the-village-vanguard--junior-mance--1960|MH|LG|C|I
 at-town-hall--nina-simone--1959|BM|LN|C|V
@@ -387,15 +387,15 @@ big-noise-from-winnetka-gene-krupa-at-the-london-house--gene-krupa--1959|H|LG|S|
 big-time-guitar-with-organ-and-rhythm--tiny-grimes--1962|HM|G|G|I
 bigbands-live-benny-goodman-orchestra-feat-anita-oday--anita-oday--1959|H|LG|S|X
 bill-blacks-combo-goes-big-band--bill-black--1964|H|G|G|I
-bill-evans-at-the-montreux-jazz-festival--bill-evans--1968|AMR|L|CM|I
-bill-evans-at-town-hall--bill-evans--1966|MBR|LN|C|I
+bill-evans-at-the-montreux-jazz-festival--bill-evans--1968|AHM|L|CM|I
+bill-evans-at-town-hall--bill-evans--1966|BMR|LN|C|I
 bill-evans-at-town-hall-volume-one--bill-evans--1966|MBR|LN|C|I
 bill-harris-and-friends--bill-harris--1957|HM|LG|C|I
 bill-henderson-with-the-oscar-peterson-trio--bill-henderson--1963|MHR|GLN|C|V
 billy-eckstines-imagination--billy-eckstine--1958|RM|GN|C|V
 billy-stewart-teaches-old-standards-new-tricks--billy-stewart--1967|HA|L|G|V
 bim-sherman-1996-album--bim-sherman--1996|-
-bing-satchmo--bing-crosby--1960|H|GL|S|V
+bing-satchmo--bing-crosby--1960|HM|GL|S|V
 bing-sings-whilst-bregman-swings--bing-crosby--1956|H|LG|SC|V
 bing-with-a-beat--bing-crosby--1957|H|GL|S|V
 bird-and-diz--charlie-parker--1950|HA|L|C|I
@@ -458,7 +458,7 @@ blues-and-beyond--wdr-big-band-koln--2008|HB|LG|GM|I
 blues-around-the-clock--jimmy-witherspoon--1963|BH|GL|G|V
 blues-ballads--elmer-snowden--1960|MB|LNG|G|X
 blues-deluxe--joe-bonamassa--2003|HB|L|G|X
-blues-ette--curtis-fuller--1959|HM|LG|C|I
+blues-ette--curtis-fuller--1959|MH|LG|C|I
 blues-everywhere--shirley-scott--1991|MB|GN|CM|I
 blues-for-bouffemont--bud-powell--1964|MHB|L|C|I
 blues-for-easy-livers--jimmy-witherspoon--1966|BMR|NL|CG|V
@@ -520,10 +520,10 @@ broadway-my-way--nancy-wilson--1963|HR|G|C|V
 brother-jack--jack-mcduff--1960|HM|GL|G|I
 brothers-4--don-patterson--1969|HM|G|G|I
 brown-and-roach-incorporated--clifford-brown--1954|HAR|L|C|I
-brubeck-and-rushing--dave-brubeck--1960|HB|LG|CS|V
+brubeck-and-rushing--dave-brubeck--1960|HM|LG|CS|V
 brubeck-plays-and-plays-and-plays--dave-brubeck--1957|MAR|LN|C|I
 brubeck-plays-brubeck--dave-brubeck--1956|MAR|LN|C|I
-brubeck-rushing--dave-brubeck--1960|HB|LG|CS|V
+brubeck-rushing--dave-brubeck--1960|HM|LG|CS|V
 brubeck-time--dave-brubeck--1954|MH|LG|C|I
 bucket--jimmy-smith--1963|HM|GL|G|I
 bud-freeman--bud-freeman--1955|HM|GL|S|I
@@ -545,7 +545,7 @@ buttercorn-lady--art-blakey--1966|AH|L|C|I
 butterfly-dreams--flora-purim--1973|AMH|L|M|V
 by-special-request--carmen-mcrae--1955|MRB|LNG|C|V
 bye-bye-blackbird--john-coltrane--1962|A|L|C|I
-bye-bye-blackbird--keith-jarrett--1991|MB|LN|M|I
+bye-bye-blackbird--keith-jarrett--1991|HMB|LN|M|I
 byrd-at-the-gate--charlie-byrd--1963|MH|GL|C|I
 byrd-by-the-sea--charlie-byrd--1974|MH|GL|MC|I
 cabin-in-the-sky--curtis-fuller--1962|RM|GN|C|I
@@ -608,7 +608,7 @@ chet-baker-sings--chet-baker--1954|RMB|LNG|C|V
 chet-baker-sings-1956-edition--chet-baker--1956|RMB|NLG|C|V|Chet Baker Sings
 chet-baker-sings-and-plays--chet-baker--1955|RMB|NGL|C|V
 chet-baker-sings-it-could-happen-to-you--chet-baker--1958|MRH|GNL|C|V
-chet-baker-strings--chet-baker--1953|RM|NG|C|I
+chet-baker-strings--chet-baker--1953|MR|NG|C|I
 chet-baker-with-fifty-italian-strings--chet-baker--1959|RMB|NG|C|I
 chet-in-paris-vol-3--chet-baker--1955|MH|GL|C|I
 chet-is-back--chet-baker--1962|HM|LG|C|I
@@ -623,7 +623,7 @@ chris-connor--chris-connor--1956|MB|NLG|C|V
 christmas-64--jimmy-smith--1964|HMR|G|G|I|Christmas ’64
 christmas-64-christmas-cookin--jimmy-smith--1964|HM|G|G|I|Christmas Cookin’
 christmas-jazz-jam-blue-engine--wynton-marsalis--2009|HM|G|M|I
-christmas-songs--diana-krall--2005|MRH|G|M|V
+christmas-songs--diana-krall--2005|MHR|G|M|V
 christmas-with-mcgriff--jimmy-mcgriff--1963|H|G|G|I
 christmas-with-the-george-shearing-quintet--george-shearing--1998|MHR|G|C|I
 cincinnati-stomp--big-joe-duskin--1979|H|GL|G|X
@@ -642,7 +642,7 @@ clifford-brown-with-strings--clifford-brown--1955|RMB|NLG|C|I
 close-enough-for-love--shirley-horn--1988|RMB|NL|M|V
 close-to-you--frank-sinatra--1956|RM|NLG|C|V
 close-to-you-and-more--frank-sinatra--1956|RM|GN|C|V
-close-your-eyes--kurt-elling--1994|MA|L|M|V
+close-your-eyes--kurt-elling--1994|MAR|L|M|V
 cloud-7--tony-bennett--1954|MRB|GN|C|V
 cold-sweat-the-best-of-james-brown-live--james-brown--1985|H|L|G|V
 cole-porter-song-book--ella-fitzgerald--1956|RHM|LG|C|V
@@ -730,7 +730,7 @@ daptone-digital-single--james-hunter-six--2018|-
 dave-digs-disney--dave-brubeck--1957|MHR|LG|C|I
 davey-blue--david-fathead-newman--2001|MBR|GN|M|I
 day-by-night--doris-day--1957|RM|GN|C|V
-daydream--karrin-allyson--1997|MR|GL|M|V
+daydream--karrin-allyson--1997|MRH|GL|M|V
 days-of-wine-and-roses-and-other-tv-requests--andy-williams--1963|RMB|GN|C|V
 dean-martin-sings--dean-martin--1952|RM|G|SC|V
 dear-ella--dee-dee-bridgewater--1997|HMR|L|M|V
@@ -826,7 +826,7 @@ duke-ellington-meets-coleman-hawkins--coleman-hawkins--1962|MHR|LG|SC|I
 duke-ellington-presents--duke-ellington--1956|HRM|LG|S|X
 duke-ellington-song-book--ella-fitzgerald--1956|HMR|LG|C|V
 duke-ellington-song-book-two--sarah-vaughan--1979|MHB|LG|CM|V
-duke-ellingtons-jazz-violin-session--duke-ellington--1963|MAR|L|S|I
+duke-ellingtons-jazz-violin-session--duke-ellington--1963|MHR|LG|S|I
 duke-heitgers-steamboat-stompers--duke-heitger--1998|H|G|S|X
 duke-single--bobby-bland--1968|-
 duke-with-a-difference--clark-terry--1957|HM|LG|SC|I
@@ -836,7 +836,7 @@ dynamic--dakota-staton--1958|H|G|C|V
 earl-hines-plays-cole-porter--earl-hines--1974|HMR|LG|S|I
 earl-hines-plays-duke-ellington--earl-hines--1972|MR|LG|S|I
 east-coast-jazz-4--herbie-mann--1954|MR|GL|C|I
-east-to-wes--emily-remler--1988|MHA|LG|MC|I
+east-to-wes--emily-remler--1988|HM|LG|MC|I
 eastbourne-performance--duke-ellington--1973|HM|L|S|X
 eastwest--milt-jackson--1988|H|LG|CM|I
 easy-as-it-gets--john-sheridan--2005|H|GL|S|I
@@ -852,7 +852,7 @@ edison-cylinder--edison-male--1898|-
 edmond-halls-last-concert--bobby-hackett--1967|HM|L|S|I
 eivets-rednow--stevie-wonder--1968|HM|G|GM|I
 el-hombre--pat-martino--1967|HMA|LG|G|I
-el-sonido-nuevo--cal-tjader--1966|HA|LG|G|I
+el-sonido-nuevo--cal-tjader--1966|HM|GL|G|I
 eleanora-fagan-1915-1959-to-billie-with-love--dee-dee-bridgewater--2009|BAM|L|M|V
 eleanora-fagan-1915-1959-to-billie-with-love-from-dee-dee--dee-dee-bridgewater--2009|MAB|L|M|V
 eleanora-the-early-years-of-billie-holiday--hot-sugar--2020|HRB|GL|S|V|Eleanora: The Early Years of Billie Holiday
@@ -908,7 +908,7 @@ ellington-at-newport-1956--duke-ellington--1956|HAM|L|S|I
 ellington-indigos--duke-ellington--1957|RMB|NGL|SC|I
 ellington-is-forever--kenny-burrell--1975|MR|LG|M|I
 ellington-masterpieces--american-jazz--1989|HM|GL|S|I
-ellington-suite--chico-hamilton--1959|MAR|LN|C|I
+ellington-suite--chico-hamilton--1959|HAM|LN|C|I
 eloquence--oscar-peterson--1965|MA|L|C|I
 elvis-for-everyone--elvis-presley--1954|HR|G|G|V
 elvis-is-back--elvis-presley--1960|HRB|LG|G|V
@@ -932,8 +932,8 @@ everybody-knows-johnny-hodges--johnny-hodges--1964|MH|LG|C|I
 everybody-likes-hampton-hawes--hampton-hawes--1956|HM|LG|C|I
 everybody-loves-a-lover--shirley-scott--1964|HM|GL|G|I
 everybodys-in-show-biz--kinks--1972|H|L|M|V
-everything-happens-to-me--chet-baker--1983|HMA|LG|CM|I
-everything-i-love--eliane-elias--1999|MRA|GN|M|X
+everything-happens-to-me--chet-baker--1983|MH|LG|CM|I
+everything-i-love--eliane-elias--1999|MRH|GN|M|X
 everything-i-love--kenny-drew--1973|MR|NG|CM|I
 everything-i-play-is-funky--lou-donaldson--1970|H|G|G|X
 everything-must-change--randy-crawford--1975|MBR|GL|M|V
@@ -962,7 +962,7 @@ feel-the-wind--art-blakey--1988|HA|L|C|I
 feelin-the-spirit--grant-green--1962|MBH|LGN|GC|I
 feelin-the-spirit--jimmy-witherspoon--1959|MBH|L|G|V
 finally--betty-carter--1969|AHB|L|CM|V
-fine-and-mellow--ella-fitzgerald--1974|HMB|LG|CM|V
+fine-and-mellow--ella-fitzgerald--1974|MH|LG|CM|V
 fine-and-mellow--gene-ammons--1972|MBR|NG|G|I
 fingerpickin--wes-montgomery--1958|MH|LG|C|I|Fingerpickin’
 fire-music--archie-shepp--1965|AB|L|M|I
@@ -1020,7 +1020,7 @@ from-spirituals-to-swing--benny-goodman--1939|H|L|S|I
 from-spirituals-to-swing--george-gershwin--1939|H|L|S|X
 from-spirituals-to-swing--turner-layton--1938|H|LG|S|X
 from-the-cradle-duck-reprise-12-september-1994--eric-clapton--1994|BH|L|G|V|From the Cradle
-from-the-heart--hank-crawford--1961|BRM|NL|GC|X
+from-the-heart--hank-crawford--1961|HBR|NL|GC|X
 from-the-soul--joe-lovano--1991|AMH|L|CM|I
 from-this-moment-on--diana-krall--2006|HMR|GL|MC|V
 front-money--david-fathead-newman--1977|HM|G|GM|I
@@ -1032,7 +1032,7 @@ further-explorations--horace-silver--1958|HA|L|C|I
 fury-single--wilbert-harrison--1959|-
 future-sound-go-go-swing-live--chuck-brown--1986|H|L|GM|V
 gangster-squad-soundtrack--imelda-may--2013|-
-garden-of-eden--paul-motian--2004|AM|L|M|I
+garden-of-eden--paul-motian--2004|AMH|L|M|I
 gee-baby-aint-i-been-good-to-you--jimmy-rushing--1967|BHM|GL|GS|V
 gene-ammons-swinging-the-jugg-deluxe-edition--gene-ammons--1970|MB|GN|G|I|Swinging the Jugg
 gene-krupa-plays-gerry-mulligan-arrangements--gene-krupa--1958|H|LG|SC|I
@@ -1061,7 +1061,7 @@ get-happy--randy-weston--1955|HA|LG|C|I
 get-on-board-with-heart-of-dixie--heart--2026|HM|G|S|V
 get-your-wings--aerosmith--1973|HA|L|G|V
 gettin-around--dexter-gordon--1965|HMR|LG|C|I
-gettin-to-it--christian-mcbride--1994|HA|L|MC|I
+gettin-to-it--christian-mcbride--1994|HM|LG|MC|I
 gettin-together--art-pepper--1960|HMA|L|C|I
 gettin-together--paul-gonsalves--1960|MHR|LG|C|I
 getting-sentimental-live-at-the-village-vanguard--bill-evans--1978|MAB|LN|M|I
@@ -1075,12 +1075,12 @@ giants-of-the-organ-come-together--jimmy-mcgriff--1973|H|LG|G|I
 gil-evans-ten--gil-evans--1957|MA|LG|C|I
 girl-talk--shirley-scott--1967|MH|G|G|I
 glad-to-be-unhappy--paul-desmond--1964|MBR|NLG|C|I
-go--dexter-gordon--1962|HRM|LGN|C|I
+go--dexter-gordon--1962|MHR|LGN|C|I
 go-single-melbourne--cherokees--1967|-
 god-bless-jug-and-sonny--gene-ammons--1973|H|L|GC|I
 goin-home--archie-shepp--1977|BMA|LN|G|I
 goin-out-of-my-head--wes-montgomery--1965|MHR|G|CG|I
-goin-to-kansas-city-blues--jay-mcshann--1957|BHM|LG|GS|V
+goin-to-kansas-city-blues--jay-mcshann--1957|MHB|LG|GS|V
 goin-to-the-meeting--eddie-lockjaw-davis--1962|HMB|LG|CG|I
 goin-west--grant-green--1962|MH|GL|CG|I
 going-nowhere-fast--sister-swing--2001|H|G|S|V
@@ -1164,7 +1164,7 @@ hello-louis-plays-the-music-of-louis-armstrong--bobby-hackett--1964|HM|GL|S|I
 hello-pops-a-tribute-to-louis-armstrong--wycliffe-gordon--2011|H|LG|SM|X
 hello-young-lovers--nancy-wilson--1962|HR|GL|C|V
 help--beatles--1965|HBR|L|M|V
-help-me-make-it-through-the-night--hank-crawford--1972|RM|GN|GM|I
+help-me-make-it-through-the-night--hank-crawford--1972|RMH|GN|GM|I
 herb-alpert-presents-sergio-mendes-brasil-66--brasil--1966|HMR|G|CG|V
 herb-ellis-meets-jimmy-giuffre--herb-ellis--1959|MH|LG|C|I
 herb-geller-plays-the-arthur-schwartz-songbook--herb-geller--2004|RM|NG|CM|I
@@ -1281,7 +1281,7 @@ in-greenwich-village--charlie-byrd--1960|MH|GN|C|I
 in-love-again--peggy-lee--1963|RM|GL|C|V
 in-love-with-basie--heart--2020|H|G|S|V
 in-memory-of--stanley-turrentine--1964|HM|LG|CG|I
-in-montreux--dee-dee-bridgewater--1990|HAB|L|M|V
+in-montreux--dee-dee-bridgewater--1990|HA|L|M|V
 in-movement--jack-dejohnette--2015|AM|L|M|I
 in-my-solitude--willis-jackson--1961|BM|NG|C|I
 in-new-york--steve-grossman--1991|AH|L|M|I
@@ -1306,8 +1306,8 @@ indigo-swing--indigo-swing--1998|H|GL|S|V
 infinity--mccoy-tyner--1995|A|L|M|I
 informal-jazz--elmo-hope--1956|HMA|L|C|I
 inglewood-jam-6-16-52--charlie-parker--1952|HA|L|C|I
-inner-urge--joe-henderson--1964|AHM|L|C|I
-intensity--art-pepper--1960|RMB|NL|C|I
+inner-urge--joe-henderson--1964|AB|L|C|I
+intensity--art-pepper--1960|AH|L|C|I
 interaction--art-farmer--1963|MA|LG|C|I
 intercontinental--joe-pass--1970|MH|GL|C|I
 intermission-riff--sonny-criss--1951|HA|L|C|I
@@ -1316,7 +1316,7 @@ interpretations-by-the-stan-getz-quintet--stan-getz--1953|MH|GL|C|I
 intro-ilp-606-modern-art--art-pepper--1957|HMB|LG|C|I|Modern Art
 introducing-kenny-burrell--kenny-burrell--1956|MH|GL|C|I
 introducing-lee-morgan--lee-morgan--1956|HM|LG|C|I
-intuition--bill-evans--1974|MA|LN|M|I
+intuition--bill-evans--1974|MBA|LN|M|I
 invictus--lucifer--1971|HA|L|GM|V
 invitation--milt-jackson--1962|MR|GL|C|I
 irving-berlin-song-book--ella-fitzgerald--1958|HMR|LG|C|V
@@ -1331,14 +1331,14 @@ it-might-as-well-be-swing--count-basie--1964|HRM|LG|SC|V
 its-a-blue-world--red-garland--1958|BMR|NG|C|I
 its-a-funky-thing-to-do--hank-crawford--1970|H|GL|G|I
 its-all-about-love--maceo-parker--2017|H|G|GM|X
-its-all-right--wynton-kelly--1964|HMB|GL|CG|I
+its-all-right--wynton-kelly--1964|MH|GL|CG|I
 its-magic--abbey-lincoln--1958|MR|LNG|C|V
 ive-got-the-world-on-a-string--louis-armstrong--1957|HR|GL|C|V
 j-is-for-jazz--jj-johnson--1956|HM|LG|C|I
-jack-montrose-sextet--jack-montrose--1955|MH|LG|C|I
+jack-montrose-sextet--jack-montrose--1955|MHA|LG|C|I
 jackson-johnson-brown-company--brown--1983|MHB|LG|CM|I
 jacksons-ville--milt-jackson--1956|HM|LG|C|I
-jacky-terrasson--jacky-terrasson--1994|MRA|LN|M|I
+jacky-terrasson--jacky-terrasson--1994|AH|L|M|I
 jam-session--bryan-sutton--2010|HA|L|SM|I
 jam-session--clifford-brown--1954|HA|L|C|I
 jam-session-at-the-montreux-jazz-festival-1975--count-basie--1975|H|L|S|I
@@ -1428,7 +1428,7 @@ joyride--stanley-turrentine--1965|HM|G|GC|I
 jubilee-shout--stanley-turrentine--1962|HBM|LG|CG|I
 judy-at-carnegie-hall--judy-garland--1961|HR|L|C|V
 jug--gene-ammons--1961|MHR|GL|GC|I
-jug-dodo--dodo-marmarosa--1962|MBH|GN|CG|I
+jug-dodo--dodo-marmarosa--1962|HMB|GN|CG|I
 juke-joint--hi-rollers--2012|H|G|SG|X
 jukin-around--reverent-juke--2024|HM|G|S|X
 jukka-eskola-soul-trio--jukka-eskola-soul--2016|HM|GL|GM|I
@@ -1611,7 +1611,7 @@ live-at-the-village-vanguard--michel-petrucciani--1984|AM|L|M|I
 live-at-the-village-vanguard-11-03-05-1961--john-coltrane--1961|A|L|C|I
 live-at-the-village-vanguard-again--john-coltrane--1966|A|L|M|I
 live-at-town-hall-nyc--gene-harris--1989|HM|LG|CG|I
-live-at-yoshis--pat-martino--2001|MHA|LG|GM|I
+live-at-yoshis--pat-martino--2001|HMA|LGN|GM|I
 live-broadcasts-from-the-hangover-club--earl-hines--1954|H|G|S|X
 live-cool--frank-sinatra--1963|H|GL|C|V
 live-in-berlin-1963--count-basie--1963|H|L|S|X
@@ -1622,7 +1622,7 @@ live-in-concert-2006--barbra-streisand--2006|RHM|L|M|V
 live-in-europe--fats-domino--1977|H|GL|G|V
 live-in-hamburg-1981--benny-goodman--1981|HM|L|S|X
 live-in-hollywood-1991--lavern-baker--1991|HB|L|G|V
-live-in-japan--sarah-vaughan--1973|BRH|L|CM|V
+live-in-japan--sarah-vaughan--1973|BRM|LN|CM|V
 live-in-japan-78--count-basie--1978|H|L|S|I
 live-in-london--peggy-lee--1977|MRH|GL|M|V
 live-in-london--scott-hamilton--2002|MHR|GL|M|I
@@ -1734,7 +1734,7 @@ meet-you-at-the-jazz-corner-of-the-world--art-blakey--1960|HA|L|C|I
 mel-torme-and-the-marty-paich-dek-tette--mel-torme--1956|HM|LG|C|V
 mel-torme-at-the-crescendo--mel-torme--1955|HM|L|C|V
 mel-torme-swings-shubert-alley--marty-paich--1960|H|LG|C|V
-mellow-mood--oscar-peterson--1968|MR|GN|C|I
+mellow-mood--oscar-peterson--1968|HM|GL|C|I
 melodisc--slim-gaillard--1945|-
 members-edition--george-benson--1973|HM|G|G|I
 memories-of-duke--clark-terry-five--1980|HM|G|SC|I
@@ -2164,7 +2164,7 @@ relaxin-with-the-miles-davis-quintet--miles-davis--1956|MH|LGN|C|I
 remember-a-tribute-to-wes-montgomery--pat-martino--2005|MH|GL|M|I
 remember-michael-feinstein-sings-irving-berlin--michael-feinstein--1987|HR|GL|M|V
 remembering-bud-cleopatras-dream-nippon-crown-1990--toshiko-akiyoshi--1990|HMA|LG|M|I|Remembering Bud: Cleopatra’s Dream
-rendezvous--cassandra-wilson--1997|MAR|LN|M|V
+rendezvous--cassandra-wilson--1997|BMR|LN|M|V
 reservoir-rsrcd-124-the-missouri-connection--jay-mcshann--1992|MRH|GL|CS|I|The Missouri Connection
 return-of-the-griffin--johnny-griffin--1978|HA|L|CM|I
 return-of-the-prodigal-son--stanley-turrentine--1967|MHR|G|G|I
@@ -2201,13 +2201,13 @@ rosemary-clooney-sings-the-lyrics-of-johnny-mercer--rosemary-clooney--1987|HMR|G
 rough-house-blues--lou-donaldson--1964|HM|GL|G|I
 rough-trade-buck-jump--dirty-dozen-brass--1999|H|L|GM|I
 round-about-midnight--miles-davis--1956|MB|LN|C|I
-round-about-midnight-at-the-cafe-bohemia--kenny-dorham--1956|HM|L|C|I|'Round About Midnight at the Cafe Bohemia
+round-about-midnight-at-the-cafe-bohemia--kenny-dorham--1956|MH|LG|C|I|'Round About Midnight at the Cafe Bohemia
 round-midnight--betty-carter--1962|BAR|LN|C|V
 rounder-cd--madeleine-peyroux--2004|MB|NGL|M|V|Careless Love
 roy-and-diz--dizzy-gillespie--1954|H|L|CS|I
 royal-blue-alligator--koko-taylor--2000|HB|L|GM|V|Royal Blue
 royal-flush--donald-byrd--1961|HMA|LG|C|I
-royal-garden-blues--branford-marsalis--1986|MA|L|M|I
+royal-garden-blues--branford-marsalis--1986|HMA|L|M|I
 rpm--donna-hightower--1955|-
 rpm-single--jacks--1955|-
 run-devil-run--paul-mccartney--1999|H|G|G|V
@@ -2314,7 +2314,7 @@ slide-trombone--lawrence-brown--1955|MH|GL|SC|I
 slipped-disc--boilermaker-jazz--2015|H|GL|S|X
 slow-drag--donald-byrd--1967|HMB|LG|CG|I
 smack-dab-in-the-middle--steve-lucky--1999|H|G|SG|V
-smile--jacky-terrasson--2002|MAH|LG|M|I
+smile--jacky-terrasson--2002|HMA|LG|M|I
 smokin--eddie-lockjaw-davis--1958|HMB|GL|G|I
 smokin-at-the-half-note--wes-montgomery--1965|HMA|L|C|I
 smokin-in-seattle-live-at-the-penthouse--wynton-kelly--1966|HM|L|C|I
@@ -2343,7 +2343,7 @@ some-of-my-best-friends-are-the-blues--benny-golson--1964|BHM|LG|G|V
 some-of-my-best-friends-are-the-trumpet-players--james-morrison--2000|HM|LG|CM|I
 some-other-spring-blues-and-ballads--dexter-gordon--1970|BRM|NL|C|V
 some-other-time-the-lost-session-from-the-black-forest--bill-evans--1968|MA|LG|M|I
-some-time-ago--mark-murphy--1999|MR|LN|M|V
+some-time-ago--mark-murphy--1999|MBR|LN|M|V
 someday--fabrizio-bosso-spiritual--2019|MH|GL|M|I
 someday-my-prince-will-come--miles-davis--1961|MR|LGN|C|I
 somethin-else--cannonball-adderley--1958|MBA|LNG|C|I
@@ -2357,7 +2357,7 @@ something-to-live-for--art-farmer--1987|MBR|NL|M|I
 something-to-live-for-the-music-of-billy-strayhorn--art-farmer--1987|MRB|NLG|M|I
 something-to-swing-about--carmen-mcrae--1959|H|LG|C|V
 something-wonderful--nancy-wilson--1960|RH|GL|C|V
-something-you-got--art-farmer--1977|HM|GL|MG|I
+something-you-got--art-farmer--1977|MH|GL|MG|I
 somewhere--gary-peacock--2009|AMR|L|M|I
 song-for-the-new-man--david-fathead-newman--2003|MH|G|M|I
 song-of-the-new-world--mccoy-tyner--1973|A|L|M|I
@@ -2416,7 +2416,7 @@ soulville--ben-webster--1957|MBR|NLG|C|I
 sound-of-christmas--ramsey-lewis--1961|MH|G|CG|I
 sound-sun-pleasure--sun-ra--1959|AMR|LN|C|X
 south-austin-gypsy-jazz--tony-airoldi--2006|H|G|S|I
-south-central--hank-crawford--1992|MRH|GN|CG|I
+south-central--hank-crawford--1992|HMR|GL|G|I
 speak-love--ella-fitzgerald--1983|MRB|NL|CM|V
 specialty-single--percy-mayfield--1950|-
 spellbound--clifford-jordan--1960|MHB|LG|C|I
@@ -2432,7 +2432,7 @@ standard-time-vol-1--wynton-marsalis--1986|HA|L|CM|I
 standard-time-vol-6-mr-jelly-lord--wynton-marsalis--1999|HM|LG|SM|I
 standards--keith-jarrett-standards--1983|MR|LG|M|I
 standards-in-norway--keith-jarrett--1989|MA|LG|M|I
-standards-in-silhouette--stan-kenton--1959|MBA|L|C|I
+standards-in-silhouette--stan-kenton--1959|BAM|L|C|I
 standards-live--keith-jarrett--1985|MA|L|M|I
 standards-live-at-the-village-vanguard--lee-konitz--2009|MA|L|M|I
 standards-vol-1--keith-jarrett--1983|MA|LN|M|I
@@ -2489,7 +2489,7 @@ sun-single-coupled-with-i-dont-care-if-the-sun-dont-shine--elvis-presley--1954|-
 sunday-at-the-village-vanguard--bill-evans--1961|MAB|LNG|C|I
 sunday-in-new-york--dick-hazard--1963|HM|G|C|V
 sunday-mornin--grant-green--1961|HM|GL|G|I
-sunny-side-up--lou-donaldson--1960|HM|LG|C|I
+sunny-side-up--lou-donaldson--1960|MH|LG|C|I
 sunnyside--kenny-barron--2003|MA|LG|M|I
 sunnyside-underground--chris-potter--2006|AM|L|M|I
 sunset-and-the-mockingbird--tommy-flanagan--1997|MHR|LG|M|I
@@ -2504,7 +2504,7 @@ surging-ahead--clare-fischer--1963|MAH|LG|C|I
 swamp-seed--jimmy-heath--1963|HMA|L|C|I
 swan-single-the-explosive-freddy-cannon--freddy-cannon--1960|H|G|G|V|The Explosive Freddy Cannon
 swedish-metronome-roost--stan-getz--1951|-
-sweet-and-soulful-sounds--bobby-timmons--1962|MBH|GLN|GC|I
+sweet-and-soulful-sounds--bobby-timmons--1962|MRB|GLN|GC|I
 sweet-rain--stan-getz--1967|AMR|LN|M|I
 sweet-return--freddie-hubbard--1983|AH|L|M|I
 sweet-slumber--lou-donaldson--1967|RM|NG|G|I
@@ -2529,7 +2529,7 @@ swing-street-cafe--david-t-walker--1981|HM|G|GM|I
 swing-time--ray-charles--1951|-
 swing-time-1950--ray-charles--1950|-
 swingin-down-yonder--dean-martin--1954|H|G|SC|V
-swingin-easy--sarah-vaughan--1954|HMR|LG|C|V
+swingin-easy--sarah-vaughan--1954|MHR|LG|C|V
 swingin-machine--mose-allison--1962|HM|GL|CG|V
 swingin-new-big-band--buddy-rich--1966|HA|L|SC|I
 swingin-on-a-star--mason-embry--2014|H|GL|CM|I
@@ -2572,7 +2572,7 @@ tenors-west-gene-norman-presents-gnp-21--marty-paich--1955|MH|LG|C|I|Tenors West
 terminal-1--benny-golson--2004|HMA|LG|M|I
 terry-gibbs-plays-jewish-melodies-in-jazztime--terry-gibbs--1963|HM|LG|C|I
 texas-rose-softly--roseanna-vitro--1993|MBH|GL|M|V
-thanks-for-the-ether--rasputina--1996|AB|L|M|V
+thanks-for-the-ether--rasputina--1996|BA|L|M|V
 thanks-to-thad--monday-night--1997|H|LG|SC|I
 that-healin-feelin--horace-silver--1970|HM|L|GM|V
 that-little-devil-ep--naomi--2026|H|G|S|V
@@ -2594,10 +2594,10 @@ the-art-tatum-ben-webster-quartet--art-tatum--1956|MRH|NLG|SC|I
 the-astaire-story--fred-astaire--1952|MHR|GL|C|V
 the-astrud-gilberto-album--astrud-gilberto--1965|MRB|GN|C|V
 the-atomic-mr-basie--count-basie--1957|HM|LG|S|I
-the-audience-with-betty-carter--betty-carter--1979|AH|L|M|V
+the-audience-with-betty-carter--betty-carter--1979|HA|L|M|V
 the-awakening--ahmad-jamal--1970|AM|LG|CM|I
 the-ballad-style-of-stan-kenton--stan-kenton--1958|RMB|NG|C|I
-the-band-and-i--irene-kral--1958|MRH|LG|C|V
+the-band-and-i--irene-kral--1958|HMR|LG|C|V
 the-barbra-streisand-album--barbra-streisand--1963|BHA|L|C|V
 the-beat-of-my-heart--tony-bennett--1957|H|LG|C|V
 the-benny-goodman-story--benny-goodman--1955|H|GL|S|I
@@ -2816,7 +2816,7 @@ the-other-side--chuck-brown--1992|BMH|LN|G|V
 the-out-of-towners--keith-jarrett--2001|MH|LG|M|I
 the-panther--dexter-gordon--1970|MHB|LG|C|I
 the-paris-concert--joe-pass--1978|HMA|L|C|I
-the-peaceful-side--billy-strayhorn--1961|MRB|NL|C|I
+the-peaceful-side--billy-strayhorn--1961|MBR|NL|C|I
 the-peacocks--jimmy-rowles--1975|MRB|NL|C|I
 the-pepper-knepper-quintet--pepper-knepper--1958|HM|LG|C|I|The Pepper-Knepper Quintet
 the-piano-style-of-nat-king-cole--nat-king-cole--1955|MR|GN|C|I
@@ -2956,7 +2956,7 @@ this-is-dean-martin--dean-martin--1958|HR|G|C|V
 this-is-new--kenny-drew--1957|HM|LG|C|I
 this-is-the-moment--kenny-dorham--1958|RM|LN|C|X
 this-ones-for-basie--buddy-rich--1956|H|L|SC|I
-this-ones-for-blanton--duke-ellington--1972|MAB|LN|CM|I
+this-ones-for-blanton--duke-ellington--1972|HMA|LG|CM|I
 this-ones-for-tedi--johnny-hartman--1985|RM|NL|CM|V
 this-time-im-swingin--dean-martin--1960|HR|G|C|V
 this-time-its-love--kurt-elling--1998|RM|LG|M|V
@@ -2986,7 +2986,7 @@ together--marvin-gaye--1964|RH|G|G|V
 together-again--willis-jackson--1959|BMH|NG|G|I
 together-for-the-first-time--duke-ellington--1961|HM|LG|S|X
 together-for-the-first-time-the-great-reunion--duke-ellington--1961|HM|LG|S|V
-tokyo-96--keith-jarrett--1996|MR|LG|M|I
+tokyo-96--keith-jarrett--1996|HMR|LG|M|I
 tokyo-concerts-vol-1--thelonious-monk--1963|HA|L|C|I
 tommy-flanagan-plays-the-music-of-harold-arlen--tommy-flanagan--1978|MHR|GL|M|I
 tomorrow--stanley-turrentine--1980|MR|G|M|I
@@ -3156,7 +3156,7 @@ where-are-you--frank-sinatra--1957|BR|NL|C|V
 while-my-lady-sleeps--phineas-newborn-jr--1957|RM|NG|C|I
 whipped-cream-other-delights--herb-alpert--1965|H|G|GM|I
 whisper-not--ella-fitzgerald--1966|MRH|LG|C|V
-whisper-not--keith-jarrett--1999|MH|L|M|I
+whisper-not--keith-jarrett--1999|HM|L|M|I
 white-christmas--rosemary-clooney--1996|MRH|G|C|V
 why-dont-you-do-right--kim-hoorweg--2011|HM|G|M|V
 wild-flower--hubert-laws--1972|MAR|LG|MG|I
@@ -3205,7 +3205,7 @@ you-ought-to-think-about-me--jimmy-mcgriff--1990|HM|GL|G|I
 young-at-heart--james-moody--1996|MR|GN|CM|I
 young-jug--gene-ammons--1952|MR|NG|CG|I
 youre-driving-me-crazy--joey-defrancesco--2018|H|GL|GM|V
-youre-gonna-hear-from-me--bill-evans--1969|MR|LG|CM|I
+youre-gonna-hear-from-me--bill-evans--1969|HMR|LG|CM|I
 youre-mine-you--sarah-vaughan--1962|MRH|GL|C|V
 youre-my-thrill--shirley-horn--2001|BR|NL|M|V
 youve-changed--jimmy-heath--1991|MRB|NGL|C|I
