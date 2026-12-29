@@ -862,6 +862,7 @@ export const songs: Song[] = [
         recorded: '1947-02-26',
         location: 'Los Angeles',
         originalRelease: 'Dial 1012/1030 (78)',
+        albumId: 'the-complete-savoy-dial-master-takes--charlie-parker--1947',
         genre: 'Bebop',
         style: 'Bebop',
         danceable: false,

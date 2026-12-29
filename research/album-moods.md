@@ -4,7 +4,7 @@ The explore page (`/explore/`) asks four questions and suggests an album. Each a
 from has a line in [`src/data/album-tags.txt`](../src/data/album-tags.txt):
 
 ```
-id | moods | occasions | sound | voice | title
+id | moods | occasions | sound | voice | title | kind
 ```
 
 The tags describe the **album as a whole**, not one tune. They are judgements, from general knowledge of the album and
@@ -44,7 +44,8 @@ Dancing isn't written down: an album suits dancing when more than half of its re
 
 **Voice**: V = singer on most of it, I = instrumental, X = both.
 
-`id|-` leaves a release out because it isn't an album: a single, a 78, a radio transcription, a stray note.
+**Kind** is left out for an ordinary album. `compilation` is a later collection, `single` a single: recordings from 78s are
+often only on those. `id|?||||title|kind` still waits for its tags; singles aren't suggested, so they keep the `?`.
 
 ## Checked against reviews (December 2026)
 

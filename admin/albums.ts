@@ -2,6 +2,8 @@
 // each holds. With the header's live switch on it lists live albums only, since every tab then counts live
 // recordings only. The album of a recording is read from its `originalRelease` (see albums-data.ts).
 
+import tagsText from '../src/data/album-tags.txt?raw';
+import { parseTags } from '../scripts/album-tags.ts';
 import { buildAlbums, type Album } from './albums-data.ts';
 import { normalize } from './credits.ts';
 import { allPlayable } from './data.ts';
@@ -9,7 +11,7 @@ import { esc, plural } from './format.ts';
 import { saveUrl, state } from './state.ts';
 
 const PAGE = 100;
-const { albums, noTitle, noRelease } = buildAlbums(allPlayable);
+const { albums, noTitle, noRelease } = buildAlbums(allPlayable, new Map([...parseTags(tagsText)].map(([id, t]) => [id, t.title])));
 
 const span = (a: Album) => {
   const first = a.first.slice(0, 4);
