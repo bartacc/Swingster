@@ -1315,7 +1315,7 @@ export const songs: Song[] = [
         originalRelease: 'Delmark (2000)',
         genre: 'Mainstream jazz',
         style: 'Live piano',
-        danceable: true,
+        danceable: false,
         christmas: false,
         live: true,
         note: 'Live at the Jazz Showcase, Chicago, 3 and 4 August 2000 (4:23); date from a snippet of AllMusic.',

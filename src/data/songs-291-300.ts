@@ -342,7 +342,7 @@ export const songs: Song[] = [
         originalRelease: 'Verve, Soul Burst (1966)',
         genre: 'Latin jazz',
         style: 'Latin jazz with Oliver Nelson arrangements',
-        danceable: true,
+        danceable: false,
         christmas: false,
         note: 'The Soul Burst sessions ran February 9–11, 1966.',
         sources: ['https://en.wikipedia.org/wiki/Soul_Burst'],

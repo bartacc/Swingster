@@ -1799,7 +1799,7 @@ export const songs: Song[] = [
         originalRelease: 'Montreux \'77 (1977)',
         genre: 'Mainstream jazz',
         style: 'Mainstream jazz (live)',
-        danceable: true,
+        danceable: false,
         christmas: false,
         live: true,
         note: 'Concert date from MusicBrainz (crowd-edited); Spotify: Montreux \'77 (Live At Montreux Jazz Festival, Montreux, CH / July 13, 1977 / Remastered 1989), 525.',

@@ -2311,7 +2311,7 @@ export const songs: Song[] = [
         originalRelease: 'Decca 741 (78)',
         genre: 'Swing',
         style: 'Solo stride piano',
-        danceable: true,
+        danceable: false,
         christmas: false,
         note: 'Date from a Discogs/DAHR search snippet (Decca 38428); matched on a compilation of his 1934–37 solos.',
         sources: ['https://www.discogs.com/release/8767695-Art-Tatum-I-Aint-Got-Nobody-When-A-Woman-Loves-A-Man'],

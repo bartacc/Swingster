@@ -1920,7 +1920,7 @@ export const songs: Song[] = [
         recorded: '1940-02-22',
         genre: 'Swing',
         style: 'Stride solo piano',
-        danceable: true,
+        danceable: false,
         christmas: false,
         sources: [CJS('get-happy')],
       },

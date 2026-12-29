@@ -1881,7 +1881,7 @@ export const songs: Song[] = [
         originalRelease: 'Fantasy (Cal Tjader Plays Harold Arlen, 1962)',
         genre: 'Latin jazz',
         style: 'Latin jazz with Clare Fischer arrangement',
-        danceable: true,
+        danceable: false,
         christmas: false,
         note: 'Sessions of June 1 and 2, 1960.',
         sources: ['https://en.wikipedia.org/wiki/Cal_Tjader_Plays_Harold_Arlen'],

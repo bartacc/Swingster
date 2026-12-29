@@ -1046,7 +1046,7 @@ export const songs: Song[] = [
         originalRelease: 'Decca 1373 (78)',
         genre: 'Swing',
         style: 'Stride solo piano',
-        danceable: true,
+        danceable: false,
         christmas: false,
         note: 'Date from a DAHR search-result summary (Decca matrix 38388); Spotify has it on Classic Early Solos (1934-1937).',
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000286501'],

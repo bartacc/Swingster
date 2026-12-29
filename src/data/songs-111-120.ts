@@ -57,7 +57,7 @@ export const songs: Song[] = [
         originalRelease: 'Brunswick 6947 (78)',
         genre: 'Swing',
         style: 'Sweet dance band',
-        danceable: true,
+        danceable: false,
         christmas: false,
         isFirstRecording: true,
         note: 'The hit version of 1934, arranged by John Scott Trotter; it reached No. 3.',

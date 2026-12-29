@@ -67,7 +67,7 @@ export const songs: Song[] = [
         recorded: '1933-03-21',
         genre: 'Swing',
         style: 'Stride / solo piano',
-        danceable: true,
+        danceable: false,
         christmas: false,
         note: 'Tatum recorded it only weeks after Ellington’s first version.',
         sources: [CJS('sophisticated-lady')],

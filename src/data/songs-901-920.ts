@@ -1776,7 +1776,7 @@ export const songs: Song[] = [
         originalRelease: 'Fantasy, West Side Story (1961)',
         genre: 'Latin jazz',
         style: 'Latin jazz vibraphone',
-        danceable: true,
+        danceable: false,
         christmas: false,
         sources: ['https://en.wikipedia.org/wiki/West_Side_Story_(Cal_Tjader_album)'],
       },

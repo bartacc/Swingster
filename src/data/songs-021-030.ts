@@ -357,7 +357,7 @@ export const songs: Song[] = [
         originalRelease: 'Piano Starts Here (1968)',
         genre: 'Swing',
         style: 'Swing (live)',
-        danceable: true,
+        danceable: false,
         christmas: false,
         live: true,
         note: 'Concert 1949, Shrine Auditorium, Los Angeles; from Piano Starts Here (1968). Spotify track 2:23.',

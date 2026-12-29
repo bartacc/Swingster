@@ -887,7 +887,7 @@ export const songs: Song[] = [
         originalRelease: 'Verve MGV 8329 (All or Nothing at All)',
         genre: 'Vocal jazz',
         style: 'Slow late-period reading',
-        danceable: false,
+        danceable: true,
         christmas: false,
         sources: ['https://billieholiday.be/album/0014_all_or_nothing_at_all_(mgv_8329).html'],
       },

@@ -729,7 +729,7 @@ export const songs: Song[] = [
         originalRelease: 'Columbia, Heart of Gold',
         genre: 'Mainstream jazz',
         style: 'Solo and trio piano',
-        danceable: true,
+        danceable: false,
         christmas: false,
         note: 'From Heart of Gold (6:26); sessions in February and June 1991, no per-track date (search snippet).',
         sources: ['https://jazzmusicarchives.com/album/ellis-marsalis/heart-of-gold'],

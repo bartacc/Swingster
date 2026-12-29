@@ -840,7 +840,7 @@ export const songs: Song[] = [
         originalRelease: 'Tommy Flanagan Plays the Music of Harold Arlen (Inner City, 1978)',
         genre: 'Mainstream jazz',
         style: 'Piano trio',
-        danceable: true,
+        danceable: false,
         christmas: false,
         note: 'Recorded on September 30 and October 2, 1978; the page gives no per-track date.',
         sources: ['https://en.wikipedia.org/wiki/Tommy_Flanagan_Plays_the_Music_of_Harold_Arlen'],

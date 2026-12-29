@@ -177,6 +177,66 @@ What changed because of the votes:
 
 These calls were made from the catalog's data and knowledge of the recordings, not by listening to each one.
 
+A fourth round (December 29, 2026) covered 40 recordings from the groups the third round left unclear: 33 yes, 4 no, 3 unsure.
+
+**No:**
+
+- *’S Wonderful!*, Sammy Price (1958)
+- *I Know That You Know*, Art Tatum (1949)
+- *Out of This World*, Cal Tjader (1960)
+- *Heat Wave*, Tommy Flanagan Trio (1977)
+
+**Unsure (now marked not danceable):**
+
+- *Baby Won’t You Please Come Home*, Bessie Smith (1923)
+- *For All We Know*, Hal Kemp and His Orchestra (1934)
+- *Ruby*, Sil Austin (1959)
+
+**Yes:**
+
+- *Back Water Blues*, Bessie Smith (with James P. Johnson) (1927)
+- *Sweet Georgia Brown*, Ethel Waters (1925)
+- *Birth of the Blues*, Leo Reisman and His Orchestra (1926)
+- *I’m in the Mood for Love*, Leo Reisman and His Orchestra (1935)
+- *You Stepped Out of a Dream*, Kay Kyser and His Orchestra (1940)
+- *I’m Gonna Sit Right Down and Write Myself a Letter*, Jay McShann (1978)
+- *Pennies from Heaven*, Tab Smith and His Orchestra (1953)
+- *On the Sunny Side of the Street*, Red Prysock and His Orchestra (1958)
+- *There Is No Greater Love*, Charles Brown (1996)
+- *The Peanut Vendor*, Don Azpiazu and His Havana Casino Orchestra (Antonio Machín, vocal) (1930)
+- *Bloomdido*, Tito Puente and His Latin Jazz All Stars (1993)
+- *Tico Tico (Tico No Fuba)*, Paquito D’Rivera (1989)
+- *There Will Never Be Another You*, Zoot Sims and Eddie “Lockjaw” Davis with the Oscar Peterson Trio (The Tenor Giants) (1975)
+- *Blue Moon*, Roy Eldridge and Dizzy Gillespie (1954)
+- *In a Mellotone*, Ben Webster & Associates (1959)
+- *Canadian Sunset*, Jimmy McGriff (1971)
+- *The Masquerade Is Over*, Lou Donaldson Quintet (1970)
+- *Hallelujah I Love Her So*, Maceo Parker (1991)
+- *Watermelon Man*, Jimmy Smith’s Combo (1995)
+- *Organ Grinder’s Swing*, Jimmy Smith Quartet (1990)
+- *Willow Weep for Me*, Billie Holiday (1957)
+- *Just One of Those Things*, Billie Holiday (1957)
+- *P.S. I Love You*, Billie Holiday (1954)
+- *Makin’ Whoopee*, Stacey Kent (2003)
+- *Let’s Fall in Love*, Diana Krall (2001)
+- *Goody Goody*, Mandy Harvey (2014)
+- *Love You Madly*, Carol Sloane (1988)
+- *Old Devil Moon*, Tony Bennett (1994)
+- *But Not for Me*, Sam Cooke (1961)
+- *I Believe in You*, Peggy Lee (1962)
+- *Billie’s Bounce*, Charlie Parker’s Re-Boppers (1945)
+- *Blues in the Closet*, Bud Powell (1956)
+- *Daahoud*, Oscar Peterson Trio (1961)
+
+What changed because of the votes:
+
+- **Solo piano is out** unless it is boogie, blues or steady stride (Waller, Morton, James P. Johnson, Pete Johnson, McShann).
+  Art Tatum's and late Earl Hines's solos are out. Tatum with a band stays.
+- **Cal Tjader's softer standards are out.** His mambo and conga-driven recordings stay, and so do other Latin groups.
+- **Tommy Flanagan's live and fast trio recordings are out**, which narrows the second round's "yes" for his trios.
+- **These groups stay danceable:** blues singers with piano, society dance bands, R&B ballads, jam sessions, funky organ, late
+  Billie Holiday (slow ones with a small band too), light modern singers, pop singers with a swinging band, small-group bebop blues.
+
 ## How to decide, in order
 
 Take the first rule that applies.
@@ -184,7 +244,7 @@ Take the first rule that applies.
 1. **Free jazz, avant-garde, progressive big band** (Kenton-style concert music): no.
 2. **No rhythm section** (a cappella; solo piano, guitar or horn): no, *except* stride and boogie-woogie piano
    (Fats Waller, James P. Johnson, Albert Ammons, Pete Johnson, Meade Lux Lewis, Jimmy Yancey, Pinetop Smith, Jelly
-   Roll Morton, Earl Hines and so on). Their left hand is a rhythm section: yes.
+   Roll Morton and so on). Their left hand is a rhythm section: yes. Art Tatum's solos and Earl Hines's late ones: no.
 3. **Not a 4/4 swing or shuffle feel**: no. That covers waltzes and other 3/4 or 6/8 pieces (*Someday My Prince Will
    Come*, *My Favorite Things*, *All Blues*, *Afro Blue*, *Footprints*, *West Coast Blues*), 5/4 (*Take Five*),
    bossa nova and samba (*Blue Bossa*, *Desafinado*, *Corcovado*, *Wave*…) and modal vamps (*So What*,
@@ -225,8 +285,8 @@ Take the first rule that applies.
    - **Contemporary jazz**: yes for organ groups, big bands, New Orleans, blues, soul and funk. No for fusion,
      neo-traditional and hard-bop small groups, piano trios and the rest.
    - **Latin jazz**: decided before rules 3 and 7, because the Latin percussion keeps a strong pulse. Yes,
-     ballads and 6/8 grooves (*Afro Blue*) included: Afro-Cuban, mambo, Cal Tjader's vibes groups, Latin big
-     bands. No for bossa nova, samba and Brazilian-flavoured pieces, solo, duos and strings. The owner's rule:
+     ballads and 6/8 grooves (*Afro Blue*) included: Afro-Cuban, mambo, Latin big bands, and Cal Tjader when congas
+     or a mambo groove drive it (not his softer standards). No for bossa nova, samba and Brazilian-flavoured pieces, solo, duos and strings. The owner's rule:
      Latin-jazz takes on tunes like *Night in Tunisia* or *Caravan* are danceable. Hard bop and bebop small-group
      versions of the same tunes stay not danceable (see Hard bop and Bebop).
 
@@ -236,7 +296,7 @@ not laws.
 
 ## In the catalog (December 2026)
 
-6,168 of 10,247 recordings are danceable, after the third round took the label off 376. The first pass applied the rules above from each recording's genre,
+6,111 of 10,247 recordings are danceable, after the third and fourth rounds took the label off 433. The first pass applied the rules above from each recording's genre,
 style, personnel, notes and tune, then the owner's two rounds of calibration examples were checked against it. The admin
 dashboard tags every danceable recording in its Songs and Albums lists, so mistakes are easy to find and fix
 by hand.

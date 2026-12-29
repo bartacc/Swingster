@@ -644,7 +644,7 @@ export const songs: Song[] = [
         originalRelease: 'Jazz at the Blackhawk (1960)',
         genre: 'Latin jazz',
         style: 'Latin jazz (live)',
-        danceable: true,
+        danceable: false,
         christmas: false,
         live: true,
         note: 'Concert date from MusicBrainz (crowd-edited); Spotify: The Vinyl Masters: Jazz At The Blackhawk, 290.',

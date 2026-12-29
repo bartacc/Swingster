@@ -376,7 +376,7 @@ export const songs: Song[] = [
         originalRelease: 'French Vogue/Decca sessions, issued on Jazz in Paris (Gitanes, 2002)',
         genre: 'Mainstream jazz',
         style: 'Solo piano',
-        danceable: true,
+        danceable: false,
         christmas: false,
         note: 'Tracks 17-24 recorded October 1958 per the same album listing; Doc Cheatham plays on tracks 17, 19, 20, 22, 24 only.',
         sources: ['https://musicbrainz.org/release/cddb9735-3523-49a5-a5da-91a156e85f1f', 'https://www.jazzmusicarchives.com/album/sammy-price/play-george-gershwin(compilation)'],

@@ -1710,7 +1710,7 @@ export const songs: Song[] = [
         originalRelease: 'Chiaroscuro CD 200',
         genre: 'Swing',
         style: 'Solo piano',
-        danceable: true,
+        danceable: false,
         christmas: false,
         note: 'From In New Orleans (7:23); the date comes from a Chiaroscuro catalogue snippet.',
         sources: ['https://chiaroscurojazz.org/catalog/in-new-orleans/'],

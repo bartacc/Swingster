@@ -1378,7 +1378,7 @@ export const songs: Song[] = [
         originalRelease: 'A Fuego Vivo (1982)',
         genre: 'Latin jazz',
         style: 'Latin jazz (live)',
-        danceable: true,
+        danceable: false,
         christmas: false,
         live: true,
         note: 'Concert date from MusicBrainz (crowd-edited); Spotify: A Fuego Vivo (Live), 415.',
