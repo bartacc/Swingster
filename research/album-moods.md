@@ -4,7 +4,7 @@ The explore page (`/explore/`) asks four questions and suggests an album. Each a
 from has a line in [`src/data/album-tags.txt`](../src/data/album-tags.txt):
 
 ```
-id | moods | occasions | sound | voice | corrected title (optional)
+id | moods | occasions | sound | voice | title
 ```
 
 The tags describe the **album as a whole**, not one tune. They are judgements, from general knowledge of the album and

@@ -80,23 +80,29 @@ itself. **Show another album** gives another match; **Start over** asks again. A
 strict choice; for the rest, the best-fitting albums come first, in random order, and the page says when one isn't
 a perfect match.
 
-It has its own small data file, `src/data/albums.json`, so the page doesn't load the song catalog. That file is
-generated, one album per line, from the catalog's `originalRelease` fields, `src/data/album-tags.txt` (moods,
-occasions, sound and voice; rules in [`research/album-moods.md`](research/album-moods.md)) and
-`src/data/album-links.json`. Releases that name no album (singles, 78s, a label and number) aren't in it. After
-changing the catalog or the tags:
+#### Albums and recordings
 
-```bash
-npm run albums:build -- --untagged
-```
+A recording first released on an album has an `albumId`, next to the free-text `originalRelease`. The id is that
+album's line in `src/data/album-tags.txt`, which holds its title, moods, occasions, sound and voice (rules in
+[`research/album-moods.md`](research/album-moods.md)). Recordings first released on a single, a 78 or a release that
+gives only a label and number have none.
 
-lists albums that need a line in `album-tags.txt`, and
+`src/data/albums.json` is generated from those two and `src/data/album-links.json`, one album per line, so the
+explore page doesn't load the whole song catalog. After changing any of them:
 
 ```bash
 npm run albums:build
 ```
 
-writes `albums.json`. A test fails when an album has no tags or the file is out of date.
+For new recordings,
+
+```bash
+npm run albums:build -- --missing
+```
+
+lists releases that read like an album but have no `albumId`, with a suggested id. Give the recordings that id, or an
+existing one, and a new album a line in `album-tags.txt` (`id|-` when it isn't an album after all). Tests fail when an
+`albumId` is missing or unknown, an album has no recordings, or `albums.json` is out of date.
 
 Only albums with a Spotify album id are suggested, so the link always opens an album. The ids in `album-links.json`
 come from Wikidata and MusicBrainz (each checked against the title Spotify gives) and from
@@ -169,7 +175,7 @@ Open <http://127.0.0.1:5175>. It has four tabs, and every filter is kept in the 
 - **Albums**: every album the playable recordings were first released on, with its songs, recordings and recording
   years; sort by most songs, title or oldest, and search by album, artist, venue or song. Open an album to see its
   tracks. The album comes from each recording's `originalRelease`, with label, catalog number, format and year taken
-  off ("Columbia (Concert by the Sea, 1956)" → Concert by the Sea). Singles and releases that name only a label and
+  off ("Columbia (Concert by the Sea, 1956)" → Concert by the Sea). Recordings with the same `albumId` are always one album. Singles and releases that name only a label and
   number ("Victor 26304 (78)") aren't listed. With **Live recordings only** on, the tab becomes **Live albums**.
 
 `npm run admin:build` writes a static copy to `dist-admin/`, for the site's base path plus `admin/`. To try it

@@ -5,7 +5,8 @@
 // what's left after the label, catalog number, format and year are taken off. Releases that name only a label
 // and a number ("Victor 26304 (78)", "Blue Note BLP 1528") have no album title and aren't albums here.
 //
-// Recordings whose titles match are one album when they share a billed artist or a release year, so
+// A recording with an `albumId` belongs to that album, whatever its release text says. For the rest,
+// recordings whose titles match are one album when they share a billed artist or a release year, so
 // "Live in Paris (2002)" by Diana Krall and "Live in Paris (1996)" by Stan Getz stay two albums while
 // "Twelve Nights in Hollywood" and "Twelve Nights in Hollywood (2009)" are one.
 
@@ -123,6 +124,8 @@ const clean = (s: string) => s.replace(/^["“](.*)["”]$/, '$1').replace(/\s+/
 
 export interface Album {
   key: string;
+  /** The recordings' `albumId`, when they have one. */
+  id?: string;
   /** The most common spelling of the title. */
   title: string;
   /** Billed artists, most recordings first. */
@@ -161,26 +164,28 @@ export function buildAlbums(items: SongRecording[]): Albums {
       continue;
     }
     const { title, year } = parseRelease(raw);
-    const key = title && normalize(title);
+    // An albumId starts with "=" here so it can't equal a title.
+    const id = item.recording.albumId;
+    const key = id ? `=${id}` : title && normalize(title);
     if (!key) {
       noTitle++;
       continue;
     }
     const list = byTitle.get(key) ?? [];
-    list.push({ item, title: title!, year, artists: new Set(billedNames(item.recording.performer).map(normalize)) });
+    list.push({ item, title: title ?? raw, year, artists: new Set(billedNames(item.recording.performer).map(normalize)) });
     byTitle.set(key, list);
   }
 
   const albums: Album[] = [];
   for (const [key, list] of byTitle) {
-    // Same title: one album when recordings share an artist or a release year.
+    // Same albumId: one album. Same title: one when recordings share an artist or a release year.
     const parent = list.map((_, i) => i);
     const find = (i: number): number => (parent[i] === i ? i : (parent[i] = find(parent[i])));
     for (let i = 0; i < list.length; i++) {
       for (let j = i + 1; j < list.length; j++) {
         const a = list[i];
         const b = list[j];
-        if ((a.year !== undefined && a.year === b.year) || [...a.artists].some((n) => b.artists.has(n))) parent[find(j)] = find(i);
+        if (a.item.recording.albumId || (a.year !== undefined && a.year === b.year) || [...a.artists].some((n) => b.artists.has(n))) parent[find(j)] = find(i);
       }
     }
     const groups = new Map<number, typeof list>();
@@ -200,6 +205,7 @@ export function buildAlbums(items: SongRecording[]): Albums {
       const sorted = group.map((e) => e.item).sort((a, b) => a.recording.recorded.localeCompare(b.recording.recorded));
       albums.push({
         key: groups.size > 1 ? `${key}#${++n}` : key,
+        ...(sorted[0].recording.albumId ? { id: sorted[0].recording.albumId } : {}),
         title: byCount(titles)[0],
         artists: byCount(artists),
         releases: byCount(releases),

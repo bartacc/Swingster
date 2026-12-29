@@ -43,6 +43,11 @@ export interface Recording {
   location?: string;
   /** Record or album the recording was first issued on (not a later reissue). */
   originalRelease?: string;
+  /**
+   * The album `originalRelease` names: an id from src/data/album-tags.txt, which src/data/albums.json has too.
+   * Missing when it names no album (a single, a 78, a label and number).
+   */
+  albumId?: string;
   /** One of GENRES; used by the genre filter. Classified by the band's style, even when there's a vocal. */
   genre: Genre;
   /** Free-text description of the style, more detailed than the genre (e.g. "Hard bop (live)"). */

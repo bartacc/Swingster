@@ -60,8 +60,12 @@ describe('albums.json', () => {
     linksJson as Links,
   );
 
-  it('has tags for every album in the catalog (npm run albums:build -- --untagged lists the missing ones)', () => {
-    expect(built.untagged).toEqual([]);
+  it('has an albumId on every recording first released on an album (npm run albums:build -- --missing lists the others)', () => {
+    expect(built.unassigned.map((a) => a.title)).toEqual([]);
+  });
+
+  it('has an album for every albumId, and a recording for every album', () => {
+    expect(built.problems).toEqual([]);
   });
 
   it('is up to date with the catalog, tags and links (run npm run albums:build)', () => {

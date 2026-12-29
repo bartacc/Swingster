@@ -14,19 +14,18 @@ export interface AlbumTags {
   occasions: Occasion[];
   sound: Sound[];
   vocals: Vocals;
-  /** Corrects a title the catalog's free text doesn't give cleanly. */
-  title?: string;
+  title: string;
 }
 
-/** A stable id from the album's title, first billed artist and first recording year. */
+/** The id to give a new album: from its title, first billed artist and first recording year. Once given, an id stays. */
 export function albumId(a: Pick<Album, 'title' | 'artists' | 'first'>): string {
   const slug = (s: string) => normalize(s).normalize('NFKD').replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-+|-+$/g, '');
   return [slug(a.title).slice(0, 120), slug(a.artists[0] ?? 'unknown').slice(0, 30), a.first.slice(0, 4)].join('--');
 }
 
 /**
- * Reads album-tags.txt: `id|moods|occasions|sound|vocals|title`, letters as in the tables above, title optional.
- * `id|-` says the release isn't an album (a single, a radio transcription), so it's left out: null here.
+ * Reads album-tags.txt: `id|moods|occasions|sound|vocals|title`, letters as in the tables above.
+ * `id|-` says a release that looks like an album isn't one (a single, a radio transcription): null here.
  */
 export function parseTags(text: string): Map<string, AlbumTags | null> {
   const tags = new Map<string, AlbumTags | null>();
@@ -43,12 +42,13 @@ export function parseTags(text: string): Map<string, AlbumTags | null> {
       if (!found.length || found.length > max || new Set(found).size !== found.length) fail(`expected 1 to ${max} different letters in "${s}"`);
       return found;
     };
+    if (!title) fail('no title');
     tags.set(id, {
       moods: letters(moods, MOODS, 3),
       occasions: letters(occasions, OCCASIONS, 3),
       sound: letters(sound, SOUNDS, 2),
       vocals: letters(vocals, VOCALS, 1)[0],
-      ...(title ? { title } : {}),
+      title,
     });
   });
   return tags;
@@ -57,35 +57,30 @@ export function parseTags(text: string): Map<string, AlbumTags | null> {
 /** album-links.json: album id → its Spotify album. `on` is that album's title when it's a reissue or compilation with another name. */
 export type Links = Record<string, { album: string; on?: string }>;
 
-/** Joins the catalog's albums with their tags and links. Two spellings that end up with one title and artist become one album. */
+/** Joins the albums the catalog's recordings point to with their tags and links, and finds what doesn't add up. */
 export function toExploreAlbums(
   source: Album[],
   tags: Map<string, AlbumTags | null>,
   links: Links,
-): { albums: ExploreAlbum[]; untagged: string[]; dropped: number } {
-  const byName = new Map<string, { id: string; t: AlbumTags; title: string; artists: string[]; items: Album['items'] }>();
-  const untagged: string[] = [];
-  let dropped = 0;
-  for (const a of [...source].sort((x, y) => y.items.length - x.items.length || (albumId(x) < albumId(y) ? -1 : 1))) {
-    const id = albumId(a);
+): { albums: ExploreAlbum[]; unassigned: Album[]; problems: string[] } {
+  // Releases that read like an album, but whose recordings have no albumId.
+  const unassigned = source.filter((a) => !a.id && tags.get(albumId(a)) !== null);
+  const used = source.filter((a): a is Album & { id: string } => a.id !== undefined);
+  const ids = new Set(used.map((a) => a.id));
+  const problems = [
+    ...used.filter((a) => !tags.get(a.id)).map((a) => `albumId "${a.id}" isn't in album-tags.txt`),
+    ...[...tags].filter(([id, t]) => t && !ids.has(id)).map(([id]) => `no recording has the albumId "${id}"`),
+  ];
+  const albums = used.flatMap(({ id, artists, items }): ExploreAlbum[] => {
     const t = tags.get(id);
-    if (t === undefined) untagged.push(id);
-    if (t === null) dropped++;
-    if (!t) continue;
-    const title = t.title ?? a.title;
-    const key = `${normalize(title)}|${normalize(a.artists[0] ?? '')}`;
-    const same = byName.get(key);
-    if (same) same.items = [...same.items, ...a.items];
-    else byName.set(key, { id, t, title, artists: a.artists, items: a.items });
-  }
-  const albums = [...byName.values()].map(({ id, t, title, artists, items }): ExploreAlbum => {
+    if (!t) return [];
     const rs = items.map((i) => i.recording);
     const years = rs.map((r) => Number(r.recorded.slice(0, 4)));
     const [from, to] = [Math.min(...years), Math.max(...years)];
     const link = links[id];
-    return {
+    return [{
       id,
-      title,
+      title: t.title,
       artist: artists.length > 3 ? `${artists.slice(0, 3).join(', ')} and others` : artists.join(', '),
       years: from === to ? String(from) : `${from}–${to}`,
       ...(rs.every((r) => r.dateIsRelease) ? { released: true as const } : {}),
@@ -99,9 +94,9 @@ export function toExploreAlbums(
       occasions: rs.filter((r) => r.danceable).length * 2 > rs.length ? [...t.occasions, 'dancing'] : t.occasions,
       vocals: t.vocals,
       sound: t.sound,
-    };
+    }];
   });
-  return { albums: albums.sort((a, b) => (a.id < b.id ? -1 : 1)), untagged, dropped };
+  return { albums: albums.sort((a, b) => (a.id < b.id ? -1 : 1)), unassigned, problems };
 }
 
 function mostCommon(xs: string[]): string {
