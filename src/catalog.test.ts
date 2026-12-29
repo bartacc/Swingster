@@ -247,6 +247,40 @@ describe('Session', () => {
     expect(s.totalCount).toBe(5);
   });
 
+  it('leaves recordings marked not danceable out of danceable only, across sessions and resets', () => {
+    const s = new Session();
+    const basie = recording('alpha-basie');
+    s.setNotDanceable('alpha-basie', true);
+    expect(s.isDanceable(basie)).toBe(false);
+    // Only the danceable filter cares.
+    expect(s.matches(basie)).toBe(true);
+    s.setDanceableOnly(true);
+    expect(s.matches(basie)).toBe(false);
+    expect(s.totalCount).toBe(3);
+    s.reset();
+    const later = new Session();
+    expect(later.notDanceable().map((p) => p.recording.id)).toEqual(['alpha-basie']);
+    expect(later.matches(basie)).toBe(false);
+    later.setNotDanceable('alpha-basie', false);
+    expect(later.matches(basie)).toBe(true);
+    expect(new Session().notDanceable()).toEqual([]);
+  });
+
+  it('still counts a recording marked not danceable after it was heard, until Reset session', () => {
+    const s = new Session();
+    s.setDanceableOnly(true);
+    s.markPlayed('alpha-basie');
+    s.setNotDanceable('alpha-basie', true);
+    expect([s.playedSelectedCount, s.totalCount]).toEqual([1, 4]);
+    s.reset();
+    expect([s.playedSelectedCount, s.totalCount]).toEqual([0, 3]);
+  });
+
+  it('forgets not-danceable marks the catalog agrees with or no longer has', () => {
+    localStorage.setItem('swingster.notDanceable', JSON.stringify(['beta-ella', 'gone', 'gamma-oliver']));
+    expect(new Session().notDanceable().map((p) => p.recording.id)).toEqual(['gamma-oliver']);
+  });
+
   it('plays danceable recordings only when asked, and remembers it across sessions', () => {
     const s = new Session();
     expect(s.danceableOnly).toBe(false);

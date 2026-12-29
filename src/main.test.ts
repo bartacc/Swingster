@@ -783,6 +783,67 @@ describe('playing a tune', () => {
   });
 });
 
+describe('Not danceable', () => {
+  const marked = () => JSON.parse(localStorage.getItem('swingster.notDanceable') ?? '[]');
+
+  it('marks the tune playing, before or after Reveal, and takes it back', async () => {
+    localStorage.setItem('swingster.danceableOnly', '1');
+    const player = await startPlaying();
+    const id = player.play.mock.calls[0][0].replace('sp-', '');
+    expect(text('#flop')).toBe('Not danceable D');
+    await click('#flop');
+    expect(text('#flop')).toBe('✓ Marked not danceable · Undo');
+    expect(marked()).toEqual([id]);
+    // It plays on, still unrevealed.
+    expect($('#reveal')).not.toBeNull();
+    expect(player.play).toHaveBeenCalledTimes(1);
+    await key('r');
+    expect(text('#flop')).toBe('✓ Marked not danceable · Undo');
+    await key('d');
+    expect(text('#flop')).toBe('Not danceable D');
+    expect(marked()).toEqual([]);
+    // Not from behind the drawer.
+    await key('i');
+    await key('d');
+    expect(marked()).toEqual([]);
+  });
+
+  it('is only offered while playing danceable tunes only', async () => {
+    await startPlaying();
+    expect($('#flop')).toBeNull();
+    await key('d');
+    expect(marked()).toEqual([]);
+  });
+
+  it('lists the marked recordings on the start screen, to undo or copy', async () => {
+    localStorage.setItem('swingster.notDanceable', JSON.stringify(['alpha-basie', 'gamma-oliver']));
+    localStorage.setItem('swingster.danceableOnly', '1');
+    const writeText = vi.fn(async (_: string) => {});
+    vi.stubGlobal('navigator', { ...navigator, clipboard: { writeText } });
+    await boot();
+    expect(text('#flops summary')).toBe('2 recordings you marked not danceable');
+    expect(text('#left')).toBe('2 recordings of 2 tunes left in this session.');
+    await click('#copy-flops');
+    expect(writeText).toHaveBeenCalledWith(
+      'alpha-basie: Alpha Stomp, Count Basie and His Orchestra (1930)\ngamma-oliver: Gamma Shuffle, King Oliver (1926)',
+    );
+    expect(text('#copy-flops')).toBe('Copied');
+    await click('#flops [data-id="alpha-basie"]');
+    expect(marked()).toEqual(['gamma-oliver']);
+    expect(text('#left')).toBe('3 recordings of 2 tunes left in this session.');
+    await click('#flops [data-id="gamma-oliver"]');
+    expect($('#flops')!.hidden).toBe(true);
+  });
+
+  it('shows the list to copy by hand without clipboard access', async () => {
+    localStorage.setItem('swingster.notDanceable', JSON.stringify(['gamma-oliver']));
+    vi.stubGlobal('navigator', { ...navigator, clipboard: undefined });
+    await boot();
+    await click('#copy-flops');
+    expect($<HTMLTextAreaElement>('#flops textarea')!.value).toBe('gamma-oliver: Gamma Shuffle, King Oliver (1926)');
+  });
+});
+
 describe('transport', () => {
   it('shows play/pause, position and length, and follows the player', async () => {
     const player = await startPlaying();
