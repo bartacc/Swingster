@@ -780,7 +780,7 @@ export const songs: Song[] = [
         originalRelease: 'Coral 61362 (78), 1955',
         genre: 'Vocal jazz',
         style: 'Pop cover',
-        danceable: true,
+        danceable: false,
         christmas: false,
         note: 'Coral 61362. From Teresa; 2:44.',
         sources: ['https://adp.library.ucsb.edu/index.php/matrix/refer/2000315583'],

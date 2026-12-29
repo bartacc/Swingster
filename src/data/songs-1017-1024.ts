@@ -313,7 +313,7 @@ export const songs: Song[] = [
         originalRelease: 'George Russell Sextet in K.C., 1961',
         genre: 'Modal & post-bop',
         style: 'Modal / post-bop (live)',
-        danceable: true,
+        danceable: false,
         christmas: false,
         live: true,
         note: 'No session date found; original release 1961. From George Russell Sextet in K.C.; 11:01. Release date from MusicBrainz (crowd-edited, sole source).',
