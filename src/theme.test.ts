@@ -130,6 +130,13 @@ describe('fetchCover', () => {
     expect(fetchMock).toHaveBeenCalledWith('https://open.spotify.com/oembed?url=https://open.spotify.com/track/track123');
   });
 
+  it('can ask for an album', async () => {
+    const fetchMock = vi.fn(async () => new Response('{}'));
+    vi.stubGlobal('fetch', fetchMock);
+    await fetchCover('album1', 'album');
+    expect(fetchMock).toHaveBeenCalledWith('https://open.spotify.com/oembed?url=https://open.spotify.com/album/album1');
+  });
+
   it('returns null when Spotify has no thumbnail, answers an error, or cannot be reached', async () => {
     vi.stubGlobal('fetch', async () => new Response('{}'));
     expect(await fetchCover('x')).toBeNull();

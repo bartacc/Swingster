@@ -17,14 +17,19 @@ export interface ExploreAlbum {
   live?: true;
   /** Up to four of its tunes that are in the game. */
   tunes: string[];
-  /** One of its tracks: gives the cover, and the link while the album's own id isn't known. */
+  /** One of its tracks, used to look up the album (scripts/album-links.mjs). */
   spotifyTrackId: string;
+  /** Its page on Spotify. The page suggests only albums that have one. */
   spotifyAlbumId?: string;
+  /** Set when Spotify only has these recordings on a reissue or compilation: that one's title. */
+  spotifyTitle?: string;
   moods: Mood[];
   occasions: Occasion[];
   vocals: Vocals;
   sound: Sound[];
 }
+
+export type LinkedAlbum = ExploreAlbum & { spotifyAlbumId: string };
 
 export interface Answers {
   mood: Mood;
@@ -88,14 +93,14 @@ export const QUESTIONS: Question[] = [
 /** Mood counts most: it's the question the page is about. */
 const POINTS = { mood: 3, occasion: 2, sound: 2 };
 
-export interface Match {
-  album: ExploreAlbum;
+export interface Match<A extends ExploreAlbum = ExploreAlbum> {
+  album: A;
   /** The answers this album doesn't fit; empty for a perfect match. */
   misses: ('mood' | 'occasion' | 'sound')[];
 }
 
 /** How an album fits the answers, or null when it's ruled out: a singer or instruments only is a strict choice. */
-export function fit(album: ExploreAlbum, a: Answers): Match | null {
+export function fit<A extends ExploreAlbum>(album: A, a: Answers): Match<A> | null {
   if (a.vocals === 'instrumental' && album.vocals !== 'instrumental') return null;
   if (a.vocals === 'vocal' && album.vocals === 'instrumental') return null;
   const misses: Match['misses'] = [];
@@ -109,8 +114,8 @@ export function fit(album: ExploreAlbum, a: Answers): Match | null {
  * A random album among those that fit the answers best and aren't in `shown`. Once the best are used up, the
  * next best follow. null when every album the singer/instruments answer allows has been shown.
  */
-export function suggest(albums: ExploreAlbum[], a: Answers, shown: ReadonlySet<string>, random: () => number = Math.random): Match | null {
-  let best: Match[] = [];
+export function suggest<A extends ExploreAlbum>(albums: A[], a: Answers, shown: ReadonlySet<string>, random: () => number = Math.random): Match<A> | null {
+  let best: Match<A>[] = [];
   let lowest = Infinity;
   for (const album of albums) {
     if (shown.has(album.id)) continue;
@@ -126,7 +131,4 @@ export function suggest(albums: ExploreAlbum[], a: Answers, shown: ReadonlySet<s
   return best.length ? best[Math.floor(random() * best.length)] : null;
 }
 
-/** The album's page on Spotify, or one of its tracks' while the album's id isn't known. */
-export function spotifyUrl(album: ExploreAlbum): string {
-  return album.spotifyAlbumId ? `https://open.spotify.com/album/${album.spotifyAlbumId}` : `https://open.spotify.com/track/${album.spotifyTrackId}`;
-}
+export const spotifyUrl = (album: LinkedAlbum) => `https://open.spotify.com/album/${album.spotifyAlbumId}`;

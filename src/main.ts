@@ -19,7 +19,7 @@ import { esc } from './html';
 import { iconImg } from './icons';
 import { parseLineup } from './lineup';
 import { DeviceGoneError, hasWidevine, listDevices, mediaActions, RemotePlayer, SwingPlayer, type Device, type PlaybackInfo, type Player } from './player';
-import { contrast, extractPalette, fetchCover, type Palette } from './theme';
+import { SLEEVE, applyColors, coverColors, extractPalette, fetchCover, type Palette } from './theme';
 import { createWall, sleeve, type Wall } from './wall';
 
 const app = document.querySelector<HTMLDivElement>('#app')!;
@@ -181,37 +181,8 @@ addEventListener('resize', () => {
 
 // ---------- colours ----------
 
-interface Colors {
-  bg: string;
-  ink: string;
-  accent: string;
-}
-
-/** The plain paper-sleeve colours: every screen before Reveal, and after it until the cover's colours load. */
-const SLEEVE: Colors = { bg: '#2a2420', ink: '#efe4cc', accent: '#d9a54a' };
-
-/**
- * After Reveal the background is the cover's main colour, text is black or white, whichever reads better,
- * and the accent is the first cover colour that still reads on it (else the text colour). A black-and-white
- * cover stays black and white: its accent is its lightest or darkest tone, never a colour pushed out of a
- * grey. Before Reveal nothing may depend on the recording, so it's the sleeve (also while the cover loads).
- */
-function themeColors(): Colors {
-  const p = palette;
-  if (!revealed || !current || !p) return SLEEVE;
-  const bg = p.dominant;
-  const ink = contrast('#ffffff', bg) >= contrast('#141414', bg) ? '#ffffff' : '#141414';
-  const inks = p.mono ? [p.light, p.dark] : [p.vibrant, p.vibrant2, p.light, p.dark];
-  return { bg, ink, accent: inks.find((c) => contrast(c, bg) >= 3) ?? ink };
-}
-
-function applyTheme(): void {
-  const c = themeColors();
-  const s = document.documentElement.style;
-  s.setProperty('--c-bg', c.bg);
-  s.setProperty('--c-ink', c.ink);
-  s.setProperty('--c-accent', c.accent);
-}
+/** Before Reveal nothing may depend on the recording, so it's the plain sleeve (also while the cover loads). */
+const applyTheme = () => applyColors(revealed && current && palette ? coverColors(palette) : SLEEVE);
 
 /** Remember the cover and work out its palette in the background. Nothing shows it until Reveal. */
 function setCover(url: string | null): void {

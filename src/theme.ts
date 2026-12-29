@@ -119,10 +119,41 @@ export function contrast(a: string, b: string): number {
   return (x + 0.05) / (y + 0.05);
 }
 
-/** Album cover from Spotify's public oEmbed endpoint. Used only by the dev preview, which has no player. */
-export async function fetchCover(spotifyId: string): Promise<string | null> {
+// ---------- page colours ----------
+
+export interface Colors {
+  bg: string;
+  ink: string;
+  accent: string;
+}
+
+/** The plain paper-sleeve colours: every screen that shows no album cover, or while the cover's colours load. */
+export const SLEEVE: Colors = { bg: '#2a2420', ink: '#efe4cc', accent: '#d9a54a' };
+
+/**
+ * The page's colours for a cover: the background is the cover's main colour, text is black or white, whichever
+ * reads better, and the accent is the first cover colour that still reads on it (else the text colour). A
+ * black-and-white cover stays black and white: its accent is its lightest or darkest tone, never a colour
+ * pushed out of a grey.
+ */
+export function coverColors(p: Palette): Colors {
+  const bg = p.dominant;
+  const ink = contrast('#ffffff', bg) >= contrast('#141414', bg) ? '#ffffff' : '#141414';
+  const inks = p.mono ? [p.light, p.dark] : [p.vibrant, p.vibrant2, p.light, p.dark];
+  return { bg, ink, accent: inks.find((c) => contrast(c, bg) >= 3) ?? ink };
+}
+
+export function applyColors(c: Colors): void {
+  const s = document.documentElement.style;
+  s.setProperty('--c-bg', c.bg);
+  s.setProperty('--c-ink', c.ink);
+  s.setProperty('--c-accent', c.accent);
+}
+
+/** Cover of a track or album from Spotify's public oEmbed endpoint, which needs no login. */
+export async function fetchCover(spotifyId: string, kind: 'track' | 'album' = 'track'): Promise<string | null> {
   try {
-    const res = await fetch(`https://open.spotify.com/oembed?url=https://open.spotify.com/track/${spotifyId}`);
+    const res = await fetch(`https://open.spotify.com/oembed?url=https://open.spotify.com/${kind}/${spotifyId}`);
     if (!res.ok) return null;
     const data = (await res.json()) as { thumbnail_url?: string };
     return data.thumbnail_url ?? null;

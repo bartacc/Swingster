@@ -4,7 +4,7 @@ import tagsText from '../data/album-tags.txt?raw';
 import linksJson from '../data/album-links.json';
 import { isPlayable, songs } from '../catalog';
 import { buildAlbums } from '../../admin/albums-data';
-import { parseTags, toExploreAlbums } from '../../scripts/album-tags';
+import { parseTags, toExploreAlbums, type Links } from '../../scripts/album-tags';
 import { QUESTIONS, fit, spotifyUrl, suggest, type Answers, type ExploreAlbum } from './match';
 
 const albums = albumsJson as unknown as ExploreAlbum[];
@@ -49,16 +49,15 @@ describe('suggest', () => {
   });
 });
 
-it('links to the album, or to a track while the album id is unknown', () => {
-  expect(spotifyUrl(album('a'))).toBe('https://open.spotify.com/track/t-a');
-  expect(spotifyUrl(album('a', { spotifyAlbumId: 'x' }))).toBe('https://open.spotify.com/album/x');
+it('links to the album', () => {
+  expect(spotifyUrl({ ...album('a'), spotifyAlbumId: 'x' })).toBe('https://open.spotify.com/album/x');
 });
 
 describe('albums.json', () => {
   const built = toExploreAlbums(
     buildAlbums(songs.flatMap((song) => song.recordings.filter(isPlayable).map((recording) => ({ song, recording })))).albums,
     parseTags(tagsText),
-    linksJson as Record<string, { album: string; track: string } | null>,
+    linksJson as Links,
   );
 
   it('has tags for every album in the catalog (npm run albums:build -- --untagged lists the missing ones)', () => {

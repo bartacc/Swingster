@@ -1,4 +1,7 @@
 /* The explore page; everything else comes from ../style.css. */
+/* The page fades between covers' colours, but not on load: that faded the first question in from black on black.
+   main.ts adds .ready once the first screen has been drawn. */
+html:not(.ready) body { transition: none; }
 .top a.brand { color: inherit; text-decoration: none; }
 a.pill-btn, a.big { text-decoration: none; }
 h1:focus { outline: none; }

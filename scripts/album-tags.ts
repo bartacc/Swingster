@@ -54,11 +54,14 @@ export function parseTags(text: string): Map<string, AlbumTags | null> {
   return tags;
 }
 
+/** album-links.json: album id → its Spotify album. `on` is that album's title when it's a reissue or compilation with another name. */
+export type Links = Record<string, { album: string; on?: string }>;
+
 /** Joins the catalog's albums with their tags and links. Two spellings that end up with one title and artist become one album. */
 export function toExploreAlbums(
   source: Album[],
   tags: Map<string, AlbumTags | null>,
-  links: Record<string, { album: string; track: string } | null>,
+  links: Links,
 ): { albums: ExploreAlbum[]; untagged: string[]; dropped: number } {
   const byName = new Map<string, { id: string; t: AlbumTags; title: string; artists: string[]; items: Album['items'] }>();
   const untagged: string[] = [];
@@ -89,8 +92,9 @@ export function toExploreAlbums(
       genre: mostCommon(rs.map((r) => r.genre)),
       ...(rs.filter((r) => r.live).length * 2 > rs.length ? { live: true as const } : {}),
       tunes: [...new Set(items.map((i) => i.song.title))].slice(0, 4),
-      spotifyTrackId: link?.track ?? rs[0].spotifyId,
+      spotifyTrackId: rs[0].spotifyId,
       ...(link ? { spotifyAlbumId: link.album } : {}),
+      ...(link?.on ? { spotifyTitle: link.on } : {}),
       moods: t.moods,
       occasions: rs.filter((r) => r.danceable).length * 2 > rs.length ? [...t.occasions, 'dancing'] : t.occasions,
       vocals: t.vocals,

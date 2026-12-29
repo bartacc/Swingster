@@ -98,10 +98,13 @@ npm run albums:build
 
 writes `albums.json`. A test fails when an album has no tags or the file is out of date.
 
-`npm run albums:links -- 200` looks up the Spotify album ids of 200 more albums (one request each, through the shared
-throttle described under [Re-checking the Spotify IDs](#re-checking-the-spotify-ids)); run `albums:build` afterwards.
-An album without one links to one of its tracks on Spotify instead. Covers come from the same track, so where the
-catalog's track is on a reissue or compilation, that release's cover is shown.
+Only albums with a Spotify album id are suggested, so the link always opens an album. The ids in `album-links.json`
+come from Wikidata and MusicBrainz (each checked against the title Spotify gives) and from
+`npm run albums:links -- 200`, which looks up 200 more albums: one request each, through the shared throttle described
+under [Re-checking the Spotify IDs](#re-checking-the-spotify-ids). Run `albums:build` afterwards. When Spotify only has
+the recordings on a reissue or compilation with another title, that one is linked and the page names it.
+
+The page takes its colours from the album cover, as the game does after Reveal.
 
 ### Hosting on GitHub Pages
 

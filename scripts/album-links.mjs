@@ -5,11 +5,10 @@
 //
 // It takes one request per album (the album of the album's first track), through the shared throttle: at the
 // default pace and daily cap the whole list takes several days. Progress is saved after every album, so it can
-// be stopped at any time and carries on where it left off. Until an album is looked up, the explore page links
-// to one of its tracks instead.
+// be stopped at any time and carries on where it left off. The explore page only suggests albums that have a link.
 //
-// Many catalog tracks are on a reissue or a compilation on Spotify. An album is only linked when its Spotify title
-// matches ours; otherwise null is saved, so it isn't asked again, and the page keeps the track link.
+// Many catalog tracks are on a reissue or a compilation on Spotify. When its title doesn't match ours it's saved as
+// `on`, and the page says "On Spotify it's part of …".
 
 import { readFileSync, writeFileSync } from 'node:fs';
 import { clientCredentials, spotifyGet } from './spotify-throttle.mjs';
@@ -53,10 +52,12 @@ for (const a of todo) {
     continue;
   }
   const ok = sameAlbum(a.title, t.album.name);
-  links[a.id] = ok ? { album: t.album.id, track: a.spotifyTrackId } : null;
+  // Read again: another tool may have added links since the last request.
+  links = JSON.parse(readFileSync(file('album-links.json'), 'utf8'));
+  links[a.id] = ok ? { album: t.album.id } : { album: t.album.id, on: t.album.name };
   if (ok) found++;
   const sorted = Object.fromEntries(Object.entries(links).sort(([x], [y]) => (x < y ? -1 : 1)));
   writeFileSync(file('album-links.json'), `{\n${Object.entries(sorted).map(([k, v]) => `${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n')}\n}\n`);
   console.log(`${ok ? 'OK ' : 'no '} ${a.title} | ${t.album.name}`);
 }
-console.log(`Looked up ${todo.length}, linked ${found}. ${albums.filter((a) => !(a.id in links)).length} albums left.`);
+console.log(`Looked up ${todo.length}, ${found} under the same title. ${albums.filter((a) => !(a.id in links)).length} albums left.`);
