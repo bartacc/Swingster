@@ -310,6 +310,9 @@ function appNote(): string {
 }
 
 /** The site was built without a Spotify app of its own: each visitor connects their own. */
+/** The way to the explore page (src/explore/), which works without a login. */
+const EXPLORE_LINK = `<p class="explore-link">Not in the mood to guess? <a href="${import.meta.env.BASE_URL}explore/">Find an album to listen to</a></p>`;
+
 function setupScreen(): void {
   shell(`
     <div class="panel center">
@@ -320,6 +323,7 @@ function setupScreen(): void {
       <button class="big" id="own-app">Set up your Spotify app</button>
       <p class="fine">Running it yourself? Put <code>SPOTIFY_CLIENT_ID=…</code> in <code>.env</code> and restart
         <code>npm run dev</code> instead.</p>
+      ${EXPLORE_LINK}
     </div>`);
   document.querySelector('#own-app')!.addEventListener('click', () => appScreen());
 }
@@ -428,6 +432,7 @@ function loginScreen(again = false): void {
           : ''
       }
       <button class="big" id="login">Connect Spotify</button>
+      ${EXPLORE_LINK}
       ${
         appSource() === 'custom'
           ? `<div class="app-callout mine">
@@ -679,6 +684,7 @@ function startScreen(): void {
         ${yearPicker()}
         <button class="big start" id="start"><span class="needle" aria-hidden="true"></span>Drop the needle</button>
       </div>
+      ${EXPLORE_LINK}
       <p class="error" id="error" hidden></p>
     </div>`);
   renderTopRight();

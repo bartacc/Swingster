@@ -21,13 +21,27 @@ const LABELS = [
   'Norgran', 'Okeh', 'OKeh', 'Pablo Today', 'Pablo', 'Pacific Jazz', 'Paramount', 'Philips', 'Prestige', 'RCA Victor', 'RCA', 'Reprise',
   'Resonance', 'Riverside', 'Roost', 'Roulette', 'Sackville', 'Savoy', 'Signature', 'Soul Note', 'SteepleChase', 'Storyville', 'Tamla',
   'Telarc', 'Timeless', 'United Artists', 'Uptown', 'Verve', 'Victor', 'Vocalion', 'Warner Bros.', 'Warner Bros', 'Xanadu',
+  // Labels seen in the catalog that the list above missed.
+  'MetroJazz', 'Metrojazz', 'Groove Merchant', 'Novus/RCA', 'Novus', 'HighNote', 'Elektra Nonesuch', 'Nonesuch', 'Chaz Jazz', 'Solid State', 'Sire',
+  'Prestige Moodsville', 'Prestige/Swingville', 'Swingville', 'Moodsville', 'Master Jazz', 'Asylum', 'Headfirst', 'Everest', 'El Saturn', 'Saturn', 'Justin Time', 'RCA Italiana',
+  'MGM', 'Imperial', 'Dot', 'Palmetto', 'New Jazz', 'Cotillion', 'OJC', 'Concord Picante', 'Parrot', 'Dreyfus', 'Vanguard', 'Delmark',
+  'Liberty Music Shop', 'Linn', 'Blue Thumb', 'Black & Blue', 'Qwest', 'Chrysalis', 'EMI', 'Geffen', 'Hep', 'Fontana', 'TCB', 'New World', 'Omnisound',
+  'Kudu', 'N-Coded', 'Colpix', 'MCA', 'Sony Classical', 'Sony Legacy', 'Sony', 'World Pacific', 'West 54', 'Enodoc', 'Vee-Jay', 'JMT', 'Criss Cross',
+  'Vogue', 'GNP Crescendo', 'Jazz Colours', 'Jazz West', 'ARC', 'Odeon', 'IPO Recordings', 'Skye', 'Dootone', 'Mack Avenue', 'Elemental', 'Warwick',
+  'Nagel-Heyer', 'RSO', 'JSL', 'Pablo Live', 'Polydor', 'CBS', 'LMR', 'Audio Fidelity', 'Sheffield Lab', 'Sonet', 'Scepter', 'Cobblestone', 'Parlophone',
+  'Solid State', 'Tru-Sound', 'Ace of Hearts', 'Silvertone', 'Cadence', 'Columbia (UK)',
 ];
+
 const LABEL = LABELS.map((l) => l.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
 /** A label, or several ("Clef/Verve"), optionally followed by a catalog number ("Columbia SL-160", "Bluebird B-10075"). */
 const CATALOG = `(?:LP|CD|EP|ET|rpm|single|\\/|[A-Z]{0,5}[-\\s]?\\d[\\w./-]*|[A-Z]{1,5})`;
 const LABEL_ONLY = new RegExp(`^(?:${LABEL})(?:\\s*/\\s*(?:${LABEL}))*(?:\\s+${CATALOG})*$`);
 /** A label and catalog number at the start, with the title after it ("Prestige PRLP 7191 The Tenor Scene"). */
 const LABEL_PREFIX = new RegExp(`^(?:${LABEL})(?:\\s+(?:[A-Z]{0,5}[-\\s]?\\d[\\w./-]*|[A-Z]{1,5}(?=\\s+\\d)|\\/))+\\s+(?=\\S)`);
+/** A label after the title, with whatever follows it ("The Wildest!, Capitol", "Rhythm Is Our Business, Fantasy 8712, 1960"). */
+const LABEL_SUFFIX = new RegExp(`,\\s*(?:${LABEL})(?![\\w’'])[^()]*(?:\\([^()]*\\)[^()]*)*$`);
+/** Notes on a 78: "(78), coupled with …", "Columbia (78), 1942", "(12-inch 78, flip side …)". */
+const IS_78 = /\((?:\d+-inch )?78\b|\bthen \S+ \d+ \(78/;
 /** A date: "1947", "1995-10", "April 1959", "29 June 1938", "c. 1950", "1998 CD", "issued 2017". */
 const DATE = /^(?:(?:issued|released|recorded|c\.)\s+)?(?:\d{1,2}\s+)?(?:(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+)?(?:\d{1,2},?\s+)?(?:19|20)\d\d(?:[-–/]\d+)*(?:\s+(?:CD|LP))?$/i;
 
@@ -46,6 +60,8 @@ function isMeta(piece: string): boolean {
     (/^(?:\S+\s+){1,3}[A-Z]{0,5}-?\d{3,}[\w-]*$/.test(p) && !/\s(?:19|20)\d\d$/.test(p)) ||
     /^(?:LP|78|45|CD)\b(?!:)/i.test(p) ||
     /^(?:disc|vol\.?|side|track|this track|later|coupled|first issued|issued|released)\b/i.test(p) ||
+    // "issued later", and a 78 from any label: "Guild 78".
+    /^\S+(?:\s\S+)? 78$/.test(p) ||
     LABEL_ONLY.test(p)
   );
 }
@@ -72,10 +88,11 @@ export function parseRelease(raw: string): Release {
 }
 
 function parseTitle(raw: string): string | null {
+  if (IS_78.test(raw)) return null;
   let s = raw
     .trim()
     .replace(/^.*\bissued on\s+/i, '')
-    .replace(/,\s*(?:released|issued|reissued|recorded)\b.*$/i, '');
+    .replace(/,\s*(?:released|issued|reissued|recorded)\b[^()]*$/i, '');
   // Take off trailing years (", 1947") and parentheticals that hold only label, format and date.
   for (let prev = ''; prev !== s; ) {
     prev = s;
@@ -94,6 +111,8 @@ function parseTitle(raw: string): string | null {
   const comma = /^([^,]+),\s*(.+)$/.exec(s);
   if (comma && LABEL_ONLY.test(comma[1])) s = pieces(comma[2]).every(isMeta) ? '' : comma[2];
   else if (!/\(/.test(s) && pieces(s).every(isMeta)) s = '';
+  const unsuffixed = s.replace(LABEL_SUFFIX, '');
+  if (unsuffixed && !isMeta(unsuffixed)) s = unsuffixed;
   // "Prestige PRLP 7191 The Tenor Scene".
   if (!s || isMeta(s)) return null;
   s = s.replace(LABEL_PREFIX, '');

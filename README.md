@@ -72,6 +72,37 @@ Remote mode needs the `user-read-playback-state` permission, so a login from bef
 Spotify again. Add `?remote` to the address to use remote mode in a browser that could play by itself
 (`?remote=0` turns it off again for the tab).
 
+### Explore: find an album
+
+`/explore/` (linked from the start, login and setup screens) asks four questions (mood, plan, voice or instruments,
+sound) and suggests one album at a time, with its cover and a link to Spotify. It needs no login and plays nothing
+itself. **Show another album** gives another match; **Start over** asks again. A singer or instruments only is a
+strict choice; for the rest, the best-fitting albums come first, in random order, and the page says when one isn't
+a perfect match.
+
+It has its own small data file, `src/data/albums.json`, so the page doesn't load the song catalog. That file is
+generated, one album per line, from the catalog's `originalRelease` fields, `src/data/album-tags.txt` (moods,
+occasions, sound and voice; rules in [`research/album-moods.md`](research/album-moods.md)) and
+`src/data/album-links.json`. Releases that name no album (singles, 78s, a label and number) aren't in it. After
+changing the catalog or the tags:
+
+```bash
+npm run albums:build -- --untagged
+```
+
+lists albums that need a line in `album-tags.txt`, and
+
+```bash
+npm run albums:build
+```
+
+writes `albums.json`. A test fails when an album has no tags or the file is out of date.
+
+`npm run albums:links -- 200` looks up the Spotify album ids of 200 more albums (one request each, through the shared
+throttle described under [Re-checking the Spotify IDs](#re-checking-the-spotify-ids)); run `albums:build` afterwards.
+An album without one links to one of its tracks on Spotify instead. Covers come from the same track, so where the
+catalog's track is on a reissue or compilation, that release's cover is shown.
+
 ### Hosting on GitHub Pages
 
 `.github/workflows/deploy-pages.yml` builds the player and the admin dashboard and publishes them on every push to
@@ -357,6 +388,7 @@ src/main.ts           UI: screens, reveal card, keyboard shortcuts
 src/player.ts         Web Playback SDK wrapper (plays hidden, masks media session)
 src/auth.ts           Spotify Authorization Code + PKCE (no secret in the browser)
 src/catalog.ts        Types, filters and the weighted random picker (Session.next)
+src/explore/          The explore page: questions, matching albums to answers, its screens
 src/data/songs.ts     The catalog: combines src/data/songs-<batch>.ts files (1000 tunes, with sources)
 research/             Per-batch research notes on first recordings and candidate versions
 scripts/spotify-tracks.mjs    Catalog finder/verifier (client-credentials flow)

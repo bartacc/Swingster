@@ -25,6 +25,8 @@ export default defineConfig(({ mode }) => {
     plugins: [hideAdmin],
     server: { host: '127.0.0.1', port: 5173, strictPort: true },
     preview: { host: '127.0.0.1', port: 5173, strictPort: true },
+    // Two pages: the game, and the album finder at explore/.
+    build: { rollupOptions: { input: ['index.html', 'explore/index.html'] } },
     // Only the public Client ID reaches the browser; the secret is used by scripts/ alone.
     define: {
       __SPOTIFY_CLIENT_ID__: JSON.stringify(env.SPOTIFY_CLIENT_ID ?? ''),

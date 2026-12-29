@@ -78,6 +78,7 @@ a { color: var(--c-accent); }
   .start-go .years { flex-basis: auto; }
 }
 .fine { margin: 0; font-size: 13px; opacity: 0.7; }
+.explore-link { margin: 0; font-size: 14px; }
 .steps { text-align: left; max-width: 52ch; }
 code { background: var(--soft); border: 1px solid var(--line); padding: 1px 6px; border-radius: 6px; font-size: 0.9em; }
 .sub { font: 700 12px/1 Inter, sans-serif; letter-spacing: 0.2em; text-transform: uppercase; color: var(--c-accent); }

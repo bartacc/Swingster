@@ -187,6 +187,21 @@ async function startPlaying(): Promise<InstanceType<typeof h.FakeSwing>> {
   return h.FakeSwing.last;
 }
 
+describe('explore link', () => {
+  const link = () => document.querySelector<HTMLAnchorElement>('.explore-link a')?.getAttribute('href');
+
+  it('is on the start screen', async () => {
+    await boot();
+    expect(link()).toBe('/explore/');
+  });
+
+  it('is on the login screen, as the explore page needs no login', async () => {
+    h.auth.loggedIn = false;
+    await boot();
+    expect(link()).toBe('/explore/');
+  });
+});
+
 // main.ts adds listeners to the document; each test's copy must not hear the next test's events.
 const added: [string, EventListenerOrEventListenerObject][] = [];
 const addListener = document.addEventListener.bind(document);

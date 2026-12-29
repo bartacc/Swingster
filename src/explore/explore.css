@@ -1,0 +1,36 @@
+/* The explore page; everything else comes from ../style.css. */
+.top a.brand { color: inherit; text-decoration: none; }
+a.pill-btn, a.big { text-decoration: none; }
+h1:focus { outline: none; }
+
+.answers { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 12px 0; }
+.answer {
+  padding: 16px 24px; border-radius: 999px; cursor: pointer; background: transparent; color: var(--c-ink);
+  border: 2px solid var(--line); font: 700 17px/1.2 Inter, sans-serif;
+}
+.answer span { font-weight: 400; opacity: 0.75; }
+.answer:hover { border-color: var(--c-ink); background: var(--soft); }
+.answer.chosen { border-color: var(--c-accent); }
+.answer:focus-visible, a.big:focus-visible { outline: 3px solid var(--c-accent); outline-offset: 3px; }
+
+.album { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 48px; align-items: center; width: 100%; max-width: 900px; }
+.album-cover {
+  aspect-ratio: 1; display: grid; place-items: center; overflow: hidden; background: #cbb48a; color: #2a2420;
+  box-shadow: 0 18px 40px rgb(0 0 0 / 0.45);
+}
+.album-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.album-print { padding: 24px; text-align: center; font: 400 22px/1.2 'Special Elite', monospace; overflow-wrap: anywhere; }
+.album-text { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.album-text p { margin: 0; }
+.album-text .display { overflow-wrap: anywhere; }
+.album-artist { font-size: 20px; font-weight: 700; }
+.album-meta { opacity: 0.85; }
+.album-text .big { margin: 10px 0 14px; }
+
+@media (max-width: 720px) {
+  .answers { flex-direction: column; align-self: stretch; }
+  .album { grid-template-columns: 1fr; gap: 24px; justify-items: center; }
+  .album-cover { width: min(64vw, 300px); }
+  .album-text { align-items: center; text-align: center; }
+  .album-text .actions { justify-content: center; }
+}
