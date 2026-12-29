@@ -30,6 +30,8 @@ const found: Record<string, Found> = existsSync(input) ? JSON.parse(readFileSync
 const tagLines = readFileSync(file('album-tags.txt'), 'utf8').trimEnd().split('\n');
 const tags = parseTags(tagLines.join('\n'));
 const links: Links = JSON.parse(readFileSync(file('album-links.json'), 'utf8'));
+// A git merge can bring back the link of an album that's no longer there.
+for (const id of Object.keys(links)) if (!tags.has(id)) delete links[id];
 
 const recordings = new Map<string, Recording>();
 for (const s of songs) for (const r of s.recordings) if (isPlayable(r)) recordings.set(r.id, r);
