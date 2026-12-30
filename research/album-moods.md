@@ -113,3 +113,49 @@ nothing about mood. Albums without an article haven't been checked.
 | `tokyo-96--keith-jarrett--1996` | MR → HMR | LG → LG | "swinging harder... than ever" |
 | `whisper-not--keith-jarrett--1999` | MH → HM | L → L | "makes a Steinway dance buoyantly" |
 | `youre-gonna-hear-from-me--bill-evans--1969` | MR → HMR | LG → LG | "in exuberant form... enthusiastic crowd" |
+
+## Second check (30 December 2026)
+
+After 802 albums were added, their Wikipedia articles were read too, and the review text of articles the first check had
+skipped. Of 310 albums with usable text, 126 had a description of the mood or sound: 97 supported the tags and 29 changed them.
+The other 184 only had praise or facts.
+
+A trial with web searches for 82 more albums (All About Jazz, streaming services and others) found a description for
+34, and three of them changed after their quotes were checked on the page itself. Searching for the rest would take
+about 9 million tokens for few changes, so it wasn't done: for about 2,600 albums the tags are still
+judgement from general knowledge.
+
+| Album | Moods | Occasions | Sound | The source says | Source |
+| --- | --- | --- | --- | --- | --- |
+| `easy-living--sonny-rollins--1977` | HM → H | G | GM | "this spirited Milestone set finds the veteran tenor saxman adopting a thicker and raunchier R&B-ish tone" | Wikipedia |
+| `eximious--joe-pass--1982` | MH → HM | GL | C | "Pass swings hard throughout" | Wikipedia |
+| `funk-you--don-patterson--1968` | H | G | G → CG | "pretty straight-ahead and boppish, rather than soul-jazz" | Wikipedia |
+| `groovin-at-smalls-paradise-volume-1--jimmy-smith--1957` | MRB → HA | GN → L | G | "loud, bombastic and somewhat experimental" | [review](https://www.allaboutjazz.com/jimmy-smith-groovin-at-smalls-paradise--1957-jimmy-smith-by-marc-davis) |
+| `i-like-men--peggy-lee--1959` | HM → HMB | G | C | "shines brightest in darker atmospheres" | [review](https://music.apple.com/album/716002822) |
+| `imagination--woody-shaw--1987` | AHM → HA | L | M | "is surprisingly upbeat" | Wikipedia |
+| `in-concert-carnegie-hall--george-benson--1975` | MHA → HMA | LG | GM | "Benson cooking on all burners" | Wikipedia |
+| `live-at-newport--mccoy-tyner--1963` | AM → HA | L | C | "engaging and vibrant from beginning to end" | Wikipedia |
+| `losers-weepers--kay-starr--1960` | BRM → BHR | NLG | C | "the low-down, too-sad-for-tears blues, and the upbeat, rowdy, happy rhythms" | Wikipedia |
+| `matador--grant-green--1964` | MHR → MA | GL → LG | CG → C | "a cool-toned, straight-ahead modal workout that features some of Green's most advanced improvisation" | Wikipedia |
+| `mel-torme-and-the-marty-paich-dek-tette--mel-torme--1956` | HM → MH | LG | C | "stick to a coolness, a quiet use of the large ensemble" | [review](https://www.allaboutjazz.com/lulus-back-in-town-mel-torme-rhino-records-review-by-mark-corroto) |
+| `moving-out--sonny-rollins--1954` | AHM → HA | L | C | "virtuoso up-tempo playing" | Wikipedia |
+| `new-wave--dizzy-gillespie--1962` | MHR → HM | GL | C | "a spirit of vivacious humor and playing-for-the-hell-of-it" | Wikipedia |
+| `one-of-mine--jimmy-mcgriff--1963` | HMB → H | GL | G | "ten hi-energy cuts" | Wikipedia |
+| `open-house--jimmy-smith--1960` | HM → H | LG | G | "a fast-paced studio jam session" | Wikipedia |
+| `plain-talk--jimmy-smith--1960` | MHB → H | LG | G | "a fast-paced studio jam session" | Wikipedia |
+| `sirius--coleman-hawkins--1966` | MRB → BMR | LNG | C | "Hawkins's final studio session is rather sad" | Wikipedia |
+| `soul-searching--shirley-scott--1959` | BMH → HMB | GL | G | "each song is a model of energy" | Wikipedia |
+| `south-of-the-border--charlie-parker--1952` | HM → H | GL | C | "his patented lightning bop licks over the congas and bongos" | Wikipedia |
+| `standard-time-vol-4-marsalis-plays-monk--wynton-marsalis--1993` | AH → AM | L | CM | "The music is as lush and genteel" | Wikipedia |
+| `standards-vol-2--keith-jarrett--1983` | MRA → MHA | LNG | M | "surprisingly playful" | Wikipedia |
+| `the-blues-thats-me--illinois-jacquet--1969` | BMA → HB | LN → L | C → CG | "between swing, bop and early R&B, is generally quite exciting" | Wikipedia |
+| `the-body-the-soul--freddie-hubbard--1963` | RM → HR | LNG | C | "buoyant for the most part with beauty and form" | Wikipedia |
+| `the-kid-and-the-brute--illinois-jacquet--1954` | MRB → HBR | LG | C | "hard-swinging and accessible music" | Wikipedia |
+| `the-main-ingredient--shirley-horn--1995` | MBH → MB | NL | M | "virtually all of the songs are taken at slow tempos" | Wikipedia |
+| `the-piano-style-of-nat-king-cole--nat-king-cole--1955` | MR → MHR | GN | C | "a spirited musical repartee" | Wikipedia |
+| `the-red-garland-trio--red-garland--1958` | MHR → MR | GL | C | "Its slow tempos fit well" | Wikipedia |
+| `the-shirley-scott-trio--shirley-scott--1958` | MHB → M | GN | G | "mostly easygoing standards" | Wikipedia |
+| `the-song-is-paris--jackie-paris--1962` | MR → MBR | NG | C | "in favor of sincerity and poignancy" | Wikipedia |
+| `the-swinginest--bennie-green--1958` | HM → MH | LG | CG | "relaxed jam session" | Wikipedia |
+| `travelin-light--shirley-scott--1961` | HMB → MB | GL | G | "such is the languor and even keel of most of the tunes" | Wikipedia |
+| `woodlore--phil-woods--1955` | HM → H | LG | C | "plenty of energy" | Wikipedia |

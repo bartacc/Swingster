@@ -977,7 +977,7 @@ easy-as-pie--gary-burton--1980|MA|LG|M|I|Easy As Pie
 easy-does-it--julie-london--1968|MR|G|C|V|Easy Does It
 easy-living--ella-fitzgerald--1986|MRB|NLG|CM|V|Easy Living
 easy-living--paul-desmond--1965|MR|NG|C|I|Easy Living
-easy-living--sonny-rollins--1977|HM|G|GM|I|Easy Living
+easy-living--sonny-rollins--1977|H|G|GM|I|Easy Living
 easy-to-love--roland-hanna--1959|MH|GL|C|I|Easy to Love
 ebb-tide-and-other-instrumental-favorites--earl-grant--1961|MR|G|G|I|Ebb Tide and Other Instrumental Favorites
 eddie-condon--eddie-condon--1933|H|LG|S|I|Eddie Condon|compilation
@@ -1084,7 +1084,7 @@ everything-must-change--randy-crawford--1975|MBR|GL|M|V|Everything Must Change
 evidence--don-cherry--1961|A|L|M|I|Evidence
 exclusively-for-my-friends-my-favorite-instrument-vol-iv--oscar-peterson--1968|MHR|LG|C|I|Exclusively for My Friends: My Favorite Instrument, Vol. IV
 exclusively-for-my-friends-volume-4-my-favorite-instrument--oscar-peterson--1968|MR|L|C|I|My Favorite Instrument
-eximious--joe-pass--1982|MH|GL|C|I|Eximious
+eximious--joe-pass--1982|HM|GL|C|I|Eximious
 exodus-to-jazz--eddie-harris--1961|MH|GL|CG|I|Exodus to Jazz
 explorations--bill-evans--1961|MAB|LNG|C|I|Explorations
 eydie-gorme-and-steve-lawrence-compilation-or-original-album--eydie-gorme--1960|HR|GL|C|V|Eydie Gorme and Steve Lawrence: compilation or original album
@@ -1188,7 +1188,7 @@ from-the-soul--joe-lovano--1991|AMH|L|CM|I|From the Soul
 from-this-moment-on--diana-krall--2006|HMR|GL|MC|V|From This Moment On
 front-money--david-fathead-newman--1977|HM|G|GM|I|Front Money
 full-house--wes-montgomery--1962|HMA|L|C|I|Full House
-funk-you--don-patterson--1968|H|G|G|I|Funk You!
+funk-you--don-patterson--1968|H|G|CG|I|Funk You!
 funky-hi-fi-jam-session--gene-ammons--1957|HM|LG|C|I|Funky: Hi-Fi Jam Session
 further-conversations-with-myself--bill-evans--1967|MAR|LN|CM|I|Further Conversations with Myself
 further-definitions--benny-carter--1961|MHA|LG|CS|I|Further Definitions
@@ -1286,7 +1286,7 @@ green-onions--booker-t--1962|?||||Green Onions|single
 groove--mickey--1956|H|G|G|V|Groove
 groove-grease--jimmy-mcgriff--1971|H|GL|G|I|Groove Grease
 groove-master--hank-crawford--1990|HM|GL|G|I|Groove Master
-groovin-at-smalls-paradise-volume-1--jimmy-smith--1957|MRB|GN|G|I|Groovin' At Smalls' Paradise Volume 1
+groovin-at-smalls-paradise-volume-1--jimmy-smith--1957|HA|L|G|I|Groovin' At Smalls' Paradise Volume 1
 groovin-at-smalls-paradise-volume-2--jimmy-smith--1957|HM|LG|G|I|Groovin' At Smalls' Paradise Volume 2
 groovin-with-golson--benny-golson--1959|HMB|LG|C|I|Groovin’ with Golson
 groovin-with-jacquet--illinois-jacquet--1951|H|G|G|I|Groovin' with Jacquet
@@ -1424,7 +1424,7 @@ i-got-what-it-takes-alligator--koko-taylor--1975|HB|L|G|V|I Got What It Takes
 i-just-dropped-by-to-say-hello--johnny-hartman--1963|RM|NLG|C|V|I Just Dropped by to Say Hello
 i-left-my-heart-in-san-francisco--tony-bennett--1960|RH|GL|C|V|I Left My Heart In San Francisco|compilation
 i-like-jazz-the-essence-of-louis-armstrong--louis-armstrong--1955|H|LG|S|X|I Like Jazz: The Essence Of Louis Armstrong
-i-like-men--peggy-lee--1959|HM|G|C|V|I Like Men!
+i-like-men--peggy-lee--1959|HMB|G|C|V|I Like Men!
 i-love-brazil--sarah-vaughan--1977|MRH|GL|M|V|I Love Brazil!
 i-love-you-paris--shirley-horn--1992|RMB|NL|M|V|I Love You, Paris
 i-miss-you-so--chris-connor--1956|BRM|NG|C|V|I Miss You So
@@ -1463,7 +1463,7 @@ im-movin-on--jimmy-smith--1963|HM|GL|G|I|I'm Movin' On
 images--sarah-vaughan--1954|MR|NGL|C|V|Images
 imagination--billy-eckstine--1958|RMH|GN|C|V|Imagination
 imagination--curtis-fuller-sextette--1959|HM|LG|C|I|Imagination
-imagination--woody-shaw--1987|AHM|L|M|I|Imagination
+imagination--woody-shaw--1987|HA|L|M|I|Imagination
 imported-from-europe--stan-getz--1958|HM|GL|C|I|Imported from Europe
 impressions--john-coltrane--1961|A|L|CM|I|Impressions
 improv--bill-evans--1976|RMB|NL|C|V|Improv
@@ -1479,7 +1479,7 @@ in-a-sentimental-mood--dr-john--1989|MBR|NL|GM|V|In a Sentimental Mood
 in-a-tender-mood--johnny-hodges--1952|MR|GNL|S|I|In a Tender Mood
 in-concert--clifford-brown--1954|HA|L|C|I|In Concert
 in-concert--john-taylor--1988|MA|LN|M|V|In Concert
-in-concert-carnegie-hall--george-benson--1975|MHA|LG|GM|I|In Concert-Carnegie Hall
+in-concert-carnegie-hall--george-benson--1975|HMA|LG|GM|I|In Concert-Carnegie Hall
 in-concert-live-at-philharmonic-hall--miles-davis--1972|A|L|GM|I|In Concert: Live at Philharmonic Hall
 in-concert-live-at-the-olympia-paris-1957--miles-davis--1957|HM|L|C|I|In Concert Live at the Olympia, Paris 1957
 in-concert-olympia-8-decembre-1954-paris--sidney-bechet--1954|H|GL|S|I|In Concert: Olympia 8 décembre 1954 - Paris
@@ -1842,7 +1842,7 @@ live-at-maybeck-recital-hall--jim-mcneely--1992|AM|L|M|I|Live at Maybeck Recital
 live-at-maybeck-recital-hall-volume-nine--marian-mcpartland--1991|MH|GL|M|I|Live at Maybeck Recital Hall, Volume Nine
 live-at-maybeck-recital-hall-volume-two--dave-mckenna--1989|HMR|GL|SM|I|Live at Maybeck Recital Hall, Volume Two
 live-at-mister-kellys--ella-fitzgerald--1958|HMR|L|C|V|Live at Mister Kelly’s
-live-at-newport--mccoy-tyner--1963|AM|L|C|I|Live at Newport
+live-at-newport--mccoy-tyner--1963|HA|L|C|I|Live at Newport
 live-at-peps--yusef-lateef--1964|HAB|L|CG|I|Live at Pep's
 live-at-ratsos--earl-hines--1976|HM|L|S|I|Live at "Ratso's"
 live-at-redlands-university--stan-kenton--1970|HA|L|M|I|Live at Redlands University
@@ -1940,7 +1940,7 @@ look-out-phineas-is-back--phineas-newborn--1976|HA|LG|CM|I|Look Out - Phineas Is
 look-what-i-found--daryl-sherman--1996|MH|GN|M|V|Look What I Found
 lookin-at-monk--eddie-lockjaw-davis--1961|AH|L|C|I|Lookin’ at Monk!
 loose--willis-jackson--1963|MBH|GN|G|I|Loose...
-losers-weepers--kay-starr--1960|BRM|NLG|C|V|Losers, Weepers
+losers-weepers--kay-starr--1960|BHR|NLG|C|V|Losers, Weepers
 lost-in-the-ozone--commander-cody--1971|H|L|G|V|Lost In The Ozone
 lost-songs-of-doc-souchon--squirrel-nut-zippers--2020|H|G|S|X|Lost Songs of Doc Souchon
 lou-donaldson-sextet--lou-donaldson--1954|HM|LG|C|I|Lou Donaldson Sextet
@@ -2007,7 +2007,7 @@ marsalis-standard-time-vol-1--wynton-marsalis--1986|AH|L|M|I|Marsalis Standard T
 marsalis-standard-time-vol-i--wynton-marsalis--1986|HAM|L|M|I|Marsalis Standard Time Vol. I
 master-timbalero--tito-puente--1993|HA|LG|M|I|Master Timbalero
 masters-of-jazz-vol-10--johnny-hodges--1938|HM|LG|S|I|Masters Of Jazz, Vol. 10|compilation
-matador--grant-green--1964|MHR|GL|CG|I|Matador
+matador--grant-green--1964|MA|LG|C|I|Matador
 max-roach-4--max-roach--1956|HA|L|C|I|Max Roach + 4
 max-roach-4-at-newport--max-roach-plus-four--1958|AH|L|C|I|Max Roach + 4 at Newport
 may-i-come-in--blossom-dearie--1964|MRB|NG|C|V|May I Come In?
@@ -2025,7 +2025,7 @@ meet-me-in-st-louis--judy-garland--1944|RH|G|S|V|Meet Me in St. Louis
 meet-oliver-nelson--oliver-nelson--1959|MH|LG|C|I|Meet Oliver Nelson
 meet-the-jazztet--art-farmer--1960|HM|LG|C|I|Meet the Jazztet
 meet-you-at-the-jazz-corner-of-the-world--art-blakey--1960|HA|L|C|I|Meet You at the Jazz Corner of the World
-mel-torme-and-the-marty-paich-dek-tette--mel-torme--1956|HM|LG|C|V|Mel Tormé and the Marty Paich Dek-Tette
+mel-torme-and-the-marty-paich-dek-tette--mel-torme--1956|MH|LG|C|V|Mel Tormé and the Marty Paich Dek-Tette
 mel-torme-at-the-crescendo--mel-torme--1955|HM|L|C|V|Mel Tormé at the Crescendo
 mel-torme-rob-mcconnell-and-the-boss-brass--mel-torme--1986|HMR|LG|M|V|Mel Tormé, Rob McConnell And The Boss Brass
 mel-torme-swings-shubert-alley--marty-paich--1960|H|LG|C|V|Mel Tormé Swings Shubert Alley
@@ -2145,7 +2145,7 @@ movin-along--wes-montgomery--1960|MHR|LG|C|I|Movin’ Along
 movin-groovin--horace-parlan--1960|HM|LG|CG|I|Movin’ & Groovin’
 movin-right-along--arnett-cobb--1960|MHB|LG|CG|I|Movin’ Right Along
 movin-wes--wes-montgomery--1964|HMR|G|CG|I|Movin’ Wes
-moving-out--sonny-rollins--1954|AHM|L|C|I|Moving Out
+moving-out--sonny-rollins--1954|HA|L|C|I|Moving Out
 mr-blues--hank-crawford--1965|HMB|GL|G|I|Mr. Blues
 mr-blues-plays-lady-soul--hank-crawford--1969|HMB|GL|G|I|Mr. Blues Plays Lady Soul
 mr-dream-merchant--jerry-butler--1966|RMH|G|GM|V|Mr. Dream Merchant
@@ -2211,7 +2211,7 @@ new-star-on-the-horizon--clifford-brown--1953|HMA|L|C|I|New Star On The Horizon
 new-tricks--bing-crosby--1956|HM|GL|C|V|New Tricks
 new-vibe-man-in-town--gary-burton--1961|MHA|LG|C|I|New Vibe Man in Town
 new-view--john-handy--1967|A|L|CM|I|New View!
-new-wave--dizzy-gillespie--1962|MHR|GL|C|I|New Wave!
+new-wave--dizzy-gillespie--1962|HM|GL|C|I|New Wave!
 new-york-1938-1939-vol-c--cab-calloway--1939|H|LG|S|X|New York 1938-1939, Vol. C|compilation
 new-york-state-of-mind--harry-allen--2009|HMR|GL|C|I|New York State of Mind
 newer-than-new--barry-harris--1961|HA|L|C|I|Newer Than New
@@ -2301,14 +2301,14 @@ one-night-stand-the-town-hall-concert-1947--lester-young--1947|HR|L|S|V|One Nigh
 one-night-with-blue-note-preserved-volume-2--cecil-mcbee--1985|AM|L|M|I|One Night With Blue Note Preserved, Volume 2
 one-night-with-blue-note-volume-3--jimmy-smith--1985|MBH|L|G|I|One Night with Blue Note, Volume 3
 one-oclock-jump--count-basie--1956|H|G|SG|X|One O’Clock Jump
-one-of-mine--jimmy-mcgriff--1963|HMB|GL|G|I|One of Mine
+one-of-mine--jimmy-mcgriff--1963|H|GL|G|I|One of Mine
 one-on-one--mccoy-tyner--1990|MR|LG|M|I|One on One
 one-touch-of-venus-original-cast--kenny-baker--1943|HR|L|S|V|One Touch of Venus
 one-voice--barbra-streisand--1986|RM|GL|M|V|One Voice
 only-the-lonely--frank-sinatra--1958|BR|NL|C|V|Only the Lonely
 only-trust-your-heart--diana-krall--1994|MRH|GN|CM|V|Only Trust Your Heart
 only-you--harry-connick--2003|RM|GN|CM|V|Only You
-open-house--jimmy-smith--1960|HM|LG|G|I|Open House
+open-house--jimmy-smith--1960|H|LG|G|I|Open House
 open-sesame--freddie-hubbard--1960|HAR|L|C|I|Open Sesame
 organ-grinder-swing--jimmy-smith--1965|HM|LG|G|X|Organ Grinder Swing
 original-hits-the-dorsey-brothers--dorsey-brothers--1934|HM|LG|S|X|Original Hits: The Dorsey Brothers|compilation
@@ -2398,7 +2398,7 @@ piano-starts-here--art-tatum--1949|HA|L|S|I|Piano Starts Here
 pick-yourself-up-with-anita-oday--anita-oday--1956|HM|LG|C|V|Pick Yourself Up with Anita O’Day
 pioneers-of-the-jazz-guitar--john-cali--1937|HM|LG|S|I|Pioneers of the Jazz Guitar|compilation
 pithecanthropus-erectus--charles-mingus--1956|AB|L|C|I|Pithecanthropus Erectus
-plain-talk--jimmy-smith--1960|MHB|LG|G|I|Plain Talk
+plain-talk--jimmy-smith--1960|H|LG|G|I|Plain Talk
 play-nice-tunes--dick-hyman--1996|HM|GL|S|I|Play Nice Tunes
 play-on--miss-mikey-may--2020|HB|G|G|V|Play On
 play-the-blues--buddy-guy--1972|HB|L|G|V|Play the Blues
@@ -2679,7 +2679,7 @@ singing-the-blues-lie-to-me--brook-benton--1962|BRM|NG|G|V|Singing the Blues - L
 sings-ballads-of-the-sad-cafe--chris-connor--1959|BR|NL|C|V|Sings Ballads of the Sad Cafe
 sings-for-two-in-love--nat-king-cole--1953|RM|NG|C|V|Nat King Cole Sings for Two in Love
 sings-sweet-songs-for-swingers--ella-fitzgerald--1959|RM|GN|C|V|Sings Sweet Songs for Swingers
-sirius--coleman-hawkins--1966|MRB|LNG|C|I|Sirius
+sirius--coleman-hawkins--1966|BMR|LNG|C|I|Sirius
 sittin-in--coleman-hawkins--1957|HA|L|C|I|Sittin' In
 six-pieces-of-silver--horace-silver--1956|HMR|L|C|I|Six Pieces of Silver
 six-views-of-the-blues--jimmy-smith--1958|BMH|LG|G|I|Six Views of the Blues
@@ -2800,7 +2800,7 @@ soul-of-the-blues--solomon-burke--1993|BHR|GL|G|V|Soul of the Blues
 soul-on-top--james-brown--1970|H|GL|G|V|Soul on Top
 soul-route--milt-jackson--1983|MH|GL|CM|I|Soul Route
 soul-sauce--cal-tjader--1964|HM|GL|CG|I|Soul Sauce
-soul-searching--shirley-scott--1959|BMH|GL|G|I|Soul Searching
+soul-searching--shirley-scott--1959|HMB|GL|G|I|Soul Searching
 soul-shoutin--shirley-scott--1963|HMB|GL|G|I|Soul Shoutin’
 soul-sister--shirley-scott--1960|HM|G|G|I|Soul Sister!
 soul-station--hank-mobley--1960|MH|LGN|C|I|Soul Station
@@ -2814,7 +2814,7 @@ sound-off--titus-turner--1961|HB|L|G|V|Sound Off
 sound-sun-pleasure--sun-ra--1959|AMR|LN|C|X|Sound Sun Pleasure!!
 south-austin-gypsy-jazz--tony-airoldi--2006|H|G|S|I|South Austin Gypsy Jazz
 south-central--hank-crawford--1992|HMR|GL|G|I|South Central
-south-of-the-border--charlie-parker--1952|HM|GL|C|I|South Of The Border
+south-of-the-border--charlie-parker--1952|H|GL|C|I|South Of The Border
 southern-gospel--southern-tones--1954|HM|G|G|V|Southern Gospel|compilation
 speak-love--ella-fitzgerald--1983|MRB|NL|CM|V|Speak Love
 special-guests--jimmy-smith--1957|HM|LG|G|I|Special Guests
@@ -2834,7 +2834,7 @@ stan-kenton-presents--boots-mussulli--1954|HM|LG|C|I|Stan Kenton Presents
 stan-meets-chet--stan-getz--1958|MH|LG|C|I|Stan Meets Chet
 standard-coltrane--john-coltrane--1958|MRB|NL|C|I|Standard Coltrane
 standard-time-vol-1--wynton-marsalis--1986|HA|L|CM|I|Standard Time Vol. 1
-standard-time-vol-4-marsalis-plays-monk--wynton-marsalis--1993|AH|L|CM|I|Standard Time Vol. 4: Marsalis Plays Monk
+standard-time-vol-4-marsalis-plays-monk--wynton-marsalis--1993|AM|L|CM|I|Standard Time Vol. 4: Marsalis Plays Monk
 standard-time-vol-6-mr-jelly-lord--wynton-marsalis--1999|HM|LG|SM|I|Standard Time, Vol. 6: Mr. Jelly Lord
 standards--keith-jarrett-standards--1983|MR|LG|M|I|Standards
 standards-in-norway--keith-jarrett--1989|MA|LG|M|I|Standards in Norway
@@ -2842,7 +2842,7 @@ standards-in-silhouette--stan-kenton--1959|BAM|L|C|I|Standards in Silhouette
 standards-live--keith-jarrett--1985|MA|L|M|I|Standards Live
 standards-live-at-the-village-vanguard--lee-konitz--2009|MA|L|M|I|Standards Live ~ At the Village Vanguard
 standards-vol-1--keith-jarrett--1983|MA|LN|M|I|Standards, Vol. 1
-standards-vol-2--keith-jarrett--1983|MRA|LNG|M|I|Standards Vol. 2
+standards-vol-2--keith-jarrett--1983|MHA|LNG|M|I|Standards Vol. 2
 standing-ovation-at-newport--herbie-mann--1965|H|L|G|I|Standing Ovation At Newport
 standing-room-only--frank-sinatra--1987|HM|GL|C|V|Standing Room Only
 stardust--bill-charlap--2001|MR|NLG|M|I|Stardust
@@ -3056,8 +3056,8 @@ the-blues--johnny-hodges--1952|MB|LG|SG|I|The Blues
 the-blues-and-the-abstract-truth--oliver-nelson--1961|AM|L|C|I|The Blues And The Abstract Truth
 the-blues-brothers-original-soundtrack--blues-brothers--1980|H|LG|G|V|The Blues Brothers (Original Soundtrack)
 the-blues-roar--maynard-ferguson--1964|H|L|SG|I|The Blues Roar
-the-blues-thats-me--illinois-jacquet--1969|BMA|LN|C|I|The Blues, That’s Me!
-the-body-the-soul--freddie-hubbard--1963|RM|LNG|C|I|The Body & The Soul
+the-blues-thats-me--illinois-jacquet--1969|HB|L|CG|I|The Blues, That’s Me!
+the-body-the-soul--freddie-hubbard--1963|HR|LNG|C|I|The Body & The Soul
 the-book-cooks--booker-ervin--1960|AHB|LG|C|I|The Book Cooks
 the-bootleg-series-miles-in-france-1963-1964--miles-davis--1963|A|L|C|I|The Bootleg Series: Miles in France 1963 & 1964
 the-boss-of-the-blues--big-joe-turner--1956|HB|L|GS|V|The Boss of the Blues
@@ -3269,7 +3269,7 @@ the-jumpin-blues--dexter-gordon--1970|HMB|LG|C|I|The Jumpin’ Blues
 the-jungle--bb-king--1965|BH|L|G|V|The Jungle
 the-keynote-jazz-collection-vol-5-1944-1945--charlie-shavers--1944|HM|LG|S|I|The Keynote Jazz Collection, Vol. 5 - 1944-1945|compilation
 the-kicker--joe-henderson--1967|HAM|L|C|I|The Kicker
-the-kid-and-the-brute--illinois-jacquet--1954|MRB|LG|C|I|The Kid And The Brute
+the-kid-and-the-brute--illinois-jacquet--1954|HBR|LG|C|I|The Kid And The Brute
 the-king--illinois-jacquet--1968|HA|LG|GC|I|The King!
 the-king-james-version--harry-james--1976|H|LG|S|I|The King James Version
 the-king-of-clubs--louis-prima--1963|H|L|G|V|The King of Clubs
@@ -3303,7 +3303,7 @@ the-magnificent-charlie-parker--charlie-parker--1951|HM|LG|C|I|The Magnificent C
 the-magnificent-marian-mcpartland-at-the-piano--marian-mcpartland--1952|MR|GN|C|I|The Magnificent Marian McPartland at the Piano
 the-magnificent-thad-jones--thad-jones--1956|MHR|LG|C|I|The Magnificent Thad Jones
 the-main-event--frank-sinatra--1974|HR|LG|CM|V|The Main Event
-the-main-ingredient--shirley-horn--1995|MBH|NL|M|V|The Main Ingredient
+the-main-ingredient--shirley-horn--1995|MB|NL|M|V|The Main Ingredient
 the-main-squeeze--jimmy-mcgriff--1974|HM|G|G|I|The Main Squeeze
 the-man--clarence-gatemouth-brown--1994|HBM|LG|GM|V|The Man
 the-man-i-love--peggy-lee--1957|RB|NG|C|V|The Man I Love
@@ -3371,7 +3371,7 @@ the-peacocks--jimmy-rowles--1975|MRB|NL|C|I|The Peacocks
 the-pee-wee-king-collection-1946-58--pee-wee-king--1950|HM|G|SG|V|The Pee Wee King Collection 1946-58|compilation
 the-pepper-knepper-quintet--pepper-knepper--1958|HM|LG|C|I|The Pepper-Knepper Quintet
 the-percy-sledge-way--percy-sledge--1967|RBM|NLG|G|V|The Percy Sledge Way|compilation
-the-piano-style-of-nat-king-cole--nat-king-cole--1955|MR|GN|C|I|The Piano Style of Nat King Cole
+the-piano-style-of-nat-king-cole--nat-king-cole--1955|MHR|GN|C|I|The Piano Style of Nat King Cole
 the-playboy-jazz-all-stars-vol-2--chet-baker--1957|MH|GL|C|I|The Playboy Jazz All-Stars Vol. 2
 the-playground--tony-bennett--1998|H|G|CM|V|The Playground
 the-poll-winners--barney-kessel--1957|MH|LG|C|I|The Poll Winners
@@ -3381,7 +3381,7 @@ the-pye-jazz-anthology--kenny-ball--1962|HM|G|S|X|The Pye Jazz Anthology|compila
 the-queen--dinah-washington--1957|RBM|NL|C|V|The Queen!
 the-quintet-live--charles-mcpherson--1966|HA|L|C|I|The Quintet/Live!
 the-quota--jimmy-heath--1961|HM|LG|C|I|The Quota
-the-red-garland-trio--red-garland--1958|MHR|GL|C|I|The Red Garland Trio
+the-red-garland-trio--red-garland--1958|MR|GL|C|I|The Red Garland Trio
 the-red-heads-1925-1927--lanins-red-heads--1925|H|G|S|I|The Red Heads 1925-1927|compilation
 the-red-quartets--jane-ira-bloom--1997|AMB|L|M|I|The Red Quartets
 the-return-of-art-pepper--art-pepper--1956|HM|LG|C|I|The Return of Art Pepper
@@ -3403,12 +3403,12 @@ the-sermon--jimmy-smith--1958|HMB|L|G|I|The Sermon!
 the-seventeen-number-ones--tommy-dorsey--1935|HMR|G|S|X|The Seventeen Number Ones|compilation
 the-shadow-of-your-smile--johnny-mathis--1965|R|GN|C|V|The Shadow of Your Smile
 the-shearing-touch--george-shearing--1960|RM|GN|C|I|The Shearing Touch
-the-shirley-scott-trio--shirley-scott--1958|MHB|GN|G|I|The Shirley Scott Trio
+the-shirley-scott-trio--shirley-scott--1958|M|GN|G|I|The Shirley Scott Trio
 the-sidewinder--lee-morgan--1963|H|LG|CG|I|The Sidewinder
 the-singles-vol-3-1964-1965--james-brown--1964|HAB|L|G|V|The Singles Vol. 3: 1964-1965|compilation
 the-solid-trumpet-of-cootie-williams--cootie-williams--1962|HMR|GL|SC|I|The Solid Trumpet of Cootie Williams
 the-song-book--booker-ervin--1964|MAB|L|C|I|The Song Book
-the-song-is-paris--jackie-paris--1962|MR|NG|C|V|The Song Is Paris
+the-song-is-paris--jackie-paris--1962|MBR|NG|C|V|The Song Is Paris
 the-song-is-you--tommy-dorsey--1941|HRM|G|S|V|The Song Is You
 the-songs-i-love--perry-como--1963|RM|GN|C|V|The Songs I Love
 the-songs-of-nat-king-cole-calypso-blues--monty-alexander--2009|HM|GL|M|I|The Songs of Nat King Cole: Calypso Blues
@@ -3444,7 +3444,7 @@ the-stylings-of-silver--horace-silver--1957|HMR|LG|C|I|The Stylings of Silver
 the-sugar-man--stanley-turrentine--1971|HM|G|GM|I|The Sugar Man
 the-swingers--lambert-hendricks-ross--1959|H|L|C|V|The Swingers!
 the-swingin-miss-d--dinah-washington--1956|HM|LG|CG|V|The Swingin’ Miss “D”
-the-swinginest--bennie-green--1958|HM|LG|CG|I|The Swingin'est
+the-swinginest--bennie-green--1958|MH|LG|CG|I|The Swingin'est
 the-swingins-mutual--george-shearing--1960|HRM|LG|C|V|The Swingin's Mutual!
 the-tatum-group-masterpieces--art-tatum--1955|HMA|L|SC|I|The Tatum Group Masterpieces
 the-tatum-group-masterpieces-vol-1--art-tatum--1954|MHR|LGN|SC|I|The Tatum Group Masterpieces Vol. 1
@@ -3605,7 +3605,7 @@ trackin-i-only-have-eyes-for-you--eddie-lockjaw-davis--1962|HM|G|G|I|Trackin’ 
 tranquility--lee-konitz--1957|M|GLN|C|I|Tranquility
 transition--cecil-taylor--1956|A|L|C|I|Transition
 travelin-light--shirley-horn--1965|MRB|NG|C|V|Travelin' Light
-travelin-light--shirley-scott--1961|HMB|GL|G|I|Travelin’ Light
+travelin-light--shirley-scott--1961|MB|GL|G|I|Travelin’ Light
 travelin-mood--gary-primich--1994|HB|GL|G|X|Travelin’ Mood
 traveling-miles--cassandra-wilson--1999|MA|LN|M|V|Traveling Miles
 travlin-light--anita-oday--1961|BRM|NL|C|V|Trav'lin' Light
@@ -3784,7 +3784,7 @@ woman-talk--carmen-mcrae--1965|HBA|L|C|V|Woman Talk
 wonderful-life--irene-kral--1965|RMH|GL|C|V|Wonderful Life
 wondering-where--hot-sugar--2017|H|GL|S|X|Wondering Where
 wonderland-by-night--louis-prima--1960|RM|G|C|X|Wonderland by Night
-woodlore--phil-woods--1955|HM|LG|C|I|Woodlore
+woodlore--phil-woods--1955|H|LG|C|I|Woodlore
 woody-herman-and-the-herd-at-carnegie-hall-1946--woody-herman--1946|HA|L|S|X|Woody Herman (and the Herd) at Carnegie Hall 1946
 woodys-winners--woody-herman--1965|HA|L|SC|I|Woody’s Winners
 work--mulgrew-miller--1986|AM|L|M|I|Work!
